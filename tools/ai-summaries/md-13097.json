@@ -1,0 +1,2483 @@
+{
+ "code": "md-13097",
+ "summary": [
+  "These Directions set how much capital the bank must hold: a 15% minimum capital ratio, 6% Common Equity Tier 1 and 7.5% Tier 1, with detailed rules on what counts as capital.",
+  "They cover the terms of each capital instrument, the deductions from capital, risk weights for every kind of exposure, and how collateral, guarantees and netting reduce capital needs.",
+  "They also require prudent valuation, Pillar 3 disclosures and a leverage ratio of at least 3%, with outside liabilities capped at 33.33 times net worth."
+ ],
+ "whatChanged": "Amended three times in 2026: on March 10 the derivative add-on factors were replaced and applied to all outstanding exposures, on May 8 the rule on counting quarterly profits as capital was replaced, and on October 7 the 2% risk weight rule for trade exposures to qualifying central counterparties was replaced.",
+ "obligations": [
+  {
+   "title": "Keep total capital at 15% of risk weighted assets",
+   "plain": "Maintain total capital (CRAR) of at least 15% of risk weighted assets at all times.",
+   "paras": [
+    "8"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "A bank shall maintain a Minimum Total Capital (MTC) of 15 per cent of the Total Risk Weighted Assets (RWAs) on an ongoing basis, i.e., Capital to Risk Weighted Asset Ratio (CRAR) shall be at least 15 per cent on an ongoing basis."
+  },
+  {
+   "title": "Keep CET 1 capital at 6% of risk weighted assets",
+   "plain": "Common Equity Tier 1 capital must stay at least 6% of risk weighted assets.",
+   "paras": [
+    "8"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "CET 1 Capital shall be at least 6 per cent of the RWAs on an ongoing basis"
+  },
+  {
+   "title": "Keep Tier 1 capital at 7.5% of risk weighted assets",
+   "plain": "Tier 1 capital must stay at least 7.5% of risk weighted assets, so AT 1 counts only up to 1.5% within the minimum.",
+   "paras": [
+    "8"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "Tier 1 Capital shall be at least 7.5 per cent of the RWAs on an ongoing basis."
+  },
+  {
+   "title": "Cap Tier 2 capital at Tier 1",
+   "plain": "Tier 2 counts only up to 7.5% of risk weighted assets within the minimum and never more than 100% of Tier 1.",
+   "paras": [
+    "8"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Further, Tier 2 capital shall be limited to a maximum of 100 per cent of Tier 1 capital."
+  },
+  {
+   "title": "Deduct a negative AFS reserve from CET 1",
+   "plain": "Any negative balance in the AFS reserve must be deducted from CET 1 capital.",
+   "paras": [
+    "9"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Any negative balance in the AFS - Reserve shall be deducted from CET 1 capital"
+  },
+  {
+   "title": "Count property revaluation reserves at a 55% discount",
+   "plain": "Revaluation reserves on property may count in CET 1 only at a 55% discount and only if all listed conditions are met.",
+   "paras": [
+    "9"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Revaluation reserves arising out of change in the carrying amount of a bank’s property consequent upon its revaluation may be reckoned as CET 1 capital at a discount of 55 per cent"
+  },
+  {
+   "title": "Revalue property through two valuers every three years",
+   "plain": "Get property valued by two independent valuers at least every three years, and at once if its value is badly impaired.",
+   "paras": [
+    "9"
+   ],
+   "due": "At least once every three years",
+   "priority": "Medium",
+   "quote": "valuations are obtained, from two independent valuers, at least once in every three years"
+  },
+  {
+   "title": "Count translation reserves at a 25% discount",
+   "plain": "The foreign currency translation reserve may count in CET 1 at a 25% discount if shown under reserves and not qualified by auditors.",
+   "paras": [
+    "9"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "A bank may, at its discretion, reckon Foreign Currency Translation Reserve (FCTR) arising due to translation of financial statements of its foreign operations in terms of applicable accounting standard as CET 1 capital at a discount of 25 per cent"
+  },
+  {
+   "title": "Count current year profits only after quarterly review",
+   "plain": "Current year profits can count for CRAR each quarter only if the accounts are audited or under limited review, using the RBI formula.",
+   "paras": [
+    "9"
+   ],
+   "due": "Quarterly",
+   "priority": "Medium",
+   "quote": "The financial statements shall be audited or subjected to limited review on a quarterly basis"
+  },
+  {
+   "title": "Deduct cumulative losses from CET 1 each quarter",
+   "plain": "Fully deduct the cumulative net loss up to each quarter end when calculating CET 1.",
+   "paras": [
+    "9"
+   ],
+   "due": "Quarterly",
+   "priority": "High",
+   "quote": "The cumulative net loss up to the quarter end shall be fully deducted while calculating CET1 capital for the relevant quarter"
+  },
+  {
+   "title": "Count only qualifying common shares in CET 1",
+   "plain": "Common shares count in CET 1 only if they meet every listed criterion, such as being perpetual, most subordinated and fully paid.",
+   "paras": [
+    "10"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Common shares, which are included in CET 1 capital, shall meet all the following criteria"
+  },
+  {
+   "title": "Pay common share dividends from current profit only",
+   "plain": "Dividends on common shares can be paid only out of the current year's profit.",
+   "paras": [
+    "10"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "As regards ‘distributable items’, dividend on common shares shall be paid out of current year’s profit only"
+  },
+  {
+   "title": "No loans against the bank's own shares",
+   "plain": "Do not give advances or loans against the bank's own shares, since that funds its own capital.",
+   "paras": [
+    "10"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall not grant advances against its own shares as this would be construed as indirect funding of its own capital."
+  },
+  {
+   "title": "Disclose paid-up capital separately",
+   "plain": "Show paid-up capital clearly and separately in the balance sheet.",
+   "paras": [
+    "10"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Paid-up capital is clearly and separately disclosed in the bank’s Balance Sheet."
+  },
+  {
+   "title": "Issue preference shares for AT 1 only in rupees",
+   "plain": "Perpetual non-cumulative preference shares for AT 1 can be issued only in Indian rupees and must meet all listed terms.",
+   "paras": [
+    "12"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The PNCPS shall be issued, subject to extant legal provisions, only in Indian rupees"
+  },
+  {
+   "title": "Issue AT 1 preference shares directly and fully paid",
+   "plain": "The bank itself must issue the shares, not an SPV, and they must be fully paid up.",
+   "paras": [
+    "12"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The instruments should be issued by the bank (i.e., not by any Special Purpose Vehicle (SPV) etc. set up by the bank for this purpose) and fully paid up."
+  },
+  {
+   "title": "Board decides the preference share amount",
+   "plain": "The Board must decide how much to raise through these preference shares.",
+   "paras": [
+    "12"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The amount of PNCPS to be raised shall be decided by the Board of Directors of a bank."
+  },
+  {
+   "title": "Limit AT 1 instruments to 1.5% within the minimum",
+   "plain": "Within the 7.5% Tier 1 minimum, preference shares and perpetual debt together count only up to 1.5% of risk weighted assets.",
+   "paras": [
+    "12"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "While complying with minimum Tier 1 of 7.5 per cent of RWAs, a bank shall not admit, PNCPS together with Perpetual Debt Instrument (PDI) in AT 1 Capital, more than 1.5 per cent of RWAs."
+  },
+  {
+   "title": "Keep AT 1 preference shares perpetual",
+   "plain": "The shares must have no maturity date and no step-ups or other incentives to redeem.",
+   "paras": [
+    "12"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The PNCPS shall be perpetual, i.e., there is no maturity date and there are no step-ups or other incentives to redeem."
+  },
+  {
+   "title": "Set dividend as fixed or market-linked",
+   "plain": "The dividend must be fixed or floating against a market rupee benchmark.",
+   "paras": [
+    "12"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The rate of dividend payable to the investors shall be either a fixed rate or a floating rate referenced to a market determined rupee interest benchmark rate."
+  },
+  {
+   "title": "No put option on AT 1 preference shares",
+   "plain": "Do not issue these shares with a put option.",
+   "paras": [
+    "12"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "PNCPS shall not be issued with a 'put option'."
+  },
+  {
+   "title": "Call only after five years",
+   "plain": "A call option can be exercised only after the instrument has run at least five years.",
+   "paras": [
+    "12"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The call option on the instrument is permissible after the instrument has run for at least five years"
+  },
+  {
+   "title": "Get RBI approval before any call",
+   "plain": "Take prior RBI (Department of Regulation) approval before exercising a call.",
+   "paras": [
+    "12"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "To exercise a call option a bank shall receive prior approval of the Reserve Bank (Department of Regulation)"
+  },
+  {
+   "title": "Do not signal that a call will be exercised",
+   "plain": "Avoid anything, such as replacing with costlier capital, that makes investors expect the call.",
+   "paras": [
+    "12"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank shall not do anything which creates an expectation that the call will be exercised."
+  },
+  {
+   "title": "Call only with replacement or ample capital",
+   "plain": "Exercise a call only if replaced by equal or better capital, or if capital stays well above the minimum after the call.",
+   "paras": [
+    "12"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "It replaces the called instrument with capital of the same or better quality and the replacement of this capital is done at conditions which are sustainable for the income capacity of the bank."
+  },
+  {
+   "title": "Repay preference share principal only with RBI approval",
+   "plain": "Repurchase or redeem the preference shares only with prior RBI approval, without assuming it will be given.",
+   "paras": [
+    "12"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Principal of the instruments may be repaid (e.g., through repurchase or redemption) only with prior approval of the Reserve Bank and a bank shall not assume or create market expectations that supervisory approval shall be given"
+  },
+  {
+   "title": "Buy back preference shares only with replacement or ample capital",
+   "plain": "A buy-back is allowed only if replaced by equal or better capital, or if capital stays well above the minimum.",
+   "paras": [
+    "12"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank demonstrates that its capital position is well above the minimum capital requirements after the repurchase / buy-back / redemption."
+  },
+  {
+   "title": "Keep full discretion to cancel preference dividends",
+   "plain": "The bank must be free to cancel dividends at any time, with no dividend pushers, and cancellation is not a default.",
+   "paras": [
+    "12"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall have full discretion at all times to cancel distributions / payments"
+  },
+  {
+   "title": "Pay preference dividends from current year profit",
+   "plain": "Dividends on these shares can be paid only out of the current year's profit.",
+   "paras": [
+    "12"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "it is clarified that the dividend on PNCPS shall be paid out of current year’s profit only."
+  },
+  {
+   "title": "Keep preference dividends non-cumulative",
+   "plain": "A missed or reduced dividend is never paid later, even if profits and CRAR allow.",
+   "paras": [
+    "12"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The dividend shall not be cumulative, i.e., dividend missed in a year shall not be paid in future years, even if adequate profit is available and the level of CRAR conforms to the regulatory minimum"
+  },
+  {
+   "title": "Get RBI approval for floating reference rates",
+   "plain": "Avoid credit sensitive dividends, and take prior RBI approval before using a floating reference rate.",
+   "paras": [
+    "12"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank desirous of offering floating reference rate shall take prior approval of the Reserve Bank (Department of Regulation) as regard permissibility of such reference rates"
+  },
+  {
+   "title": "Dividend stoppers must not limit discretion",
+   "plain": "A dividend stopper may halt common share dividends but must not block cancelling AT 1 payments or recapitalisation.",
+   "paras": [
+    "12"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "However, dividend stoppers shall neither impede the full discretion that bank shall have at all times to cancel distributions / payments on the AT 1 instrument, nor shall they act in a way that could hinder the re-capitalisation of the bank."
+  },
+  {
+   "title": "Set the preference share loss trigger at CET 1 of 7%",
+   "plain": "The shares must absorb losses by conversion or write-down, with a trigger of at least 7% CET 1.",
+   "paras": [
+    "12"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The pre-specified trigger for PNCPS issued by a bank shall be at least CET 1 capital of 7 per cent of RWAs."
+  },
+  {
+   "title": "Do not buy or fund the bank's own preference shares",
+   "plain": "Neither the bank nor related parties may buy the shares, and the bank must not fund purchases or lend against them.",
+   "paras": [
+    "12"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall also not grant advances against the security of PNCPS issued by it."
+  },
+  {
+   "title": "No features that hinder recapitalisation",
+   "plain": "Do not include terms that compensate investors if new capital is issued at a lower price.",
+   "paras": [
+    "12",
+    "13"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The instrument shall not have any features that hinder re-capitalisation, such as provisions which require the issuer to compensate investors if a new instrument is issued at a lower price during a specified time frame."
+  },
+  {
+   "title": "Report skipped preference dividends and calls",
+   "plain": "Tell RBI's Departments of Regulation and Supervision of every unpaid dividend and every call not exercised.",
+   "paras": [
+    "12"
+   ],
+   "due": "Each instance",
+   "priority": "High",
+   "quote": "All instances of non-payment of dividends and non-exercise of call option shall be notified by the issuing bank to the Chief General Managers-in-Charge of Department of Regulation and Department of Supervision respectively of the Reserve Bank of India, Mumbai."
+  },
+  {
+   "title": "Keep foreign investment in preference shares within limits",
+   "plain": "FIIs may hold up to 49% of the issue (10% each) and NRIs up to 24% (5% each).",
+   "paras": [
+    "12"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Investment by Financial Institutional Investors (FIIs) and NRIs shall be within an overall limit of 49 per cent and 24 per cent of the issue respectively, subject to the investment by each FII not exceeding 10 per cent of the issue, and investment by each NRI not exceeding 5 per cent of the issue."
+  },
+  {
+   "title": "Follow SEBI terms on preference share issues",
+   "plain": "Comply with any conditions SEBI or other regulators set for issuing these shares.",
+   "paras": [
+    "12"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank shall comply with the terms and conditions, if any, stipulated by SEBI / other regulatory authorities in regard to issue of the instruments."
+  },
+  {
+   "title": "Count pending allotment money for reserve requirements",
+   "plain": "Money collected and held before allotment of the shares counts for CRR and SLR, though the final amount raised does not.",
+   "paras": [
+    "12"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The funds collected by various branches of the bank or other banks for the issue and held pending finalisation of allotment of the AT 1 preference shares, shall have to be taken into account for the purpose of calculating reserve requirements"
+  },
+  {
+   "title": "Report each preference share issue to RBI",
+   "plain": "Send RBI's Department of Regulation the issue details in the Annex II format, certified by the Chief Compliance Officer, soon after the issue.",
+   "paras": [
+    "12"
+   ],
+   "due": "Soon after the issue",
+   "priority": "High",
+   "quote": "A bank issuing PNCPS shall submit a report to the Chief General Manager-in-Charge, Department of Regulation, Central Office, Reserve Bank of India, Mumbai, giving details of the instrument"
+  },
+  {
+   "title": "Report FII and NRI money raised within 30 days",
+   "plain": "Report the amounts raised from FIIs and NRIs to RBI's Foreign Exchange Department within 30 days of the issue, in Annex I.",
+   "paras": [
+    "12"
+   ],
+   "due": "Within 30 days of issue",
+   "priority": "High",
+   "quote": "The issue-wise details of amount raised as PNCPS qualifying for AT 1 capital by the bank from FIIs / NRIs are required to be reported within 30 days of the issue to the Chief General Manager-in-Charge, Reserve Bank of India, Foreign Exchange Department, Central Office, Mumbai 400 001"
+  },
+  {
+   "title": "Count holdings of other banks' preference shares in the 10% cap",
+   "plain": "Investments in such shares of other banks count toward the 10% of capital ceiling and cross holding limits.",
+   "paras": [
+    "12"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank's investment in PNCPS issued by other banks and FIs shall be reckoned along with the investment in other instruments eligible for capital status while computing compliance with the overall ceiling of 10 per cent of investing banks' total regulatory capital"
+  },
+  {
+   "title": "Treat other banks' preference shares as capital market exposure",
+   "plain": "Count these holdings toward the capital market exposure ceiling.",
+   "paras": [
+    "12"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank's investments in the PNCPS of other banks shall be treated as exposure to capital market and be reckoned for the purpose of compliance with the prudential ceiling for capital market exposure as fixed by the Reserve Bank."
+  },
+  {
+   "title": "Show preference shares under capital",
+   "plain": "Classify these shares as capital in Schedule I of the balance sheet.",
+   "paras": [
+    "12"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "PNCPS shall be classified as capital and shown under 'Schedule I - Capital' of the Balance Sheet."
+  },
+  {
+   "title": "Explain preference share risks to retail investors",
+   "plain": "With Board approval, get retail investors' sign-off and state in bold 14 point type how the shares differ from common shares.",
+   "paras": [
+    "12"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "All the publicity material, application form and other communication with the investor shall clearly state in bold letters (Arial with font size 14) how PNCPS is different from common shares."
+  },
+  {
+   "title": "Issue perpetual debt directly and fully paid",
+   "plain": "Perpetual debt instruments for AT 1 must be issued by the bank itself, not an SPV, and fully paid-in.",
+   "paras": [
+    "13"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The instruments shall be issued by the bank (i.e., not by any ‘SPV’ etc., set up by the bank for this purpose) and fully paid-in."
+  },
+  {
+   "title": "Board decides the perpetual debt amount",
+   "plain": "The Board must decide how much perpetual debt to raise.",
+   "paras": [
+    "13"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The amount of PDI to be raised shall be decided by the Board of Directors of a bank."
+  },
+  {
+   "title": "Limit perpetual debt with preference shares to 1.5%",
+   "plain": "Within the Tier 1 minimum, perpetual debt and preference shares together count only up to 1.5% of risk weighted assets.",
+   "paras": [
+    "13"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "While complying with minimum Tier 1 of 7.5 per cent of RWAs, a bank cannot admit, PDI together with PNCPS in AT 1 capital, more than 1.5 per cent of RWAs."
+  },
+  {
+   "title": "Keep perpetual debt without maturity",
+   "plain": "Perpetual debt must have no maturity date and no step-ups or redemption incentives.",
+   "paras": [
+    "13"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The PDIs shall be perpetual, i.e., there is no maturity date and there shall be no step-ups or other incentives to redeem."
+  },
+  {
+   "title": "Set perpetual debt interest as fixed or market-linked",
+   "plain": "Interest must be fixed or floating against a market rupee benchmark.",
+   "paras": [
+    "13"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The interest payable to the investors shall be either at a fixed rate or at a floating rate referenced to a market determined rupee interest benchmark rate."
+  },
+  {
+   "title": "No put option on perpetual debt",
+   "plain": "Do not issue perpetual debt with a put option.",
+   "paras": [
+    "13"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "PDIs shall not have any ‘put option’."
+  },
+  {
+   "title": "Call perpetual debt only after five years with RBI approval",
+   "plain": "A call is allowed only after five years, with prior RBI approval and without signalling it in advance.",
+   "paras": [
+    "13"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "To exercise a call option a bank shall receive prior approval of the Reserve Bank (Department of Regulation)"
+  },
+  {
+   "title": "Call perpetual debt only with replacement or ample capital",
+   "plain": "Call only if replaced at the same time by equal or better capital, or if capital stays well above the minimum.",
+   "paras": [
+    "13"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Replacement issue can be concurrent with but not after the instrument is called"
+  },
+  {
+   "title": "Repay perpetual debt principal only with RBI approval",
+   "plain": "Repurchase or redeem perpetual debt only with prior RBI approval, and only with replacement or ample capital.",
+   "paras": [
+    "13"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Principal of the instruments may be repaid (e.g., through repurchase or redemption) only with the prior approval of the Reserve Bank and a bank shall not assume or create market expectations that supervisory approval shall be given"
+  },
+  {
+   "title": "Pay perpetual debt coupons from current profit first",
+   "plain": "Pay coupons from current year profit, then from brought forward profit or eligible reserves, net of losses.",
+   "paras": [
+    "13"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "In this context, coupon shall be paid out of current year profits."
+  },
+  {
+   "title": "Report statutory reserve use for coupons within 21 days",
+   "plain": "If coupons are paid from statutory reserves as a last resort, report to RBI within 21 days.",
+   "paras": [
+    "13"
+   ],
+   "due": "Within 21 days of appropriation",
+   "priority": "High",
+   "quote": "In such cases, a bank is required to report to the Reserve Bank within twenty-one days from the date of such appropriation in compliance with Section 17(2) of the BR Act, 1949"
+  },
+  {
+   "title": "Pay coupons from reserves only if capital ratios are met",
+   "plain": "Coupons can come from reserves only while CET 1, Tier 1 and total capital minimums are met.",
+   "paras": [
+    "13"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "However, payment of coupons on PDIs from the reserves is subject to the issuing bank meeting minimum regulatory requirements for CET 1, Tier 1 and total capital ratios."
+  },
+  {
+   "title": "State coupon discretion in offer documents",
+   "plain": "Say in the offer documents that the bank can cancel payments at any time.",
+   "paras": [
+    "13"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "To meet the eligibility criteria for PDIs, a bank shall ensure and indicate in its offer documents that it has full discretion at all times to cancel distributions / payments"
+  },
+  {
+   "title": "Keep perpetual debt interest non-cumulative",
+   "plain": "Unpaid interest on perpetual debt is never paid later.",
+   "paras": [
+    "13"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The interest shall not be cumulative"
+  },
+  {
+   "title": "No credit sensitive coupons on perpetual debt",
+   "plain": "Coupons must not reset based on the bank's or the sector's credit standing.",
+   "paras": [
+    "13"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The instrument shall not have a credit sensitive coupon feature, i.e., a dividend that is reset periodically based in whole or in part on the bank’s credit standing."
+  },
+  {
+   "title": "Set the perpetual debt loss trigger at CET 1 of 7%",
+   "plain": "Perpetual debt must absorb losses by conversion or write-down, with a trigger of at least 7% CET 1.",
+   "paras": [
+    "13"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The pre-specified trigger for loss absorption for PDIs shall be at least CET 1 capital of 7 per cent of RWAs."
+  },
+  {
+   "title": "Do not buy, fund or lend against own perpetual debt",
+   "plain": "Neither the bank nor related parties may buy it, and the bank must not fund purchases or lend against it.",
+   "paras": [
+    "13"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall also not grant advances against the security of the debt instruments issued by it."
+  },
+  {
+   "title": "Report skipped coupons and calls on perpetual debt",
+   "plain": "Tell RBI's Departments of Regulation and Supervision of every unpaid coupon and every call not exercised.",
+   "paras": [
+    "13"
+   ],
+   "due": "Each instance",
+   "priority": "High",
+   "quote": "All instances of non-payment of coupon and non-exercise of call option shall be notified by the issuing bank to the Chief General Managers-in-Charge of Department of Regulation and Department of Supervision respectively of the Reserve Bank of India, Mumbai."
+  },
+  {
+   "title": "Keep foreign investment in perpetual debt within limits",
+   "plain": "FIIs may hold up to 49% of an issue (10% each) and NRIs up to 24% (5% each), and SEBI terms apply.",
+   "paras": [
+    "13"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Investment in these instruments by FIIs and NRIs shall be within an overall limit of 49 per cent and 24 per cent of the issue, respectively, subject to the investment by each FII not exceeding 10 per cent of the issue and investment by each NRI not exceeding 5 per cent of the issue."
+  },
+  {
+   "title": "Cap overseas perpetual debt at 1.5%",
+   "plain": "Perpetual debt issued abroad counts in AT 1 only up to 1.5% of risk weighted assets and must meet all rupee issue terms.",
+   "paras": [
+    "13"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "PDIs issued in foreign currency / rupee denominated bonds overseas shall be eligible for inclusion in AT 1 capital up to a maximum amount of 1.5 per cent of RWAs as per the latest available financial statements (audited or subjected to limited review)"
+  },
+  {
+   "title": "Keep a legal opinion for overseas perpetual debt",
+   "plain": "Get and keep on record a local legal opinion that the overseas issue terms comply and are enforceable.",
+   "paras": [
+    "13"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank raising PDIs overseas shall obtain and keep on record a legal opinion from an advocate / attorney practicing in the relevant legal jurisdiction, that the terms and conditions of issue of the instrument are in conformity with these Directions, as amended from to time, can be enforced in the concerned legal jurisdiction and the applicable laws there do not stand in the way of enforcement of those conditions."
+  },
+  {
+   "title": "Report each perpetual debt issue to RBI",
+   "plain": "Send RBI's Department of Regulation the issue details in the Annex II format, certified by the compliance officer, soon after the issue.",
+   "paras": [
+    "13"
+   ],
+   "due": "Soon after the issue",
+   "priority": "High",
+   "quote": "A bank issuing PDIs shall submit a report to the Chief General Manager-in-charge, Department of Regulation, Reserve Bank of India, Mumbai giving details of the instrument"
+  },
+  {
+   "title": "Count holdings of other banks' perpetual debt in the 10% cap",
+   "plain": "Investments in other banks' debt capital count toward the 10% of capital ceiling and cross holding limits.",
+   "paras": [
+    "13"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank's investment in debt instruments issued by other banks and financial institutions shall be reckoned along with the investment in other instruments eligible for capital status while computing compliance with the overall ceiling of 10 per cent of investing banks’ total regulatory capital"
+  },
+  {
+   "title": "Show perpetual debt under borrowings",
+   "plain": "Classify money raised through debt capital under Schedule 4 Borrowings.",
+   "paras": [
+    "13"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The amount raised by way of issue of debt capital instrument shall be classified under ‘Schedule 4 - Borrowings’ in the Balance Sheet."
+  },
+  {
+   "title": "No fixed deposit rate as benchmark for retail perpetual debt",
+   "plain": "For floating rate retail issues, do not use the bank's own fixed deposit rate as the benchmark.",
+   "paras": [
+    "13"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "For floating rate instruments, a bank shall not use its fixed deposit rate as benchmark"
+  },
+  {
+   "title": "Tell retail investors perpetual debt is not insured",
+   "plain": "With Board approval and investor sign-off, state in bold 14 point type how the debt differs from a fixed deposit and lacks deposit insurance.",
+   "paras": [
+    "13"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "All the publicity material, application form and other communication with the investor shall clearly state in bold letters (Arial with font size 14) how a PDI is different from fixed deposit particularly that it is not covered by deposit insurance."
+  },
+  {
+   "title": "Cap general provisions in Tier 2 at 1.25%",
+   "plain": "General provisions, floating provisions and similar reserves count in Tier 2 only up to 1.25% of credit risk weighted assets.",
+   "paras": [
+    "14"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "However, these items together shall be admitted as Tier 2 capital up to a maximum of 1.25 per cent of the total credit RWAs under the standardised approach."
+  },
+  {
+   "title": "Exclude specific provisions from Tier 2",
+   "plain": "Provisions for identified losses, such as specific NPA provisions and investment depreciation, cannot count as Tier 2.",
+   "paras": [
+    "14"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Provisions ascribed to identified deterioration of particular assets or loan liabilities, whether individual or grouped shall be excluded."
+  },
+  {
+   "title": "Issue Tier 2 bonds directly and fully paid",
+   "plain": "Tier 2 debt must be issued by the bank itself, not an SPV, and fully paid-in.",
+   "paras": [
+    "15"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The instruments shall be issued by the bank (i.e., not by any ‘SPV’ etc., set up by the bank for this purpose) and fully paid-in."
+  },
+  {
+   "title": "Board decides the Tier 2 bond amount",
+   "plain": "The Board must decide how much Tier 2 debt to raise.",
+   "paras": [
+    "15"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The amount of these debt instruments to be raised shall be decided by the Board of Directors of a bank."
+  },
+  {
+   "title": "Give Tier 2 bonds at least five years' maturity",
+   "plain": "Tier 2 debt needs a minimum five-year maturity with no step-ups or redemption incentives.",
+   "paras": [
+    "15"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The debt instruments shall have a minimum maturity of five years and there are no step-ups or other incentives to redeem."
+  },
+  {
+   "title": "Discount Tier 2 bonds in their last five years",
+   "plain": "As Tier 2 debt nears maturity, count less of it each year, falling to nil in the final year.",
+   "paras": [
+    "15"
+   ],
+   "due": "Annually in last five years",
+   "priority": "High",
+   "quote": "As they approach maturity these instruments shall be subjected to progressive discount as indicated in the table below for being eligible for inclusion in Tier 2 capital."
+  },
+  {
+   "title": "Get RBI approval for floating rates on Tier 2 bonds",
+   "plain": "Avoid credit sensitive coupons, and take prior RBI approval before using a floating reference rate.",
+   "paras": [
+    "15"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank desirous of offering floating reference rate shall take prior approval of the Reserve Bank (Department of Regulation) as regard permissibility of such reference rates."
+  },
+  {
+   "title": "No put option and call only after five years on Tier 2 bonds",
+   "plain": "Tier 2 debt has no put option and may be called only after five years.",
+   "paras": [
+    "15"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "However, it may be callable at the initiative of the issuer only after a minimum of five years"
+  },
+  {
+   "title": "Call Tier 2 bonds only with RBI approval and replacement",
+   "plain": "A call needs prior RBI approval and either replacement capital or capital well above the minimum.",
+   "paras": [
+    "15"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "To exercise a call option a bank must receive prior approval of the Reserve Bank (Department of Regulation)"
+  },
+  {
+   "title": "Write off Tier 2 bonds at non-viability",
+   "plain": "Tier 2 debt must absorb losses by conversion or write-off at the point of non-viability.",
+   "paras": [
+    "15"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The instruments shall have loss absorption through conversion / write-off at the point of non-viability, as detailed in paragraph 26"
+  },
+  {
+   "title": "No early repayment rights for Tier 2 investors",
+   "plain": "Investors cannot speed up scheduled payments except in bankruptcy or liquidation.",
+   "paras": [
+    "15"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The investor shall have no rights to accelerate the repayment of future scheduled payments (coupon or principal) except in bankruptcy and liquidation."
+  },
+  {
+   "title": "Do not buy, fund or lend against own Tier 2 bonds",
+   "plain": "Neither the bank nor related parties may buy them, and the bank must not fund purchases or lend against them.",
+   "paras": [
+    "15"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Neither the bank nor a related party over which the bank exercises control or significant influence (as defined under relevant accounting standards) shall purchase the instrument, nor shall the bank directly or indirectly fund the purchase of the instrument."
+  },
+  {
+   "title": "Report skipped coupons and calls on Tier 2 bonds",
+   "plain": "Tell RBI's Departments of Regulation and Supervision of every unpaid coupon and every call not exercised.",
+   "paras": [
+    "15"
+   ],
+   "due": "Each instance",
+   "priority": "High",
+   "quote": "All instances of non-payment of coupon and non-exercise of call option shall be notified by the issuing bank to the Chief General Managers-in-Charge of Department of Regulation and Department of Supervision of the Reserve Bank of India, Mumbai."
+  },
+  {
+   "title": "Keep FII investment in Tier 2 bonds within USD 500 million",
+   "plain": "FII investment in rupee Tier 2 bonds has a separate ceiling of USD 500 million, and SEBI terms apply.",
+   "paras": [
+    "15"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "However, investment by FIIs in these instruments shall be subjected to a separate ceiling of USD 500 million."
+  },
+  {
+   "title": "Cap foreign currency Tier 2 bonds at 25% of Tier 1",
+   "plain": "Outstanding foreign currency Tier 2 bonds must not exceed 25% of unimpaired Tier 1 capital as of the previous March 31.",
+   "paras": [
+    "15"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The total outstanding amount of Tier 2 Instruments in foreign currency shall not exceed 25 per cent of the unimpaired Tier 1 capital."
+  },
+  {
+   "title": "Keep a legal opinion for overseas Tier 2 bonds",
+   "plain": "Get and keep on record a local legal opinion that overseas Tier 2 bond terms comply and are enforceable.",
+   "paras": [
+    "15"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank raising Tier 2 bonds overseas (including both foreign currency and rupee denominated bonds raised overseas) shall obtain and keep on record a legal opinion from an advocate / attorney practicing in the relevant legal jurisdiction"
+  },
+  {
+   "title": "Include Tier 2 bonds in reserve requirements",
+   "plain": "Money raised through Tier 2 bonds counts as a liability for CRR and SLR.",
+   "paras": [
+    "15"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The total amount raised by a bank through Tier 2 instruments shall be reckoned as liability for the calculation of net demand and time liabilities for the purpose of reserve requirements and, as such, will attract CRR / SLR requirements."
+  },
+  {
+   "title": "Report each Tier 2 bond issue to RBI",
+   "plain": "Send RBI's Department of Regulation the issue details in the Annex II format, certified by the compliance officer, soon after the issue.",
+   "paras": [
+    "15"
+   ],
+   "due": "Soon after the issue",
+   "priority": "High",
+   "quote": "A bank issuing debt instruments shall submit a report to the Chief General Manager-in-Charge, Department of Regulation, Reserve Bank of India, Mumbai, giving details of the instrument"
+  },
+  {
+   "title": "Count other banks' Tier 2 bonds in the 10% cap",
+   "plain": "Holdings of Tier 2 debt of other banks count toward the 10% of capital ceiling and cross holding limits.",
+   "paras": [
+    "15"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank's investment in Tier 2 debt instruments issued by other banks and FIs shall be reckoned along with the investment in other instruments eligible for capital status while computing compliance with the overall ceiling of 10 per cent of investing bank’s total regulatory capital"
+  },
+  {
+   "title": "Show Tier 2 bonds under borrowings",
+   "plain": "Classify money raised through Tier 2 debt under Schedule 4 Borrowings.",
+   "paras": [
+    "15"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The amount raised by way of issue of Tier 2 debt capital instrument shall be classified under ‘Schedule 4 – Borrowings’ in the Balance Sheet."
+  },
+  {
+   "title": "Tell retail investors subordinated bonds are not insured",
+   "plain": "With Board approval and investor sign-off, state in bold 14 point type how the bond differs from a fixed deposit and lacks deposit insurance, without using the fixed deposit rate as benchmark.",
+   "paras": [
+    "15",
+    "16"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "All the publicity material, application form and other communication with the investor should clearly state in bold letters (Arial font size 14) how a subordinated bond is different from Fixed Deposit particularly that it is not covered by Deposit Insurance."
+  },
+  {
+   "title": "Limit Upper Tier 2 bonds within 100% of Tier 1",
+   "plain": "Upper Tier 2 bonds plus other older Tier 2 items must not exceed 100% of Tier 1 capital.",
+   "paras": [
+    "16"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Upper Tier 2 instruments, along with other components of Tier 2 capital other than Basel III Tier 2 bonds, shall not exceed 100 per cent of Tier 1 capital."
+  },
+  {
+   "title": "Give Upper Tier 2 bonds at least 15 years' maturity",
+   "plain": "Upper Tier 2 bonds need a minimum maturity of 15 years and are discounted in their last five years.",
+   "paras": [
+    "16"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Upper Tier 2 instruments shall have a minimum maturity of 15 years."
+  },
+  {
+   "title": "Call Upper Tier 2 bonds only after 10 years with RBI approval",
+   "plain": "No put option; a call needs at least 10 years' run and prior RBI approval, which weighs CRAR before and after.",
+   "paras": [
+    "16"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Call option may be exercised only if the instrument has run for at least 10 years"
+  },
+  {
+   "title": "No step-up on Upper Tier 2 bonds",
+   "plain": "Upper Tier 2 bonds must not have any step-up option.",
+   "paras": [
+    "16"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Upper Tier 2 instruments shall not have any step-up option."
+  },
+  {
+   "title": "Apply the lock-in clause when CRAR is short",
+   "plain": "Do not pay interest or principal on Upper Tier 2 bonds, even at maturity, if CRAR is or would fall below the minimum.",
+   "paras": [
+    "16"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Upper Tier 2 instruments shall be subjected to a lock-in clause in terms of which the issuing bank shall not be liable to pay either interest or principal, even at maturity"
+  },
+  {
+   "title": "Get RBI approval to pay interest that deepens a loss",
+   "plain": "Interest that would cause or increase a net loss needs prior RBI approval, with CRAR still above the norm.",
+   "paras": [
+    "16"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "However, a bank may pay interest with the prior approval of the Reserve Bank when the impact of such payment may result in net loss or increase the net loss provided CRAR remains above the regulatory norm"
+  },
+  {
+   "title": "Report each use of the lock-in clause",
+   "plain": "Tell RBI's Departments of Regulation and Supervision every time the lock-in clause is invoked.",
+   "paras": [
+    "16"
+   ],
+   "due": "Each instance",
+   "priority": "High",
+   "quote": "All instances of invocation of the lock-in clause should be notified by the issuing bank to the Chief General Managers-in-Charge of Department of Regulation and Department of Supervision of the Reserve Bank of India, Mumbai."
+  },
+  {
+   "title": "Redeem Upper Tier 2 bonds only with RBI approval",
+   "plain": "Holders cannot redeem them, and every redemption needs prior RBI approval.",
+   "paras": [
+    "16"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "All redemptions shall be made only with the prior approval of the Reserve Bank (Department of Regulation)."
+  },
+  {
+   "title": "Keep Upper Tier 2 bonds paid-up and unsecured",
+   "plain": "Upper Tier 2 bonds must be fully paid-up, unsecured and free of restrictive clauses.",
+   "paras": [
+    "16"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Upper Tier 2 instruments shall be fully paid-up, unsecured, and free of any restrictive clauses."
+  },
+  {
+   "title": "Cap foreign currency Upper Tier 2 bonds at 25% of Tier 1",
+   "plain": "Foreign currency Upper Tier 2 bonds must not exceed 25% of unimpaired Tier 1 capital as of the previous March 31.",
+   "paras": [
+    "16"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The total amount of Upper Tier 2 Instruments issued in foreign currency shall not exceed 25 per cent of the unimpaired Tier 1 capital."
+  },
+  {
+   "title": "Report each Upper Tier 2 issue to RBI",
+   "plain": "Send RBI's Department of Regulation the issue details in Annex II, certified by the compliance officer, soon after the issue.",
+   "paras": [
+    "16"
+   ],
+   "due": "Soon after the issue",
+   "priority": "High",
+   "quote": "A bank issuing upper Tier 2 instruments shall submit a report to the Chief General Manager-in-Charge, Department of Regulation, Reserve Bank of India, Mumbai giving details of the instrument"
+  },
+  {
+   "title": "Do not buy, fund or lend against own Upper Tier 2 bonds",
+   "plain": "Neither the bank nor related parties may buy them, and the bank must not lend against them.",
+   "paras": [
+    "16"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall also not grant advances against the security of the Upper Tier 2 instruments issued by it."
+  },
+  {
+   "title": "Board decides the subordinated debt amount",
+   "plain": "The Board must decide how much Lower Tier 2 subordinated debt to raise.",
+   "paras": [
+    "17"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The amount of subordinated debt to be raised shall be decided by the Board of Directors of a bank."
+  },
+  {
+   "title": "Give subordinated debt a five-year minimum tenure",
+   "plain": "Lower Tier 2 bonds need a minimum initial maturity of five years, or 63 months if issued between January 1 and March 31.",
+   "paras": [
+    "17"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bonds shall have a minimum initial maturity of five years. However, if the bonds are issued in the last quarter of the year, i.e., from 1st January to 31st March, they should have a minimum initial tenure of sixty three months."
+  },
+  {
+   "title": "Call subordinated debt only after five years with RBI approval",
+   "plain": "No put option; a call needs at least five years' run and prior RBI approval.",
+   "paras": [
+    "17"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Call option shall be exercised only with the prior approval of the Reserve Bank (Department of Regulation)."
+  },
+  {
+   "title": "Keep subordinated debt unsecured and not holder-redeemable",
+   "plain": "Lower Tier 2 bonds must be fully paid-up, unsecured, free of restrictive clauses and not redeemable by holders or without RBI consent.",
+   "paras": [
+    "17"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The instruments shall be fully paid-up, unsecured, free of restrictive clauses and should not be redeemable at the initiative of the holder or without the consent of the Reserve Bank."
+  },
+  {
+   "title": "Get Foreign Exchange Department permission for NRI or FII issues",
+   "plain": "Obtain permission from RBI's Foreign Exchange Department before issuing subordinated debt to NRIs or FIIs.",
+   "paras": [
+    "17"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Necessary permission from Foreign Exchange Department shall be obtained for issuing the instruments to NRIs / FIIs."
+  },
+  {
+   "title": "Cap subordinated debt at 50% of Tier 1",
+   "plain": "Lower Tier 2 debt is limited to 50% of Tier 1, and all Tier 2 together to 100% of Tier 1.",
+   "paras": [
+    "17"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Subordinated debt instruments shall be limited to 50 per cent of Tier 1 capital of a bank."
+  },
+  {
+   "title": "Do not buy, fund or lend against own subordinated debt",
+   "plain": "Neither the bank nor related parties may buy it, and the bank must not lend against it.",
+   "paras": [
+    "17"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall also not grant advances against the security of the Lower Tier 2 instruments issued by it."
+  },
+  {
+   "title": "Apply 100% risk weight to other banks' subordinated debt",
+   "plain": "Holdings of other banks' subordinated debt carry a 100% risk weight and count in the 10% ceiling.",
+   "paras": [
+    "17"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Investments by a bank in subordinated debt of other banks shall be assigned 100 per cent risk weight for capital adequacy purpose."
+  },
+  {
+   "title": "Get RBI approval for foreign currency subordinated debt",
+   "plain": "Foreign currency Lower Tier 2 debt needs RBI approval case by case.",
+   "paras": [
+    "17"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall take approval of the Reserve Bank on a case-by-case basis."
+  },
+  {
+   "title": "Report each subordinated debt issue to RBI",
+   "plain": "Send RBI's Department of Regulation the issue details in Annex II, certified by the compliance officer, soon after the issue.",
+   "paras": [
+    "17"
+   ],
+   "due": "Soon after the issue",
+   "priority": "High",
+   "quote": "A bank issuing debt instruments shall submit a report to the Chief General Manager-in-Charge, Department of Regulation, Reserve Bank of India, Mumbai, giving details of the instrument"
+  },
+  {
+   "title": "Report skipped coupons and calls on subordinated debt",
+   "plain": "Tell RBI's Departments of Regulation and Supervision of every unpaid coupon and every call not exercised.",
+   "paras": [
+    "17"
+   ],
+   "due": "Each instance",
+   "priority": "High",
+   "quote": "All instances of non-payment of coupon and non-exercise of call option shall be notified by an issuing bank to the Chief General Managers-in-Charge of Department of Regulation and Department of Supervision of the Reserve Bank of India, Mumbai."
+  },
+  {
+   "title": "Deduct goodwill and intangibles from CET 1",
+   "plain": "Deduct all goodwill and other intangible assets, net of related deferred tax liabilities, from CET 1.",
+   "paras": [
+    "18"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Goodwill and all other intangible assets shall be deducted from CET 1 capital including any goodwill included in the valuation of significant investments in the capital of banking, financial and insurance entities."
+  },
+  {
+   "title": "Deduct current and past losses from CET 1",
+   "plain": "Deduct losses of the current period and those brought forward, if not already deducted.",
+   "paras": [
+    "18"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Losses in the current period and those brought forward from previous periods shall also be deducted from CET 1 capital, if not already deducted."
+  },
+  {
+   "title": "Deduct loss-related DTAs in full",
+   "plain": "Deferred tax assets from accumulated losses must be fully deducted from CET 1.",
+   "paras": [
+    "18"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "DTAs associated with accumulated losses and other such assets shall be deducted in full, from CET 1 capital."
+  },
+  {
+   "title": "Cap timing-difference DTAs at 10% of CET 1",
+   "plain": "Timing-difference DTAs may stay in CET 1 up to 10%, and with significant equity investments up to 15% together.",
+   "paras": [
+    "18"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Further, the limited recognition of DTAs as at paragraph (ii) above along with limited recognition of significant investments in the common shares of financial (i.e., banking, financial and insurance) entities in terms of paragraph 18(7)(ii)(c)(iii) taken together shall not exceed 15 per cent of the CET 1 capital"
+  },
+  {
+   "title": "Risk weight undeducted DTAs at 250%",
+   "plain": "Timing-difference DTAs not deducted from CET 1 carry a 250% risk weight.",
+   "paras": [
+    "18"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The amount of DTAs which is not deducted from CET 1 capital (in terms of paragraph 18(2)(ii) above) shall be risk weighted at 250 per cent"
+  },
+  {
+   "title": "Derecognise cash flow hedge reserve on items not fair valued",
+   "plain": "Remove the hedge reserve for items not fair valued: deduct positive amounts and add back negative ones.",
+   "paras": [
+    "18"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "This means that positive amounts shall be deducted, and negative amounts shall be added back."
+  },
+  {
+   "title": "Remove own credit risk gains and losses from CET 1",
+   "plain": "Derecognise fair value gains and losses on liabilities caused by changes in the bank's own credit risk.",
+   "paras": [
+    "18"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall derecognise all unrealised gains and losses resulting from changes in the fair value of liabilities due to changes in the bank’s own credit risk from CET 1 capital."
+  },
+  {
+   "title": "Deduct all debit valuation adjustments",
+   "plain": "If derivatives or SFT liabilities are valued using own creditworthiness, deduct all DVAs from CET 1, including at inception.",
+   "paras": [
+    "18"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "If a bank values its derivatives and securities financing transactions (SFTs) liabilities taking into account its own creditworthiness in the form of debit valuation adjustments (DVAs), then the bank shall deduct all DVAs from its CET 1 capital"
+  },
+  {
+   "title": "Deduct defined benefit pension fund assets",
+   "plain": "Recognise pension fund liabilities in full and deduct pension fund assets, net of related DTL, from CET 1.",
+   "paras": [
+    "18"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "For each defined benefit pension fund that is an asset on the balance sheet, the asset shall be deducted in the calculation of CET 1 capital net of any associated DTL"
+  },
+  {
+   "title": "No repayment of equity without RBI approval",
+   "plain": "Do not repay equity through buy-backs, treasury stock or dividends from reserves without RBI's specific approval.",
+   "paras": [
+    "18"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall not repay its equity capital without specific approval of the Reserve Bank."
+  },
+  {
+   "title": "Deduct holdings of own shares, including through funds",
+   "plain": "Look through index and mutual fund holdings and deduct any exposure to the bank's own capital instruments.",
+   "paras": [
+    "18"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "In such cases, the bank shall look through holdings of index securities to deduct exposures to own shares from its CET 1 capital."
+  },
+  {
+   "title": "Cap investments in financial entities' capital at 10%",
+   "plain": "Investments in capital of banks, financial and insurance entities must not exceed 10% of the bank's total regulatory capital.",
+   "paras": [
+    "18"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank’s investments in capital instruments issued by banking, financial and insurance entities shall not exceed 10 per cent of its total regulatory capital (Tier 1 plus Tier 2)"
+  },
+  {
+   "title": "Fully deduct reciprocal cross holdings",
+   "plain": "Deduct reciprocal capital cross holdings in full from the matching tier of capital.",
+   "paras": [
+    "18"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Reciprocal cross holdings of capital shall be fully deducted."
+  },
+  {
+   "title": "Deduct small holdings above 10% of CET 1",
+   "plain": "Where the bank owns 10% or less of an entity, deduct the total of such holdings above 10% of CET 1 from matching tiers.",
+   "paras": [
+    "18"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "If the total of all holdings listed in paragraph 18(7)(ii)(b)(i) above, in aggregate exceed 10 per cent of the bank’s CET 1 capital (after applying all other regulatory adjustments in full), then the amount above 10 per cent shall be deducted, applying a corresponding deduction approach."
+  },
+  {
+   "title": "Deduct a tier shortfall from the next higher tier",
+   "plain": "If a tier lacks capital for a deduction, take the shortfall from the next higher tier.",
+   "paras": [
+    "18"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "If, under the corresponding deduction approach, a bank is required to make a deduction from a particular Tier of capital and it does not have enough capital under that Tier to meet that deduction, the shortfall shall be deducted from the next higher Tier of capital"
+  },
+  {
+   "title": "Include underwriting held over five days",
+   "plain": "Underwriting positions held longer than five working days count as capital investments.",
+   "paras": [
+    "18"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Underwriting positions held for longer than five working days shall be included."
+  },
+  {
+   "title": "Get RBI approval to exclude rescue investments",
+   "plain": "Investments made to help reorganise a distressed institution can be excluded temporarily only with RBI approval.",
+   "paras": [
+    "18"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "With the prior approval of the Reserve Bank, a bank can temporarily exclude certain investments where these have been made in the context of resolving or providing financial assistance to reorganise a distressed institution."
+  },
+  {
+   "title": "Fully deduct significant non-equity investments",
+   "plain": "Where the bank owns over 10% or the entity is an affiliate, deduct all non-equity capital investments in full.",
+   "paras": [
+    "18"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "All investments included in paragraph 18(7)(ii)(c)(i) above which are not common shares shall be fully deducted following a corresponding deduction approach."
+  },
+  {
+   "title": "Deduct significant equity investments above 10% of CET 1",
+   "plain": "Deduct significant equity investments above 10% of CET 1 and risk weight the rest at 250%.",
+   "paras": [
+    "18"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The amount that is not deducted (up to 10 per cent if bank’s common equity invested in the equity capital of such entities) in the calculation of CET 1 shall be risk weighted at 250 per cent"
+  },
+  {
+   "title": "Exclude capital with bank-guaranteed returns",
+   "plain": "Capital issues whose investor returns the bank counter-guarantees cannot count as regulatory capital.",
+   "paras": [
+    "18"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "When returns of the investors of the capital issues are counter guaranteed by the bank, such investments shall not be considered as regulatory capital for the purpose of capital adequacy."
+  },
+  {
+   "title": "Deduct Level 3 unrealised gains from CET 1",
+   "plain": "Deduct net unrealised gains on fair valuation of Level 3 instruments, including derivatives, from CET 1.",
+   "paras": [
+    "18"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The net unrealised gains arising on fair valuation of Level 3 financial instruments (including derivatives) shall be deducted from CET 1 capital."
+  },
+  {
+   "title": "Use the standardised approach for credit risk",
+   "plain": "Compute the credit risk charge under the standardised approach, using external ratings or prescribed risk weights.",
+   "paras": [
+    "20"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall follow the standardised approach for computing the capital charge for credit risk."
+  },
+  {
+   "title": "Zero risk weight for Central Government claims",
+   "plain": "Claims on or guaranteed by the Central Government, RBI and DICGC carry zero risk weight while standard and in rupees.",
+   "paras": [
+    "22",
+    "24",
+    "25",
+    "26"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The claims on the Central Government shall attract zero risk weight. Central Government guaranteed claims shall also attract zero risk weight."
+  },
+  {
+   "title": "Risk weight State Government guarantees at 20%",
+   "plain": "State Government securities carry zero risk weight, but State Government guaranteed claims carry 20%.",
+   "paras": [
+    "23"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "State Government guaranteed claims shall attract 20 per cent risk weight."
+  },
+  {
+   "title": "Treat domestic PSE claims as corporate claims",
+   "plain": "Risk weight claims on domestic public sector entities as claims on corporates.",
+   "paras": [
+    "28"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Claims on domestic PSEs shall be risk weighted as claims on corporates given in paragraphs 33 to 35."
+  },
+  {
+   "title": "Risk weight foreign sovereigns and PSEs by rating",
+   "plain": "Apply international ratings to set risk weights on claims on foreign sovereigns, central banks and PSEs.",
+   "paras": [
+    "27",
+    "29"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Claims on foreign PSEs shall be risk weighted as per the rating assigned by the international rating agencies"
+  },
+  {
+   "title": "Risk weight MDB, BIS and IMF claims at 20%",
+   "plain": "Claims on the BIS, the IMF and listed multilateral development banks get a uniform 20% risk weight.",
+   "paras": [
+    "30"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Claims on the BIS, the IMF and the following eligible MDBs evaluated by the Basel Committee on Banking Supervision (BCBS) shall be treated as claims on scheduled banks meeting the minimum capital adequacy requirements and assigned a uniform twenty per cent risk weight"
+  },
+  {
+   "title": "Risk weight small investments in other banks' capital",
+   "plain": "Within the 10% limits, investments in other banks' capital are risk weighted by the investee's capital level, not deducted.",
+   "paras": [
+    "31"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Investments of a bank in equity and capital instruments of other banks shall not be treated in terms of paragraph 18 (7) above, but shall be risk-weighted as per Table 6.1 and 6.2 below, when they satisfy the following conditions"
+  },
+  {
+   "title": "Risk weight claims on primary dealers as corporates",
+   "plain": "Treat claims on primary dealers like claims on corporates.",
+   "paras": [
+    "32"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Claims on primary dealers shall be risk weighted in a manner similar to claims on corporates."
+  },
+  {
+   "title": "Risk weight corporate and NBFC claims by accredited ratings",
+   "plain": "Use ratings from SEBI-registered, RBI-accredited agencies for corporate and NBFC claims; core investment companies get 100%.",
+   "paras": [
+    "33"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Claims on corporates, and exposures to all NBFCs excluding core investment companies (CICs), shall be risk weighted as per the ratings assigned by the rating agencies registered with the SEBI and accredited by the Reserve Bank."
+  },
+  {
+   "title": "Unrated corporates no better than their sovereign",
+   "plain": "An unrated corporate claim cannot get a lower risk weight than its home sovereign.",
+   "paras": [
+    "33",
+    "35"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "No claim on an unrated corporate shall be given a risk weight preferential to that assigned to its sovereign of incorporation."
+  },
+  {
+   "title": "Apply 150% to large unrated corporate exposures",
+   "plain": "Unrated corporate and NBFC claims with system exposure over Rs 200 crore, or over Rs 100 crore if earlier rated, get 150%.",
+   "paras": [
+    "33"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "All unrated claims on corporates and NBFCs, except CICs, having aggregate exposure from banking system of more than ₹200 crore shall attract a risk weight of 150 per cent."
+  },
+  {
+   "title": "Risk weight non-resident corporates by international ratings",
+   "plain": "Use S&P, Fitch or Moody's ratings for claims on non-resident corporates; large unrated ones get 150%.",
+   "paras": [
+    "35"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The claims on non-resident corporates shall be risk weighted as under as per the ratings assigned by international rating agencies."
+  },
+  {
+   "title": "Risk weight NPAs by provision coverage",
+   "plain": "The unsecured NPA portion gets 150%, 100% or 50% depending on whether provisions are under 20%, at least 20% or at least 50%.",
+   "paras": [
+    "36"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "150 per cent risk weight when specific provisions are less than 20 per cent of the outstanding amount of the NPA"
+  },
+  {
+   "title": "Count all funded NPAs of a borrower for coverage",
+   "plain": "Measure provision coverage against all funded NPA exposures of the borrower, without netting collateral.",
+   "paras": [
+    "37"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "For computing the level of specific provisions in NPAs for deciding the risk-weighting, all funded NPA exposures of a single counterparty (without netting the value of the eligible collateral) shall be reckoned in the denominator."
+  },
+  {
+   "title": "Only eligible collateral secures an NPA",
+   "plain": "Only credit risk mitigation collateral counts for the secured NPA portion; land, buildings and machinery do not.",
+   "paras": [
+    "38"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Hence, other forms of collateral like land, buildings, plant, machinery, current assets shall not be reckoned while computing the secured portion of NPAs for capital adequacy purposes."
+  },
+  {
+   "title": "Recognise property collateral on NPAs only with clear title",
+   "plain": "Land, building or plant collateral earns the 100% NPA weight only if the bank has clear, documented title to sale proceeds.",
+   "paras": [
+    "39",
+    "40"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The above collaterals (mentioned in paragraph 39) shall be recognised only where the bank is having clear title to realise the sale proceeds thereof and can appropriate the same towards the amounts due to the bank."
+  },
+  {
+   "title": "Risk weight capital market exposures at 125% or higher",
+   "plain": "Capital market exposures take 125% or the rating-based weight, whichever is higher.",
+   "paras": [
+    "41"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "‘Capital market exposures’ shall attract a 125 per cent risk weight or risk weight warranted by external rating (or lack of it) of the counterparty, whichever is higher."
+  },
+  {
+   "title": "Risk weight undeducted NBFC capital instruments",
+   "plain": "NBFC capital instruments not deducted take 125% or the rating weight; NBFC equity under significant holdings takes 250%.",
+   "paras": [
+    "42",
+    "44"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The exposure to capital instruments issued by NBFCs which are not deducted and are required to be risk weighted in terms of paragraph 18 (7)(ii)(b) shall be risk weighted at 125 per cent or as per the external ratings, whichever is higher."
+  },
+  {
+   "title": "Apply 1250% to large equity stakes in non-financial firms",
+   "plain": "Equity over 10% of a non-financial entity, or in an unconsolidated affiliate, gets a 1250% risk weight.",
+   "paras": [
+    "43"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "All investments in the paid-up equity of non-financial entities which exceed 10 per cent of the issued common share capital of the issuing entity or where the entity is an unconsolidated affiliate as defined in paragraph 18 (7)(ii)(c)(i) shall receive a risk weight of 1250 per cent."
+  },
+  {
+   "title": "Risk weight secured staff loans at 20%",
+   "plain": "Staff loans fully covered by superannuation benefits or a house mortgage get 20%.",
+   "paras": [
+    "46"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Loans and advances to a bank’s own staff which are fully covered by superannuation benefits and / or mortgage of flat / house shall attract a 20 per cent risk weight."
+  },
+  {
+   "title": "Risk weight other staff loans at 75%",
+   "plain": "Other staff loans up to Rs 7.5 crore get 75%.",
+   "paras": [
+    "47"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Other loans and advances of up to ₹7.5 crore to bank’s own staff shall attract a 75 per cent risk weight."
+  },
+  {
+   "title": "Risk weight all other assets at 100%",
+   "plain": "Assets not covered elsewhere carry a uniform 100% risk weight.",
+   "paras": [
+    "48"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "All other assets shall attract a uniform risk weight of 100 per cent."
+  },
+  {
+   "title": "Convert off-balance sheet items with CCFs",
+   "plain": "Turn off-balance sheet amounts into credit equivalents with CCFs or the current exposure method, then apply the higher applicable risk weight.",
+   "paras": [
+    "49",
+    "51"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "the notional amount of the transaction shall be converted into a credit equivalent amount, by multiplying the amount by the specified credit conversion factor (CCF) or by applying the current exposure method"
+  },
+  {
+   "title": "Use the lower CCF for irrevocable commitments",
+   "plain": "Measure irrevocable commitments from start to facility expiry and apply the lower of the two applicable CCFs.",
+   "paras": [
+    "51"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Such commitments should be assigned the lower of the two applicable credit conversion factors."
+  },
+  {
+   "title": "Prove cancellability before using a 0% CCF",
+   "plain": "Staff commitments get 0% only if the bank shows it can actually cancel undrawn amounts when credit worsens.",
+   "paras": [
+    "51"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "0 percent CCF shall be subject to a bank demonstrating that it is actually able to cancel any undrawn commitments in case of deterioration in a borrower’s credit worthiness"
+  },
+  {
+   "title": "Compute counterparty default risk by current exposure method",
+   "plain": "Use the current exposure method for OTC derivatives counterparty default risk.",
+   "paras": [
+    "52"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The ‘capital charge for default risk’ shall be calculated using current exposure method as explained in paragraph 52(2)."
+  },
+  {
+   "title": "Use effective notional amounts for future exposure",
+   "plain": "Where a structure leverages the stated notional, use the effective notional for potential future exposure.",
+   "paras": [
+    "52"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In the event that the ‘stated notional amount’ is leveraged or enhanced by the structure of the transaction, a bank shall use the ‘effective notional amount’ when determining potential future exposure."
+  },
+  {
+   "title": "Net derivatives only under an effective bilateral contract",
+   "plain": "Bilateral netting benefit needs an effective netting contract with each counterparty, as in paragraph 54.",
+   "paras": [
+    "52",
+    "54"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "To avail the benefit of bilateral netting for computation of regulatory capital requirement for derivative transactions, a bank shall have an effective bilateral netting contract or agreement with each counterparty, as specified in paragraph 54."
+  },
+  {
+   "title": "No cross-product netting",
+   "plain": "Keep OTC derivatives and repos in separate netting sets; cross-product netting is not allowed.",
+   "paras": [
+    "52"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Cross-Product Netting is not permitted for capital adequacy as well as leverage ratio measure."
+  },
+  {
+   "title": "Apply the worst rating within a netting set",
+   "plain": "Within a netting set, use the risk weight of the counterparty's worst applicable long-term rating.",
+   "paras": [
+    "52"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Within a netting set, trades with a counterparty across maturities shall be netted and the risk weight corresponding to the worst applicable long-term rating of the counterparty shall be applied."
+  },
+  {
+   "title": "Provide standard asset provisions on derivative exposures",
+   "plain": "Apply standard asset provisioning to derivative credit exposures, on net replacement cost for valid netting sets.",
+   "paras": [
+    "52"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The provisioning requirement for standard assets shall be applicable on the credit exposures arising from derivative contracts."
+  },
+  {
+   "title": "Capitalise bilateral client legs as OTC derivatives",
+   "plain": "When a client leg of an exchange traded derivative is under a bilateral agreement, both sides capitalise it as OTC.",
+   "paras": [
+    "52"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "When the clearing member-to-client leg of an exchange traded derivatives transaction is conducted under a bilateral agreement, both the client bank and the clearing member shall capitalise that transaction as an OTC derivative."
+  },
+  {
+   "title": "Hold adequate capital for all CCP exposures",
+   "plain": "Keep adequate capital for exposures to any central counterparty, qualifying or not, and consider extra capital under Pillar 2.",
+   "paras": [
+    "52"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Regardless of whether a CCP is classified as a QCCP or not, a bank shall maintain adequate capital for its exposures."
+  },
+  {
+   "title": "Stress test CCP exposures as a clearing member",
+   "plain": "As a clearing member, use scenario analysis and stress tests to check capital against CCP risks, including default fund calls.",
+   "paras": [
+    "52"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Where the bank is acting as a clearing member, the bank shall assess through appropriate scenario analysis and stress testing whether the level of capital held against exposures to a CCP adequately addresses the inherent risks of those transactions."
+  },
+  {
+   "title": "Report CCP exposures to senior management quarterly",
+   "plain": "Monitor all CCP exposures and report them to senior management and a Board committee at least quarterly.",
+   "paras": [
+    "52"
+   ],
+   "due": "Quarterly",
+   "priority": "High",
+   "quote": "A bank shall monitor and report to senior management and the appropriate committee of the Board (e.g., Risk Management Committee) on a regular basis (quarterly or at more frequent intervals) all of its exposures to CCPs"
+  },
+  {
+   "title": "Reclassify former QCCP trades within three months",
+   "plain": "Trades with a CCP that stops qualifying may keep QCCP treatment for at most three months.",
+   "paras": [
+    "52"
+   ],
+   "due": "Within 3 months of losing QCCP status",
+   "priority": "Medium",
+   "quote": "After that time, the bank’s exposures with such a central counterparty shall be capitalised according to rules applicable for non-QCCP."
+  },
+  {
+   "title": "Apply 2% risk weight to own QCCP trade exposures",
+   "plain": "As a clearing member for its own purposes, the bank applies 2% to trade exposures to a qualifying CCP.",
+   "paras": [
+    "52"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Where a bank acts as a clearing member of a QCCP for its own purposes, a risk weight of 2 per cent shall be applied to the bank’s trade exposure to the QCCP in respect of OTC derivatives transactions, exchange traded derivatives transactions, and SFTs."
+  },
+  {
+   "title": "Use net replacement cost only with valid close-out netting",
+   "plain": "Compute QCCP trade exposure on a net basis only if the close-out netting sets meet paragraph 54.",
+   "paras": [
+    "52",
+    "54"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "the total replacement cost of all contracts relevant to the trade exposure determination shall be calculated as a net replacement cost if the applicable close-out netting sets meet the requirements set out in paragraph 54 of these guidelines."
+  },
+  {
+   "title": "Get legal opinions on netting with QCCPs",
+   "plain": "Get an independent reasoned legal opinion on netting with each QCCP and obtain the QCCP's own legal opinions.",
+   "paras": [
+    "52"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall demonstrate that the conditions mentioned in paragraph 54 are fulfilled on a regular basis by obtaining independent and reasoned legal opinion as regards legal certainty of netting of exposures to QCCPs."
+  },
+  {
+   "title": "Capitalise client exposures as bilateral trades",
+   "plain": "As a clearing member, treat client exposures as bilateral trades; a scalar of at least 0.71 may apply.",
+   "paras": [
+    "52"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The clearing member shall always capitalise its exposure to clients as bilateral trades, irrespective of whether the clearing member guarantees the trade or acts as an intermediary between the client and the QCCP."
+  },
+  {
+   "title": "Get a legal opinion before claiming client QCCP treatment",
+   "plain": "As a client, get an independent written legal opinion that it bears no loss if the intermediary fails.",
+   "paras": [
+    "52"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The client bank shall obtain an independent, written, and reasoned legal opinion which concludes that, in the event of legal challenge, the relevant courts and administrative authorities would find that the client would bear no losses on account of the insolvency of an intermediary under the relevant law"
+  },
+  {
+   "title": "Apply 4% where joint default protection is missing",
+   "plain": "If not protected against the joint default of the clearing member and another client, apply 4% to the exposure.",
+   "paras": [
+    "52"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "a risk weight of 4 per cent shall apply to the client’s exposure to the clearing member."
+  },
+  {
+   "title": "Treat client exposures as bilateral if conditions fail",
+   "plain": "If the client conditions are not met, capitalise the exposure to the clearing member as a bilateral trade.",
+   "paras": [
+    "52"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Where the client bank does not meet the requirements in the above paragraphs, the bank shall be required to capitalise its exposure to the clearing member as a bilateral trade."
+  },
+  {
+   "title": "Keep risk weights on posted collateral",
+   "plain": "Posted collateral keeps its usual risk weight, plus credit risk on the holder if not bankruptcy remote.",
+   "paras": [
+    "52"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In all cases, any assets or collateral posted shall, from the perspective of the bank posting such collateral, receive the risk weights that otherwise applies to such assets or collateral under the capital adequacy framework, regardless of the fact that such assets have been posted as collateral."
+  },
+  {
+   "title": "Apply 1250% to QCCP default fund contributions, capped",
+   "plain": "Default fund exposures to a QCCP take 1250%, with total QCCP RWA capped at 20% of trade exposures.",
+   "paras": [
+    "52"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A clearing member bank shall apply a risk weight of 1250 per cent to its default fund exposures to the QCCP, subject to an overall cap on the RWA from all its exposures to the QCCP (i.e., including trade exposures) equal to 20 per cent of the trade exposures to the QCCP."
+  },
+  {
+   "title": "Use the standardised approach for non-QCCP trade exposures",
+   "plain": "Risk weight trade exposures to a non-qualifying CCP by the counterparty category.",
+   "paras": [
+    "52"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank shall apply the Standardised Approach for credit risk according to the category of the counterparty, to its trade exposure to a non-qualifying CCP."
+  },
+  {
+   "title": "Apply 1250% to non-QCCP default fund contributions",
+   "plain": "Funded and unfunded default fund contributions to a non-qualifying CCP take 1250%.",
+   "paras": [
+    "52"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall apply a risk weight of 1250 per cent to its default fund contributions to a non-qualifying CCP."
+  },
+  {
+   "title": "Track unsettled securities and FX transactions",
+   "plain": "Build systems to track credit exposure on unsettled transactions from trade date.",
+   "paras": [
+    "53"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank shall develop, implement and improve systems for tracking and monitoring the credit risk exposure arising from unsettled transactions as appropriate for producing management information that facilitates action on a timely basis."
+  },
+  {
+   "title": "Monitor failed transactions from the day they fail",
+   "plain": "Closely watch failed securities and FX transactions from the day of failure.",
+   "paras": [
+    "53"
+   ],
+   "due": "From the day of failure",
+   "priority": "Medium",
+   "quote": "A bank shall closely monitor securities and foreign exchange transactions that have failed, starting from the day they fail, for producing management information that facilitates action on a timely basis."
+  },
+  {
+   "title": "Charge capital on DvP failures after five days",
+   "plain": "If DvP payments are still pending five business days after settlement, apply the Table 11 factors to positive current exposure.",
+   "paras": [
+    "53"
+   ],
+   "due": "5 business days after settlement",
+   "priority": "Medium",
+   "quote": "If the payments have not taken place five business days after the settlement date, a bank shall calculate a capital charge by multiplying the positive current exposure of the transaction by the appropriate factor as under."
+  },
+  {
+   "title": "Treat unreturned free deliveries as loans, then 1250%",
+   "plain": "After a non-DvP first leg, treat the exposure as a loan; after five business days without the second leg, apply 1250%.",
+   "paras": [
+    "53"
+   ],
+   "due": "End of business day; 5 business days",
+   "priority": "Medium",
+   "quote": "However, if five business days after the second contractual payment / delivery date the second leg has not yet effectively taken place, the bank that has made the first payment leg shall receive a risk weight of 1250 per cent on the full amount of the value transferred plus replacement cost, if any."
+  },
+  {
+   "title": "Recognise repo netting only if enforceable",
+   "plain": "Repo netting counts only if legally enforceable in each jurisdiction on default, counterparty by counterparty.",
+   "paras": [
+    "54"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The effects of bilateral netting agreements covering repo-style transactions shall be recognised on a counterparty-by-counterparty basis if the agreements are legally enforceable in each relevant jurisdiction upon the occurrence of an event of default and regardless of whether the counterparty is insolvent or bankrupt."
+  },
+  {
+   "title": "Net across books only with daily mark to market",
+   "plain": "Banking and trading book netting needs daily marking to market and eligible financial collateral.",
+   "paras": [
+    "54"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "All transactions are marked to market daily"
+  },
+  {
+   "title": "Get legal opinions on derivative netting",
+   "plain": "Derivative netting needs written, reasoned legal opinions under each relevant law.",
+   "paras": [
+    "54"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Written and reasoned legal opinions that, in the event of a legal challenge, the relevant courts and administrative authorities shall find the bank's exposure to be such a net amount"
+  },
+  {
+   "title": "Keep netting arrangements under legal review",
+   "plain": "Have procedures to review netting arrangements as laws change.",
+   "paras": [
+    "54"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Procedures in place to ensure that the legal characteristics of netting arrangements are kept under review in the light of possible changes in relevant law."
+  },
+  {
+   "title": "No netting for contracts with walkaway clauses",
+   "plain": "Contracts with walkaway clauses cannot be netted for capital.",
+   "paras": [
+    "54"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Contracts containing walkaway clauses shall not be eligible for netting for the purpose of calculating capital requirements under these Directions."
+  },
+  {
+   "title": "Apply credit risk mitigation to the banking book",
+   "plain": "Use the CRM approaches for banking book exposures only.",
+   "paras": [
+    "56"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Credit risk mitigation (CRM) approaches as detailed herein shall be applicable to the banking book exposures of a bank."
+  },
+  {
+   "title": "Do not double count credit risk mitigation",
+   "plain": "No extra CRM recognition where an issue-specific rating already reflects it; principal-only ratings are not allowed.",
+   "paras": [
+    "57"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The effects of CRM shall not be double counted."
+  },
+  {
+   "title": "Control residual risks from credit risk mitigation",
+   "plain": "Have robust procedures to control legal, operational, liquidity and market risks arising from CRM.",
+   "paras": [
+    "57"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Therefore, it is imperative that a bank employ robust procedures and processes to control these risks, including strategy, consideration of the underlying credit, valuation, policies and procedures, systems, control of roll-off risks, and management of concentration risk arising from the bank’s use of CRM techniques and its interaction with the bank’s overall credit risk profile."
+  },
+  {
+   "title": "Document legal review of CRM contracts",
+   "plain": "Collateral and guarantee documents must be binding and enforceable, verified by documented legal review.",
+   "paras": [
+    "58"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall have conducted sufficient legal review, which shall be well documented, to verify this requirement."
+  },
+  {
+   "title": "Use the comprehensive approach for collateral",
+   "plain": "Adopt the comprehensive approach and apply CRM account by account.",
+   "paras": [
+    "60"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank in India shall adopt the comprehensive approach, which allows fuller offset of collateral against exposures, by effectively reducing the exposure amount by the value ascribed to the collateral."
+  },
+  {
+   "title": "Secure an enforceable right over collateral",
+   "plain": "Make sure the bank can liquidate or take possession of collateral promptly on default, and register the security interest.",
+   "paras": [
+    "60"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Further, a bank shall take all steps necessary to fulfill those requirements under the law applicable to the bank’s interest in the collateral for obtaining and maintaining an enforceable security interest, e.g., by registering it with a registrar."
+  },
+  {
+   "title": "Avoid collateral correlated with the borrower",
+   "plain": "Collateral must not have material positive correlation with the counterparty's credit quality.",
+   "paras": [
+    "60"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "For collateral to provide protection, the credit quality of the counterparty and the value of the collateral shall not have a material positive correlation."
+  },
+  {
+   "title": "Have procedures to liquidate collateral promptly",
+   "plain": "Keep clear procedures so collateral can be liquidated quickly once default is declared.",
+   "paras": [
+    "60"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank shall have clear and robust procedures for the timely liquidation of collateral to ensure that any legal conditions required for declaring the default of the counterparty and liquidating the collateral are observed, and that collateral can be liquidated promptly."
+  },
+  {
+   "title": "Ensure custodians segregate collateral",
+   "plain": "Take reasonable steps so a custodian keeps collateral separate from its own assets.",
+   "paras": [
+    "60"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Where the collateral is held by a custodian, a bank shall take reasonable steps to ensure that the custodian segregates the collateral from its own assets."
+  },
+  {
+   "title": "Report collateral management risks to the Board",
+   "plain": "Keep collateral management policies and report margin, concentration, reuse and surrender risks to the Board or a committee.",
+   "paras": [
+    "60"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank shall have collateral management policies in place to control, monitor and report the following to the Board or one of its committees"
+  },
+  {
+   "title": "Hold capital on both sides of collateralised deals",
+   "plain": "Apply capital on both repos and reverse repos, and both sides of securities lending.",
+   "paras": [
+    "61"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A capital requirement shall be applied to a bank on either side of the collateralised transaction: for example, both repos and reverse repos shall be subject to capital requirements."
+  },
+  {
+   "title": "Apply haircuts to exposure and collateral",
+   "plain": "Adjust exposure and collateral for market volatility with haircuts, and add an FX haircut for currency mismatch.",
+   "paras": [
+    "62"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall calculate its adjusted exposure to a counterparty for capital adequacy purposes in order to take account of the effects of the collateral taken."
+  },
+  {
+   "title": "Use only eligible financial collateral",
+   "plain": "Recognise only cash, gold at 99.99 purity value, government securities and the other listed instruments.",
+   "paras": [
+    "63"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "However, the value of the collateralised jewellery should be arrived at after notionally converting these to 99.99 purity."
+  },
+  {
+   "title": "Risk weight the exposure left after mitigation",
+   "plain": "Multiply the post-mitigation exposure by the counterparty's risk weight to get RWA.",
+   "paras": [
+    "62",
+    "64"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The exposure amount after risk mitigation (i.e., E*) shall be multiplied by the risk weight of the counterparty to obtain the RWA amount for the collateralised transaction."
+  },
+  {
+   "title": "Use only standard supervisory haircuts",
+   "plain": "Apply only the haircuts in Table 12 and 13 to exposures and collateral, based on a 10-day holding period.",
+   "paras": [
+    "65"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank in India shall use only the standard supervisory haircuts prescribed in these Master Directions for both the exposure as well as the collateral."
+  },
+  {
+   "title": "Apply 8% haircut for currency mismatch",
+   "plain": "Use an 8% haircut where exposure and collateral are in different currencies.",
+   "paras": [
+    "65",
+    "75"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The standard supervisory haircut for currency risk where exposure and collateral are denominated in different currencies is eight per cent (also based on a 10-business day holding period and daily mark-to-market)."
+  },
+  {
+   "title": "Apply 25% haircut to unrated or non-eligible lending",
+   "plain": "Unrated exposures or lending of non-investment grade securities take a 25% exposure haircut.",
+   "paras": [
+    "65"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "For transactions in which a bank’s exposures are unrated, or the bank lends non-eligible instruments (i.e., non-investment grade corporate securities), the haircut to be applied on the exposure shall be 25 per cent."
+  },
+  {
+   "title": "Scale haircuts for holding period and margining",
+   "plain": "Adjust the 10-day haircut for repo, capital market and secured lending holding periods and for non-daily margining.",
+   "paras": [
+    "65"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In case a transaction has margining frequency different from daily margining assumed, the applicable haircut for the transaction shall also need to be adjusted by using the formula given in sub-paragraph (i)."
+  },
+  {
+   "title": "Treat repo borrowing as an off-balance sheet exposure",
+   "plain": "When borrowing under repo, treat securities lent as exposure, cash as zero-haircut collateral, and apply the counterparty weight.",
+   "paras": [
+    "66"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The 'off-balance sheet exposure' shall be converted into 'on-balance sheet' equivalent by applying a CCF of 100 per cent, as per Table 9."
+  },
+  {
+   "title": "Keep credit risk capital on securities sold under repo",
+   "plain": "Banking book securities sold under repo still need capital for their credit risk; Government securities need none.",
+   "paras": [
+    "66"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "As the securities shall come back to the books of the borrowing bank after the repo period, it shall continue to maintain the capital for the credit risk in the securities in the cases where the securities involved in repo are held under banking book."
+  },
+  {
+   "title": "No capital on repo collateral received",
+   "plain": "The lender holds no capital for securities received as repo collateral, since they are held as bailee.",
+   "paras": [
+    "66"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The lending bank shall not maintain any capital charge for the security received by it as collateral during the repo period, since such collateral does not enter its balance sheet but is only held as a bailee."
+  },
+  {
+   "title": "Compute OTC derivative charge after collateral",
+   "plain": "Counterparty charge is replacement cost plus add-on, less adjusted collateral, times risk weight times 15%.",
+   "paras": [
+    "67"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The risk-weighted assets for counterparty credit risk shall be determined by multiplying the CCR capital charge by a factor of 6.67 (100 / 15)."
+  },
+  {
+   "title": "Recognise only direct, irrevocable, unconditional guarantees",
+   "plain": "Count guarantees for capital only if they are direct, explicit, irrevocable and unconditional.",
+   "paras": [
+    "68",
+    "70"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Where guarantees are direct, explicit, irrevocable and unconditional a bank shall take account of such credit protection in calculating capital requirements."
+  },
+  {
+   "title": "Substitute the guarantor's risk weight",
+   "plain": "The guaranteed portion takes the guarantor's lower risk weight; the rest keeps the borrower's weight.",
+   "paras": [
+    "69",
+    "73"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The protected portion is assigned the risk weight of the protection provider."
+  },
+  {
+   "title": "Drop guarantee relief once an exposure is NPA",
+   "plain": "A guarantee stops being a mitigant once the guaranteed exposure becomes non-performing.",
+   "paras": [
+    "70"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "When a guaranteed exposure is classified as non-performing, the guarantee shall cease to be a credit risk mitigant and no adjustment shall be permissible on account of credit risk mitigation in the form of guarantees."
+  },
+  {
+   "title": "Ensure guarantees can be called promptly",
+   "plain": "The bank must be able to pursue the guarantor promptly without first suing the borrower.",
+   "paras": [
+    "71"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank shall have the right to receive any such payments from the guarantor without first having to take legal actions in order to pursue the counterparty for payment."
+  },
+  {
+   "title": "Recognise only eligible guarantors",
+   "plain": "Accept protection only from sovereigns, eligible MDBs, lower risk weighted banks and dealers, or externally rated entities.",
+   "paras": [
+    "72"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Credit protection given by the following entities shall be recognised"
+  },
+  {
+   "title": "Risk weight State Government guaranteed exposures at 20%",
+   "plain": "Exposures covered by State Government guarantees get 20%.",
+   "paras": [
+    "73"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Exposures covered by State Government guarantees shall attract a risk weight of 20 per cent."
+  },
+  {
+   "title": "Give partial guarantees proportional relief",
+   "plain": "Where a guarantee covers only part of the exposure at equal seniority, relief is proportional.",
+   "paras": [
+    "74"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "capital relief shall be afforded on a proportional basis i.e., the protected portion of the exposure shall receive the treatment applicable to eligible guarantees, with the remainder treated as unsecured."
+  },
+  {
+   "title": "Ignore short CRM with maturity mismatch",
+   "plain": "CRM with a maturity mismatch and original maturity under one year, or residual maturity of three months or less, is not recognised.",
+   "paras": [
+    "77",
+    "79"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In all cases, collateral with maturity mismatches shall no longer be recognised when they have a residual maturity of three months or less."
+  },
+  {
+   "title": "Get depositor consent for deposit-backed loans",
+   "plain": "Loans against own deposits avoid maturity mismatch derecognition only with the depositor's explicit consent to adjust or renew.",
+   "paras": [
+    "77"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "provided an explicit consent has been obtained from the depositor (i.e. counterparty) for adjusting the maturity proceeds of such deposits against the outstanding loan or for renewal of such deposits till the full repayment of the underlying loan."
+  },
+  {
+   "title": "Define maturities conservatively",
+   "plain": "Use the longest possible exposure maturity and the shortest possible collateral maturity.",
+   "paras": [
+    "78"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The maturity of the underlying exposure and the maturity of the collateral should both be defined conservatively."
+  },
+  {
+   "title": "Split exposures covered by several CRM techniques",
+   "plain": "Divide an exposure into the parts covered by each CRM technique and compute RWA for each.",
+   "paras": [
+    "81"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "the bank shall be required to subdivide the exposure into portions covered by each type of CRM technique (e.g., portion covered by collateral, portion covered by guarantee) and the risk-weighted assets of each portion shall be calculated separately."
+  },
+  {
+   "title": "Keep a prudent valuation framework",
+   "plain": "Have documented valuation policies, independent reporting lines and controls for fair-valued positions.",
+   "paras": [
+    "82"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall establish and maintain adequate systems and controls sufficient to give management and supervisors the confidence that its valuation estimates are prudent and reliable."
+  },
+  {
+   "title": "Keep valuation independent of the front office",
+   "plain": "The valuation department must report independently of the front office.",
+   "paras": [
+    "82"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Clear and independent (i.e., independent of front office) reporting lines for the department accountable for the valuation process."
+  },
+  {
+   "title": "Mark to market wherever possible",
+   "plain": "Mark to market as far as possible at the more prudent side of bid and offer.",
+   "paras": [
+    "82"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall mark-to-market to the extent possible."
+  },
+  {
+   "title": "Prefer observable inputs in valuation",
+   "plain": "Maximise observable inputs and minimise unobservable ones when using a valuation technique.",
+   "paras": [
+    "82"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank shall maximise the use of relevant observable inputs and minimise the use of unobservable inputs when estimating fair value using a valuation technique."
+  },
+  {
+   "title": "Validate in-house valuation models independently",
+   "plain": "Own models must be challenged, approved and tested independently of the front office.",
+   "paras": [
+    "82"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The model shall be developed or approved independently of the front office. It shall be independently tested."
+  },
+  {
+   "title": "Keep change control over valuation models",
+   "plain": "Run formal change control and keep a secure model copy to check valuations.",
+   "paras": [
+    "82"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "There shall be formal change control procedures in place and a secure copy of the model shall be held and periodically used to check valuations."
+  },
+  {
+   "title": "Review valuation models periodically",
+   "plain": "Review model accuracy regularly against close-out values and risk factors.",
+   "paras": [
+    "82"
+   ],
+   "due": "Periodically",
+   "priority": "Medium",
+   "quote": "The model shall be subject to periodic review to determine the accuracy of its performance (e.g., assessing continued appropriateness of the assumptions, analysis of P&L versus risk factors, comparison of actual close out values to model outputs)."
+  },
+  {
+   "title": "Verify prices independently at least monthly",
+   "plain": "A unit independent of dealing must verify market prices and model inputs at least monthly.",
+   "paras": [
+    "82"
+   ],
+   "due": "At least monthly",
+   "priority": "High",
+   "quote": "While daily marking-to-market may be performed by dealers, verification of market prices or model inputs shall be performed by a unit independent of the dealing room, at least monthly (or, depending on the nature of the market / trading activity, more frequently)."
+  },
+  {
+   "title": "Apply Table 10 add-on factors to all CCR exposures",
+   "plain": "Use the Table 10 add-on factors for every outstanding counterparty credit risk exposure.",
+   "paras": [
+    "52"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Add-on factors as per Table 10 shall be applicable to all outstanding CCR exposures."
+  },
+  {
+   "title": "Keep procedures for valuation adjustments",
+   "plain": "Maintain procedures to consider valuation adjustments, including when using third-party values or models.",
+   "paras": [
+    "82"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "As part of its procedures for marking to market, a bank shall establish and maintain procedures for considering valuation adjustments."
+  },
+  {
+   "title": "Consider minimum valuation adjustments on derivatives",
+   "plain": "Consider incurred CVA losses, close-out costs, operational risk, funding costs, administrative costs and model risk.",
+   "paras": [
+    "82"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "At a minimum, a bank shall consider the following valuation adjustments while valuing its derivatives portfolios"
+  },
+  {
+   "title": "Use RBI's formula for incurred CVA losses",
+   "plain": "Compute incurred CVA loss on derivatives with the prescribed formula; other adjustments may use any recognised model.",
+   "paras": [
+    "82"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "However, a bank shall use the following formula to calculate incurred CVA loss on derivatives transactions"
+  },
+  {
+   "title": "Adjust valuation of less liquid positions",
+   "plain": "Keep procedures to judge and calculate an illiquidity adjustment for less liquid positions.",
+   "paras": [
+    "82"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall establish and maintain procedures for judging the necessity of and calculating an adjustment to the current valuation of less liquid positions for regulatory capital purposes."
+  },
+  {
+   "title": "Review illiquidity adjustments on an ongoing basis",
+   "plain": "Make and keep reviewing the adjustment, weighing hedge time, spreads, quotes, volumes, concentration and ageing.",
+   "paras": [
+    "82"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "A bank shall make an adjustment to the current valuation of these positions and review their continued appropriateness on an on-going basis."
+  },
+  {
+   "title": "Assess model risk on complex products",
+   "plain": "For complex products like securitisation, assess adjustments for wrong methodology and unobservable parameters.",
+   "paras": [
+    "82"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "For complex products including, but not limited to, securitisation exposures, a bank shall explicitly assess the need for valuation adjustments to reflect two forms of model risk"
+  },
+  {
+   "title": "Deduct illiquidity adjustments from CET 1",
+   "plain": "Deduct the illiquid position adjustment from CET 1 for CRAR instead of debiting profit and loss.",
+   "paras": [
+    "82"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The adjustment to the current valuation of less liquid positions made under paragraph 82(3)(ii) shall not be debited to Profit and Loss Account but shall be deducted from CET 1 capital while computing CRAR of the bank."
+  },
+  {
+   "title": "Make Pillar 3 market discipline disclosures",
+   "plain": "Follow the Pillar 3 disclosure rules that RBI extends to this bank type, subject to licence conditions.",
+   "paras": [
+    "83"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Pillar 3: Market Discipline, as applicable to Small Finance Banks, shall mutatis mutandis apply to Payments Banks, subject to their licensing conditions and extant operating guidelines."
+  },
+  {
+   "title": "Keep a leverage ratio of at least 3%",
+   "plain": "Outside liabilities must not exceed 33.33 times net worth at all times.",
+   "paras": [
+    "84"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "Payment Banks should have a leverage ratio of not less than 3 per cent, i.e., its outside liabilities should not exceed 33.33 times its net worth (paid-up capital and reserves) on an ongoing basis."
+  },
+  {
+   "title": "Check permissibility of activities separately",
+   "plain": "A mention in these Directions does not make an activity allowed; check the law and other rules.",
+   "paras": [
+    "85"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank shall refer to the extant statutory and regulatory requirements while determining the permissibility or otherwise of an activity or transaction."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under Section 35A of the Banking Regulation Act, 1949, so failing to follow them can lead to action by RBI under that Act.",
+   "paras": [
+    "Preamble"
+   ]
+  },
+  {
+   "text": "Actions taken, approvals given and any penalty or proceeding under the repealed capital adequacy instructions continue to apply despite their repeal.",
+   "paras": [
+    "86",
+    "87"
+   ]
+  }
+ ]
+}

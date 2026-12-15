@@ -1,0 +1,484 @@
+{
+ "code": "md-13623",
+ "summary": [
+  "The bank needs a Board-approved fraud risk policy, a special Board committee to track frauds, and a fair hearing with a show cause notice, at least 21 days to reply and a reasoned order before classing anyone as fraud.",
+  "An early warning and red flag system linked to core banking must watch transactions in near real time, especially mule and non-KYC accounts, with alerts examined preferably within 30 days.",
+  "Frauds go to the police immediately, to SFIO from ₹1 crore, and to RBI within 14 days of classification; robberies and thefts are reported within seven days and quarterly, and fraud-classified borrowers are barred from fresh funding for five years."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Have a Board-approved fraud risk policy",
+   "plain": "Adopt a Board-approved fraud risk policy setting roles and covering prevention, detection, investigation, staff accountability, recovery, reporting and early warning signals.",
+   "paras": [
+    "5"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The PB shall put in place a Board approved policy on Fraud Risk Management delineating roles and responsibilities of Board / Board Committees and Senior Management of the PB."
+  },
+  {
+   "title": "Follow natural justice before declaring fraud",
+   "plain": "The policy must include time-bound steps that give accused persons and entities a fair hearing before a fraud label.",
+   "paras": [
+    "6"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Policy shall also incorporate measures for ensuring compliance with principles of natural justice"
+  },
+  {
+   "title": "Issue a detailed show cause notice",
+   "plain": "Send a detailed notice to the persons or entities being examined for fraud, with full details of the transactions relied on.",
+   "paras": [
+    "6(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The SCN shall provide complete details of transactions / actions / events basis which declaration and reporting of a fraud is being contemplated under these Directions."
+  },
+  {
+   "title": "Give at least 21 days to reply",
+   "plain": "Allow at least 21 days for a reply to the show cause notice.",
+   "paras": [
+    "6(2)"
+   ],
+   "due": "At least 21 days after notice",
+   "priority": "High",
+   "quote": "The PB shall provide a reasonable time of not less than 21 days to the Persons / Entities on whom the SCN was served to respond to the said SCN."
+  },
+  {
+   "title": "Have a system to examine notice replies",
+   "plain": "Keep a clear system for issuing notices and examining replies before declaring anyone fraudulent.",
+   "paras": [
+    "6(3)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The PB shall have a well laid out system for issuance of SCN and examination of the responses / submissions made by the Persons / Entities prior to declaring such Persons / Entities as fraudulent."
+  },
+  {
+   "title": "Serve a reasoned order on the fraud decision",
+   "plain": "Send a reasoned order with the facts, the reply received and the reasons for classing the account as fraud or not.",
+   "paras": [
+    "6(4)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The PB shall serve a reasoned Order on the Persons / Entities conveying its decision regarding declaration / classification of the account as fraud or otherwise."
+  },
+  {
+   "title": "Review the fraud policy at least every three years",
+   "plain": "The Board reviews the fraud risk policy at least once in three years, or more often if it decides.",
+   "paras": [
+    "7"
+   ],
+   "due": "At least once in three years",
+   "priority": "Medium",
+   "quote": "The Board shall review the Fraud Risk Management Policy at least once in three years, or more frequently, as may be prescribed by the Board."
+  },
+  {
+   "title": "Set up a Board committee to monitor frauds",
+   "plain": "Form a special Board committee of at least three, with a whole-time director and two independent or non-executive directors, led by one of the latter.",
+   "paras": [
+    "8(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The PB shall constitute a Committee of the Board to be known as ‘Special Committee of the Board for Monitoring and Follow-up of cases of Frauds’ (SCBMF) with a minimum of three members of the Board, consisting of a whole-time director and a minimum of two independent directors / non-executive directors."
+  },
+  {
+   "title": "Have the fraud committee review cases and causes",
+   "plain": "The committee reviews fraud cases and root causes and suggests stronger controls, with coverage and timing set by the Board.",
+   "paras": [
+    "8(2)"
+   ],
+   "due": "As set by the Board",
+   "priority": "High",
+   "quote": "SCBMF shall review and monitor cases of frauds, including root cause analysis, and suggest mitigating measures for strengthening the internal controls, risk management framework and minimising the incidence of frauds."
+  },
+  {
+   "title": "Set the fraud amount that goes to the committee",
+   "plain": "The Board decides the threshold amount above which fraud cases are placed before the committee.",
+   "paras": [
+    "8(3)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The Board of the PB shall decide the threshold amount of fraud cases to be placed before the SCBMF, after duly taking into account the scale and complexity of its operations."
+  },
+  {
+   "title": "Senior management to implement the policy and report",
+   "plain": "Senior management carries out the fraud policy and places periodic fraud reviews before the Board or Audit Committee.",
+   "paras": [
+    "9"
+   ],
+   "due": "Periodically",
+   "priority": "High",
+   "quote": "The Senior Management of the PB shall also place a periodic review of incidents of fraud before Board / Audit Committee of Board (ACB), as appropriate."
+  },
+  {
+   "title": "Handle whistle blower fraud complaints properly",
+   "plain": "Have a transparent way to examine and close whistle blower complaints about possible fraud.",
+   "paras": [
+    "10"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The PB shall put in place a transparent mechanism to ensure that Whistle Blower complaints on possible fraud cases / suspicious activities in account(s) are examined and concluded appropriately under its Whistle Blower Policy."
+  },
+  {
+   "title": "Put a General Manager in charge of fraud reporting",
+   "plain": "Build fraud risk management into the risk function, with an official of at least General Manager rank monitoring and reporting frauds.",
+   "paras": [
+    "11"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A senior official in the rank of at least a General Manager or equivalent shall be responsible for monitoring and reporting of frauds."
+  },
+  {
+   "title": "Have an early warning and red flag framework",
+   "plain": "Keep a framework for early warning signals and red flagging of accounts under the fraud policy.",
+   "paras": [
+    "12"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The PB shall have a framework for EWS and Red Flagging of Accounts (RFA) under the overall Fraud Risk Management Policy approved by the Board."
+  },
+  {
+   "title": "Risk committee to oversee early warning framework",
+   "plain": "The Board's Risk Management Committee oversees the framework, and senior management runs it.",
+   "paras": [
+    "13"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The Risk Management Committee of the Board (RMCB) shall oversee the effectiveness of the Board-approved framework for EWS and RFA."
+  },
+  {
+   "title": "Approve warning indicators and a 30-day review time",
+   "plain": "The risk committee approves the early warning indicators and sets a turnaround time, preferably within 30 days, to examine alerts.",
+   "paras": [
+    "14"
+   ],
+   "due": "Preferably within 30 days of an alert",
+   "priority": "High",
+   "quote": "The RMCB shall prescribe appropriate Turnaround Time (TAT), preferably not more than 30 days, for examination of EWS alerts / triggers."
+  },
+  {
+   "title": "Review red flagged accounts periodically",
+   "plain": "The risk committee reviews red flagged accounts, alerts and remedial action at intervals the Board approves.",
+   "paras": [
+    "15"
+   ],
+   "due": "As approved by the Board",
+   "priority": "Medium",
+   "quote": "RMCB shall review the status of red flagged accounts, including the EWS alerts / triggers and remedial actions initiated by the PB at periodic intervals as approved by the Board."
+  },
+  {
+   "title": "Validate the early warning framework",
+   "plain": "Have the early warning and red flag framework validated as the risk committee directs.",
+   "paras": [
+    "16"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The EWS / RFA framework shall be subject to suitable validation in accordance with the directions of RMCB so as to ensure its integrity, robustness and consistency of the outcomes."
+  },
+  {
+   "title": "Integrate early warnings with core banking",
+   "plain": "The early warning system must be linked to core banking, prompt timely action on alerts, review controls and use the fraud registry.",
+   "paras": [
+    "17"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A system of robust EWS which is integrated with Core Banking Solution (CBS) or other operational systems"
+  },
+  {
+   "title": "Keep upgrading the early warning system",
+   "plain": "Upgrade the early warning system continuously, set suitable indicators and test its effectiveness periodically.",
+   "paras": [
+    "18",
+    "19"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "Further, the effectiveness of EWS system shall be tested periodically."
+  },
+  {
+   "title": "Watch transactions in real time, especially mule accounts",
+   "plain": "Monitor transactions in real time or close to it, especially in non-KYC and money mule accounts, while keeping customer data secure.",
+   "paras": [
+    "20"
+   ],
+   "due": "Real time",
+   "priority": "High",
+   "quote": "The PB shall remain vigilant in monitoring transactions / unusual activities, specifically in the non-KYC compliant and money mule accounts, to contain unauthorised / fraudulent transactions and to prevent misuse of banking channel."
+  },
+  {
+   "title": "Use analytics to spot unusual digital activity",
+   "plain": "A data analytics unit must closely monitor transactions, especially digital ones, to catch unusual patterns early.",
+   "paras": [
+    "21"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The Data Analytics and MI Unit or other dedicated analytics set up in the PB shall extensively monitor and analyse banking transactions, more specifically the transactions through digital platforms and applications"
+  },
+  {
+   "title": "Hold third-party providers accountable in contracts",
+   "plain": "Contracts with service providers can make them accountable when their wilful negligence causes a fraud.",
+   "paras": [
+    "22"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The PB may incorporate necessary terms and conditions in its agreements with third-party service providers to hold them accountable in situations where wilful negligence / malpractice by them is found to be a causative factor for fraud."
+  },
+  {
+   "title": "Report third parties involved in fraud to IBA",
+   "plain": "After a fair hearing, report third parties and professionals involved in frauds to the Indian Banks' Association.",
+   "paras": [
+    "23"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The PB shall, after complying with the principles of natural justice, report to Indian Banks’ Association (IBA) the details of such third parties or professionals involved in frauds."
+  },
+  {
+   "title": "Examine staff accountability in every fraud",
+   "plain": "Start and finish the staff accountability review in all fraud cases within a set time.",
+   "paras": [
+    "24"
+   ],
+   "due": "Time-bound, per internal policy",
+   "priority": "High",
+   "quote": "The PB shall initiate and complete the examination of staff accountability in all fraud cases in a time-bound manner in accordance with its internal policy."
+  },
+  {
+   "title": "Audit Committee to examine top executives' role",
+   "plain": "For the chief executive or executive directors, the Audit Committee examines accountability and reports to the Board, and they stay out of those meetings.",
+   "paras": [
+    "25"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Such executives shall not participate in the meeting of the Board / ACB / SCBMF in which their accountability is to be considered."
+  },
+  {
+   "title": "Bar fraud-classified borrowers for five years",
+   "plain": "Persons and entities classed as fraud, and their associates, cannot raise funds from RBI-regulated lenders for five years after full repayment or settlement.",
+   "paras": [
+    "26"
+   ],
+   "due": "Five years from full repayment",
+   "priority": "High",
+   "quote": "Persons / Entities classified and reported as fraud by the PB and also Entities and Persons associated with such Entities, shall be debarred from raising of funds and / or seeking additional credit facilities from financial entities regulated by RBI, for a period of five years from the date of full repayment of the defrauded amount / settlement amount agreed upon in case of a compromise settlement."
+  },
+  {
+   "title": "Report frauds to police and SFIO",
+   "plain": "Report frauds immediately to the State or UT police, and also to SFIO for amounts of ₹1 crore and above.",
+   "paras": [
+    "27"
+   ],
+   "due": "Immediately",
+   "priority": "High",
+   "quote": "The PB shall immediately report the incidents of fraud to LEAs, subject to applicable laws"
+  },
+  {
+   "title": "Name nodal officers for police reporting",
+   "plain": "Designate nodal officers to report frauds to law enforcement and coordinate with them.",
+   "paras": [
+    "28"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The PB shall establish suitable nodal point(s) / designate officer(s) for reporting incidents of fraud to LEAs and for proper coordination to meet the requirements of the LEAs."
+  },
+  {
+   "title": "Pick the right fraud category in returns",
+   "plain": "Choose the most fitting of ten fraud categories when reporting through the online fraud returns.",
+   "paras": [
+    "29"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "To ensure uniformity and consistency while reporting incidents of fraud to RBI through Fraud Monitoring Returns (FMRs) using online portal, the PB shall choose the most appropriate category"
+  },
+  {
+   "title": "Use the Central Fraud Registry in risk decisions",
+   "plain": "Use the Central Fraud Registry data for credit and fraud risk management.",
+   "paras": [
+    "30"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The PB shall put in place systems and procedures to ensure that the information available in Central Fraud Registry (CFR) is used for credit risk and fraud risk management effectively."
+  },
+  {
+   "title": "Report payment frauds to CPFIR and confirmed ones by FMR",
+   "plain": "Report disputed or suspected payment frauds to the payments fraud registry, and file a fraud return if they turn out to be fraud on the bank.",
+   "paras": [
+    "31"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "However, such transactions, if subsequently concluded as fraud committed on the PB, shall invariably be reported through FMR so as to be reflected in CFR."
+  },
+  {
+   "title": "File a fraud return within 14 days",
+   "plain": "File a return for every fraud, whatever the amount, within 14 days of classing it as fraud, with updates through the update application.",
+   "paras": [
+    "32"
+   ],
+   "due": "Within 14 days of classification",
+   "priority": "High",
+   "quote": "The PB shall furnish FMR in individual fraud cases, irrespective of the amount involved, immediately, but not later than 14 days from the date of classification of an incident / account as fraud."
+  },
+  {
+   "title": "Report frauds in unregulated group entities",
+   "plain": "Report frauds in group entities that no financial regulator covers to RBI by email, after a fair hearing.",
+   "paras": [
+    "33"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The PB shall also report frauds perpetrated in its group entities to RBI separately"
+  },
+  {
+   "title": "Fix staff accountability for reporting delays",
+   "plain": "Keep to the reporting timelines and fix staff accountability for delays in spotting or reporting frauds.",
+   "paras": [
+    "34"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The PB shall examine and fix staff accountability for delays in identification of fraud cases and in reporting to RBI."
+  },
+  {
+   "title": "Don't name uninvolved people in returns",
+   "plain": "Make sure people or entities not linked to the fraud are not named in the fraud return.",
+   "paras": [
+    "35"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "While reporting frauds, the PB shall ensure that persons / entities who / which are not involved / associated with the fraud are not reported in the FMR."
+  },
+  {
+   "title": "Withdraw returns only with whole-time director approval",
+   "plain": "Withdrawing a return or removing names needs justification and approval from at least a whole-time director, except on court orders.",
+   "paras": [
+    "36",
+    "37"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Such withdrawal / removal shall, however, be made with due justification and with the approval of an official at least in the rank of a whole-time director."
+  },
+  {
+   "title": "Close fraud cases only when complete",
+   "plain": "Close cases in the closure module once court or police matters are disposed of and staff accountability is done.",
+   "paras": [
+    "38"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The PB shall close fraud cases using ‘Closure Module’"
+  },
+  {
+   "title": "Close small stale cases only for statistics",
+   "plain": "Cases up to ₹1 crore may be closed for statistics if accountability is done and the police or court process has stalled over three years.",
+   "paras": [
+    "39"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The PB is allowed, for limited statistical / reporting purposes, to close those reported fraud cases involving amount up to ₹1 crore"
+  },
+  {
+   "title": "Keep closed case details for auditors",
+   "plain": "Keep details of all closed fraud cases for auditors to examine.",
+   "paras": [
+    "40"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In all closure cases of reported frauds, the PB shall maintain details of such cases for examination by auditors."
+  },
+  {
+   "title": "Report cheque frauds as the right bank",
+   "plain": "The paying bank reports forged instrument frauds, and the presenting bank hands over the instrument when asked; the presenting bank reports where it paid wrongly or before realisation.",
+   "paras": [
+    "41",
+    "42"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In such cases the presenting bank shall immediately hand over the underlying instrument to the drawee / paying bank, as and when demanded, to enable them to inform LEAs for investigation and further action under law and to report the fraud to RBI."
+  },
+  {
+   "title": "Auditors to flag possible frauds",
+   "plain": "Auditors who see signs of fraud should tell senior management at once, and the Audit Committee if needed.",
+   "paras": [
+    "43"
+   ],
+   "due": "Immediately",
+   "priority": "Medium",
+   "quote": "In such a situation, the auditor should immediately bring it to the notice of the senior management and if necessary, to the ACB of the PB for appropriate action."
+  },
+  {
+   "title": "Internal audit to cover fraud processes",
+   "plain": "Internal audit must cover the controls and processes for preventing, detecting, reporting and closing frauds.",
+   "paras": [
+    "44"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Internal Audit in the PB shall cover controls and processes involved in prevention, detection, classification, monitoring, reporting, closure and withdrawal of fraud cases"
+  },
+  {
+   "title": "Report robberies and thefts within seven days",
+   "plain": "Report thefts, burglaries, dacoities and robberies, including attempts, to RBI by email within seven days.",
+   "paras": [
+    "45"
+   ],
+   "due": "Within 7 days of occurrence",
+   "priority": "High",
+   "quote": "The PB shall report instances of theft, burglary, dacoity and robbery (including attempted cases), to Fraud Monitoring Group (FMG), Department of Supervision, Central Office, Reserve Bank of India, immediately (not later than seven days) from their occurrence"
+  },
+  {
+   "title": "File the quarterly robbery return",
+   "plain": "Submit the quarterly return on robberies, dacoities, thefts and burglaries within 15 days of quarter end.",
+   "paras": [
+    "46"
+   ],
+   "due": "Within 15 days of quarter end",
+   "priority": "Medium",
+   "quote": "This shall be submitted within 15 days from the end of the quarter to which it relates."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under Section 35A of the Banking Regulation Act, 1949, so failing to follow them can lead to action by RBI under that Act.",
+   "paras": [
+    "Preamble"
+   ]
+  },
+  {
+   "text": "Persons and entities classed as fraud, and those linked to them, are barred from raising funds or new credit from RBI-regulated lenders for five years after they repay in full or settle.",
+   "paras": [
+    "26"
+   ]
+  },
+  {
+   "text": "Actions, rights, liabilities and penalties under the repealed instructions continue despite their repeal.",
+   "paras": [
+    "48"
+   ]
+  }
+ ]
+}

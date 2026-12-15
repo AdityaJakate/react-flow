@@ -1,0 +1,435 @@
+{
+ "code": "md-13095",
+ "summary": [
+  "These directions cover how the bank issues and runs debit cards and co-branded cards, under Board-approved policies and with a half-yearly review.",
+  "Cards go only to savings or current account holders with consent, lost cards must be blocked at once through 24x7 channels, charges and term changes must be disclosed, and the PIN and customer data must be protected.",
+  "Co-branding partners may only market cards and must not see transaction or account data, and the bank must redress complaints and compensate customers for its faults."
+ ],
+ "whatChanged": "Amended from October 1, 2026, so card policies can be approved by the Board or a committee it delegates to, and the policy must now cover blocking procedures, lost card formalities, co-branding, and grievance timelines with compensation.",
+ "obligations": [
+  {
+   "title": "Board-approved debit card policies",
+   "plain": "Have Board or delegated committee approved policies on card issue, co-branding, discretionary blocking, lost card formalities, and grievances with compensation.",
+   "paras": [
+    "7",
+    "8"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall formulate comprehensive policy / policies and procedures with the approval of its Board or any Committee to which powers have been delegated by the Board covering, inter alia, the following aspects"
+  },
+  {
+   "title": "Adopt a debit card issuance policy",
+   "plain": "Have a Board or committee approved debit card issuance policy; no prior RBI approval is needed to issue debit cards.",
+   "paras": [
+    "9"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall formulate a comprehensive debit card issuance policy with the approval of its Board or any Committee to which powers have been delegated by the Board."
+  },
+  {
+   "title": "Issue debit cards only on savings or current accounts",
+   "plain": "Debit cards can be issued only to customers with a savings or current account.",
+   "paras": [
+    "10"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Debit cards shall only be issued to customers having Savings Bank / Current Accounts."
+  },
+  {
+   "title": "Do not force or tie debit cards",
+   "plain": "Do not force customers to take a debit card or tie it to any other facility.",
+   "paras": [
+    "11"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall not force a customer to avail debit card facility and shall not link issuance of debit card to availment of any other facility from the bank."
+  },
+  {
+   "title": "Review card operations every half year",
+   "plain": "Review debit card operations every six months, including unused cards and their risks.",
+   "paras": [
+    "12"
+   ],
+   "due": "Half-yearly",
+   "priority": "Medium",
+   "quote": "The bank shall undertake review of its operations / issue of debit cards on half-yearly basis."
+  },
+  {
+   "title": "Issue other form factors only with consent",
+   "plain": "Wearables and other form factors need the customer's explicit consent and follow the same card rules.",
+   "paras": [
+    "13",
+    "14"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Card-issuers may issue other form factors in place of / in addition to a plastic debit such as wearables, after obtaining explicit consent from the customer."
+  },
+  {
+   "title": "Let customers disable or block form factors",
+   "plain": "Give options to disable or block any form factor as RBI instructs.",
+   "paras": [
+    "15"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Card-issuers shall provide options for disabling or blocking the form factor in line with the instructions issued by the Reserve Bank from time to time."
+  },
+  {
+   "title": "Co-branding under an approved policy",
+   "plain": "Run co-branding under the approved policy, covering reputation and other risks with mitigants.",
+   "paras": [
+    "16"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The co-branding arrangement shall be as per the approved policy of the card-issuer."
+  },
+  {
+   "title": "Disclose co-brand revenue sharing",
+   "plain": "Tell cardholders about revenue sharing with the co-branding partner and show it on the website.",
+   "paras": [
+    "16"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Further, the information relating to revenue sharing between the card-issuer and the cobranding partner entity shall be indicated to the cardholder and also displayed on the website of the card-issuer."
+  },
+  {
+   "title": "Label co-branded cards clearly",
+   "plain": "The card must say it is co-branded and carry the issuer's brand prominently; the partner must not market it as its own and ads must name the issuer.",
+   "paras": [
+    "18",
+    "19"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The co-branding partner shall not advertise / market the cobranded card as its own product."
+  },
+  {
+   "title": "Do due diligence on co-branding partners",
+   "plain": "Check co-branding partners for reputation risk and confirm a financial partner has its regulator's approval.",
+   "paras": [
+    "21"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Card-issuers shall carry out due diligence in respect of the co-branding partner entity with which they intend to enter into tie-up for issue of such cards to protect themselves against the reputation risk they are exposed to in such an arrangement."
+  },
+  {
+   "title": "Answer for the co-branding partner's acts and offers",
+   "plain": "The bank is liable for the partner's acts, must follow outsourcing rules, and must deliver advertised offers on time.",
+   "paras": [
+    "22"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Card-issuers shall be liable for any delay or non-delivery of the same to the cardholders."
+  },
+  {
+   "title": "Limit the co-branding partner's role",
+   "plain": "The partner only markets and distributes cards and gives access to its goods or services.",
+   "paras": [
+    "23"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The role of the co-branding partner entity under the tie-up arrangement shall be limited to marketing / distribution of the cards and providing access to the cardholder for the goods / services that are offered."
+  },
+  {
+   "title": "Keep transaction data away from the partner",
+   "plain": "The partner must not access card transaction data; any display on its platform must be encrypted, visible only to the cardholder and not stored.",
+   "paras": [
+    "24"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The co-branding partner (CBP) shall not have access to information relating to transactions undertaken through the co-branded card irrespective of any other service offered by them to the card-issuer."
+  },
+  {
+   "title": "Keep records to trace card operations",
+   "plain": "Keep internal records so operations can be traced and errors fixed, as KYC rules require.",
+   "paras": [
+    "26"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Card-issuers shall keep internal records to enable operations to be traced and errors to be rectified (taking into account the law of limitation for the time barred cases)"
+  },
+  {
+   "title": "Give a record of every transaction at once",
+   "plain": "Give the cardholder an immediate record of each transaction by receipt, statement, email or SMS.",
+   "paras": [
+    "27"
+   ],
+   "due": "Immediately",
+   "priority": "High",
+   "quote": "The cardholder shall be provided with a record of the transactions after they have completed it, immediately in the form of receipt or another form such as the bank statement / email / SMS."
+  },
+  {
+   "title": "Follow the SOP when blocking a card and say why",
+   "plain": "Discretionary blocking must follow the approved SOP and be told to the cardholder at once with reasons.",
+   "paras": [
+    "29"
+   ],
+   "due": "Immediately",
+   "priority": "High",
+   "quote": "Further, it shall also be ensured that blocking / deactivating / suspending a card or withdrawal of benefits available on any card is immediately intimated to the cardholder along with reasons thereof through electronic means (SMS, email, etc.) and other available modes."
+  },
+  {
+   "title": "Block lost cards immediately",
+   "plain": "Block a lost card as soon as the cardholder reports it; formalities follow within the period set in the policy.",
+   "paras": [
+    "30"
+   ],
+   "due": "Immediately on report",
+   "priority": "High",
+   "quote": "Card-issuers shall block a lost card immediately on being informed by the cardholder and formalities, if any, can follow within a reasonable period clearly defined in the approved policy."
+  },
+  {
+   "title": "Provide 24x7 channels to report loss or misuse",
+   "plain": "Offer helpline, SMS, email, IVR, website, internet and mobile banking channels round the clock to report misuse and start blocking, and publicise them.",
+   "paras": [
+    "31"
+   ],
+   "due": "24 x 7",
+   "priority": "High",
+   "quote": "They shall provide multiple channels such as a dedicated helpline, dedicated number for SMS, dedicated e-mail-id, Interactive Voice Response, clearly visible link on the website, internet banking and mobile-app or any other mode for reporting an unauthorized transaction on 24 x 7 basis and allow the customer to initiate the blocking of the card."
+  },
+  {
+   "title": "Confirm card blocking at once",
+   "plain": "Send the cardholder a confirmation immediately after a card is blocked.",
+   "paras": [
+    "32"
+   ],
+   "due": "Immediately",
+   "priority": "Medium",
+   "quote": "Card-issuers shall immediately send a confirmation to the cardholder subsequent to the blocking of a card."
+  },
+  {
+   "title": "No unsolicited cards; consent for renewals and replacements",
+   "plain": "Never send unsolicited debit cards, let cardholders decline renewals before dispatch, and replace blocked cards only with consent.",
+   "paras": [
+    "33"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A card-issuer shall not dispatch a debit card to a customer unsolicited."
+  },
+  {
+   "title": "Run rewards transparently",
+   "plain": "Offer rewards and cashbacks transparently with their source, verifiable accounting, and details on the website and to the cardholder.",
+   "paras": [
+    "34"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Any discounts, cashbacks, reward points, loyalty points or any other benefits offered by the card-issuer shall be provided in a transparent manner including source of such benefits."
+  },
+  {
+   "title": "Record nominations and insurer details for card insurance",
+   "plain": "Where card insurance is offered, ensure nominations are recorded and show cover and insurer contact details in every statement.",
+   "paras": [
+    "35"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "the card-issuer shall ensure that the relevant nomination details are recorded by the Insurance Company and the availability of insurance is included, along with other information, in every statement."
+  },
+  {
+   "title": "Give clear written terms and conditions",
+   "plain": "Give cardholders fair, written terms in clear simple language, preferably English, Hindi and the local language.",
+   "paras": [
+    "36",
+    "37"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Card-issuers shall make available to the cardholders in writing, a set of contractual terms and conditions governing the issue and use of such cards."
+  },
+  {
+   "title": "No undisclosed charges",
+   "plain": "Do not levy charges not shown at card issue and agreed by the cardholder, except statutory taxes, and show all charges on the website.",
+   "paras": [
+    "38"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Card-issuers shall not levy any charge that was not explicitly indicated to the cardholders at the time of issue of the card and without getting their explicit consent."
+  },
+  {
+   "title": "Show convenience fees before the transaction",
+   "plain": "Disclose any convenience fee transparently before the transaction.",
+   "paras": [
+    "39"
+   ],
+   "due": "Before the transaction",
+   "priority": "Medium",
+   "quote": "The convenience fee, if any charged on specific transactions, shall be indicated to the cardholder in a transparent manner, prior to the transaction."
+  },
+  {
+   "title": "State failed transaction reversal time and compensation",
+   "plain": "Terms must state how long reversal of failed transactions takes and the compensation for delay.",
+   "paras": [
+    "40"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The terms shall clearly specify the time-period for reversal of unsuccessful / failed transactions and the compensation payable for failure to meet the specified timeline."
+  },
+  {
+   "title": "Give 30 days' notice of term changes",
+   "plain": "Give 30 days' notice of any change in terms through all channels so the cardholder can withdraw.",
+   "paras": [
+    "41"
+   ],
+   "due": "30 days before change",
+   "priority": "High",
+   "quote": "The terms may be altered by the card-issuer, but 30 days’ notice of the change shall be given to the cardholder to enable them to withdraw if they so choose."
+  },
+  {
+   "title": "Put card safety duties in the terms",
+   "plain": "Terms must oblige the cardholder to keep the card safe and not record the PIN where others could read it.",
+   "paras": [
+    "42"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The terms shall put the cardholder under an obligation to take all appropriate steps to keep the card safe and not to record the PIN or code, in any form that would be intelligible or otherwise accessible to any third party"
+  },
+  {
+   "title": "Never disclose the PIN",
+   "plain": "The bank must take care issuing PINs and never disclose a cardholder's PIN to anyone else.",
+   "paras": [
+    "43"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The terms shall specify that the card-issuer shall exercise care when issuing PINs or codes and shall be under an obligation not to disclose the cardholder’s PIN or code to anyone, except to the cardholder."
+  },
+  {
+   "title": "Follow payment and forex rules for cards",
+   "plain": "Card issue is also subject to RBI payments and foreign exchange instructions on withdrawals, security, transfers, MDR and failed ATM transactions.",
+   "paras": [
+    "44"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The issue of cards as a payment mechanism shall also be subject to relevant instructions on cash withdrawal, issue of international card, security issues and risk mitigation measures, card-to-card fund transfers, merchant discount rates structure, failed ATM transactions, etc"
+  },
+  {
+   "title": "Set up and publicise grievance redressal",
+   "plain": "Have a grievance mechanism, publicise it, show the grievance officer's details on statements and redress complaints promptly.",
+   "paras": [
+    "45"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The name, direct contact number, email-id and postal address of the designated grievance redressal officer of the card-issuer shall be mentioned on the account statements."
+  },
+  {
+   "title": "Publish grievance procedure and policy on the website",
+   "plain": "Show the grievance procedure and approved policy on the website with a clear homepage link.",
+   "paras": [
+    "45"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The grievance redressal procedure and the approved policy shall be displayed on the website of the card-issuer with a clearly visible link on the homepage."
+  },
+  {
+   "title": "Train call centres and auto-escalate complaints",
+   "plain": "Train call centre staff, escalate unresolved complaints automatically and give a complaint number even for phone complaints.",
+   "paras": [
+    "46"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The Grievance Redressal process shall have a provision for automatic escalation of unresolved complaints from a call centre / base level to higher authorities."
+  },
+  {
+   "title": "Compensate customers for the bank's faults",
+   "plain": "Compensate complainants for time, expense, loss and harassment caused by the bank's fault or late redressal; unresolved after 30 days, they can go to the RBI Ombudsman.",
+   "paras": [
+    "47"
+   ],
+   "due": "30 days to respond",
+   "priority": "High",
+   "quote": "Card-issuers shall be liable to compensate the complainants for the loss of their time, expenses, financial loss as well as for the harassment and mental anguish suffered by them for the fault of the card-issuer and where the grievance has not been redressed in time."
+  },
+  {
+   "title": "Share customer data only with explicit consent",
+   "plain": "Do not share customer information without explicit consent for the purpose and recipients, and follow data protection law.",
+   "paras": [
+    "48"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Card-issuers shall not reveal any information relating to customers obtained at the time of opening the account or issuing the card to any other person or organization without obtaining their explicit consent"
+  },
+  {
+   "title": "Keep partners out of account details",
+   "plain": "Co-branding partners must not access account details that would breach the bank's secrecy duty.",
+   "paras": [
+    "49"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Under a co-branding arrangement, the co-branding entity shall not be permitted to access any details of customer’s accounts that may violate the card-issuer’s secrecy obligations."
+  },
+  {
+   "title": "Bring old co-brand approvals in line",
+   "plain": "Existing co-branding arrangements approved earlier must be brought in line with these rules.",
+   "paras": [
+    "50"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Card-issuers, which were granted specific approvals for issuance of co-branded cards in the past, are advised to ensure that the co-branding arrangement is in conformity with the instructions issued under Chapter V above."
+  },
+  {
+   "title": "Share card data with outsourcers only when essential",
+   "plain": "Share card data with outsourcing partners only when essential and with consent, keeping storage and ownership with the bank.",
+   "paras": [
+    "51"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "It shall also be ensured that the storage and the ownership of card data remains with the card-issuer."
+  },
+  {
+   "title": "Apply KYC and AML rules to all cards",
+   "plain": "Strictly follow RBI's KYC, AML and CFT directions for all cards, including co-branded ones.",
+   "paras": [
+    "52"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The instructions / Directions on KYC / AML / CFT issued by RBI from time to time, shall be strictly adhered to in respect of all cards issued, including co-branded cards."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under Section 35A of the Banking Regulation Act, 1949, so failing to follow them can lead to action by RBI under that Act.",
+   "paras": [
+    "Preamble"
+   ]
+  },
+  {
+   "text": "The bank must compensate complainants for time, expense, loss and harassment caused by its fault or by grievances not redressed in time.",
+   "paras": [
+    "47"
+   ]
+  },
+  {
+   "text": "Penalties already incurred under the repealed instructions still stand and can be imposed as if they had not been repealed.",
+   "paras": [
+    "54"
+   ]
+  }
+ ]
+}

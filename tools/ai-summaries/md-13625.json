@@ -1,0 +1,1345 @@
+{
+ "code": "md-13625",
+ "summary": [
+  "These directions set how the bank governs IT and cyber risk, from Board oversight and an independent CISO to asset, network, access and application controls.",
+  "They require a 24x7 security operations centre, regular vulnerability testing, half-yearly disaster recovery drills and reporting cyber incidents to RBI within six hours.",
+  "They also cover vendor and ATM switch provider controls, customer awareness and information systems audit."
+ ],
+ "whatChanged": "From October 1, 2026, RBI's Governance amendment reworded the paragraph on Board approval of the IT and cyber policies, which now lets the Board hand the yearly review to its IT Strategy Committee while it approves material changes.",
+ "obligations": [
+  {
+   "title": "Board to approve IT, security and continuity policies",
+   "plain": "The Board approves strategies and policies on IT, information assets, business continuity, information security and cybersecurity, including incident response.",
+   "paras": [
+    "6"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Board of Directors shall approve the strategies and policies related to Information Technology, Information Assets, Business Continuity, Information Security and Cybersecurity (including Incident Response and Recovery Management / Cyber Crisis Management) frameworks."
+  },
+  {
+   "title": "Review IT policies at least yearly",
+   "plain": "The Board may hand the review to its IT Strategy Committee, but material changes need Board approval, and the review happens at least once a year.",
+   "paras": [
+    "7"
+   ],
+   "due": "At least annually",
+   "priority": "High",
+   "quote": "The review shall be undertaken at least annually."
+  },
+  {
+   "title": "Audit Committee to oversee IS audit",
+   "plain": "The Audit Committee of the Board oversees information systems audit.",
+   "paras": [
+    "9"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The Audit Committee of the Board (ACB) shall be responsible for exercising oversight of IS Audit of the bank."
+  },
+  {
+   "title": "Set up an IT governance framework",
+   "plain": "Put in place an IT governance framework covering structure, roles of the Board and management, and oversight for IT and cyber risk.",
+   "paras": [
+    "10",
+    "11"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall put in place a robust IT Governance Framework based on the focus areas outlined in paragraph 10 above"
+  },
+  {
+   "title": "Assess IT risks in the enterprise risk policy",
+   "plain": "The enterprise or operational risk policy must periodically assess inherent and potential IT risks.",
+   "paras": [
+    "12"
+   ],
+   "due": "Periodically",
+   "priority": "Medium",
+   "quote": "Enterprise-wide risk management policy or operational risk management policy shall also incorporate periodic assessment of IT-related risks (both inherent and potential risk)."
+  },
+  {
+   "title": "Have an information security policy",
+   "plain": "Adopt an information security policy covering scope, ownership, structure, exceptions, compliance review and penalties for breaches.",
+   "paras": [
+    "13"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall put in place an Information Security Policy that takes into consideration, inter alia, aspects such as the objectives, scope, ownership, and responsibility for the policy; information security organisational structure; exceptions; compliance review and penal measures for non-compliance of policies."
+  },
+  {
+   "title": "Have a separate Board-approved cybersecurity policy",
+   "plain": "Keep a Board-approved cybersecurity policy, separate from the IT or information security policy, to address cyber threats.",
+   "paras": [
+    "14"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The cybersecurity policy shall be distinct and separate from the broader IT policy / Information Security policy so that it can highlight the risks from cyber threats and the measures to address / mitigate these risks."
+  },
+  {
+   "title": "Form a Board IT Strategy Committee",
+   "plain": "Set up a Board IT Strategy Committee with at least three directors.",
+   "paras": [
+    "8",
+    "15",
+    "16(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "ITSC has minimum of three directors (including the Chairperson of the ITSC) as members."
+  },
+  {
+   "title": "Chair the IT committee with an IT expert independent director",
+   "plain": "The committee chair must be an independent director with at least seven years of IT or cybersecurity leadership experience, and members must be technically competent.",
+   "paras": [
+    "16(2)",
+    "16(3)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Chairperson of the ITSC is an independent director having substantial IT expertise in managing / guiding information technology initiatives."
+  },
+  {
+   "title": "Hold IT committee meetings every quarter",
+   "plain": "The IT Strategy Committee meets at least once a quarter.",
+   "paras": [
+    "17"
+   ],
+   "due": "At least quarterly",
+   "priority": "High",
+   "quote": "The ITSC shall meet at least on a quarterly basis."
+  },
+  {
+   "title": "IT committee to guide IT strategy and governance",
+   "plain": "The committee ensures strategic IT planning, aligns IT strategy with business goals and checks governance has skilled staff and clear roles.",
+   "paras": [
+    "18(1)",
+    "18(2)",
+    "18(3)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "guide in preparation of IT Strategy and ensure that the IT Strategy aligns with the overall strategy of the bank towards accomplishment of its business objectives"
+  },
+  {
+   "title": "IT committee to check IT and cyber budgets",
+   "plain": "The committee makes sure IT and cybersecurity budgets suit the bank's maturity and threats, and are used as intended.",
+   "paras": [
+    "18(5)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "ensure that the budgetary allocations for the IT function, including for IT security / cybersecurity, are commensurate with the bank’s IT maturity, digital depth, threat environment, and industry standards"
+  },
+  {
+   "title": "IT committee to review continuity and DR yearly",
+   "plain": "The committee reviews business continuity and disaster recovery at least yearly, and reviews IT capacity.",
+   "paras": [
+    "18(7)",
+    "18(8)"
+   ],
+   "due": "At least annually",
+   "priority": "High",
+   "quote": "review, at least on an annual basis, the adequacy and effectiveness of the Business Continuity Planning and Disaster Recovery (DR) Management of the bank"
+  },
+  {
+   "title": "IT committee to approve access standards",
+   "plain": "The committee approves documented standards for need-based access to information systems, and checks that security concerns are escalated.",
+   "paras": [
+    "18(6)",
+    "18(9)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "approve documented standards and procedures for administering need-based access to an information system."
+  },
+  {
+   "title": "Senior management to run IT strategy and risk",
+   "plain": "Senior management executes the Board's IT strategy, keeps IT and security working, and builds IT risk awareness and cyber hygiene.",
+   "paras": [
+    "19"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "necessary IT risk management processes are in place and create a culture of IT risk awareness and cyber hygiene practices in the bank"
+  },
+  {
+   "title": "Set up a quarterly IT Steering Committee",
+   "plain": "Form a senior IT Steering Committee with IT and business heads that meets at least quarterly and supports the Board committee on planning, continuity and architecture.",
+   "paras": [
+    "20",
+    "21"
+   ],
+   "due": "At least quarterly",
+   "priority": "High",
+   "quote": "The bank shall establish an IT Steering Committee with representation at Senior Management level from IT and business functions which shall meet at least on a quarterly basis."
+  },
+  {
+   "title": "Form an Information Security Committee",
+   "plain": "Under the IT Strategy Committee, form a security committee with the CISO, headed by someone from risk, to set policies, approve projects and review incidents.",
+   "paras": [
+    "22"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The head of the ISC shall be from risk management vertical."
+  },
+  {
+   "title": "Appoint a senior, competent Head of IT",
+   "plain": "Appoint a senior, technically competent Head of IT to align projects with strategy and set up disaster recovery and continuity plans.",
+   "paras": [
+    "23",
+    "24"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall appoint a sufficiently senior level, technically competent, and experienced official in IT related aspects as Head of IT Function"
+  },
+  {
+   "title": "Head of IT to manage IT controls as first line",
+   "plain": "The Head of IT, as first line of defence, manages IT controls and risk to secure assets and meet rules.",
+   "paras": [
+    "25"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "As the first line of defence, the Head of IT Function shall ensure effective assessment, evaluation, and management of IT controls and IT risk, including the implementation of robust internal controls"
+  },
+  {
+   "title": "Appoint an independent CISO",
+   "plain": "Name a senior CISO, preferably General Manager rank, who does not report to the Head of IT and has no business targets, with a minimum term, staff and budget.",
+   "paras": [
+    "26"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The CISO shall not have any direct reporting relationship with the Head of IT Function and shall not be given any business targets."
+  },
+  {
+   "title": "Define the CISO's role and reporting line",
+   "plain": "Document the CISO's duties, including running the SOC, and have the CISO report to the executive director over risk.",
+   "paras": [
+    "27"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The CISO shall directly report to the Executive Director or equivalent executive overseeing the risk management function."
+  },
+  {
+   "title": "CISO to report cyber readiness every quarter",
+   "plain": "The CISO places a review of cyber risks and preparedness before the Board, risk committee or IT committee at least quarterly.",
+   "paras": [
+    "27(7)"
+   ],
+   "due": "At least quarterly",
+   "priority": "High",
+   "quote": "The CISO shall place a review of cybersecurity risks / arrangements / preparedness of the bank before the Board / Risk Management Committee of the Board (RMCB) / ITSC at least on a quarterly basis."
+  },
+  {
+   "title": "Use a formal project management approach",
+   "plain": "Follow a defined project method for IT projects and a standard enterprise architecture method for new technology.",
+   "paras": [
+    "28",
+    "29"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank shall follow a consistent and formally defined project management approach for IT projects"
+  },
+  {
+   "title": "Adopt new tech within risk appetite",
+   "plain": "New technologies must fit the risk appetite and strategy, and new IT products must pass product approval and quality checks.",
+   "paras": [
+    "30",
+    "31"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank shall ensure that the adoption of new or emerging technologies is commensurate with its risk appetite and aligned with the overall business / IT strategy."
+  },
+  {
+   "title": "Review IT architecture yearly",
+   "plain": "The IT Strategy Committee reviews the architecture at least yearly, and cost trade-offs are documented in writing.",
+   "paras": [
+    "32"
+   ],
+   "due": "At least annually",
+   "priority": "High",
+   "quote": "The IT architecture shall be reviewed by the ITSC at least annually and upgraded, as required, based on the bank’s risk assessment and in a phased manner."
+  },
+  {
+   "title": "Run IT service and service level management",
+   "plain": "Set up IT service management, including DR sites, and service level management with segregation of duties.",
+   "paras": [
+    "33",
+    "34"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank shall put in place a Service Level Management (SLM) process to manage the IT operations while ensuring effective segregation of duties."
+  },
+  {
+   "title": "Classify information assets by criticality",
+   "plain": "Map each information asset's security classification by its importance to operations.",
+   "paras": [
+    "35"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank shall ensure identification and mapping of the security classification (in terms of confidentiality, integrity, and availability) of information assets based on their criticality to the bank’s operations."
+  },
+  {
+   "title": "Avoid unsupported hardware and software",
+   "plain": "Track end-of-support and maintenance dates, avoid outdated systems and plan replacements before end of support.",
+   "paras": [
+    "36",
+    "37"
+   ],
+   "due": "Before end of support",
+   "priority": "High",
+   "quote": "The bank shall develop a technology refresh plan for the replacement of hardware and software in a timely manner before they reach EOS."
+  },
+  {
+   "title": "Review IT risk policy every year",
+   "plain": "The risk committee, with the IT committee, reviews the IT and cyber risk parts of the risk policy at least yearly.",
+   "paras": [
+    "38"
+   ],
+   "due": "At least annually",
+   "priority": "High",
+   "quote": "The RMCB in consultation with the ITSC shall periodically review and update the same at least on an annual basis."
+  },
+  {
+   "title": "Build an IT and security risk framework",
+   "plain": "Set up a framework covering controls and insurance, clear roles including vendors, critical systems and secure data handling.",
+   "paras": [
+    "39"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall establish a robust IT and Information Security Risk Management Framework"
+  },
+  {
+   "title": "Make staff and vendors follow security policies",
+   "plain": "All staff and service providers must comply with security and acceptable-use policies.",
+   "paras": [
+    "41"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank shall ensure that all staff members and service providers comply with the extant information security and acceptable-use policies as applicable to them."
+  },
+  {
+   "title": "Review security setup and policies yearly",
+   "plain": "Review security infrastructure and policies at least yearly and tackle phishing and spoofing.",
+   "paras": [
+    "42"
+   ],
+   "due": "At least annually",
+   "priority": "High",
+   "quote": "The bank shall review the security infrastructure and security policies at least annually, factoring in its own experiences and emerging threats and risks."
+  },
+  {
+   "title": "Rate inherent risk and evaluate controls",
+   "plain": "Rate inherent IT risk from low to very high and weigh controls such as oversight, skills, threat intelligence, information sharing and vendor management.",
+   "paras": [
+    "43",
+    "44",
+    "45"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Depending on the level of inherent risks, the bank shall identify its riskiness as low, moderate, high, and very high or adopt any other similar categorisation."
+  },
+  {
+   "title": "Keep an up-to-date asset inventory",
+   "plain": "Maintain a current inventory of data, applications, infrastructure, key staff and facilities with their criticality.",
+   "paras": [
+    "46"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall maintain an up-to-date inventory of information assets, including business and customer data / information, business applications, supporting IT infrastructure, key personnel and facilities (such as hardware, software, network devices, and services) indicating their business criticality."
+  },
+  {
+   "title": "Classify data and keep a data dictionary",
+   "plain": "Classify data by sensitivity, keep an enterprise data dictionary and protect data wherever it moves.",
+   "paras": [
+    "47",
+    "48",
+    "49"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank shall maintain enterprise data dictionary to enable the sharing of data among applications and information systems and promote a common understanding of data."
+  },
+  {
+   "title": "Have a data leak prevention strategy",
+   "plain": "Protect sensitive business and customer data on devices, in transit and in storage, including at vendor sites.",
+   "paras": [
+    "50",
+    "51"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall develop a comprehensive data loss / leakage prevention strategy to safeguard sensitive (including confidential) business and customer data / information."
+  },
+  {
+   "title": "Protect customer data held by vendors too",
+   "plain": "As owner of customer data, keep it confidential, accurate and available whether held by the bank or vendors.",
+   "paras": [
+    "52"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall ensure that the confidentiality of such custodial information is not compromised at any situation"
+  },
+  {
+   "title": "Enable remote wipe and lock on devices",
+   "plain": "Be able to manage, wipe and lock mobile devices and laptops remotely.",
+   "paras": [
+    "53"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank shall implement controls for remote management / wiping / locking of mobile devices including laptops."
+  },
+  {
+   "title": "Have a data migration policy",
+   "plain": "Set a migration process that keeps data complete and consistent, with audit trails and sign-offs at each stage.",
+   "paras": [
+    "54"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank shall put in place a data migration policy specifying a systematic process for data migration, ensuring data integrity, completeness, and consistency."
+  },
+  {
+   "title": "Block unauthorised software",
+   "plain": "Keep a central software inventory, control installations and block unauthorised software on all devices and clouds.",
+   "paras": [
+    "55",
+    "56"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall also have a mechanism to block / prevent and identify installation and running of unauthorised software / applications on such devices / systems."
+  },
+  {
+   "title": "Apply security patches quickly",
+   "plain": "Watch vendor and CERT-In advisories and apply patches fast, with an emergency process for actively exploited flaws.",
+   "paras": [
+    "57"
+   ],
+   "due": "Expeditiously",
+   "priority": "High",
+   "quote": "Where a patch / series of patches is / are released by the OEM / manufacturer / vendor to mitigate critical vulnerabilities that are actively exploited or widely reported, the bank shall have a mechanism to deploy such patches expeditiously, in accordance with its emergency patch management process."
+  },
+  {
+   "title": "Control security exceptions by policy",
+   "plain": "Set a policy for justifying, approving, timing and reviewing security exceptions at senior level.",
+   "paras": [
+    "58"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank shall put in place a policy specifying the justification for exceptions, duration of exceptions, process for granting exceptions, approving authority, and periodic review of granted exceptions"
+  },
+  {
+   "title": "Protect data centres physically",
+   "plain": "Secure DC and DR sites against natural and man-made threats and monitor environmental alarms.",
+   "paras": [
+    "59",
+    "60"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall put in place appropriate physical and environmental controls for securing location of critical assets including Data Centre (DC) and Disaster Recovery (DR) sites from natural and man-made threats."
+  },
+  {
+   "title": "Keep DC and DR sites far apart and watched",
+   "plain": "Place DC and DR sites far enough apart that one threat can't hit both, and keep both under e-surveillance.",
+   "paras": [
+    "61",
+    "62"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The DC and DR sites shall be geographically well separated so that both the sites are not affected by a similar threat associated to their location."
+  },
+  {
+   "title": "Assess IT capacity at least yearly",
+   "plain": "Check IT capacity needs at least yearly against peak use, current needs and future plans.",
+   "paras": [
+    "63",
+    "64"
+   ],
+   "due": "At least annually",
+   "priority": "Medium",
+   "quote": "On an annual or more frequent basis, the bank shall proactively assess capacity requirement of IT resources."
+  },
+  {
+   "title": "Apply secure baseline configurations",
+   "plain": "Document and apply secure baseline settings for all device types and review critical device configurations and patches periodically.",
+   "paras": [
+    "65",
+    "66"
+   ],
+   "due": "Periodically",
+   "priority": "High",
+   "quote": "The bank shall document and apply baseline security requirements / configurations to all categories of devices"
+  },
+  {
+   "title": "Allow only authorised, time-limited network access",
+   "plain": "Permit network access only through a defined, time-limited, audited process, with bank officials responsible.",
+   "paras": [
+    "67"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall clearly elucidate responsibility over such networks, which shall invariably rest with bank officials."
+  },
+  {
+   "title": "Keep a network diagram and device inventory",
+   "plain": "Maintain an up-to-date network diagram and a central inventory of connected devices, and configure them well.",
+   "paras": [
+    "68",
+    "69",
+    "70"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank shall prepare and maintain an up-to-date network architecture diagram at the organisation level including wired / wireless networks."
+  },
+  {
+   "title": "Secure Wi-Fi and block unknown devices",
+   "plain": "Secure wireless networks, let only compliant devices connect and automatically block unauthorised ones.",
+   "paras": [
+    "71",
+    "72",
+    "73"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall have mechanism to automatically identify unauthorised device connections to the bank’s network and block such connections."
+  },
+  {
+   "title": "Detect unusual activity and write SOPs",
+   "plain": "Detect and fix unusual activity on systems and devices, and have SOPs for major IT activities.",
+   "paras": [
+    "74",
+    "75"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank shall put in place mechanism to detect and remedy any unusual activities in systems, servers, network devices, and endpoints."
+  },
+  {
+   "title": "Use layered perimeter defences",
+   "plain": "Use firewalls, proxies, DMZs, IPS and IDS, and filter traffic in real time.",
+   "paras": [
+    "76"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Additionally, the bank shall establish robust mechanism for real-time filtering of inbound and outbound network traffic."
+  },
+  {
+   "title": "Support IPv6 on public systems",
+   "plain": "Make public-facing infrastructure able to handle IPv6 traffic.",
+   "paras": [
+    "77"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The bank shall enable its public facing IT infrastructure to handle Internet Protocol Version 6 (IPv6) traffic."
+  },
+  {
+   "title": "Build security into the app lifecycle",
+   "plain": "Secure every stage of the app lifecycle with secure coding, defined security requirements and separate dev, test and production.",
+   "paras": [
+    "78",
+    "79",
+    "80",
+    "81"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall properly segregate the development, test, and production environments."
+  },
+  {
+   "title": "Use threat modelling and go beyond OWASP Top 10",
+   "plain": "Guide development with threat modelling and defence in depth, and test beyond the OWASP Top 10.",
+   "paras": [
+    "82",
+    "83",
+    "84"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The scope of application security assessments shall be comprehensive and shall not be restricted to testing solely against the OWASP top 10 vulnerabilities."
+  },
+  {
+   "title": "Test app security throughout the lifecycle",
+   "plain": "Test web and mobile apps before and after go-live and after changes, in a production-like setup.",
+   "paras": [
+    "85"
+   ],
+   "due": "Periodically",
+   "priority": "High",
+   "quote": "The bank shall periodically conduct application security testing of web / mobile applications throughout their lifecycle (pre-implementation, post-implementation, and after changes) in an environment closely resembling or a replica of the production environment."
+  },
+  {
+   "title": "Use encrypted business containers on phones",
+   "plain": "Use encrypted, separated business apps on phones with remote wipe where needed.",
+   "paras": [
+    "86"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank shall implement measures to initiate a remote wipe on the containerised app, rendering the data unreadable, in case of requirement."
+  },
+  {
+   "title": "Get vendor support and source code",
+   "plain": "Bind vendors to support software by contract, obtain source code for critical apps or use escrow including updates.",
+   "paras": [
+    "88",
+    "89"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall obtain the source codes for all critical applications from its vendors."
+  },
+  {
+   "title": "Get vendor clean-code certificates",
+   "plain": "Get written confirmation from developers that apps are free of known flaws, malware and covert channels, and again after material changes.",
+   "paras": [
+    "91"
+   ],
+   "due": "After material changes",
+   "priority": "High",
+   "quote": "The bank shall obtain a certificate or a written confirmation from the application developer or vendor stating that the application is free of known vulnerabilities, malware, and any covert channels in the code."
+  },
+  {
+   "title": "Keep detailed audit logs",
+   "plain": "Every system touching sensitive data must keep audit trails with enough detail for audits, forensics and disputes.",
+   "paras": [
+    "92",
+    "93",
+    "94"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall ensure that every IT application / system that can access or affect critical or sensitive information has necessary audit logging capabilities and provides audit trails."
+  },
+  {
+   "title": "Monitor logs regularly",
+   "plain": "Regularly monitor audit trails and system logs to detect and recover from attacks, after agreeing log scope with stakeholders.",
+   "paras": [
+    "95",
+    "96"
+   ],
+   "due": "Regularly",
+   "priority": "High",
+   "quote": "The bank shall put in place a system for regularly monitoring the audit trails and system logs to detect, understand or recover from any unauthorised activity or attack."
+  },
+  {
+   "title": "Have change and patch management policies",
+   "plain": "Document change and patch processes with impact checks, approvals, timely rollout and rollback.",
+   "paras": [
+    "97",
+    "98",
+    "99",
+    "100"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall put in place documented policy(ies) and procedures for change and patch management"
+  },
+  {
+   "title": "Find the root cause of incidents and patch",
+   "plain": "Find the root cause of each incident and patch the weaknesses; check network access points and their patch levels.",
+   "paras": [
+    "101",
+    "102"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "As part of its threat mitigation strategy, the bank shall determine the root cause of any detected incident and implement necessary patches to address the vulnerabilities."
+  },
+  {
+   "title": "Grant access only for business need",
+   "plain": "Allow access only where there's a valid business need, and log and review privileged users' activity.",
+   "paras": [
+    "103",
+    "104"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Access to information assets shall be allowed only where a valid business need exists."
+  },
+  {
+   "title": "Protect credentials and remove local admin rights",
+   "plain": "Guard login credentials, encrypt data at rest and in transit, and remove admin rights from user machines except when needed.",
+   "paras": [
+    "105",
+    "106",
+    "107"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall disallow administrative rights on end-user workstations / PCs / laptops and provide access rights on a need-to-know basis and for specific duration when it is required following an established process."
+  },
+  {
+   "title": "Use central authentication and least privilege",
+   "plain": "Use a central authentication system with strong passwords, least privilege and separation of duties.",
+   "paras": [
+    "108"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall implement centralised authentication and authorisation system for accessing and administering applications, operating systems, databases, network and security devices / systems, point of connectivity (local / remote) including enforcement of strong password policy, and following the principle of least privileges and separation of duties."
+  },
+  {
+   "title": "Require MFA for privileged users",
+   "plain": "Use multi-factor authentication, mandatory for privileged users of critical systems and activities, and control admin access centrally.",
+   "paras": [
+    "109",
+    "110"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank, based on the risk assessment, shall implement two-factor or multi-factor authentication, including mandatory multi-factor authentication for privileged users of (i) critical information systems and (ii) critical activities."
+  },
+  {
+   "title": "Disable dormant accounts and watch logins",
+   "plain": "Limit invalid logins, deactivate dormant accounts and watch for unusual login patterns.",
+   "paras": [
+    "111",
+    "112"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank shall implement controls to minimise invalid logon counts and deactivate dormant accounts."
+  },
+  {
+   "title": "Secure remote working",
+   "plain": "Secure remote access, use MFA for critical systems, track remote devices and protect shared data.",
+   "paras": [
+    "113"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "implement multi-factor authentication for enterprise access (logical) to critical systems"
+  },
+  {
+   "title": "Let customers verify the bank on every channel",
+   "plain": "Verify customer identity across channels and let customers verify the bank is genuine, acting as identity provider for partners.",
+   "paras": [
+    "114",
+    "115"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank shall implement an authentication framework to ensure positive identity verification for customers accessing its services and to enable customers to verify the authenticity of the bank, across all delivery channels."
+  },
+  {
+   "title": "Secure email and use DMARC",
+   "plain": "Stop spoofing, look-alike domains, malicious attachments and spam, control attachment types and use DMARC.",
+   "paras": [
+    "116",
+    "117",
+    "118",
+    "119"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall implement Domain-based Message Authentication, Reporting, and Conformance (DMARC) solution for the email domains."
+  },
+  {
+   "title": "Ban removable media by default",
+   "plain": "Don't allow USB drives or other media unless authorised for a set use and time, scan them first, and restrict BYOD.",
+   "paras": [
+    "120",
+    "121",
+    "122",
+    "123"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "As a default rule, the bank shall not permit use of removable devices and media in the banking environment unless specifically authorised for defined use and duration of use."
+  },
+  {
+   "title": "Assess IT vendor risk",
+   "plain": "For IT vendors outside the outsourcing rules, assess risk and manage concentration, conflicts, single points of failure and supply chain risk.",
+   "paras": [
+    "125"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall, put in place appropriate vendor risk assessment process, and controls proportionate to the assessed risk and materiality"
+  },
+  {
+   "title": "Stay accountable for vendor security",
+   "plain": "The bank remains accountable for security in outsourced and partner setups and must do regular due diligence.",
+   "paras": [
+    "126",
+    "127",
+    "128",
+    "129"
+   ],
+   "due": "Regularly",
+   "priority": "High",
+   "quote": "The bank shall be accountable for ensuring appropriate management and assurance on security risks in outsourced and partner arrangements."
+  },
+  {
+   "title": "Keep audit and RBI inspection rights in vendor contracts",
+   "plain": "Vendor agreements must let the bank audit and RBI inspect, with RBI able to reach all information resources.",
+   "paras": [
+    "130",
+    "131",
+    "132"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall necessarily enter into an agreement with the service provider that amongst others provides for right to audit by the bank and right of RBI / persons authorised by it to perform inspection."
+  },
+  {
+   "title": "Follow data location rules and vet vendor staff",
+   "plain": "Follow rules on where infrastructure sits and cross-border data, and require background checks and NDAs for vendor staff.",
+   "paras": [
+    "133",
+    "134"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Background checks, non-disclosure and security policy compliance agreements shall be mandated for all third-party service providers."
+  },
+  {
+   "title": "Put baseline cyber controls into ATM switch provider contracts",
+   "plain": "Contracts with ATM switch service providers must require baseline controls such as changed default passwords, MFA, network segregation, logging, VA/PT, incident reporting, a SOC and PCI standards.",
+   "paras": [
+    "135",
+    "136",
+    "137"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Controls at paragraph 135 shall be suitably factored in the contract agreement signed with the third-party Switch ASPs."
+  },
+  {
+   "title": "Make ATM switch providers report incidents and share test reports",
+   "plain": "Switch providers must tell the bank about cyber incidents on time and share VA/PT reports with the bank or RBI on request.",
+   "paras": [
+    "137(18)",
+    "137(20)"
+   ],
+   "due": "On a timely basis",
+   "priority": "High",
+   "quote": "This shall include, among other things, informing the bank about any cyber incident occurring in respect of the bank on a timely basis to mitigate the risk at the earliest as well as to meet extant regulatory requirements."
+  },
+  {
+   "title": "Pass RBI instructions on to ATM switch providers",
+   "plain": "Share RBI's circulars, advisories and alerts for the ATM switch setup with the providers so they comply.",
+   "paras": [
+    "138"
+   ],
+   "due": "From time to time",
+   "priority": "Medium",
+   "quote": "The bank shall share the regulatory instructions (including circulars / advisories / alerts) issued from time to time, as applicable to the ATM Switch ecosystem, with the ASPs for necessary compliance."
+  },
+  {
+   "title": "Use strong, current encryption",
+   "plain": "Use strong keys, algorithms and protocols from accepted standards that are not deprecated or known to be weak.",
+   "paras": [
+    "139"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall adopt internationally accepted and published standards that are not deprecated / demonstrated to be insecure / vulnerable"
+  },
+  {
+   "title": "No manual changes to data between critical apps",
+   "plain": "Data moving between critical apps must flow through tested, automated straight-through processing with no manual edits.",
+   "paras": [
+    "140",
+    "141"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "the bank shall ensure that there is no manual intervention or manual modification in data while it is being transferred from one process to another or from one application to another, in respect of critical applications."
+  },
+  {
+   "title": "Set up a Cyber Security Operations Centre",
+   "plain": "Run a SOC for continuous monitoring and keep up to date on new threats.",
+   "paras": [
+    "142"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall set up a CSOC to ensure continuous surveillance and keep itself regularly updated on the latest nature of emerging cyber threats."
+  },
+  {
+   "title": "Defend against malware everywhere",
+   "plain": "Use anti-malware with behaviour detection on all devices and gateways, managed centrally, and whitelist websites.",
+   "paras": [
+    "143",
+    "144",
+    "145"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall build a robust defence against the installation, spread, and execution of malicious code at multiple points in its environment."
+  },
+  {
+   "title": "Consider secure web gateways that scan HTTPS",
+   "plain": "Think about using secure web gateways that can deep scan traffic, including HTTPS.",
+   "paras": [
+    "146"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The bank shall consider implementing secure web gateways with capability to deep scan network packets including secure Hypertext Transfer Protocol Secure (HTTPS) traffic passing through the web / internet gateway."
+  },
+  {
+   "title": "Subscribe to anti-phishing takedown services",
+   "plain": "Use outside services to find and take down phishing sites and fake apps.",
+   "paras": [
+    "147"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall subscribe to anti-phishing / anti-rogue app services from external service providers for identifying and taking down phishing websites / rogue applications."
+  },
+  {
+   "title": "Run VA every 6 months and PT every 12 months",
+   "plain": "For critical and customer-facing systems, run vulnerability assessments at least every six months and penetration tests at least every 12 months, across their lifecycle.",
+   "paras": [
+    "148",
+    "149",
+    "150"
+   ],
+   "due": "VA six-monthly, PT yearly",
+   "priority": "High",
+   "quote": "For critical information systems and / or those in the DMZ having customer interface, VA shall be conducted at least once in every six months and PT at least once in 12 months."
+  },
+  {
+   "title": "Test on production after go-live",
+   "plain": "Run post-go-live VA/PT on production; if testing elsewhere, match production and record any gap approved by the security committee.",
+   "paras": [
+    "151"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In the post-implementation (of IT project / system upgrade) scenario, the VA / PT shall be performed on the production environment."
+  },
+  {
+   "title": "Fix vulnerabilities within set timelines",
+   "plain": "Fix found vulnerabilities in a time-bound way and stop known ones coming back.",
+   "paras": [
+    "152"
+   ],
+   "due": "Time-bound",
+   "priority": "High",
+   "quote": "The bank shall ensure to fix the identified vulnerabilities and associated risks in a time-bound manner by undertaking requisite corrective measures"
+  },
+  {
+   "title": "Document the VA/PT approach, cloud included",
+   "plain": "Write down the scope, coverage and scoring method for VA/PT, including cloud-hosted systems.",
+   "paras": [
+    "153"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank shall put in place a documented approach for conduct of VA / PT covering the scope, coverage, vulnerability scoring mechanism (e.g., Common Vulnerability Scoring System) and all other aspects."
+  },
+  {
+   "title": "Use independent, qualified VA/PT auditors",
+   "plain": "Use trained, independent experts, check their skills when hiring or renewing, define the scope and review their performance.",
+   "paras": [
+    "154",
+    "155",
+    "156",
+    "157",
+    "158"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "VA / PT shall be conducted by appropriately trained and independent information security experts / auditors."
+  },
+  {
+   "title": "Report VA/PT closure every quarter",
+   "plain": "Audit and senior management track VA/PT findings, and closure status goes to the IT and security committees at least quarterly.",
+   "paras": [
+    "159",
+    "160"
+   ],
+   "due": "At least quarterly",
+   "priority": "High",
+   "quote": "The status of the closure of the VA / PT observations shall be put to the ITSC and ISC at least on a quarterly basis."
+  },
+  {
+   "title": "Consider red teaming",
+   "plain": "The bank may run red team exercises that simulate attackers to test its defences.",
+   "paras": [
+    "161"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The bank may conduct red teaming exercises to identify the vulnerabilities and the business risk"
+  },
+  {
+   "title": "Keep a BCP and DR policy on best practice",
+   "plain": "Base the continuity and DR policy on standards like ISO 22301 and design it for quick, secure recovery after cyber attacks.",
+   "paras": [
+    "162",
+    "163"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The BCP and DR policy shall adopt best practices (e.g., ISO 22301) to guide its actions in reducing the likelihood or impact of disruptive incidents and maintaining business continuity."
+  },
+  {
+   "title": "Run DR drills at least half-yearly",
+   "plain": "Drill DR for critical systems at least every six months, fix major issues before the next cycle, and run a full working day from the DR site.",
+   "paras": [
+    "164",
+    "165",
+    "166"
+   ],
+   "due": "At least half-yearly",
+   "priority": "High",
+   "quote": "Periodicity of DR drills for critical information systems shall be at least on a half-yearly basis and for other information systems, as per the bank’s risk assessment."
+  },
+  {
+   "title": "Test continuity plans and backups",
+   "plain": "Test BCP and DR under different scenarios, back up data and restore it periodically to check it works.",
+   "paras": [
+    "167",
+    "168"
+   ],
+   "due": "Periodically",
+   "priority": "High",
+   "quote": "The bank shall backup data and periodically restore such backed-up data to check its usability."
+  },
+  {
+   "title": "Meet RTO and RPO targets",
+   "plain": "Design DR to meet recovery time and point objectives, aim for near-zero RPO on critical systems and document data reconciliation if RPO isn't zero.",
+   "paras": [
+    "169",
+    "170",
+    "171"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall prioritise achieving minimal RTO (as approved by the bank’s ITSC) and a near zero RPO for critical information systems."
+  },
+  {
+   "title": "Keep DC and DR identical",
+   "plain": "Configurations and patches at the main and DR sites must match.",
+   "paras": [
+    "172"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall ensure that the configurations of information systems and deployed security patches at the DC and DR are identical."
+  },
+  {
+   "title": "Test resilience with vendors and partners",
+   "plain": "Ensure continuity on connected vendor and partner systems and prove it with joint resilience tests that meet the bank's RTO.",
+   "paras": [
+    "173",
+    "188"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall ensure BCP and DR capabilities on critical interconnected systems and networks including those of vendors and partners."
+  },
+  {
+   "title": "Have a cyber incident response policy",
+   "plain": "Set a policy covering how incidents are classified, who handles them, reporting, communication, containment, threat sharing, review and testing.",
+   "paras": [
+    "174"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall put in place cyber incident response and recovery management policy and related procedures"
+  },
+  {
+   "title": "Train incident handlers and keep plans current",
+   "plain": "Give specialised training to incident staff and keep improving response plans from lessons learnt.",
+   "paras": [
+    "175",
+    "176",
+    "177"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank shall provide specialised training to the personnel handling cyber incidents."
+  },
+  {
+   "title": "Plan for ransomware and DDoS",
+   "plain": "Document and share strategies for advanced attacks such as ransomware, data destruction and DDoS, and quarantine affected systems.",
+   "paras": [
+    "178",
+    "179"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall document and communicate strategies to respond to advanced attacks such as ransomware / cyber extortion, data destruction, and DDoS."
+  },
+  {
+   "title": "Analyse incidents for root cause",
+   "plain": "Analyse each incident's severity, impact and cause, using forensics if needed, and take corrective steps.",
+   "paras": [
+    "180"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall analyse cyber incidents (including through forensic analysis, if necessary) for their severity, impact, and root cause."
+  },
+  {
+   "title": "Report cyber incidents to RBI within six hours",
+   "plain": "Report cyber incidents on RBI's DAKSH platform within six hours of spotting them, and also tell CERT-In.",
+   "paras": [
+    "181"
+   ],
+   "due": "Within six hours of detection",
+   "priority": "High",
+   "quote": "The bank shall report cyber incidents within six hours of detection on DAKSH platform"
+  },
+  {
+   "title": "Escalate incidents to the Board and customers",
+   "plain": "Have clear plans to escalate incidents to the Board, senior management and customers as needed.",
+   "paras": [
+    "182"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall have clear communication plans for escalation and reporting the incidents to the Board and Senior Management as well as to customers, as required."
+  },
+  {
+   "title": "Share threat information",
+   "plain": "The bank may join the CISO forum and share threat intelligence, and must coordinate and share threat information with agencies and industry.",
+   "paras": [
+    "183",
+    "184",
+    "185"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank shall establish appropriate arrangements for external coordination and information sharing"
+  },
+  {
+   "title": "Join cyber drills and improve recovery",
+   "plain": "Learn from incidents and drills, join CERT-In and IDRBT cyber drills, test crisis communication and align the SOC, incident response and forensics.",
+   "paras": [
+    "186",
+    "187",
+    "189",
+    "190"
+   ],
+   "due": "Periodically",
+   "priority": "Medium",
+   "quote": "The bank shall periodically and actively participate in cyber drills and related simulation exercises conducted under the aegis of institutions / agencies such as Cert-IN and IDRBT."
+  },
+  {
+   "title": "Keep a Cyber Crisis Management Plan",
+   "plain": "Document a crisis plan under the Board-approved cyber framework covering detection, containment, response and recovery for threats like zero-day, DDoS, ransomware and phishing.",
+   "paras": [
+    "191",
+    "192"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall document a Cyber Crisis Management Plan (CCMP) which shall be part of the overall Board approved framework in cybersecurity."
+  },
+  {
+   "title": "Track cyber and IT metrics",
+   "plain": "Set KPIs and KRIs, recovery metrics including RTO and RPO for critical systems, IT performance scorecards and indicators of cyber readiness.",
+   "paras": [
+    "193",
+    "194",
+    "195",
+    "196"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank shall develop a comprehensive set of metrics that provide for prospective and retrospective measures, like key performance indicators and key risk indicators."
+  },
+  {
+   "title": "Build security awareness among staff and partners",
+   "plain": "Share security policies with staff, vendors and partners, train key staff, encourage reporting and check awareness periodically.",
+   "paras": [
+    "197",
+    "198",
+    "199",
+    "200",
+    "201"
+   ],
+   "due": "Periodically",
+   "priority": "Medium",
+   "quote": "The bank shall evaluate the awareness level of employees periodically."
+  },
+  {
+   "title": "Train new staff, managers and the Board",
+   "plain": "Make cyber awareness mandatory for new recruits, train lower and middle managers every year, and train Board and senior management yearly.",
+   "paras": [
+    "202",
+    "203"
+   ],
+   "due": "Annually",
+   "priority": "High",
+   "quote": "The bank shall also provide annual training to all Board members and Senior Management on IT and cybersecurity risks and evolving best practices."
+  },
+  {
+   "title": "Educate customers on cyber risk",
+   "plain": "Raise customer awareness, act on phishing reports and warn customers never to share passwords, OTPs or PINs.",
+   "paras": [
+    "204",
+    "205",
+    "206",
+    "207"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank shall educate the customers about the risks and consequences of sharing their login credentials, passwords, One-Time Passwords (OTPs), Personal Identification Numbers (PINs), and other authentication information."
+  },
+  {
+   "title": "Monitor transactions by risk",
+   "plain": "Use risk-based transaction monitoring across all channels as part of fraud risk management.",
+   "paras": [
+    "208"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall implement risk-based transaction monitoring or surveillance process as part of fraud risk management system across all delivery channels."
+  },
+  {
+   "title": "Alert customers on large transfers",
+   "plain": "Tell customers through another channel about every payment above a value the customer sets.",
+   "paras": [
+    "209"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall notify the customer, through alternate communication channels, of all payment or fund transfer transactions above a specified value determined by the customer."
+  },
+  {
+   "title": "Keep forensics and DDoS help on standby",
+   "plain": "Have forensic investigation and DDoS mitigation support ready to call on.",
+   "paras": [
+    "210"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank shall have support / arrangement for network forensics / forensic investigation / DDoS mitigation services on standby."
+  },
+  {
+   "title": "Set a governance framework for the SOC",
+   "plain": "Set up the SOC to fit the bank's risk and size, brief the Board and IT committee on threats and use dashboards and metrics.",
+   "paras": [
+    "211",
+    "212"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall put in place a framework for establishment and operation of a Cyber Security Operations Centre (CSOC)"
+  },
+  {
+   "title": "Give the SOC strong detection tools",
+   "plain": "Collect and correlate logs in a SIEM, watch dashboards, raise alerts and support root cause, IOCs, malware analysis and honeypots.",
+   "paras": [
+    "213",
+    "214",
+    "215",
+    "217",
+    "218"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The CSOC shall ensure proactive monitoring and management capabilities with sophisticated tools for detection, quick response, and sound analytics."
+  },
+  {
+   "title": "Define the SOC's duties and architecture",
+   "plain": "Make the SOC handle monitoring, response, forensics and coordination, with a scalable, highly available design.",
+   "paras": [
+    "216",
+    "219"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank shall ensure that the CSOC’s solution architecture deployed addresses the performance and scalability requirements in addition to high availability"
+  },
+  {
+   "title": "Staff the SOC around the clock",
+   "plain": "Run 24x7 Level 1 monitoring with Level 2 and Level 3 experts, and plan hiring, training, pay and metrics for SOC staff.",
+   "paras": [
+    "220",
+    "221",
+    "222"
+   ],
+   "due": "24x7",
+   "priority": "High",
+   "quote": "The bank shall put in place appropriate mechanisms to determine staffing requirements for continuous monitoring on 24x7 basis."
+  },
+  {
+   "title": "Audit Committee to act on critical IT issues",
+   "plain": "The Audit Committee oversees IS audit and gives management direction on critical IT, security and cyber issues.",
+   "paras": [
+    "223",
+    "225"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The ACB shall review critical issues highlighted related to IT / information security / cybersecurity and provide appropriate direction and guidance to the bank’s Management."
+  },
+  {
+   "title": "Have an IS audit policy reviewed yearly",
+   "plain": "Set an IS audit policy approved by the Audit Committee and reviewed at least yearly.",
+   "paras": [
+    "224"
+   ],
+   "due": "At least annually",
+   "priority": "High",
+   "quote": "The ACB shall approve the policy and review it at least annually."
+  },
+  {
+   "title": "Staff IS audit with skilled people",
+   "plain": "Have a separate IS audit function or skilled resources in internal audit; the bank stays accountable when using outside auditors.",
+   "paras": [
+    "226"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank shall have a separate IS Audit function or resources who possess required professional skills and competence within the Internal Audit function."
+  },
+  {
+   "title": "Plan IS audits by risk",
+   "plain": "Plan IS audits on a risk basis and consider continuous auditing for critical systems.",
+   "paras": [
+    "227",
+    "228"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank shall carry out IS Audit planning by adopting a risk-based audit approach."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under Section 35A of the Banking Regulation Act, 1949, so failing to follow them can lead to action by RBI under that Act.",
+   "paras": [
+    "Preamble"
+   ]
+  },
+  {
+   "text": "Repealing the earlier cybersecurity and IT governance instructions does not wipe out any penalty, forfeiture or punishment already incurred under them, and action on them can still be taken.",
+   "paras": [
+    "230"
+   ]
+  }
+ ]
+}

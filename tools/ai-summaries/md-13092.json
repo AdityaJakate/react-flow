@@ -1,0 +1,1111 @@
+{
+ "code": "md-13092",
+ "summary": [
+  "These directions of November 28, 2025, updated to April 1, 2026, set how the bank prepares and presents its financial statements and what it must disclose in the Notes to Accounts.",
+  "The bank prepares accounts in the Third Schedule forms, follows the Accounting Standards with RBI's guidance on specific standards, and discloses capital, investments, frauds, exposures, derivatives, complaints, penalties, remuneration and business ratios with prior year figures.",
+  "It must also prepare consolidated statements and send them to RBI within a month, provide for unreconciled inter-branch and Nostro entries, transfer at least 25 per cent of profit to Statutory Reserve, follow fraud provisioning rules and avoid window dressing."
+ ],
+ "whatChanged": "Amended with effect from April 1, 2026, so the bank must state in its annual report that deposit insurance premium was paid to DICGC on time, and disclose it if it was not.",
+ "obligations": [
+  {
+   "title": "Prepare the balance sheet and P&L in Third Schedule forms",
+   "plain": "Prepare the yearly balance sheet and profit and loss account for all business as on the last working day, in the forms in the Third Schedule (Annex I).",
+   "paras": [
+    "4"
+   ],
+   "due": "Last working day of the year",
+   "priority": "High",
+   "quote": "a bank shall in respect of all business transacted by it prepare a balance sheet and profit and loss account as on the last working day of the year or the period, as the case may be, in the Forms set out in the Third Schedule of the Banking Regulation Act, 1949."
+  },
+  {
+   "title": "Follow the compilation instructions for the accounts",
+   "plain": "Compile the balance sheet and profit and loss account using the general instructions set out in these directions.",
+   "paras": [
+    "5"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank shall follow the general instructions for the compilation of balance sheet and profit and loss account as specified in subparagraph (1) below."
+  },
+  {
+   "title": "Comply strictly with the notified Accounting Standards",
+   "plain": "Follow the Accounting Standards under the Companies (Accounting Standards) Rules, 2021, subject to RBI's own directions.",
+   "paras": [
+    "5"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall ensure strict compliance with the Accounting Standards notified under the Companies (Accounting Standards) Rules, 2021, as amended from time to time, subject to Directions / Guidelines issued by the RBI."
+  },
+  {
+   "title": "Apply AS 5 to prior period items above one per cent",
+   "plain": "Treat a prior period income or expense item as material, and follow AS 5 for it, if it is more than one per cent of total income or expenditure, or of net profit or loss.",
+   "paras": [
+    "6(1)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "all banks should ensure compliance with the provisions of the Accounting Standard in respect of any item of prior period income or prior period expenditure which exceeds one per cent of the total income / total expenditure of the bank if the income / expenditure is reckoned on a gross basis or one per cent of the net profit before taxes or net losses, as the case may be if the income is reckoned net of costs."
+  },
+  {
+   "title": "Show the impact of prior period items in Notes on Accounts",
+   "plain": "Because Form B has no line for it, disclose the effect of prior period items in the Notes on Accounts where needed.",
+   "paras": [
+    "6(1)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "such disclosures, wherever warranted, may be made in the ‘Notes on Accounts’ to the balance sheet of a bank."
+  },
+  {
+   "title": "Not booking income on bad loans is not an audit qualification",
+   "plain": "Following RBI's rules and not recognising income on non-performing advances and investments should not lead the auditor to qualify the accounts.",
+   "paras": [
+    "6(2)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Non-recognition of income by the bank in case of non-performing advances and non-performing investments, in compliance with the regulatory prescriptions of the RBI, shall not attract a qualification by the statutory auditors"
+  },
+  {
+   "title": "Record foreign currency deals at the transaction date rate",
+   "plain": "Where the bank can, record foreign currency transactions at the exchange rate on the day of the transaction, as AS 11 requires.",
+   "paras": [
+    "6(3)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank, which is in a position to apply the exchange rate prevailing on the date of the transaction for recording the foreign currency transactions as required under AS 11 shall comply with the requirements."
+  },
+  {
+   "title": "Use FEDAI's weekly average rate where it is close enough",
+   "plain": "Transactions not yet recorded in rupees, or recorded at a notional rate, can use the previous week's FEDAI weekly average closing rate if it approximates the actual rate.",
+   "paras": [
+    "6(3)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "shall now be recorded at the date of the transaction by using the weekly average closing rate of the preceding week, published by FEDAI, if the same approximates the actual rate at the date of the transaction."
+  },
+  {
+   "title": "Use the actual closing rate when the weekly average differs by over 3.5%",
+   "plain": "If the weekly average rate differs from the transaction day rate by more than three and a half per cent, use that day's closing rate.",
+   "paras": [
+    "6(3)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "If the weekly average closing rate of the preceding week does not approximate the actual rate at the date of the transaction, the closing rate at the date of the transaction shall be used."
+  },
+  {
+   "title": "Build systems to record transactions at the actual day's rate",
+   "plain": "The bank is encouraged to equip itself to record foreign currency transactions at the rate on the transaction date.",
+   "paras": [
+    "6(3)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "A bank is encouraged to equip itself to record the foreign currency transactions at the exchange rate prevailing on the date of the transaction."
+  },
+  {
+   "title": "Use FEDAI's last closing spot rate as the closing rate",
+   "plain": "For AS 11, the closing rate is the last closing spot rate announced by FEDAI for the accounting period.",
+   "paras": [
+    "6(3)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "closing rate to be applied for the purposes of AS 11 (revised 2003) for the relevant accounting period would be the last closing spot rate of exchange announced by FEDAI for that accounting period."
+  },
+  {
+   "title": "Report three business segments under AS 17",
+   "plain": "Use Treasury, Retail Banking and Other banking operations as the business segments in segment reporting.",
+   "paras": [
+    "6(4)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The business segments will be ‘Treasury’, ‘Retail Banking’ and ‘Other banking operations’."
+  },
+  {
+   "title": "Allocate expenses to segments consistently",
+   "plain": "Use the bank's own reasonable and consistent method to allocate expenditure among segments.",
+   "paras": [
+    "6(4)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "A bank shall adopt their own methods, on a reasonable and consistent basis, for allocation of expenditure among the segments."
+  },
+  {
+   "title": "Put the whole investment portfolio in the Treasury segment",
+   "plain": "Report the entire investment portfolio under the Treasury segment.",
+   "paras": [
+    "6(4)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "‘Treasury’ shall include the entire investment portfolio."
+  },
+  {
+   "title": "Report extra segments that meet the AS 17 test",
+   "plain": "Show additional segments within Other Banking Business where they meet the AS 17 quantitative criterion.",
+   "paras": [
+    "6(4)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "a bank shall report additional segments within ‘Other Banking Business’ which meet the quantitative criterion prescribed in the AS 17 for identifying reportable segments."
+  },
+  {
+   "title": "Disclose related parties where control exists",
+   "plain": "Disclose the name and nature of a related party relationship where control exists, even if there were no transactions.",
+   "paras": [
+    "6(5)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The name and nature of related party relationship shall be disclosed, irrespective of whether there have been transactions, where control exists within the meaning of the Standard."
+  },
+  {
+   "title": "Disclose only the relationship for a single related party",
+   "plain": "Where a related party category has only one entity, disclose only the relationship, to protect customer confidentiality.",
+   "paras": [
+    "6(5)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "a bank need not disclose any details pertaining to that related party other than the relationship with that related party."
+  },
+  {
+   "title": "Account for associates by the equity method in CFS",
+   "plain": "Account for investments in associates in the consolidated statements under the equity method, subject to the Standard's exceptions.",
+   "paras": [
+    "6(6)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The Standard requires that an investment in an associate shall be accounted for in CFS under the equity method subject to certain exceptions."
+  },
+  {
+   "title": "Judge associate status by influence, not just shareholding",
+   "plain": "Debt converted to equity above 20 per cent need not make an associate if the bank's rights are only protective; the test is intent to exercise significant influence.",
+   "paras": [
+    "6(6)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "the test shall not be merely the proportion of investment but the intention to acquire the power to exercise significant influence."
+  },
+  {
+   "title": "Branch mergers are not discontinuing operations",
+   "plain": "Moving assets and liabilities between the bank's own branches on merger or closure does not fall under AS 24.",
+   "paras": [
+    "6(7)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "this Accounting Standard will not be applicable to merger / closure of branches of a bank by transferring the assets / liabilities to the other branches of the same bank."
+  },
+  {
+   "title": "Apply AS 25 recognition rules to quarterly reports",
+   "plain": "AS 25 is not mandatory for listed banks' quarterly reporting, but its recognition and measurement principles must still be followed.",
+   "paras": [
+    "6(8)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The recognition and measurement principles laid down under AS 25 shall however, be complied with in respect of such quarterly reports."
+  },
+  {
+   "title": "Seek exemption before paying dividend while holding intangibles",
+   "plain": "Intangible assets carried in the books bar dividends under section 15(1), so get Central Government exemption before paying one.",
+   "paras": [
+    "6(9)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank desirous of paying dividend while carrying any intangible assets in its books must seek exemption from section 15(1) of the Banking Regulation Act, 1949 from the Central Government."
+  },
+  {
+   "title": "Apply AS 27 to joint operations and joint assets",
+   "plain": "For jointly controlled operations and assets, apply AS 27 in both solo and consolidated statements.",
+   "paras": [
+    "6(10)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "In respect of joint ventures in the form of jointly controlled operations and jointly controlled assets, this Accounting Standard is applicable for both solo financial statements as well as CFS."
+  },
+  {
+   "title": "Show joint venture investments in solo accounts per RBI rules",
+   "plain": "Reflect investments in jointly controlled entities in solo statements as per RBI guidelines, since AS 13 does not apply to banks.",
+   "paras": [
+    "6(10)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "such investment is to be reflected in the solo financial statements of the bank as per guidelines prescribed by RBI since AS 13 does not apply to banks."
+  },
+  {
+   "title": "Apply AS 28 impairment mainly to fixed assets",
+   "plain": "AS 28 does not apply to investments, loans and other financial assets, and generally applies to the bank's fixed assets.",
+   "paras": [
+    "6(10)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "the Standard shall not apply to inventories, investments, and other financial assets such as loans and advances, and shall generally be applicable to a bank in so far as it relates to fixed assets."
+  },
+  {
+   "title": "Make the Chapter III disclosures in Notes to Accounts",
+   "plain": "Disclose the information in this chapter in the Notes to Accounts of the financial statements.",
+   "paras": [
+    "7"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall disclose information as specified in this chapter in the ‘Notes to Accounts’ of the financial statements."
+  },
+  {
+   "title": "Make extra disclosures where material",
+   "plain": "Disclose additional items in the Notes to Accounts where they are material.",
+   "paras": [
+    "8"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank shall make additional disclosures where material."
+  },
+  {
+   "title": "Show accounting policies and notes as separate schedules",
+   "plain": "Present the significant accounting policies and the Notes to Accounts as separate schedules.",
+   "paras": [
+    "9"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In addition to the Schedules to the balance sheet, a summary of ‘significant accounting policies’ and ‘Notes to Accounts’ shall be disclosed as separate Schedules."
+  },
+  {
+   "title": "Give at least the minimum disclosures in Notes to Accounts",
+   "plain": "Furnish at least the listed information in the Notes to Accounts.",
+   "paras": [
+    "10"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall, at the minimum, furnish the following information in the ‘Notes to Accounts’."
+  },
+  {
+   "title": "Check permissibility separately from the templates",
+   "plain": "An item appearing in a disclosure template does not mean it is permitted; check the statutory and regulatory rules.",
+   "paras": [
+    "10"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "the bank shall refer to the extant statutory and regulatory requirements while determining the permissibility or otherwise of an activity or transaction."
+  },
+  {
+   "title": "Disclose previous year comparatives",
+   "plain": "Give previous period figures for every amount reported in the current statements, and comparative narrative where relevant.",
+   "paras": [
+    "10"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall disclose comparative information in respect of the previous period for all amounts reported in the current period’s financial statements."
+  },
+  {
+   "title": "Disclose the composition of regulatory capital",
+   "plain": "Show CET 1, Additional Tier 1, Tier 2, total capital, risk weighted assets, capital ratios, leverage ratio and capital raised in the year.",
+   "paras": [
+    "10(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Composition of regulatory capital"
+  },
+  {
+   "title": "Disclose any draw down from reserves",
+   "plain": "State the amount of and reason for any withdrawal from reserves.",
+   "paras": [
+    "10(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Suitable disclosures mentioning the amount and the rationale for withdrawal shall be made regarding any draw down from reserves."
+  },
+  {
+   "title": "Disclose the maturity pattern of assets and liabilities",
+   "plain": "Show deposits, advances, investments, borrowings and foreign currency items by maturity bucket.",
+   "paras": [
+    "10(2)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Maturity pattern of certain items of assets and liabilities"
+  },
+  {
+   "title": "Disclose the composition of the investment portfolio",
+   "plain": "Show investments in India and abroad by category, at cost and fair value, with provisions.",
+   "paras": [
+    "10(3)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Composition of investment portfolio"
+  },
+  {
+   "title": "Disclose the fair value hierarchy of investments",
+   "plain": "Show AFS and FVTPL investments carried at fair value by Level 1, 2 and 3.",
+   "paras": [
+    "10(3)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Fair value hierarchy of investment portfolio measured at fair value on balance sheet"
+  },
+  {
+   "title": "Disclose gains and losses on Level 3 instruments",
+   "plain": "Show Level 3 gains and losses in AFS-Reserve and P&L, leaving out assets valued at FBIL or FIMMDA prices.",
+   "paras": [
+    "10(3)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "This disclosure shall exclude Level 3 assets where the valuation of the asset is the price declared by FBIL / FIMMDA for that asset."
+  },
+  {
+   "title": "Disclose sales out of HTM",
+   "plain": "Disclose sales from the HTM category in the notes in the given format.",
+   "paras": [
+    "10(3)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Details of sales made out of HTM shall be disclosed in the notes to accounts of the financial statements"
+  },
+  {
+   "title": "Keep HTM sales within five per cent a year",
+   "plain": "Sales out of HTM in a year, apart from exempt situations, must not exceed five per cent of the opening HTM carrying value.",
+   "paras": [
+    "10(3)"
+   ],
+   "due": "Each financial year",
+   "priority": "High",
+   "quote": "In any financial year, the carrying value of investments sold out of HTM shall not exceed five percent of the opening carrying value of the HTM portfolio."
+  },
+  {
+   "title": "Disclose reclassifications between investment categories",
+   "plain": "When investments move between categories, disclose the details and the adjustments in the notes.",
+   "paras": [
+    "10(3)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "it shall disclose the details of such reclassification including the reclassification adjustments in the notes to the financial statements."
+  },
+  {
+   "title": "Disclose movement in NPI provisions and the IFR",
+   "plain": "Show opening and closing NPI provisions and Investment Fluctuation Reserve, and the IFR as a share of AFS and FVTPL investments.",
+   "paras": [
+    "10(3)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Movement of provisions for non-performing investments (NPIs) and investment fluctuation reserve"
+  },
+  {
+   "title": "Disclose non-performing non-SLR investments",
+   "plain": "Show opening balance, additions, reductions, closing balance and provisions for non-performing non-SLR investments.",
+   "paras": [
+    "10(3)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Non-performing non-SLR investments"
+  },
+  {
+   "title": "Disclose the issuer composition of non-SLR investments",
+   "plain": "Show non-SLR investments by issuer type, with private placement, below investment grade, unrated and unlisted amounts, matching Schedule 8.",
+   "paras": [
+    "10(3)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "the Total under column 3 shall match with the sum of total of Investments included under the following categories in Schedule 8 to the balance sheet"
+  },
+  {
+   "title": "Disclose repo and reverse repo transactions",
+   "plain": "Show minimum, maximum, daily average and year-end repo and reverse repo amounts at face and market value.",
+   "paras": [
+    "10(3)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Repo transactions (in face value and market value terms)"
+  },
+  {
+   "title": "Disclose Government securities lending transactions",
+   "plain": "Show securities lent, borrowed and placed or received as collateral under GSL, for both years.",
+   "paras": [
+    "10(3)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Government Security Lending (GSL) transactions (in market value terms)"
+  },
+  {
+   "title": "Disclose frauds and fraud provisions",
+   "plain": "Show the number and amount of frauds, the provision made and any unamortised provision debited to other reserves.",
+   "paras": [
+    "10(4)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall disclose details the number and amount of frauds as well as the provisioning thereon"
+  },
+  {
+   "title": "Disclose exposure to the capital market",
+   "plain": "Show direct equity and similar investments and total capital market exposure.",
+   "paras": [
+    "10(5)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Exposure to capital market"
+  },
+  {
+   "title": "Use ECGC's seven risk categories for country exposure",
+   "plain": "Until internal ratings are in place, classify and provide for country risk using ECGC's seven categories.",
+   "paras": [
+    "10(5)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Till a bank moves over to internal rating systems, it shall use the seven-category classification followed by Export Credit Guarantee Corporation of India Ltd. (ECGC) for the purpose of classification and making provisions for country risk exposures."
+  },
+  {
+   "title": "State when there is no country risk exposure",
+   "plain": "If there was no country risk exposure in either year, the table may be left out with a statement saying so.",
+   "paras": [
+    "10(5)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "If a bank has no exposure to country risk in both the current and previous year, it may omit disclosure of the table while mentioning that it has no exposure to country risk."
+  },
+  {
+   "title": "Disclose intra-group exposures",
+   "plain": "Show total and top 20 intra-group exposures, their share of total customer exposure and any limit breaches, with previous year figures.",
+   "paras": [
+    "10(6)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank shall make the following disclosures for the current year with comparatives for the previous year"
+  },
+  {
+   "title": "Disclose the derivative portfolio by level",
+   "plain": "Show mark to market assets, liabilities and gains for interest rate, exchange rate and other derivatives by Level 1, 2 and 3.",
+   "paras": [
+    "10(7)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Details of derivative portfolio"
+  },
+  {
+   "title": "Disclose the nature and terms of swaps",
+   "plain": "Disclose swap terms, credit and market risk and the accounting policy, along with notional principal and fair value.",
+   "paras": [
+    "10(7)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Nature and terms of the swaps including information on credit and market risk and the accounting policies adopted for recording the swaps shall also be disclosed."
+  },
+  {
+   "title": "Disclose exchange traded interest rate derivatives",
+   "plain": "Show notional amounts undertaken and outstanding, and those not highly effective with their mark to market value.",
+   "paras": [
+    "10(7)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Exchange traded interest rate derivatives"
+  },
+  {
+   "title": "Disclose derivative risk management policies",
+   "plain": "Describe how derivatives are used, the risks, structure, measurement, hedging policy and accounting policy.",
+   "paras": [
+    "10(7)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank shall disclose its risk management policies pertaining to derivatives with particular reference to the extent to which derivatives are used, the associated risks and business purposes served."
+  },
+  {
+   "title": "Show net derivative positions as asset or liability",
+   "plain": "Report each type of derivative's net mark to market position under either asset or liability.",
+   "paras": [
+    "10(7)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The net position shall be shown either under asset or liability, as the case may be, for each type of derivatives."
+  },
+  {
+   "title": "Disclose transfers to the DEA Fund",
+   "plain": "Show opening balance, transfers, reimbursements and closing balance of amounts sent to the DEA Fund.",
+   "paras": [
+    "10(8)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Transfers to Depositor Education and Awareness Fund (DEA Fund)"
+  },
+  {
+   "title": "Disclose complaints from customers and the Ombudsman",
+   "plain": "Show complaints pending, received, disposed and rejected, and maintainable Ombudsman complaints and unimplemented awards.",
+   "paras": [
+    "10(9)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Summary information on complaints received by a bank from customers and from the Offices of Ombudsman (previously office of banking ombudsman)"
+  },
+  {
+   "title": "Disclose the top five grounds of complaints",
+   "plain": "Show the top five complaint grounds with counts, change over last year and those pending beyond 30 days.",
+   "paras": [
+    "10(9)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Top five grounds of complaints received by the bank from customers"
+  },
+  {
+   "title": "Disclose penalties imposed by RBI",
+   "plain": "Disclose RBI penalties under the BR Act, PSS Act and Government Securities Act in the next Annual Report's notes.",
+   "paras": [
+    "10(10)"
+   ],
+   "due": "Next Annual Report",
+   "priority": "High",
+   "quote": "Penalties imposed by the RBI under the provisions of the (a) Banking Regulation Act, 1949, (b) Payment and Settlement Systems Act, 2007, and (iii) Government Securities Act, 2006 (for bouncing of SGL) shall be disclosed in the ‘Notes to Accounts’ to the balance sheet in the concerned bank’s next Annual Report."
+  },
+  {
+   "title": "Explain the breach behind each penalty",
+   "plain": "Disclose the nature of the breach, number of defaults and the penalty amount.",
+   "paras": [
+    "10(10)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank shall make appropriate disclosures on the nature of the breach, number of instances of default and the quantum of penalty imposed."
+  },
+  {
+   "title": "Disclose reverse repo default penalties",
+   "plain": "As a defaulting participant in reverse repo, disclose the number of defaults and penalty paid to RBI in the year.",
+   "paras": [
+    "10(10)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The defaulting participant in a reverse repo transaction shall make appropriate disclosure on the number of instances of default as well as the quantum of penalty paid to the RBI during the financial year."
+  },
+  {
+   "title": "Disclose remuneration of directors, CEO and risk takers",
+   "plain": "Disclose remuneration of whole time directors, CEO and material risk takers at least yearly in the financial statements.",
+   "paras": [
+    "10(11)"
+   ],
+   "due": "Annually",
+   "priority": "High",
+   "quote": "A bank is required to make disclosure on remuneration of Whole Time Directors / Chief Executive Officers / Material Risk Takers on an annual basis at the minimum, in its Annual Financial Statements."
+  },
+  {
+   "title": "Present remuneration in tables for both years",
+   "plain": "Use table or chart format and cover both the current and previous year.",
+   "paras": [
+    "10(11)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The bank shall make the disclosures in table or chart format and make disclosures for previous as well as the current reporting year."
+  },
+  {
+   "title": "Disclose non-executive directors' remuneration",
+   "plain": "Disclose remuneration paid to non-executive directors at least once a year.",
+   "paras": [
+    "10(11)"
+   ],
+   "due": "Annually",
+   "priority": "Medium",
+   "quote": "A bank shall also disclose remuneration paid to the non-executive directors on an annual basis at the minimum, in its Annual Financial Statements."
+  },
+  {
+   "title": "Fair value share-linked pay using Black-Scholes",
+   "plain": "Value share-linked instruments at grant date with Black-Scholes and expense them from the approved period.",
+   "paras": [
+    "10(11)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Share-linked instruments should be fair valued on the date of grant by the bank using Black-Scholes model."
+  },
+  {
+   "title": "Disclose business ratios",
+   "plain": "Show interest and non-interest income to working funds, cost of deposits, net interest margin, return on assets and per-employee figures.",
+   "paras": [
+    "10(12)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Business ratios"
+  },
+  {
+   "title": "Disclose bancassurance fees",
+   "plain": "Disclose fees and brokerage from insurance broking, agency and bancassurance for both years.",
+   "paras": [
+    "10(12)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The details of fees / brokerage earned in respect of insurance broking, agency and bancassurance business undertaken by a bank shall be disclosed for both the current year and previous year."
+  },
+  {
+   "title": "Disclose marketing and distribution fees",
+   "plain": "Disclose fees from marketing and distribution, other than bancassurance.",
+   "paras": [
+    "10(12)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "A bank shall disclose the details of fees / remuneration received in respect of the marketing and distribution function (excluding bancassurance business) undertaken by it."
+  },
+  {
+   "title": "Disclose provisions and contingencies",
+   "plain": "Show provisions for NPI, income tax and other items charged to P&L.",
+   "paras": [
+    "10(12)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Provisions and contingencies"
+  },
+  {
+   "title": "Disclose the Ind AS implementation strategy",
+   "plain": "Ind AS is deferred, but keep disclosing the strategy and progress until it is implemented.",
+   "paras": [
+    "10(12)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "a bank shall continue to disclose the strategy for Ind AS implementation, including the progress made in this regard."
+  },
+  {
+   "title": "State that deposit insurance premium was paid on time",
+   "plain": "From April 1, 2026, say in the annual report that DICGC premium was paid within the prescribed timelines.",
+   "paras": [
+    "10(12)"
+   ],
+   "due": "From April 1, 2026",
+   "priority": "High",
+   "quote": "A bank shall disclose in the annual report that ‘deposit insurance premium as applicable was paid to DICGC within the prescribed timelines’."
+  },
+  {
+   "title": "Disclose any late payment of deposit insurance premium",
+   "plain": "If DICGC premium was not paid on time, disclose that too.",
+   "paras": [
+    "10(12)"
+   ],
+   "due": "From April 1, 2026",
+   "priority": "High",
+   "quote": "In case the bank has not paid as per the required timelines, the same shall also be disclosed."
+  },
+  {
+   "title": "Prepare and publish consolidated financial statements",
+   "plain": "Listed or not, prepare and disclose consolidated statements in the Annual Report in the Annex II formats.",
+   "paras": [
+    "11"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "a bank, whether listed or unlisted, shall prepare and disclose CFS in its Annual Reports"
+  },
+  {
+   "title": "Submit CFS to RBI's Department of Supervision",
+   "plain": "Send the consolidated statements to RBI's Department of Supervision within a month of publishing the annual accounts.",
+   "paras": [
+    "12"
+   ],
+   "due": "Within one month of publishing annual accounts",
+   "priority": "High",
+   "quote": "The CFS for the bank shall also be submitted to the Department of Supervision (DoS), RBI within one month from the publication of the bank’s annual accounts."
+  },
+  {
+   "title": "Prepare CFS under applicable accounting standards",
+   "plain": "Prepare the consolidated statements under the accounting standards that apply to the bank.",
+   "paras": [
+    "13"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "CFS shall be prepared in terms of the applicable accounting standards for the bank."
+  },
+  {
+   "title": "Management decides which entities to consolidate",
+   "plain": "The parent's management decides what to consolidate, and auditors must report any entity wrongly left out.",
+   "paras": [
+    "14"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The responsibility of determining whether a particular entity shall be included or not for consolidation would be that of the Management of the parent entity."
+  },
+  {
+   "title": "Use the dominant activity's norms when consolidating",
+   "plain": "Where group entities follow different regulators' norms, balance sheet size can decide the dominant activity whose norms apply.",
+   "paras": [
+    "15"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "the balance sheet size may be used to determine the dominant activity and accounting norms specified by its regulator may be used for the consolidation of similar transactions and events."
+  },
+  {
+   "title": "Use banking norms where banking dominates the group",
+   "plain": "If banking is the dominant activity, consolidate like transactions using the norms that apply to a bank.",
+   "paras": [
+    "15"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "where banking is the dominant activity, accounting norms applicable to a bank shall be used for consolidation purposes in respect of like transactions and other events in similar circumstances."
+  },
+  {
+   "title": "Value associates outside the equity method per RBI norms",
+   "plain": "Value investments in associates not equity-accounted using RBI's valuation norms.",
+   "paras": [
+    "16"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The valuation of investments by the bank in associates that are not included using the ‘Equity Method’ shall be as per the relevant valuation norms issued by the RBI."
+  },
+  {
+   "title": "Board records whether an associate holding is temporary",
+   "plain": "At the time of investing in an associate or joint venture, the Board must record whether the holding is temporary.",
+   "paras": [
+    "17"
+   ],
+   "due": "At the time of investment",
+   "priority": "High",
+   "quote": "The Board of Directors of the bank shall invariably record the intent of holding the investment for a temporary period or otherwise at the time of investment in the associate, joint venture."
+  },
+  {
+   "title": "Consolidate when the Board recorded no intent",
+   "plain": "If the Board did not record its intent when investing, the investee must be consolidated.",
+   "paras": [
+    "17"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "in the absence of a record of such intent by the Board at the time of such investment, the investee entity shall be consolidated into the CFS."
+  },
+  {
+   "title": "Move old inter-branch credits to a Blocked Account",
+   "plain": "Transfer inter-branch credit entries outstanding over five years to a Blocked Account shown under other liabilities.",
+   "paras": [
+    "18(1)"
+   ],
+   "due": "Credits outstanding over five years",
+   "priority": "High",
+   "quote": "The bank shall segregate the credit entries outstanding for more than five years in the inter-branch account and transfer them to a separate ‘Blocked Account’ which shall be shown under ‘Other Liabilities and Provisions - Others’."
+  },
+  {
+   "title": "Two officials must authorise Blocked Account adjustments",
+   "plain": "Any adjustment needs two officials, one from Controlling or Head Office if it exceeds one lakh rupees.",
+   "paras": [
+    "18(2)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Any adjustment from the Blocked Account should be permitted only with the authorisation of two officials, one of whom should be from the Controlling / Head Office if the amount exceeds ₹ one lakh."
+  },
+  {
+   "title": "Count the inter-branch Blocked Account for CRR and SLR",
+   "plain": "Treat the Blocked Account balance as a liability when maintaining CRR and SLR.",
+   "paras": [
+    "18(3)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The balance in Blocked Account shall be reckoned as a liability for the purpose of the maintenance of Cash Reserve Ratio (CRR) and Statutory Liquidity Ratio (SLR)."
+  },
+  {
+   "title": "Keep inter-branch accounts by category",
+   "plain": "Maintain head-wise inter-branch accounts so netting is done category by category.",
+   "paras": [
+    "18(4)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank shall maintain category-wise (head-wise) accounts for various types of transactions put through inter-branch accounts, so that the netting can be done category-wise."
+  },
+  {
+   "title": "Net entries unreconciled over six months at year end",
+   "plain": "At the balance sheet date, separate entries unreconciled for over six months and work out the net position by category.",
+   "paras": [
+    "18(4)"
+   ],
+   "due": "Balance sheet date",
+   "priority": "Medium",
+   "quote": "the bank shall segregate the debit and credit entries remaining unreconciled for more than six months and arrive at the net position category-wise, while also considering the balance in the Blocked Account."
+  },
+  {
+   "title": "Provide fully for net inter-branch debits",
+   "plain": "Make a 100 per cent provision for the aggregate net debit across inter-branch categories.",
+   "paras": [
+    "18(5)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "a provision equivalent to 100 per cent of the aggregate net debit shall be made."
+  },
+  {
+   "title": "Do not offset debits against credits across categories",
+   "plain": "A net debit in one category cannot be set off against a net credit in another.",
+   "paras": [
+    "18(5)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "the bank shall ensure that the net debit in one category is not set-off against net credit in another category."
+  },
+  {
+   "title": "Reconcile Nostro accounts in real time",
+   "plain": "Keep strong control over Nostro reconciliation with a real-time system that escalates differences immediately.",
+   "paras": [
+    "19(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall take steps to have a strong control over reconciliation and put in place a system of real-time reconciliation, which provides for immediate escalation of differences, if any."
+  },
+  {
+   "title": "Top management monitors pending Nostro items",
+   "plain": "Top management must closely watch pending Nostro items at short intervals.",
+   "paras": [
+    "19(2)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "There shall be close monitoring of pending items in Nostro accounts by top management at short intervals."
+  },
+  {
+   "title": "Block Nostro credits outstanding over three years",
+   "plain": "Move unreconciled Nostro credit entries over three years old to a Blocked Account as outstanding liabilities.",
+   "paras": [
+    "19(3)"
+   ],
+   "due": "Credits outstanding over three years",
+   "priority": "High",
+   "quote": "All unreconciled credit entries in Nostro accounts which are outstanding for more than three years shall be transferred to a Blocked Account and shown as outstanding liabilities."
+  },
+  {
+   "title": "Count the Nostro Blocked Account for CRR and SLR",
+   "plain": "Include the Nostro Blocked Account balance when computing CRR and SLR.",
+   "paras": [
+    "19(4)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The balance in the Blocked Account shall be reckoned for the purpose of CRR / SLR."
+  },
+  {
+   "title": "Provide fully for Nostro debits over two years old",
+   "plain": "Make a 100 per cent provision for unreconciled Nostro debit entries outstanding over two years.",
+   "paras": [
+    "19(5)"
+   ],
+   "due": "Debits outstanding over two years",
+   "priority": "High",
+   "quote": "A bank shall make 100 per cent provision in respect of all unreconciled debit entries in the Nostro accounts, which are outstanding for more than two years."
+  },
+  {
+   "title": "Transfer at least 25 per cent of net profit to Statutory Reserve",
+   "plain": "Beyond the 20 per cent legal minimum, transfer at least 25 per cent of net profit before appropriations to the Statutory Reserve.",
+   "paras": [
+    "20"
+   ],
+   "due": "Each year",
+   "priority": "High",
+   "quote": "a bank shall transfer not less than 25 per cent of the ‘net profit’ before appropriations to the Statutory Reserve."
+  },
+  {
+   "title": "Get RBI approval before appropriating from reserves",
+   "plain": "Unless rules allow it, take RBI's prior approval before any appropriation from the Statutory Reserve or other reserves.",
+   "paras": [
+    "21"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Unless specifically allowed by extant regulations, the bank shall take prior approval from the RBI before any appropriation is made from the Statutory Reserve or any other reserve."
+  },
+  {
+   "title": "Charge all expenses and provisions above the line",
+   "plain": "Show every expense, provision and write-off in P&L before arriving at net profit.",
+   "paras": [
+    "22"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "all expenses including provisions and write-offs recognised in a period, whether mandatory or prudential, shall be reflected in the profit and loss account for the period as an ‘above the line’ item"
+  },
+  {
+   "title": "Draw down reserves only below the line",
+   "plain": "Approved draw downs from reserves go below the line, after net profit, and are disclosed in the notes.",
+   "paras": [
+    "22"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "draw down from reserves, with the prior approval of RBI, shall be effected only ‘below the line’"
+  },
+  {
+   "title": "Disclose reserve draw downs in Notes on Accounts",
+   "plain": "Make suitable disclosure of any reserve draw down in the Notes on Accounts.",
+   "paras": [
+    "22"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "suitable disclosures shall be made of such draw down in the ‘Notes on Accounts’ to the Balance Sheet."
+  },
+  {
+   "title": "Use share premium for share issue costs without approval",
+   "plain": "Share premium can meet incremental share issue expenses without RBI approval, subject to the law.",
+   "paras": [
+    "22"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "banks, without prior approval of RBI, can utilise the share premium account for meeting issue expenses of shares to the extent that such expenses are incremental costs directly attributable to the transaction that otherwise would have been avoided."
+  },
+  {
+   "title": "Do not use share premium for debt issue costs",
+   "plain": "Share premium cannot be used to write off expenses of issuing debt instruments.",
+   "paras": [
+    "22"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "the share premium account shall not be utilised for writing off the expenses relating to the issue of debt instruments."
+  },
+  {
+   "title": "Spread fraud provisions over up to four quarters if reported on time",
+   "plain": "A fraud reported within time can be provided for over up to four quarters from the quarter it was detected.",
+   "paras": [
+    "23"
+   ],
+   "due": "Up to four quarters from detection",
+   "priority": "High",
+   "quote": "a bank that has reported the fraud within the prescribed time shall have the option to make the provision for the same over a period, not exceeding four quarters, commencing from the quarter in which the fraud has been detected."
+  },
+  {
+   "title": "Debit other reserves for fraud provisions crossing year end",
+   "plain": "If spreading crosses the year end, debit reserves other than the Statutory Reserve for the shortfall.",
+   "paras": [
+    "24"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "it may debit reserves other than the Statutory Reserve by the amount remaining un-provided at the end of the financial year by credit to provisions."
+  },
+  {
+   "title": "Reverse the reserve debit in the next year",
+   "plain": "Reverse those reserve debits and complete provisioning through P&L in the next year's quarters.",
+   "paras": [
+    "24"
+   ],
+   "due": "Next financial year",
+   "priority": "Medium",
+   "quote": "it should subsequently reverse the debits to the reserves proportionately and complete the provisioning by debiting profit and loss account, in the successive quarters of the next financial year."
+  },
+  {
+   "title": "Provide fully at once for frauds reported late",
+   "plain": "If a fraud was reported to RBI late, make the whole provision immediately.",
+   "paras": [
+    "25"
+   ],
+   "due": "Immediately",
+   "priority": "High",
+   "quote": "Where there has been delay, beyond the prescribed period, in reporting the fraud to the RBI, the entire provisioning is required to be made at once."
+  },
+  {
+   "title": "Do not move unclaimed balances to P&L or reserves",
+   "plain": "Unreconciled credit balances in transitory accounts representing unclaimed money stay where they are.",
+   "paras": [
+    "26"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Unreconciled credit balances in any transitory account representing unclaimed balances shall not be transferred to the profit and loss account or to any reserves."
+  },
+  {
+   "title": "Provide DTL on the Special Reserve",
+   "plain": "Make deferred tax liability provisions on the Special Reserve created under Section 36(1)(viii) of the Income Tax Act.",
+   "paras": [
+    "27"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank shall make provisions for DTL on the Special Reserve created under Section 36(1)(viii) of Income Tax Act, 1961."
+  },
+  {
+   "title": "Keep the accounts true and fair",
+   "plain": "Make sure the balance sheet and P&L give a true and fair picture of the financial position.",
+   "paras": [
+    "28"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall ensure that balance sheet and profit and loss account reflect true and fair picture of its financial position."
+  },
+  {
+   "title": "Avoid window dressing of financials",
+   "plain": "Window dressing, short provisioning, wrong exposure or risk weight figures and year-end inflation with later reversal are viewed seriously.",
+   "paras": [
+    "29"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Instances of window dressing of financials, short provisioning, under-reporting / incorrect computation of exposure / risk weight, incorrect capitalisation of expenses, deliberate inflation of asset and liabilities at the end of the financial year and subsequent reversal immediately in next financial year, etc., shall be viewed seriously"
+  }
+ ],
+ "penalties": [
+  {
+   "text": "Window dressing, short provisioning, wrong exposure or risk weight figures, wrong capitalisation of expenses and year-end inflation reversed the next year are viewed seriously, and RBI will consider penal action under the Banking Regulation Act, 1949.",
+   "paras": [
+    "29"
+   ]
+  },
+  {
+   "text": "If a fraud is reported to RBI late, the bank cannot spread the provision and must provide for the full amount at once.",
+   "paras": [
+    "25"
+   ]
+  },
+  {
+   "text": "Penalties already incurred under the repealed instructions still stand and can be imposed as if they had not been repealed.",
+   "paras": [
+    "31"
+   ]
+  }
+ ]
+}

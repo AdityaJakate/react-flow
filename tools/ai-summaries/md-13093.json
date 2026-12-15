@@ -1,0 +1,992 @@
+{
+ "code": "md-13093",
+ "summary": [
+  "These directions of November 28, 2025 set how the bank manages liquidity risk and interest rate risk in its balance sheet.",
+  "The Board, RMC and ALCO set policies, risk tolerance and limits, while the bank tracks cash flow mismatches daily in a structural liquidity statement, keeps short-term negative mismatches within 5 to 20 per cent of outflows, diversifies funding, runs stress tests and keeps a tested Contingency Funding Plan.",
+  "For interest rate risk the bank uses both gap and duration gap analysis, sets limits on earnings at risk and equity value, validates its models, and reports the Liquidity Return fortnightly and the interest rate sensitivity statement monthly."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Board owns overall liquidity risk management",
+   "plain": "The Board is responsible for liquidity risk and sets the strategy, policies and procedures within the risk tolerance and limits.",
+   "paras": [
+    "6",
+    "22"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Board of Directors (Board) shall be responsible for overall management of liquidity risk, and shall decide the strategy, policies, and procedures of the bank to manage liquidity risk in accordance with the liquidity risk tolerance / limits."
+  },
+  {
+   "title": "Board understands liquidity risk across the group",
+   "plain": "The Board must understand the liquidity risk profile of all branches, subsidiaries and associates, in India and abroad.",
+   "paras": [
+    "7"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The Board shall have a clear understanding of the bank’s liquidity risk, including the liquidity risk profile of all its branches, subsidiaries, and associates (both domestic and overseas)."
+  },
+  {
+   "title": "Make risk tolerance understood at every level",
+   "plain": "The Board must ensure all levels of management understand the risk tolerance.",
+   "paras": [
+    "8"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The Board shall ensure that risk tolerance is understood at all levels of management."
+  },
+  {
+   "title": "Set executive authority for liquidity risk and the CFP",
+   "plain": "The Board sets executive responsibility for liquidity risk, enforces management's duties and formulates or reviews the Contingency Funding Plan.",
+   "paras": [
+    "9"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Board shall establish executive level authority and responsibility for liquidity risk management, enforce management’s duties to identify, measure, monitor, and manage liquidity risk and formulate / review the Contingent Funding Plan (CFP)."
+  },
+  {
+   "title": "Approve and review liquidity policies at least annually",
+   "plain": "The Board or its committee approves liquidity risk policies, strategies and procedures and reviews them at least once a year.",
+   "paras": [
+    "10",
+    "30"
+   ],
+   "due": "At least annually",
+   "priority": "High",
+   "quote": "The Board or its Committee shall oversee the establishment and approval of policies, strategies, and procedures to manage liquidity risk, and review them at least annually."
+  },
+  {
+   "title": "Count only freely available intraday liquidity sources",
+   "plain": "The Board approves a policy to include and monitor only intraday sources freely available at the start of the day.",
+   "paras": [
+    "10"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The Board shall also approve the policy regarding inclusion and monitoring of only those intraday liquidity sources which are freely and readily available to the bank at the start of the day."
+  },
+  {
+   "title": "Approve stock ratio limits and an explicit risk tolerance",
+   "plain": "The Board approves internal limits for liquidity stock ratios and sets an explicit liquidity risk tolerance.",
+   "paras": [
+    "11"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Board shall approve the internal limits for liquidity stock ratios, based on its liquidity risk management capabilities, experience, and risk profile."
+  },
+  {
+   "title": "Review tolerance assumptions and contingency plans yearly",
+   "plain": "The Board reviews liquidity information, tolerance assumptions and contingency plans at least once a year.",
+   "paras": [
+    "12"
+   ],
+   "due": "At least annually",
+   "priority": "Medium",
+   "quote": "The Board shall periodically review information necessary to maintain its understanding of liquidity risk, the key assumptions used in setting the liquidity risk tolerance, and contingency plans for their effectiveness and operational feasibility, at least on an annual basis."
+  },
+  {
+   "title": "Approve mismatch, EaR and MVE limits",
+   "plain": "The Board or RMC approves limits on cumulative mismatches in the structural liquidity statement and on earnings at risk and market value of equity.",
+   "paras": [
+    "13"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Board or Risk Management Committee (RMC) shall inter-alia approve the internal prudential limits for cumulative mismatches across all time buckets of structural liquidity statement (SLS) for monitoring by bank"
+  },
+  {
+   "title": "Review internal limits against rate scenarios",
+   "plain": "The Board or ALCO periodically reviews internal limits after testing interest rate scenarios and their effect on income and net worth.",
+   "paras": [
+    "14"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The Board / ALCO shall periodically review the internal limits after assessing various scenarios of interest rates and the resultant volatility of earnings in terms of Net Interest Income (NII) and volatility in Net Worth."
+  },
+  {
+   "title": "Present liquidity MIS to the Board and ALCO",
+   "plain": "Give the Board and ALCO a reliable, timely and forward-looking report on liquidity in normal and stress conditions.",
+   "paras": [
+    "15"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A reliable Management Information System (MIS) designed to provide timely and forward-looking information on the liquidity position of the bank and the banking group, under normal and stress situations, shall be presented before the Board and the Asset Liability Management Committee (ALCO)."
+  },
+  {
+   "title": "Report stress test weaknesses and fix them at once",
+   "plain": "Report any vulnerability in stress results to the Board, which must ensure an action plan addresses it immediately.",
+   "paras": [
+    "16"
+   ],
+   "due": "Immediately",
+   "priority": "High",
+   "quote": "Any vulnerability observed in the stress test results shall be reported to the Board and the Board shall ensure that the bank designs a plan of action to address the vulnerability immediately."
+  },
+  {
+   "title": "Adopt an intraday liquidity risk strategy",
+   "plain": "The Board ensures a strategy to monitor daily flows, keep enough intraday funding, handle disruptions and manage collateral.",
+   "paras": [
+    "17"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "develops and adopts a suitable intraday liquidity risk management strategy"
+  },
+  {
+   "title": "Support intraday liquidity in all significant markets",
+   "plain": "Have policies and systems for intraday liquidity in every market and currency with significant payment flows, including through correspondents.",
+   "paras": [
+    "17"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "establishes suitable policies, procedures, practices, and systems to support the intraday liquidity risk management in all financial markets and currencies in which it has significant payment and settlement flows"
+  },
+  {
+   "title": "Approve risk tolerance for each business line",
+   "plain": "The Board approves each business line's risk tolerance to align incentives with liquidity exposure.",
+   "paras": [
+    "18"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The Board shall approve the risk tolerance of individual business lines, for the bank to align the risk-taking incentives and the liquidity risk exposure of each business line."
+  },
+  {
+   "title": "Set up Board, RMC, ALCO and ALM Support Group",
+   "plain": "Organise liquidity risk management through the Board, Risk Management Committee, ALCO and an ALM Support Group.",
+   "paras": [
+    "21"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Successful implementation of liquidity risk management process shall emanate from the Top Management in a bank with the demonstration of its strong commitment to integrate basic operations and strategic decision making with risk management."
+  },
+  {
+   "title": "RMC evaluates liquidity risk",
+   "plain": "The RMC, reporting to the Board and including the CEO and risk heads, evaluates liquidity risk and its links with other risks.",
+   "paras": [
+    "23"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The RMC, which reports to the Board, consisting of Chief Executive Officer (CEO) / Chairman and Managing Director (CMD) and heads of credit, market, and operational risk management committee, shall be responsible for evaluating liquidity risk faced by a bank."
+  },
+  {
+   "title": "ALCO enforces limits and runs the strategy",
+   "plain": "ALCO ensures adherence to Board limits and implements the liquidity risk strategy.",
+   "paras": [
+    "24"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The ALCO shall be responsible for ensuring adherence to the risk tolerance / limits set by the Board as well as implementing the liquidity risk management strategy of the bank"
+  },
+  {
+   "title": "Have ALCO headed by the CEO, CMD or an ED",
+   "plain": "ALCO is headed by the CEO, CMD or an Executive Director, with relevant business and risk heads as members.",
+   "paras": [
+    "25"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The ALCO shall be headed by the CEO / CMD or the Executive Director (ED) of a bank."
+  },
+  {
+   "title": "ALCO decides maturity profile and funding mix",
+   "plain": "ALCO decides the maturity profile, liability mix and funding sources, and regularly reviews the funding strategy.",
+   "paras": [
+    "26"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Decide on desired maturity profile and mix of incremental assets and liabilities."
+  },
+  {
+   "title": "ALCO reviews the funding strategy regularly",
+   "plain": "ALCO must know the composition and diversity of assets and funding and review the strategy when conditions change.",
+   "paras": [
+    "26"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "shall regularly review the funding strategy in the light of any changes in the internal or external environments."
+  },
+  {
+   "title": "ALCO sets structure and controls in the liquidity policy",
+   "plain": "ALCO determines responsibilities and controls, oversees liquidity across branches and entities, and sets these out in the policy.",
+   "paras": [
+    "26"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Determine the structure, responsibilities, and controls for managing liquidity risk, oversee the liquidity positions of all branches and legal entities like joint ventures and associates in which a bank is active, and outline these elements clearly in the bank’s liquidity policy."
+  },
+  {
+   "title": "Keep the liquidity risk function independent",
+   "plain": "ALCO ensures the liquidity risk function is operationally independent and has skilled staff.",
+   "paras": [
+    "26"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Ensure operational independence of Liquidity Risk Management function, with adequate support of skilled and experienced officers."
+  },
+  {
+   "title": "ALCO checks cash flow projections and stress tests",
+   "plain": "ALCO checks cash flow projections and assumptions, reviews stress scenarios and results, and keeps a documented CFP.",
+   "paras": [
+    "26"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Review the stress test scenarios, including the assumptions as well as the results of the stress tests, and ensure that a well-documented CFP is in place, which is reviewed periodically."
+  },
+  {
+   "title": "ALCO sets transfer pricing and reports to the Board",
+   "plain": "ALCO decides transfer pricing with liquidity costs built in and reports the liquidity profile regularly to the Board or RMC.",
+   "paras": [
+    "26"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Report bank’s liquidity risk profile regularly to the Board / RMC."
+  },
+  {
+   "title": "ALCO identifies events that could hurt reputation",
+   "plain": "ALCO understands how other risks affect liquidity and identifies events that could affect public views of the bank's soundness.",
+   "paras": [
+    "27"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The ALCO shall identify events that could have an impact on market and public perceptions about bank’s soundness and reputation."
+  },
+  {
+   "title": "ALM Support Group monitors and forecasts liquidity",
+   "plain": "The ALM Support Group analyses, monitors and reports liquidity to ALCO, runs forecasts and recommends action.",
+   "paras": [
+    "28"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The ALM Support Group consisting of operating staff shall be responsible for analysing, monitoring and reporting the liquidity risk profile to the ALCO."
+  },
+  {
+   "title": "Have a full liquidity risk management policy",
+   "plain": "The policy covers risk tolerance, funding, limits, measurement, stress testing, contingency funding, reporting and assumption reviews.",
+   "paras": [
+    "29"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall put in place an effective liquidity risk management policy"
+  },
+  {
+   "title": "Cover currencies, entities and business lines in the policy",
+   "plain": "The policy addresses liquidity by currency, legal entity and business line where material, and limits liquidity transfers.",
+   "paras": [
+    "29"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The policy shall also address liquidity risk for individual currencies; legal entities including joint ventures, and associates; and business lines, when appropriate and material, and shall place limits on transfer of liquidity keeping in view the regulatory, legal and operational constraints."
+  },
+  {
+   "title": "Have a process to identify, measure and mitigate liquidity risk",
+   "plain": "Maintain a sound process and strategy for identifying, measuring, monitoring and mitigating liquidity risk.",
+   "paras": [
+    "31"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall have a sound process for identifying, measuring, monitoring, and mitigating, along with a strategy for liquidity risk management."
+  },
+  {
+   "title": "Fit the strategy to the bank's size and activities",
+   "plain": "The strategy reflects the bank's structure, business lines, markets and rules, and names primary funding sources.",
+   "paras": [
+    "32"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The strategy shall identify primary sources of funding to meet daily operating cash outflows, as well as expected and unexpected cash flow fluctuations."
+  },
+  {
+   "title": "Identify liquidity risk for every major position",
+   "plain": "Identify liquidity risk for each major on and off-balance sheet position, including embedded options, in all currencies.",
+   "paras": [
+    "33"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall define and identify the liquidity risk to which it is exposed for each major on and off-balance sheet position."
+  },
+  {
+   "title": "Use the structural liquidity statement to track mismatches",
+   "plain": "Track cash flow mismatches by time bucket using the SLS format, slotting flows by residual or behavioural maturity.",
+   "paras": [
+    "34"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The cash flows shall be placed in different time buckets based on the residual maturity of the cash flows or the projected future behaviour of assets, liabilities, and OBS items."
+  },
+  {
+   "title": "Prepare the rupee SLS daily and report fortnightly",
+   "plain": "Prepare the domestic structural liquidity statement every day and report it to RBI every fortnight, in four parts.",
+   "paras": [
+    "35"
+   ],
+   "due": "Daily; report fortnightly",
+   "priority": "High",
+   "quote": "A bank shall prepare domestic SLS (₹) on a daily basis and report to RBI on a fortnightly basis."
+  },
+  {
+   "title": "Analyse behavioural maturity of balance sheet items",
+   "plain": "Study rollover, non-maturity items and off-balance sheet flows using assumptions and time series analysis.",
+   "paras": [
+    "36"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank shall analyse the behavioural maturity profile of various components of on / off-balance sheet items on the basis of assumptions and trend analysis supported by time series analysis."
+  },
+  {
+   "title": "Validate behavioural assumptions every six months",
+   "plain": "Run variance analysis at least twice a year to test the behavioural assumptions and refine them.",
+   "paras": [
+    "37"
+   ],
+   "due": "At least once in six months",
+   "priority": "Medium",
+   "quote": "A bank shall undertake variance analysis, at least once in six months to validate the assumptions used in the behavioral analysis."
+  },
+  {
+   "title": "Track prepayments, early withdrawals and options",
+   "plain": "Track loan prepayments, premature deposit closures and put or call options in cash flow projections.",
+   "paras": [
+    "38"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank shall also track the impact of prepayment of loans, premature closure of deposits, and exercise of options built in certain instruments which offer put / call options after specified times."
+  },
+  {
+   "title": "Document cash flow assumptions and have them reviewed",
+   "plain": "Keep cash flow assumptions reasonable and documented, and have the Board or RMC review them periodically.",
+   "paras": [
+    "39"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The assumptions used in projections of cash flows and measuring liquidity risk, shall be reasonable, appropriate, and adequately documented."
+  },
+  {
+   "title": "Set Board-approved limits on liquidity ratios",
+   "plain": "Monitor liquidity with stock ratios against internal limits approved by the Board, in rupees and major currencies.",
+   "paras": [
+    "40",
+    "41"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank may monitor liquidity risk by putting in place internally defined limits approved by the Board for such measures / ratios."
+  },
+  {
+   "title": "Focus on mismatches up to 30 days",
+   "plain": "Watch short-term mismatches most closely and set Board or RMC approved limits on cumulative mismatches across all buckets.",
+   "paras": [
+    "42"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall also monitor cumulative mismatches across all time buckets by setting internal prudential limits, with the approval of the Board or the RMC."
+  },
+  {
+   "title": "Keep short-term negative mismatches within 5 to 20 per cent",
+   "plain": "Net cumulative negative mismatches must stay within 5, 10, 15 and 20 per cent of outflows for next day, 2-7, 8-14 and 15-30 days.",
+   "paras": [
+    "43"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The net cumulative negative mismatches in the domestic SLS (Refer Annex-I - Part A1 Liquidity Return) during the next day, 2-7 days, 8-14 days, and 15-30 days bucket shall not exceed 5 per cent, 10 per cent, 15 per cent, and 20 per cent of the cumulative cash outflows in the respective time bucket."
+  },
+  {
+   "title": "Apply the same mismatch limits to consolidated operations",
+   "plain": "Use the same cumulative mismatch limits in the SLS for consolidated operations.",
+   "paras": [
+    "43"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall also adopt the above cumulative mismatch limits for its SLS for consolidated bank operations (Annex-I – Part B)."
+  },
+  {
+   "title": "Control liquidity in each major currency",
+   "plain": "Measure, monitor and control liquidity in each major currency and prepare Part A2 of the Liquidity Return for foreign currencies.",
+   "paras": [
+    "44"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank shall have a measurement, monitoring and control system for liquidity positions in the major currencies in which it is active."
+  },
+  {
+   "title": "Analyse each major currency's strategy with stress results",
+   "plain": "Beyond aggregate foreign currency needs, analyse the strategy for each major currency separately using stress test results.",
+   "paras": [
+    "44"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "a bank shall also undertake separate analysis of its strategy for each major currency individually by taking into account the outcome of stress testing."
+  },
+  {
+   "title": "Assess foreign currency funding and convertibility risks",
+   "plain": "Consider access to foreign currency markets, back-up facilities, ability to move surplus between currencies and convertibility risk.",
+   "paras": [
+    "45"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "the likely convertibility of currencies in which the bank is active, including the potential for impairment or complete closure of foreign exchange swap markets for particular currency pairs."
+  },
+  {
+   "title": "Set a liquidity risk tolerance that survives prolonged stress",
+   "plain": "The Board sets an explicit tolerance so the bank can withstand prolonged bank-specific and market-wide stress.",
+   "paras": [
+    "46"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The tolerance should ensure that the bank manages its liquidity in normal times in such a way that it is able to withstand a prolonged period of, both institution specific and market wide, stress events."
+  },
+  {
+   "title": "Keep mismatches up to 30 days to a minimum",
+   "plain": "State the tolerance explicitly, test it for sensitivity and keep near-term cash flow mismatches at minimum levels.",
+   "paras": [
+    "47"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "In respect of mismatches in cash flows in the near-term buckets up to 30 days, a bank shall endeavour to keep the cash flow mismatches at the minimum levels."
+  },
+  {
+   "title": "Board reviews survival horizon assumptions",
+   "plain": "Tolerance can be set as survival horizons under severe scenarios, and the Board periodically reviews the key assumptions.",
+   "paras": [
+    "48"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The Board shall periodically review the key assumptions."
+  },
+  {
+   "title": "Keep a liquidity MIS covering all currencies and risks",
+   "plain": "Maintain an MIS that covers all currencies, bank and group, all risk sources, and gives granular data in stress.",
+   "paras": [
+    "49"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The MIS shall cover liquidity positions in all currencies in which a bank conducts its business – both at the bank level and on an aggregate Group basis."
+  },
+  {
+   "title": "Include key items in liquidity risk reports",
+   "plain": "Reports cover cash flow gaps, concentrations, assumptions, funding, limit compliance, stress results, early warning signs and contingent sources.",
+   "paras": [
+    "50"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Liquidity risk reports shall provide sufficient detail to enable management to assess the sensitivity of a bank to changes in market conditions, its own financial performance, and other important risk factors."
+  },
+  {
+   "title": "Keep internal controls over liquidity risk",
+   "plain": "Maintain controls, systems and procedures that ensure liquidity policies are followed.",
+   "paras": [
+    "51"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank shall maintain appropriate internal controls, systems and procedures to ensure adherence to liquidity risk management policies and procedure as also adequacy of liquidity risk management functioning."
+  },
+  {
+   "title": "Have liquidity management independently reviewed",
+   "plain": "Top Management ensures an independent party regularly reviews the process and reports key issues and breaches for prompt action.",
+   "paras": [
+    "52"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Top Management (direct reporting to the MD & CEO and / or the Board) shall ensure that an independent party regularly reviews and evaluates the various components of the bank’s liquidity risk management process."
+  },
+  {
+   "title": "Follow the call money directions for call limits",
+   "plain": "Apply the call, notice and term money market directions for limits on call borrowing and lending.",
+   "paras": [
+    "53"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "for limit on call money borrowings and lending."
+  },
+  {
+   "title": "Hold enough collateral for borrowing and margin needs",
+   "plain": "Keep sufficient collateral for expected and unexpected borrowing and margin needs, including extra intraday collateral.",
+   "paras": [
+    "54"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall have sufficient collateral to meet expected and unexpected borrowing needs and potential increases in margin requirements over different timeframes, depending upon its funding profile."
+  },
+  {
+   "title": "Calculate and monitor collateral positions promptly",
+   "plain": "Have systems to compute pledged and unencumbered collateral on time and monitor it continuously.",
+   "paras": [
+    "55"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "A bank shall have proper systems and procedure to calculate all of its collateral positions in a timely manner, including the value of assets currently pledged relative to the amount of security required and availability of unencumbered assets that may be pledged."
+  },
+  {
+   "title": "Build liquidity costs into transfer pricing",
+   "plain": "The bank may use an internal transfer pricing mechanism and price liquidity into products, performance and new product approval.",
+   "paras": [
+    "56",
+    "57"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "A bank may implement a scientifically designed internal transfer pricing mechanism that assigns value to funds provided and funds used, based on prevailing market rates"
+  },
+  {
+   "title": "Diversify funding sources and tenors",
+   "plain": "Set a funding strategy diversified by source and tenor, and watch the factors that affect the ability to raise funds.",
+   "paras": [
+    "58"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall establish a funding strategy that provides effective diversification in the sources and tenor of funding."
+  },
+  {
+   "title": "Avoid relying on a single funding source",
+   "plain": "Avoid over-reliance on one source and consider limits by tenor, counterparty, instrument, currency and geography.",
+   "paras": [
+    "59"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall avoid over-reliance on a single source of funding."
+  },
+  {
+   "title": "Manage liquidity across the group",
+   "plain": "The group head maintains liquidity processes for the conglomerate, keeping adequate liquidity at each entity and respecting transfer limits.",
+   "paras": [
+    "60"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The head of the Group financial conglomerate shall develop and maintain liquidity management processes and funding programmes that are consistent with the complexity, risk profile, and scope of operations of the financial conglomerate."
+  },
+  {
+   "title": "Govern intra-group liquidity with policies, limits and MIS",
+   "plain": "Manage group liquidity risk through oversight, policies and limits, and strong information systems.",
+   "paras": [
+    "60"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank shall manage liquidity risks through i) effective governance and management oversight as appropriate; ii) adequate policies, procedures, and limits on risk taking; and iii) strong management information systems for measuring, monitoring, reporting, and controlling liquidity risks."
+  },
+  {
+   "title": "Build stress testing into liquidity governance",
+   "plain": "Make stress testing part of the liquidity risk framework.",
+   "paras": [
+    "61"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall integrate stress testing into its overall liquidity risk governance and management framework."
+  },
+  {
+   "title": "Run regular stress tests across varied scenarios",
+   "plain": "Test short and prolonged, bank-specific and market-wide scenarios, alone and combined, reflecting the bank's own risks.",
+   "paras": [
+    "62"
+   ],
+   "due": "Regularly",
+   "priority": "High",
+   "quote": "A bank shall conduct stress tests on a regular basis for a variety of short term and protracted bank specific and market wide stress scenarios (individually and in combination)."
+  },
+  {
+   "title": "Link market and funding liquidity in stress tests",
+   "plain": "Consider how falling market liquidity constrains funding, and how other risk types interact with liquidity.",
+   "paras": [
+    "62"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank shall specifically take into account the link between reductions in market liquidity and constraints on funding liquidity"
+  },
+  {
+   "title": "Consider multi-currency and counterparty behaviour in stress",
+   "plain": "Account for needs in several currencies and payment systems, other participants' responses and counterparties' effect on timing.",
+   "paras": [
+    "62"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The stress tests shall consider how the behaviour of counterparties (or their correspondents and custodians) would affect the timing of cash flows, including on an intraday basis."
+  },
+  {
+   "title": "Use conservative, documented stress assumptions",
+   "plain": "Document scenarios and assumptions, review them with the results, and take a conservative approach.",
+   "paras": [
+    "62"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank shall take a conservative approach when setting stress testing assumptions."
+  },
+  {
+   "title": "Stress test for at least five days and one month",
+   "plain": "Stress periods may be at least five business days for bank-specific and one month for market and combined scenarios, longer if needed.",
+   "paras": [
+    "62"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank may conduct stress tests assuming the minimum stress period for an institution-specific crisis scenario to last for no less than five business days, and that for a general market crisis scenario and a combined scenario, no less than one calendar month."
+  },
+  {
+   "title": "Act on stress test results through ALCO",
+   "plain": "ALCO discusses stress results, and the bank takes remedial action and uses results in contingency planning.",
+   "paras": [
+    "63"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The results of stress tests shall be discussed thoroughly by ALCO."
+  },
+  {
+   "title": "Document stress results and inform RBI of vulnerabilities",
+   "plain": "Keep records of results and actions; report any vulnerability to the Board and inform RBI's Department of Supervision immediately.",
+   "paras": [
+    "63"
+   ],
+   "due": "Immediately",
+   "priority": "High",
+   "quote": "In such cases, the Department of Supervision (DoS), RBI, shall be informed immediately."
+  },
+  {
+   "title": "Prepare a Contingency Funding Plan",
+   "plain": "Have a CFP for severe disruptions covering bank-specific and market-wide stress, suited to the bank's complexity.",
+   "paras": [
+    "64"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall formulate a CFP for responding to severe disruptions which might affect its ability to fund some or all of its activities in a timely manner and at a reasonable cost."
+  },
+  {
+   "title": "List sources, escalation steps and lead times in the CFP",
+   "plain": "The CFP lists contingency funding sources and amounts, escalation procedures and lead times to tap each source.",
+   "paras": [
+    "65"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "clear escalation / prioritisation procedures detailing when and how each of the actions can and shall be activated"
+  },
+  {
+   "title": "Keep the CFP flexible and covering intraday needs",
+   "plain": "Make the CFP flexible, tied to stress test results, and cover time horizons including intraday.",
+   "paras": [
+    "66"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The plan shall address liquidity requirements over a range of different time horizons including intraday."
+  },
+  {
+   "title": "Set decision-making and contacts in the CFP",
+   "plain": "The CFP sets who acts when, escalation, external contacts, team roles and contact details, and alternates for key roles.",
+   "paras": [
+    "67"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "CFP shall set out a clear decision-making process on what actions to take at what time, who can take them, and what issues need to be escalated to Top Management of a bank."
+  },
+  {
+   "title": "Test the CFP and have the Board review it yearly",
+   "plain": "Test the CFP regularly and have the Board review it at least once a year.",
+   "paras": [
+    "68"
+   ],
+   "due": "At least annually",
+   "priority": "High",
+   "quote": "CFPs must be tested regularly to ensure their effectiveness and operational feasibility and shall be reviewed by the Board at least on an annual basis."
+  },
+  {
+   "title": "Measure interest rate risk by both TGA and DGA",
+   "plain": "Carry out both the earnings (gap) and economic value (duration gap) analyses of interest rate risk.",
+   "paras": [
+    "69"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall carry out both the analyses."
+  },
+  {
+   "title": "Compute interest rate risk per significant currency",
+   "plain": "Apply DGA and TGA for each currency that is 5 per cent or more of assets or liabilities, and the rest together.",
+   "paras": [
+    "70"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank shall compute its IRR position in each currency applying the DGA and TGA to the Rate Sensitive Assets (RSA) / Rate Sensitive Liabilities (RSL) items, where either the assets, or liabilities in a currency constitute 5 per cent or more of bank’s assets or liabilities."
+  },
+  {
+   "title": "Use DGA and TGA for reporting even with own models",
+   "plain": "A bank with more advanced systems can keep them but must still use DGA and TGA for supervisory reporting.",
+   "paras": [
+    "71"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank which has more sophisticated systems may continue its existing systems but shall also adopt the DGA and TGA as supervisory reporting / disclosure frameworks."
+  },
+  {
+   "title": "Bucket rate sensitive items by maturity or repricing",
+   "plain": "Group rate sensitive assets, liabilities and off-balance sheet items by residual maturity or next repricing, whichever is earlier.",
+   "paras": [
+    "72"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The Gap Report shall be generated by grouping rate sensitive liabilities, assets and OBS positions into time buckets according to residual maturity or next repricing period, whichever is earlier."
+  },
+  {
+   "title": "Compute Earnings at Risk over one year",
+   "plain": "Use gap analysis for sensitivity of net interest income and compute Earnings at Risk under different rate scenarios over one year.",
+   "paras": [
+    "73"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall compute Earnings at Risk (EaR) representing the loss of income under different interest rate scenarios over a time horizon of one year."
+  },
+  {
+   "title": "Compute the Modified Duration Gap",
+   "plain": "Bucket rate sensitive items, compute the modified duration gap and use it to evaluate the impact on market value of equity.",
+   "paras": [
+    "76",
+    "77"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The MDG shall be used to evaluate the impact on the MVE of the bank under different interest rate scenarios."
+  },
+  {
+   "title": "Use market values of the banking book where possible",
+   "plain": "A bank able to use market values of banking book assets and liabilities, by discounted cash flow, must do so.",
+   "paras": [
+    "81"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "a bank that has the capability to use market value of assets and liabilities of banking book shall do so."
+  },
+  {
+   "title": "Assess interest rate impact on equity for the whole balance sheet",
+   "plain": "Apply the market value of equity impact of interest rate risk to both banking and trading books.",
+   "paras": [
+    "82"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The requirement to determine the impact of IRR on the Market Value Equity (MVE) shall be applicable across the bank’s entire balance sheet, i.e., both the banking and trading books."
+  },
+  {
+   "title": "Prepare the IRS statement in the set time buckets",
+   "plain": "Prepare the Interest Rate Sensitivity statement under TGA and DGA, using the eleven prescribed time buckets from 1-28 days to over 15 years.",
+   "paras": [
+    "83",
+    "99"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall prepare the IRS statement, under TGA and DGA"
+  },
+  {
+   "title": "Bucket fixed maturity items by residual maturity",
+   "plain": "Place rate sensitive items with fixed maturities by residual maturity or repricing date.",
+   "paras": [
+    "84"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The RSA and RSL with fixed maturities shall be classified in the relevant time buckets based on residual maturity / re-pricing dates."
+  },
+  {
+   "title": "Run behavioural studies for non-maturity items",
+   "plain": "For savings, current deposits and items with options, run behavioural studies on at least three years of data and review them yearly.",
+   "paras": [
+    "85"
+   ],
+   "due": "Review in the first quarter each year",
+   "priority": "High",
+   "quote": "The behavioural studies shall be based on at least three years data."
+  },
+  {
+   "title": "Apply behavioural study results consistently",
+   "plain": "Apply the results consistently and review or revise them once a year in the first quarter if needed.",
+   "paras": [
+    "85"
+   ],
+   "due": "First quarter of the financial year",
+   "priority": "Medium",
+   "quote": "A bank shall apply the results of the behavioural studies on a consistent basis and the results shall be reviewed / revised once a year in the first quarter of the financial year, if necessary."
+  },
+  {
+   "title": "Compute modified duration item by item where able",
+   "plain": "A bank able to compute modified duration for each rate sensitive item must do so for accuracy.",
+   "paras": [
+    "87"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "a bank having the capability to compute the MD of each item of RSA and RSL shall do so to improve the accuracy of measurement of IRR."
+  },
+  {
+   "title": "Use the broad category approach if not equipped",
+   "plain": "Without item-level capability, group items into the Annex VI categories and use the suggested common parameters.",
+   "paras": [
+    "88"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "MDG computed from this approach shall be simpler, providing a cost effective alternative despite approximations in the calculation of MD."
+  },
+  {
+   "title": "Compute the MDG for the entire balance sheet",
+   "plain": "Compile ALM statements and compute the duration gap covering banking and trading books.",
+   "paras": [
+    "89"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall compile the ALM statements and compute the MDG for the entire balance sheet, encompassing both the banking and trading books."
+  },
+  {
+   "title": "Convert foreign currency positions at FEDAI spot rates",
+   "plain": "For currency-wise reporting, convert to rupees at FEDAI spot closing rates and use each currency's yield curve.",
+   "paras": [
+    "90"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "a bank shall convert the foreign currencies into ₹ using the relevant spot closing rates as published by FEDAI."
+  },
+  {
+   "title": "Set Board-approved limits on EaR and MVE volatility",
+   "plain": "With Board or RMC approval, set limits on Earnings at Risk and market value of equity volatility and review them periodically.",
+   "paras": [
+    "91"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall, with the approval of its Board / RMC, set appropriate internal limits on Earnings at Risk (EaR) and volatility in the MVE, based on its risk bearing and risk management capacity."
+  },
+  {
+   "title": "Get ALCO approval for DGA assumptions",
+   "plain": "Obtain ALCO's prior approval for yields, assumptions, bucketing and behavioural studies used in DGA.",
+   "paras": [
+    "92"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "ALCO prior approval shall be obtained for deciding upon yields, assumptions used / proposed to be used, bucketing, behavioural studies, etc., for DGA."
+  },
+  {
+   "title": "Update material assumptions and review the process yearly",
+   "plain": "Update material assumptions regularly and review the process for them at least annually.",
+   "paras": [
+    "93"
+   ],
+   "due": "At least annually",
+   "priority": "Medium",
+   "quote": "The process for developing such material assumptions shall be formalized and reviewed at least annually."
+  },
+  {
+   "title": "Validate models through independent audit",
+   "plain": "Validate models periodically, and have internal models and data independently audited; the Audit Committee checks auditor suitability.",
+   "paras": [
+    "94"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall adopt the practice of periodic model validation."
+  },
+  {
+   "title": "Document IRR assumptions and validation",
+   "plain": "Document discount rates, coupons, assumptions, bucketing, studies and validation, and make it available for audits and RBI inspection.",
+   "paras": [
+    "95"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank shall ensure that sufficient documentation is made available at the time of validation, internal audit, statutory audit, and RBI inspection."
+  },
+  {
+   "title": "Report the Liquidity Return on schedule",
+   "plain": "Submit Parts A1, A2 and A3 of the Liquidity Return fortnightly and Part B quarterly.",
+   "paras": [
+    "97",
+    "98"
+   ],
+   "due": "Fortnightly; Part B quarterly",
+   "priority": "High",
+   "quote": "A bank shall adhere to the periodicity of submission in respect of each part of the Liquidity Return is specified in the table below."
+  },
+  {
+   "title": "Submit the IRS statement monthly",
+   "plain": "Submit the Interest Rate Sensitivity statement under TGA and DGA every month.",
+   "paras": [
+    "100"
+   ],
+   "due": "Monthly",
+   "priority": "High",
+   "quote": "A bank shall submit IRS Statement under TGA and DGA approaches on a monthly basis."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under Section 35A of the Banking Regulation Act, 1949, so failing to follow them can lead to action by RBI under that Act.",
+   "paras": [
+    "Preamble"
+   ]
+  },
+  {
+   "text": "Penalties already incurred under the repealed instructions still stand and can be imposed as if they had not been repealed.",
+   "paras": [
+    "102"
+   ]
+  }
+ ]
+}

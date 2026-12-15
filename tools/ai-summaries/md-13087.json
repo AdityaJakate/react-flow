@@ -1,0 +1,1019 @@
+{
+ "code": "md-13087",
+ "summary": [
+  "These directions collect the bank's general rules: Board policies, the limits on its business, staff loans only from own funds, and how to move unclaimed deposits to the DEA Fund and claim them back.",
+  "They cover court cases and records, current and collection accounts at the ₹10 crore banking exposure mark, donations capped at 1% of profit, and keeping away from private financiers, prize chits and lotteries.",
+  "They also set rules on director training, staff certifications, mandatory leave and rotation, property valuation and valuers, and filing security interests with CERSAI."
+ ],
+ "whatChanged": "Amended on December 11, 2025 from April 1, 2026, adding a current account definition and replacing the old current account rules with the new framework in paras 55A to 55K, and on July 14, 2026 from October 1, 2026, replacing paras 7(3), 7(4), 9, 67 and 68 on certification and mandatory leave policies.",
+ "obligations": [
+  {
+   "title": "Keep separate Board policies for five listed areas",
+   "plain": "Have Board-approved policies on staff loans from own funds, donations, certifications for specialised roles, mandatory leave for sensitive posts, and property valuation.",
+   "paras": [
+    "7"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "7. A bank shall have separate Board-approved policies relating to the following areas, as applicable"
+  },
+  {
+   "title": "Make sure directors understand key techniques and technology",
+   "plain": "The Board must make sure its directors are familiar with the techniques, technologies and concepts set out in para 65.",
+   "paras": [
+    "8"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "8. The Board of a bank shall ensure that its directors are familiar with requisite techniques, technologies and concepts as detailed in paragraph 65 of these Directions."
+  },
+  {
+   "title": "Review the mandatory leave policy",
+   "plain": "The Board or its delegated committee must review and update the mandatory leave policy, with material changes approved by the Board.",
+   "paras": [
+    "9"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The Board of a bank or its Committee to which powers have been delegated shall review and update policies in respect of ‘mandatory leave' as set out in paragraph 68 of these Directions, with material amendments approved by the Board."
+  },
+  {
+   "title": "Accept only current and savings deposits",
+   "plain": "The bank may take only demand deposits, meaning current and savings accounts, and may issue prepaid payment instruments too.",
+   "paras": [
+    "10"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "10. PBs may undertake only certain restricted activities such as acceptance of demand deposits, i.e., current deposits, and savings bank deposits."
+  },
+  {
+   "title": "No separate prepaid instrument issuer in the same group",
+   "plain": "A separate prepaid payment instrument entity cannot exist in the same group as the bank.",
+   "paras": [
+    "10"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "However, a PPI entity cannot coexist with the PB in the same group."
+  },
+  {
+   "title": "Cap each customer's end-of-day balance at ₹2 lakh",
+   "plain": "Each individual customer's balance, including prepaid instrument balances, must not exceed ₹2,00,000 at day end. Service provider security deposits are not counted.",
+   "paras": [
+    "11"
+   ],
+   "due": "End of each day",
+   "priority": "High",
+   "quote": "PBs are restricted to holding a maximum balance of ₹2,00,000 per individual customer at the end of the day."
+  },
+  {
+   "title": "Sweep excess balances only with written consent",
+   "plain": "Balances above the limit may be swept to the customer's account at a partner bank, but only after the customer's prior written consent.",
+   "paras": [
+    "12"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "This arrangement should be activated with the prior written consent of the customer."
+  },
+  {
+   "title": "Never debit a customer's account at another bank",
+   "plain": "The bank cannot operate or start debits in a customer's account held at another bank, even under a power of attorney or general consent.",
+   "paras": [
+    "12(2)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "It is reiterated for clarity that PBs shall not initiate any debit transactions in the customer’s account, held with another bank, under a power of attorney or general consent of the customer."
+  },
+  {
+   "title": "Do not arrange intraday funding for customers",
+   "plain": "The bank must not arrange or take intraday funding for customers based on their balances at other banks or otherwise.",
+   "paras": [
+    "12(3)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(3) A PB shall neither arrange nor avail of intraday funding facilities for its customers, based on the balances available in the customer’s account with any other bank, or otherwise."
+  },
+  {
+   "title": "Report transactions that do not fit the customer profile",
+   "plain": "Monitor accounts closely and report suspicious transactions where volumes do not match the customer's profile.",
+   "paras": [
+    "12(4)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(4) PBs are required to closely monitor the accounts of their customers, to identify and report suspicious transactions, when the deposit/ transaction volumes are not commensurate with the customer’s profile."
+  },
+  {
+   "title": "Do not accept NRI deposits",
+   "plain": "Non-resident Indian deposits must not be accepted.",
+   "paras": [
+    "13"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "13. No NRI deposits should be accepted by PBs."
+  },
+  {
+   "title": "Move 10-year unclaimed balances to the DEA Fund",
+   "plain": "Credit balances not operated or unclaimed for ten years or more must be transferred to RBI's Depositor Education and Awareness Fund.",
+   "paras": [
+    "15"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "15. A bank shall credit to the Fund the credit balance in any of the deposit account maintained with the bank which have not been operated upon for ten years or more, or any amount remaining unclaimed for ten years or more, as applicable to the banking entity."
+  },
+  {
+   "title": "Include accrued interest in the transfer",
+   "plain": "Transfer the full amount, including interest the bank would have owed the depositor on the transfer date.",
+   "paras": [
+    "16"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "16. A bank shall transfer to the Fund the entire amount as specified in the above paragraph, including the accrued interest that the bank would have been required to pay to the customer / depositor as on the date of transfer to the Fund."
+  },
+  {
+   "title": "Pay claimants first, then claim a refund from the Fund",
+   "plain": "When a depositor or legal heir claims money already moved to the Fund, pay them with any interest due and then claim the same amount back from the Fund.",
+   "paras": [
+    "18"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "18. In case of demand from a customer / depositor (or legal heirs in case of deceased depositors) whose unclaimed amount / deposit had been transferred to the Fund, a bank shall repay the customer / depositor, along with interest if applicable, and lodge a claim for refund from the Fund for an equivalent amount paid to the customer / depositor."
+  },
+  {
+   "title": "Pay interest on transferred deposits at RBI's rates",
+   "plain": "Interest on interest-bearing deposits moved to the Fund is 4% to June 30, 2018, 3.5% to May 10, 2021, and 3% from May 11, 2021, rounded to the nearest rupee.",
+   "paras": [
+    "20"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "20. A bank shall calculate the interest payable (by a bank to its depositors / claimants) on principal amount of unclaimed interest-bearing deposits transferred to the Fund at the rate of 4 percent per annum up to June 30, 2018, 3.5 percent w.e.f. July 1, 2018 up to May 10, 2021 and at 3 percent with effect from May 11, 2021 till the time of payment to the depositor / claimant."
+  },
+  {
+   "title": "Register on RBI's e-Kuber DEA Fund module",
+   "plain": "Register on the e-Kuber DEA Fund module to send unclaimed amounts and refund claims electronically, sharing two email ids for RBI communication.",
+   "paras": [
+    "22"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank, if not already registered under the DEA Fund Module of the e-Kuber system, shall expeditiously register itself as a pre-requisite to remit the unclaimed amounts due and submit refund claims, as defined in the Scheme, in electronic form through e-Kuber system."
+  },
+  {
+   "title": "Name up to 10 authorised signatories for the DEA Fund account",
+   "plain": "Designate up to 10 officers to jointly operate the DEA Fund account and send RBI the authorising resolution and the signatory list.",
+   "paras": [
+    "23"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank shall designate up to a maximum of 10 officers as authorised signatories to operate the bank’s DEA Fund account jointly, who shall be responsible for authorising the applicable returns under the DEA Fund Scheme."
+  },
+  {
+   "title": "Send the full signatory list whenever it changes",
+   "plain": "When signatories change, send RBI details and specimen signatures of all signatories, not just additions or removals.",
+   "paras": [
+    "23"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Explanation: A bank, while communicating the changes made, shall ensure to submit details of all such authorised signatories and their specimen signatures to RBI, instead of furnishing only the additions or deletions made."
+  },
+  {
+   "title": "Transfer each month's unclaimed amounts to the DEA Fund",
+   "plain": "Move amounts that fell due in a month, including interest accrued up to the transfer date, to the Fund in the last five working days of the next month.",
+   "paras": [
+    "24"
+   ],
+   "due": "Last five working days of the following month",
+   "priority": "High",
+   "quote": "A bank shall transfer to the Fund, the amounts becoming due in each calendar month (i.e., proceeds of the inoperative accounts and balances remaining unclaimed for 10 years or more) as specified in paragraph 16 of these Directions, i.e. including the interest accrued on interest bearing accounts till the date of transfer, during the last five working days of the subsequent month."
+  },
+  {
+   "title": "Settle legal and tax dues before transferring",
+   "plain": "Before moving money to the Fund, make sure all legal obligations on it, including taxes to be deducted and paid, are met or provided for.",
+   "paras": [
+    "24"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Before transferring the amount due to the Fund, the bank shall ensure that all legal obligations relating to the same, till that date, including those pertaining to taxes deductible and payable, are met or adequate arrangements are made for the same."
+  },
+  {
+   "title": "Transfer through e-Kuber with the full breakup",
+   "plain": "Send the whole amount through the DEA Fund Services module of e-Kuber, with the bank's DEA Fund code and the split by type of deposit.",
+   "paras": [
+    "24(1)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A member bank shall transfer to the Fund, the entire amount due through e-Kuber system under the module “DEA Fund Services”."
+  },
+  {
+   "title": "Remit each non-member bank's amount separately",
+   "plain": "When remitting for non-member banks as sponsor, send each bank's amount separately under its own DEA Fund code, not as one consolidated sum.",
+   "paras": [
+    "24(2)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In case a sponsor bank is remitting the amounts due of non-member banks, it shall not consolidate but separately remit the amount bank-wise to the Fund, by indicating appropriate Bank DEA Fund Code of the other (non-member) bank in the field provided in the e-Kuber."
+  },
+  {
+   "title": "Make only one transfer to the Fund each month",
+   "plain": "Check the amount and make a single transfer of unclaimed amounts in the last five working days of each month.",
+   "paras": [
+    "25(1)"
+   ],
+   "due": "Last five working days of each month",
+   "priority": "Medium",
+   "quote": "A bank (including a non-member bank) shall effect only one transfer of unclaimed amounts per month."
+  },
+  {
+   "title": "Non-member banks: send funds to the sponsor bank early",
+   "plain": "A non-member bank must pass unclaimed amounts to its sponsor bank well before the due date so the sponsor can transfer them on time.",
+   "paras": [
+    "25(1)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "A non-member bank shall transfer the unclaimed amounts / deposits to its sponsor bank (through normal banking channel), sufficiently in advance of the due date, to enable the sponsor bank to transfer the same to the Fund through e-Kuber system."
+  },
+  {
+   "title": "Submit one claim in the first 10 working days",
+   "plain": "Check the amount and file a single consolidated refund claim on e-Kuber in the first 10 working days of each month.",
+   "paras": [
+    "25(2)"
+   ],
+   "due": "First 10 working days of each month",
+   "priority": "Medium",
+   "quote": "A bank shall ensure correctness of the amount and submit claim from the Fund in e-Kuber system during the first 10 working days of every month. A bank shall submit only one consolidated claim per month."
+  },
+  {
+   "title": "Repay customers first, then claim from the Fund",
+   "plain": "When a customer asks for money already sent to the Fund, pay them with any interest due, then claim the same amount back from the Fund.",
+   "paras": [
+    "26(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "In case of demand from a customer / depositor, whose unclaimed amount / deposit had been transferred to the Fund, a bank shall repay the customer / depositor, along with interest, if applicable, and thereafter, lodge a claim for refund from the Fund for an equivalent amount paid to the customer / depositor."
+  },
+  {
+   "title": "Send the signed and certified Form II within three working days",
+   "plain": "Send RBI a printout of the auto-generated Form II, signed by authorised officials and certified by the internal or concurrent auditors, within three working days.",
+   "paras": [
+    "26(2)"
+   ],
+   "due": "Within three working days of the e-Kuber claim",
+   "priority": "Medium",
+   "quote": "A bank shall submit a printout of the auto generated Form II signed by the authorised officials and certified by the bank’s auditors (internal / concurrent) to RBI, by e-mail and/or by post, within three working days of its submission on the e-Kuber system."
+  },
+  {
+   "title": "Own the accuracy of refund claims",
+   "plain": "RBI processes claims on the bank's Form II, so the bank alone is responsible for claiming the correct amounts.",
+   "paras": [
+    "26(4)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Therefore, the onus of making correct refund claims from the Fund shall lie solely with the bank."
+  },
+  {
+   "title": "Keep audited customer-wise claim details",
+   "plain": "Keep customer-wise details of each claim, certified by the internal or concurrent auditors, ready for RBI to ask for later.",
+   "paras": [
+    "26(5)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "While a bank is not required to provide the customer-wise details in case of refund claims in Form II, it shall maintain the customer-wise details of claims at its end, duly certified by its auditors (internal/concurrent), which RBI may seek at a later stage / during the supervisory review process."
+  },
+  {
+   "title": "Check claims are genuine before paying",
+   "plain": "Do the required customer due diligence and verify each claim is genuine, while keeping the process easy for customers.",
+   "paras": [
+    "26(6)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank shall verify the genuineness of the claims while making the process smoother and hassle free for the customers."
+  },
+  {
+   "title": "Use a maker-checker process for Fund entries",
+   "plain": "Have an internal procedure for the Fund that prevents and fixes errors, with a maker-checker check on all deposit and claim entries.",
+   "paras": [
+    "27"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank shall have an appropriate internal operational procedure for the Fund which should specifically address error prevention mechanisms and rectification processes. Accordingly, the bank shall implement a Maker-Checker process to verify all deposit and claim entries for processing the entries."
+  },
+  {
+   "title": "Report errors to RBI straight away",
+   "plain": "Report any error to RBI at once, with the reasons, the checks put in place and an assurance it will not happen again.",
+   "paras": [
+    "28"
+   ],
+   "due": "Immediately",
+   "priority": "Medium",
+   "quote": "A bank shall immediately report to RBI any errors"
+  },
+  {
+   "title": "Verify and submit the monthly Form I",
+   "plain": "Check the auto-generated monthly Form I and confirm it online on e-Kuber, even in months with no transfer.",
+   "paras": [
+    "29(1)"
+   ],
+   "due": "Every month",
+   "priority": "Medium",
+   "quote": "A bank (or sponsor bank on behalf of its non-member bank), after verifying the correctness of Form I, shall submit the same online to RBI through e-Kuber system."
+  },
+  {
+   "title": "Flag Form I mismatches within two weeks",
+   "plain": "If Form I balances are wrong, send RBI the right rectification form, signed and auditor-certified, within two weeks of finding the mismatch.",
+   "paras": [
+    "29(2)"
+   ],
+   "due": "Within two weeks of finding the mismatch",
+   "priority": "Medium",
+   "quote": "If a bank (sponsor bank in case of non-member bank) does not agree with the balances given in the Form I with regard to the details of transfers made / claims received including non-receipt of confirmation messages, then it shall bring the same to the notice of RBI by submitting the relevant rectification form duly signed by the two authorised officials and certified by the bank’s auditors (internal / concurrent), by post and/or email, within two weeks from identification of such discrepancy."
+  },
+  {
+   "title": "Prepare the half-yearly reconciliation certificate",
+   "plain": "Prepare the March and September reconciliation certificate (Form III), signed by two senior officers and countersigned by auditors, by April 30 and October 31.",
+   "paras": [
+    "29(3)"
+   ],
+   "due": "April 30 and October 31",
+   "priority": "Medium",
+   "quote": "This certificate shall be prepared and completed with auditor(s) certification within a period of one month from the end of every half-year, i.e., April 30 and October 31 respectively."
+  },
+  {
+   "title": "Book Fund transactions only once settled",
+   "plain": "Record Fund transfers and claims in the books only after they are actually settled, to avoid reconciliation differences.",
+   "paras": [
+    "29(3)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "To avoid any kind of avoidable discrepancies in reconciliation of the balances in the Fund, a bank shall take on record / account the transactions in its books on actual basis, i.e., only after settlement of claim / transfer of amount from / to the DEA Fund maintained by RBI."
+  },
+  {
+   "title": "Send the statutory auditor's annual certificate",
+   "plain": "Get the annual certificate of year-end amounts due from the statutory auditors and send it to RBI, even if nil, by September 30 at the latest.",
+   "paras": [
+    "29(4)"
+   ],
+   "due": "Within a month of the statutory audit and by September 30",
+   "priority": "High",
+   "quote": "The same shall be submitted to RBI within one month from the date of completion of bank’s Statutory Audit but not later than September 30 of the subsequent financial year for which the AC pertains to. A bank shall furnish the AC, even if it is a ‘NIL’ return, to the RBI within the above stipulated period."
+  },
+  {
+   "title": "Disclose unclaimed liabilities in the accounts",
+   "plain": "Disclose unclaimed liabilities and amounts moved to the Fund in the financial statements or Notes to Accounts.",
+   "paras": [
+    "30"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank shall disclose all unclaimed liabilities (where amount due has been transferred to Fund as also the amounts transferred to Fund in its financial statements and / or under the Notes to Accounts"
+  },
+  {
+   "title": "Audit all Fund entries before and after submission",
+   "plain": "Every Fund entry must be audited before and after submission and signed by authorised signatories and the internal or concurrent auditors.",
+   "paras": [
+    "31"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "31. A bank shall ensure all entries related to Fund are audited pre and post submission, signed by both authorised signatories and the bank’s auditors (internal / concurrent)."
+  },
+  {
+   "title": "Keep audited customer-wise transfer details",
+   "plain": "Keep audited customer-wise details of amounts moved to the Fund, and have concurrent and statutory auditors check the returns.",
+   "paras": [
+    "32"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "With respect to non-interest bearing deposits and other credits transferred to the Fund, customer-wise details, duly audited, shall be maintained with the bank. The concurrent auditors shall also verify and certify that, as per the banks' books, the returns have been correctly compiled by the bank in the monthly and yearly returns submitted to RBI."
+  },
+  {
+   "title": "Preserve records of Fund accounts",
+   "plain": "Keep records of accounts moved to the Fund permanently, and records of refunded accounts for at least five years after the refund.",
+   "paras": [
+    "33"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "33. Notwithstanding anything contained in the Banking Companies (Period of Preservation of Records) Rules, 1985, a bank shall preserve records or documents containing details of all accounts and transactions, including deposit accounts in respect of which amounts are required to be credited to the Fund permanently; and where refund has been claimed from the Fund, a bank shall preserve records or documents in respect of such accounts and transactions, for a period of at least five years from the date of refund from the Fund."
+  },
+  {
+   "title": "Pay and give information when RBI or the Committee asks",
+   "plain": "When asked, pay the amount due to the Fund and provide information on unclaimed amounts, inoperative accounts and refund claims.",
+   "paras": [
+    "34"
+   ],
+   "due": "When called upon",
+   "priority": "Medium",
+   "quote": "(3) submit relevant information in respect of an account or deposit or transaction for which a claim for refund has been filed."
+  },
+  {
+   "title": "Keep RBI's DEA Fund contact details current",
+   "plain": "Email RBI updated contact details in the set format whenever they change.",
+   "paras": [
+    "35"
+   ],
+   "due": "Whenever details change",
+   "priority": "Low",
+   "quote": "35. A bank shall duly furnish the updated contact details (in case of any change)"
+  },
+  {
+   "title": "Refer Scheme interpretation questions to RBI",
+   "plain": "Any doubt on interpreting the DEA Fund Scheme goes to RBI, whose decision is final.",
+   "paras": [
+    "36"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "If any issue arises in the interpretation of the provisions of the Scheme, the matter shall be referred to RBI, and the decision of RBI thereon shall be final."
+  },
+  {
+   "title": "Circulate RBI circulars to branches quickly",
+   "plain": "Send RBI circulars to branches by the fastest means and make sure field staff put them into effect quickly.",
+   "paras": [
+    "37"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "37. A bank shall take steps to circulate RBI circulars among its branches without delay, using the fastest means available to avoid time lags, and ensure speedy implementation of the instructions at the field level."
+  },
+  {
+   "title": "Attend court hearings",
+   "plain": "Instruct offices and branches to attend court on hearing dates in cases they are part of.",
+   "paras": [
+    "38"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "38. A bank shall issue suitable instructions to all its offices / branches to ensure attendance in courts on the date of hearing wherever they are involved."
+  },
+  {
+   "title": "File appeals and affidavits on time",
+   "plain": "Avoid delays in filing appeals or affidavits so they are not rejected and cause losses.",
+   "paras": [
+    "39"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "39. A bank shall also ensure that there is no delay in preferring appeals or filing affidavits so as to avoid rejection of such applications, financial losses to the bank, and adverse impact on public interest."
+  },
+  {
+   "title": "Keep original records under litigation",
+   "plain": "Preserve original records that are the subject of legal proceedings until those proceedings are finally disposed of.",
+   "paras": [
+    "41"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "41. A bank shall ensure that, notwithstanding the provisions of the Banking Companies (Period of Preservation of Records) Rules, 1985, original records / documents which are the subject matter of legal proceedings are preserved at the bank’s end till the final disposal of the proceedings."
+  },
+  {
+   "title": "Block transactions of the Patna High Court defaulted companies",
+   "plain": "Do not allow any money transaction of the 918 companies the Patna High Court declared as defaulted companies.",
+   "paras": [
+    "42"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall ensure that no money transaction of the company(ies), declared as 'defaulted companies' by the Hon'ble Patna High Court vide its order dated April 10, 2007, be permitted."
+  },
+  {
+   "title": "Do not rely on the set-aside April 2018 circular",
+   "plain": "Do not cite RBI's April 6, 2018 circular, which the Supreme Court set aside, while still doing normal customer due diligence.",
+   "paras": [
+    "43"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "43. A bank shall not cite or quote from the RBI circular dated April 06, 2018 as it was set aside by the Hon'ble Supreme Court on March 04, 2020 in the matter of Writ Petition (Civil) No.528 of 2018 (Internet and Mobile Association of India v. Reserve Bank of India) and is, therefore, not valid from the date of the Supreme Court judgement."
+  },
+  {
+   "title": "Register for FATCA and get a GIIN",
+   "plain": "If not already registered with the US authorities under FATCA, register and obtain a Global Intermediary Identification Number.",
+   "paras": [
+    "44"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "44. A bank, if not already registered with US authorities as per the Government of India’s Inter-Governmental Agreement (IGA) with US to implement Foreign Accounts Tax Compliance Act (FATCA), shall register itself and obtain a Global Intermediary Identification Number (GIIN)."
+  },
+  {
+   "title": "Run camps for periodic KYC updation",
+   "plain": "Hold camps and campaigns for periodic KYC updation, especially in rural and semi-urban branches and those with large backlogs.",
+   "paras": [
+    "45"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "45. The banks are advised to organize camps and launch intensive campaigns, including special camps, focusing on periodic updation of KYC, especially in rural and semi-urban branches and branches having large pendency in periodic updation of KYC."
+  },
+  {
+   "title": "Do not lend, except staff loans from own funds",
+   "plain": "The bank must not lend to anyone, including its directors, except loans to its own employees from own funds under a Board policy with caps.",
+   "paras": [
+    "46"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "46. A bank shall not lend to any person including its directors. However, the bank may lend to its own employees out of the bank’s own funds, as per a Board approved policy outlining the caps on such loans."
+  },
+  {
+   "title": "Current accounts allowed below ₹10 crore exposure",
+   "plain": "Current accounts may be kept without restriction only where the banking system's total exposure to the customer is under ₹10 crore.",
+   "paras": [
+    "55B"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "55B. A bank may maintain current account without any restriction in case of customers where the aggregate exposure of the banking system to the customer is less than ₹10 crore."
+  },
+  {
+   "title": "Only collection accounts at ₹10 crore or more",
+   "plain": "For customers with banking system exposure of ₹10 crore or more, keep only collection accounts.",
+   "paras": [
+    "55C"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "55C. A bank may maintain only collection accounts in case of customers to whom the exposure of the banking system is ₹10 crore or more."
+  },
+  {
+   "title": "Sweep collection account funds within two working days",
+   "plain": "Remit money credited to a collection account to the borrower's designated cash credit, current or overdraft account within two working days.",
+   "paras": [
+    "55D"
+   ],
+   "due": "Within two working days of receipt",
+   "priority": "High",
+   "quote": "55D. Funds credited into a collection account shall be remitted within two working days of receipt of such funds to a Cash Credit Account (CC), current account, or Overdraft Account (OD) maintained with any bank in the banking system and designated by the borrower for this purpose (hereinafter referred to as ‘designated account’ in this Chapter)."
+  },
+  {
+   "title": "Keep exempted accounts to their permitted use",
+   "plain": "For accounts exempt from the collection-account rule, allow only the permitted transactions and sweep surplus funds to the designated account.",
+   "paras": [
+    "55E"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Provided that banks operating the above-mentioned exempted accounts shall ensure that transactions in such accounts are used only for the permitted / specified purposes. Surplus funds, if any, in such accounts shall be remitted to the designated account."
+  },
+  {
+   "title": "Review accounts at least every half-year",
+   "plain": "Monitor current and collection accounts regularly, and at least once every half-year, for continued compliance.",
+   "paras": [
+    "55F"
+   ],
+   "due": "At least once every half-year",
+   "priority": "Medium",
+   "quote": "55F. For the purpose of ensuring ongoing compliance with this Chapter, all banks shall monitor accounts maintained with them on a regular basis, and in any case at least once every half-year."
+  },
+  {
+   "title": "Convert or close accounts that cross ₹10 crore",
+   "plain": "When exposure reaches ₹10 crore, tell the customer within a month and convert the account to a collection account or close it within three months.",
+   "paras": [
+    "55G"
+   ],
+   "due": "Notice within one month, completion within three months",
+   "priority": "High",
+   "quote": "55G. In case it is observed that a bank is no longer eligible to maintain a current account opened in terms of paragraph 55B due to increase in exposure of banking system to the borrower up to or beyond the specified threshold of ₹10 crore, then the bank shall notify the customer(s) concerned promptly, and in any case within one month from the date of observing such ineligibility, that the account must either be converted to a collection account or closed. The conversion or closure process, as the case may be, shall be completed within three months of observing such ineligibility."
+  },
+  {
+   "title": "Flag these accounts in the core banking system",
+   "plain": "Flag these accounts in the core banking system and monitor multiple accounts of a borrower both together and one by one.",
+   "paras": [
+    "55H"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "55H. Accounts opened in terms of these Directions shall be appropriately flagged in the bank’s core banking solution (CBS) to ensure clear identification and to facilitate effective monitoring. Banks maintaining multiple accounts for a borrower shall ensure that such accounts and transactions and cashflows therein are monitored at the borrower level as also at the account level."
+  },
+  {
+   "title": "Stop accounts being used as pass-through channels",
+   "plain": "Accounts may be used only for the holder's own authorised business, never to pass through third-party transactions unless the holder is licensed to do so.",
+   "paras": [
+    "55I"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "55I. A bank shall ensure that an accountholder utilise their account solely for transactions related to their authorised business or activities. These accounts shall not, under any circumstances, be used as pass-through channels for facilitating third-party transactions."
+  },
+  {
+   "title": "Flag accounts allowed to run third-party transactions",
+   "plain": "Accounts of licensed entities permitted to handle third-party transactions must be flagged in the core banking system.",
+   "paras": [
+    "55I"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Any account that has been permitted to carry out such third-party transactions shall be appropriately flagged in the bank’s CBS to ensure clear identification and to facilitate effective monitoring."
+  },
+  {
+   "title": "Stop unlicensed deposit-taking or payments through accounts",
+   "plain": "Make sure account holders without RBI authorisation do not take deposits or provide payment services through their accounts.",
+   "paras": [
+    "55J"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "55J. A bank shall ensure that an accountholder, who is not licensed or authorised by the Reserve Bank to accept deposits or to provide payment services, do not engage in such activities through accounts maintained with them."
+  },
+  {
+   "title": "Monitor for prohibited account use",
+   "plain": "Run strong monitoring that flags unusually high volumes, frequent pass-through activity or transactions that do not fit the holder's business.",
+   "paras": [
+    "55K"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Robust monitoring systems shall be implemented to detect the above prohibited usage, including mechanisms to flag accounts exhibiting unusually high transaction volumes, frequent pass-through activities, or inconsistencies between the accountholder’s stated line of business and transactions carried out through the account."
+  },
+  {
+   "title": "Have a Board policy on donations",
+   "plain": "The Board must set a donations policy, including what donations may be made for.",
+   "paras": [
+    "56"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "56. As specified in paragraph 7(2), a bank’s Board shall formulate a policy for allowing donations, including the purpose for which such donations may be made"
+  },
+  {
+   "title": "Cap donations at 1% of last year's profit",
+   "plain": "Total donations in a year may not exceed 1% of the previous year's published profit, with PMNRF and named banking bodies outside the cap.",
+   "paras": [
+    "56(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(1) A bank may make donations during a financial year aggregating up to one per cent of the published profit of the bank for the previous year."
+  },
+  {
+   "title": "Do not carry forward unused donation limit",
+   "plain": "Any unused part of the 1% donation limit lapses at year end.",
+   "paras": [
+    "56(1)(ii)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "(ii) unutilised portion of the permissible limit of one per cent shall not be carried forward to the next year"
+  },
+  {
+   "title": "Loss-making: donations capped at ₹5 lakh",
+   "plain": "If the bank made a loss, total donations in the year, exempted ones included, may not exceed ₹5 lakh.",
+   "paras": [
+    "56(1)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Provided further that, a loss-making bank may make donations totalling ₹5 lakh only in a financial year including donations to exempted entities / funds indicated in subparagraph (i) above."
+  },
+  {
+   "title": "Count research fund contributions within the cap",
+   "plain": "The Board decides contributions to banking research funds, and these count toward the 1% donation ceiling.",
+   "paras": [
+    "56(2)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "its Board shall determine the amount of contribution to be made to such funds. However, such contribution shall be reckoned for computation of the one per cent ceiling mentioned above 56(1)(i) above"
+  },
+  {
+   "title": "Review donations with the Board each year",
+   "plain": "Put an annual review of donations before the Board.",
+   "paras": [
+    "57"
+   ],
+   "due": "Annually",
+   "priority": "Low",
+   "quote": "57. A bank shall submit an annual review of donations to its Board."
+  },
+  {
+   "title": "Pass PMNRF collections to the nodal branch daily",
+   "plain": "Branches collecting PMNRF donations send them daily, with donor details, to the bank's nodal branch in New Delhi for onward remittance.",
+   "paras": [
+    "58(1)"
+   ],
+   "due": "Daily",
+   "priority": "Low",
+   "quote": "Each collecting branch of the bank shall send the collection to the bank’s nodal branch in New Delhi each day along with the details of the donor cheque / draft number, address and amount of contribution and the nodal branch will in turn remit the funds to any of the designated branches identified by the Prime Minister’s Office (PMO) for maintaining PMNRF account."
+  },
+  {
+   "title": "Show online PMNRF donation option on the website",
+   "plain": "If the bank accepts PMNRF donations online, show this prominently on its website.",
+   "paras": [
+    "58(2)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "(2) Online remittance of donations may be accepted by the bank if it offers such services. However, this shall be displayed prominently on the bank’s website."
+  },
+  {
+   "title": "Collect PMNRF donations free of charge",
+   "plain": "Do not charge for any PMNRF collection or remittance service.",
+   "paras": [
+    "58(3)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "(3) All these services shall be provided free of charge."
+  },
+  {
+   "title": "No deposits arranged by private financiers",
+   "plain": "Do not accept deposits under arrangements with private financiers or unincorporated bodies where their clients get the receipts or authority to collect.",
+   "paras": [
+    "59"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "59. A bank shall not accept deposits at the instance of private financiers / unincorporated bodies under any arrangement which provides for either the issue of deposit receipts favouring the clients of private financiers or the giving of authority by power of attorney, nomination or otherwise for such clients to receive such deposits at maturity."
+  },
+  {
+   "title": "Stay away from prize chit schemes",
+   "plain": "Do not take part in or associate with prize chit schemes in any form.",
+   "paras": [
+    "60"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "a bank shall desist from participating or associating in such prize-chit schemes floated by any of the non-banking financial institutions in any form."
+  },
+  {
+   "title": "Check firms opening accounts are not running banned chits",
+   "plain": "Ask firms that want to open such accounts to confirm they do not run schemes banned under the Prize Chits Act.",
+   "paras": [
+    "61(1)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(1) make enquiries with a company / firm desirous of opening such accounts, that it is not carrying on the activities banned by the Prize Chits and Money Circulation Schemes (Banning) Act, 1978"
+  },
+  {
+   "title": "Do not open accounts for banned chit schemes",
+   "plain": "Do not open accounts or issue deposit receipts for prize chit firms or their members whose schemes fall under the Act.",
+   "paras": [
+    "61(2)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(2) not open accounts or issue cash certificates / deposit receipts in respect of prize chit companies or firms / their members when the activities / schemes of the company are falling within the purview of the said Act."
+  },
+  {
+   "title": "No involvement in lottery schemes",
+   "plain": "Do not associate, directly or indirectly, with any lottery scheme.",
+   "paras": [
+    "62"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "62. A bank shall not associate itself directly or indirectly with lottery schemes of organisations of any description."
+  },
+  {
+   "title": "Instruct branches on deposits, chits and lotteries",
+   "plain": "Issue instructions to branches so they follow the rules on private financiers, prize chits and lotteries.",
+   "paras": [
+    "63"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "63. A bank shall issue necessary instructions with respect to Directions contained in paragraphs 59 to 62 to its branches for compliance."
+  },
+  {
+   "title": "Escalate tax officers who overstep",
+   "plain": "If an Income Tax Officer seems to exceed their powers in seeking bank records, the bank may raise it with the Commissioner of Income-tax.",
+   "paras": [
+    "64"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Accordingly, if a bank is of the view that a particular Income Tax Officer is exceeding their jurisdiction, the matter may be brought to the notice of the concerned Commissioner of Income-tax."
+  },
+  {
+   "title": "Train directors and senior management",
+   "plain": "Run training for directors on emerging developments and make senior management aware of security, risk and controls in computer systems.",
+   "paras": [
+    "65"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "65. A bank shall design need-based training programmes, seminars, or workshops to acquaint their directors with emerging developments and challenges facing the banking sector. It shall also promote awareness among its senior management regarding security, risk and controls in computerised environment."
+  },
+  {
+   "title": "Require certification before key postings",
+   "plain": "Staff need a certificate course before posting in treasury, risk management, accounting and audit, and third-party product selling.",
+   "paras": [
+    "66"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "While a bank shall retain the flexibility to require certification for any area of work, it shall make acquiring of a certificate course mandatory for staff before their posting in the following areas"
+  },
+  {
+   "title": "Follow other regulators' certifications for product selling",
+   "plain": "Where other financial sector regulators prescribe certifications for selling third-party products, staff must hold them.",
+   "paras": [
+    "66"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(ii) in case of work area mentioned at (4) above, where other financial sector regulators have prescribed any certifications, these shall be complied with."
+  },
+  {
+   "title": "Pick IBA-recognised certifications and mandate them",
+   "plain": "Choose suitable IBA-recognised courses and have a policy requiring staff in those areas to obtain them.",
+   "paras": [
+    "67"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank shall identify from the list of courses / certifications recognised by IBA as meeting certification requirements for different work areas mentioned above, those that are suitable for its operations and put in place a policy referred to in paragraph 7(3) above, mandating obtainment of such certifications by its employees working in the respective areas."
+  },
+  {
+   "title": "List sensitive posts for mandatory leave",
+   "plain": "Prepare and periodically review a list of sensitive positions covered by mandatory leave.",
+   "paras": [
+    "68"
+   ],
+   "due": "Periodic review",
+   "priority": "Medium",
+   "quote": "A bank shall, as per the policy referred to in paragraph 7(4) above, prepare a list of sensitive positions to be covered under 'mandatory leave' requirements and the list shall be reviewed periodically."
+  },
+  {
+   "title": "Send sensitive-post staff on surprise leave each year",
+   "plain": "Staff in sensitive posts must take at least 10 working days of leave in one spell each year, without prior notice.",
+   "paras": [
+    "69"
+   ],
+   "due": "Every year",
+   "priority": "High",
+   "quote": "69. As per the mandatory leave policy, the employees posted in sensitive positions or areas of operation shall be compulsorily sent on leave for a few days (not less than 10 working days) in a single spell every year, without giving any prior intimation to these employees, thereby maintaining an element of surprise."
+  },
+  {
+   "title": "Cut off work access during mandatory leave",
+   "plain": "Staff on mandatory leave must have no access to work systems or resources, except general corporate email.",
+   "paras": [
+    "70"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "70. A bank shall ensure that employees, while on mandatory leave, do not have access to any physical or virtual resources related to their work responsibilities, with the exception of internal / corporate email which is usually available to all employees for general purposes."
+  },
+  {
+   "title": "Have a staff rotation policy",
+   "plain": "Put in place a staff rotation policy.",
+   "paras": [
+    "70A"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "70A. A bank shall put in place ‘staff rotation’ policy."
+  },
+  {
+   "title": "Have auditors check rotation and leave compliance",
+   "plain": "Internal and concurrent auditors must check rotation and mandatory leave and report every breach, whatever the justification.",
+   "paras": [
+    "70B"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "70B. A bank shall require its internal auditors and concurrent auditors to examine the implementation of policies for ‘staff rotation’ and ‘mandatory leave’ and point out instances of breaches irrespective of apparent justifications for non-compliance, if any."
+  },
+  {
+   "title": "Examine decisions of staff not rotated or on leave",
+   "plain": "Auditors must examine the decisions and transactions of staff who were not rotated or did not take leave, and record findings.",
+   "paras": [
+    "70B"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Provided that the decisions taken / transactions effected by officers and staff not rotated / availing leave as per policy shall also be subjected to comprehensive examination by the internal auditors and concurrent auditors, and the finding thereon should be documented."
+  },
+  {
+   "title": "Collect immovable property statements from officers",
+   "plain": "Obtain property statements from officer staff, like those public sector banks obtain under their conduct regulations.",
+   "paras": [
+    "71"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "71. A bank shall obtain from its officer staff (whether on probation, temporary / confirmed) statements similar to those obtained by Indian banks in the public sector under Regulation 20 of Officer Employees' (Conduct) Regulations, as amended from time to time."
+  },
+  {
+   "title": "Have a Board policy on property valuation",
+   "plain": "Keep a Board-approved policy for valuing properties.",
+   "paras": [
+    "73(1)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(1) A bank shall have a Board approved policy in place for valuation of properties."
+  },
+  {
+   "title": "Use independent qualified valuers",
+   "plain": "Valuations must be done by professionally qualified valuers with no direct or indirect interest.",
+   "paras": [
+    "73(2)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(2) The valuation shall be done by professionally qualified independent valuers i.e. the valuer shall not have a direct or indirect interest."
+  },
+  {
+   "title": "Get two valuations for properties of ₹50 crore or more",
+   "plain": "For properties valued at ₹50 crore or above, get at least two independent valuation reports.",
+   "paras": [
+    "73(3)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(3) A bank shall obtain minimum two independent valuation reports for properties valued at ₹50 crore or above."
+  },
+  {
+   "title": "Cover the basics in the revaluation policy",
+   "plain": "The revaluation policy for own fixed assets should set how assets are chosen, records, frequency, depreciation and sale of revalued assets.",
+   "paras": [
+    "74(1)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Such a policy shall inter alia cover procedure for identification of assets for revaluation, maintenance of separate set of records for such assets, the frequency of revaluation, depreciation policy for such assets, policy for sale of such revalued assets etc."
+  },
+  {
+   "title": "Disclose changes in revaluation frequency or depreciation",
+   "plain": "Change revaluation frequency or depreciation method only on sound principles and disclose such changes properly.",
+   "paras": [
+    "74(2)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank shall adhere to these principles meticulously while changing the frequency of revaluation / method of depreciation for a particular class of asset and shall make proper disclosures in this regard."
+  },
+  {
+   "title": "Keep an approved list of valuers",
+   "plain": "Have a procedure to empanel professional valuers and keep a register of approved valuers.",
+   "paras": [
+    "75(1)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(1) A bank shall have a procedure for empanelment of professional valuers and maintain a register / record of 'approved list of valuers'."
+  },
+  {
+   "title": "Consider Wealth Tax Act qualifications for valuers",
+   "plain": "When setting valuer qualifications, take into account those under Section 34AB (Rule 8A) of the Wealth Tax Act.",
+   "paras": [
+    "75(2)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "While prescribing the qualification, the bank shall take into consideration the qualifications prescribed under Section 34AB (Rule 8A) of the Wealth Tax Act, 1957."
+  },
+  {
+   "title": "Follow the ICAI accounting standard on valuation",
+   "plain": "Be guided by the relevant ICAI accounting standard.",
+   "paras": [
+    "76"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "76. A bank shall also be guided by the relevant Accounting Standard issued by the Institute of Chartered Accountants of India."
+  },
+  {
+   "title": "File security interests with CERSAI on an ongoing basis",
+   "plain": "Register charges on all current transactions with CERSAI as they happen.",
+   "paras": [
+    "80"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "80. A bank is advised to file the charges relating to all current transactions with CERSAI on an ongoing basis."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under Section 26A and Section 35A of the Banking Regulation Act, 1949, so failing to follow them can lead to action by RBI under that Act.",
+   "paras": [
+    "Preamble"
+   ]
+  }
+ ]
+}

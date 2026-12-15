@@ -1,0 +1,256 @@
+{
+ "code": "md-13626",
+ "summary": [
+  "These directions set how the bank runs concurrent audit, which checks transactions soon after they happen to catch errors and fraud early.",
+  "The Audit Committee sets the scope and reviews the system yearly, and audits must cover key areas such as cash, KYC and AML, treasury and staff conduct.",
+  "They cap external auditor tenure at five years and three years per unit, and require quarterly reports to the Audit Committee and immediate reporting of fraud."
+ ],
+ "whatChanged": "From October 1, 2026, RBI's Governance amendment reworded the paragraph on the concurrent audit policy, which can now be approved by the Board or its Audit Committee.",
+ "obligations": [
+  {
+   "title": "Audit Committee sets concurrent audit scope",
+   "plain": "The Audit Committee decides and approves the detailed scope of concurrent audit.",
+   "paras": [
+    "6"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The detailed scope of the concurrent audit shall be determined and approved by the Audit Committee of the Board (ACB)."
+  },
+  {
+   "title": "Audit Committee fixes auditor tenure and pay",
+   "plain": "The Audit Committee decides the maximum tenure and the fees of external concurrent auditors.",
+   "paras": [
+    "7"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The ACB of the bank shall decide (i) the maximum tenure of external concurrent auditors, and (ii) remuneration to be paid to external concurrent auditors."
+  },
+  {
+   "title": "Review the concurrent audit system yearly",
+   "plain": "The Audit Committee reviews how well concurrent audit works and how the auditors perform every year, and strengthens the system.",
+   "paras": [
+    "8"
+   ],
+   "due": "Annually",
+   "priority": "High",
+   "quote": "The ACB of the bank shall review the effectiveness of the Concurrent Audit System as well as the performance of the concurrent auditors on an annual basis and take necessary measures to suitably strengthen the system."
+  },
+  {
+   "title": "Head of Internal Audit sets the work scope",
+   "plain": "The Head of Internal Audit, with the Audit Committee's prior approval, decides which activities and branches concurrent auditors cover.",
+   "paras": [
+    "9"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The Head of Internal Audit (HIA) at its discretion with the prior approval of the ACB, shall determine the scope of work to be entrusted to concurrent auditors, including the coverage of business activities and branches."
+  },
+  {
+   "title": "Cover risk-sensitive areas with transaction testing",
+   "plain": "Base coverage on each unit's risk and include random testing of a large enough sample of transactions.",
+   "paras": [
+    "10"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The broad areas of coverage under concurrent audit shall be based on the identified risk of the unit and must include random transaction testing of sufficiently large sample of such transactions wherever required."
+  },
+  {
+   "title": "Cover the minimum audit areas",
+   "plain": "Concurrent audit must cover at least cash, KYC and AML, remittances, housekeeping, treasury, forex, clearing, cards, staff conduct, mis-selling and RBI compliance, as applicable.",
+   "paras": [
+    "11"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall ensure that the concurrent audit, at minimum, covers the following areas, as applicable"
+  },
+  {
+   "title": "Include KYC and AML checks",
+   "plain": "Check KYC and AML compliance, FATCA and CRS, new and staff account monitoring, and CTR and STR reporting.",
+   "paras": [
+    "11(2)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Adherence to Know Your Customer (KYC) / Anti – Money Laundering (AML) guidelines including monitoring of transactions in accounts, compliance with Foreign Account Tax Compliance Act (FATCA) and Common Reporting Standards (CRS), monitoring of transactions in new accounts / staff accounts, and reporting of Cash Transaction Report (CTR) / Suspicious Transaction Report (STR)"
+  },
+  {
+   "title": "Audit centralised processing centres",
+   "plain": "Bring all centralised processing centres, including origination and monitoring units, under concurrent audit.",
+   "paras": [
+    "12"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank shall ensure that all Centralised Processing Centres including centres undertaking business origination and monitoring functions are covered under concurrent audit."
+  },
+  {
+   "title": "Have a policy on who does concurrent audit",
+   "plain": "Have a Board or Audit Committee approved policy on whether own staff or external auditors, including retired staff, do concurrent audit.",
+   "paras": [
+    "13"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "approved policy specifying whether concurrent audit shall be conducted through its own staff or through external auditors, including retired staff of its own bank, as considered appropriate."
+  },
+  {
+   "title": "Head of Internal Audit to select and review auditors",
+   "plain": "The Head of Internal Audit takes part in selecting outsourced auditors and reviews the quality of their work.",
+   "paras": [
+    "14"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The HIA in the bank shall participate in selection of concurrent auditors where such function is outsourced and shall be responsible for the quality review (including skills of the staff employed) of the work of the concurrent auditors reporting to them."
+  },
+  {
+   "title": "No auditor firm linked to a director",
+   "plain": "Don't appoint a CA firm as concurrent auditor if any of its partners sits on the bank's Board.",
+   "paras": [
+    "14"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "It shall, however, be ensured that if any partner of a Chartered Accountant firm is a Director on the Board of a bank, no partner of the same firm shall be appointed as concurrent auditor in the same bank."
+  },
+  {
+   "title": "Use senior, independent in-house auditors",
+   "plain": "In-house concurrent auditors must be experienced, trained, senior and independent of the unit they audit.",
+   "paras": [
+    "15"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The staff engaged in concurrent audit must be independent of the branch / business unit, where concurrent audit is conducted."
+  },
+  {
+   "title": "Act against audit firms for serious lapses",
+   "plain": "Hear the audit firm, then cancel its appointment if a serious lapse is proved and report it to the Audit Committee, RBI and ICAI.",
+   "paras": [
+    "16"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "the bank shall provide the audit firm a reasonable opportunity of being heard before taking any adverse action; cancel the appointment of the audit firm, where such omission or commission is established, and report the matter to ACB of the bank, RBI and Institute of Chartered Accountants of India (ICAI)."
+  },
+  {
+   "title": "Have an accountability policy for staff auditors",
+   "plain": "Set a policy for fixing responsibility when own or retired staff acting as concurrent auditors commit serious lapses.",
+   "paras": [
+    "17"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank shall put in place a policy for fixing accountability in cases of serious acts of omission or commission noticed in the working of bank's own staff or retired staff, working as concurrent auditors."
+  },
+  {
+   "title": "Cap external auditor tenure at five years",
+   "plain": "An external concurrent auditor can't serve the bank for more than five years in a row.",
+   "paras": [
+    "18(1)"
+   ],
+   "due": "Five years maximum",
+   "priority": "High",
+   "quote": "the continuous tenure of an external concurrent auditor with the bank does not exceed five years"
+  },
+  {
+   "title": "Rotate auditors after three years per unit",
+   "plain": "No concurrent auditor may stay with the same branch or unit for more than three years.",
+   "paras": [
+    "18(2)"
+   ],
+   "due": "Three years maximum",
+   "priority": "High",
+   "quote": "no concurrent auditor shall be allowed to continue with a branch / business unit for a period of more than three years"
+  },
+  {
+   "title": "Retired staff auditors up to age 70",
+   "plain": "Retired staff working as concurrent auditors must not be older than 70.",
+   "paras": [
+    "18(3)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "the age limit for retired staff engaged as concurrent auditors does not exceed 70 years."
+  },
+  {
+   "title": "Pay auditors in line with the work",
+   "plain": "Set auditor fees to match scope, skills, staff needed and time spent.",
+   "paras": [
+    "19"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The remuneration shall be commensurate with the scope and coverage of audit, skill sets required, number of staff required and the time to be devoted for the audit."
+  },
+  {
+   "title": "Set a structured reporting system",
+   "plain": "Internal audit builds a reporting system approved by the Audit Committee and gets findings in a set format.",
+   "paras": [
+    "20",
+    "21"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The findings of the concurrent auditors shall be received in a structured format prescribed by the bank."
+  },
+  {
+   "title": "Fix minor issues on the spot and escalate major ones",
+   "plain": "Correct minor irregularities at once and flag major ones straight away to head or controlling office.",
+   "paras": [
+    "22"
+   ],
+   "due": "Immediately",
+   "priority": "High",
+   "quote": "Minor irregularities pointed out by the concurrent auditors shall be rectified on the spot."
+  },
+  {
+   "title": "Report concurrent audit findings quarterly",
+   "plain": "Put a quarterly review of key findings, including zone-wise findings, before the Audit Committee.",
+   "paras": [
+    "23"
+   ],
+   "due": "Quarterly",
+   "priority": "High",
+   "quote": "The zone-wise findings of concurrent audit shall be reported to ACB on a quarterly basis."
+  },
+  {
+   "title": "Report fraud at once",
+   "plain": "Report fraudulent transactions immediately to internal audit at head office, the Chief Vigilance Officer and branch managers not involved.",
+   "paras": [
+    "24"
+   ],
+   "due": "Immediately",
+   "priority": "High",
+   "quote": "Whenever fraudulent transactions are detected, they should immediately be reported to Internal Audit Department (Head Office) as also to the Chief Vigilance Officer as well as Branch Managers concerned (unless the branch manager is involved)."
+  },
+  {
+   "title": "Give high priority to follow-up",
+   "plain": "Head or controlling offices give high priority to acting on reports and fixing deficiencies.",
+   "paras": [
+    "25"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Follow-up action on the concurrent audit reports and rectification of the deficiencies should be accorded high priority by the Head Office / Controlling Office of the concerned branch / business unit of the bank."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under Section 35A of the Banking Regulation Act, 1949, so failing to follow them can lead to action by RBI under that Act.",
+   "paras": [
+    "Preamble"
+   ]
+  },
+  {
+   "text": "Repealing the earlier concurrent audit instructions does not wipe out any penalty, forfeiture or punishment already incurred under them, and action on them can still be taken.",
+   "paras": [
+    "27"
+   ]
+  }
+ ]
+}

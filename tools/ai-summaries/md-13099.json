@@ -1,0 +1,791 @@
+{
+ "code": "md-13099",
+ "summary": [
+  "The bank must vet every director for fit and proper status, keep at least 51% of the Board with relevant expertise and free of business interests, limit non-executive directors to ages 35 to 70 and eight years' tenure, and separate the Chair from the MD&CEO.",
+  "The Board oversees risk, related-party exposures and governance, and decides what comes before it using the listed appendices, while a nomination committee and an independent Chief Risk Officer with a fixed tenure support it.",
+  "Senior pay must be at least half variable, capped at 300% of fixed pay, mostly deferred over three years with malus and clawback, and RBI approval is needed for top appointments, their pay and changes to the Articles."
+ ],
+ "whatChanged": "Amended on July 14, 2026 with effect from October 1, 2026: the old list of matters to be placed before the Board was replaced by appendices and guiding principles, Board oversight of risk, related exposures and governance was moved into the Board's role, and the compensation policy now has to cover all employees.",
+ "obligations": [
+  {
+   "title": "Run due diligence on every director",
+   "plain": "At appointment and reappointment, check each director's qualifications, record, integrity and other fit and proper criteria, and collect the Declaration and Undertaking.",
+   "paras": [
+    "6"
+   ],
+   "due": "At appointment or reappointment",
+   "priority": "High",
+   "quote": "A bank shall undertake a process of due diligence at the time of appointment / reappointment to determine the suitability of the person for appointment / continuing to hold appointment as a director on the Board, based upon qualification, expertise, track record, integrity and other 'fit and proper' criteria."
+  },
+  {
+   "title": "Have the NRC scrutinise director declarations",
+   "plain": "The nomination and remuneration committee reviews each signed declaration and decides whether to accept it.",
+   "paras": [
+    "7"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The aforementioned declarations shall be scrutinised by the Nomination and Remuneration Committee, constituted in terms of paragraph 28 of these Directions, which shall, based on the information provided in the signed declaration, decide on the acceptance and may make references, where considered necessary to the appropriate authority / persons, to ensure their compliance with the requirements indicated."
+  },
+  {
+   "title": "Weigh criminal, financial and regulatory history",
+   "plain": "When assessing integrity, consider criminal records, financial position, debt suits, expulsions, regulatory sanctions and questionable past practices.",
+   "paras": [
+    "7"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "for assessing integrity and suitability features like criminal records, financial position, civil actions initiated to pursue personal debts, refusal of admission to or expulsion from professional bodies, sanctions applied by regulators or similar bodies, previous questionable business practices etc. shall be considered."
+  },
+  {
+   "title": "Have the Board vet NRC members",
+   "plain": "Due diligence on NRC members is done by the Board, without the NRC members taking part.",
+   "paras": [
+    "7"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "due diligence in respect of the members of the NRC shall be carried out by the Board itself and the members of the NRC (being interested parties) shall not be involved in this."
+  },
+  {
+   "title": "Keep proposing NRC members out of that review",
+   "plain": "An NRC member who proposed or seconded a candidate stays out of that review, and the Board names a temporary member in their place.",
+   "paras": [
+    "7"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In all such cases, the bank’s Board shall nominate another director, as a temporary member of the NRC, to conduct the exercise of due diligence in respect of the person proposed to be appointed as a Director on the bank’s Board."
+  },
+  {
+   "title": "Keep non-executive directors between 35 and 70",
+   "plain": "Independent and non-executive directors, including the Chair, must be at least 35 and cannot continue past 70.",
+   "paras": [
+    "8"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The minimum age shall be 35 years. The upper age limit for NEDs, including the Chair of the Board, shall be 70 years and after attaining the age of 70 years no person can continue in these positions."
+  },
+  {
+   "title": "Require non-executive directors to be graduates",
+   "plain": "Candidates must at least be graduates, with relaxation allowed for categories such as farmers, depositors and artisans.",
+   "paras": [
+    "8"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The candidate shall at least be a graduate (which can be relaxed while selecting directors for the categories of farmers, depositors, artisans, etc.)"
+  },
+  {
+   "title": "Fill at least 51% of the Board with relevant experts",
+   "plain": "At least 51% of directors must have special knowledge or practical experience in the listed fields.",
+   "paras": [
+    "8"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "not less than 51 per cent of the total number of members of the Board of Directors of a banking company shall consist of persons who shall have special knowledge or practical experience in respect of one or more of the following areas, namely"
+  },
+  {
+   "title": "Keep at least 51% of directors free of business interests",
+   "plain": "At least 51% of directors must not have a substantial interest in or run a trading, commercial or industrial concern other than small-scale.",
+   "paras": [
+    "8"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "be proprietors of any trading, commercial or industrial concern, not being a small-scale industrial concern"
+  },
+  {
+   "title": "Do not appoint legislators as directors",
+   "plain": "A Member of Parliament or of a state legislature cannot be a candidate.",
+   "paras": [
+    "8"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A candidate shall not be a Member of Parliament / Member of Legislative Assembly / Member of Legislative Council."
+  },
+  {
+   "title": "Apply limits to directors from NBFI boards",
+   "plain": "A director of a non-bank financial institution may join only if they do not own it, are not related to its promoter and are not its full-time employee.",
+   "paras": [
+    "8"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "They shall not be the owner of the NBFI, [i.e., shareholdings (single or jointly with relatives, associates, etc.) shall not exceed 50 per cent]"
+  },
+  {
+   "title": "Avoid more than one family member on the Board",
+   "plain": "As desirable practice, have no more than one member of a family, close relative or associate on the Board.",
+   "paras": [
+    "8"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "As a matter of desirable practice, not more than one member of a family or a close relative or an associate (partner, employee, director, etc.) may be on the Board of a bank."
+  },
+  {
+   "title": "Cap non-executive director tenure at eight years",
+   "plain": "A non-executive director's total tenure cannot exceed eight years, with a two year gap before reappointment.",
+   "paras": [
+    "8"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The total tenure of an NED, continuously or otherwise, on the Board of a bank, shall not exceed eight years. After completing eight years on the Board of a bank the person may be considered for re-appointment only after a minimum gap of two years."
+  },
+  {
+   "title": "Apply the shorter six month gap only to promoter directors",
+   "plain": "The gap before reappointment falls to six months only for the listed promoter-linked directors holding over 20%.",
+   "paras": [
+    "8"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Provided that, the minimum gap of two years to be observed before reappointment be reduced to 6 months in respect of the following directors"
+  },
+  {
+   "title": "Get a Deed of Covenant from directors each year",
+   "plain": "Obtain a Deed of Covenant from each director as on March 31 every year.",
+   "paras": [
+    "9"
+   ],
+   "due": "March 31 each year",
+   "priority": "Medium",
+   "quote": "as on March 31 of every year"
+  },
+  {
+   "title": "Get an annual no-change declaration from directors",
+   "plain": "Obtain a declaration as on March 31 each year that the director's information has not changed.",
+   "paras": [
+    "9"
+   ],
+   "due": "March 31 each year",
+   "priority": "Medium",
+   "quote": "a simple declaration as on March 31 every year to the effect that the information already provided by such person has not undergone any change"
+  },
+  {
+   "title": "Update director details and certify due diligence to RBI",
+   "plain": "Collect changed details from directors at once, and send RBI an annual certificate of continuing due diligence.",
+   "paras": [
+    "9"
+   ],
+   "due": "Annually",
+   "priority": "High",
+   "quote": "Provided that, where there is change in the information provided earlier, the bank shall obtain requisite details from the director/s forthwith. An annual certificate of the bank having undertaken such continuing due diligence shall be submitted to RBI."
+  },
+  {
+   "title": "Separate the Chair and the MD&CEO roles",
+   "plain": "Have a part-time Chairman and a separate MD&CEO responsible for day-to-day management.",
+   "paras": [
+    "10"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall have a Part-time Chairman of the Board of Directors and a separate Chief Executive Officer / Managing Director / Managing Director & Chief Executive Officer (MD&CEO) who shall be responsible for day-to-day management of the bank."
+  },
+  {
+   "title": "Retire MD&CEO and whole-time directors by 70",
+   "plain": "No MD&CEO or whole-time director can continue past 70; the Board may set a lower age.",
+   "paras": [
+    "11"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "No person shall continue as the MD&CEO or WTD of a bank beyond the age of 70 years."
+  },
+  {
+   "title": "Keep the bank solvent, liquid and profitable",
+   "plain": "Run the bank so it stays solvent, liquid and reasonably profitable.",
+   "paras": [
+    "12"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall conduct its affairs in such ways that it remains wholly solvent, adequately liquid and reasonably profitable."
+  },
+  {
+   "title": "Keep Memorandum and Articles in line with rules",
+   "plain": "Ensure the Memorandum and Articles of Association conform to current laws and RBI instructions.",
+   "paras": [
+    "12"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Additionally, it shall ensure that its Memorandum and the Articles of Association are in conformity with extant statutory and regulatory instructions."
+  },
+  {
+   "title": "Have the Board perform its four core roles",
+   "plain": "The Board oversees risk, monitors integrity and controls, ensures expert management and protects stakeholders' interests.",
+   "paras": [
+    "13"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank’s Board shall fulfil four major roles viz. overseeing the risk profile of the bank, monitoring the integrity of its business and control mechanisms, ensuring the expert management, and maximising the interests of its stakeholders."
+  },
+  {
+   "title": "Define director duties and induct new directors",
+   "plain": "Set clear responsibilities for directors and brief each one on the bank's functioning before induction.",
+   "paras": [
+    "14"
+   ],
+   "due": "Before induction",
+   "priority": "Medium",
+   "quote": "The Board of a bank shall ensure that responsibilities of its directors are well-defined, and every director is familiarised with the functioning of the bank before their induction, covering the following essential areas"
+  },
+  {
+   "title": "Set clear lines of accountability",
+   "plain": "The Board sets and enforces clear responsibility and accountability for itself, senior management and the whole bank.",
+   "paras": [
+    "15"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The Board of a bank needs to set and enforce clear lines of responsibility and accountability for itself as well as the senior management and throughout the organization."
+  },
+  {
+   "title": "Discuss internal controls between Board and management",
+   "plain": "Make Board and management discussions on internal controls a regular practice and build a culture of control.",
+   "paras": [
+    "16"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank shall institutionalise discussions between its management and the Board on quality of internal control systems. The Board shall specifically pay attention to creating and sustaining a culture of control."
+  },
+  {
+   "title": "Have the Board oversee risk, related exposures and governance",
+   "plain": "The Board oversees risk management, exposures to related entities and conformity with governance standards.",
+   "paras": [
+    "16A"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "risk management system, policy and strategy followed by the bank"
+  },
+  {
+   "title": "Have non-executive directors look at all policy matters",
+   "plain": "Non-executive directors deliberate on all general policy matters, acting for depositors, shareholders and the nation.",
+   "paras": [
+    "18"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In other words, every NED is expected to function in a manner most conducive to the interests of the depositors, of the shareholders and of the nation as a whole."
+  },
+  {
+   "title": "Route director instructions through the MD&CEO",
+   "plain": "A non-executive director cannot direct staff and must route any such matter through the MD&CEO.",
+   "paras": [
+    "19"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A NED shall desist from sending any instructions to the individual officers on any matters and such cases, if any, shall be routed through the MD&CEO of the bank."
+  },
+  {
+   "title": "Have directors disclose interests and not vote on them",
+   "plain": "A director interested in a contract or proposal discloses it to the Board and does not vote on it.",
+   "paras": [
+    "19"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Unless their presence is required by the other directors for the purpose of eliciting information, no NED, so required to be present, shall vote on any such contract, loan, arrangement or proposal."
+  },
+  {
+   "title": "Keep directors out of staff postings and promotions",
+   "plain": "Non-executive directors do not sponsor staff cases; complaints about staff go to the MD&CEO.",
+   "paras": [
+    "19"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "a NED shall not sponsor individual cases of employees or officers regarding their recruitment, transfers, promotions, postings and other related matters."
+  },
+  {
+   "title": "Keep customer information confidential",
+   "plain": "The bank and its directors and officers keep customers' affairs confidential except where law or banking practice allows disclosure.",
+   "paras": [
+    "19"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "not divulge any information relating to or to the affairs of its constituents except in circumstances in which it is, in accordance with law or practices and usages customary among bankers, necessary or appropriate for the banking company to divulge such information."
+  },
+  {
+   "title": "Have directors follow the do's and don'ts",
+   "plain": "Non-executive directors attend meetings, study papers and help the management, and avoid day-to-day interference, sponsoring proposals or using the bank's logo.",
+   "paras": [
+    "20"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "attend the Board meetings regularly and effectively"
+  },
+  {
+   "title": "Place matters before the Board as the appendices list",
+   "plain": "Put policies and other matters to the Board as Appendices I, II A and II B specify; review of Board-approved policies may be delegated to committees.",
+   "paras": [
+    "27A"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Review of polices which are specified to be approved by Board may be delegated to Board Committees, with the Board approving only material amendments thereto."
+  },
+  {
+   "title": "Let the Board set what comes to it and review that",
+   "plain": "The Board states which matters it reserves or wants reported, gives enough time to strategy and risk, and reviews this and its delegations periodically.",
+   "paras": [
+    "27B"
+   ],
+   "due": "Periodically",
+   "priority": "Medium",
+   "quote": "The Board shall periodically review the matters to be placed before it as well as the matters delegated to the Board Committees / Management Committees."
+  },
+  {
+   "title": "Ensure the Board gets enough information",
+   "plain": "The Board specifies the nature and frequency of information it needs from management and may seek external reports.",
+   "paras": [
+    "27B"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The Board shall ensure that it receives sufficient information from the management to discharge its role effectively. It shall clearly specify the nature and frequency of information required from the management."
+  },
+  {
+   "title": "Form a Nomination and Remuneration Committee",
+   "plain": "Set up an NRC of three or more non-executive directors, at least half independent, including a member of the risk committee.",
+   "paras": [
+    "28"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The board of directors of bank shall constitute a ‘Nomination and Remuneration Committee’ (NRC) of the board comprising three or more non-executive directors, out of which not less than one-half shall be independent directors and shall include at least one member from Risk Management Committee of the board (RMCB)."
+  },
+  {
+   "title": "Set up the Audit Committee as per RBI circulars",
+   "plain": "Constitute and run the Audit Committee of the Board as the listed RBI circulars set out.",
+   "paras": [
+    "29"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "containing instructions on the constitution, functions, and review mechanisms of the Audit Committee of the Board (ACB)."
+  },
+  {
+   "title": "Have a Board-approved policy for the CRO",
+   "plain": "Lay down a Board-approved policy defining the Chief Risk Officer's role and responsibilities.",
+   "paras": [
+    "30"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall lay down a Board-approved policy clearly defining the roles and responsibilities of the Chief Risk Officer (CRO)."
+  },
+  {
+   "title": "Appoint a senior, qualified CRO",
+   "plain": "The CRO must be senior in the hierarchy and qualified or experienced in risk management.",
+   "paras": [
+    "31"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The CRO shall be a senior official in the hierarchy of a bank and shall possess the necessary and adequate professional qualification / experience in the area of risk management."
+  },
+  {
+   "title": "Have the Board state which matters it reserves",
+   "plain": "The Board spells out which matters need its approval or must be reported to it, and gives enough time to strategy and risk.",
+   "paras": [
+    "27B"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The Board shall clearly articulate the matters reserved for its approval or to be brought to its notice for information or reporting."
+  },
+  {
+   "title": "Protect the CRO's independence",
+   "plain": "The CRO reports directly to the MD&CEO or the risk committee and has no link to business lines or targets.",
+   "paras": [
+    "32"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "the CRO shall not have any reporting relationship with the business verticals and shall not be given any business targets"
+  },
+  {
+   "title": "Have the risk committee meet the CRO alone each quarter",
+   "plain": "If the CRO reports to the MD&CEO, the risk committee meets the CRO without the MD&CEO at least quarterly.",
+   "paras": [
+    "32"
+   ],
+   "due": "Quarterly",
+   "priority": "Medium",
+   "quote": "in case the CRO reports to the MD&CEO, the RMCB shall meet the CRO without the presence of the MD&CEO, at least on a quarterly basis"
+  },
+  {
+   "title": "Do not give the CRO other roles",
+   "plain": "The CRO cannot also be CEO, COO, CFO, head of internal audit or hold any other function.",
+   "paras": [
+    "32"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "there shall not be any ‘dual hatting’ i.e., the CRO shall not be given the responsibility of Chief Executive Officer, Chief Operating Officer, Chief Financial Officer, Chief of the internal audit function or any other function."
+  },
+  {
+   "title": "Appoint the CRO for a fixed tenure and report early exits",
+   "plain": "Appoint the CRO for a fixed term with Board approval; early removal needs Board approval and must be reported to RBI and, if listed, to stock exchanges.",
+   "paras": [
+    "33"
+   ],
+   "due": "On premature removal",
+   "priority": "High",
+   "quote": "Such premature transfer / removal shall be reported to the Department of Supervision, RBI. In case of listed banks, any change in incumbency of the CRO shall also be reported to the stock exchanges."
+  },
+  {
+   "title": "Set minimum qualifications for CFO and CTO",
+   "plain": "When hiring a CFO or CTO, require at least the qualifications and 15 years' experience set out, and add more if needed.",
+   "paras": [
+    "34"
+   ],
+   "due": "When filling the post",
+   "priority": "High",
+   "quote": "Provided that a bank may prescribe additional qualifications and experience as they deem fit, taking into account the risk profile, size and scale of operations."
+  },
+  {
+   "title": "Fix director sitting fees with Board approval",
+   "plain": "Sitting fees and travel allowances for non-executive directors are fixed by the Board within statutory limits.",
+   "paras": [
+    "35"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "sitting fees and travelling / halting allowance i.e. expenses related to attending meetings of the Board and its committees which shall be fixed with the approval of the Board subject to compliance with the extant statutory provisions."
+  },
+  {
+   "title": "Cap fixed pay of non-executive directors at ₹30 lakh",
+   "plain": "Fixed remuneration for a non-executive director other than the Chair cannot exceed ₹30 lakh a year, based on set criteria.",
+   "paras": [
+    "35"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "fixed remuneration not exceeding ₹30 lakh per annum for an NED, other than the Chair of the Board."
+  },
+  {
+   "title": "Follow the compensation guidelines and BCBS methods",
+   "plain": "Pay for whole-time directors, MD&CEO, material risk takers and control staff must follow paragraphs 37 and 38.",
+   "paras": [
+    "36"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank’s compensation policies and practices in respect of WTDs, MD&CEO, Material Risk Takers (MRTs), and Control Function staff shall be in accordance with the Guidelines set out in paragraph 37, and the Basel Committee on Banking Supervision (BCBS) Methodologies detailed in paragraph 38 of these Directions."
+  },
+  {
+   "title": "Have a Board-approved compensation policy for all staff",
+   "plain": "Keep a comprehensive Board-approved compensation policy covering every pay element for all employees and review it periodically.",
+   "paras": [
+    "37"
+   ],
+   "due": "Periodic review",
+   "priority": "High",
+   "quote": "The policy shall cover all aspects of the compensation structure such as fixed pay, perquisites, performance bonus, guaranteed bonus (joining / sign-on bonus), severance package, share-linked instruments e.g. Employee Stock Option Plan (ESOPs), pension plan, gratuity, etc., taking into account these Guidelines."
+  },
+  {
+   "title": "Have the NRC oversee pay with the risk committee",
+   "plain": "The NRC frames, reviews and implements the pay policy, works with the risk committee and checks the cost to income ratio supports pay.",
+   "paras": [
+    "37"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The NRC of the Board of a bank shall oversee the framing, review and implementation of compensation policy of the bank on behalf of the Board."
+  },
+  {
+   "title": "Align senior pay with risk",
+   "plain": "For whole-time directors, MD&CEO and risk takers, adjust pay for all risks, match it to risk outcomes and time horizons.",
+   "paras": [
+    "37"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "compensation outcomes are symmetric with risk outcomes"
+  },
+  {
+   "title": "Treat all fixed items and perquisites as fixed pay",
+   "plain": "Count all fixed items, capped reimbursable perquisites and retirement contributions as fixed pay.",
+   "paras": [
+    "37"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "All the fixed items of compensation, including the perquisites, shall be treated as part of fixed pay."
+  },
+  {
+   "title": "Pay at least 50% as variable, capped at 300%",
+   "plain": "At least half of senior pay is variable and performance-based, and variable pay cannot exceed 300% of fixed pay.",
+   "paras": [
+    "37"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The total variable pay shall be limited to a maximum of 300 per cent of the fixed pay (for the relative performance measurement period)."
+  },
+  {
+   "title": "Pay most variable pay in non-cash instruments",
+   "plain": "Pay at least 50% of variable pay in non-cash form if it is up to 200% of fixed pay, and at least 67% if above.",
+   "paras": [
+    "37"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "In case variable pay is up to 200 per cent of the fixed pay, a minimum of 50 per cent of the variable pay; and in case variable pay is above 200 per cent, a minimum of 67 per cent of the variable pay shall be via non-cash instruments."
+  },
+  {
+   "title": "Cap variable pay where shares are not allowed",
+   "plain": "If an executive cannot get share-linked pay, variable pay is between 50% and 150% of fixed pay.",
+   "paras": [
+    "37"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In the event that an executive is barred by statute or regulation from grant of share-linked instruments, their variable pay shall be capped at 150 per cent of the fixed pay but shall not be less than 50 per cent of the fixed pay."
+  },
+  {
+   "title": "Cut variable pay when performance falls",
+   "plain": "Shrink total variable pay when financial performance worsens, even to zero.",
+   "paras": [
+    "37"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The deterioration in the financial performance of the bank shall generally lead to a contraction in the total amount of variable compensation, which may even be reduced to zero."
+  },
+  {
+   "title": "Defer at least 60% of variable pay",
+   "plain": "Defer at least 60% of senior executives' and risk takers' variable pay and half of any cash bonus, unless cash variable pay is under ₹25 lakh.",
+   "paras": [
+    "37"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "For such executives of a bank, a minimum of 60 per cent of the total variable pay shall be under deferral arrangements. Further, if cash component is part of variable pay, at least 50 per cent of the cash bonus shall also be deferred."
+  },
+  {
+   "title": "Defer for at least three years and vest no faster than pro rata",
+   "plain": "Defer for at least three years, with first vesting after a year, vesting at most yearly and no faster than pro rata.",
+   "paras": [
+    "37"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The deferral period shall be a minimum of three years. This shall be applicable to both the cash and non-cash components of the variable pay."
+  },
+  {
+   "title": "Fair value share-linked pay using Black-Scholes",
+   "plain": "Value share-linked instruments at grant using Black-Scholes and expense them from the approved period.",
+   "paras": [
+    "37"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Share-linked instruments shall be fair valued on the date of grant by the bank using Black-Scholes model. The fair value thus arrived at shall be recognised as an expense beginning with the accounting period for which approval has been granted."
+  },
+  {
+   "title": "Apply malus and clawback to deferred pay",
+   "plain": "Make deferred pay subject to malus and clawback, list the triggers in the policy and set the period they apply.",
+   "paras": [
+    "37"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The deferred compensation shall be subject to malus / clawback arrangements in the event of subdued or negative financial performance of the bank and / or the relevant line of business in any year."
+  },
+  {
+   "title": "Limit guaranteed bonus to first-year joining bonus in shares",
+   "plain": "Guaranteed bonus only as a first-year joining bonus in share-linked form, and no severance beyond accrued benefits unless law requires.",
+   "paras": [
+    "37"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Further, joining / sign-on bonus shall be in the form of share-linked instruments only, since upfront payments in cash would create perverse incentives."
+  },
+  {
+   "title": "Do not let staff hedge their pay",
+   "plain": "Prohibit employees from insuring or hedging their pay and set up compliance checks to enforce it.",
+   "paras": [
+    "37"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank shall not permit employees to insure or hedge their compensation structure to offset the risk alignment effects embedded in their compensation arrangement."
+  },
+  {
+   "title": "Pay control staff mainly fixed and independently",
+   "plain": "Pay risk, audit and control staff independently of the business they oversee, weighted to fixed pay with some variable pay.",
+   "paras": [
+    "37"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The mix of fixed and variable compensation for control function personnel shall be weighted in favour of fixed compensation."
+  },
+  {
+   "title": "Identify material risk takers",
+   "plain": "Identify staff whose actions materially affect risk, using the qualitative test and any one quantitative test.",
+   "paras": [
+    "37"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall identify its MRTs whose actions have a material impact on the risk exposure of the bank, and who satisfy the qualitative and any one of the quantitative criteria given below"
+  },
+  {
+   "title": "Disclose senior and risk taker pay each year",
+   "plain": "Disclose pay of whole-time directors, MD&CEO and risk takers at least annually in the financial statements.",
+   "paras": [
+    "37"
+   ],
+   "due": "Annually",
+   "priority": "Medium",
+   "quote": "A bank shall make disclosure on remuneration of WTDs / MD&CEO / MRTs on an annual basis at the minimum, in their Annual Financial Statements as prescribed"
+  },
+  {
+   "title": "Make variable pay truly variable and justify methods",
+   "plain": "Variable pay must be able to fall to zero, and the bank must show supervisors its risk adjustment methods fit it.",
+   "paras": [
+    "38"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall ensure that the variable part of remuneration is truly and effectively variable and may even be reduced to zero, in line with the symmetry principle defined by the FSB."
+  },
+  {
+   "title": "Define performance measures at the start",
+   "plain": "Set performance measures and their link to pay at the start of each period, using financial and non-financial measures.",
+   "paras": [
+    "38"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Performance measures and their relation to remuneration packages shall be clearly defined at the beginning of the performance measurement period to ensure that the employees of a bank perceive the incentive mechanism."
+  },
+  {
+   "title": "Adjust pay for risk before and after",
+   "plain": "Estimate risks before awarding pay and monitor outcomes afterwards, with both shaping final payouts.",
+   "paras": [
+    "38"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank shall estimate risks ex ante and monitor outcomes ex post, with both influencing the final payouts."
+  },
+  {
+   "title": "Get RBI approval for director appointments and terms",
+   "plain": "Seek prior RBI approval on Pravaah for appointing the Chairman, whole-time directors or MD&CEO and for changes to director terms.",
+   "paras": [
+    "39"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Appointment or re-appointment of Chairman or WTD or MD&CEO (by whatever name called) - Form ‘B’"
+  },
+  {
+   "title": "Propose a new MD&CEO four months ahead",
+   "plain": "Send RBI a panel of at least two names for a new MD&CEO at least four months before the current term ends.",
+   "paras": [
+    "39"
+   ],
+   "due": "4 months before term ends",
+   "priority": "High",
+   "quote": "A proposal for appointment of a new MD&CEO shall invariably contain a panel of at least two names in the order of preference and shall be submitted to RBI at least four months before the expiry of the term of office of the present incumbent."
+  },
+  {
+   "title": "Propose MD&CEO reappointment six months ahead",
+   "plain": "Send RBI the reappointment proposal at least six months before the term ends.",
+   "paras": [
+    "39"
+   ],
+   "due": "6 months before term ends",
+   "priority": "High",
+   "quote": "A proposal for re-appointment of MD&CEO shall be submitted to RBI at least six months before the expiry of the term of office of the incumbent."
+  },
+  {
+   "title": "Get RBI approval for whole-time director and MD&CEO pay",
+   "plain": "Apply on Pravaah for RBI approval of pay for whole-time directors and MD&CEO under Section 35B.",
+   "paras": [
+    "40"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall seek regulatory approval for grant of remuneration (i.e. compensation) to WTDs / MD&CEO in terms of Section 35B of the Banking Regulation Act, 1949."
+  },
+  {
+   "title": "Get RBI approval for the Chairman's pay",
+   "plain": "Get RBI approval on Pravaah for the part-time Chairman's remuneration.",
+   "paras": [
+    "41"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall obtain regulatory approval regarding remuneration to Part-time Chairman in terms of Section 10B(1A)(i) and 35B of the Banking Regulation Act, 1949 through the Pravaah Portal"
+  },
+  {
+   "title": "Report Board changes to RBI as they happen",
+   "plain": "Report any change in Board composition to RBI's Department of Regulation in the Annex VI format.",
+   "paras": [
+    "42"
+   ],
+   "due": "As changes occur",
+   "priority": "High",
+   "quote": "Any change in the Board composition shall be reported as and when they take place to the Department of Regulation, Central Office, Reserve Bank in the format given"
+  },
+  {
+   "title": "Get RBI approval for added MD&CEO roles",
+   "plain": "Get RBI approval on Pravaah before giving the MD&CEO additional roles.",
+   "paras": [
+    "43"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank shall obtain regulatory approval regarding Additional Roles or Responsibilities of MD&CEO in terms of Section 10B(8) of the Banking Regulation Act, 1949, through the Pravaah Portal"
+  },
+  {
+   "title": "Get RBI approval before changing the Articles",
+   "plain": "Get RBI approval on Pravaah before sending draft amendments of the Articles to shareholders.",
+   "paras": [
+    "44"
+   ],
+   "due": "Before circulating to shareholders",
+   "priority": "High",
+   "quote": "before circulating the draft amendments to its shareholders or convening a meeting of the shareholders in this regard."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under Section 35A of the Banking Regulation Act, 1949, so failing to follow them can lead to action by RBI under that Act.",
+   "paras": [
+    "Preamble"
+   ]
+  },
+  {
+   "text": "RBI can object to any remuneration it finds excessive, and gaps in the compensation policy raise the bank's risk profile and can lead to a demand for more capital.",
+   "paras": [
+    "37"
+   ]
+  },
+  {
+   "text": "Actions, rights, liabilities and penalties under the repealed governance instructions continue despite their repeal.",
+   "paras": [
+    "46"
+   ]
+  }
+ ]
+}

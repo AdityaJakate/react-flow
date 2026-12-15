@@ -1,0 +1,301 @@
+{
+ "code": "md-13620",
+ "summary": [
+  "The Board and senior management must manage data quality risk, keep data systems that report accurately even in a crisis, reconcile returns with the bank's own records, and work toward more automation.",
+  "All supervisory returns go through RBI's online portals, since paper or email copies count as not filed, and the bank must file 16 listed returns covering balance sheet, earnings, liquidity, capital, complaints, investments and frauds.",
+  "Monthly returns are due within 15 days and other periodic returns within 21 days, audited returns within five working days of the audit report, and fraud returns on their own shorter deadlines; false or late data can draw a penalty."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Manage data quality risk as part of risk management",
+   "plain": "The Board and senior management must identify, assess and manage data quality risks within the overall risk framework.",
+   "paras": [
+    "6"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Board and Senior Management shall include the identification, assessment, and management of data quality risks as part of its overall risk management framework."
+  },
+  {
+   "title": "Cover in-house and outsourced data risks",
+   "plain": "The framework must set standards for in-house and outsourced data processes and policies on data confidentiality, integrity and availability.",
+   "paras": [
+    "6"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The framework shall include standards for both in-house and outsourced risks for data-related processes, policies on data confidentiality, integrity, availability, and risk management."
+  },
+  {
+   "title": "Document and validate risk data aggregation",
+   "plain": "Fully document risk data aggregation and reporting, and validate them to the same standard as other independent risk reviews.",
+   "paras": [
+    "7"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall ensure that the risk data aggregation capabilities and risk reporting practices are fully documented and subjected to high standards of validation that are aligned with the bank’s other independent risk management reviews."
+  },
+  {
+   "title": "Use skilled staff to validate data reporting",
+   "plain": "Validation must be done by staff with IT, data and reporting expertise, with enough resources from the Board.",
+   "paras": [
+    "7"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Validation of risk data aggregation and risk reporting practices should be conducted by staff with specific Information Technology (IT), data, and reporting expertise."
+  },
+  {
+   "title": "Keep group structure from blocking data aggregation",
+   "plain": "The Board and senior management must make sure the group structure does not stop data being aggregated and reported at any level.",
+   "paras": [
+    "8"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The Board and Senior Management shall ensure that the ability of the bank to aggregate and report data at a consolidated level or at any relevant level within the organisation is not hindered by its group structure (e.g., sub-consolidated level, jurisdiction of operation level)."
+  },
+  {
+   "title": "Check data impact in acquisitions and new products",
+   "plain": "Due diligence for acquisitions, divestments, new products and IT changes must consider the effect on data aggregation and reporting.",
+   "paras": [
+    "9"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "While considering any acquisition / divestiture, new product development, IT change initiatives, the due diligence process shall consider the impact of such activities on data aggregation and reporting."
+  },
+  {
+   "title": "Integrate new reporting into the existing framework",
+   "plain": "Bring data aggregation and reporting for such changes into the existing framework within a timeframe.",
+   "paras": [
+    "9"
+   ],
+   "due": "Within a timeframe",
+   "priority": "Medium",
+   "quote": "In such cases, it shall be ensured that data aggregation and reporting facilities are integrated within the existing reporting framework within a timeframe."
+  },
+  {
+   "title": "Build data systems that work under stress",
+   "plain": "Design and maintain data architecture and IT for complete, accurate and timely reporting in normal times and in a crisis.",
+   "paras": [
+    "10"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall design, build, and maintain the data architecture and supporting IT infrastructure for complete, accurate, and timely data aggregation as well as reporting not only in normal times but also during times of stress or crisis."
+  },
+  {
+   "title": "Include data reporting in business continuity plans",
+   "plain": "Treat data aggregation and reporting as essential to business continuity planning, with a business impact analysis.",
+   "paras": [
+    "11"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The data aggregation and reporting practices shall be considered an essential part of the bank’s business continuity planning process and subject to a business impact analysis."
+  },
+  {
+   "title": "Assign data roles to business and IT owners",
+   "plain": "Set roles for business owners and IT so data stays current and matches data definitions and reporting policies.",
+   "paras": [
+    "12"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Roles and responsibilities shall be established among business owners and the IT team so as to ensure that the data is kept current and aligned with the data definitions and with the bank’s data reporting policies."
+  },
+  {
+   "title": "Be ready for ad hoc supervisory data requests",
+   "plain": "Have enough resources and IT to meet on-demand requests, including in a crisis, and produce data subsets for supervisors' scenarios.",
+   "paras": [
+    "13"
+   ],
+   "due": "On request",
+   "priority": "High",
+   "quote": "The bank should ensure that the resources and IT infrastructure are adequate to meet a broad range of on-demand, ad hoc reporting requests, including requests during stress / crisis event and to meet supervisory queries."
+  },
+  {
+   "title": "Reconcile returns with the bank's own sources",
+   "plain": "Reconcile all returns and risk reports with the bank's own data, including accounting data, for accuracy and completeness.",
+   "paras": [
+    "14"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "All returns / risk reports shall be reconciled with the bank’s own sources, including accounting data where appropriate, to ensure accuracy, consistency, and completeness of the same."
+  },
+  {
+   "title": "Keep records of data sources and rules",
+   "plain": "Keep proper records of the sources and aggregation rules used to produce return data.",
+   "paras": [
+    "15"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank shall maintain proper records of sources and aggregation rules for generating returns’ data."
+  },
+  {
+   "title": "Automate return data generation",
+   "plain": "Aim for more automation in generating data for returns.",
+   "paras": [
+    "16"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The bank shall strive to achieve a higher degree of automation in the generation of data for filing of returns."
+  },
+  {
+   "title": "Monitor data accuracy and fix deterioration",
+   "plain": "Measure data accuracy and have escalation channels and action plans to fix any decline in quality.",
+   "paras": [
+    "17"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "The bank should measure and monitor the accuracy of data and develop appropriate escalation channels and action plans to rectify any deterioration in data quality."
+  },
+  {
+   "title": "File returns online in the prescribed format",
+   "plain": "Submit all returns through RBI's online portals in the formats communicated, unless told otherwise.",
+   "paras": [
+    "18"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall submit all the returns through online mode in the formats and in the manner as communicated to them, unless specified otherwise."
+  },
+  {
+   "title": "Don't rely on paper or email submissions",
+   "plain": "Returns sent on paper or by email are treated as not submitted unless that format is prescribed.",
+   "paras": [
+    "18"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Returns submitted in hard copy format through hand delivery / post / courier, or in soft copy format through emails, shall not be accepted (i.e., would not be deemed to have been submitted by the bank), unless prescribed to be submitted in such format."
+  },
+  {
+   "title": "Resubmit online after an email fallback",
+   "plain": "If returns were emailed while portals were down, file them online again as soon as the portal is back.",
+   "paras": [
+    "18"
+   ],
+   "due": "As soon as the portal is available",
+   "priority": "High",
+   "quote": "However, the bank shall re-submit the return through online mode as soon as the online portal becomes available."
+  },
+  {
+   "title": "Report domestic and overseas operations",
+   "plain": "Report data on both domestic and overseas operations where applicable.",
+   "paras": [
+    "20"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank shall report data on its domestic and overseas operations, wherever applicable."
+  },
+  {
+   "title": "Submit all listed returns accurately and on time",
+   "plain": "File the 16 listed returns, such as assets and liabilities, operating results, liquidity, capital adequacy, complaints and fraud returns, with accurate and complete data on time.",
+   "paras": [
+    "21"
+   ],
+   "due": "Per return timeline",
+   "priority": "High",
+   "quote": "The bank shall submit the applicable returns with accurate and complete data, strictly within the prescribed timelines"
+  },
+  {
+   "title": "Meet standard filing deadlines",
+   "plain": "Monthly returns are due within 15 days, and quarterly, half-yearly and yearly returns within 21 days of the reference date.",
+   "paras": [
+    "22"
+   ],
+   "due": "Monthly 15 days; others 21 days",
+   "priority": "High",
+   "quote": "The timelines for submission of returns will depend on the frequency at which the return is to be submitted, unless mentioned otherwise."
+  },
+  {
+   "title": "File audited returns within five working days",
+   "plain": "File audited returns within five working days of the auditor signing the report.",
+   "paras": [
+    "22 Note (1)"
+   ],
+   "due": "Within five working days of audit report",
+   "priority": "High",
+   "quote": "All audited returns, wherever applicable, shall be filed within five working days from the date of signing of the Auditor’s report in terms of Section 134 of the Companies Act, 2013 (solo / group level as per applicability of the return), as applicable."
+  },
+  {
+   "title": "Submit ad hoc data by RBI's deadline",
+   "plain": "Submit ad hoc returns or data within the time given in RBI's communication.",
+   "paras": [
+    "22 Note (2)"
+   ],
+   "due": "As set by RBI",
+   "priority": "High",
+   "quote": "All ad-hoc returns / data must be submitted within the timelines as indicated in the communication issued by RBI."
+  },
+  {
+   "title": "Follow special deadlines for fraud and portfolio returns",
+   "plain": "The half-yearly investment review is due June 15 and December 15, fraud returns within 14 days, updates immediately, and the robbery return within 15 days.",
+   "paras": [
+    "23"
+   ],
+   "due": "June 15 / December 15; 14 days; immediate; 15 days",
+   "priority": "High",
+   "quote": "The timelines for submission of returns will depend on the frequency at which the return is to be submitted"
+  },
+  {
+   "title": "Give true and correct information in returns",
+   "plain": "All returns must contain true and correct information and be filed on time.",
+   "paras": [
+    "24"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall furnish true and correct information in the returns prescribed in these Directions, within the stipulated timelines."
+  },
+  {
+   "title": "File new returns RBI introduces",
+   "plain": "RBI may add or withdraw returns and will inform the bank, which must then follow the change.",
+   "paras": [
+    "25"
+   ],
+   "due": "As informed by RBI",
+   "priority": "Medium",
+   "quote": "RBI may introduce new returns / withdraw existing returns (both ad-hoc / regular) for submission by the bank and inform suitably."
+  },
+  {
+   "title": "Keep filing other regulatory returns",
+   "plain": "These directions do not change the filing of other regulatory or statutory returns.",
+   "paras": [
+    "26"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "It is clarified that submission of other regulatory / statutory returns will not be affected by these Directions."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under Section 35A of the Banking Regulation Act, 1949, so failing to follow them can lead to action by RBI under that Act.",
+   "paras": [
+    "Preamble"
+   ]
+  },
+  {
+   "text": "If the bank breaks these directions, including by giving untrue information or filing late, RBI may impose a penalty or fine under the Banking Regulation Act, 1949.",
+   "paras": [
+    "24"
+   ]
+  },
+  {
+   "text": "Actions, rights, liabilities and penalties under the repealed instructions continue despite their repeal.",
+   "paras": [
+    "28"
+   ]
+  }
+ ]
+}
