@@ -24,6 +24,11 @@ mkdir -p backups
 profile=()
 if grep -q '^HTTPS=true' .env; then profile=(--profile https); fi
 
+# Postgres sets the password only when its volume is first created. If .env was made again later, or the
+# volume is left from an earlier install, the API would be locked out, so set it to the one in .env each time.
+docker compose "${profile[@]}" up -d --wait db
+docker compose exec -T db sh -c 'printf "%s\n" "ALTER USER rbi PASSWORD :'\''pw'\'';" | psql -q -U rbi -d postgres -v ON_ERROR_STOP=1 -v pw="$POSTGRES_PASSWORD"'
+
 docker compose "${profile[@]}" up -d --build
 
 port=$(grep -E '^HTTP_PORT=' .env | cut -d= -f2 || true); port=${port:-80}
