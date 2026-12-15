@@ -1,0 +1,51 @@
+import { useMemo, useState } from 'react';
+import { fmtDate } from '../api/format';
+import type { DocumentSummary } from '../api/types';
+import { AppliesBadge, RbiButton, TypeBadge, ViewButton } from '../components/DocBits';
+import { Card, DataTable, ErrorState, Loading, PageHeader, Toggle, type Column } from '../components/ui';
+import { useProfile } from '../features/profile/profile';
+import { useView } from '../features/profile/useView';
+
+export function DocumentsPage() {
+  const { profile } = useProfile();
+  const view = useView();
+  const hasProfile = !!profile?.entityType;
+  const [onlyMine, setOnlyMine] = useState(true);
+  const [type, setType] = useState('All');
+
+  const docs = view.data?.documents ?? [];
+  const types = useMemo(() => ['All', ...Array.from(new Set(docs.map((d) => d.type)))], [docs]);
+  const rows = docs.filter((d) => (!hasProfile || !onlyMine || d.applies) && (type === 'All' || d.type === type));
+
+  const columns: Column<DocumentSummary>[] = [
+    { key: 'type', header: 'Type', width: '130px', render: (d) => <TypeBadge type={d.type} />, sortValue: (d) => d.type },
+    { key: 'title', header: 'Document', render: (d) => (
+        <div><div className="cell-title">{d.shortTitle ?? d.title}</div><div className="cell-sub">{d.refNo}</div></div>),
+      sortValue: (d) => (d.shortTitle ?? d.title).toLowerCase() },
+    { key: 'issued', header: 'Issued', width: '110px', render: (d) => fmtDate(d.issuedOn), sortValue: (d) => d.issuedOn },
+    { key: 'status', header: 'Status', width: '170px', render: (d) => <span className="cell-sub">{d.status}</span>, sortValue: (d) => d.status },
+    ...(hasProfile ? [{ key: 'applies', header: 'For you', width: '120px', render: (d: DocumentSummary) => <AppliesBadge doc={d} />,
+      sortValue: (d: DocumentSummary) => (d.applies ? 0 : 1) }] : []),
+    { key: 'actions', header: '', width: '190px', align: 'right', render: (d) => (
+        <div className="cell-actions"><RbiButton url={d.sourceUrl} label="RBI" /><ViewButton code={d.code} /></div>) },
+  ];
+
+  if (view.isLoading) return <Loading />;
+  if (view.error) return <ErrorState error={view.error} />;
+
+  return (
+    <>
+      <PageHeader title="Documents" subtitle="Master directions, amendments, circulars, drafts and withdrawn texts, newest first."
+                  actions={hasProfile && <Toggle checked={onlyMine} onChange={setOnlyMine} label="Show only what applies to me" />} />
+      <Card padded={false}>
+        <DataTable rows={rows} columns={columns} rowKey={(d) => d.code} pageSize={10}
+                   initialSort={{ key: 'issued', dir: 'desc' }}
+                   searchText={(d) => `${d.title} ${d.shortTitle ?? ''} ${d.refNo ?? ''} ${d.line ?? ''}`}
+                   searchPlaceholder="Search documents"
+                   toolbar={<label className="inline-select">Type
+                     <select value={type} onChange={(e) => setType(e.target.value)}>{types.map((t) => <option key={t}>{t}</option>)}</select></label>}
+                   emptyText="No documents match." />
+      </Card>
+    </>
+  );
+}

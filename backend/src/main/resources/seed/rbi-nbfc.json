@@ -1,0 +1,2687 @@
+{
+ "regulator": {
+  "code": "RBI",
+  "name": "Reserve Bank of India",
+  "website": "https://www.rbi.org.in"
+ },
+ "entityTypes": [
+  {
+   "code": "NBFC",
+   "name": "Non-banking financial company (NBFC)",
+   "description": "Companies registered with RBI under section 45-IA of the RBI Act, 1934, including housing finance companies.",
+   "loaded": true,
+   "attributeSchema": {
+    "fields": [
+     {
+      "key": "layer",
+      "label": "Layer",
+      "type": "select",
+      "required": true,
+      "help": "RBI's scale based layer. Paragraph 11 of the SBR Framework Directions sets it.",
+      "options": [
+       "Base Layer",
+       "Middle Layer",
+       "Upper Layer",
+       "Top Layer"
+      ]
+     },
+     {
+      "key": "nbfcType",
+      "label": "NBFC type",
+      "type": "select",
+      "required": true,
+      "options": [
+       {
+        "value": "ICC",
+        "label": "Investment and credit company (NBFC-ICC)"
+       },
+       {
+        "value": "MFI",
+        "label": "Microfinance institution (NBFC-MFI)"
+       },
+       {
+        "value": "HFC",
+        "label": "Housing finance company"
+       },
+       {
+        "value": "IFC",
+        "label": "Infrastructure finance company (NBFC-IFC)"
+       },
+       {
+        "value": "CIC",
+        "label": "Core investment company"
+       },
+       {
+        "value": "Factor",
+        "label": "Factor (NBFC-Factor)"
+       },
+       {
+        "value": "P2P",
+        "label": "Peer to peer lending platform (NBFC-P2P)"
+       },
+       {
+        "value": "AA",
+        "label": "Account aggregator (NBFC-AA)"
+       },
+       {
+        "value": "NOFHC",
+        "label": "Non-operative financial holding company (NOFHC)"
+       },
+       {
+        "value": "Other",
+        "label": "Other"
+       }
+      ]
+     },
+     {
+      "key": "takesDeposits",
+      "label": "Takes public deposits",
+      "type": "yesno",
+      "default": "no"
+     },
+     {
+      "key": "publicFunds",
+      "label": "Uses public funds",
+      "type": "yesno",
+      "default": "yes"
+     },
+     {
+      "key": "customerInterface",
+      "label": "Has a customer interface",
+      "type": "yesno",
+      "default": "yes"
+     },
+     {
+      "key": "govtOwned",
+      "label": "Fully owned and controlled by Government",
+      "type": "yesno",
+      "default": "no"
+     },
+     {
+      "key": "activities",
+      "label": "What you do",
+      "type": "multi",
+      "options": [
+       {
+        "value": "securitisation",
+        "label": "Securitise loans"
+       },
+       {
+        "value": "insuranceDistribution",
+        "label": "Distribute insurance"
+       },
+       {
+        "value": "mfDistribution",
+        "label": "Distribute mutual funds"
+       },
+       {
+        "value": "projectFinance",
+        "label": "Finance projects"
+       },
+       {
+        "value": "holdsSnfa",
+        "label": "Hold stressed financial assets bought from others (SNFA)"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "code": "SCB",
+   "name": "Commercial bank",
+   "description": "Scheduled commercial banks.",
+   "loaded": false
+  },
+  {
+   "code": "SFB",
+   "name": "Small finance bank",
+   "description": "Small finance banks.",
+   "loaded": false
+  },
+  {
+   "code": "PB",
+   "name": "Payments bank",
+   "description": "Payments banks.",
+   "loaded": false
+  },
+  {
+   "code": "UCB",
+   "name": "Urban co-operative bank",
+   "description": "Primary (urban) co-operative banks.",
+   "loaded": false
+  },
+  {
+   "code": "RRB",
+   "name": "Regional rural bank",
+   "description": "Regional rural banks.",
+   "loaded": false
+  },
+  {
+   "code": "ARC",
+   "name": "Asset reconstruction company",
+   "description": "Asset reconstruction companies.",
+   "loaded": false
+  },
+  {
+   "code": "AIFI",
+   "name": "All India financial institution",
+   "description": "Such as NABARD, SIDBI, NHB and EXIM Bank.",
+   "loaded": false
+  },
+  {
+   "code": "PA",
+   "name": "Payment aggregator",
+   "description": "Payment aggregators and gateways.",
+   "loaded": false
+  }
+ ],
+ "documents": [
+  {
+   "code": "reg",
+   "type": "Master Direction",
+   "title": "Reserve Bank of India (Non-Banking Financial Companies – Registration, Exemptions and Framework for Scale Based Regulation) Directions, 2025",
+   "shortTitle": "SBR Framework Directions",
+   "refNo": "RBI/DOR/2025-26/339 · DOR.FIN.REC.No.258/03.10.119/2025-26",
+   "issuedOn": "2025-11-28",
+   "effectiveText": "28 Nov 2025",
+   "status": "In force · Updated as on 1 Jul 2026",
+   "addressee": "All NBFCs",
+   "line": "Issued 28 Nov 2025 as one of the consolidated NBFC Master Directions. Sets the Base, Middle, Upper and Top Layers.",
+   "preamble": "Issued by RBI's Department of Regulation. The powers it uses are cited at the start of the text on RBI's page.",
+   "sourceUrl": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12965",
+   "summary": [
+    "Says which companies must register with RBI as NBFCs and which are exempt.",
+    "Sets the layers. Paragraph 11(2): non-deposit taking NBFCs with assets of ₹1,000 crore and above are Middle Layer.",
+    "Paragraph 6(12) defines an investment and credit company (NBFC-ICC).",
+    "Paragraph 69 repeals the older instructions, including the SBR Directions, 2023."
+   ],
+   "actionLabel": "For information",
+   "applicability": {
+    "all": [
+     {
+      "attr": "entityType",
+      "is": "NBFC"
+     }
+    ]
+   },
+   "reason": "It applies to every NBFC. Paragraph 11 sets the layers, which decide which other rules apply to you.",
+   "notReason": null,
+   "todos": [
+    "Check your latest audited asset size against the ₹1,000 crore line in paragraph 11(2)",
+    "Confirm the layer RBI has placed you in"
+   ],
+   "deadline": null,
+   "versions": [
+    {
+     "label": "Current text",
+     "dated": "1 Jul 2026",
+     "note": "Updated as on 1 Jul 2026, after the Amendment Directions of 29 Apr 2026",
+     "current": true
+    },
+    {
+     "label": "First issue",
+     "dated": "28 Nov 2025",
+     "note": "One of the consolidated Master Directions",
+     "current": false
+    }
+   ],
+   "links": [
+    {
+     "relation": "Changed by",
+     "targetCode": "regA"
+    },
+    {
+     "relation": "Replaced",
+     "targetCode": "old"
+    },
+    {
+     "relation": "Replaced through",
+     "targetCode": "wd"
+    }
+   ],
+   "chapters": [
+    {
+     "code": "k",
+     "name": "Key paragraphs",
+     "ruleLabel": "Everyone",
+     "paragraphs": [
+      {
+       "no": "6(12)",
+       "heading": "Investment and credit company",
+       "text": "In short: defines an investment and credit company (NBFC-ICC).",
+       "plain": "The type of NBFC that lends and invests.",
+       "note": "If you are an investment and credit company, this is your type.",
+       "history": [
+        {
+         "what": "Issued",
+         "when": "28 Nov 2025"
+        }
+       ],
+       "refs": [
+        "Not mapped to other documents here"
+       ],
+       "changeLabel": null
+      },
+      {
+       "no": "11(2)",
+       "heading": "Middle Layer",
+       "text": "In short: the Middle Layer covers non-deposit taking NBFCs with asset size of ₹1,000 crore and above.",
+       "plain": "Bigger NBFCs that do not take deposits are Middle Layer.",
+       "note": "Compare your total assets with ₹1,000 crore to see whether you are Middle Layer.",
+       "history": [
+        {
+         "what": "Issued",
+         "when": "28 Nov 2025"
+        }
+       ],
+       "refs": [
+        "Decides which chapters of the Governance and IRACP Directions apply"
+       ],
+       "changeLabel": null
+      },
+      {
+       "no": "69",
+       "heading": "Repeal",
+       "text": "In short: repeals the earlier instructions, including the SBR Directions, 2023.",
+       "plain": "The old rulebook is gone; actions under it stay valid.",
+       "note": "Cite these Directions, not the 2023 ones.",
+       "history": [
+        {
+         "what": "Issued",
+         "when": "28 Nov 2025"
+        }
+       ],
+       "refs": [
+        "Master Direction – Reserve Bank of India (Non-Banking Financial Company – Scale Based Regulation) Directions, 2023"
+       ],
+       "changeLabel": null
+      }
+     ]
+    }
+   ],
+   "comparison": null
+  },
+  {
+   "code": "regA",
+   "type": "Amendment",
+   "title": "Registration, Exemptions and Framework for Scale Based Regulation (Amendment) Directions, 2026",
+   "shortTitle": null,
+   "refNo": "RBI/2026-27/43 · DOR.FIN.REC.No.67/03.10.001/2026-27",
+   "issuedOn": "2026-04-29",
+   "effectiveText": "1 Jul 2026",
+   "status": "In force",
+   "addressee": "NBFCs",
+   "line": "Type I and Type II NBFCs created; small NBFCs without public funds or customer interface can be exempt.",
+   "preamble": "Amends the SBR Framework Directions.",
+   "sourceUrl": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13407&Mode=0",
+   "summary": [
+    "Creates Type I and Type II NBFCs.",
+    "Lets NBFCs under ₹1,000 crore with no public funds and no customer interface be exempt from registration.",
+    "The window for such NBFCs to seek deregistration ends on 31 Dec 2026."
+   ],
+   "actionLabel": "Not for you",
+   "applicability": {
+    "all": [
+     {
+      "attr": "entityType",
+      "is": "NBFC"
+     },
+     {
+      "attr": "publicFunds",
+      "is": "no"
+     },
+     {
+      "attr": "customerInterface",
+      "is": "no"
+     }
+    ]
+   },
+   "reason": "You said your NBFC uses no public funds and has no customer interface, which is the case the new exemption covers.",
+   "notReason": "The new exemption is only for NBFCs under ₹1,000 crore that use no public funds and have no customer interface.",
+   "todos": [
+    "Check whether the new exemption fits your NBFC"
+   ],
+   "deadline": null,
+   "versions": [
+    {
+     "label": "Only version",
+     "dated": "29 Apr 2026",
+     "note": "In force from 1 Jul 2026",
+     "current": true
+    }
+   ],
+   "links": [
+    {
+     "relation": "Changes",
+     "targetCode": "reg"
+    }
+   ],
+   "chapters": [],
+   "comparison": null
+  },
+  {
+   "code": "gov",
+   "type": "Master Direction",
+   "title": "Reserve Bank of India (Non-Banking Financial Companies – Governance) Directions, 2025",
+   "shortTitle": "Governance Directions",
+   "refNo": "RBI/DOR/2025-26/344 · DOR.GOV.REC.No.263/18-10-013/2025-26",
+   "issuedOn": "2025-11-28",
+   "effectiveText": "28 Nov 2025",
+   "status": "In force · Updated as on 24 Jun 2026",
+   "addressee": "NBFCs, including housing finance companies",
+   "line": "Issued 28 Nov 2025 as one of the consolidated NBFC Master Directions. Middle Layer follows Chapters II, III and IV.",
+   "preamble": "In exercise of the powers conferred by Sections 45JA, 45K, 45L and 45M of the Reserve Bank of India Act, 1934, Sections 29A, 30A, 31 and 32 of the National Housing Bank Act, 1987, and Sections 3 and 6 of the Factoring Regulation Act, 2011…",
+   "sourceUrl": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12960",
+   "summary": [
+    "The rulebook for how an NBFC is run: its Board, committees, key people and policies.",
+    "Base Layer follows Chapter III; Middle Layer Chapters II, III and IV; Upper Layer Chapters II to V.",
+    "Paragraph 9: set up a Risk Management Committee. Paragraph 25(1): appoint a sufficiently senior Chief Compliance Officer."
+   ],
+   "actionLabel": "Action needed",
+   "applicability": {
+    "all": [
+     {
+      "attr": "entityType",
+      "is": "NBFC"
+     }
+    ]
+   },
+   "reason": "It applies to every NBFC. Paragraph 3(1) sets which chapters apply to your layer.",
+   "notReason": null,
+   "todos": [
+    "Check the Board, committees and policies against the chapters for your layer",
+    "Confirm the Risk Management Committee and Chief Compliance Officer are in place"
+   ],
+   "deadline": null,
+   "versions": [
+    {
+     "label": "Current text",
+     "dated": "24 Jun 2026",
+     "note": "Updated as on 24 Jun 2026, after the Amendment Directions of that date",
+     "current": true
+    },
+    {
+     "label": "First issue",
+     "dated": "28 Nov 2025",
+     "note": "One of the consolidated Master Directions",
+     "current": false
+    }
+   ],
+   "links": [
+    {
+     "relation": "Power from",
+     "targetCode": ""
+    },
+    {
+     "relation": "Changed by",
+     "targetCode": "govA"
+    },
+    {
+     "relation": "Replaced",
+     "targetCode": "old"
+    },
+    {
+     "relation": "Replaced through",
+     "targetCode": "wd"
+    }
+   ],
+   "chapters": [
+    {
+     "code": "k",
+     "name": "Chapters that apply to you",
+     "ruleLabel": "Middle Layer",
+     "paragraphs": [
+      {
+       "no": "3(1)",
+       "heading": "Applicability",
+       "text": "In short: Base Layer follows Chapter III; Middle Layer Chapters II, III and IV; Upper Layer Chapters II to V.",
+       "plain": "Your layer decides how much of this rulebook you follow.",
+       "note": "A Middle Layer NBFC follows Chapters II, III and IV; a Base Layer NBFC follows Chapter III.",
+       "history": [
+        {
+         "what": "Issued",
+         "when": "28 Nov 2025"
+        }
+       ],
+       "refs": [
+        "Not mapped to other documents here"
+       ],
+       "changeLabel": null
+      },
+      {
+       "no": "9",
+       "heading": "Risk Management Committee",
+       "text": "\"An NBFC shall constitute a Risk Management Committee (RMC) either at the Board or executive level.\"",
+       "plain": "Have a committee that looks at overall risks, including liquidity risk, and reports to the Board.",
+       "note": "Check the committee exists and reports to the Board.",
+       "history": [
+        {
+         "what": "Issued",
+         "when": "28 Nov 2025"
+        }
+       ],
+       "refs": [
+        "Not mapped to other documents here"
+       ],
+       "changeLabel": null
+      },
+      {
+       "no": "25(1)",
+       "heading": "Chief Compliance Officer",
+       "text": "In short: appoint a Chief Compliance Officer who is sufficiently senior.",
+       "plain": "Someone senior must own compliance.",
+       "note": "Check the appointment and the reporting line.",
+       "history": [
+        {
+         "what": "Issued",
+         "when": "28 Nov 2025"
+        }
+       ],
+       "refs": [
+        "Not mapped to other documents here"
+       ],
+       "changeLabel": null
+      },
+      {
+       "no": "44",
+       "heading": "Repeal",
+       "text": "In short: repeals earlier instructions, citing the 28 Nov 2025 withdrawal circular.",
+       "plain": "Old governance circulars are gone; actions under them stay valid.",
+       "note": "Stop citing the old circulars.",
+       "history": [
+        {
+         "what": "Issued",
+         "when": "28 Nov 2025"
+        }
+       ],
+       "refs": [
+        "Consolidation of Regulations – Withdrawal of circulars"
+       ],
+       "changeLabel": null
+      }
+     ]
+    },
+    {
+     "code": "n",
+     "name": "Not for your layer",
+     "ruleLabel": "Upper Layer only",
+     "paragraphs": [
+      {
+       "no": "43",
+       "heading": "Proviso for government owned NBFC-UL",
+       "text": "In short: the proviso says the paragraph does not apply to NBFC-UL fully owned and controlled by Government.",
+       "plain": "A carve-out for government owned Upper Layer NBFCs.",
+       "note": "Only for Upper Layer NBFCs fully owned and controlled by Government.",
+       "history": [
+        {
+         "what": "Issued",
+         "when": "28 Nov 2025"
+        },
+        {
+         "what": "Proviso inserted by the Amendment Directions",
+         "when": "24 Jun 2026"
+        }
+       ],
+       "refs": [
+        "NBFC Governance (Amendment) Directions, 2026"
+       ],
+       "changeLabel": "Proviso added 24 Jun 2026"
+      }
+     ]
+    }
+   ],
+   "comparison": {
+    "oldLabel": "28 Nov 2025",
+    "newLabel": "24 Jun 2026",
+    "line": "28 Nov 2025 compared with 24 Jun 2026",
+    "rows": [
+     {
+      "para": "3(1)",
+      "kind": "Same",
+      "oldText": "Base Layer Chapter III; Middle Layer II, III, IV; Upper Layer II to V.",
+      "newText": "Base Layer Chapter III; Middle Layer II, III, IV; Upper Layer II to V.",
+      "note": ""
+     },
+     {
+      "para": "43",
+      "kind": "Added",
+      "oldText": "No proviso",
+      "newText": "Proviso: not applicable to NBFC-UL fully owned and controlled by Government.",
+      "note": "Only for Upper Layer NBFCs fully owned and controlled by Government."
+     }
+    ]
+   }
+  },
+  {
+   "code": "govA",
+   "type": "Amendment",
+   "title": "NBFC Governance (Amendment) Directions, 2026",
+   "shortTitle": null,
+   "refNo": "Dated 24 Jun 2026 (reference on RBI's page)",
+   "issuedOn": "2026-06-24",
+   "effectiveText": "24 Jun 2026",
+   "status": "In force",
+   "addressee": "NBFCs",
+   "line": "Governance Directions: a proviso added to paragraph 43 for government owned Upper Layer NBFCs.",
+   "preamble": "Amends the Governance Directions.",
+   "sourceUrl": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13541&Mode=0",
+   "summary": [
+    "Adds a proviso to paragraph 43 of the Governance Directions.",
+    "The proviso says that paragraph does not apply to NBFC-UL fully owned and controlled by Government."
+   ],
+   "actionLabel": "Not for you",
+   "applicability": {
+    "all": [
+     {
+      "attr": "entityType",
+      "is": "NBFC"
+     },
+     {
+      "attr": "layer",
+      "is": "Upper Layer"
+     },
+     {
+      "attr": "govtOwned",
+      "is": "yes"
+     }
+    ]
+   },
+   "reason": "It adds a proviso to paragraph 43 for Upper Layer NBFCs fully owned and controlled by Government, which matches what you chose.",
+   "notReason": "It only adds a proviso to paragraph 43 for Upper Layer NBFCs fully owned and controlled by Government.",
+   "todos": [
+    "Check paragraph 43 and its new proviso"
+   ],
+   "deadline": null,
+   "versions": [
+    {
+     "label": "Only version",
+     "dated": "24 Jun 2026",
+     "note": "Folded into the Governance Directions text",
+     "current": true
+    }
+   ],
+   "links": [
+    {
+     "relation": "Changes",
+     "targetCode": "gov"
+    }
+   ],
+   "chapters": [],
+   "comparison": null
+  },
+  {
+   "code": "kyc",
+   "type": "Master Direction",
+   "title": "Reserve Bank of India (Non-Banking Financial Companies – Know Your Customer) Directions, 2025",
+   "shortTitle": "KYC Directions",
+   "refNo": "RBI/DOR/2025-26/361 · DOR.AML.REC.No.280/14.01.003/2025-26",
+   "issuedOn": "2025-11-28",
+   "effectiveText": "28 Nov 2025",
+   "status": "In force · Updated as on 29 Dec 2025",
+   "addressee": "NBFCs",
+   "line": "Issued 28 Nov 2025 as one of the consolidated NBFC Master Directions. KYC, customer risk and sanctions screening.",
+   "preamble": "Issued by RBI's Department of Regulation. The powers it uses are cited at the start of the text on RBI's page.",
+   "sourceUrl": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12943",
+   "summary": [
+    "Sets how to identify customers, rate their risk and watch their transactions.",
+    "Paragraph 41(1): review the risk category of accounts at least once every six months.",
+    "Paragraph 53: use robust software that generates alerts for suspicious transactions.",
+    "Paragraphs 54(1) and 54(2): no accounts for persons on UNSC lists, and check the lists daily.",
+    "Paragraph 63(1): upload KYC records to CKYCR within 10 days."
+   ],
+   "actionLabel": "Action needed",
+   "applicability": {
+    "all": [
+     {
+      "attr": "entityType",
+      "is": "NBFC"
+     }
+    ]
+   },
+   "reason": "It applies to every NBFC that opens customer accounts. Six of the eight RBI penalties on NBFCs shown here in 2026 involve KYC.",
+   "notReason": null,
+   "todos": [
+    "Confirm risk categorisation is reviewed at least every six months",
+    "Check that transaction monitoring software raises alerts",
+    "Confirm UNSC lists are checked daily",
+    "Check CKYCR uploads happen within 10 days"
+   ],
+   "deadline": null,
+   "versions": [
+    {
+     "label": "Current text",
+     "dated": "29 Dec 2025",
+     "note": "Updated as on 29 Dec 2025",
+     "current": true
+    },
+    {
+     "label": "First issue",
+     "dated": "28 Nov 2025",
+     "note": "One of the consolidated Master Directions",
+     "current": false
+    }
+   ],
+   "links": [
+    {
+     "relation": "Sanctions updates",
+     "targetCode": "uapa"
+    },
+    {
+     "relation": "Sanctions updates",
+     "targetCode": "uapa2"
+    },
+    {
+     "relation": "Replaced through",
+     "targetCode": "wd"
+    }
+   ],
+   "chapters": [
+    {
+     "code": "k",
+     "name": "Key paragraphs",
+     "ruleLabel": "Everyone",
+     "paragraphs": [
+      {
+       "no": "17(9)",
+       "heading": "Sanctions check at onboarding",
+       "text": "In short: have a system to make sure a customer's identity does not match a sanctioned person.",
+       "plain": "Before opening an account, check the customer is not on a sanctions list.",
+       "note": "Applies to every new loan customer.",
+       "history": [
+        {
+         "what": "Issued",
+         "when": "28 Nov 2025"
+        }
+       ],
+       "refs": [
+        "Not mapped to other documents here"
+       ],
+       "changeLabel": null
+      },
+      {
+       "no": "41(1)",
+       "heading": "Periodic review of risk",
+       "text": "\"…periodic review of risk categorisation of accounts, with such periodicity being at least once in every six months…\"",
+       "plain": "Look at every customer's risk rating again at least twice a year.",
+       "note": "RBI fined Muthoot Finance and Muthoot Vehicle and Asset Finance for this in Jul 2026.",
+       "history": [
+        {
+         "what": "Issued",
+         "when": "28 Nov 2025"
+        }
+       ],
+       "refs": [
+        "Not mapped to other documents here"
+       ],
+       "changeLabel": null
+      },
+      {
+       "no": "43",
+       "heading": "PAN or Form 60 for existing customers",
+       "text": "In short: existing customers must give PAN, an equivalent e-document or Form 60 by the notified date.",
+       "plain": "Collect PAN or Form 60 from older customers too.",
+       "note": "Check older accounts that lack PAN.",
+       "history": [
+        {
+         "what": "Issued",
+         "when": "28 Nov 2025"
+        }
+       ],
+       "refs": [
+        "Not mapped to other documents here"
+       ],
+       "changeLabel": null
+      },
+      {
+       "no": "53",
+       "heading": "Alert software",
+       "text": "In short: use robust software that generates alerts.",
+       "plain": "Suspicious transactions should be flagged by software, not by hand.",
+       "note": "Three NBFCs were fined in 2026 for not having it.",
+       "history": [
+        {
+         "what": "Issued",
+         "when": "28 Nov 2025"
+        }
+       ],
+       "refs": [
+        "Not mapped to other documents here"
+       ],
+       "changeLabel": null
+      },
+      {
+       "no": "54",
+       "heading": "UNSC sanctions lists",
+       "text": "In short: 54(1) no accounts for persons on UNSC lists; 54(2) verify the lists daily.",
+       "plain": "Check the UN lists every day and never bank a listed person.",
+       "note": "The Sep 2026 circulars changed entries on these lists.",
+       "history": [
+        {
+         "what": "Issued",
+         "when": "28 Nov 2025"
+        }
+       ],
+       "refs": [
+        "Section 51A of UAPA, 1967: amendment of one entry (QDe.168) in the UNSC ISIL (Da'esh) and Al-Qaida sanctions list",
+        "Section 51A of UAPA, 1967: update to entry TAi.027 in the UNSC Taliban sanctions list"
+       ],
+       "changeLabel": null
+      },
+      {
+       "no": "63(1)",
+       "heading": "CKYCR upload",
+       "text": "In short: upload KYC records to the Central KYC Records Registry within 10 days.",
+       "plain": "Send new customers' KYC to the central registry within 10 days.",
+       "note": "Check upload delays.",
+       "history": [
+        {
+         "what": "Issued",
+         "when": "28 Nov 2025"
+        }
+       ],
+       "refs": [
+        "Not mapped to other documents here"
+       ],
+       "changeLabel": null
+      }
+     ]
+    }
+   ],
+   "comparison": null
+  },
+  {
+   "code": "rbc",
+   "type": "Master Direction",
+   "title": "Reserve Bank of India (Non-Banking Financial Companies – Responsible Business Conduct) Directions, 2025",
+   "shortTitle": "Responsible Business Conduct Directions",
+   "refNo": "RBI/DOR/2025-26/362 · DOR.MCS.REC.No.281/01-01-039/2025-26",
+   "issuedOn": "2025-11-28",
+   "effectiveText": "28 Nov 2025",
+   "status": "In force · Updated as on 1 Jul 2026",
+   "addressee": "NBFCs, all layers",
+   "line": "Issued 28 Nov 2025 as one of the consolidated NBFC Master Directions. Fair practices, interest rate disclosure and Key Facts Statement.",
+   "preamble": "Issued by RBI's Department of Regulation. The powers it uses are cited at the start of the text on RBI's page.",
+   "sourceUrl": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12942",
+   "summary": [
+    "Sets how an NBFC must treat borrowers: fair practices, disclosure, grievances and recovery.",
+    "Paragraph 22: show the interest rate and the approach for gradation of risk in the application form and sanction letter.",
+    "Paragraph 29(1): give a Key Facts Statement for retail and MSME term loans.",
+    "Two amendments add rules on advertising, sale and recovery from 1 Jan 2027."
+   ],
+   "actionLabel": "Action needed",
+   "applicability": {
+    "all": [
+     {
+      "attr": "entityType",
+      "is": "NBFC"
+     }
+    ]
+   },
+   "reason": "Paragraph 3 applies these Directions to NBFCs in all layers.",
+   "notReason": null,
+   "todos": [
+    "Check application forms and sanction letters show the rate and the risk gradation approach",
+    "Check every retail and MSME term loan gets a Key Facts Statement",
+    "Prepare for the 1 Jan 2027 changes"
+   ],
+   "deadline": null,
+   "versions": [
+    {
+     "label": "Current text",
+     "dated": "1 Jul 2026",
+     "note": "Updated as on 1 Jul 2026",
+     "current": true
+    },
+    {
+     "label": "First issue",
+     "dated": "28 Nov 2025",
+     "note": "One of the consolidated Master Directions",
+     "current": false
+    }
+   ],
+   "links": [
+    {
+     "relation": "Changed by",
+     "targetCode": "rbcA2"
+    },
+    {
+     "relation": "Changed by",
+     "targetCode": "rbcA3"
+    },
+    {
+     "relation": "Replaced through",
+     "targetCode": "wd"
+    }
+   ],
+   "chapters": [
+    {
+     "code": "k",
+     "name": "Key paragraphs in force now",
+     "ruleLabel": "All layers",
+     "paragraphs": [
+      {
+       "no": "3",
+       "heading": "Applicability",
+       "text": "In short: applies to NBFCs including investment and credit companies, in all layers.",
+       "plain": "Every lending NBFC follows these rules.",
+       "note": "Applies to NBFCs in all layers.",
+       "history": [
+        {
+         "what": "Issued",
+         "when": "28 Nov 2025"
+        }
+       ],
+       "refs": [
+        "Not mapped to other documents here"
+       ],
+       "changeLabel": null
+      },
+      {
+       "no": "7",
+       "heading": "Board approved policies",
+       "text": "In short: lists the policies the Board must approve, including the Fair Practices Code in 7-A.1(1).",
+       "plain": "Your Board must approve the policies on how you treat borrowers.",
+       "note": "Check each policy has Board approval.",
+       "history": [
+        {
+         "what": "Issued",
+         "when": "28 Nov 2025"
+        }
+       ],
+       "refs": [
+        "Not mapped to other documents here"
+       ],
+       "changeLabel": null
+      },
+      {
+       "no": "22",
+       "heading": "Interest rate and risk gradation",
+       "text": "In short: disclose the interest rate and the approach for gradation of risk in the application form and sanction letter.",
+       "plain": "Tell borrowers the rate and why their rate differs from others.",
+       "note": "Five Star Business Finance was fined for this in Jun 2026.",
+       "history": [
+        {
+         "what": "Issued",
+         "when": "28 Nov 2025"
+        }
+       ],
+       "refs": [
+        "Not mapped to other documents here"
+       ],
+       "changeLabel": null
+      },
+      {
+       "no": "29(1)",
+       "heading": "Key Facts Statement",
+       "text": "In short: give a Key Facts Statement for retail and MSME term loans sanctioned on or after 1 Oct 2024.",
+       "plain": "Every such loan needs a one page summary of its costs.",
+       "note": "Applies to retail and MSME term loans.",
+       "history": [
+        {
+         "what": "Issued",
+         "when": "28 Nov 2025"
+        }
+       ],
+       "refs": [
+        "Not mapped to other documents here"
+       ],
+       "changeLabel": null
+      }
+     ]
+    },
+    {
+     "code": "f",
+     "name": "Coming on 1 Jan 2027",
+     "ruleLabel": "All layers",
+     "paragraphs": [
+      {
+       "no": "101A",
+       "heading": "Advertising, marketing and sale policy",
+       "text": "\"An NBFC shall put in place a comprehensive policy for advertising, marketing and sale of its own…\"",
+       "plain": "Have a Board approved policy on how you advertise and sell.",
+       "note": "Needed by 1 Jan 2027.",
+       "history": [
+        {
+         "what": "Inserted by the Second Amendment",
+         "when": "15 Jun 2026"
+        }
+       ],
+       "refs": [
+        "NBFC Responsible Business Conduct (Second Amendment) Directions, 2026"
+       ],
+       "changeLabel": "New from 1 Jan 2027"
+      },
+      {
+       "no": "100D",
+       "heading": "Collection and recovery policy",
+       "text": "In short: have a policy on collection and recovery, including possession.",
+       "plain": "Write down how you collect and recover, including repossession.",
+       "note": "Needed by 1 Jan 2027.",
+       "history": [
+        {
+         "what": "Inserted by the Third Amendment",
+         "when": "6 Aug 2026"
+        }
+       ],
+       "refs": [
+        "NBFC Responsible Business Conduct (Third Amendment) Directions, 2026"
+       ],
+       "changeLabel": "New from 1 Jan 2027"
+      },
+      {
+       "no": "100S",
+       "heading": "Technology-based recovery",
+       "text": "\"An NBFC shall not deploy any technology-based mechanism…\"",
+       "plain": "Some technology-based recovery tools are not allowed.",
+       "note": "Check any device or app based tools.",
+       "history": [
+        {
+         "what": "Inserted by the Third Amendment",
+         "when": "6 Aug 2026"
+        }
+       ],
+       "refs": [
+        "NBFC Responsible Business Conduct (Third Amendment) Directions, 2026"
+       ],
+       "changeLabel": "New from 1 Jan 2027"
+      }
+     ]
+    }
+   ],
+   "comparison": {
+    "oldLabel": "1 Jul 2026 text",
+    "newLabel": "From 1 Jan 2027",
+    "line": "Current text compared with the 15 Jun and 6 Aug 2026 amendments",
+    "rows": [
+     {
+      "para": "6",
+      "kind": "Added",
+      "oldText": "Not in this version",
+      "newText": "New definitions: compulsory bundling 6(1A), dark pattern 6(2A), explicit consent 6(4A), mis-selling 6(9A), recovery terms 6(11A) and 6(11B).",
+      "note": ""
+     },
+     {
+      "para": "101A to 101ZA",
+      "kind": "Added",
+      "oldText": "Not in this version",
+      "newText": "Chapter IIIA on advertising, marketing and sale, with Annex III on dark patterns.",
+      "note": "Needs a new Board policy."
+     },
+     {
+      "para": "100A to 100AB",
+      "kind": "Added",
+      "oldText": "Not in this version",
+      "newText": "Section J on collection, recovery and recovery agents.",
+      "note": "Replaces the older recovery paragraphs."
+     },
+     {
+      "para": "26, 27, 89 to 100",
+      "kind": "Removed",
+      "oldText": "In the current text",
+      "newText": "Omitted; recovery rules move to Section J",
+      "note": ""
+     }
+    ]
+   }
+  },
+  {
+   "code": "rbcA2",
+   "type": "Amendment",
+   "title": "NBFC Responsible Business Conduct (Second Amendment) Directions, 2026",
+   "shortTitle": null,
+   "refNo": "RBI/2026-27/123 · DOR.MCS.REC.No.102/01-01-039/2026-27",
+   "issuedOn": "2026-06-15",
+   "effectiveText": "1 Jan 2027",
+   "status": "In force",
+   "addressee": "NBFCs",
+   "line": "New Chapter IIIA on advertising, marketing and sale: mis-selling, dark patterns, bundling. From 1 Jan 2027.",
+   "preamble": "Amends the Responsible Business Conduct Directions.",
+   "sourceUrl": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13493&Mode=0",
+   "summary": [
+    "Adds Chapter IIIA, paragraphs 101A to 101ZA, on advertising, marketing and sale.",
+    "Defines mis-selling, dark patterns, explicit consent and compulsory bundling. Annex III lists dark patterns such as false urgency.",
+    "Paragraph 101A: put in place a comprehensive policy for advertising, marketing and sale."
+   ],
+   "actionLabel": "Action needed",
+   "applicability": {
+    "all": [
+     {
+      "attr": "entityType",
+      "is": "NBFC"
+     }
+    ]
+   },
+   "reason": "It changes the Responsible Business Conduct Directions, which apply to every NBFC, from 1 Jan 2027.",
+   "notReason": null,
+   "todos": [
+    "Draft the advertising, marketing and sale policy",
+    "Review apps, websites and sales scripts for dark patterns",
+    "Check consent and bundling in loan journeys"
+   ],
+   "deadline": {
+    "on": "2027-01-01",
+    "what": "Advertising, marketing and sale rules start"
+   },
+   "versions": [
+    {
+     "label": "Only version",
+     "dated": "15 Jun 2026",
+     "note": "In force from 1 Jan 2027",
+     "current": true
+    }
+   ],
+   "links": [
+    {
+     "relation": "Changes",
+     "targetCode": "rbc"
+    },
+    {
+     "relation": "Started as",
+     "targetCode": "febDraft"
+    }
+   ],
+   "chapters": [],
+   "comparison": null
+  },
+  {
+   "code": "rbcA3",
+   "type": "Amendment",
+   "title": "NBFC Responsible Business Conduct (Third Amendment) Directions, 2026",
+   "shortTitle": null,
+   "refNo": "RBI/2026-27/230 · DOR.MCS.REC.No.199/01-01-039/2026-27",
+   "issuedOn": "2026-08-06",
+   "effectiveText": "1 Jan 2027",
+   "status": "In force",
+   "addressee": "NBFCs",
+   "line": "Recovery and recovery agent rules rewritten in a new Section J. From 1 Jan 2027.",
+   "preamble": "Amends the Responsible Business Conduct Directions.",
+   "sourceUrl": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13672&Mode=0",
+   "summary": [
+    "Removes paragraphs 26, 27 and 89 to 100 and adds Section J, paragraphs 100A to 100AB.",
+    "Paragraph 100D: have a policy on collection and recovery, including repossession.",
+    "Paragraph 100S: limits the use of technology-based mechanisms in recovery."
+   ],
+   "actionLabel": "Action needed",
+   "applicability": {
+    "all": [
+     {
+      "attr": "entityType",
+      "is": "NBFC"
+     }
+    ]
+   },
+   "reason": "The new collection and recovery rules apply to every NBFC that recovers loans, from 1 Jan 2027.",
+   "notReason": null,
+   "todos": [
+    "Update the collection and recovery policy",
+    "Check recovery agent arrangements against Section J",
+    "Review any device or app based recovery tools"
+   ],
+   "deadline": {
+    "on": "2027-01-01",
+    "what": "New recovery and recovery agent rules start"
+   },
+   "versions": [
+    {
+     "label": "Only version",
+     "dated": "6 Aug 2026",
+     "note": "In force from 1 Jan 2027",
+     "current": true
+    }
+   ],
+   "links": [
+    {
+     "relation": "Changes",
+     "targetCode": "rbc"
+    }
+   ],
+   "chapters": [],
+   "comparison": null
+  },
+  {
+   "code": "ufs",
+   "type": "Master Direction",
+   "title": "Reserve Bank of India (Non-Banking Financial Companies – Undertaking of Financial Services) Directions, 2025",
+   "shortTitle": "Undertaking of Financial Services Directions",
+   "refNo": "RBI/DOR/2025-26/343 · DOR.AUT.REC.No.262/24-01-041/2025-26",
+   "issuedOn": "2025-11-28",
+   "effectiveText": "28 Nov 2025",
+   "status": "In force · Updated as on 7 Dec 2026",
+   "addressee": "NBFCs",
+   "line": "Issued 28 Nov 2025 as one of the consolidated NBFC Master Directions. Insurance, mutual fund and other financial services an NBFC may offer.",
+   "preamble": "Issued by RBI's Department of Regulation. The powers it uses are cited at the start of the text on RBI's page.",
+   "sourceUrl": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12961",
+   "summary": [
+    "Says which financial services an NBFC can offer besides lending, and on what terms.",
+    "Paragraph 32: insurance distribution. Paragraph 50: mutual fund distribution.",
+    "The second amendment rewrites both from 1 Jan 2027."
+   ],
+   "actionLabel": "For information",
+   "applicability": {
+    "all": [
+     {
+      "attr": "entityType",
+      "is": "NBFC"
+     }
+    ]
+   },
+   "reason": "It sets which financial services an NBFC may undertake. It matters most if you sell insurance, mutual funds or other products.",
+   "notReason": null,
+   "todos": [
+    "List every third-party product sold through your company",
+    "Check each against paragraphs 32 and 50"
+   ],
+   "deadline": null,
+   "versions": [
+    {
+     "label": "Current text",
+     "dated": "7 Dec 2026",
+     "note": "Updated as on 7 Dec 2026",
+     "current": true
+    },
+    {
+     "label": "First issue",
+     "dated": "28 Nov 2025",
+     "note": "One of the consolidated Master Directions",
+     "current": false
+    }
+   ],
+   "links": [
+    {
+     "relation": "Changed by",
+     "targetCode": "ufsA2"
+    },
+    {
+     "relation": "Started as",
+     "targetCode": "febDraft"
+    },
+    {
+     "relation": "Replaced through",
+     "targetCode": "wd"
+    }
+   ],
+   "chapters": [
+    {
+     "code": "k",
+     "name": "Key paragraphs",
+     "ruleLabel": "If you sell other products",
+     "paragraphs": [
+      {
+       "no": "32",
+       "heading": "Insurance distribution",
+       "text": "In short (now): insurance agency on a fee basis, without risk participation and without RBI approval, as an IRDAI corporate agent; insurance must be voluntary and premiums paid straight to the insurer.",
+       "plain": "You can sell insurance only on these terms.",
+       "note": "Rewritten from 1 Jan 2027.",
+       "history": [
+        {
+         "what": "Issued",
+         "when": "28 Nov 2025"
+        },
+        {
+         "what": "Substituted by the Second Amendment, from 1 Jan 2027",
+         "when": "15 Jun 2026"
+        }
+       ],
+       "refs": [
+        "NBFC Undertaking of Financial Services (Second Amendment) Directions, 2026"
+       ],
+       "changeLabel": "Rewritten from 1 Jan 2027"
+      },
+      {
+       "no": "50",
+       "heading": "Mutual fund distribution",
+       "text": "In short (now): mutual fund distribution under SEBI rules, with a Board policy and KYC/PMLA checks.",
+       "plain": "You can sell mutual funds only on these terms.",
+       "note": "Rewritten from 1 Jan 2027.",
+       "history": [
+        {
+         "what": "Issued",
+         "when": "28 Nov 2025"
+        },
+        {
+         "what": "Substituted by the Second Amendment, from 1 Jan 2027",
+         "when": "15 Jun 2026"
+        }
+       ],
+       "refs": [
+        "NBFC Undertaking of Financial Services (Second Amendment) Directions, 2026"
+       ],
+       "changeLabel": "Rewritten from 1 Jan 2027"
+      }
+     ]
+    }
+   ],
+   "comparison": {
+    "oldLabel": "Current text",
+    "newLabel": "From 1 Jan 2027",
+    "line": "Current text compared with the 15 Jun 2026 amendment",
+    "rows": [
+     {
+      "para": "7A",
+      "kind": "Added",
+      "oldText": "Not in this version",
+      "newText": "Defines regulated financial products.",
+      "note": ""
+     },
+     {
+      "para": "32",
+      "kind": "Rewritten",
+      "oldText": "Insurance agency on a fee basis without risk participation, as an IRDAI corporate agent; voluntary; premium paid straight to the insurer.",
+      "newText": "Insurance distribution as corporate agent or broker without RBI approval, if five conditions are met: IRDAI permission, following RBC Directions, fee only and disclosed upfront, insurer grievance arrangements, display limits.",
+      "note": "Broking is now allowed, with conditions."
+     },
+     {
+      "para": "50",
+      "kind": "Rewritten",
+      "oldText": "Mutual fund distribution under SEBI rules, with a Board policy and KYC/PMLA checks.",
+      "newText": "Mutual fund distribution rewritten on similar conditions to paragraph 32.",
+      "note": ""
+     },
+     {
+      "para": "6, 33, 45 to 49",
+      "kind": "Removed",
+      "oldText": "In the current text",
+      "newText": "Omitted",
+      "note": ""
+     }
+    ]
+   }
+  },
+  {
+   "code": "ufsA2",
+   "type": "Amendment",
+   "title": "NBFC Undertaking of Financial Services (Second Amendment) Directions, 2026",
+   "shortTitle": null,
+   "refNo": "RBI/DoR/2026-27/131 · DOR.RAUG.AUT.REC.No.110/24.01.041/2026-27",
+   "issuedOn": "2026-06-15",
+   "effectiveText": "1 Jan 2027",
+   "status": "In force",
+   "addressee": "NBFCs",
+   "line": "Insurance and mutual fund distribution rules rewritten; fee only, disclosed upfront. From 1 Jan 2027.",
+   "preamble": "Amends the Undertaking of Financial Services Directions.",
+   "sourceUrl": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13501&Mode=0",
+   "summary": [
+    "Defines agency business and regulated financial products.",
+    "New paragraph 32: an NBFC can distribute insurance as a corporate agent or broker without RBI approval, if it meets five conditions, such as IRDAI permission, following the Responsible Business Conduct Directions, and a fee only model disclosed upfront.",
+    "Paragraph 50 is rewritten for mutual funds. Paragraphs 6, 33 and 45 to 49 are removed."
+   ],
+   "actionLabel": "For information",
+   "applicability": {
+    "all": [
+     {
+      "attr": "entityType",
+      "is": "NBFC"
+     },
+     {
+      "any": [
+       {
+        "attr": "activities",
+        "has": "insuranceDistribution"
+       },
+       {
+        "attr": "activities",
+        "has": "mfDistribution"
+       }
+      ]
+     }
+    ]
+   },
+   "reason": "You said you distribute insurance or mutual funds, and the new paragraphs 32 and 50 rewrite those rules from 1 Jan 2027.",
+   "notReason": "It rewrites the rules for distributing insurance and mutual funds, which you didn't select.",
+   "todos": [
+    "Check whether your company or a group company distributes insurance",
+    "If your company does, check the five conditions in the new paragraph 32"
+   ],
+   "deadline": {
+    "on": "2027-01-01",
+    "what": "New insurance and mutual fund distribution rules start"
+   },
+   "versions": [
+    {
+     "label": "Only version",
+     "dated": "15 Jun 2026",
+     "note": "In force from 1 Jan 2027",
+     "current": true
+    }
+   ],
+   "links": [
+    {
+     "relation": "Changes",
+     "targetCode": "ufs"
+    },
+    {
+     "relation": "Started as",
+     "targetCode": "febDraft"
+    }
+   ],
+   "chapters": [],
+   "comparison": null
+  },
+  {
+   "code": "iracp",
+   "type": "Master Direction",
+   "title": "Reserve Bank of India (Non-Banking Financial Companies – Income Recognition, Asset Classification and Provisioning) Directions, 2025",
+   "shortTitle": "IRACP Directions",
+   "refNo": "RBI/DOR/2025-26/356 · DOR.STR.REC.No.275/21.04.048/2025-26",
+   "issuedOn": "2025-11-28",
+   "effectiveText": "28 Nov 2025",
+   "status": "In force · Updated as on 1 Oct 2026",
+   "addressee": "NBFCs",
+   "line": "Issued 28 Nov 2025 as one of the consolidated NBFC Master Directions. NPA rules and provisioning; Chapter IV is for the Middle Layer.",
+   "preamble": "Issued by RBI's Department of Regulation. The powers it uses are cited at the start of the text on RBI's page.",
+   "sourceUrl": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12948",
+   "summary": [
+    "Sets when income can be booked, when a loan is an NPA and how much to set aside.",
+    "Paragraph 51(1): for the Middle Layer, a loan is an NPA if interest is overdue for more than 90 days.",
+    "Paragraph 22: a loan is not upgraded merely because it was rescheduled."
+   ],
+   "actionLabel": "Action needed",
+   "applicability": {
+    "all": [
+     {
+      "attr": "entityType",
+      "is": "NBFC"
+     }
+    ]
+   },
+   "reason": "It decides when a loan becomes an NPA and how much to provide for it. Chapters differ by layer.",
+   "notReason": null,
+   "todos": [
+    "Check the NPA tagging logic uses the 90 day rule",
+    "Check upgrades after rescheduling follow paragraph 22"
+   ],
+   "deadline": null,
+   "versions": [
+    {
+     "label": "Current text",
+     "dated": "1 Oct 2026",
+     "note": "Updated as on 1 Oct 2026",
+     "current": true
+    },
+    {
+     "label": "First issue",
+     "dated": "28 Nov 2025",
+     "note": "One of the consolidated Master Directions",
+     "current": false
+    }
+   ],
+   "links": [
+    {
+     "relation": "Changed by",
+     "targetCode": "iracpA3"
+    },
+    {
+     "relation": "Replaced through",
+     "targetCode": "wd"
+    }
+   ],
+   "chapters": [
+    {
+     "code": "k",
+     "name": "Key paragraphs",
+     "ruleLabel": "Middle Layer",
+     "paragraphs": [
+      {
+       "no": "22",
+       "heading": "Rescheduling",
+       "text": "In short: a loan is not upgraded merely as a result of rescheduling.",
+       "plain": "Rescheduling a bad loan does not make it good.",
+       "note": "Check upgrade rules in the loan system.",
+       "history": [
+        {
+         "what": "Issued",
+         "when": "28 Nov 2025"
+        }
+       ],
+       "refs": [
+        "Not mapped to other documents here"
+       ],
+       "changeLabel": null
+      },
+      {
+       "no": "51(1)",
+       "heading": "NPA for the Middle Layer",
+       "text": "In short: a loan is an NPA if interest is overdue for more than 90 days.",
+       "plain": "Over 90 days overdue means NPA.",
+       "note": "This is Chapter IV, written for the Middle Layer.",
+       "history": [
+        {
+         "what": "Issued",
+         "when": "28 Nov 2025"
+        }
+       ],
+       "refs": [
+        "Not mapped to other documents here"
+       ],
+       "changeLabel": null
+      },
+      {
+       "no": "40C",
+       "heading": "SNFA income",
+       "text": "In short: unrealised interest from before acquisition is not recognised; income recognised on SNFA outstanding on 30 Sep 2026 is reversed by 30 Sep 2027 at the latest.",
+       "plain": "Some income on SNFA must be taken back out of the books.",
+       "note": "Applies only if your company holds SNFA.",
+       "history": [
+        {
+         "what": "Inserted by the Third Amendment, from 1 Oct 2026",
+         "when": "16 Jul 2026"
+        }
+       ],
+       "refs": [
+        "NBFC Income Recognition, Asset Classification and Provisioning (Third Amendment) Directions, 2026"
+       ],
+       "changeLabel": "Added 1 Oct 2026"
+      },
+      {
+       "no": "40D",
+       "heading": "SNFA income when realised",
+       "text": "In short: SNFA income is booked as other income when realised.",
+       "plain": "Book it only once cash comes in.",
+       "note": "Applies only if your company holds SNFA.",
+       "history": [
+        {
+         "what": "Inserted by the Third Amendment, from 1 Oct 2026",
+         "when": "16 Jul 2026"
+        }
+       ],
+       "refs": [
+        "NBFC Income Recognition, Asset Classification and Provisioning (Third Amendment) Directions, 2026"
+       ],
+       "changeLabel": "Added 1 Oct 2026"
+      }
+     ]
+    }
+   ],
+   "comparison": {
+    "oldLabel": "Before 1 Oct 2026",
+    "newLabel": "1 Oct 2026",
+    "line": "Text before and after the 16 Jul 2026 amendment",
+    "rows": [
+     {
+      "para": "51(1)",
+      "kind": "Same",
+      "oldText": "NPA if interest overdue more than 90 days (Middle Layer).",
+      "newText": "NPA if interest overdue more than 90 days (Middle Layer).",
+      "note": ""
+     },
+     {
+      "para": "40C",
+      "kind": "Added",
+      "oldText": "Not in this version",
+      "newText": "Unrealised pre-acquisition interest on SNFA not recognised; income on SNFA held on 30 Sep 2026 reversed by 30 Sep 2027.",
+      "note": ""
+     },
+     {
+      "para": "40D",
+      "kind": "Added",
+      "oldText": "Not in this version",
+      "newText": "SNFA income booked as other income when realised.",
+      "note": ""
+     }
+    ]
+   }
+  },
+  {
+   "code": "iracpA3",
+   "type": "Amendment",
+   "title": "NBFC Income Recognition, Asset Classification and Provisioning (Third Amendment) Directions, 2026",
+   "shortTitle": null,
+   "refNo": "RBI/2026-27/197 · DOR.STR.REC.162/21-04-048/2026-27",
+   "issuedOn": "2026-07-16",
+   "effectiveText": "1 Oct 2026",
+   "status": "In force",
+   "addressee": "NBFCs",
+   "line": "New section D1 on income from SNFA; income booked on SNFA held on 30 Sep 2026 to be reversed by 30 Sep 2027.",
+   "preamble": "Amends the IRACP Directions.",
+   "sourceUrl": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13575&Mode=0",
+   "summary": [
+    "Adds section D1 on SNFA.",
+    "Paragraph 40C: unrealised interest from before acquisition is not recognised. Income recognised on SNFA outstanding on 30 Sep 2026 must be reversed by 30 Sep 2027 at the latest.",
+    "Paragraph 40D: SNFA income is booked as other income when realised."
+   ],
+   "actionLabel": "For information",
+   "applicability": {
+    "all": [
+     {
+      "attr": "entityType",
+      "is": "NBFC"
+     },
+     {
+      "attr": "activities",
+      "has": "holdsSnfa"
+     }
+    ]
+   },
+   "reason": "You said you hold stressed or non-performing financial assets bought from others (SNFA), and new paragraphs 40C and 40D change how income on them is booked.",
+   "notReason": "It only matters if you hold SNFA, which you didn't select.",
+   "todos": [
+    "Check whether your company holds any SNFA",
+    "If so, plan the income reversal before 30 Sep 2027"
+   ],
+   "deadline": {
+    "on": "2027-09-30",
+    "what": "Last date to reverse income on SNFA held on 30 Sep 2026"
+   },
+   "versions": [
+    {
+     "label": "Only version",
+     "dated": "16 Jul 2026",
+     "note": "In force from 1 Oct 2026",
+     "current": true
+    }
+   ],
+   "links": [
+    {
+     "relation": "Changes",
+     "targetCode": "iracp"
+    }
+   ],
+   "chapters": [],
+   "comparison": null
+  },
+  {
+   "code": "sec",
+   "type": "Master Direction",
+   "title": "Reserve Bank of India (Non-Banking Financial Companies – Securitisation Transactions) Directions, 2025",
+   "shortTitle": "Securitisation Directions",
+   "refNo": "RBI/DOR/2025-26/353 · DOR.STR.REC.272/21.04.177/2025-26",
+   "issuedOn": "2025-11-28",
+   "effectiveText": "28 Nov 2025",
+   "status": "In force · Updated as on 1 Jul 2026",
+   "addressee": "NBFCs",
+   "line": "Issued 28 Nov 2025 as one of the consolidated NBFC Master Directions. Rules for securitising loans.",
+   "preamble": "Issued by RBI's Department of Regulation. The powers it uses are cited at the start of the text on RBI's page.",
+   "sourceUrl": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12951",
+   "summary": [
+    "Sets how an NBFC can pool loans and sell them as securitisation notes.",
+    "Paragraph 5(3): synthetic securitisation is not allowed.",
+    "From 1 Apr 2027 notes must be in demat form, with a ₹1 crore minimum at issue and on every transfer."
+   ],
+   "actionLabel": "For information",
+   "applicability": {
+    "all": [
+     {
+      "attr": "entityType",
+      "is": "NBFC"
+     }
+    ]
+   },
+   "reason": "Paragraph 5(3) bars synthetic securitisation for every NBFC. The rest matters if you securitise loans.",
+   "notReason": null,
+   "todos": [
+    "Check whether your company securitises loans",
+    "If so, check existing notes against the 1 Apr 2027 rules"
+   ],
+   "deadline": null,
+   "versions": [
+    {
+     "label": "Current text",
+     "dated": "1 Jul 2026",
+     "note": "Updated as on 1 Jul 2026",
+     "current": true
+    },
+    {
+     "label": "First issue",
+     "dated": "28 Nov 2025",
+     "note": "One of the consolidated Master Directions",
+     "current": false
+    }
+   ],
+   "links": [
+    {
+     "relation": "Changed by",
+     "targetCode": "secA"
+    },
+    {
+     "relation": "Replaced through",
+     "targetCode": "wd"
+    }
+   ],
+   "chapters": [
+    {
+     "code": "k",
+     "name": "Key paragraphs",
+     "ruleLabel": "If you securitise",
+     "paragraphs": [
+      {
+       "no": "5(3)",
+       "heading": "No synthetic securitisation",
+       "text": "In short: synthetic securitisation is not allowed.",
+       "plain": "You cannot transfer loan risk synthetically.",
+       "note": "Hinduja Leyland Finance was fined for this in Sep 2026.",
+       "history": [
+        {
+         "what": "Issued",
+         "when": "28 Nov 2025"
+        }
+       ],
+       "refs": [
+        "Not mapped to other documents here"
+       ],
+       "changeLabel": null
+      },
+      {
+       "no": "26",
+       "heading": "Ticket size",
+       "text": "\"The minimum ticket size for issuance of securitisation notes shall be ₹1 crore.\" (text until 31 Mar 2027)",
+       "plain": "Each note is at least ₹1 crore.",
+       "note": "From 1 Apr 2027: demat only, and ₹1 crore also on transfer.",
+       "history": [
+        {
+         "what": "Issued",
+         "when": "28 Nov 2025"
+        },
+        {
+         "what": "Substituted by the Amendment, from 1 Apr 2027",
+         "when": "23 Nov 2026"
+        }
+       ],
+       "refs": [
+        "NBFC Securitisation Transactions (Amendment) Directions, 2026"
+       ],
+       "changeLabel": "Rewritten from 1 Apr 2027"
+      },
+      {
+       "no": "27",
+       "heading": "Listing",
+       "text": "In short (until 31 Mar 2027): listing recommended, not mandatory; offers to 50 or more persons must be listed under SEBI's 2008 regulations.",
+       "plain": "Public offers of notes must be listed.",
+       "note": "From 1 Apr 2027 public offers follow Regulation 21 of those SEBI regulations.",
+       "history": [
+        {
+         "what": "Issued",
+         "when": "28 Nov 2025"
+        },
+        {
+         "what": "Substituted by the Amendment, from 1 Apr 2027",
+         "when": "23 Nov 2026"
+        }
+       ],
+       "refs": [
+        "NBFC Securitisation Transactions (Amendment) Directions, 2026"
+       ],
+       "changeLabel": "Rewritten from 1 Apr 2027"
+      }
+     ]
+    }
+   ],
+   "comparison": {
+    "oldLabel": "1 Jul 2026 text",
+    "newLabel": "From 1 Apr 2027",
+    "line": "Current text compared with the 23 Nov 2026 amendment",
+    "rows": [
+     {
+      "para": "5(3)",
+      "kind": "Same",
+      "oldText": "No synthetic securitisation.",
+      "newText": "No synthetic securitisation.",
+      "note": ""
+     },
+     {
+      "para": "26",
+      "kind": "Rewritten",
+      "oldText": "Minimum ticket size for issuing securitisation notes is ₹1 crore.",
+      "newText": "Notes only in demat form. ₹1 crore minimum at issue and on any later transfer. Amortised trading allowed.",
+      "note": "The ₹1 crore floor now also applies when notes change hands."
+     },
+     {
+      "para": "27",
+      "kind": "Rewritten",
+      "oldText": "Listing recommended, not mandatory. Offers to 50 or more persons listed under SEBI's 2008 regulations.",
+      "newText": "Public offers must follow Regulation 21 of SEBI's 2008 regulations.",
+      "note": ""
+     },
+     {
+      "para": "27A",
+      "kind": "Added",
+      "oldText": "Not in this version",
+      "newText": "The new rules also apply to notes issued before 1 Apr 2027.",
+      "note": "Existing notes are covered too."
+     }
+    ]
+   }
+  },
+  {
+   "code": "secA",
+   "type": "Amendment",
+   "title": "NBFC Securitisation Transactions (Amendment) Directions, 2026",
+   "shortTitle": null,
+   "refNo": "RBI/2026-27/306 · DOR.STR.REC.258/21-04-177/2026-27",
+   "issuedOn": "2026-11-23",
+   "effectiveText": "1 Apr 2027",
+   "status": "In force",
+   "addressee": "NBFCs",
+   "line": "Securitisation notes only in demat form, ₹1 crore minimum also on transfer. From 1 Apr 2027.",
+   "preamble": "Amends the Securitisation Directions.",
+   "sourceUrl": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13755&Mode=0",
+   "summary": [
+    "New paragraph 26: notes only in demat form; ₹1 crore minimum at issue and on any later transfer; amortised trading allowed.",
+    "New paragraph 27: public offers must follow Regulation 21 of SEBI's 2008 regulations.",
+    "New paragraph 27A: also applies to notes issued before 1 Apr 2027."
+   ],
+   "actionLabel": "For information",
+   "applicability": {
+    "all": [
+     {
+      "attr": "entityType",
+      "is": "NBFC"
+     },
+     {
+      "attr": "activities",
+      "has": "securitisation"
+     }
+    ]
+   },
+   "reason": "You said you securitise loans, and from 1 Apr 2027 notes must be in demat form with a ₹1 crore minimum on transfer too.",
+   "notReason": "It only matters if you issue or hold securitisation notes, which you didn't select.",
+   "todos": [
+    "List securitisation notes your company has issued",
+    "Plan demat conversion before 1 Apr 2027"
+   ],
+   "deadline": {
+    "on": "2027-04-01",
+    "what": "Securitisation notes in demat form only"
+   },
+   "versions": [
+    {
+     "label": "Only version",
+     "dated": "23 Nov 2026",
+     "note": "In force from 1 Apr 2027",
+     "current": true
+    }
+   ],
+   "links": [
+    {
+     "relation": "Changes",
+     "targetCode": "sec"
+    }
+   ],
+   "chapters": [],
+   "comparison": null
+  },
+  {
+   "code": "cfA2",
+   "type": "Amendment",
+   "title": "NBFC Credit Facilities (Second Amendment) Directions, 2026",
+   "shortTitle": null,
+   "refNo": "RBI/2026-27/183 · DOR.STR.REC.156/21-04-048/2026-27",
+   "issuedOn": "2026-07-15",
+   "effectiveText": "15 Jul 2026",
+   "status": "In force",
+   "addressee": "NBFCs",
+   "line": "Credit Facilities: explanations added for projects with separate viable units and for power generation with transmission.",
+   "preamble": "Amends the Credit Facilities Directions.",
+   "sourceUrl": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13561&Mode=0",
+   "summary": [
+    "Adds an explanation to paragraph 70: independent viable units can be financed as separate projects.",
+    "Adds an explanation to paragraph 72 on electricity generation projects that include transmission, with right of way under sub-paragraph (3).",
+    "In force at once."
+   ],
+   "actionLabel": "For information",
+   "applicability": {
+    "all": [
+     {
+      "attr": "entityType",
+      "is": "NBFC"
+     },
+     {
+      "attr": "activities",
+      "has": "projectFinance"
+     }
+    ]
+   },
+   "reason": "You said you finance projects, and it adds explanations to paragraphs 70 and 72 on project loans.",
+   "notReason": "It only adds explanations on project finance, which you didn't select.",
+   "todos": [
+    "Check project loans against the new explanations"
+   ],
+   "deadline": null,
+   "versions": [
+    {
+     "label": "Only version",
+     "dated": "15 Jul 2026",
+     "note": "In force at once",
+     "current": true
+    }
+   ],
+   "links": [
+    {
+     "relation": "Changes",
+     "targetCode": ""
+    }
+   ],
+   "chapters": [],
+   "comparison": null
+  },
+  {
+   "code": "wd",
+   "type": "Circular",
+   "title": "Consolidation of Regulations – Withdrawal of circulars",
+   "shortTitle": null,
+   "refNo": "RBI/2025-26/100 · DOR.RRC.REC.302/33-01-010/2025-26",
+   "issuedOn": "2025-11-28",
+   "effectiveText": "28 Nov 2025",
+   "status": "Done",
+   "addressee": "All regulated entities",
+   "line": "9,445 old circulars withdrawn; their rules moved into 244 Master Directions.",
+   "preamble": "A circular from RBI's Department of Regulation.",
+   "sourceUrl": "https://www.rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=13170",
+   "summary": [
+    "RBI withdrew 9,445 circulars in one go.",
+    "Their rules now live in 244 Master Directions.",
+    "Actions already taken under the old circulars stay valid."
+   ],
+   "actionLabel": "For information",
+   "applicability": {
+    "all": [
+     {
+      "attr": "entityType",
+      "is": "NBFC"
+     }
+    ]
+   },
+   "reason": "Your policies may still quote circulars that RBI withdrew on 28 Nov 2025.",
+   "notReason": null,
+   "todos": [
+    "Replace old circular numbers in policies with the new Master Direction paragraphs"
+   ],
+   "deadline": null,
+   "versions": [
+    {
+     "label": "Only version",
+     "dated": "28 Nov 2025",
+     "note": "Issued once",
+     "current": true
+    }
+   ],
+   "links": [
+    {
+     "relation": "Moved rules into",
+     "targetCode": "gov"
+    },
+    {
+     "relation": "Moved rules into",
+     "targetCode": "kyc"
+    },
+    {
+     "relation": "Withdrew",
+     "targetCode": "old"
+    }
+   ],
+   "chapters": [],
+   "comparison": null
+  },
+  {
+   "code": "uapa",
+   "type": "Circular",
+   "title": "Section 51A of UAPA, 1967: amendment of one entry (QDe.168) in the UNSC ISIL (Da'esh) and Al-Qaida sanctions list",
+   "shortTitle": null,
+   "refNo": "RBI/2026-27/271 · DOR.AML.REC.234/14.06.001/2026-27",
+   "issuedOn": "2026-09-29",
+   "effectiveText": "29 Sep 2026",
+   "status": "In force",
+   "addressee": "Regulated entities, including NBFCs",
+   "line": "One entry on the UN ISIL and Al-Qaida sanctions list amended; update screening.",
+   "preamble": "Issued under Section 51A of the Unlawful Activities (Prevention) Act, 1967.",
+   "sourceUrl": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13715&Mode=0",
+   "summary": [
+    "The UN Security Council changed entry QDe.168 on the ISIL (Da'esh) and Al-Qaida sanctions list.",
+    "Regulated entities act on it under Chapter IX of the KYC Directions and the UAPA order of 2 Feb 2021."
+   ],
+   "actionLabel": "Action needed",
+   "applicability": {
+    "all": [
+     {
+      "attr": "entityType",
+      "is": "NBFC"
+     }
+    ]
+   },
+   "reason": "It is addressed to regulated entities including NBFCs. Sanctions screening is part of the KYC Directions, Chapter IX.",
+   "notReason": null,
+   "todos": [
+    "Update the sanctions screening list",
+    "Rescreen existing customers and report any match"
+   ],
+   "deadline": null,
+   "versions": [
+    {
+     "label": "Only version",
+     "dated": "29 Sep 2026",
+     "note": "Issued once",
+     "current": true
+    }
+   ],
+   "links": [
+    {
+     "relation": "Acts under",
+     "targetCode": "kyc"
+    }
+   ],
+   "chapters": [],
+   "comparison": null
+  },
+  {
+   "code": "uapa2",
+   "type": "Circular",
+   "title": "Section 51A of UAPA, 1967: update to entry TAi.027 in the UNSC Taliban sanctions list",
+   "shortTitle": null,
+   "refNo": "RBI/2026-27/252",
+   "issuedOn": "2026-09-07",
+   "effectiveText": "7 Sep 2026",
+   "status": "In force",
+   "addressee": "Regulated entities",
+   "line": "Entry TAi.027 on the UN Taliban sanctions list updated; update screening.",
+   "preamble": "Issued under Section 51A of the Unlawful Activities (Prevention) Act, 1967.",
+   "sourceUrl": "https://www.rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=13694",
+   "summary": [
+    "The UN Security Council updated entry TAi.027 on its Taliban sanctions list.",
+    "Screening lists must be updated to match."
+   ],
+   "actionLabel": "Action needed",
+   "applicability": {
+    "all": [
+     {
+      "attr": "entityType",
+      "is": "NBFC"
+     }
+    ]
+   },
+   "reason": "Sanctions screening is part of the KYC Directions that apply to every NBFC.",
+   "notReason": null,
+   "todos": [
+    "Update the sanctions screening list",
+    "Rescreen existing customers"
+   ],
+   "deadline": null,
+   "versions": [
+    {
+     "label": "Only version",
+     "dated": "7 Sep 2026",
+     "note": "Issued once",
+     "current": true
+    }
+   ],
+   "links": [
+    {
+     "relation": "Acts under",
+     "targetCode": "kyc"
+    }
+   ],
+   "chapters": [],
+   "comparison": null
+  },
+  {
+   "code": "shareDraft",
+   "type": "Draft",
+   "title": "Reserve Bank of India (Non-Banking Financial Companies – Acquisition of Shareholding or Control) Amendment Directions, 2026 – Draft",
+   "shortTitle": null,
+   "refNo": "RBI draft, released 10 Dec 2026",
+   "issuedOn": "2026-12-10",
+   "effectiveText": "Not binding",
+   "status": "Open for comments",
+   "addressee": "All NBFC layers, except NOFHCs",
+   "line": "Draft: 25% significant holding, Board approved fit and proper criteria, continuous monitoring above Base Layer. Comments by 31 Dec 2026.",
+   "preamble": "A draft for public comment.",
+   "sourceUrl": "https://www.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5254",
+   "summary": [
+    "Proposes 25% as a significant holding.",
+    "Board approved fit and proper criteria for shareholders, prior approval through PRAVAAH within 60 days, and a report to RBI's regional office within 30 days.",
+    "For NBFCs above the Base Layer: continuous monitoring and a one-time assessment within 6 months.",
+    "Unlisted NBFCs: 30 days public notice."
+   ],
+   "actionLabel": "For information",
+   "applicability": {
+    "all": [
+     {
+      "attr": "entityType",
+      "is": "NBFC"
+     },
+     {
+      "attr": "nbfcType",
+      "notIn": [
+       "NOFHC"
+      ]
+     }
+    ]
+   },
+   "reason": "It covers NBFCs in every layer except NOFHCs, and proposes continuous monitoring of shareholders above the Base Layer.",
+   "notReason": "It does not cover NOFHCs.",
+   "todos": [
+    "Read the draft",
+    "Decide whether to send comments by 31 Dec 2026"
+   ],
+   "deadline": {
+    "on": "2026-12-31",
+    "what": "Comments on the shareholding draft (date from news reports)"
+   },
+   "versions": [
+    {
+     "label": "Draft",
+     "dated": "10 Dec 2026",
+     "note": "Comments by 31 Dec 2026, as reported by news agencies; RBI's page shows no date",
+     "current": true
+    }
+   ],
+   "links": [],
+   "chapters": [],
+   "comparison": null
+  },
+  {
+   "code": "febDraft",
+   "type": "Draft",
+   "title": "Draft Amendment Directions for advertising, marketing and sales of financial products and services by regulated entities",
+   "shortTitle": null,
+   "refNo": "Press release 2025-2026/2091",
+   "issuedOn": "2026-02-11",
+   "effectiveText": "Not binding",
+   "status": "Closed · final versions issued 15 Jun 2026",
+   "addressee": "Public comment",
+   "line": "Draft rules on advertising, marketing and sale shared for comment; became the 15 Jun 2026 amendments.",
+   "preamble": "A draft for public comment.",
+   "sourceUrl": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62207",
+   "summary": [
+    "RBI shared draft amendments on advertising, marketing and sale of financial products, and on agency and referral services.",
+    "Comments were due by 4 Mar 2026.",
+    "The final versions were issued on 15 Jun 2026."
+   ],
+   "actionLabel": "For information",
+   "applicability": {
+    "all": [
+     {
+      "attr": "entityType",
+      "is": "NBFC"
+     }
+    ]
+   },
+   "reason": "It became the Responsible Business Conduct and Undertaking of Financial Services amendments that start on 1 Jan 2027.",
+   "notReason": null,
+   "todos": [
+    "Nothing now; follow the final amendments"
+   ],
+   "deadline": null,
+   "versions": [
+    {
+     "label": "Draft",
+     "dated": "11 Feb 2026",
+     "note": "Comments were due by 4 Mar 2026",
+     "current": true
+    }
+   ],
+   "links": [
+    {
+     "relation": "Became",
+     "targetCode": "rbcA2"
+    },
+    {
+     "relation": "Became",
+     "targetCode": "ufsA2"
+    }
+   ],
+   "chapters": [],
+   "comparison": null
+  },
+  {
+   "code": "depDraft",
+   "type": "Draft",
+   "title": "Draft amendments on acceptance of public deposits by NBFCs and housing finance companies",
+   "shortTitle": null,
+   "refNo": "Press release 2026-2027/1627",
+   "issuedOn": "2026-12-02",
+   "effectiveText": "Not binding",
+   "status": "Open for comments",
+   "addressee": "Deposit taking NBFCs and HFCs",
+   "line": "Draft changes for deposit taking NBFCs and HFCs; comments by 24 Dec 2026.",
+   "preamble": "A draft for public comment.",
+   "sourceUrl": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64105",
+   "summary": [
+    "Proposes changes to the rules on public deposits.",
+    "Comments by 24 Dec 2026."
+   ],
+   "actionLabel": "Not for you",
+   "applicability": {
+    "all": [
+     {
+      "attr": "entityType",
+      "is": "NBFC"
+     },
+     {
+      "any": [
+       {
+        "attr": "takesDeposits",
+        "is": "yes"
+       },
+       {
+        "attr": "nbfcType",
+        "is": "HFC"
+       }
+      ]
+     }
+    ]
+   },
+   "reason": "You said you take public deposits or are a housing finance company, which this draft covers.",
+   "notReason": "It is only for NBFCs that take public deposits and for housing finance companies.",
+   "todos": [
+    "Read the draft",
+    "Decide whether to send comments by 24 Dec 2026"
+   ],
+   "deadline": {
+    "on": "2026-12-24",
+    "what": "Comments on the deposits draft"
+   },
+   "versions": [
+    {
+     "label": "Draft",
+     "dated": "2 Dec 2026",
+     "note": "Comments by 24 Dec 2026",
+     "current": true
+    }
+   ],
+   "links": [],
+   "chapters": [],
+   "comparison": null
+  },
+  {
+   "code": "old",
+   "type": "Withdrawn",
+   "title": "Master Direction – Reserve Bank of India (Non-Banking Financial Company – Scale Based Regulation) Directions, 2023",
+   "shortTitle": "SBR Directions, 2023",
+   "refNo": "Dated 19 Oct 2023",
+   "issuedOn": "2025-11-28",
+   "effectiveText": "Repealed 28 Nov 2025",
+   "status": "Repealed",
+   "addressee": "NBFCs",
+   "line": "SBR Directions, 2023 repealed; rules moved into the 2025 Master Directions.",
+   "preamble": "Kept for reference.",
+   "sourceUrl": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12550",
+   "summary": [
+    "The single big rulebook for NBFCs from Oct 2023.",
+    "Repealed on 28 Nov 2025; its rules moved into the new topic-wise Master Directions.",
+    "Past breaches can still be penalised."
+   ],
+   "actionLabel": "For information",
+   "applicability": {
+    "all": [
+     {
+      "attr": "entityType",
+      "is": "NBFC"
+     }
+    ]
+   },
+   "reason": "NBFCs followed it until 28 Nov 2025, and RBI still penalises past breaches of it. IIFL Finance was fined in May 2026.",
+   "notReason": null,
+   "todos": [
+    "Stop citing it in policies; cite the new Master Directions"
+   ],
+   "deadline": null,
+   "versions": [
+    {
+     "label": "Last text",
+     "dated": "19 Oct 2023",
+     "note": "Kept for reference only",
+     "current": true
+    }
+   ],
+   "links": [
+    {
+     "relation": "Replaced by",
+     "targetCode": "reg"
+    },
+    {
+     "relation": "Replaced by",
+     "targetCode": "gov"
+    },
+    {
+     "relation": "Withdrawn by",
+     "targetCode": "wd"
+    }
+   ],
+   "chapters": [],
+   "comparison": null
+  }
+ ],
+ "obligations": [
+  {
+   "code": "o1",
+   "documentCode": "shareDraft",
+   "para": null,
+   "title": "Decide whether to comment on the shareholding draft",
+   "plain": "Optional. The draft would add continuous monitoring of shareholders for NBFCs above the Base Layer.",
+   "quote": "News reports give 31 Dec 2026 as the last date for comments. RBI's page shows no date.",
+   "steps": [
+    "Read the draft",
+    "Note the impact on your company's shareholders",
+    "Send comments if needed"
+   ],
+   "priority": "High",
+   "dueOn": "2026-12-31",
+   "applicability": null
+  },
+  {
+   "code": "o2",
+   "documentCode": "rbcA2",
+   "para": "101A",
+   "title": "Put in place an advertising, marketing and sale policy",
+   "plain": "From 1 Jan 2027 your company needs a Board approved policy on how it advertises and sells loans and other products.",
+   "quote": "\"An NBFC shall put in place a comprehensive policy for advertising, marketing and sale of its own…\"",
+   "steps": [
+    "List all channels and ads",
+    "Draft the policy",
+    "Get Board approval"
+   ],
+   "priority": "High",
+   "dueOn": "2027-01-01",
+   "applicability": null
+  },
+  {
+   "code": "o3",
+   "documentCode": "rbcA2",
+   "para": "Ch IIIA",
+   "title": "Check loan journeys for dark patterns and mis-selling",
+   "plain": "Apps and websites must not push borrowers with tricks such as false urgency. Consent must be explicit and products must not be forcibly bundled.",
+   "quote": "In short: Chapter IIIA and Annex III define mis-selling, dark patterns, explicit consent and compulsory bundling.",
+   "steps": [
+    "Review app and web screens against Annex III",
+    "Fix consent screens",
+    "Remove forced bundling"
+   ],
+   "priority": "High",
+   "dueOn": "2027-01-01",
+   "applicability": null
+  },
+  {
+   "code": "o4",
+   "documentCode": "rbcA3",
+   "para": "100D",
+   "title": "Update the collection and recovery policy",
+   "plain": "The recovery rules move into a new Section J. The policy must cover collection and recovery, including repossession.",
+   "quote": "In short: paragraph 100D asks for a policy on collection and recovery, including possession.",
+   "steps": [
+    "Compare the policy with Section J",
+    "Update recovery agent contracts",
+    "Get Board approval"
+   ],
+   "priority": "High",
+   "dueOn": "2027-01-01",
+   "applicability": null
+  },
+  {
+   "code": "o5",
+   "documentCode": "rbcA3",
+   "para": "100S",
+   "title": "Review technology-based recovery tools",
+   "plain": "Some technology-based mechanisms for recovery are no longer allowed.",
+   "quote": "\"An NBFC shall not deploy any technology-based mechanism…\"",
+   "steps": [
+    "List any device or app based recovery tools",
+    "Check each against paragraph 100S"
+   ],
+   "priority": "Medium",
+   "dueOn": "2027-01-01",
+   "applicability": null
+  },
+  {
+   "code": "o6",
+   "documentCode": "ufsA2",
+   "para": "32",
+   "title": "If your company sells insurance, meet the five conditions",
+   "plain": "Insurance can be sold as a corporate agent or broker without RBI approval, but only with IRDAI permission, a fee only model disclosed upfront, and the other conditions.",
+   "quote": "In short: new paragraph 32 sets five conditions for insurance distribution.",
+   "steps": [
+    "Confirm which company distributes insurance",
+    "Check the five conditions",
+    "Update disclosures"
+   ],
+   "priority": "Medium",
+   "dueOn": "2027-01-01",
+   "applicability": {
+    "all": [
+     {
+      "attr": "entityType",
+      "is": "NBFC"
+     },
+     {
+      "any": [
+       {
+        "attr": "activities",
+        "has": "insuranceDistribution"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "code": "o7",
+   "documentCode": "kyc",
+   "para": "41(1)",
+   "title": "Review customer risk category at least every six months",
+   "plain": "Every account's risk rating must be looked at again at least twice a year. RBI fined two Muthoot companies for this in Jul 2026.",
+   "quote": "\"…periodic review of risk categorisation of accounts, with such periodicity being at least once in every six months…\"",
+   "steps": [
+    "Check when each account was last reviewed",
+    "Schedule the six-monthly run",
+    "Keep the review record"
+   ],
+   "priority": "High",
+   "dueOn": null,
+   "applicability": null
+  },
+  {
+   "code": "o8",
+   "documentCode": "kyc",
+   "para": "53",
+   "title": "Use software that raises alerts on suspicious transactions",
+   "plain": "Transaction monitoring must be done by robust software that generates alerts. Three NBFCs were fined for this in 2026.",
+   "quote": "In short: paragraph 53 asks for robust software that generates alerts.",
+   "steps": [
+    "Check the monitoring rules in use",
+    "Test that alerts are raised",
+    "Check alerts lead to STRs where needed"
+   ],
+   "priority": "High",
+   "dueOn": null,
+   "applicability": null
+  },
+  {
+   "code": "o9",
+   "documentCode": "kyc",
+   "para": "54(2)",
+   "title": "Check UNSC sanctions lists daily",
+   "plain": "No account may be opened for a person on a UN sanctions list, and the lists must be checked every day.",
+   "quote": "In short: paragraph 54(1) bars accounts of listed persons; 54(2) asks for daily verification of the lists.",
+   "steps": [
+    "Confirm the daily list update job",
+    "Apply the Sep 2026 list changes",
+    "Keep the screening log"
+   ],
+   "priority": "High",
+   "dueOn": null,
+   "applicability": null
+  },
+  {
+   "code": "o10",
+   "documentCode": "kyc",
+   "para": "63(1)",
+   "title": "Upload KYC records to CKYCR within 10 days",
+   "plain": "KYC records of new customers go to the Central KYC Records Registry within 10 days.",
+   "quote": "In short: paragraph 63(1) sets a 10 day limit for CKYCR upload.",
+   "steps": [
+    "Check upload delays",
+    "Fix any backlog"
+   ],
+   "priority": "Medium",
+   "dueOn": null,
+   "applicability": null
+  },
+  {
+   "code": "o11",
+   "documentCode": "kyc",
+   "para": "43",
+   "title": "Get PAN or Form 60 from existing customers",
+   "plain": "Existing customers must give PAN, an equivalent e-document or Form 60. Fusion Finance was fined in Nov 2026 over PAN or Form 60.",
+   "quote": "In short: paragraph 43 asks existing customers for PAN, an equivalent e-document or Form 60 by the notified date.",
+   "steps": [
+    "List accounts without PAN or Form 60",
+    "Contact those customers"
+   ],
+   "priority": "Medium",
+   "dueOn": null,
+   "applicability": null
+  },
+  {
+   "code": "o12",
+   "documentCode": "rbc",
+   "para": "22",
+   "title": "Show rate and risk gradation approach in forms and sanction letters",
+   "plain": "Borrowers must see the interest rate and how risk affects it. Five Star Business Finance was fined for missing this in Jun 2026.",
+   "quote": "In short: paragraph 22 asks for the rate and the approach for gradation of risk in the application form and sanction letter.",
+   "steps": [
+    "Check application forms",
+    "Check sanction letters"
+   ],
+   "priority": "Medium",
+   "dueOn": null,
+   "applicability": null
+  },
+  {
+   "code": "o13",
+   "documentCode": "rbc",
+   "para": "29(1)",
+   "title": "Give a Key Facts Statement for retail and MSME term loans",
+   "plain": "Every retail and MSME term loan sanctioned since 1 Oct 2024 needs a Key Facts Statement.",
+   "quote": "In short: paragraph 29(1) covers loans sanctioned on or after 1 Oct 2024.",
+   "steps": [
+    "Sample recent loans",
+    "Check a KFS was given"
+   ],
+   "priority": "Medium",
+   "dueOn": null,
+   "applicability": null
+  },
+  {
+   "code": "o14",
+   "documentCode": "gov",
+   "para": "9",
+   "title": "Check the Risk Management Committee is in place",
+   "plain": "A Risk Management Committee, at Board or executive level, must look at overall risks including liquidity risk and report to the Board.",
+   "quote": "\"An NBFC shall constitute a Risk Management Committee (RMC) either at the Board or executive level.\"",
+   "steps": [
+    "Check the committee charter",
+    "Check it reports to the Board"
+   ],
+   "priority": "Medium",
+   "dueOn": null,
+   "applicability": null
+  },
+  {
+   "code": "o15",
+   "documentCode": "gov",
+   "para": "25(1)",
+   "title": "Check the Chief Compliance Officer is sufficiently senior",
+   "plain": "A Chief Compliance Officer must be appointed and be sufficiently senior.",
+   "quote": "In short: paragraph 25(1) asks for a sufficiently senior Chief Compliance Officer.",
+   "steps": [
+    "Confirm the appointment",
+    "Check reporting lines"
+   ],
+   "priority": "Medium",
+   "dueOn": null,
+   "applicability": null
+  },
+  {
+   "code": "o16",
+   "documentCode": "iracp",
+   "para": "51(1)",
+   "title": "Tag loans as NPA when interest is overdue more than 90 days",
+   "plain": "For a Middle Layer NBFC a loan becomes an NPA once interest is overdue for more than 90 days.",
+   "quote": "In short: paragraph 51(1), Chapter IV.",
+   "steps": [
+    "Check the NPA tagging rule in the loan system"
+   ],
+   "priority": "Medium",
+   "dueOn": null,
+   "applicability": null
+  },
+  {
+   "code": "o17",
+   "documentCode": "iracpA3",
+   "para": "40C",
+   "title": "Reverse income on SNFA held on 30 Sep 2026",
+   "plain": "If your company holds SNFA, income booked on it must be reversed by 30 Sep 2027 at the latest.",
+   "quote": "In short: paragraph 40C, reversal \"latest by September 30, 2027\".",
+   "steps": [
+    "Check for SNFA",
+    "Plan the reversal"
+   ],
+   "priority": "Medium",
+   "dueOn": "2027-09-30",
+   "applicability": null
+  },
+  {
+   "code": "o18",
+   "documentCode": "secA",
+   "para": "26",
+   "title": "Move securitisation notes to demat form",
+   "plain": "Only if your company has securitisation notes: from 1 Apr 2027 they must be in demat form, with ₹1 crore minimum also on transfer.",
+   "quote": "In short: new paragraphs 26, 27 and 27A.",
+   "steps": [
+    "List notes issued",
+    "Plan demat conversion"
+   ],
+   "priority": "Low",
+   "dueOn": "2027-04-01",
+   "applicability": null
+  },
+  {
+   "code": "o19",
+   "documentCode": "wd",
+   "para": null,
+   "title": "Replace old circular numbers in policies",
+   "plain": "9,445 circulars were withdrawn on 28 Nov 2025. Policies should cite the new Master Directions.",
+   "quote": "9,445 circulars were withdrawn and their rules moved into 244 Master Directions.",
+   "steps": [
+    "Search policies for old numbers",
+    "Swap in new paragraphs"
+   ],
+   "priority": "Low",
+   "dueOn": null,
+   "applicability": null
+  }
+ ],
+ "penalties": [
+  {
+   "code": "p1",
+   "orderDate": "2026-11-17",
+   "pressDate": "2026-11-20",
+   "pressUrl": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64015",
+   "entityName": "Fusion Finance Limited",
+   "amountLakh": 7.5,
+   "finding": "It did not obtain PAN, an equivalent e-document or Form 60 while opening some accounts, and did not escalate partly or wholly rejected complaints to its Internal Ombudsman in time.",
+   "documentCode": "kyc",
+   "para": null,
+   "ruleNote": "The order cites PAN, an equivalent e-document or Form 60 not being obtained when opening accounts. Paragraph not mapped here.",
+   "steps": [
+    "Check new accounts have PAN or Form 60",
+    "Check rejected complaints are escalated to the Internal Ombudsman"
+   ]
+  },
+  {
+   "code": "p2",
+   "orderDate": "2026-09-02",
+   "pressDate": "2026-09-04",
+   "pressUrl": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63527",
+   "entityName": "Hinduja Leyland Finance Limited",
+   "amountLakh": 6.2,
+   "finding": "It had no Board approved policy on pricing of microfinance loans, and it undertook activities in the nature of synthetic securitisation.",
+   "documentCode": "sec",
+   "para": "5(3)",
+   "ruleNote": "In short: synthetic securitisation is not allowed.",
+   "steps": [
+    "List securitisation and risk transfer deals",
+    "Check none are synthetic"
+   ]
+  },
+  {
+   "code": "p3",
+   "orderDate": "2026-07-10",
+   "pressDate": "2026-07-17",
+   "pressUrl": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63176",
+   "entityName": "Muthoot Finance Limited",
+   "amountLakh": 5.8,
+   "finding": "It had no system for periodic review of customers' risk categorisation, and no robust software to identify and report suspicious transactions.",
+   "documentCode": "kyc",
+   "para": "41(1)",
+   "ruleNote": "\"…periodic review of risk categorisation of accounts, with such periodicity being at least once in every six months…\"",
+   "steps": [
+    "Check when each account's risk category was last reviewed",
+    "Confirm the review runs at least every six months",
+    "Keep the record ready for inspection"
+   ]
+  },
+  {
+   "code": "p4",
+   "orderDate": "2026-07-13",
+   "pressDate": "2026-07-17",
+   "pressUrl": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63178",
+   "entityName": "Muthoot Vehicle and Asset Finance Limited",
+   "amountLakh": 2.7,
+   "finding": "It did not review the risk categorisation of accounts at least once in six months.",
+   "documentCode": "kyc",
+   "para": "41(1)",
+   "ruleNote": "\"…periodic review of risk categorisation of accounts, with such periodicity being at least once in every six months…\"",
+   "steps": [
+    "Check when each account's risk category was last reviewed",
+    "Confirm the review runs at least every six months",
+    "Keep the record ready for inspection"
+   ]
+  },
+  {
+   "code": "p5",
+   "orderDate": "2026-06-18",
+   "pressDate": "2026-06-19",
+   "pressUrl": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62979",
+   "entityName": "Five Star Business Finance Limited",
+   "amountLakh": 6.2,
+   "finding": "It did not disclose the approach for gradation of risk and the rationale for different interest rates in application forms and sanction letters, and had no robust software for suspicious transaction reporting.",
+   "documentCode": "rbc",
+   "para": "22",
+   "ruleNote": "In short: show the interest rate and the approach for gradation of risk in the application form and sanction letter.",
+   "steps": [
+    "Check application forms",
+    "Check sanction letters",
+    "Check the rationale for different rates is written down"
+   ]
+  },
+  {
+   "code": "p6",
+   "orderDate": "2026-06-05",
+   "pressDate": "2026-06-12",
+   "pressUrl": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62922",
+   "entityName": "IIFL Samasta Finance Limited",
+   "amountLakh": 3.9,
+   "finding": "It had no robust software for suspicious transaction reporting, and gave incorrect fraud details for FY 2024-25 in its notes to accounts.",
+   "documentCode": "kyc",
+   "para": "53",
+   "ruleNote": "In short: transaction monitoring must use robust software that generates alerts.",
+   "steps": [
+    "Check the monitoring software raises alerts",
+    "Check alerts are reviewed and reported",
+    "Test a few sample transactions"
+   ]
+  },
+  {
+   "code": "p7",
+   "orderDate": "2026-05-11",
+   "pressDate": "2026-05-15",
+   "pressUrl": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62745",
+   "entityName": "IIFL Finance Limited",
+   "amountLakh": 3.1,
+   "finding": "It did not pay borrowers the surplus left after auctioning their pledged gold.",
+   "documentCode": "old",
+   "para": null,
+   "ruleNote": "The order cites not paying borrowers the surplus from auctioning pledged gold. Paragraph not mapped here.",
+   "steps": [
+    "If you give gold loans, check that any surplus from an auction of pledged gold is paid back to the borrower"
+   ]
+  },
+  {
+   "code": "p8",
+   "orderDate": "2026-03-09",
+   "pressDate": "2026-03-13",
+   "pressUrl": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62381",
+   "entityName": "Manappuram Finance Limited",
+   "amountLakh": 2.7,
+   "finding": "It paid all variable pay of key managerial personnel upfront instead of deferring part of it.",
+   "documentCode": "gov",
+   "para": null,
+   "ruleNote": "The order cites paying all variable pay upfront instead of deferring part of it. Paragraph not mapped here.",
+   "steps": [
+    "Check the compensation policy defers part of variable pay",
+    "Check actual payouts follow it"
+   ]
+  }
+ ],
+ "note": "Real public data read on rbi.org.in in Dec 2026. Applicability rules and reasons were written for this generic version."
+}

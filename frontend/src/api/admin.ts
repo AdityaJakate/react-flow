@@ -1,0 +1,27 @@
+import { request } from './client';
+
+export type DocumentForm = {
+  code: string; type: string; title: string; shortTitle?: string; refNo?: string; issuedOn: string;
+  effectiveText?: string; status?: string; addressee?: string; line?: string; sourceUrl?: string;
+  summary: string[]; todos: string[]; applicability?: unknown; reason?: string; notReason?: string;
+  deadlineOn?: string; deadlineWhat?: string; published: boolean;
+};
+export type DocRow = { code: string; type: string; title: string; issuedOn: string; status?: string; published: boolean; updatedAt?: string };
+export type InboxRow = { id: number; feed: string; title: string; link?: string; publishedAt?: string; status: string; documentCode?: string };
+
+export const adminApi = {
+  me: () => request<{ signedIn: boolean; username?: string }>('/api/auth/me'),
+  login: (username: string, password: string) =>
+    request<{ signedIn: boolean; username?: string }>('/api/auth/login', { method: 'POST', body: JSON.stringify({ username, password }) }),
+  logout: () => request('/api/auth/logout', { method: 'POST' }),
+  documents: () => request<DocRow[]>('/api/admin/documents'),
+  document: (code: string) => request<DocumentForm>(`/api/admin/documents/${encodeURIComponent(code)}`),
+  create: (f: DocumentForm) => request<DocumentForm>('/api/admin/documents', { method: 'POST', body: JSON.stringify(f) }),
+  update: (code: string, f: DocumentForm) =>
+    request<DocumentForm>(`/api/admin/documents/${encodeURIComponent(code)}`, { method: 'PUT', body: JSON.stringify(f) }),
+  remove: (code: string) => request(`/api/admin/documents/${encodeURIComponent(code)}`, { method: 'DELETE' }),
+  inbox: (status = 'NEW') => request<InboxRow[]>(`/api/admin/inbox?status=${status}`),
+  refreshInbox: () => request<Record<string, unknown>>('/api/admin/inbox/refresh', { method: 'POST' }),
+  setInboxStatus: (id: number, status: string, documentCode?: string) =>
+    request<InboxRow>(`/api/admin/inbox/${id}/status`, { method: 'POST', body: JSON.stringify({ status, documentCode }) }),
+};

@@ -1,0 +1,36 @@
+import { Fragment } from 'react';
+import { Card, PageHeader } from '../components/ui';
+
+const TYPES: [string, string][] = [
+  ['Act', 'A law passed by Parliament, such as the RBI Act, 1934. RBI draws its powers from it.'],
+  ['Master Direction', 'RBI\'s consolidated rulebook on one subject. It replaces many older circulars and is updated in place.'],
+  ['Amendment', 'Changes paragraphs of a Master Direction, usually from a set date.'],
+  ['Circular', 'A one-off instruction, such as a sanctions list update or the withdrawal of old circulars.'],
+  ['Draft', 'Proposed rules published for comments. It doesn\'t bind anyone until RBI issues the final version.'],
+  ['Withdrawn', 'Text that no longer applies. Past breaches of it can still be penalised.'],
+];
+
+export function HelpPage() {
+  return (
+    <>
+      <PageHeader title="Help" subtitle="How to read RBI Simplify." />
+      <div className="split">
+        <Card title="Getting started">
+          <ol>
+            <li>Open <strong>Your entity</strong> and pick your entity type, then answer the few questions shown.</li>
+            <li>The <strong>Overview</strong> shows upcoming deadlines and what changed in the period you choose.</li>
+            <li>Use <strong>Documents</strong> to see every document, with a View button to read one.</li>
+            <li>In a document, the tabs show the full text, a summary, obligations, penalties, linked documents and what changed between versions.</li>
+            <li>Every document has a button to open it on RBI's website. Always check that text before acting.</li>
+          </ol>
+        </Card>
+        <Card title="Document types">
+          <dl className="facts">{TYPES.map(([t, d]) => <Fragment key={t}><dt>{t}</dt><dd>{d}</dd></Fragment>)}</dl>
+        </Card>
+      </div>
+      <Card title="How we decide what applies to you">
+        <p>Each document carries a rule based on your answers, such as your entity type, layer and activities. When the rule matches, the document shows as applying to you, with the reason. Your answers stay in your browser.</p>
+      </Card>
+    </>
+  );
+}

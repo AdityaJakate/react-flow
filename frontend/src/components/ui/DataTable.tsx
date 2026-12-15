@@ -1,0 +1,130 @@
+import { useMemo, useState, type ReactNode } from 'react';
+import { Icon } from './Icon';
+
+export type Column<T> = {
+  key: string;
+  header: string;
+  render: (row: T) => ReactNode;
+  /** Value used for sorting; leave out to make the column unsortable. */
+  sortValue?: (row: T) => string | number | undefined;
+  width?: string;
+  align?: 'left' | 'right' | 'center';
+};
+
+export type DataTableProps<T> = {
+  rows: T[];
+  columns: Column<T>[];
+  rowKey: (row: T) => string;
+  /** Text searched by the table's search box. Leave out to hide the box. */
+  searchText?: (row: T) => string;
+  searchPlaceholder?: string;
+  pageSize?: number;
+  initialSort?: { key: string; dir: 'asc' | 'desc' };
+  toolbar?: ReactNode;
+  emptyText?: ReactNode;
+  onRowClick?: (row: T) => void;
+  rowClassName?: (row: T) => string | undefined;
+  caption?: string;
+};
+
+/** Generic sortable, searchable, paginated table used by every list in the app. */
+export function DataTable<T>({ rows, columns, rowKey, searchText, searchPlaceholder = 'Search', pageSize = 10, initialSort,
+                               toolbar, emptyText = 'Nothing to show.', onRowClick, rowClassName, caption }: DataTableProps<T>) {
+  const [q, setQ] = useState('');
+  const [sort, setSort] = useState(initialSort);
+  const [page, setPage] = useState(0);
+  const [size, setSize] = useState(pageSize);
+
+  const filtered = useMemo(() => {
+    const needle = q.trim().toLowerCase();
+    let out = needle && searchText ? rows.filter((r) => searchText(r).toLowerCase().includes(needle)) : rows;
+    const col = sort && columns.find((c) => c.key === sort.key);
+    if (col?.sortValue) {
+      const dir = sort!.dir === 'asc' ? 1 : -1;
+      out = [...out].sort((a, b) => {
+        const x = col.sortValue!(a), y = col.sortValue!(b);
+        if (x == null && y == null) return 0;
+        if (x == null) return 1;
+        if (y == null) return -1;
+        return (x < y ? -1 : x > y ? 1 : 0) * dir;
+      });
+    }
+    return out;
+  }, [rows, q, sort, columns, searchText]);
+
+  const pages = Math.max(1, Math.ceil(filtered.length / size));
+  const current = Math.min(page, pages - 1);
+  const shown = filtered.slice(current * size, current * size + size);
+
+  const toggleSort = (c: Column<T>) => {
+    if (!c.sortValue) return;
+    setSort((s) => (s?.key === c.key ? { key: c.key, dir: s.dir === 'asc' ? 'desc' : 'asc' } : { key: c.key, dir: 'asc' }));
+  };
+
+  return (
+    <div className="dt">
+      {(searchText || toolbar) && (
+        <div className="dt-toolbar">
+          {searchText && (
+            <label className="search-box">
+              <Icon name="search" size={14} />
+              <input value={q} onChange={(e) => { setQ(e.target.value); setPage(0); }} placeholder={searchPlaceholder} aria-label={searchPlaceholder} />
+            </label>
+          )}
+          <div className="dt-tools">{toolbar}</div>
+        </div>
+      )}
+      <div className="dt-scroll">
+        <table>
+          {caption && <caption className="sr-only">{caption}</caption>}
+          <thead>
+            <tr>
+              {columns.map((c) => {
+                const active = sort?.key === c.key;
+                return (
+                  <th key={c.key} style={{ width: c.width, textAlign: c.align }}
+                      aria-sort={active ? (sort!.dir === 'asc' ? 'ascending' : 'descending') : undefined}>
+                    {c.sortValue ? (
+                      <button type="button" className={`th-sort ${active ? 'is-active' : ''}`} onClick={() => toggleSort(c)}>
+                        {c.header}
+                        <span className="sort-arrow">{active ? (sort!.dir === 'asc' ? '▲' : '▼') : '↕'}</span>
+                      </button>
+                    ) : c.header}
+                  </th>
+                );
+              })}
+            </tr>
+          </thead>
+          <tbody>
+            {shown.length === 0 && (
+              <tr><td colSpan={columns.length} className="dt-empty">{emptyText}</td></tr>
+            )}
+            {shown.map((r) => (
+              <tr key={rowKey(r)} className={[onRowClick ? 'is-clickable' : '', rowClassName?.(r) ?? ''].join(' ').trim() || undefined}
+                  onClick={onRowClick ? () => onRowClick(r) : undefined}>
+                {columns.map((c) => <td key={c.key} style={{ textAlign: c.align }}>{c.render(r)}</td>)}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <div className="dt-foot">
+        <span>{filtered.length === 0 ? '0 rows' : `${current * size + 1} to ${Math.min(filtered.length, (current + 1) * size)} of ${filtered.length}`}</span>
+        <div className="dt-pager">
+          <label className="dt-size">Rows
+            <select value={size} onChange={(e) => { setSize(Number(e.target.value)); setPage(0); }}>
+              {[5, 10, 25, 50].map((n) => <option key={n} value={n}>{n}</option>)}
+            </select>
+          </label>
+          <button type="button" className="btn btn-ghost btn-sm" disabled={current === 0} onClick={() => setPage(current - 1)} aria-label="Previous page">
+            <Icon name="chevronLeft" size={14} />
+          </button>
+          <span>Page {current + 1} of {pages}</span>
+          <button type="button" className="btn btn-ghost btn-sm" disabled={current >= pages - 1} onClick={() => setPage(current + 1)} aria-label="Next page">
+            <Icon name="chevronRight" size={14} />
+          </button>
+        </div>
+      </div>
+    </div>
+  );
+}
