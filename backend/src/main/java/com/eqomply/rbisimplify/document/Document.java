@@ -42,6 +42,14 @@ public class Document {
     @Column(name = "external_id") public String externalId;
     @ManyToOne @JoinColumn(name = "listing_id") public SourceListing listing;
     @Column(name = "updated_as_on") public String updatedAsOn;
+    /** Where the full text stands: null (not read yet), "Loaded", "Kept editor text", "No text on page" or "Failed". */
+    @Column(name = "text_status") public String textStatus;
+    @Column(name = "text_fetched_at") public Instant textFetchedAt;
+    @Column(name = "text_error") public String textError;
+    /** "extract" when the summary lines quote the regulator's own text; null when an editor wrote them. */
+    @Column(name = "summary_kind") public String summaryKind;
+    /** "pending" while nobody has set who it covers; "text" when it was read from the page; null otherwise. */
+    @Column(name = "applicability_from") public String applicabilityFrom;
     @Column(name = "created_at", insertable = false, updatable = false) public Instant createdAt;
     @Column(name = "updated_at", insertable = false, updatable = false) public Instant updatedAt;
 

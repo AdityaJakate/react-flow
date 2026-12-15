@@ -40,7 +40,7 @@ public final class Dtos {
 
     public record ComparisonView(String oldLabel, String newLabel, String line, List<ComparisonRowView> rows) {}
 
-    public record DocumentDetail(DocumentSummary document, String preamble, List<String> summary, List<String> todos,
+    public record DocumentDetail(DocumentSummary document, String preamble, List<String> summary, String summaryKind, List<String> todos,
                                  List<VersionView> versions, List<ChapterView> chapters, List<LinkView> links,
                                  ComparisonView comparison, List<ObligationView> obligations, List<PenaltyView> penalties) {}
 

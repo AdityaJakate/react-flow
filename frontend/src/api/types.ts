@@ -42,7 +42,7 @@ export type Link = { relation: string; direction: 'in' | 'out'; code: string; ty
 export type Comparison = { oldLabel: string; newLabel: string; line?: string; rows: { para: string; kind: string; oldText?: string; newText?: string; note?: string }[] };
 
 export type DocumentDetail = {
-  document: DocumentSummary; preamble?: string; summary: string[]; todos: string[];
+  document: DocumentSummary; preamble?: string; summary: string[]; summaryKind?: string; todos: string[];
   versions: { label: string; dated: string; note?: string; current: boolean }[];
   chapters: Chapter[]; links: Link[]; comparison?: Comparison; obligations: Obligation[]; penalties: Penalty[];
 };

@@ -79,6 +79,9 @@ All settings are environment variables, listed in `deploy/.env.example`.
 | `ADMIN_USERNAME`, `ADMIN_PASSWORD` | `admin`, none | First admin login, created on first start when a password is set |
 | `SEED_ENABLED` | `true` | Loads the bundled data packs into an empty database |
 | `INGEST_ENABLED`, `INGEST_CRON` | `true`, every 6 hours | Checks RBI's notification and press release RSS feeds |
+| `RBI_IMPORT_ENABLED`, `RBI_IMPORT_CRON` | `true`, 01:30 IST nightly | Reads the full text of RBI documents from rbi.org.in and finds new notifications |
+| `RBI_IMPORT_DELAY_MS` | `3000` | Wait between RBI pages, to be polite to RBI's site |
+| `RBI_NOTIFICATIONS_FROM_ID` | `12600` | First RBI notification id to look at (about January 2024) |
 | `COOKIE_SECURE` | `false` | Set `true` behind HTTPS |
 
 ## API
@@ -90,13 +93,27 @@ Public, no login:
 - `GET /api/documents/{code}?profile={json}`: one document with chapters, versions, links, comparison, obligations and penalties
 - `GET /api/search?q=`: full-text search across documents and paragraphs
 
-Admin, behind a session login with CSRF protection: `/api/admin/documents`, `/api/admin/inbox`, `/api/admin/audit`. Every change is written to an audit log.
+Admin, behind a session login with CSRF protection: `/api/admin/documents`, `/api/admin/inbox`, `/api/admin/audit`, and `GET`/`POST /api/admin/import/rbi` (status of the RBI text import, and start a run now). Every change is written to an audit log.
 
 ## Data and sources
 
 The NBFC data pack (`backend/src/main/resources/seed/rbi-nbfc.json`) was built from RBI's own pages, and each document carries its rbi.org.in link. Summaries and obligations are plain-language readings of those pages, not legal advice; the RBI page is the authority.
 
-RBI's full Master Directions catalogue is loaded by the database migration `V3__rbi_master_directions.sql`: 387 Master Directions from RBI's 32 listing pages (regulation and supervision directions for each entity type, plus subject directions such as FEMA, payments and currency). Each row has RBI's id, date, title, "updated as on" note, the RBI list it sits on and its rbi.org.in link. Rows on an entity type's list apply to that type; subject directions apply by activity, so they are shown but not marked as applying. Catalogue rows have no summaries or paragraphs; the NBFC data pack fills in the seven NBFC directions it covers. To refresh the catalogue, update `tools/rbi-catalogue/md/` and run `python3 tools/rbi-catalogue/build_md_migration.py <new migration file>` (see the script's header).
+RBI's full Master Directions catalogue is loaded by the database migration `V3__rbi_master_directions.sql`: 387 Master Directions from RBI's 32 listing pages (regulation and supervision directions for each entity type, plus subject directions such as FEMA, payments and currency). Each row has RBI's id, date, title, "updated as on" note, the RBI list it sits on and its rbi.org.in link. Rows on an entity type's list apply to that type; subject directions apply by activity, so they are shown but not marked as applying. Rows start without paragraphs; the full-text import below fills them in, and the NBFC data pack's seven edited directions are kept as they are. To refresh the catalogue, update `tools/rbi-catalogue/md/` and run `python3 tools/rbi-catalogue/build_md_migration.py <new migration file>` (see the script's header).
+
+RBI's master circulars are loaded by `V5__rbi_master_circulars.sql`: 70 master circulars from RBI's list (2022 onward), with each year's circular linked to the next as a version. Circulars whose title names UCBs apply to UCBs; the rest wait until their text is read. To refresh, update `tools/rbi-catalogue/mc.txt` and run `python3 tools/rbi-catalogue/build_mc_migration.py <new migration file>`.
+
+### Full text, paragraphs and summaries
+
+`RbiImportService` runs on the server, a minute after start and then nightly (`RBI_IMPORT_CRON`), or from the admin page's "Read now" button. It:
+
+1. Opens each RBI document's own page on rbi.org.in, one page every `RBI_IMPORT_DELAY_MS`, and stores its chapters and numbered paragraphs, its ref no, date and addressee. Documents an editor has already written up are not touched.
+2. Writes a summary from RBI's own sentences: who it covers, when it starts, and what it covers (the chapter names, or the paragraphs an amendment changes). These are extracts, marked as such in the reader, not plain-language rewrites.
+3. Where a document's coverage was still unknown, reads it from the text ("applicable to all Commercial Banks …") and records the sentence it used. An amendment that changes one Master Direction takes that direction's coverage, and says so.
+4. Links each document to the RBI documents its text points to ("Changes", "Refers to").
+5. Walks RBI's notification pages by id from `RBI_NOTIFICATIONS_FROM_ID`, adds each new notification with its text, and remembers where it stopped.
+
+Progress is in the `text_status` column and on the admin page. A page that fails is tried again on the next run.
 
 ## Building on it
 

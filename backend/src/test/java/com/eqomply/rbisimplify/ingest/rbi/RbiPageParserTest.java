@@ -1,0 +1,99 @@
+package com.eqomply.rbisimplify.ingest.rbi;
+
+import org.junit.jupiter.api.Test;
+
+import java.io.IOException;
+import java.io.InputStream;
+import java.nio.charset.StandardCharsets;
+import java.time.LocalDate;
+import java.util.List;
+import java.util.Set;
+
+import static org.junit.jupiter.api.Assertions.*;
+
+class RbiPageParserTest {
+
+    private static String fixture(String name) throws IOException {
+        try (InputStream in = RbiPageParserTest.class.getResourceAsStream("/rbi/" + name)) {
+            return new String(in.readAllBytes(), StandardCharsets.UTF_8);
+        }
+    }
+
+    @Test
+    void readsMasterDirectionIntoChaptersAndParagraphs() throws IOException {
+        RbiPageParser.Page p = RbiPageParser.parse(fixture("md-13729-part.html"), "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13729");
+
+        assertEquals("Reserve Bank of India (Commercial Banks – Credit Valuation Adjustment Framework) Directions, 2026", p.title());
+        assertEquals("RBI/DOR/2026-27/474 DOR.MRG.REC.No.246/00-00-001/2026-27", p.refNo());
+        assertEquals(LocalDate.of(2026, 10, 7), p.issuedOn());
+        assertTrue(p.pdfUrl().endsWith("474MD4DC544D5A93B4A8CA3ECBF1AD165EA13.PDF"));
+        assertTrue(p.preamble().startsWith("In exercise of the powers conferred by Section 35A"));
+
+        assertEquals(List.of("Chapter I: Preliminary", "Chapter II: Scope of Application", "Chapter III: Approaches for CVA Risk Capital Charge"),
+                p.chapters().stream().map(RbiPageParser.Chapter::name).toList());
+
+        List<RbiPageParser.Para> ch1 = p.chapters().get(0).paragraphs();
+        assertEquals(List.of("1", "2", "3", "4", "5"), ch1.stream().map(RbiPageParser.Para::no).toList());
+        assertEquals("A. Short Title and Commencement", ch1.get(0).heading());
+        assertNull(ch1.get(1).heading());
+        assertEquals("B. Applicability", ch1.get(2).heading());
+        assertEquals("These Directions shall come into effect from April 1, 2027.", ch1.get(1).body());
+        // Sub-items and explanations stay with their paragraph.
+        assertTrue(ch1.get(3).body().contains("(b) constraints arising from best practices"));
+        assertTrue(ch1.get(3).refs().stream().anyMatch(r -> "13159".equals(r.externalId()) && r.kind().equals("Master Direction")));
+        assertTrue(ch1.get(3).refs().stream().anyMatch(r -> "13730".equals(r.externalId()) && r.kind().equals("Notification")));
+
+        List<RbiPageParser.Para> ch3 = p.chapters().get(2).paragraphs();
+        assertEquals(List.of("7", "8", "9", "11"), ch3.stream().map(RbiPageParser.Para::no).toList());
+        assertTrue(ch3.get(1).body().contains("Provided that, the supervisory authority may not permit"));
+        assertTrue(ch3.get(2).body().contains(RbiPageParser.FORMULA));
+        assertTrue(ch3.get(3).body().contains("Sr. No. | Sector of Counterparty | IG | HY and NR"));
+        // The table of contents is not read as text.
+        assertFalse(p.chapters().stream().flatMap(c -> c.paragraphs().stream()).anyMatch(x -> x.body().contains("Table of Contents")));
+    }
+
+    @Test
+    void summaryAndCoverQuoteRbi() throws IOException {
+        RbiPageParser.Page p = RbiPageParser.parse(fixture("md-13729-part.html"), "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13729");
+        List<String> s = RbiTextFacts.summary(p);
+        assertEquals("Who it covers: These Directions shall be applicable to Commercial Banks (hereinafter collectively referred to as 'banks' and individually as a 'bank').", s.get(0));
+        assertEquals("When it starts: These Directions shall come into effect from April 1, 2027.", s.get(1));
+        assertTrue(s.get(2).startsWith("What it covers: Chapter I: Preliminary; Chapter II: Scope of Application"));
+        assertEquals(Set.of("SCB"), RbiTextFacts.coverTypes(RbiTextFacts.coverSentence(p)).types());
+    }
+
+    @Test
+    void readsNotification() throws IOException {
+        RbiPageParser.Page p = RbiPageParser.parse(fixture("notification-13740.html"), "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13740&Mode=0");
+        assertEquals("RBI/2026-27/294 DOR.MRG.REC.No.248/00-00-020/2026-27", p.refNo());
+        assertEquals(LocalDate.of(2026, 10, 19), p.issuedOn());
+        assertEquals(1, p.chapters().size());
+        List<RbiPageParser.Para> ps = p.chapters().get(0).paragraphs();
+        assertEquals(List.of("1", "2", "3", "4"), ps.stream().map(RbiPageParser.Para::no).toList());
+        assertTrue(ps.get(2).body().endsWith("(ii) The amended instructions shall come into effect immediately upon issuance."));
+        assertFalse(ps.get(3).body().contains("Sunil"), "the signature is not part of the text");
+        assertTrue(p.refs().stream().anyMatch(r -> "13136".equals(r.externalId())));
+
+        List<String> s = RbiTextFacts.summary(p);
+        assertEquals("When it starts: The amended instructions shall come into effect immediately upon issuance.", s.get(0));
+        assertTrue(s.get(1).startsWith("Please refer to Section C on ‘Limits for Non-Option Derivative Contracts’"));
+        assertTrue(s.get(2).startsWith("Para 4: Section C on ‘Limits for Non-Option Derivative Contracts’"));
+        assertNull(RbiTextFacts.coverSentence(p), "this notification names no addressee");
+    }
+
+    @Test
+    void coverTypesLeaveOutExclusions() {
+        assertEquals(Set.of("SCB"), RbiTextFacts.coverTypes("All Commercial Banks (excluding Regional Rural Banks, Small Finance Banks)").types());
+        assertEquals(Set.of("SCB"), RbiTextFacts.coverTypes("All Scheduled Commercial Banks other than RRBs").types());
+        assertEquals(Set.of("UCB"), RbiTextFacts.coverTypes("All Primary (Urban) Co-operative Banks").types());
+        assertEquals(Set.of("NBFC", "ARC"), RbiTextFacts.coverTypes("These Directions shall apply to all NBFCs and Asset Reconstruction Companies.").types());
+        assertNull(RbiTextFacts.coverTypes("These Directions shall apply to all Authorised Persons."));
+    }
+
+    @Test
+    void docTypeFromTitle() {
+        assertEquals("Amendment", RbiImportService.docType("Reserve Bank of India (Commercial Banks - Miscellaneous) Second Amendment Directions, 2026"));
+        assertEquals("Master Circular", RbiImportService.docType("Master Circular - Housing Finance for UCBs"));
+        assertEquals("Circular", RbiImportService.docType("Lending to Micro, Small and Medium Enterprises"));
+    }
+}

@@ -65,3 +65,5 @@ Obligations are already stored as their own rows (title, steps, due date, priori
 ## 8. New items from RBI
 
 `RssIngestService` reads the feeds in the `feed_source` table on the `INGEST_CRON` schedule and puts new items in the admin inbox. An editor adds an item as a document or ignores it. A later step could draft the summary and rule for the editor to check.
+
+The full-text import (`ingest/rbi/`) is separate: `RbiPageParser` turns an RBI page into chapters and paragraphs, `RbiTextFacts` picks the summary sentences and the entity types a text names, and `RbiImportService` stores them. To read another regulator's pages, write a parser for its layout that returns the same `Page` record. A plain-language AI summary could be added as a second summary kind beside the `extract` one, for an editor to check.

@@ -72,7 +72,7 @@ public class ViewService {
         ComparisonView cmp = comparisons.findByDocument(d).map(c -> new ComparisonView(c.oldLabel, c.newLabel, c.line,
                 c.rows.stream().map(r -> new ComparisonRowView(r.para, r.kind, r.oldText, r.newText, r.note)).toList())).orElse(null);
         return new DocumentDetail(
-                summary(d, applies, hasProfile ? reason(d, applies) : null), d.preamble, d.summary, d.todos,
+                summary(d, applies, hasProfile ? reason(d, applies) : null), d.preamble, d.summary, d.summaryKind, d.todos,
                 d.versions.stream().map(v -> new VersionView(v.label, v.dated, v.note, v.current)).toList(),
                 d.chapters.stream().map(c -> new ChapterView(c.code, c.name, c.ruleLabel, c.paragraphs.stream()
                         .map(p -> new ParagraphView(p.no, p.heading, p.body, p.plain, p.note, p.history, p.refs, p.changeLabel)).toList())).toList(),
@@ -88,6 +88,9 @@ public class ViewService {
             case "Changed by" -> "Changes";
             case "Replaced" -> "Replaced by";
             case "Started as" -> "Became";
+            case "Replaced by" -> "Replaced";
+            case "Refers to" -> "Referred to by";
+            case "Updated by" -> "Updates";
             default -> "Linked from: " + relation;
         };
     }

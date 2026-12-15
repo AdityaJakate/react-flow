@@ -6,6 +6,7 @@ import com.eqomply.rbisimplify.document.DocumentRepository;
 import com.eqomply.rbisimplify.ingest.InboxItem;
 import com.eqomply.rbisimplify.ingest.InboxItemRepository;
 import com.eqomply.rbisimplify.ingest.RssIngestService;
+import com.eqomply.rbisimplify.ingest.rbi.RbiImportService;
 import jakarta.validation.Valid;
 import org.springframework.security.core.Authentication;
 import org.springframework.transaction.annotation.Transactional;
@@ -22,11 +23,12 @@ public class AdminController {
     private final DocumentEditService edits;
     private final InboxItemRepository inbox;
     private final RssIngestService ingest;
+    private final RbiImportService rbiImport;
     private final AuditLogRepository audit;
 
     public AdminController(DocumentRepository documents, DocumentEditService edits, InboxItemRepository inbox,
-                           RssIngestService ingest, AuditLogRepository audit) {
-        this.documents = documents; this.edits = edits; this.inbox = inbox; this.ingest = ingest; this.audit = audit;
+                           RssIngestService ingest, RbiImportService rbiImport, AuditLogRepository audit) {
+        this.documents = documents; this.edits = edits; this.inbox = inbox; this.ingest = ingest; this.rbiImport = rbiImport; this.audit = audit;
     }
 
     public record DocRow(String code, String type, String title, java.time.LocalDate issuedOn, String status, boolean published, Instant updatedAt) {}
@@ -73,6 +75,19 @@ public class AdminController {
 
     @PostMapping("/inbox/refresh")
     public Map<String, Object> refresh() { return ingest.runAll(); }
+
+    /** Where reading RBI's pages stands: documents with text, without, and failed; the next notification id to try. */
+    @GetMapping("/import/rbi")
+    public Map<String, Object> rbiImportStatus() { return rbiImport.status(); }
+
+    /** Starts reading RBI's pages in the background now, instead of waiting for the nightly run. */
+    @PostMapping("/import/rbi")
+    public Map<String, Object> rbiImportStart() {
+        boolean started = rbiImport.startInBackground();
+        Map<String, Object> s = new java.util.LinkedHashMap<>(rbiImport.status());
+        s.put("started", started);
+        return s;
+    }
 
     @PostMapping("/inbox/{id}/status")
     @Transactional

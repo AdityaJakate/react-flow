@@ -9,5 +9,14 @@ public interface DocumentRepository extends JpaRepository<Document, Long> {
     boolean existsByCode(String code);
     Optional<Document> findByRegulatorAndExternalId(com.eqomply.rbisimplify.regulator.Regulator regulator, String externalId);
     List<Document> findByPublishedTrueOrderByIssuedOnDesc();
+
+    /** RBI documents whose full text has not been read yet, newest first; ones that failed last time come after. */
+    @org.springframework.data.jpa.repository.Query("select d.id from Document d where d.regulator.code = 'RBI' and d.externalId is not null and (d.textStatus is null or d.textStatus = 'Failed') order by case when d.textStatus is null then 0 else 1 end, d.issuedOn desc nulls last, d.id")
+    List<Long> findIdsWithoutText(org.springframework.data.domain.Pageable page);
+
+    @org.springframework.data.jpa.repository.Query(value = "select max(external_id::bigint) from document where regulator_id = :regulatorId and external_id ~ '^[0-9]+$'", nativeQuery = true)
+    Long maxNumericExternalId(@org.springframework.data.repository.query.Param("regulatorId") Long regulatorId);
+
+    long countByTextStatus(String textStatus);
     List<Document> findAllByOrderByIssuedOnDesc();
 }

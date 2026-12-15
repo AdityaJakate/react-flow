@@ -22,6 +22,15 @@ export const adminApi = {
   remove: (code: string) => request(`/api/admin/documents/${encodeURIComponent(code)}`, { method: 'DELETE' }),
   inbox: (status = 'NEW') => request<InboxRow[]>(`/api/admin/inbox?status=${status}`),
   refreshInbox: () => request<Record<string, unknown>>('/api/admin/inbox/refresh', { method: 'POST' }),
+  rbiImportStatus: () => request<RbiImportStatus>('/api/admin/import/rbi'),
+  startRbiImport: () => request<RbiImportStatus>('/api/admin/import/rbi', { method: 'POST' }),
   setInboxStatus: (id: number, status: string, documentCode?: string) =>
     request<InboxRow>(`/api/admin/inbox/${id}/status`, { method: 'POST', body: JSON.stringify({ status, documentCode }) }),
 };
+
+export interface RbiImportStatus {
+  running: boolean; enabled: boolean; started?: boolean;
+  documents: Record<string, number>;
+  nextNotificationId: number;
+  lastRun: Record<string, unknown>;
+}

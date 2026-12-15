@@ -74,10 +74,10 @@ function FullText({ d }: { d: DocumentDetail }) {
       {d.chapters.map((c) => (
         <Collapse key={c.code} title={c.name} count={c.paragraphs.length} actions={c.ruleLabel && <Badge>{c.ruleLabel}</Badge>}>
           <div className="paras">
-            {c.paragraphs.map((p) => (
-              <article key={p.no} className="para" id={`para-${p.no}`}>
+            {c.paragraphs.map((p, i) => (
+              <article key={`${p.no}-${i}`} className="para" id={p.no ? `para-${p.no}` : undefined}>
                 <header><span className="para-no">{p.no}</span><h3>{p.heading}</h3>{p.changeLabel && <Badge tone="purple">{p.changeLabel}</Badge>}</header>
-                {p.text && <p className="para-text">{p.text}</p>}
+                {p.text && p.text.split('\n\n').map((t, j) => <p key={j} className="para-text">{t}</p>)}
                 {p.plain && <p><strong>In plain words: </strong>{p.plain}</p>}
                 {p.note && <p className="para-note"><Icon name="sparkle" size={14} /> {p.note}</p>}
                 {(p.history?.length ?? 0) > 0 && (
@@ -96,8 +96,11 @@ function Summary({ d }: { d: DocumentDetail }) {
   return (
     <div className="split">
       <Card title="In short">
-        <ul className="bullets">{d.summary.map((s) => <li key={s}>{s}</li>)}</ul>
-        <p className="muted small">A plain-language summary. Check the text on RBI's page before acting.</p>
+        {d.summary.length === 0 ? <p className="muted">No summary yet. It is added once RBI's text has been read.</p>
+          : <ul className="bullets">{d.summary.map((s) => <li key={s}>{s}</li>)}</ul>}
+        <p className="muted small">{d.summaryKind === 'extract'
+          ? "These lines are RBI's own sentences, picked from the text. Read the full text before acting."
+          : "A plain-language summary. Check the text on RBI's page before acting."}</p>
       </Card>
       <Card title="What to check">
         {d.todos.length === 0 ? <p className="muted">Nothing to check.</p> : <ul className="checklist">{d.todos.map((t) => <li key={t}><Icon name="check" size={14} />{t}</li>)}</ul>}

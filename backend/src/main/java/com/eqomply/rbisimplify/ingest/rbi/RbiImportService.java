@@ -1,0 +1,356 @@
+package com.eqomply.rbisimplify.ingest.rbi;
+
+import com.eqomply.rbisimplify.document.Chapter;
+import com.eqomply.rbisimplify.document.Document;
+import com.eqomply.rbisimplify.document.DocumentLink;
+import com.eqomply.rbisimplify.document.DocumentLinkRepository;
+import com.eqomply.rbisimplify.document.DocumentRepository;
+import com.eqomply.rbisimplify.document.Paragraph;
+import com.eqomply.rbisimplify.regulator.Regulator;
+import com.eqomply.rbisimplify.regulator.RegulatorRepository;
+import com.fasterxml.jackson.databind.ObjectMapper;
+import com.fasterxml.jackson.databind.node.ArrayNode;
+import com.fasterxml.jackson.databind.node.ObjectNode;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+import org.springframework.boot.context.event.ApplicationReadyEvent;
+import org.springframework.context.event.EventListener;
+import org.springframework.data.domain.PageRequest;
+import org.springframework.jdbc.core.JdbcTemplate;
+import org.springframework.scheduling.annotation.Scheduled;
+import org.springframework.stereotype.Service;
+import org.springframework.transaction.support.TransactionTemplate;
+
+import java.net.URI;
+import java.net.http.HttpClient;
+import java.net.http.HttpRequest;
+import java.net.http.HttpResponse;
+import java.nio.charset.StandardCharsets;
+import java.time.Duration;
+import java.time.Instant;
+import java.util.ArrayList;
+import java.util.LinkedHashMap;
+import java.util.List;
+import java.util.Locale;
+import java.util.Map;
+import java.util.concurrent.atomic.AtomicBoolean;
+
+/**
+ * Reads RBI's own web pages into the database: the full text of each catalogue document, split into chapters and
+ * paragraphs, a summary made of RBI's own sentences, and new notifications and circulars as RBI publishes them.
+ * It runs on the server, at a slow pace, and never rewrites RBI's wording.
+ */
+@Service
+public class RbiImportService {
+    private static final Logger log = LoggerFactory.getLogger(RbiImportService.class);
+    static final String CURSOR = "rbi-notification-id";
+    static final String NOBODY_YET = "RBI's page doesn't say who this covers in a way we could read. Check the text on RBI's page.";
+
+    private final DocumentRepository documents;
+    private final DocumentLinkRepository links;
+    private final RegulatorRepository regulators;
+    private final RbiImportProperties props;
+    private final TransactionTemplate tx;
+    private final JdbcTemplate jdbc;
+    private final ObjectMapper json = new ObjectMapper();
+    private final AtomicBoolean running = new AtomicBoolean();
+    private volatile Map<String, Object> lastRun = Map.of();
+    private final HttpClient http = HttpClient.newBuilder().connectTimeout(Duration.ofSeconds(20))
+            .followRedirects(HttpClient.Redirect.NORMAL).build();
+
+    public RbiImportService(DocumentRepository documents, DocumentLinkRepository links, RegulatorRepository regulators,
+                            RbiImportProperties props, TransactionTemplate tx, JdbcTemplate jdbc) {
+        this.documents = documents; this.links = links; this.regulators = regulators;
+        this.props = props; this.tx = tx; this.jdbc = jdbc;
+    }
+
+    @Scheduled(cron = "${app.rbi-import.cron:0 30 1 * * *}", zone = "Asia/Kolkata")
+    public void scheduled() {
+        if (props.isEnabled()) runAll();
+    }
+
+    /** The first run starts a minute after the app is up, so a new install fills itself without anyone pressing a button. */
+    @EventListener(ApplicationReadyEvent.class)
+    public void onReady() {
+        if (!props.isEnabled()) return;
+        Thread.ofVirtual().name("rbi-import-first-run").start(() -> {
+            try { Thread.sleep(60_000); } catch (InterruptedException e) { return; }
+            runAll();
+        });
+    }
+
+    /** Starts a run in the background unless one is going. Returns false when one is already going. */
+    public boolean startInBackground() {
+        if (running.get()) return false;
+        Thread.ofVirtual().name("rbi-import").start(this::runAll);
+        return true;
+    }
+
+    public Map<String, Object> runAll() {
+        if (!running.compareAndSet(false, true)) return Map.of("skipped", "a run is already going");
+        Map<String, Object> result = new LinkedHashMap<>();
+        result.put("startedAt", Instant.now().toString());
+        try {
+            result.put("text", importText(props.getMaxDocumentsPerRun()));
+            result.put("notifications", discoverNotifications(props.getMaxNotificationPagesPerRun()));
+        } catch (Exception e) {
+            log.warn("RBI import stopped: {}", e.toString());
+            result.put("error", e.getMessage() == null ? e.getClass().getSimpleName() : e.getMessage());
+        } finally {
+            result.put("finishedAt", Instant.now().toString());
+            lastRun = result;
+            running.set(false);
+        }
+        return result;
+    }
+
+    public Map<String, Object> status() {
+        Map<String, Object> s = new LinkedHashMap<>();
+        s.put("running", running.get());
+        s.put("enabled", props.isEnabled());
+        Map<String, Long> counts = new LinkedHashMap<>();
+        jdbc.query("select coalesce(d.text_status, 'Not read yet') s, count(*) n from document d join regulator r on r.id = d.regulator_id "
+                + "where r.code = 'RBI' and d.external_id is not null group by 1 order by 1",
+                rs -> { counts.put(rs.getString("s"), rs.getLong("n")); });
+        s.put("documents", counts);
+        s.put("nextNotificationId", cursor());
+        s.put("lastRun", lastRun);
+        return s;
+    }
+
+    /** Reads the full text for documents that don't have it yet. Stops early when RBI can't be reached. */
+    Map<String, Object> importText(int limit) throws InterruptedException {
+        List<Long> ids = documents.findIdsWithoutText(PageRequest.of(0, limit));
+        int loaded = 0, kept = 0, empty = 0, failed = 0, failedInARow = 0;
+        for (Long id : ids) {
+            String url = tx.execute(s -> documents.findById(id).map(RbiImportService.this::pageUrl).orElse(null));
+            if (url == null) continue;
+            try {
+                RbiPageParser.Page page = RbiPageParser.parse(fetch(url), url);
+                String outcome = tx.execute(s -> store(documents.findById(id).orElseThrow(), page));
+                if ("Loaded".equals(outcome)) loaded++; else if ("No text on page".equals(outcome)) empty++; else kept++;
+                failedInARow = 0;
+            } catch (Exception e) {
+                failed++; failedInARow++;
+                String why = trim(e.getMessage() == null ? e.getClass().getSimpleName() : e.getMessage(), 300);
+                log.warn("RBI text for document {} failed: {}", id, why);
+                tx.executeWithoutResult(s -> documents.findById(id).ifPresent(d -> {
+                    d.textStatus = "Failed"; d.textFetchedAt = Instant.now(); d.textError = why;
+                }));
+                if (failedInARow >= 5) {
+                    Map<String, Object> r = counts(ids.size(), loaded, kept, empty, failed);
+                    r.put("stopped", "RBI's site could not be reached 5 times in a row: " + why);
+                    return r;
+                }
+            }
+            Thread.sleep(props.getDelayMs());
+        }
+        return counts(ids.size(), loaded, kept, empty, failed);
+    }
+
+    private static Map<String, Object> counts(int asked, int loaded, int kept, int empty, int failed) {
+        Map<String, Object> r = new LinkedHashMap<>();
+        r.put("asked", asked); r.put("loaded", loaded); r.put("keptEditorText", kept); r.put("noText", empty); r.put("failed", failed);
+        return r;
+    }
+
+    /** Walks RBI's notification ids upwards from where the last run stopped, adding each new notification with its text. */
+    Map<String, Object> discoverNotifications(int maxPages) throws InterruptedException {
+        Regulator rbi = regulators.findByCode("RBI").orElseThrow();
+        long id = cursor();
+        long lastFound = id - 1;
+        int tried = 0, added = 0, misses = 0, failedInARow = 0;
+        while (tried < maxPages && misses < props.getStopAfterMisses()) {
+            String ext = Long.toString(id);
+            if (documents.findByRegulatorAndExternalId(rbi, ext).isPresent()) { lastFound = id; misses = 0; id++; continue; }
+            String url = props.getBaseUrl() + "NotificationUser.aspx?Id=" + id + "&Mode=0";
+            tried++;
+            try {
+                RbiPageParser.Page page = RbiPageParser.parse(fetch(url), url);
+                failedInARow = 0;
+                if (page.title() == null || page.title().isBlank() || page.issuedOn() == null) { misses++; }
+                else {
+                    misses = 0; lastFound = id;
+                    final long thisId = id;
+                    tx.executeWithoutResult(s -> store(newNotification(rbi, thisId, url, page), page));
+                    added++;
+                }
+            } catch (Exception e) {
+                if (++failedInARow >= 5) {
+                    setCursor(lastFound + 1);
+                    return Map.of("tried", tried, "added", added, "stopped", "RBI's site could not be reached: " + trim(String.valueOf(e.getMessage()), 200));
+                }
+                misses++;
+            }
+            id++;
+            Thread.sleep(props.getDelayMs());
+        }
+        setCursor(lastFound + 1);
+        return Map.of("tried", tried, "added", added, "nextId", lastFound + 1);
+    }
+
+    Document newNotification(Regulator rbi, long id, String url, RbiPageParser.Page page) {
+        Document d = new Document();
+        d.regulator = rbi;
+        d.code = "nt-" + id;
+        d.externalId = Long.toString(id);
+        d.title = trim(page.title(), 500);
+        d.shortTitle = trim(page.title(), 200);
+        d.docType = docType(page.title());
+        d.issuedOn = page.issuedOn();
+        d.refNo = trim(page.refNo(), 300);
+        d.status = "Issued by RBI";
+        d.sourceUrl = url;
+        d.applicability = nobody();
+        d.applicabilityFrom = "pending";
+        d.notReason = NOBODY_YET;
+        d.published = true;
+        return documents.save(d);
+    }
+
+    static String docType(String title) {
+        String t = title.toLowerCase(Locale.ROOT);
+        if (t.startsWith("master circular")) return "Master Circular";
+        if (t.contains("draft")) return "Draft";
+        if (t.contains("amendment") || t.contains("amended")) return "Amendment";
+        if (t.contains("withdraw") || t.contains("repeal")) return "Withdrawn";
+        return "Circular";
+    }
+
+    /** Saves what the page holds. Text an editor already wrote is kept, and so is a summary someone wrote. */
+    String store(Document d, RbiPageParser.Page page) {
+        if (d.refNo == null && page.refNo() != null) d.refNo = trim(page.refNo(), 300);
+        if (d.issuedOn == null && page.issuedOn() != null) d.issuedOn = page.issuedOn();
+        if (d.addressee == null && page.addressee() != null) d.addressee = trim(page.addressee(), 300);
+        if (d.effectiveText == null) {
+            String start = RbiTextFacts.startSentence(page);
+            if (start != null) d.effectiveText = trim(start, 200);
+        }
+        if ("pending".equals(d.applicabilityFrom)) setCoverFromText(d, page);
+        linkRefs(d, page);
+        d.textFetchedAt = Instant.now();
+        d.textError = null;
+
+        if (!d.chapters.isEmpty()) { d.textStatus = "Kept editor text"; return d.textStatus; }
+        if (page.paragraphCount() == 0) {
+            if (d.preamble == null && page.preamble() != null) d.preamble = page.preamble();
+            d.textStatus = "No text on page";
+            return d.textStatus;
+        }
+        if (d.preamble == null) d.preamble = page.preamble();
+        int ci = 0;
+        for (RbiPageParser.Chapter pc : page.chapters()) {
+            Chapter c = new Chapter();
+            c.document = d; c.code = "c" + (++ci); c.name = trim(pc.name(), 300); c.sortOrder = ci;
+            int pi = 0;
+            for (RbiPageParser.Para pp : pc.paragraphs()) {
+                Paragraph p = new Paragraph();
+                p.chapter = c; p.document = d; p.sortOrder = ++pi;
+                p.no = trim(pp.no(), 60);
+                p.heading = trim(pp.heading(), 300);
+                p.body = pp.body();
+                p.history = json.createArrayNode();
+                List<String> refs = new ArrayList<>();
+                for (RbiPageParser.Ref r : pp.refs()) if (r.title() != null && !refs.contains(r.title())) refs.add(r.title());
+                p.refs = refs;
+                c.paragraphs.add(p);
+            }
+            d.chapters.add(c);
+        }
+        if (d.summary == null || d.summary.isEmpty()) {
+            d.summary = new ArrayList<>(RbiTextFacts.summary(page));
+            d.summaryKind = "extract";
+        }
+        d.textStatus = "Loaded";
+        return d.textStatus;
+    }
+
+    void setCoverFromText(Document d, RbiPageParser.Page page) {
+        String sentence = RbiTextFacts.coverSentence(page);
+        RbiTextFacts.CoverTypes cover = RbiTextFacts.coverTypes(sentence);
+        if (cover == null) return;
+        ObjectNode rule = json.createObjectNode();
+        rule.put("attr", "entityType");
+        ArrayNode in = rule.putArray("in");
+        cover.types().forEach(in::add);
+        d.applicability = rule;
+        String quote = trim(cover.evidence(), 400);
+        d.reason = "Read from RBI's text: \"" + quote + "\"";
+        d.notReason = "RBI's text names other entities: \"" + quote + "\"";
+        d.applicabilityFrom = "text";
+    }
+
+    /**
+     * Links the document to the RBI documents its text points to. An amendment that points to a Master Direction
+     * "Changes" it; anything else "Refers to" it. An amendment that still has nobody set, and changes exactly one
+     * Master Direction, covers the same entities as that direction; the reason says so.
+     */
+    void linkRefs(Document d, RbiPageParser.Page page) {
+        if (d.id == null) return;
+        boolean amendment = "Amendment".equals(d.docType);
+        java.util.Set<Document> changed = new java.util.LinkedHashSet<>();
+        for (RbiPageParser.Ref r : page.refs()) {
+            if (r.externalId() == null || r.externalId().equals(d.externalId)) continue;
+            documents.findByRegulatorAndExternalId(d.regulator, r.externalId()).ifPresent(to -> {
+                boolean changes = amendment && "Master Direction".equals(to.docType);
+                if (changes) changed.add(to);
+                if (!links.existsByFromAndTo(d, to) && !links.existsByFromAndTo(to, d)) {
+                    DocumentLink l = new DocumentLink();
+                    l.from = d; l.to = to; l.relation = changes ? "Changes" : "Refers to";
+                    links.save(l);
+                }
+            });
+        }
+        if ("pending".equals(d.applicabilityFrom) && changed.size() == 1) {
+            Document to = changed.iterator().next();
+            if (to.applicability != null && to.applicabilityFrom == null) {
+                d.applicability = to.applicability.deepCopy();
+                d.reason = "It changes " + to.title + ", and RBI lists that direction for you.";
+                d.notReason = "It changes " + to.title + ", which RBI lists for other entities.";
+                d.applicabilityFrom = "amended";
+            }
+        }
+    }
+
+    /** The RBI page for a document, on the configured base address (RBI's own site unless set otherwise). */
+    String pageUrl(Document d) {
+        if (d.sourceUrl != null) {
+            java.util.regex.Matcher m = java.util.regex.Pattern.compile("(?i)/scripts/([^/]+\\.aspx\\?.*)$").matcher(d.sourceUrl);
+            if (m.find()) return props.getBaseUrl() + m.group(1);
+        }
+        String id = d.externalId;
+        if ("Master Direction".equals(d.docType)) return props.getBaseUrl() + "BS_ViewMasDirections.aspx?id=" + id;
+        if ("Master Circular".equals(d.docType)) return props.getBaseUrl() + "BS_ViewMasterCirculars.aspx?Id=" + id + "&Mode=0";
+        return props.getBaseUrl() + "NotificationUser.aspx?Id=" + id + "&Mode=0";
+    }
+
+    String fetch(String url) throws Exception {
+        if (!url.startsWith(props.getBaseUrl())) throw new IllegalArgumentException("Not a page under " + props.getBaseUrl() + ": " + url);
+        HttpRequest req = HttpRequest.newBuilder(URI.create(url)).timeout(Duration.ofSeconds(60))
+                .header("User-Agent", "rbi-simplify/0.1 (reads public RBI pages)").GET().build();
+        HttpResponse<byte[]> res = http.send(req, HttpResponse.BodyHandlers.ofByteArray());
+        if (res.statusCode() != 200) throw new IllegalStateException("HTTP " + res.statusCode() + " from " + url);
+        return new String(res.body(), StandardCharsets.UTF_8);
+    }
+
+    private ObjectNode nobody() {
+        ObjectNode rule = json.createObjectNode();
+        rule.put("attr", "entityType");
+        rule.putArray("in");
+        return rule;
+    }
+
+    long cursor() {
+        List<Long> v = jdbc.queryForList("select value from import_cursor where name = ?", Long.class, CURSOR);
+        return v.isEmpty() ? props.getNotificationsFromId() : v.get(0);
+    }
+
+    void setCursor(long value) {
+        jdbc.update("insert into import_cursor(name, value) values (?, ?) on conflict (name) do update set value = excluded.value", CURSOR, value);
+    }
+
+    static String trim(String s, int max) {
+        if (s == null) return null;
+        return s.length() <= max ? s : s.substring(0, max - 1) + "…";
+    }
+}

@@ -4,6 +4,27 @@ import { adminApi, type InboxRow } from '../../api/admin';
 import { fmtDate } from '../../api/format';
 import { Badge, Button, Card, DataTable, ErrorState, LinkButton, Loading, Segmented, type Column } from '../../components/ui';
 
+/** Reading RBI's own pages: full text for each document, and new notifications. Runs nightly on the server. */
+function RbiImportCard() {
+  const qc = useQueryClient();
+  const q = useQuery({ queryKey: ['rbi-import'], queryFn: adminApi.rbiImportStatus, refetchInterval: (r) => (r.state.data?.running ? 10_000 : false) });
+  const start = useMutation({ mutationFn: adminApi.startRbiImport, onSuccess: () => qc.invalidateQueries({ queryKey: ['rbi-import'] }) });
+  const s = q.data;
+  return (
+    <Card title="Full text from RBI's pages"
+          actions={<Button size="sm" icon="refresh" onClick={() => start.mutate()} disabled={start.isPending || s?.running}>
+            {s?.running ? 'Reading RBI pages' : 'Read now'}</Button>}>
+      {q.isLoading ? <Loading /> : q.error ? <ErrorState error={q.error} /> : s && (
+        <>
+          <p className="muted small">Each night the server reads the text of every RBI document here, splits it into chapters and paragraphs, and adds new notifications. It waits a few seconds between pages.</p>
+          <div className="cell-actions">{Object.entries(s.documents).map(([k, v]) => <Badge key={k} tone={k === 'Loaded' ? 'green' : k === 'Failed' ? 'red' : 'neutral'}>{k}: {v}</Badge>)}</div>
+          <p className="muted small">Next notification id to check: {s.nextNotificationId}</p>
+        </>
+      )}
+    </Card>
+  );
+}
+
 export function AdminInboxPage() {
   const qc = useQueryClient();
   const [status, setStatus] = useState<'NEW' | 'ALL'>('NEW');
@@ -28,6 +49,8 @@ export function AdminInboxPage() {
   ];
 
   return (
+    <div className="stack">
+    <RbiImportCard />
     <Card padded={false} title="New on RBI's feeds"
           actions={<>
             <Segmented label="Show" value={status} onChange={setStatus} options={[{ value: 'NEW', label: 'New' }, { value: 'ALL', label: 'All' }]} />
@@ -40,5 +63,6 @@ export function AdminInboxPage() {
                    emptyText="Nothing new. The feeds are checked every 6 hours, or press Check now." />
       )}
     </Card>
+    </div>
   );
 }
