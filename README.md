@@ -83,6 +83,11 @@ All settings are environment variables, listed in `deploy/.env.example`.
 | `RBI_IMPORT_DELAY_MS` | `3000` | Wait between RBI pages, to be polite to RBI's site |
 | `RBI_NOTIFICATIONS_FROM_ID` | `12600` | First RBI notification id to look at (about January 2024) |
 | `COOKIE_SECURE` | `false` | Set `true` behind HTTPS |
+| `ANTHROPIC_API_KEY` | none | Claude API key for AI summaries. Empty means the AI step is off |
+| `AI_SIMPLIFY_ENABLED`, `AI_SIMPLIFY_CRON` | `true`, 03:30 IST nightly | Runs the AI step after the text import |
+| `AI_MODEL`, `AI_EFFORT` | `claude-opus-5-5`, `medium` | Claude model and effort level used |
+| `AI_MAX_DOCS` | `100` | Most documents simplified in one run, to cap spend |
+| `AI_MAX_INPUT_CHARS` | `1200000` | Documents longer than this are marked Too long and skipped |
 
 ## API
 
@@ -93,7 +98,7 @@ Public, no login:
 - `GET /api/documents/{code}?profile={json}`: one document with chapters, versions, links, comparison, obligations and penalties
 - `GET /api/search?q=`: full-text search across documents and paragraphs
 
-Admin, behind a session login with CSRF protection: `/api/admin/documents`, `/api/admin/inbox`, `/api/admin/audit`, and `GET`/`POST /api/admin/import/rbi` (status of the RBI text import, and start a run now). Every change is written to an audit log.
+Admin, behind a session login with CSRF protection: `/api/admin/documents`, `/api/admin/inbox`, `/api/admin/audit`, and `GET`/`POST /api/admin/import/rbi` (status of the RBI text import, and start a run now), and `GET`/`POST /api/admin/ai/simplify` (status of the AI step, and start a run now). Every change is written to an audit log.
 
 ## Data and sources
 
@@ -114,6 +119,19 @@ RBI's master circulars are loaded by `V5__rbi_master_circulars.sql`: 70 master c
 5. Walks RBI's notification pages by id from `RBI_NOTIFICATIONS_FROM_ID`, adds each new notification with its text, and remembers where it stopped.
 
 Progress is in the `text_status` column and on the admin page. A page that fails is tried again on the next run.
+
+### AI summaries, obligations and penalties
+
+`AiSimplifyService` sends each document whose text has been read to Claude, once, and stores what comes back. It runs nightly at `AI_SIMPLIFY_CRON` or from the admin page's "Simplify now" button, and only when `ANTHROPIC_API_KEY` is set. For every Master Direction, master circular, amendment and notification it writes:
+
+- a plain-language summary of three to six sentences, which replaces the extract summary;
+- for an amendment or notification, what it changes;
+- the obligations it creates, each with a due date where the text gives one and a priority;
+- what the text says happens on non-compliance. Penalties are listed only where RBI's text states them.
+
+Every obligation and penalty must cite the numbered RBI paragraph it comes from. Anything that cites a paragraph the document doesn't have is dropped. The reader marks this text as written by AI and shows RBI's own wording of each cited paragraph beside it. Documents an editor has written up are left alone, and AI obligations are stored apart from editor ones (`obligation.source = 'ai'`), so a re-run replaces only its own.
+
+Cost: each document is one Claude API call, billed to the key's Claude Console account. Long Master Directions cost more than short notifications. `AI_MAX_DOCS` limits how many are done per night, so the first full pass is spread over several nights. Token counts for the last run are on the admin page. Get a key at platform.claude.com. Progress is in the `ai_status` column (`Done`, `Declined`, `Skipped`, `Too long`, `Failed`); failed documents are tried again on the next run.
 
 ## Building on it
 

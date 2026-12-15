@@ -7,6 +7,7 @@ import com.eqomply.rbisimplify.ingest.InboxItem;
 import com.eqomply.rbisimplify.ingest.InboxItemRepository;
 import com.eqomply.rbisimplify.ingest.RssIngestService;
 import com.eqomply.rbisimplify.ingest.rbi.RbiImportService;
+import com.eqomply.rbisimplify.ai.AiSimplifyService;
 import jakarta.validation.Valid;
 import org.springframework.security.core.Authentication;
 import org.springframework.transaction.annotation.Transactional;
@@ -24,11 +25,12 @@ public class AdminController {
     private final InboxItemRepository inbox;
     private final RssIngestService ingest;
     private final RbiImportService rbiImport;
+    private final AiSimplifyService ai;
     private final AuditLogRepository audit;
 
     public AdminController(DocumentRepository documents, DocumentEditService edits, InboxItemRepository inbox,
-                           RssIngestService ingest, RbiImportService rbiImport, AuditLogRepository audit) {
-        this.documents = documents; this.edits = edits; this.inbox = inbox; this.ingest = ingest; this.rbiImport = rbiImport; this.audit = audit;
+                           RssIngestService ingest, RbiImportService rbiImport, AiSimplifyService ai, AuditLogRepository audit) {
+        this.documents = documents; this.edits = edits; this.inbox = inbox; this.ingest = ingest; this.rbiImport = rbiImport; this.ai = ai; this.audit = audit;
     }
 
     public record DocRow(String code, String type, String title, java.time.LocalDate issuedOn, String status, boolean published, Instant updatedAt) {}
@@ -85,6 +87,18 @@ public class AdminController {
     public Map<String, Object> rbiImportStart() {
         boolean started = rbiImport.startInBackground();
         Map<String, Object> s = new java.util.LinkedHashMap<>(rbiImport.status());
+        s.put("started", started);
+        return s;
+    }
+
+    @GetMapping("/ai/simplify")
+    public Map<String, Object> aiStatus() { return ai.status(); }
+
+    /** Starts AI simplification of documents that have full text, up to the per-run limit. Costs API credits. */
+    @PostMapping("/ai/simplify")
+    public Map<String, Object> aiStart() {
+        boolean started = ai.startInBackground();
+        Map<String, Object> s = new java.util.LinkedHashMap<>(ai.status());
         s.put("started", started);
         return s;
     }

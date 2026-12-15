@@ -18,7 +18,10 @@ public final class Dtos {
                                   String source, String sourceListUrl) {}
 
     public record ObligationView(String code, String documentCode, String documentTitle, String para, String title, String plain,
-                                 String quote, List<String> steps, String priority, LocalDate dueOn) {}
+                                 String quote, List<String> steps, String priority, LocalDate dueOn, String source) {}
+
+    /** A consequence of not complying, as the document's own text states it, read by AI. */
+    public record PenaltyNote(String text, List<String> paras) {}
 
     public record PenaltyView(String code, LocalDate orderDate, LocalDate pressDate, String pressUrl, String entityName,
                               BigDecimal amountLakh, String finding, String documentCode, String documentTitle, String para,
@@ -42,7 +45,8 @@ public final class Dtos {
 
     public record DocumentDetail(DocumentSummary document, String preamble, List<String> summary, String summaryKind, List<String> todos,
                                  List<VersionView> versions, List<ChapterView> chapters, List<LinkView> links,
-                                 ComparisonView comparison, List<ObligationView> obligations, List<PenaltyView> penalties) {}
+                                 ComparisonView comparison, List<ObligationView> obligations, List<PenaltyView> penalties,
+                                 String whatChanged, List<PenaltyNote> penaltyNotes, String aiModel) {}
 
     public record SearchHit(String documentCode, String documentTitle, String para, String heading, String snippet, double rank) {}
 }

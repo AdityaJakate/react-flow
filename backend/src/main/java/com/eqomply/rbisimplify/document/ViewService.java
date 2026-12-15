@@ -79,7 +79,19 @@ public class ViewService {
                 linkViews, cmp,
                 obligations.findByDocumentOrderBySortOrder(d).stream()
                         .filter(o -> !hasProfile || (applies && engine.matches(o.applicability, profile))).map(this::obligation).toList(),
-                penalties.findByDocumentOrderByOrderDateDesc(d).stream().map(this::penalty).toList());
+                penalties.findByDocumentOrderByOrderDateDesc(d).stream().map(this::penalty).toList(),
+                d.aiChanges, penaltyNotes(d), "Done".equals(d.aiStatus) ? d.aiModel : null);
+    }
+
+    private static List<PenaltyNote> penaltyNotes(Document d) {
+        List<PenaltyNote> out = new ArrayList<>();
+        if (d.aiPenalties == null || !d.aiPenalties.isArray()) return out;
+        for (var n : d.aiPenalties) {
+            List<String> paras = new ArrayList<>();
+            n.path("paras").forEach(p -> paras.add(p.asText()));
+            out.add(new PenaltyNote(n.path("text").asText(), paras));
+        }
+        return out;
     }
 
     private static String inverse(String relation) {
@@ -109,7 +121,7 @@ public class ViewService {
 
     private ObligationView obligation(Obligation o) {
         return new ObligationView(o.code, o.document.code, o.document.shortTitle != null ? o.document.shortTitle : o.document.title,
-                o.para, o.title, o.plain, o.quote, o.steps, o.priority, o.dueOn);
+                o.para, o.title, o.plain, o.quote, o.steps, o.priority, o.dueOn, o.source);
     }
 
     private PenaltyView penalty(Penalty p) {

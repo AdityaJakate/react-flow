@@ -26,7 +26,7 @@ export function ReaderPage() {
     { id: 'full', label: 'Full document', icon: 'docs' as const },
     { id: 'summary', label: 'Summary', icon: 'sparkle' as const },
     { id: 'obligations', label: 'Obligations', icon: 'check' as const, count: d.obligations.length },
-    { id: 'penalties', label: 'Penalties', icon: 'scale' as const, count: d.penalties.length },
+    { id: 'penalties', label: 'Penalties', icon: 'scale' as const, count: d.penalties.length + (d.penaltyNotes?.length ?? 0) },
     { id: 'linked', label: 'Linked documents', icon: 'link' as const, count: d.links.length },
     { id: 'compare', label: 'Compare versions', icon: 'diff' as const },
   ];
@@ -95,12 +95,15 @@ function FullText({ d }: { d: DocumentDetail }) {
 function Summary({ d }: { d: DocumentDetail }) {
   return (
     <div className="split">
-      <Card title="In short">
+      <Card title={<>In short {d.summaryKind === 'ai' && <Badge tone="blue">AI</Badge>}</>}>
         {d.summary.length === 0 ? <p className="muted">No summary yet. It is added once RBI's text has been read.</p>
           : <ul className="bullets">{d.summary.map((s) => <li key={s}>{s}</li>)}</ul>}
+        {d.whatChanged && <><h3 className="sub">What it changes</h3><p>{d.whatChanged}</p></>}
         <p className="muted small">{d.summaryKind === 'extract'
           ? "These lines are RBI's own sentences, picked from the text. Read the full text before acting."
-          : "A plain-language summary. Check the text on RBI's page before acting."}</p>
+          : d.summaryKind === 'ai'
+            ? "Written by AI from RBI's text, in plain words. It can be wrong: check the full text before acting."
+            : "A plain-language summary. Check the text on RBI's page before acting."}</p>
       </Card>
       <Card title="What to check">
         {d.todos.length === 0 ? <p className="muted">Nothing to check.</p> : <ul className="checklist">{d.todos.map((t) => <li key={t}><Icon name="check" size={14} />{t}</li>)}</ul>}
@@ -120,11 +123,12 @@ function Obligations({ d }: { d: DocumentDetail }) {
   if (d.obligations.length === 0) return <EmptyState icon="check" title="No obligations listed for this document" />;
   return (
     <div className="stack">
+      {d.obligations.some((o) => o.source === 'ai') && <p className="muted small">Obligations marked AI were read from RBI's text by AI. Each shows RBI's own wording from the paragraph it cites. Check that paragraph before acting.</p>}
       {d.obligations.map((o) => (
-        <Card key={o.code} title={<><Badge tone={priorityTone(o.priority)}>{o.priority}</Badge> {o.title}</>}
+        <Card key={o.code} title={<><Badge tone={priorityTone(o.priority)}>{o.priority}</Badge> {o.title} {o.source === 'ai' && <Badge tone="blue">AI</Badge>}</>}
               actions={<span className="muted">{o.dueOn ? `Due ${fmtDate(o.dueOn)}` : 'Ongoing'}{o.para ? ` · para ${o.para}` : ''}</span>}>
           {o.plain && <p>{o.plain}</p>}
-          {o.quote && <blockquote>{o.quote}</blockquote>}
+          {o.quote && <>{o.source === 'ai' && <p className="muted small">RBI's wording</p>}<blockquote>{o.quote}</blockquote></>}
           {o.steps.length > 0 && <ol>{o.steps.map((s) => <li key={s}>{s}</li>)}</ol>}
         </Card>
       ))}
@@ -133,9 +137,19 @@ function Obligations({ d }: { d: DocumentDetail }) {
 }
 
 function Penalties({ d }: { d: DocumentDetail }) {
-  if (d.penalties.length === 0) return <EmptyState icon="scale" title="No RBI penalties linked to this document" />;
+  const notes = d.penaltyNotes ?? [];
+  if (d.penalties.length === 0 && notes.length === 0) return <EmptyState icon="scale" title={d.aiModel
+    ? "RBI's text doesn't say what happens if an entity doesn't comply, and no RBI penalties are linked to it"
+    : 'No RBI penalties linked to this document'} />;
   return (
     <div className="stack">
+      {notes.length > 0 && (
+        <Card title={<>What the text says about non-compliance <Badge tone="blue">AI</Badge></>}>
+          <ul className="bullets">{notes.map((n) => <li key={n.text}>{n.text} <span className="muted">(para {n.paras.join(', ')})</span></li>)}</ul>
+          <p className="muted small">Read from RBI's text by AI. Check the paragraphs cited before acting.</p>
+        </Card>
+      )}
+      {d.penalties.length > 0 && notes.length > 0 && <h3 className="sub">Penalties RBI has imposed</h3>}
       {d.penalties.map((p) => (
         <Card key={p.code} title={`${p.entityName}: ${lakh(p.amountLakh)}`}
               actions={<>{p.pressUrl && <LinkButton to={p.pressUrl} size="sm" variant="ghost" icon="external">Press release</LinkButton>}</>}>

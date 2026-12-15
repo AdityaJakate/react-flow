@@ -50,6 +50,13 @@ public class Document {
     @Column(name = "summary_kind") public String summaryKind;
     /** "pending" while nobody has set who it covers; "text" when it was read from the page; null otherwise. */
     @Column(name = "applicability_from") public String applicabilityFrom;
+    /** Where the AI simplification stands: null (not done yet), "Done", "Skipped", "Too long", "Declined" or "Failed". */
+    @Column(name = "ai_status") public String aiStatus;
+    @Column(name = "ai_at") public Instant aiAt;
+    @Column(name = "ai_model") public String aiModel;
+    @Column(name = "ai_error") public String aiError;
+    @Column(name = "ai_changes") public String aiChanges;
+    @JdbcTypeCode(SqlTypes.JSON) @Column(name = "ai_penalties") public JsonNode aiPenalties = com.fasterxml.jackson.databind.node.JsonNodeFactory.instance.arrayNode();
     @Column(name = "created_at", insertable = false, updatable = false) public Instant createdAt;
     @Column(name = "updated_at", insertable = false, updatable = false) public Instant updatedAt;
 

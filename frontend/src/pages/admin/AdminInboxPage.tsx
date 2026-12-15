@@ -25,6 +25,29 @@ function RbiImportCard() {
   );
 }
 
+function AiCard() {
+  const qc = useQueryClient();
+  const q = useQuery({ queryKey: ['ai-simplify'], queryFn: adminApi.aiStatus, refetchInterval: (r) => (r.state.data?.running ? 10_000 : false) });
+  const start = useMutation({ mutationFn: adminApi.startAi, onSuccess: () => qc.invalidateQueries({ queryKey: ['ai-simplify'] }) });
+  const s = q.data;
+  const last = s?.lastRun;
+  return (
+    <Card title="AI summaries, obligations and penalties"
+          actions={<Button size="sm" icon="sparkle" onClick={() => start.mutate()} disabled={start.isPending || s?.running || !s?.keySet}>
+            {s?.running ? 'Simplifying' : 'Simplify now'}</Button>}>
+      {q.isLoading ? <Loading /> : q.error ? <ErrorState error={q.error} /> : s && (
+        <>
+          {!s.keySet
+            ? <p className="muted small">Off. Set ANTHROPIC_API_KEY on the server to turn it on. Each document costs API credits.</p>
+            : <p className="muted small">Each night {s.model} reads documents whose full text is in, newest first, and writes a plain summary, what it changes, its obligations and any penalties the text states. Each point cites RBI's paragraph. Pressing the button costs API credits.</p>}
+          <div className="cell-actions">{Object.entries(s.documents).map(([k, v]) => <Badge key={k} tone={k === 'Done' ? 'green' : k === 'Failed' ? 'red' : 'neutral'}>{k}: {v}</Badge>)}</div>
+          {last?.finishedAt && <p className="muted small">Last run: {Object.entries(last.outcomes ?? {}).map(([k, v]) => `${k} ${v}`).join(', ') || 'nothing to do'} · {(last.inputTokens ?? 0).toLocaleString()} tokens in, {(last.outputTokens ?? 0).toLocaleString()} out{last.error ? ` · ${last.error}` : ''}</p>}
+        </>
+      )}
+    </Card>
+  );
+}
+
 export function AdminInboxPage() {
   const qc = useQueryClient();
   const [status, setStatus] = useState<'NEW' | 'ALL'>('NEW');
@@ -51,6 +74,7 @@ export function AdminInboxPage() {
   return (
     <div className="stack">
     <RbiImportCard />
+    <AiCard />
     <Card padded={false} title="New on RBI's feeds"
           actions={<>
             <Segmented label="Show" value={status} onChange={setStatus} options={[{ value: 'NEW', label: 'New' }, { value: 'ALL', label: 'All' }]} />

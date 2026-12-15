@@ -11,7 +11,11 @@ export type DocumentSummary = {
 export type Obligation = {
   code: string; documentCode: string; documentTitle: string; para?: string; title: string; plain?: string;
   quote?: string; steps: string[]; priority: 'High' | 'Medium' | 'Low' | string; dueOn?: string;
+  /** "ai" when the AI read it from the text, "editor" when a person wrote it. */
+  source?: string;
 };
+
+export type PenaltyNote = { text: string; paras: string[] };
 
 export type Penalty = {
   code: string; orderDate: string; pressDate?: string; pressUrl?: string; entityName: string; amountLakh?: number;
@@ -45,6 +49,7 @@ export type DocumentDetail = {
   document: DocumentSummary; preamble?: string; summary: string[]; summaryKind?: string; todos: string[];
   versions: { label: string; dated: string; note?: string; current: boolean }[];
   chapters: Chapter[]; links: Link[]; comparison?: Comparison; obligations: Obligation[]; penalties: Penalty[];
+  whatChanged?: string; penaltyNotes?: PenaltyNote[]; aiModel?: string;
 };
 
 export type SearchHit = { documentCode: string; documentTitle: string; para?: string; heading?: string; snippet: string; rank: number };

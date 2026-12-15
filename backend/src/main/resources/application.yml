@@ -54,3 +54,14 @@ app:
     notifications-from-id: ${RBI_NOTIFICATIONS_FROM_ID:12600}
     max-notification-pages-per-run: ${RBI_IMPORT_MAX_PAGES:1500}
     stop-after-misses: ${RBI_IMPORT_STOP_AFTER_MISSES:40}
+  ai:
+    # Plain-language summaries, obligations and penalties written by Claude from each document's text.
+    # Nothing is sent until ANTHROPIC_API_KEY is set. Each document costs API credits.
+    enabled: ${AI_SIMPLIFY_ENABLED:true}
+    api-key: ${ANTHROPIC_API_KEY:}
+    base-url: ${ANTHROPIC_BASE_URL:}
+    model: ${AI_MODEL:claude-opus-5-5}
+    effort: ${AI_EFFORT:medium}
+    cron: ${AI_SIMPLIFY_CRON:0 30 3 * * *}
+    max-documents-per-run: ${AI_MAX_DOCS:100}
+    max-input-chars: ${AI_MAX_INPUT_CHARS:1200000}

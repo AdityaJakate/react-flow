@@ -218,7 +218,7 @@ public class RbiImportService {
     }
 
     /** Saves what the page holds. Text an editor already wrote is kept, and so is a summary someone wrote. */
-    String store(Document d, RbiPageParser.Page page) {
+    public String store(Document d, RbiPageParser.Page page) {
         if (d.refNo == null && page.refNo() != null) d.refNo = trim(page.refNo(), 300);
         if (d.issuedOn == null && page.issuedOn() != null) d.issuedOn = page.issuedOn();
         if (d.addressee == null && page.addressee() != null) d.addressee = trim(page.addressee(), 300);

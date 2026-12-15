@@ -7,4 +7,5 @@ import java.util.List;
 public interface ObligationRepository extends JpaRepository<Obligation, Long> {
     List<Obligation> findAllByOrderBySortOrder();
     List<Obligation> findByDocumentOrderBySortOrder(Document document);
+    void deleteByDocumentAndSource(Document document, String source);
 }

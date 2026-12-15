@@ -1,0 +1,99 @@
+package com.eqomply.rbisimplify.ai;
+
+import com.eqomply.rbisimplify.document.Document;
+import com.eqomply.rbisimplify.ingest.rbi.RbiImportProperties;
+import com.eqomply.rbisimplify.ingest.rbi.RbiImportService;
+import com.eqomply.rbisimplify.ingest.rbi.RbiPageParser;
+import com.eqomply.rbisimplify.obligation.Obligation;
+import com.eqomply.rbisimplify.obligation.ObligationRepository;
+import org.junit.jupiter.api.Test;
+import org.mockito.ArgumentCaptor;
+
+import java.io.InputStream;
+import java.nio.charset.StandardCharsets;
+import java.time.LocalDate;
+import java.util.List;
+
+import static org.junit.jupiter.api.Assertions.*;
+import static org.mockito.Mockito.*;
+
+class AiSimplifyServiceTest {
+
+    /** A document loaded the same way the RBI import loads it, from the saved copy of RBI's page. */
+    private static Document loaded() throws Exception {
+        try (InputStream in = AiSimplifyServiceTest.class.getResourceAsStream("/rbi/md-13729-part.html")) {
+            RbiPageParser.Page page = RbiPageParser.parse(new String(in.readAllBytes(), StandardCharsets.UTF_8), "https://www.rbi.org.in/Scripts/");
+            Document d = new Document();
+            d.code = "md-13729";
+            d.docType = "Master Direction";
+            d.title = page.title();
+            d.issuedOn = LocalDate.of(2026, 11, 28);
+            d.applicabilityFrom = "pending";
+            new RbiImportService(null, null, null, new RbiImportProperties(), null, null).store(d, page);
+            return d;
+        }
+    }
+
+    @Test
+    void promptLabelsEveryParagraph() throws Exception {
+        String p = AiSimplifyService.prompt(loaded());
+        assertNotNull(p);
+        assertTrue(p.contains("[Para Intro]"));
+        assertTrue(p.contains("[Para 1]"));
+        assertTrue(p.contains("[Para 11]"));
+        assertTrue(p.contains("<document_text>"));
+    }
+
+    @Test
+    void editorTextIsLeftAlone() {
+        Document d = new Document();
+        d.summary.add("Written by an editor");
+        assertNull(AiSimplifyService.prompt(d));
+    }
+
+    @Test
+    void keepsOnlyWhatCitesRealParagraphs() throws Exception {
+        Document d = loaded();
+        ObligationRepository repo = mock(ObligationRepository.class);
+        AiSimplifyService s = new AiSimplifyService(null, repo, null, new AiProperties(), null, null);
+        AiResult r = new AiResult(
+                List.of("This direction sets how banks calculate capital for credit valuation adjustment risk.", " "),
+                "",
+                List.of(new AiResult.Duty("Calculate CVA capital using an approved approach", "Plain words.", List.of("3", "99"), "from April 1, 2027", "High"),
+                        new AiResult.Duty("Made-up duty", "No paragraph says this.", List.of("99"), "", "High"),
+                        new AiResult.Duty("Keep records", "Plain.", List.of("Para 5."), "", "Urgent")),
+                List.of(new AiResult.Consequence("Penalty under section 47A of the Banking Regulation Act.", List.of("Intro")),
+                        new AiResult.Consequence("Invented penalty.", List.of())));
+
+        assertEquals("Done", s.store(d, Simplifier.Answer.done(r, "claude-opus-5-5", 10, 5)));
+
+        assertEquals("ai", d.summaryKind);
+        assertEquals(1, d.summary.size(), "blank lines are dropped");
+        assertNull(d.aiChanges);
+        assertEquals(1, d.aiPenalties.size());
+        assertEquals("Intro", d.aiPenalties.get(0).path("paras").get(0).asText());
+
+        ArgumentCaptor<Obligation> saved = ArgumentCaptor.forClass(Obligation.class);
+        verify(repo).deleteByDocumentAndSource(d, "ai");
+        verify(repo, times(2)).save(saved.capture());
+        Obligation first = saved.getAllValues().get(0), second = saved.getAllValues().get(1);
+        assertEquals("3", first.para, "a paragraph that doesn't exist is dropped from the citation");
+        assertEquals("ai", first.source);
+        assertEquals("High", first.priority);
+        assertEquals(List.of("Due: from April 1, 2027"), first.steps);
+        assertEquals(d.chapters.stream().flatMap(c -> c.paragraphs.stream()).filter(p -> p.no.equals("3")).findFirst().orElseThrow().body.strip(),
+                first.quote, "the quote is RBI's own wording");
+        assertEquals("5", second.para);
+        assertEquals("Medium", second.priority, "an unknown priority falls back to Medium");
+    }
+
+    @Test
+    void declinedAndFailedAnswersKeepTheExtract() throws Exception {
+        Document d = loaded();
+        AiSimplifyService s = new AiSimplifyService(null, mock(ObligationRepository.class), null, new AiProperties(), null, null);
+        assertEquals("Declined", s.store(d, new Simplifier.Answer(null, "Declined", "claude-opus-5-5", 1, 0)));
+        assertEquals("extract", d.summaryKind);
+        assertEquals("Failed", s.store(d, new Simplifier.Answer(null, "Failed: timeout", "claude-opus-5-5", 0, 0)));
+        assertEquals("timeout", d.aiError);
+    }
+}

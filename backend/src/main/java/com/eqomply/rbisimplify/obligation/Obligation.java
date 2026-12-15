@@ -29,4 +29,6 @@ public class Obligation {
     @Column(name = "due_on") public LocalDate dueOn;
     @JdbcTypeCode(SqlTypes.JSON) public JsonNode applicability;
     @Column(name = "sort_order") public int sortOrder;
+    /** "editor" when a person wrote it, "ai" when the AI read it from the document's text. */
+    public String source = "editor";
 }
