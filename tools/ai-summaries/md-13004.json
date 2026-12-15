@@ -1,0 +1,564 @@
+{
+ "code": "md-13004",
+ "summary": [
+  "These directions set how much capital a rural co-operative bank must hold against its risks, and what counts as capital.",
+  "The bank must keep a capital to risk weighted assets ratio of at least 9 per cent at all times.",
+  "Tier 1 capital is mainly members' shares, reserves and retained profit, while Tier 2 covers general provisions, the investment fluctuation reserve and approved instruments, capped at the level of Tier 1.",
+  "Preference shares, perpetual debt and subordinated bonds need RBI approval or eligibility checks, clear risk disclosures, and limits on dividends and repayment.",
+  "Share capital may be refunded only while CRAR stays at 9 per cent, and an annual CRAR return goes to NABARD."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Keep capital and reserves above the legal minimum",
+   "plain": "A co-operative bank may not do banking business unless its paid-up capital and reserves are worth at least ₹1 lakh in real value, and a scheduled state co-operative bank needs at least ₹5 lakh.",
+   "paras": [
+    "6"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "no co-operative bank shall commence or carry-on banking business unless the aggregate value of its paid-up capital and reserves is not less than one lakh of rupees."
+  },
+  {
+   "title": "Keep CRAR at 9 per cent at all times",
+   "plain": "Maintain a capital to risk weighted assets ratio of at least 9 per cent on an ongoing basis.",
+   "paras": [
+    "7"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "7. An RCB shall maintain a minimum Capital to Risk Weighted Assets Ratio (CRAR) of 9 per cent on an ongoing basis."
+  },
+  {
+   "title": "Count only eligible items as Tier 1 capital",
+   "plain": "Tier 1 includes members' paid-up shares, eligible associate member contributions, non-refundable admission fees, free and capital reserves, retained profit, eligible special reserve, and qualifying PNCPS and PDI.",
+   "paras": [
+    "9",
+    "10"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(i) Paid up share capital collected from regular members of an RCB having voting rights"
+  },
+  {
+   "title": "Count revaluation reserves only at a 55 per cent discount",
+   "plain": "Revaluation reserves on property count as Tier 1 at a 55 per cent discount, only if the property can be sold freely, is valued by two independent valuers at least every three years, and auditors have not qualified the revaluation.",
+   "paras": [
+    "10(x)"
+   ],
+   "due": "Every three years",
+   "priority": "High",
+   "quote": "(d) valuations are obtained, from two independent valuers, at least once in every three years"
+  },
+  {
+   "title": "Revalue property at once if it is impaired",
+   "plain": "If an event substantially impairs a property's value, revalue it immediately and reflect it in the capital calculation.",
+   "paras": [
+    "10(x)(e)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(e) where the value of the property has been substantially impaired by any event, these are to be immediately revalued and appropriately factored into capital adequacy computations"
+  },
+  {
+   "title": "Charge all loan loss provisions to profit and loss",
+   "plain": "From 2024-25, charge all provisions required under the asset classification and provisioning norms as an expense, whatever head they sit under, and make any bad and doubtful debt reserve appropriation only below the line.",
+   "paras": [
+    "10 Note (1)"
+   ],
+   "due": "From FY 2024-25",
+   "priority": "High",
+   "quote": "With effect from the FY 2024-25, all provisions as per Income Recognition, Asset Classification and Provisioning (IRACP) norms, whether accounted for under the head ‘BDDR’ or any other head of account, shall be charged as an expense to the Profit and Loss account in the accounting period in which they are recognised."
+  },
+  {
+   "title": "Clean up the old bad and doubtful debt reserve",
+   "plain": "Identify reserve balances built from profit appropriations up to March 31, 2024 and move them to NPA provisions as at March 31, 2025; only then can the remaining balance count as Tier 1.",
+   "paras": [
+    "10 Note (1)(iii)"
+   ],
+   "due": "March 31, 2025",
+   "priority": "High",
+   "quote": "(b) As at March 31, 2025, to the extent of BDDR2024, an appropriation shall be made directly (i.e., ‘below the line’) from the Profit and Loss Account or General Reserves to provisions for Non-Performing Assets (NPA) (i.e., liability)."
+  },
+  {
+   "title": "Treat funds charged to profit and loss as Tier 2 only",
+   "plain": "A fund counts as Tier 1 only if it is a free reserve built from net profit; if charged to profit and loss it is a provision that can count only as Tier 2, up to 1.25 per cent of risk weighted assets.",
+   "paras": [
+    "10 Note (2)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "For a fund to be included in the Tier 1 Capital, the fund shall satisfy two criteria, viz., the fund shall be created as an appropriation of net profit and shall be a free reserve and not a specific reserve."
+  },
+  {
+   "title": "Deduct intangibles, losses and shortfalls from Tier 1",
+   "plain": "Deduct intangible assets, current and past losses, NPA provision shortfalls, income wrongly booked on NPAs and similar items from Tier 1.",
+   "paras": [
+    "10 Note (4)(i)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(i) Amount of intangible assets, losses in current year and those brought forward from previous periods, deficit in NPA provisions, income wrongly recognised on NPAs, provision required for liability devolved on bank, etc., shall be deducted from Tier 1 Capital."
+  },
+  {
+   "title": "Deduct subordinated AIF units and default loss guarantees",
+   "plain": "Deduct the full value of subordinated units in any alternative investment fund scheme from capital, and deduct the full outstanding amount of any default loss guarantee the bank has given.",
+   "paras": [
+    "10 Note (4)(ii)",
+    "10 Note (4)(iv)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(ii) If an RCB’s contribution is in the form of subordinated units of any AIF scheme, then it shall deduct the entire investment from its capital funds – proportionately from both Tier-1 and Tier-2 capital (wherever applicable)."
+  },
+  {
+   "title": "Get RBI approval before issuing preference shares",
+   "plain": "Issue perpetual non-cumulative preference shares at face value, only to members or people in the area of operation, and only with prior RBI approval sought through the Pravaah portal with a chartered accountant's certificate.",
+   "paras": [
+    "11(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An RCB is permitted to issue PNCPS at face value to its members or any other person residing within its area of operation, with the prior approval of the Reserve Bank."
+  },
+  {
+   "title": "Keep preference shares and perpetual debt within 35 per cent of Tier 1",
+   "plain": "Outstanding preference shares, perpetual debt and older innovative perpetual debt together may not exceed 35 per cent of Tier 1; any excess counts as upper Tier 2.",
+   "paras": [
+    "11(2)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The outstanding amount of PNCPS and PDI along with outstanding IPDI shall not exceed 35 per cent of total Tier 1 Capital at any point of time."
+  },
+  {
+   "title": "Issue preference shares as perpetual, with no put or step-up",
+   "plain": "Preference shares must be perpetual, without put or step-up options; a call is allowed only after ten years and with prior RBI approval.",
+   "paras": [
+    "11(4)",
+    "11(5)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(i) PNCPS shall not be issued with a 'put option' or 'step up option'."
+  },
+  {
+   "title": "Pay preference dividends only within the profit and capital rules",
+   "plain": "Pay preference dividend only from current year distributable profit, when CRAR stays above the minimum and the last balance sheet shows no accumulated loss; missed dividends are never paid later.",
+   "paras": [
+    "11(8)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(c) the balance sheet as at the end of the previous year does not show any accumulated loss."
+  },
+  {
+   "title": "Report any missed or reduced preference dividend",
+   "plain": "Report every case of unpaid or reduced preference dividend to the NABARD regional office and RBI's Department of Regulation.",
+   "paras": [
+    "11(8)(iii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(iii) All instances of non-payment of dividend / payment of dividend at a rate less than that specified shall be reported by the issuing RCB to the respective Regional Office of National Bank for Agriculture and Rural Development (NABARD) and Department of Regulation, Reserve Bank"
+  },
+  {
+   "title": "Give preference shareholders no voting rights",
+   "plain": "Investors in preference shares have no voting rights and rank above equity but below depositors and all other creditors.",
+   "paras": [
+    "11(9)",
+    "11(10)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The investors in PNCPS shall not be eligible for any voting rights."
+  },
+  {
+   "title": "Keep money held pending allotment in NDTL",
+   "plain": "Money raised through preference shares is outside reserve requirements, but money collected and awaiting allotment counts as a liability for CRR and SLR and not as capital.",
+   "paras": [
+    "11(13)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(ii) However, the amount collected from members / prospective investors and held pending allotment of the PNCPS, shall be reckoned as liability for the purpose of calculating the NDTL and shall, accordingly, attract reserve requirements."
+  },
+  {
+   "title": "Report each preference share issue",
+   "plain": "Soon after a preference share issue, send NABARD's supervision office and RBI details of the capital raised, the terms and the offer document.",
+   "paras": [
+    "11(14)"
+   ],
+   "due": "Soon after the issue",
+   "priority": "Medium",
+   "quote": "An RCB issuing PNCPS shall submit a report to the concerned Regional Office of Department of Supervision, NABARD and Department of Regulation, Reserve Bank"
+  },
+  {
+   "title": "Do not fund or hold other banks' preference shares",
+   "plain": "Do not lend for buying the bank's own or other banks' preference shares, invest in other banks' preference shares, or lend against them; a state co-operative bank may invest in those of its affiliated central co-operative banks but must deduct the amount from Tier 1.",
+   "paras": [
+    "11(15)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An RCB shall not grant any loan or advance to any person for purchasing its own PNCPS or the PNCPS of other banks."
+  },
+  {
+   "title": "Get RBI approval before issuing perpetual debt",
+   "plain": "Issue perpetual debt bonds or debentures only to members or people in the area of operation, with prior RBI approval sought through the Pravaah portal with a chartered accountant's certificate.",
+   "paras": [
+    "12(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(1) An RCB may issue PDI as bonds or debentures to its members or any other person residing within its area of operation, with the prior approval of the Reserve Bank."
+  },
+  {
+   "title": "Keep perpetual debt within 15 per cent of Tier 1",
+   "plain": "Perpetual debt, including older innovative perpetual debt, counts in Tier 1 only up to 15 per cent of the previous March 31 Tier 1; any excess counts as Tier 2.",
+   "paras": [
+    "12(2)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The amount of PDI reckoned for Tier 1 Capital shall not exceed 15 per cent of total Tier 1 Capital."
+  },
+  {
+   "title": "Issue perpetual debt with no put or step-up",
+   "plain": "Perpetual debt has no put or step-up option; a call is allowed only after ten years and with prior RBI approval.",
+   "paras": [
+    "12(4)",
+    "12(5)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(i) The PDI shall not be issued with a 'put option' or ‘step-up’ option."
+  },
+  {
+   "title": "Apply the lock-in on perpetual debt interest",
+   "plain": "Pay no perpetual debt interest when CRAR is below the minimum or would fall below it; paying when it would cause or deepen a net loss needs prior RBI approval, and interest is never cumulative.",
+   "paras": [
+    "12(8)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(iii) The interest shall not be cumulative."
+  },
+  {
+   "title": "Report every use of the lock-in clause",
+   "plain": "Report each time the lock-in clause is invoked to the NABARD regional office and RBI's Department of Regulation.",
+   "paras": [
+    "12(8)(iv)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(iv) All instances of invocation of the lock-in-clause shall be reported by the issuing RCB to the concerned Regional Office of NABARD and Department of Regulation, Reserve Bank of India"
+  },
+  {
+   "title": "Keep money pending perpetual debt issue in NDTL",
+   "plain": "Perpetual debt proceeds are outside reserve requirements, but money collected before issue counts as a liability for CRR and SLR and not as capital.",
+   "paras": [
+    "12(12)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Such amounts pending issue of PDI, shall not be reckoned for calculation of capital funds."
+  },
+  {
+   "title": "Report each perpetual debt issue",
+   "plain": "Soon after a perpetual debt issue, send NABARD's supervision office and RBI details of the amount raised, the terms and the offer document.",
+   "paras": [
+    "12(13)"
+   ],
+   "due": "Soon after the issue",
+   "priority": "Medium",
+   "quote": "An RCB issuing PDI shall submit a report to the concerned Regional Office of Department of Supervision NABARD and Department of Regulation, Reserve Bank"
+  },
+  {
+   "title": "Do not fund or hold other banks' perpetual debt",
+   "plain": "Do not lend for buying its own or other banks' perpetual debt, invest in other banks' perpetual debt, or lend against it; a state co-operative bank may invest in that of an affiliated central co-operative bank but must deduct it from Tier 1.",
+   "paras": [
+    "12(14)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An RCB shall not grant any loan or advance to any person for purchasing its PDI or PDI of other banks."
+  },
+  {
+   "title": "Count general provisions in Tier 2 only up to 1.25 per cent",
+   "plain": "General provisions not tied to any known loss, such as standard asset provisions, count in Tier 2 only up to 1.25 per cent of risk weighted assets, and only after all known losses are provided for.",
+   "paras": [
+    "13(i)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Such provisions which are considered for inclusion in Tier 2 Capital shall be admitted up to 1.25 per cent of total RWAs."
+  },
+  {
+   "title": "Keep Tier 2 capital within 100 per cent of Tier 1",
+   "plain": "Total Tier 2 capital, including the investment fluctuation reserve and Tier 2 instruments, may not exceed Tier 1 capital.",
+   "paras": [
+    "13",
+    "14"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "14. The total of Tier 2 Capital shall be limited to a maximum of 100 per cent of total Tier 1 Capital for the purpose of compliance with the capital adequacy framework."
+  },
+  {
+   "title": "Get RBI approval before issuing Tier 2 preference shares",
+   "plain": "Issue perpetual or redeemable Tier 2 preference shares at face value, only to members or people in the area of operation, with prior RBI approval sought through the Pravaah portal with a chartered accountant's certificate.",
+   "paras": [
+    "15(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(1) An RCB is permitted to issue PCPS / RNCPS / RCPS at face value, to its members or any other person residing within its area of operation, with the prior approval of the Reserve Bank."
+  },
+  {
+   "title": "Give Tier 2 preference shares at least ten years' maturity",
+   "plain": "Tier 2 preference shares must be perpetual or have a minimum maturity of ten years, with no put or step-up; a call needs ten years and prior RBI approval.",
+   "paras": [
+    "15(4)",
+    "15(5)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Tier 2 preference shares could be either perpetual (PCPS) or dated (RNCPS and RCPS) instruments with a minimum maturity of 10 years."
+  },
+  {
+   "title": "Pay Tier 2 preference coupons only when capital allows",
+   "plain": "Pay the coupon only when CRAR is above the minimum, stays there after payment, and the bank has no net loss; unpaid cumulative coupons stay a liability, and missed non-cumulative coupons are never paid.",
+   "paras": [
+    "15(8)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(c) The RCB shall not have a net loss."
+  },
+  {
+   "title": "Report missed or reduced Tier 2 coupons",
+   "plain": "Report every case of unpaid or reduced Tier 2 preference coupon to the NABARD regional office and RBI's Department of Regulation.",
+   "paras": [
+    "15(8)(iv)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(iv) All instances of non-payment of coupon or payment of coupon at a rate lesser than the specified rate shall be reported by the issuing RCB to the concerned Regional Office of NABARD and Department of Regulation, Reserve Bank"
+  },
+  {
+   "title": "Redeem Tier 2 preference shares only with RBI approval",
+   "plain": "Holders cannot ask for early redemption, and redemption at maturity needs prior RBI approval and a CRAR that stays above the minimum.",
+   "paras": [
+    "15(9)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "RNCPS and RCPS shall not be redeemable at the initiative of the holder."
+  },
+  {
+   "title": "Discount redeemable instruments in their last five years",
+   "plain": "Redeemable preference shares and long term subordinated bonds lose 20 per cent of their capital value for each of their last five years, falling to nothing in the final year.",
+   "paras": [
+    "15(12)",
+    "16(10)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "These bonds shall be subjected to a progressive discount for capital adequacy purposes in the last five years of their tenor"
+  },
+  {
+   "title": "Keep Tier 2 instrument proceeds in NDTL",
+   "plain": "Money raised through Tier 2 preference shares and subordinated bonds counts as a liability for CRR and SLR, and money held before allotment does not count as capital.",
+   "paras": [
+    "15(14)",
+    "16(12)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(i) The total amount raised by an RCB through the issue of these instruments shall be reckoned as liability for the calculation of NDTL for the purpose of reserve requirements and, as such, shall attract CRR / SLR requirements."
+  },
+  {
+   "title": "Report each Tier 2 instrument issue",
+   "plain": "Soon after issuing Tier 2 preference shares or subordinated bonds, send NABARD and RBI details of the amount raised, the terms and the offer document.",
+   "paras": [
+    "15(15)",
+    "16(13)"
+   ],
+   "due": "Soon after the issue",
+   "priority": "Medium",
+   "quote": "An RCB issuing these instruments shall submit a report to the concerned Regional Office of Department of Supervision, NABARD, and Department of Regulation, Reserve Bank"
+  },
+  {
+   "title": "Do not fund or hold other banks' Tier 2 instruments",
+   "plain": "Do not lend for buying, invest in, or lend against own or other banks' Tier 2 preference shares or subordinated bonds; a state co-operative bank may invest in those of an affiliated central co-operative bank but must deduct the amount from Tier 2.",
+   "paras": [
+    "15(16)",
+    "16(14)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An RCB shall not grant any loan or advance to any person for purchasing its LTSB or LTSB of other banks."
+  },
+  {
+   "title": "Check eligibility before issuing subordinated bonds",
+   "plain": "A bank may issue long term subordinated bonds without RBI permission only if its latest audited figures show CRAR of at least 10 per cent, gross NPA below 7 per cent, net NPA up to 3 per cent, profits in three of four years, no CRR or SLR default, two professional directors, full core banking and no recent RBI penalty; otherwise it needs prior approval.",
+   "paras": [
+    "16(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(ii) Prior permission of the Reserve Bank is required for an RCB which do not comply with the above criteria."
+  },
+  {
+   "title": "Keep subordinated bonds within 50 per cent of Tier 1",
+   "plain": "Long term subordinated bonds and older subordinated deposits count in Tier 2 only up to 50 per cent of Tier 1.",
+   "paras": [
+    "16(2)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The amount of LTSB eligible to be reckoned as Tier 2 Capital shall be limited to 50 per cent of total Tier 1 Capital."
+  },
+  {
+   "title": "Issue subordinated bonds for at least ten years",
+   "plain": "Subordinated bonds need a minimum maturity of ten years, no put or step-up, and prior RBI approval for any call or for repayment at maturity.",
+   "paras": [
+    "16(4)",
+    "16(5)",
+    "16(8)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "LTSB shall be issued with a minimum maturity of ten years."
+  },
+  {
+   "title": "Repay subordinated bonds only with RBI approval",
+   "plain": "Redemption or repayment of subordinated bonds at maturity needs prior RBI approval.",
+   "paras": [
+    "16(8)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Redemption / repayment at maturity shall be made only with the prior approval of the Department of Regulation, Reserve Bank."
+  },
+  {
+   "title": "Calculate risk weighted assets with the set weights",
+   "plain": "Work out risk weighted assets by applying the set risk weights to balance sheet items and to off-balance sheet items after credit conversion factors.",
+   "paras": [
+    "17"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "17. RWAs shall be calculated by multiplying assigned risk-weights to (a) on balance sheet exposures, and (b) credit equivalent of off-balance sheet exposure."
+  },
+  {
+   "title": "Hold full capital against securitisation exposures",
+   "plain": "For any investment in securitisation exposures, keep a capital charge equal to the full exposure.",
+   "paras": [
+    "17(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Note - In case of investment in securitisation exposures, an RCB shall keep capital charge equal to the actual exposure and will be subjected to supervisory scrutiny and suitable action."
+  },
+  {
+   "title": "Apply credit conversion factors to off-balance sheet items",
+   "plain": "Convert off-balance sheet items such as guarantees, letters of credit and commitments to credit equivalents with the set conversion factors before risk weighting.",
+   "paras": [
+    "17(2)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An RCB shall use following CCFs to calculate credit equivalent of off-balance sheet items."
+  },
+  {
+   "title": "Add risk weights on derivatives if an authorised dealer",
+   "plain": "Banks with an authorised dealer licence must add capital for foreign exchange and interest rate contracts using the two-step conversion method.",
+   "paras": [
+    "17(3)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(ii) Step 2 - The adjusted value thus obtained shall be multiplied by the risk weight allotted to the relevant counterparty as given in the paragraph 17(1)."
+  },
+  {
+   "title": "Refund share capital only while CRAR stays at 9 per cent",
+   "plain": "Refund members' share capital on demand only if CRAR is at least 9 per cent in the latest audited accounts and NABARD's last inspection, and the refund keeps it at 9 per cent or more.",
+   "paras": [
+    "18",
+    "19"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(ii) Such refund does not result in the CRAR of an RCB falling below regulatory minimum of 9 per cent."
+  },
+  {
+   "title": "Do not benchmark capital instruments to the deposit rate",
+   "plain": "For floating rate capital instruments, do not use the bank's own fixed deposit rate as the benchmark.",
+   "paras": [
+    "20(i)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(i) For floating rate instruments, an RCB shall not use its fixed deposit rate as benchmark"
+  },
+  {
+   "title": "Get investors' sign-off that they understand the risks",
+   "plain": "Put the set acknowledgement in the application form so investors confirm they understood the instrument's terms and risks.",
+   "paras": [
+    "20(ii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(ii) In the common application form of the proposed issue, an RCB shall incorporate following specific sign-off from investor for having understood the features and risks of the instrument."
+  },
+  {
+   "title": "State clearly that capital instruments are not deposits",
+   "plain": "All publicity, offer documents and forms must say in bold 14-point type how the instrument differs from a fixed deposit and that it has no deposit insurance, and set out how it passes to legal heirs.",
+   "paras": [
+    "20(iii)",
+    "20(iv)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(iii) An RCB shall ensure that all the publicity material, offer document, application form, and any other communication with the investor shall clearly state in bold letters (Arial font, Size 14, equivalent size in English / Vernacular version) how a PNCPS / PCPS / RNCPS / RCPS / PDI / LTSB, as the case may be, is different from a Fixed Deposit, and that these instruments are not covered by Deposit Insurance."
+  },
+  {
+   "title": "File the annual CRAR return with NABARD",
+   "plain": "Send NABARD's supervision office an annual CRAR return in the Annex I format, signed by two authorised officials, as soon as the year's accounts are finalised.",
+   "paras": [
+    "21"
+   ],
+   "due": "Annually, after accounts are finalised",
+   "priority": "High",
+   "quote": "The return shall be signed by two officials who are authorised to sign the statutory returns submitted to the Reserve Bank."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under Section 35A read with Section 56 of the Banking Regulation Act, 1949, so breaches can draw action under that Act.",
+   "paras": [
+    "Preamble"
+   ]
+  },
+  {
+   "text": "A co-operative bank may not carry on banking business if its paid-up capital and reserves fall below the legal minimum.",
+   "paras": [
+    "6"
+   ]
+  },
+  {
+   "text": "Investments in securitisation exposures face supervisory scrutiny and suitable action.",
+   "paras": [
+    "17(1)"
+   ]
+  },
+  {
+   "text": "Penalties for breaches of the repealed instructions can still be imposed.",
+   "paras": [
+    "23"
+   ]
+  }
+ ]
+}

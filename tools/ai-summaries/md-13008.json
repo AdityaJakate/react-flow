@@ -1,0 +1,190 @@
+{
+ "code": "md-13008",
+ "summary": [
+  "These directions, in force from January 1, 2026, set when state and central co-operative banks can offer internet and mobile banking.",
+  "View-only banking needs core banking and IPv6 and an intimation to RBI within 30 days, while transactional banking needs RBI's prior approval, net worth of at least ₹50 crore and a certified controls report.",
+  "Banks must follow RBI's digital security and cyber rules, take recorded consent, give clear terms, set transaction limits, never force digital channels on customers and show no third-party products after login."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Adopt a policy for all digital banking channels",
+   "plain": "Put in place comprehensive policies for every digital banking channel, covering all legal and regulatory needs, including liquidity and operational risk.",
+   "paras": [
+    "5"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Banks shall put in place comprehensive policy(ies) for all digital banking channels keeping in account all statutory and regulatory requirements (including on management of liquidity and operational risks in digital banking scenario)."
+  },
+  {
+   "title": "Have CBS and IPv6 before offering view-only banking",
+   "plain": "View-only internet and mobile banking is open only to banks on core banking with IPv6-enabled public IT.",
+   "paras": [
+    "6.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "6.1 All banks which have implemented Core Banking Solution (CBS) and have enabled their public facing Information technology (IT) infrastructure to handle Internet Protocol Version 6 (IPv6) traffic are eligible to provide view only banking facility for internet banking, mobile banking, and other digital banking channels-based services."
+  },
+  {
+   "title": "Tell RBI and NABARD within 30 days of launching view-only banking",
+   "plain": "Intimate RBI on PRAVAAH with a gap assessment and internal controls report within 30 days of the board's decision to launch view-only banking, and copy NABARD.",
+   "paras": [
+    "6.2"
+   ],
+   "due": "Within 30 days",
+   "priority": "High",
+   "quote": "A copy of the intimation to the Reserve Bank shall also be forwarded to National Bank for Agriculture and Rural Development (NABARD)."
+  },
+  {
+   "title": "Keep money movement out of view-only banking",
+   "plain": "A bank with only view-only facility cannot offer loans, fund transfers or anything that moves funds, though it may provide downloadable forms.",
+   "paras": [
+    "4.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "However, banks providing view only facility can provide downloadable forms for such facilities."
+  },
+  {
+   "title": "Get RBI approval before transactional digital banking",
+   "plain": "Apply on PRAVAAH with board approval for transactional banking; you need CBS with IPv6, minimum CRAR, net worth of at least ₹50 crore or the RBI minimum if higher, and proven financial and technical capability.",
+   "paras": [
+    "7.1"
+   ],
+   "due": "Before launch",
+   "priority": "High",
+   "quote": "7.1 Banks shall require prior approval of the Reserve Bank for launching transactional banking facility."
+  },
+  {
+   "title": "Submit a cost and capability report with the application",
+   "plain": "Submit a report on set-up and running costs, available funds, cost-benefit, technology partners and skilled staff.",
+   "paras": [
+    "7.1(d)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The applicant bank shall submit detailed report indicating the expected expenditure (on set up, maintenance, and upgradation) along with availability of funds for offering the proposed facility on an ongoing basis."
+  },
+  {
+   "title": "Get a CERT-In auditor to certify the controls report",
+   "plain": "Have CERT-In empanelled auditors certify the gap assessment report, with no major adverse IS audit findings in the last two years.",
+   "paras": [
+    "7.1(e)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The report shall be certified by (third party) CERT-In empaneled auditor(s)."
+  },
+  {
+   "title": "Report new channels within 30 days if approved earlier",
+   "plain": "A bank approved for one channel before these directions must meet the eligibility criteria and send a certified gap report for any new channel within 30 days of the board's decision, copied to NABARD.",
+   "paras": [
+    "7.2"
+   ],
+   "due": "Within 30 days",
+   "priority": "High",
+   "quote": "If a bank had received approval for a particular digital banking channel (like mobile banking) before the date of applicability of these Directions, it shall ensure compliance to the eligibility criteria as detailed in para 7.1(a) to (d) above before launching any other digital banking channel."
+  },
+  {
+   "title": "Follow RBI's digital security and cyber frameworks",
+   "plain": "Apply the digital payment security controls direction, the IT and cyber security frameworks and the fraud risk direction RBI has extended, and meet NABARD's reporting needs.",
+   "paras": [
+    "8"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The banks shall also ensure compliance with reporting requirements as prescribed by NABARD."
+  },
+  {
+   "title": "Comply continuously with IT, data and payment laws",
+   "plain": "Keep to the IT Act, data protection law, FEMA, payment system rules, accessibility rules and KYC rules throughout digital operations.",
+   "paras": [
+    "9"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The jurisdiction of legal settlement would be within India."
+  },
+  {
+   "title": "Take recorded consent for digital banking",
+   "plain": "Get the customer's explicit, recorded consent to register or deregister, and tell them alerts go to their registered mobile and email.",
+   "paras": [
+    "10.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "10.1 Banks shall obtain explicit consent from the customer for registering/de-registering (in case of existing customers) for digital banking services and the consent shall be duly recorded/documented."
+  },
+  {
+   "title": "Give clear terms in simple language",
+   "plain": "Give registration terms in clear language, preferably English, Hindi and the local language, covering charges, stop-payment, helpdesk, grievances and customer liabilities.",
+   "paras": [
+    "10.2",
+    "10.3"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "10.3 For registration, banks shall provide the terms and conditions in clear and simple language (preferably in English, Hindi, and the local language) which is easily comprehensible to the customer."
+  },
+  {
+   "title": "Apply the customer protection and liability rules",
+   "plain": "Follow the rules on limiting customer liability in unauthorised electronic transactions and on alerts, and keep terms consistent with them.",
+   "paras": [
+    "10.4"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "sending of alerts (through SMS, email, etc.), and ensure that the terms and conditions provided to customers are compliant with the instructions."
+  },
+  {
+   "title": "Never force digital banking on customers",
+   "plain": "Do not make a digital channel compulsory for other services like debit cards or bundle services; the choice is the customer's.",
+   "paras": [
+    "10.5"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The choice to avail any digital banking facility shall lie solely with the customer."
+  },
+  {
+   "title": "Make SMS and USSD banking network independent",
+   "plain": "Mobile banking outside apps must work for customers of every mobile network.",
+   "paras": [
+    "10.6"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "10.6 Banks offering mobile banking service (other than through mobile applications) must ensure that customers across mobile network operators can avail of the service, i.e., the service shall be network independent."
+  },
+  {
+   "title": "Set transaction limits and fraud checks",
+   "plain": "Set transaction and velocity limits and fraud checks by risk, applying the stricter of RBI's or the payment network's requirements.",
+   "paras": [
+    "10.7"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "It is clarified that wherever specific requirements have been prescribed by the Reserve Bank or respective payment system operators through which the transaction is routed or switched (for example, NPCI, Card networks like VISA, Mastercard, etc.), the requirements that are stricter of the two shall be applicable."
+  },
+  {
+   "title": "Show no third-party products after login",
+   "plain": "Do not display third-party products or services after customer login unless RBI specifically permits it.",
+   "paras": [
+    "10.8"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "10.8 Post customer login, third-party products and services, shall not be displayed on banks' digital banking channels except as specifically permitted by the Reserve Bank from time to time"
+  }
+ ],
+ "penalties": [
+  {
+   "text": "The directions are issued under Section 35A read with Section 56 of the Banking Regulation Act, so a breach can attract action and penalties under that Act.",
+   "paras": [
+    "Preamble"
+   ]
+  }
+ ]
+}

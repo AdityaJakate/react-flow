@@ -1,0 +1,410 @@
+{
+ "code": "md-12997",
+ "summary": [
+  "These Directions set how a rural co-operative bank may transfer credit risk, which in practice means selling stressed loans.",
+  "The bank may act only as a seller of stressed loans, by assignment or novation, to permitted buyers and asset reconstruction companies, under a Board-approved policy with sound valuation.",
+  "Large deals need two external valuations and a Swiss Challenge auction, sales are for cash with losses booked at once, and the bank waits at least 12 months before lending to the borrower again.",
+  "Investments in security receipts follow set valuation rules, and every transfer must be recorded for trade reporting."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Transfer loans only as permitted",
+   "plain": "Only transfer stressed loans as a transferor in the permitted way; no other loan transfers or acquisitions are allowed.",
+   "paras": [
+    "7",
+    "8"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "8. No bank shall undertake any loan transfers or acquisitions other than those permitted under this direction and in the manner prescribed therein."
+  },
+  {
+   "title": "Pass legal ownership with the economic interest",
+   "plain": "In every loan transfer, legal ownership must move to the buyer to the extent of the economic interest transferred.",
+   "paras": [
+    "9"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Provided that in cases of loan transfers, legal ownership of the loan shall be mandatorily transferred to the transferee(s) to the extent of economic interest transferred."
+  },
+  {
+   "title": "Check the buyer is eligible",
+   "plain": "Verify that the buyer is not disqualified under Section 29A of the IBC and, for fraud accounts, is not linked to the borrower's promoter group.",
+   "paras": [
+    "11(12)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Explanation III: The responsibility for verifying and establishing that the transferee(s) comply with the above provisos shall be with the transferor(s)."
+  },
+  {
+   "title": "Adopt a Board policy on loan transfers",
+   "plain": "Have a Board-approved policy covering due diligence, valuation, IT systems, risk management and Board oversight, with transfer staff kept separate from loan originators.",
+   "paras": [
+    "13"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "13. The bank shall put in place a comprehensive Board approved policy for transfer and acquisition of loan exposures under these guidelines."
+  },
+  {
+   "title": "Treat changed loan terms as possible restructuring",
+   "plain": "Loan terms should not change on transfer; any change during or after transfer must be checked against restructuring rules.",
+   "paras": [
+    "14"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In all cases, if there are any modifications to terms and conditions of the loan contract during and after transfer (e.g. in take-out financing), the same shall be evaluated against restructuring as applicable."
+  },
+  {
+   "title": "Give no credit enhancement or liquidity support",
+   "plain": "Do not offer credit enhancement or liquidity facilities of any kind in loan transfers.",
+   "paras": [
+    "15"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "15. Lenders referred to in Paragraph 11(4), regardless of whether they are transferors or otherwise, should not offer credit enhancements or liquidity facilities in any form in the case of loan transfers."
+  },
+  {
+   "title": "Separate fully from transferred risk",
+   "plain": "The transfer must immediately separate the bank from the risks and rewards transferred, and any retained share must be set out clearly without acting as credit enhancement.",
+   "paras": [
+    "16"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "16. A loan transfer should result in immediate separation of the transferor from the risks and rewards associated with loans to the extent that the economic interest has been transferred."
+  },
+  {
+   "title": "Tell buyers there is no buy-back obligation",
+   "plain": "Do not promise to buy back or replace loans except for breach of warranties, and be able to show the buyer was told and acknowledged this.",
+   "paras": [
+    "18"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The transferor should be able to demonstrate that a notice to this effect has been given to the transferee(s) and that the transferee(s) have acknowledged the absence of such obligation."
+  },
+  {
+   "title": "Respect borrower rights and obtain consents",
+   "plain": "A transfer must not breach borrowers' rights, and all consents needed under the loan contracts must be obtained.",
+   "paras": [
+    "20"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "20. The transfer of loans by transferor(s) must not contravene the rights of underlying obligors and all necessary consents from obligors (including from third parties), where necessary as per the respective contracts, should have been obtained."
+  },
+  {
+   "title": "Report loan replacements and warranty payouts to RBI",
+   "plain": "Notify RBI's Department of Supervision whenever the bank replaces a transferred loan or pays damages under a representation or warranty.",
+   "paras": [
+    "21"
+   ],
+   "due": "On each instance",
+   "priority": "High",
+   "quote": "21. A transferor should notify RBI (Department of Supervision) of all instances where it has replaced loans transferred to a transferee or paid damages arising out of any representation or warranty."
+  },
+  {
+   "title": "Keep non-compliant transfers on the books",
+   "plain": "If a transfer breaks these rules, keep the loan on the books in full and record the money received as an advance.",
+   "paras": [
+    "23"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "In such cases, the transferor shall continue to recognise the transferred loan in its entirety, as if it was not transferred at all in the first place, and the consideration received shall be recognised as an advance."
+  },
+  {
+   "title": "Meet servicing conditions when servicing sold loans",
+   "plain": "When servicing loans for a buyer, use a written arm's length agreement, pass on only cash collected and hold collections in trust without mixing them with own funds.",
+   "paras": [
+    "26"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(8) The bank shall hold in trust, on behalf of the transferee(s), the cash flows arising from the underlying loans and shall avoid co-mingling of these cash flows with its own cash flows."
+  },
+  {
+   "title": "Transfer stressed loans by assignment or novation only",
+   "plain": "Use only assignment or novation to transfer stressed loans; loan participation is not allowed.",
+   "paras": [
+    "28"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "28. The transfer of stressed loans must be done through assignment or novation only; loan participation is not permitted in the case of stressed loans."
+  },
+  {
+   "title": "Cover stressed loan transfers in the Board policy",
+   "plain": "The policy must set norms and procedure, a valuation method that estimates realisable value including security, and delegation of powers.",
+   "paras": [
+    "29"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(2) Valuation methodology to be followed to ensure that the realisable value of stressed loans, including the realisability of the underlying security interest, if available, is reasonably estimated"
+  },
+  {
+   "title": "Have the Board review large NPAs for transfer",
+   "plain": "Head office leads identification of stressed loans, and the Board or its committee reviews NPAs above a set threshold periodically, with a documented decision.",
+   "paras": [
+    "30"
+   ],
+   "due": "Periodically",
+   "priority": "High",
+   "quote": "(2) At a minimum, all loans classified as NPA above a threshold amount decided by the Board/Board Committee shall be reviewed by the Board/Board Committee at periodic intervals and a view, with documented rationale, be taken on transfer or otherwise."
+  },
+  {
+   "title": "Value stressed loans and get two external valuations for large ones",
+   "plain": "Set a valuation policy with a discount rate no lower than the contract rate, and get two external valuations for exposures of Rs 100 crore or more, at the bank's cost.",
+   "paras": [
+    "31"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "However, in case the credit exposure being transferred (without netting for provisions), singly, jointly, or severally, is ₹100 crore or more, the transferor shall obtain two external valuation reports."
+  },
+  {
+   "title": "Sell stressed loans only to permitted buyers",
+   "plain": "Transfer stressed loans, including bilateral sales, only to permitted transferees and asset reconstruction companies, as the Board policy sets.",
+   "paras": [
+    "32",
+    "33"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "32. In general, bank shall transfer stressed loans, including through bilateral sales, only to permitted transferees and ARCs."
+  },
+  {
+   "title": "Run a Swiss Challenge auction for large bilateral deals",
+   "plain": "Bilateral negotiations must be followed by a Swiss Challenge auction when lenders' total exposure to the borrower is Rs 100 crore or more.",
+   "paras": [
+    "34"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "However, when negotiated on a bilateral basis, such negotiations must necessarily be followed by an auction through Swiss Challenge method if the aggregate exposure (including investment exposure) of lenders to the borrower/s whose loan is being transferred is ₹100 crore or more."
+  },
+  {
+   "title": "Keep no residual risk and wait 12 months before re-lending",
+   "plain": "Take on no risk or funding for a transferred stressed loan, and lend to that borrower again only after a cooling period of at least 12 months.",
+   "paras": [
+    "35"
+   ],
+   "due": "At least 12 months after transfer",
+   "priority": "High",
+   "quote": "Subsequently, fresh exposure may be taken on the borrower after a cooling period laid down in the respective Board approved policy of the transferor, which in any case, shall not be less than 12 months from the date of such transfer."
+  },
+  {
+   "title": "Allow buyers time for due diligence",
+   "plain": "Give prospective buyers enough time for due diligence, scaled to the loan size.",
+   "paras": [
+    "36"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "36. The transferor(s) must provide adequate time for due diligence by prospective acquirers, which may vary as per the size of the loan."
+  },
+  {
+   "title": "Do not sell at a contingent price",
+   "plain": "Never agree a price under which the bank bears part of any shortfall in realisation.",
+   "paras": [
+    "37"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "37. The transferor(s) shall ensure that no transfer of a stressed loan is made at a contingent price whereby in the event of shortfall in the realization of the agreed price, the transferor(s) would have to bear a part of the shortfall."
+  },
+  {
+   "title": "Sell for cash and book any loss in the year of sale",
+   "plain": "For buyers other than asset reconstruction companies, take full cash on transfer, remove the loan only then, and charge any shortfall below net book value to that year's profit and loss.",
+   "paras": [
+    "38"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The entire transfer consideration should be received not later than at the time of transfer of loans, and the loan can be taken out of the books of the transferor only on receipt of the entire transfer consideration."
+  },
+  {
+   "title": "Pursue staff accountability on transferred NPAs",
+   "plain": "Keep pursuing staff accountability for NPAs even after they are transferred.",
+   "paras": [
+    "40"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "40. The transferor shall continue to pursue the staff accountability aspects as per the existing instructions in respect of the NPAs transferred to other lenders."
+  },
+  {
+   "title": "Pass fraud duties to the ARC but keep staff accountability",
+   "plain": "Fraud accounts may go to an asset reconstruction company with the reporting and complaint duties, but the bank must still fix staff accountability.",
+   "paras": [
+    "41"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The transfer of such loan exposures to an ARC, however, does not absolve the transferor from fixing the staff accountability as required under the extant instructions on frauds."
+  },
+  {
+   "title": "Book surplus sharing only when received",
+   "plain": "Where surplus sharing is agreed with an asset reconstruction company, get its report on realisations and book the profit only once it materialises.",
+   "paras": [
+    "42"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Transferor(s) shall not account for the profit until it has materialised."
+  },
+  {
+   "title": "Charge shortfalls on ARC sales to profit and loss",
+   "plain": "When selling to an asset reconstruction company below net book value, debit the shortfall to that year's profit and loss; countercyclical or floating provisions may be used.",
+   "paras": [
+    "43"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "43. When the stressed loan is transferred to ARC at a price below the NBV at the time of transfer, bank shall debit the shortfall to the profit and loss account for the year in which the transfer has taken place."
+  },
+  {
+   "title": "Reverse excess provisions only as cash comes in",
+   "plain": "Reverse excess provisions on an ARC sale only to the extent cash received exceeds net book value, unless the price is cash plus government guaranteed receipts.",
+   "paras": [
+    "44"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Further, such reversal shall be limited to the extent to which cash received exceeds the NBV of the loan at the time of transfer."
+  },
+  {
+   "title": "Value security receipts on own loans at the lower value",
+   "plain": "Carry security receipts from own transferred loans at the lower of NAV-based redemption value and the loan's net book value at transfer.",
+   "paras": [
+    "45"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "Provided that when transferors invest in the SRs/PTCs issued by ARCs in respect of the stressed loans transferred by them to the ARC, the transferors shall carry the investment in their books on an ongoing basis, until its transfer or realization, at lower of the redemption value of SRs arrived based on the NAV as above, and the NBV of the transferred stressed loan at the time of transfer."
+  },
+  {
+   "title": "Apply the stricter value above a 10 per cent holding",
+   "plain": "If the bank holds over 10 per cent of the security receipts on its own loans, value them at the lower of NAV value and face value less notional provisions.",
+   "paras": [
+    "46"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(2) face value of the SRs reduced by the notional provisioning rate applicable if the loans had continued on the books of the transferor."
+  },
+  {
+   "title": "Follow the Board plan for old security receipts",
+   "plain": "For security receipts held on September 24, 2021, spread the valuation gap over five years with at least one fifth provided each year under a Board plan.",
+   "paras": [
+    "46"
+   ],
+   "due": "FY 2021-22 to FY 2025-26",
+   "priority": "Medium",
+   "quote": "(3) RCBs concerned shall put in place a board approved plan to ensure that the provisioning made in each of the financial years in compliance of sub-clause (a) above is not less than one fifth of the required provisioning on this count."
+  },
+  {
+   "title": "Treat government guaranteed receipt gains carefully",
+   "plain": "Value government guaranteed security receipts at NAV, deduct unrealised gains from Tier 1 capital, pay no dividends from them, and value leftovers after the guarantee at Rs 1.",
+   "paras": [
+    "47"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(2) However, any unrealized gain recognized in the Profit and Loss Account on account of fair valuation of such investments shall be deducted from Tier 1 capital, and no dividends shall be paid out of such unrealized gains."
+  },
+  {
+   "title": "Fully provide for unredeemed security receipts",
+   "plain": "Treat security receipts not redeemed by the end of the resolution period as loss assets and provide for them in full.",
+   "paras": [
+    "48"
+   ],
+   "due": "End of resolution period",
+   "priority": "High",
+   "quote": "48. SRs/PTCs which are not redeemed as at the end of the resolution period (i.e., five years or eight years as the case may be) shall be treated as loss asset in books of the lender and fully provided for."
+  },
+  {
+   "title": "Keep agency recovery loans on the books",
+   "plain": "Loans handed to an asset reconstruction company only as recovery agent stay on the books and keep being provided for.",
+   "paras": [
+    "50"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The transferors shall continue making provisions for the loan in the normal course."
+  },
+  {
+   "title": "Adopt a Swiss Challenge policy",
+   "plain": "Have a Board policy on when to use the Swiss Challenge method, with a minimum mark-up on the base bid between 5 and 15 per cent.",
+   "paras": [
+    "51"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(2) The policy should also specify the minimum mark-up over the base-bid required for the challenger bid (as specified in Paragraph 53) to be considered by the bank(s), which in any case, shall not be less than five per cent and shall not be more than 15 per cent."
+  },
+  {
+   "title": "Keep an authenticated list of loans for sale",
+   "plain": "Identify stressed loans to be offered for transfer on an ongoing basis and keep an authenticated list of them.",
+   "paras": [
+    "52"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "On an ongoing basis, the bank should identify the stressed loans which will be offered for transfer and an authenticated list of such loans shall be maintained by the lenders."
+  },
+  {
+   "title": "Provide at once if declining the winning bid",
+   "plain": "If the bank does not sell to the winning Swiss Challenge bidder, provide immediately for the higher of the bid discount and the normal provision.",
+   "paras": [
+    "53"
+   ],
+   "due": "Immediately",
+   "priority": "High",
+   "quote": "(ii) If the bank decides not to transfer the loan to winning bidder, the bank will be required to make immediate provision on the account"
+  },
+  {
+   "title": "Record every loan transfer for trade reporting",
+   "plain": "Report each loan transfer to the trade reporting platform once notified, and until then keep a database of transfers with adequate MIS.",
+   "paras": [
+    "55"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "In anticipation of the same, bank shall maintain a database of loan transfer transactions with adequate MIS concerning each transaction till the reporting platform is notified and the related instructions are issued."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "The Reserve Bank issues these Directions under Sections 21 and 35A read with Section 56 of the Banking Regulation Act, 1949, so breaches can draw penalties under that Act.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "A transfer that breaks these rules is treated as never made: the loan stays on the bank's books and the buyer holds capital equal to the full exposure.",
+   "paras": [
+    "23"
+   ]
+  },
+  {
+   "text": "If servicing conditions are not met, the bank must hold capital on the transferred loans as if they were still on its books.",
+   "paras": [
+    "26"
+   ]
+  },
+  {
+   "text": "Action taken and penalties incurred under the repealed instructions continue despite the repeal.",
+   "paras": [
+    "57"
+   ]
+  }
+ ]
+}

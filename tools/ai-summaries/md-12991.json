@@ -1,0 +1,182 @@
+{
+ "code": "md-12991",
+ "summary": [
+  "These Directions set how rural co-operative banks (state and central co-operative banks) treat wilful defaulters and report large defaulters.",
+  "A bank must refuse further credit to wilful defaulters and their linked entities, keep that bar for one year after removal from the list, and refuse finance for new ventures for five years.",
+  "Each month the bank reports large defaulters of ₹1 crore and above, and guarantors who fail to pay, to all credit information companies, and it is responsible for the accuracy of that data.",
+  "During appraisal the bank checks the defaulter lists, and it must monitor the end use of loan funds as part of its loan policy."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Grant no further credit to wilful defaulters or their entities",
+   "plain": "Do not give any additional credit to a person or entity classified as a wilful defaulter by any lender, or to any entity linked with them.",
+   "paras": [
+    "4(1)(i)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(i) No additional credit facility shall be granted by the RCB to the wilful defaulter or any entity with which the wilful defaulter is associated."
+  },
+  {
+   "title": "Keep the credit bar for one year after removal from the list",
+   "plain": "The bar on additional credit continues for one year after the name is removed from the List of Wilful Defaulters.",
+   "paras": [
+    "4(1)(ii)"
+   ],
+   "due": "One year after removal",
+   "priority": "High",
+   "quote": "(ii) The bar on additional credit facility to the wilful defaulter or any entity with which the wilful defaulter is associated shall be effective for a period of one year after the name of the wilful defaulter has been removed from the List of Wilful Defaulters by the lenders."
+  },
+  {
+   "title": "Refuse finance for new ventures for five years after removal",
+   "plain": "Do not finance new ventures of a wilful defaulter or its linked entities for five years after the name is removed from the list.",
+   "paras": [
+    "4(1)(iii)"
+   ],
+   "due": "Five years after removal",
+   "priority": "High",
+   "quote": "(iii) No credit facility shall be granted by the RCB for floating of new ventures to the wilful defaulter or any entity with which the wilful defaulter is associated for a period of five years after the name of wilful defaulter has been removed from the List of Wilful Defaulters by the lenders."
+  },
+  {
+   "title": "Restructure wilful defaulters only under the stressed assets rules",
+   "plain": "Restructuring of a wilful defaulter or a linked entity must follow RBI's stressed asset resolution directions for co-operative banks.",
+   "paras": [
+    "4(1)(iv)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(iv) The restructuring of wilful defaulters or any entity with which a wilful defaulter is associated shall be as per the stipulations"
+  },
+  {
+   "title": "Stop the measures once an entity is no longer linked",
+   "plain": "The penal measures stop applying to an associated entity once it is no longer associated with the wilful defaulter. Associated means subsidiaries, joint ventures and associate companies, or for a person, entities where they are promoter, director or in charge.",
+   "paras": [
+    "4(1)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Provided that the penal provisions mentioned above shall cease to be applicable on the associated entities when they are no longer associated with the wilful defaulters."
+  },
+  {
+   "title": "Report large defaulters to all credit information companies monthly",
+   "plain": "Each month send all credit information companies lists of suit-filed large defaulter accounts and of non-suit-filed accounts classified doubtful or loss, in the Annex I format.",
+   "paras": [
+    "5(1)"
+   ],
+   "due": "Monthly",
+   "priority": "High",
+   "quote": "(ii) a list of non-suit filed accounts of large defaulters whose account has been classified as doubtful or loss (in accordance with the instructions issued by the Reserve Bank from time to time)."
+  },
+  {
+   "title": "Include unapplied interest in the ₹1 crore threshold",
+   "plain": "Count unapplied interest when checking the ₹1 crore large defaulter threshold. For suit-filed accounts, use the amount sued for.",
+   "paras": [
+    "5(2)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(2) For calculating the threshold of ₹1 crore, the unapplied interest, if any, shall also be included. In the case of suit-filed accounts, the threshold shall relate to the amount for which the suits have been filed."
+  },
+  {
+   "title": "Lift the measures after a resolution with change in ownership",
+   "plain": "The penal measures stop for the entity once a resolution plan with change in ownership is carried out under the IBC or RBI's resolution framework.",
+   "paras": [
+    "6(1)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(1) The penal measures as detailed in Paragraph 4 shall not be applicable to such entities / business enterprises after implementation of the resolution plan involving change in ownership, under the IBC or the resolution framework Directions issued by the Reserve Bank."
+  },
+  {
+   "title": "Keep the bars on former promoters and directors after resolution",
+   "plain": "The one-year and five-year bars still apply to former promoters, directors, guarantors and managers, and to entities they are linked with.",
+   "paras": [
+    "6(2)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(2) The penal measures detailed in Paragraph 4 (ii) and (iii) shall continue to apply to the erstwhile promoter(s) / director(s) / guarantor(s) / persons who were in charge and responsible for the management of the affairs of the entity / business enterprise, and to the entities they are associated as a promoter or director or as one in charge and responsible for its management."
+  },
+  {
+   "title": "Take responsibility for accurate reporting and check director details",
+   "plain": "The bank is responsible for correct information sent to credit information companies and must check director details, where possible against the Registrar of Companies database.",
+   "paras": [
+    "7"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(1) The responsibility for reporting correct information and also ensuring the accuracy of facts and figures rests with the reporting RCB."
+  },
+  {
+   "title": "Report guarantors who fail to honour invoked guarantees",
+   "plain": "Report to credit information companies, as large defaulters, guarantors who do not pay when the guarantee is invoked, in the Annex I format.",
+   "paras": [
+    "8"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A RCB shall report to credit information companies the details of guarantors who have failed to honour the commitments thereunder when invoked, as large defaulters."
+  },
+  {
+   "title": "Check the defaulter lists during credit appraisal",
+   "plain": "During appraisal, check whether any director, guarantor or person in charge appears in the large defaulter or wilful defaulter lists using DIN or PAN, and confirm identity from independent sources if names match.",
+   "paras": [
+    "9(1)"
+   ],
+   "due": "At each appraisal",
+   "priority": "High",
+   "quote": "(ii) In case of any doubt arising on account of identical names, the RCB shall use independent sources for confirmation of the identity of directors rather than seeking a declaration from the borrowing company."
+  },
+  {
+   "title": "Monitor end use of funds and get borrower certificates",
+   "plain": "Closely monitor how loan funds are used, get end use certificates from borrowers, and consider legal action, including criminal action, for false certificates.",
+   "paras": [
+    "9(2)(i)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(i) A RCB shall closely monitor the end-use of funds and obtain certificates from borrowers certifying that the funds have been utilised for the purpose for which they were obtained."
+  },
+  {
+   "title": "Put end use monitoring measures in the loan policy",
+   "plain": "Include end use requirements in the loan policy, such as scrutiny of progress reports, inspection of charged assets, review of books and no-lien accounts, unit visits, stock audits and management audit of the credit function.",
+   "paras": [
+    "9(2)(ii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(ii) The requirements and related appropriate measures in ensuring the end-use of funds by a RCB shall form a part of its loan policy document."
+  },
+  {
+   "title": "Do your own due diligence beyond CA certificates",
+   "plain": "Do not rely only on Chartered Accountant certificates. Strengthen credit risk management and internal controls, and limit short-term corporate and clean loans to borrowers of proven integrity.",
+   "paras": [
+    "9(2)(iii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(iii) A RCB must not just depend on the certificates issued by the Chartered Accountants for ensuring end use of funds but also strengthen their credit risk management system and internal controls to enhance the quality of their loan portfolio."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "This direction is issued under Sections 21 and 35A read with Section 56 of the Banking Regulation Act and Section 11 of the Credit Information Companies (Regulation) Act, so breaches can lead to action by RBI under those laws.",
+   "paras": [
+    "Preamble"
+   ]
+  },
+  {
+   "text": "If a borrower gives a false end use certificate, the bank should consider legal proceedings against the borrower, including criminal proceedings where needed.",
+   "paras": [
+    "9(2)(i)"
+   ]
+  },
+  {
+   "text": "Penalties and proceedings for breaches of the repealed instructions continue as if they had not been repealed.",
+   "paras": [
+    "10(2)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,639 @@
+{
+ "code": "md-12995",
+ "summary": [
+  "These Directions set how a rural co-operative bank classifies, values and runs its investment portfolio.",
+  "Investments are either Permanent, capped at 50 per cent outside government securities, or Current, which are marked to market at least monthly with depreciation provided.",
+  "Non-SLR investments are limited to listed rated instruments within 10 per cent of deposits, with tight caps on unlisted securities, co-operative shares and any one broker.",
+  "Banks need strict dealing controls, concurrent audit, half-yearly Board reviews and NABARD returns, and an Investment Fluctuation Reserve of at least 5 per cent of Current investments."
+ ],
+ "whatChanged": "An amendment of May 18, 2026 replaced the minimum Investment Fluctuation Reserve rule, which now requires at least 5 per cent of Current category investments, assessed yearly on book value at the balance sheet date.",
+ "obligations": [
+  {
+   "title": "Adopt a Board-approved investment policy",
+   "plain": "Adopt a full investment policy approved by the Board, covering objectives, eligible securities, dealing authority, exposure limits, controls, valuation, reporting and non-SLR risk limits.",
+   "paras": [
+    "6",
+    "14"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(1) An RCB shall adopt a comprehensive Investment Policy duly approved by the Board."
+  },
+  {
+   "title": "Do not deal for portfolio management clients",
+   "plain": "Do not undertake any transactions on behalf of portfolio management scheme clients.",
+   "paras": [
+    "15"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "15. An RCB shall not undertake any transactions on behalf of Portfolio Management Scheme (PMS) clients."
+  },
+  {
+   "title": "Analyse investments like loans, with your own rating",
+   "plain": "Give investment proposals the same credit analysis as loans and do your own internal rating, even for rated issues.",
+   "paras": [
+    "16"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An RCB shall make its own internal credit analysis and credit rating even in respect of rated issues and shall not entirely rely on the ratings of external credit rating agencies."
+  },
+  {
+   "title": "Track issuers' financial position regularly",
+   "plain": "Keep a strong internal rating system that tracks issuers quarterly or half-yearly to catch rating migration.",
+   "paras": [
+    "17"
+   ],
+   "due": "Quarterly or half-yearly",
+   "priority": "Medium",
+   "quote": "17. An RCB shall ensure robust internal credit rating systems, including a mechanism for regular (quarterly or half-yearly) tracking of the financial position of the issuer to ensure continuous monitoring of the rating migration of the issuers / issues."
+  },
+  {
+   "title": "Settle as prescribed and hold securities in demat form",
+   "plain": "Settle securities trades as the regulator prescribes and hold all investments only in dematerialised form.",
+   "paras": [
+    "18",
+    "19"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "19. An RCB shall hold its investments in securities only in dematerialised form."
+  },
+  {
+   "title": "Classify investments as Current or Permanent at purchase",
+   "plain": "Put the whole portfolio into Current or Permanent categories, deciding and recording the category at acquisition.",
+   "paras": [
+    "20",
+    "21"
+   ],
+   "due": "At acquisition",
+   "priority": "High",
+   "quote": "21. An RCB shall decide the category of the investment at the time of acquisition and the decision shall be recorded on the investment proposal."
+  },
+  {
+   "title": "Keep Permanent investments within 50 per cent",
+   "plain": "Permanent category holdings, meant to be held to maturity, cannot exceed 50 per cent of total investments, though government securities are outside this cap. Only SLR securities and older non-SLR holdings qualify.",
+   "paras": [
+    "22",
+    "23",
+    "24"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "23. Investments under Permanent Category shall not exceed 50 per cent of an RCB's total investments."
+  },
+  {
+   "title": "Move profit on sale of Permanent investments to Capital Reserve",
+   "plain": "Take profit on selling Permanent investments to Profit and Loss, then appropriate it, net of taxes and statutory reserve transfers, to Capital Reserve.",
+   "paras": [
+    "25"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "25. Profit on sale of investments from Permanent Category shall be first taken to the Profit & Loss Account and thereafter shall be appropriated to the 'Capital Reserve Account'."
+  },
+  {
+   "title": "Classify all non-SLR investments as Current",
+   "plain": "All non-SLR investments made from July 14, 2016 go into the Current category.",
+   "paras": [
+    "26"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Provided that all investments in non-SLR securities from July 14, 2016, shall be classified under ‘Current’ category."
+  },
+  {
+   "title": "Shift categories only once a year with Board approval",
+   "plain": "Shift investments to or from Permanent only once a year, at the start of the accounting year, with Board approval, recognising any loss before moving to Permanent.",
+   "paras": [
+    "7",
+    "28",
+    "29"
+   ],
+   "due": "Start of the accounting year",
+   "priority": "High",
+   "quote": "28. An RCB shall have the option to shift investments to / from Permanent Category with the approval of the Board once a year."
+  },
+  {
+   "title": "Value Permanent investments at cost and amortise premium",
+   "plain": "Value Permanent investments at cost, amortising any premium over the remaining maturity and ignoring any discount.",
+   "paras": [
+    "30",
+    "31"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(1) Where the cost price is higher than the face value, the premium shall be amortized over the remaining period of maturity of the security."
+  },
+  {
+   "title": "Mark Current investments to market at least monthly",
+   "plain": "Mark each Current security to market at least monthly, provide for net depreciation and ignore net appreciation.",
+   "paras": [
+    "32",
+    "33",
+    "34"
+   ],
+   "due": "Monthly",
+   "priority": "High",
+   "quote": "32. The individual scrip in the Current Category will be marked to market at monthly or more frequent intervals."
+  },
+  {
+   "title": "Value securities using FBIL and approved prices",
+   "plain": "Use FBIL prices for quoted and unquoted government securities, add 25 basis points for other approved securities, and use approved trading platform or FIMMDA prices where FBIL has none.",
+   "paras": [
+    "35",
+    "36",
+    "37",
+    "38"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "38. Other approved securities shall be valued applying the YTM method by marking it up by 25 basis points above the yields of the Central Government Securities of equivalent maturity put out by FBIL."
+  },
+  {
+   "title": "Value unquoted bonds with a credit mark-up",
+   "plain": "Value unquoted bonds on yield to maturity at least 50 basis points over government yields, never lower for unrated bonds, and provide for bonds in arrears without set-off.",
+   "paras": [
+    "39"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(1) The rate used for the YTM for rated debentures / bonds should be, at least, 50 basis points above the rate applicable to a Government of India bond of equivalent maturity."
+  },
+  {
+   "title": "Provide fully for shares of failed co-operatives",
+   "plain": "Value co-operative shares at face value only where dividends come regularly. Provide fully where the society is in liquidation or pays no dividend, and value at ₹1 where its finances are unknown.",
+   "paras": [
+    "40"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "In such cases, the RCB shall make full provision in respect of its investments in shares of such co-operative institutions."
+  },
+  {
+   "title": "Value mutual fund units, CPs, CDs and zero coupon bonds as set",
+   "plain": "Value mutual fund units at quote, repurchase price or NAV, CPs and CDs at carrying cost, and zero coupon bonds at carrying cost marked to market or present value.",
+   "paras": [
+    "41",
+    "42",
+    "43"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Commercial papers and Certificate of Deposits shall be valued at the carrying cost."
+  },
+  {
+   "title": "Deal in government securities through SGL or Gilt accounts",
+   "plain": "Transact in government securities only through an SGL account or a Gilt account with an eligible CSGL holder.",
+   "paras": [
+    "45"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "45. Transactions in Government Securities shall be done through either Subsidiary General Ledger (SGL) account or Gilt account opened with entities eligible to open Constituent Subsidiary General Ledger (CSGL) account with RBI."
+  },
+  {
+   "title": "Use only eligible counterparties for OTC government securities deals",
+   "plain": "Deal directly with eligible regulated counterparties such as primary dealers, financial institutions, insurers, mutual funds and provident funds, and check prices with other banks or dealers.",
+   "paras": [
+    "47"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Preference should be given to direct deals with such counter parties."
+  },
+  {
+   "title": "Keep one gilt account and a linked funds account",
+   "plain": "Do not hold both SGL and gilt accounts unless permitted, keep only one gilt account, and link a designated funds account to it.",
+   "paras": [
+    "49",
+    "50",
+    "51",
+    "52"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "50. An RCB shall not maintain more than one gilt account."
+  },
+  {
+   "title": "Settle government securities trades through NDS-OM and CCIL",
+   "plain": "Report or conclude SGL and gilt trades on NDS-OM and settle them through CCIL.",
+   "paras": [
+    "53",
+    "54"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "53. For transactions through SGL / gilt accounts, an RCB shall report / conclude transactions on NDS-OM and clear / settle them through CCIL as central counterparty."
+  },
+  {
+   "title": "Report SGL delivery defaults to RBI at once",
+   "plain": "Report any failed delivery of securities or funds in an SGL deal to RBI's Public Debt Office immediately. SGL bouncing draws penalties.",
+   "paras": [
+    "55"
+   ],
+   "due": "Immediately",
+   "priority": "High",
+   "quote": "55. Any default in delivery of security / funds in an SGL sale / purchase transaction, even if completed through the securities / funds shortage handling procedure of CCIL, shall be reported to Public Debt Office (PDO), RBI immediately."
+  },
+  {
+   "title": "Do not short sell securities",
+   "plain": "Never hold an oversold position in any security.",
+   "paras": [
+    "59"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "59. An RCB shall not undertake short sale transactions, i.e., it shall not hold an oversold position in any security."
+  },
+  {
+   "title": "Follow the conditions for retailing government securities",
+   "plain": "A scheduled state co-operative bank may sell government securities to non-bank clients only at market rates, from securities it holds, with deductions from SLR assets, auditor review and internal controls.",
+   "paras": [
+    "60"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(3) No sale of Government Securities shall be effected by a bank unless it hold securities in its SGL / CSGL Account"
+  },
+  {
+   "title": "Set up controls before trading government securities on exchanges",
+   "plain": "If trading on exchanges, cover it in the investment policy, set up controls, IT and risk systems, use only SEBI-registered authorised brokers and get end-of-day contract notes.",
+   "paras": [
+    "61",
+    "62",
+    "63",
+    "64",
+    "65"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A valid contract note indicating the time of execution shall be obtained from the broker at end of day."
+  },
+  {
+   "title": "Hold securities before trading and treat failures as SGL bouncing",
+   "plain": "Have the securities in SGL or demat before trading, follow up delays, and treat settlement failures on exchanges as SGL bouncing.",
+   "paras": [
+    "66",
+    "67",
+    "68"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "68. Any settlement failure on account of non-delivery of securities / non- availability of clear funds shall be treated as SGL bouncing and the current penalties in respect of SGL bouncing shall be applicable."
+  },
+  {
+   "title": "Invest in non-SLR instruments only as permitted",
+   "plain": "Non-SLR investments are limited to A-rated bonds, A2-rated CPs and eligible CDs, debt and money market funds, specified infrastructure companies, NABARD's shared service entity and local co-operative society shares.",
+   "paras": [
+    "69"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(1) \"A\" or equivalent and higher rated corporate bonds"
+  },
+  {
+   "title": "Avoid prohibited non-SLR instruments",
+   "plain": "Do not invest in perpetual debt, equity or other non-debt mutual funds, most instruments under one year, or equity of all India financial institutions.",
+   "paras": [
+    "70"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(4) Equity of All India Financial Institutions (AIFIs)."
+  },
+  {
+   "title": "Keep non-SLR investments within 10 per cent of deposits",
+   "plain": "Total non-SLR investments must stay within 10 per cent of total deposits as on March 31 of the previous year.",
+   "paras": [
+    "71"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "71. Investments in non-SLR securities shall be limited to 10 per cent of the RCB’s total deposits as on March 31st of the previous year."
+  },
+  {
+   "title": "Keep unlisted non-SLR securities within 10 per cent",
+   "plain": "Unlisted non-SLR securities must meet the minimum rating and stay within 10 per cent of non-SLR holdings. On a breach, make no new non-SLR investments until back within the limit.",
+   "paras": [
+    "72"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "In case such investments included under unlisted non-SLR securities lead to a breach of 10 per cent limit, the RCB shall not make further investments in non-SLR securities (both primary and secondary market) till such time its investment in unlisted non-SLR securities comes within the limit of 10 per cent."
+  },
+  {
+   "title": "Limit and plan retirement of co-operative society shares",
+   "plain": "Co-operative shares are capped at 2 per cent of owned funds and 5 per cent of any one society's capital, held only where by-laws allow retirement over 10 equal yearly instalments. Some holdings are exempt.",
+   "paras": [
+    "73",
+    "74"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(1) The total investments of an RCB in the shares of co-operative institutions shall not exceed 2 per cent of its owned funds (paid-up share capital and reserves)."
+  },
+  {
+   "title": "Cap shared service entity investment at five per cent of owned funds",
+   "plain": "Investment in the share capital of NABARD's shared service entity is limited to five per cent of owned funds.",
+   "paras": [
+    "69(5)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Provided that the investment by an StCB / CCB in the share capital of SSE shall be restricted to five per cent of its owned funds (paid-up share capital and reserves)."
+  },
+  {
+   "title": "Apply counterparty exposure limits to non-SLR investments",
+   "plain": "All non-SLR investments count toward single and group counterparty exposure limits.",
+   "paras": [
+    "75"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "75. All non-SLR investments shall be subject to the prescribed prudential single / group counter party exposure limits."
+  },
+  {
+   "title": "Report and settle OTC corporate bond trades properly",
+   "plain": "Execute listed bond trades as SEBI requires, report OTC secondary trades on an exchange within fifteen minutes and settle them through an approved clearing corporation.",
+   "paras": [
+    "78",
+    "79",
+    "80"
+   ],
+   "due": "Within 15 minutes of trade",
+   "priority": "High",
+   "quote": "79. All the secondary market OTC trades in corporate bonds shall be reported within fifteen minutes of the trade on any of the exchanges."
+  },
+  {
+   "title": "Have the Board review non-SLR investments half-yearly",
+   "plain": "The Board ensures risk systems for non-SLR investments and reviews business, limit compliance, rating migration and non-performing investments at least every half year.",
+   "paras": [
+    "8",
+    "9",
+    "81",
+    "82"
+   ],
+   "due": "Half-yearly",
+   "priority": "High",
+   "quote": "82. The Board shall review the following aspects of non-SLR investment at least on a half yearly interval"
+  },
+  {
+   "title": "Do not use non-SLR investments to fund barred purposes",
+   "plain": "Do not route credit for purposes RBI prohibits through non-SLR investments.",
+   "paras": [
+    "83"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "83. An RCB shall ensure that credit facilities for activities / purposes precluded by RBI regulations are not financed through investment in non-SLR securities."
+  },
+  {
+   "title": "Do not lend to or deposit with State Governments",
+   "plain": "Do not place deposits with or lend to State Governments.",
+   "paras": [
+    "85"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "85. An RCB shall not deploy its funds in deposits with or loans to the State Governments as doing so tantamount to indirect loaning to the State Governments which is not the function of co-operative bank."
+  },
+  {
+   "title": "Do not place surplus funds with city co-operative banks",
+   "plain": "Do not keep surplus funds as deposits with city co-operative banks, as this counts as an unsecured advance to them.",
+   "paras": [
+    "86"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "86. An RCB shall desist from placing its surplus funds as deposits with an Urban Co-operative Bank (UCB) as that tantamount to granting unsecured advances to a UCB."
+  },
+  {
+   "title": "Separate dealing, settlement, control and accounting",
+   "plain": "Keep trading, settlement, monitoring and accounting functionally separate, and separate own-account and client back offices.",
+   "paras": [
+    "87",
+    "88",
+    "89"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "88. There shall be a clear functional separation of (a) trading, (b) settlement, (c) monitoring and control, and (d) accounting."
+  },
+  {
+   "title": "Use numbered deal slips and update books independently",
+   "plain": "Prepare a serially numbered deal slip for every deal with full details, track confirmations, and update books only after checking contract notes and confirmations.",
+   "paras": [
+    "90",
+    "91"
+   ],
+   "due": "Every deal",
+   "priority": "High",
+   "quote": "90. Deal slips shall be prepared for every transaction entered into."
+  },
+  {
+   "title": "Verify physical securities and reconcile with RBI's records",
+   "plain": "Keep any physical securities in joint custody with quarterly independent checks, and reconcile government securities with the Public Debt Office at least quarterly.",
+   "paras": [
+    "92",
+    "93"
+   ],
+   "due": "Quarterly",
+   "priority": "High",
+   "quote": "93. Balances of Government Securities as per RCB's books shall be reconciled at least at quarterly intervals with the balances in the books of the PDO."
+  },
+  {
+   "title": "Report investment transactions to top management weekly",
+   "plain": "Report securities deals, SGL bouncing and a review of transactions to top management every week.",
+   "paras": [
+    "94"
+   ],
+   "due": "Weekly",
+   "priority": "Medium",
+   "quote": "94. There shall be a system for reporting transactions to Top Management on a weekly basis which shall include the details of transactions in securities, details of SGL bouncing, and a review of investment transactions undertaken during the period."
+  },
+  {
+   "title": "Limit brokers to bringing parties together",
+   "plain": "Brokers only bring parties together, get no power of attorney and have no part in settlement. Keep broker-wise records and never deal in physical securities through a broker.",
+   "paras": [
+    "96",
+    "97",
+    "98",
+    "99"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An RCB shall not give power of attorney or any other authorisation to the brokers / intermediaries to deal on its behalf in the money and securities markets."
+  },
+  {
+   "title": "Do not use brokers for inter-bank deals",
+   "plain": "Do not use brokers in inter-bank transactions, except securities trades among these banks through stock exchange members.",
+   "paras": [
+    "100"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "100. An RCB shall not engage services of any broker in inter-bank transactions."
+  },
+  {
+   "title": "Keep a Board-approved broker panel reviewed yearly",
+   "plain": "Keep a panel of approved brokers, chosen on SEBI registration, exchange membership, experience and reputation, and review it at least yearly.",
+   "paras": [
+    "10",
+    "101",
+    "102"
+   ],
+   "due": "Annually",
+   "priority": "Medium",
+   "quote": "101. An RCB shall, subject to approval of its Board, prepare a panel of approved brokers which shall be reviewed annually, or more often if so warranted."
+  },
+  {
+   "title": "Keep each broker within 5 per cent of brokered deals",
+   "plain": "Deals through any one broker must stay within 5 per cent of yearly brokered deals. Record reasons for any breach and tell the Board afterwards.",
+   "paras": [
+    "11",
+    "103"
+   ],
+   "due": "Each financial year",
+   "priority": "High",
+   "quote": "(4) If for any reason it becomes necessary to exceed the aggregate limit for any broker, the RCB shall record in writing the specific reasons for such breach and the Board shall be informed post facto."
+  },
+  {
+   "title": "Put treasury deals under monthly concurrent audit",
+   "plain": "Treasury and broker deals get concurrent audit, reported monthly to the chief executive, including checks on broker limits.",
+   "paras": [
+    "104",
+    "105",
+    "106(2)"
+   ],
+   "due": "Monthly",
+   "priority": "High",
+   "quote": "104. Treasury transactions shall be separately subjected to concurrent audit and the results of their audit shall be placed before the Chief Executive of the RCB once every month."
+  },
+  {
+   "title": "Certify investment holdings to NABARD each quarter",
+   "plain": "Auditors certify that reported investments are actually held, and the certificate goes to NABARD within 30 days of each quarter end.",
+   "paras": [
+    "106(1)"
+   ],
+   "due": "Within 30 days of quarter end",
+   "priority": "High",
+   "quote": "Explanation: The above Certificate shall be submitted to concerned Regional Office of NABARD within 30 days from the end of the relevant quarter."
+  },
+  {
+   "title": "Cover securities deals in internal audit",
+   "plain": "Internal audit checks securities transactions on an ongoing basis, reports gaps to top management and checks reconciliations with RBI's records.",
+   "paras": [
+    "107",
+    "108"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "107. The internal audit shall cover the transactions in securities on an ongoing basis, monitor compliance with the laid down management policies / prescribed procedures and report the deficiencies directly to the Top Management."
+  },
+  {
+   "title": "Place a half-yearly portfolio review before the Board",
+   "plain": "Review the investment portfolio as on March 31 and September 30 and place it before the Board by end-May and end-November.",
+   "paras": [
+    "12",
+    "109"
+   ],
+   "due": "By end-May and end-November",
+   "priority": "High",
+   "quote": "109. An RCB shall undertake a half-yearly review of its investment portfolio as on March 31st and September 30th and place the same before its Board within two months, i.e., by end-May and end-November."
+  },
+  {
+   "title": "File the half-yearly investment review return with NABARD",
+   "plain": "File the Half-Yearly Review of Investment Portfolio return on NABARD's ENSURE portal by June 15 and December 15.",
+   "paras": [
+    "110"
+   ],
+   "due": "By June 15 and December 15",
+   "priority": "High",
+   "quote": "110. A return on ‘Half-Yearly Review of Investment Portfolio’ shall be submitted through the ENSURE portal of NABARD by June 15 and December 15 respectively"
+  },
+  {
+   "title": "Recognise investment income on the right basis",
+   "plain": "Accrue interest on regularly serviced bonds and declared dividends, book mutual fund income on cash, expense broken period interest, and expense acquisition costs on Current investments.",
+   "paras": [
+    "111",
+    "112",
+    "113",
+    "114"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "112. Income from units of mutual funds (debt mutual funds and money market mutual funds) shall be booked on cash basis."
+  },
+  {
+   "title": "Maintain an Investment Fluctuation Reserve of at least 5 per cent",
+   "plain": "Keep an IFR of at least 5 per cent of Current investments, checked yearly on balance sheet values, built from realised gains and net profit, and optionally up to 10 per cent with Board approval.",
+   "paras": [
+    "13",
+    "115"
+   ],
+   "due": "Annually at balance sheet date",
+   "priority": "High",
+   "quote": "An RCB shall maintain IFR of not less than 5 per cent of its investment portfolio classified under the Current Category."
+  },
+  {
+   "title": "Account for depreciation reserve and IFR transfers as set",
+   "plain": "Show depreciation provisions as an Investment Depreciation Reserve and move matching amounts between IFR and Profit and Loss as set out, below the line.",
+   "paras": [
+    "115(4)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "i The provisions held on account of depreciation in the value of investments held under Current Category shall be shown as ‘Investment Depreciation Reserve (IDR)’."
+  },
+  {
+   "title": "Draw down IFR only within the conditions",
+   "plain": "IFR above 5 per cent may be drawn down freely. Below 5 per cent, draw down only to meet minimum Tier 1 capital and within the year's excess of MTM provisions over sale profits.",
+   "paras": [
+    "116"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "ii The amount drawn down shall not exceed the amount by which the MTM provisions made during the aforesaid year exceed the net profit on sale of investments during the same year."
+  },
+  {
+   "title": "Classify non-performing investments and stop income on them",
+   "plain": "Treat a bond as non-performing when dues are unpaid over 90 days, and also equity valued at ₹1 or any issuer's securities where its loan is NPA. Stop booking income and provide without set-off.",
+   "paras": [
+    "117",
+    "118"
+   ],
+   "due": "More than 90 days unpaid",
+   "priority": "High",
+   "quote": "The RCB should not set-off the depreciation requirement in respect of these non-performing securities against the appreciation in respect of other performing securities."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "The Reserve Bank issues these Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949, so breaches can draw penalties under that Act.",
+   "paras": [
+    "Preamble"
+   ]
+  },
+  {
+   "text": "SGL bouncing, including exchange settlement failures, makes the bank liable to pay RBI's SGL bouncing penalties.",
+   "paras": [
+    "55",
+    "68"
+   ]
+  },
+  {
+   "text": "Breaching the unlisted non-SLR limit bars any new non-SLR investment until the bank is back within the limit.",
+   "paras": [
+    "72"
+   ]
+  },
+  {
+   "text": "Action taken and penalties incurred under the repealed investment instructions continue despite the repeal.",
+   "paras": [
+    "120"
+   ]
+  }
+ ]
+}

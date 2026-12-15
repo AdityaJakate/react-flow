@@ -1,0 +1,369 @@
+{
+ "code": "md-12986",
+ "summary": [
+  "These directions set out how rural co-operative banks (state and central co-operative banks) must manage the risks when they hand financial services work to outside service providers.",
+  "They apply to all rural co-operative banks and came into force on November 28, 2025. Services unrelated to banking, such as courier, catering, housekeeping and security, are outside their scope.",
+  "Core functions such as policy making, internal audit, compliance, KYC, credit sanction and investment management cannot be outsourced, and the bank stays fully responsible for its providers and agents.",
+  "No prior approval from RBI or NABARD is needed, but each outsourcing needs a Board-approved policy, due diligence, a written agreement with access and audit rights, yearly audits and reviews, and a tested continuity plan.",
+  "Data breaches must be reported to RBI and NABARD at once, an annual compliance certificate goes to NABARD, and complaints about outsourced services remain the bank's job, with a 30-day reply limit."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Do not outsource core management functions",
+   "plain": "Never outsource policy making, internal audit and compliance, KYC compliance, credit sanction or investment management. Experts, including former staff, may be hired on contract for internal audit only under the listed safeguards.",
+   "paras": [
+    "11"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An RCB which chooses to outsource financial services shall however not outsource core management functions including policy formulation, Internal Audit and compliance, compliance with KYC norms, credit sanction, and management of investment portfolio."
+  },
+  {
+   "title": "Put in place a Board-approved outsourcing policy",
+   "plain": "Before outsourcing any financial service, adopt a Board-approved policy covering how activities and providers are chosen, what counts as material outsourcing, delegation of authority, and monitoring.",
+   "paras": [
+    "9",
+    "16"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An RCB intending to outsource any of its financial services shall put in place a comprehensive Board-approved outsourcing policy, the coverage of which is indicated in paragraph 16."
+  },
+  {
+   "title": "Set up a Board framework for outsourcing risk",
+   "plain": "The Board must approve a framework to judge the risks and materiality of all outsourcing, set approval authorities, decide on material outsourcing and review the framework regularly.",
+   "paras": [
+    "10"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Board shall be responsible for putting in place a framework to evaluate the risks and materiality of all existing and prospective outsourcing arrangements, laying down appropriate approval authorities depending on risks and materiality, and undertaking regular review."
+  },
+  {
+   "title": "Make sure outsourced activities are internally audited",
+   "plain": "The Board must make sure a robust internal audit of all outsourced financial activities is in place and must monitor it.",
+   "paras": [
+    "10(viii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "ensuring that a robust system of internal audit of all outsourced financial activities is put in place and monitoring the same"
+  },
+  {
+   "title": "Send NABARD an annual outsourcing compliance certificate",
+   "plain": "Each year send NABARD an Annual Compliance Certificate listing outsourcing contracts, audit frequency, major audit findings and the action taken.",
+   "paras": [
+    "10(ix)"
+   ],
+   "due": "Yearly",
+   "priority": "High",
+   "quote": "ensuring submission of an Annual Compliance Certificate giving the particulars of contracts for outsourcing of financial services, the prescribed periodicity of audit by internal / external auditor, major findings of the audit, and action taken, to NABARD."
+  },
+  {
+   "title": "Stay responsible for providers and agents",
+   "plain": "Outsourcing does not reduce the bank's duties. The bank answers for its service providers, including business correspondents and their sub-agents, and must keep ultimate control.",
+   "paras": [
+    "8",
+    "13"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An RCB shall, therefore, be responsible for the actions of its service provider including Business Correspondent (BC) and its retail outlets / sub-agents and the confidentiality of information pertaining to the customers that is available with the service provider."
+  },
+  {
+   "title": "Keep outsourcing open to RBI and NABARD oversight",
+   "plain": "No prior approval is needed, but outsourcing arrangements are open to on-site and off-site checks by RBI and NABARD and must not stand in the way of their supervision.",
+   "paras": [
+    "12",
+    "14(ii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "However, such arrangements shall be subject to on-site / off-site monitoring and inspection / scrutiny, by RBI / NABARD."
+  },
+  {
+   "title": "Make sure outsourcing does not weaken controls",
+   "plain": "Check all relevant laws in due diligence and make sure outsourcing does not weaken internal control, conduct or reputation, and that providers work to the bank's own standard of care.",
+   "paras": [
+    "14"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "outsourcing would not result in the compromise or weakening of an RCB’s internal control, business conduct, or reputation"
+  },
+  {
+   "title": "Avoid providers owned by insiders",
+   "plain": "Do not use a service provider owned or controlled by a director, officer or employee of the bank, or by their relatives.",
+   "paras": [
+    "14(vi)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "the service provider shall not be owned or controlled by any director or officer / employee of the RCB or their relatives having the same meaning as assigned under Companies Act, 2013 and the Rules framed thereunder, as amended from time to time."
+  },
+  {
+   "title": "File CTRs and STRs for outsourced customer activity",
+   "plain": "The bank must file cash and suspicious transaction reports with FIU for customer activities that its providers carry out.",
+   "paras": [
+    "15"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An RCB shall be responsible for filing Currency Transactions Reports (CTRs) and Suspicious Transactions Reports (STRs) to FIU or any other competent authority in respect of its customer related activities carried out by the service provider."
+  },
+  {
+   "title": "Give senior management its outsourcing duties",
+   "plain": "The MD or CEO and senior management must assess outsourcing risks, build the policy and procedures, report material risks to the Board, test contingency plans and arrange independent review.",
+   "paras": [
+    "17"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "evaluating the risks and materiality of all existing and prospective outsourcing, based on the framework approved by the Board"
+  },
+  {
+   "title": "Assess the key outsourcing risks",
+   "plain": "Before outsourcing, assess and guard against strategic, reputation, compliance, operational, legal, exit, counterparty, country, contractual and concentration risks.",
+   "paras": [
+    "18"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An RCB shall evaluate and guard against the following key risks when entering into outsourcing arrangements"
+  },
+  {
+   "title": "Protect customer data held by providers",
+   "plain": "Give providers access to customer data only on a need-to-know basis, check their security practices regularly, require them to disclose breaches and keep the bank's data separate from other clients'.",
+   "paras": [
+    "19",
+    "20",
+    "21",
+    "22",
+    "23"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Access to customer information by a service provider or its staff shall be on a ‘need to know’ basis, i.e., limited to those areas where the information is required in order to perform the outsourced function."
+  },
+  {
+   "title": "Tell RBI and NABARD at once about a data breach",
+   "plain": "Report any security breach or leak of confidential customer information to RBI and NABARD immediately. The bank is liable to customers for any damage.",
+   "paras": [
+    "24"
+   ],
+   "due": "Immediately",
+   "priority": "High",
+   "quote": "An RCB shall immediately notify RBI / NABARD in the event of breach of security and leakage of confidential customer related information."
+  },
+  {
+   "title": "Do due diligence on providers",
+   "plain": "Before signing or renewing, check the provider's finances, operations, legal standing, reputation, track record, security, continuity planning and concentration risk.",
+   "paras": [
+    "25",
+    "26"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An RCB shall perform appropriate due diligence while considering or renewing an outsourcing arrangement, to assess the capability of the service provider to comply with obligations in the outsourcing agreement on an ongoing basis."
+  },
+  {
+   "title": "Get independent reviews and check system fit",
+   "plain": "Where possible, get independent reviews and market feedback on the provider, and check that its systems and service standards fit the bank's.",
+   "paras": [
+    "27",
+    "28"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Where possible, an RCB shall obtain independent reviews and market feedback on the service provider to supplement the findings of its own due diligence."
+  },
+  {
+   "title": "Sign a written agreement vetted by legal counsel",
+   "plain": "Put every outsourcing arrangement in a written agreement checked by the bank's legal counsel, keeping enough control and the right to step in, and stating the legal relationship.",
+   "paras": [
+    "29"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An RCB shall ensure that the terms and conditions governing the outsourcing arrangement are carefully defined in written agreements and vetted by the RCB’s legal counsel on their legal effect and enforceability."
+  },
+  {
+   "title": "Include the required clauses in the agreement",
+   "plain": "The agreement must cover service levels, the bank's access to records, monitoring, consent for subcontractors, confidentiality, continuity plans, audit rights, access and inspection rights for RBI and NABARD, and termination.",
+   "paras": [
+    "30"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "access by the RCB to all books, records, and information relevant to the outsourced activity available with the service provider"
+  },
+  {
+   "title": "Allow NABARD to inspect service providers",
+   "plain": "The agreement must give NABARD the right to inspect a service provider and its books, and give RBI or NABARD access to the bank's records held by the provider.",
+   "paras": [
+    "30(viii)",
+    "30(ix)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "right of the NABARD to cause an inspection of a service provider of an RCB and its books and accounts by one or more of its officers or employees or other authorised persons"
+  },
+  {
+   "title": "Approve and review any subcontracting",
+   "plain": "Providers may use subcontractors only with the bank's prior consent, and the bank must first check that the subcontracting meets these directions.",
+   "paras": [
+    "30(iv)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Before according the consent, an RCB shall review the subcontracting arrangement and ensure that these arrangements are compliant with these Directions"
+  },
+  {
+   "title": "Set up a structure to monitor outsourcing",
+   "plain": "Have a management structure that monitors and controls outsourced activities, backed by provisions in the agreements.",
+   "paras": [
+    "31"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An RCB shall have in place a management structure to monitor and control its outsourced activities and shall ensure that outsourcing agreements with service providers contain provisions to address the same."
+  },
+  {
+   "title": "Keep a central record of material outsourcing",
+   "plain": "Keep an up-to-date central record of all material outsourcing for the Board and senior management, and place half-yearly reviews before the Board.",
+   "paras": [
+    "10(vii)",
+    "32"
+   ],
+   "due": "Half-yearly",
+   "priority": "Medium",
+   "quote": "The records shall be updated promptly, and half yearly reviews shall be placed before the Board."
+  },
+  {
+   "title": "Audit outsourcing arrangements at least yearly",
+   "plain": "Have internal or external auditors check, at least once a year, how well the bank manages its outsourcing risks and complies with these directions.",
+   "paras": [
+    "33"
+   ],
+   "due": "Yearly",
+   "priority": "High",
+   "quote": "Regular audits, at least annually, by either the internal auditors or external auditors of an RCB shall assess the adequacy of the risk management practices adopted in overseeing and managing the outsourcing arrangement, the RCB’s compliance with its risk management framework, and the requirements of these Directions."
+  },
+  {
+   "title": "Review each provider's condition at least yearly",
+   "plain": "At least once a year, review each provider's financial and operational health and flag any drop in performance, confidentiality, security or continuity readiness.",
+   "paras": [
+    "34"
+   ],
+   "due": "Yearly",
+   "priority": "Medium",
+   "quote": "An RCB shall, at least on an annual basis, review the financial and operational condition of the service provider to assess its ability to continue to meet its outsourcing obligations."
+  },
+  {
+   "title": "Reconcile transactions with providers",
+   "plain": "Where services involve reconciling transactions with a provider or its subcontractors, follow RBI's guidelines on reconciliation in cash management outsourcing.",
+   "paras": [
+    "35"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Certain services might involve reconciliation of transaction between an RCB, its service provider, its subcontractors."
+  },
+  {
+   "title": "Make sure providers test business continuity plans",
+   "plain": "Require providers to have and test business continuity and recovery plans, with joint testing considered at least once a year, and plan for other providers or bringing work back in-house.",
+   "paras": [
+    "36",
+    "37"
+   ],
+   "due": "Yearly",
+   "priority": "High",
+   "quote": "It shall ensure that the service provider periodically tests the Business Continuity and Recovery Plan and may also consider joint testing and recovery exercises with its service provider at mutually agreed frequency, but at least annually."
+  },
+  {
+   "title": "Be able to recover data and keep control on exit",
+   "plain": "Make sure the bank's data and assets held by a provider can be taken back, deleted or destroyed if the agreement ends, and keep enough control to carry on if the provider fails.",
+   "paras": [
+    "38",
+    "39"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An RCB shall ensure that its service providers are able to isolate the RCB’s information, documents, and records, and other assets so that in adverse conditions or termination of the agreement, all documents, records of transactions and information given to the service provider and assets of the RCB can be removed from the possession of the service provider (in order to enable the RCB to continue its business operations), deleted, destroyed, or rendered unusable."
+  },
+  {
+   "title": "Publicise a terminated provider and tell IBA",
+   "plain": "When the bank ends a provider's services, display the news in branches and on the website, and tell the Indian Banks' Association the reasons.",
+   "paras": [
+    "40"
+   ],
+   "due": "On termination",
+   "priority": "Medium",
+   "quote": "publicise the same by displaying at a prominent place in its branches and by posting it on the website so as to ensure that its customers do not continue to deal with the service provider"
+  },
+  {
+   "title": "Meet the conditions for offshore outsourcing",
+   "plain": "When using a provider abroad, monitor country risk, fix the governing law, keep RBI and NABARD access to records and keep all original records in India.",
+   "paras": [
+    "41",
+    "42",
+    "43"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "ensure that all original records continue to be maintained in India."
+  },
+  {
+   "title": "Tell customers when a provider is involved",
+   "plain": "Where customers deal with a provider, say in product literature and brochures that the provider's services may be used, and describe its role broadly.",
+   "paras": [
+    "45"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "In cases where customers are required to deal with a service provider in the process of dealing with an RCB, it shall incorporate a clause in the corresponding product literature, and brochures, stating that services of the service provider, including in sales, and marketing, of the products may be used."
+  },
+  {
+   "title": "Keep customer complaints with the bank",
+   "plain": "Outsourcing does not affect customers' rights against the bank. The bank must handle complaints about outsourced services, and for microfinance loans state this in the loan agreement and Fair Practices Code.",
+   "paras": [
+    "44",
+    "46"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An RCB shall have a robust grievance redressal mechanism that shall not be compromised in any manner on account of outsourcing, i.e., responsibility for redressal of customers’ grievances related to outsourced services shall rest with the RCB."
+  },
+  {
+   "title": "Publicise grievance redressal and reply within 30 days",
+   "plain": "Publicise the grievance redressal machinery and the grievance officer's name and number, put the procedure and the 30-day reply limit on the website, and tell customers they can then go to RBI's CEPC.",
+   "paras": [
+    "47"
+   ],
+   "due": "Within 30 days",
+   "priority": "High",
+   "quote": "the grievance redressal procedure of the RCB and the time frame for responding to the complaints (maximum 30 days) shall be placed on the RCB’s website"
+  }
+ ],
+ "penalties": [
+  {
+   "text": "This direction does not set out its own penalties. It is issued under Section 35A read with Section 56 of the Banking Regulation Act, 1949, so failing to follow it can lead to action under that Act.",
+   "paras": [
+    "Preamble"
+   ]
+  },
+  {
+   "text": "If customer information leaks or security is breached, the bank is liable to its customers for any damage.",
+   "paras": [
+    "24"
+   ]
+  },
+  {
+   "text": "Penalties already incurred under the repealed instructions still stand and can be imposed as if they had not been repealed.",
+   "paras": [
+    "48"
+   ]
+  }
+ ]
+}

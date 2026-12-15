@@ -1,0 +1,869 @@
+{
+ "code": "md-13002",
+ "summary": [
+  "These directions bring together the rules for a rural co-operative bank's lending: digital lending, gold and silver loans, microfinance, housing, guarantees and other credit.",
+  "Digital loans must go through the borrower's own account with clear disclosures, a cooling-off exit, consented data use stored in India, and all lending apps reported to RBI.",
+  "Default loss guarantees are capped at five per cent of disbursed loans, and gold and silver loans have LTV caps, weight limits and valuation rules.",
+  "Microfinance borrowers' total repayments are capped at half of household income, and housing loans have individual limits, construction-linked disbursal and plan checks.",
+  "Guarantees must be irrevocable, capped at 5 per cent of assets, and issued electronically only with strong controls."
+ ],
+ "whatChanged": "Two paragraphs, one in the gold and silver lending chapter and one in the non-fund based facilities chapter, were deleted with effect from April 1, 2026.",
+ "obligations": [
+  {
+   "title": "Have a Board-approved credit policy",
+   "plain": "Adopt a Board credit policy covering digital lending, gold and silver loans, microfinance and non-fund based facilities, and review the CRE-RH portfolio with the Board every half-year.",
+   "paras": [
+    "5"
+   ],
+   "due": "Half-yearly review",
+   "priority": "High",
+   "quote": "(5) Policy for financing CRE-RH and a review note on the performance of the CRE-RH portfolio shall be placed before the Board at least on a half-yearly basis."
+  },
+  {
+   "title": "Sign clear contracts with lending service providers",
+   "plain": "Run digital lending through a written agreement that sets each party's roles, rights and obligations with the lending service provider.",
+   "paras": [
+    "6(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(1) Digital lending by a bank involving a LSP, shall be carried out under a contractual agreement between the bank and the LSP, which clearly defines the respective roles, rights, and obligations of each party thereto."
+  },
+  {
+   "title": "Do enhanced due diligence on service providers",
+   "plain": "Check a provider's technology, data privacy, conduct and compliance before signing, and review its conduct periodically.",
+   "paras": [
+    "6(2)",
+    "6(3)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(2) A bank shall conduct enhanced due diligence before they enter into an agreement with a LSP for digital lending, taking into account LSP’s technical capabilities, robustness of data privacy policies and storage systems, fairness in conduct with borrowers, past records of conduct and ability to comply with all applicable regulations and statutes."
+  },
+  {
+   "title": "Monitor loans sourced through providers",
+   "plain": "Set monitoring for loan portfolios originated with providers, guide providers acting as recovery agents, and keep outsourcing rules.",
+   "paras": [
+    "6(4)",
+    "6(5)",
+    "6(6)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(4) A bank shall lay down, as part of its policy, suitable monitoring mechanisms for the loan portfolios originated with the support of LSPs."
+  },
+  {
+   "title": "Stay fully liable for providers",
+   "plain": "Outsourcing to a provider never reduces the bank's obligations; the bank answers for all its acts and omissions.",
+   "paras": [
+    "6(7)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(7) As an overarching principle, any outsourcing agreement entered into by a bank with an LSP shall in no manner dilute or absolve the bank of its obligations under any statutory or regulatory provision, and the bank shall remain fully responsible and liable for all acts and omissions of the LSP."
+  },
+  {
+   "title": "Fair comparison on multi-lender platforms",
+   "plain": "Where a provider works with several lenders, borrowers must see all matching offers with lender, amount, tenor, APR, repayment and penal charges, without dark patterns.",
+   "paras": [
+    "7"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(4) The content displayed by the LSP shall be unbiased, objective and shall not directly/ indirectly promote or push a product of a particular lender, including the use of dark patterns/deceptive patterns designed to mislead borrowers into choosing a particular loan offer."
+  },
+  {
+   "title": "Assess creditworthiness and keep records",
+   "plain": "Collect at least age, occupation and income before lending and keep it on record for audit.",
+   "paras": [
+    "8(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(1) A bank shall obtain the necessary information relating to economic profile of the borrower with a view to assessing the borrower’s creditworthiness before extending any loan, including, at a minimum, age, occupation and income details."
+  },
+  {
+   "title": "No automatic credit limit increases",
+   "plain": "Raise a credit limit only on the borrower's explicit, recorded request.",
+   "paras": [
+    "8(2)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(2) A bank shall ensure that there is no automatic increase in credit limit unless an explicit request is received, evaluated and kept on record from the borrower for such increase."
+  },
+  {
+   "title": "Send signed loan documents automatically",
+   "plain": "Give a Key Fact Statement and send digitally signed loan documents to the borrower's registered email or SMS when the loan is executed.",
+   "paras": [
+    "9(1)",
+    "9(3)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(3) A bank shall ensure that digitally signed documents (on the letter head of the bank) viz., KFS, summary of loan product, sanction letter, terms and conditions, account statements, privacy policies of the bank / LSP with respect to storage and usage of borrowers’ data, etc. shall automatically flow to the borrower on the registered and verified email/ SMS upon execution of the loan contract/ transactions."
+  },
+  {
+   "title": "Publish digital lending details on the website",
+   "plain": "Keep an up-to-date website listing digital lending products, apps, providers, grievance contacts, the Sachet portal link and privacy policies, linked from every app.",
+   "paras": [
+    "9(4)",
+    "9(5)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(5) A bank shall ensure that DLAs / LSPs have links to the above website of the bank."
+  },
+  {
+   "title": "Tell borrowers about recovery agents first",
+   "plain": "Send the borrower the recovery agent's details by email or SMS before the agent makes contact.",
+   "paras": [
+    "9(6)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(6) In case of a loan default, when a recovery agent is assigned for recovery or there is a change in the recovery agent already assigned, the particulars of such recovery agent authorised to approach the borrower for recovery shall be communicated to the borrower through email/ SMS before the recovery agent contacts the borrower for recovery."
+  },
+  {
+   "title": "Disburse and collect only through bank accounts",
+   "plain": "Pay loans into the borrower's own account and collect repayments directly, with no third-party or provider pool accounts.",
+   "paras": [
+    "10(1)",
+    "10(2)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(2) A bank shall ensure that all loan servicing, repayment, etc. is executed by the borrower directly in the bank’s account without any pass-through account/ pool account of any third party, including the accounts of LSP."
+  },
+  {
+   "title": "Pay service provider fees yourself",
+   "plain": "Pay any fees due to lending service providers directly; providers must not charge borrowers, including on cash recoveries, which must be credited the same day.",
+   "paras": [
+    "10(4)",
+    "10(5)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(4) A bank shall ensure that any fees, charges, reimbursements, etc. payable to LSP are paid directly by the bank and are not charged to or collected from the borrowers separately by LSP."
+  },
+  {
+   "title": "Offer a cooling-off exit on digital loans",
+   "plain": "Let borrowers exit a digital loan within a Board-set cooling-off period of at least one day by paying principal and proportionate APR, with any processing fee disclosed in the KFS.",
+   "paras": [
+    "11"
+   ],
+   "due": "At least 1 day",
+   "priority": "High",
+   "quote": "(1) The borrower shall be given an explicit option to exit a digital loan by paying the principal and the proportionate APR without any penalty during an initial “cooling-off period”."
+  },
+  {
+   "title": "Appoint nodal grievance officers for digital lending",
+   "plain": "Name nodal grievance officers at the bank and the provider, show their details on websites, apps and the KFS, and let borrowers complain through the app.",
+   "paras": [
+    "12"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(2) Contact details of the nodal grievance redressal officers shall be prominently displayed on the websites of the bank, its LSP and on the DLA, as well as in the KFS provided to the borrower."
+  },
+  {
+   "title": "Tell borrowers where to escalate",
+   "plain": "Inform borrowers they can go to NABARD or RBI's Customer Education and Protection Cell if a complaint is rejected or unanswered in 30 days.",
+   "paras": [
+    "12(4)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "This information shall be suitably conveyed to the borrower."
+  },
+  {
+   "title": "Collect app data only with consent",
+   "plain": "Lending apps may collect only needed data with explicit, audited consent, must not access files, contacts or call logs, and may use camera, microphone or location once for onboarding.",
+   "paras": [
+    "13(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "In any case, a bank shall also ensure that DLA of the bank/LSP desist from accessing mobile phone resources like file and media, contact list, call logs, telephony functions, etc."
+  },
+  {
+   "title": "Let borrowers control their data",
+   "plain": "Borrowers must be able to give, deny or revoke consent, limit sharing and retention, and ask for deletion; consent is needed before sharing with third parties.",
+   "paras": [
+    "13(2)",
+    "13(4)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(4) Explicit consent of the borrower shall be taken before sharing personal information with any third party, except for cases where such sharing is required as per statutory or regulatory requirement."
+  },
+  {
+   "title": "Limit what providers store",
+   "plain": "Providers may keep only basic data such as name, address and contact details; the bank remains responsible for data privacy and security.",
+   "paras": [
+    "14(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Responsibility regarding data privacy and security of the customer’s personal information on an ongoing basis shall be that of the bank."
+  },
+  {
+   "title": "Publish a data storage policy",
+   "plain": "Have and publish rules on what data is stored, for how long, how it is used and destroyed, and how breaches are handled.",
+   "paras": [
+    "14(2)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(2) A bank shall ensure that clear policy guidelines regarding the storage of customer data including the type of data that can be stored, the length of time for which data can be stored, restrictions on the use of data, data destruction protocol, standards for handling security breach, etc., are put in place and also disclosed by the bank and the LSP engaged by the bank prominently on their website and DLA at all times."
+  },
+  {
+   "title": "No biometric data",
+   "plain": "Do not collect or store biometric data unless the law allows it.",
+   "paras": [
+    "14(3)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(3) A bank shall ensure that no biometric data is stored/ collected by the bank and LSP, unless allowed under extant statutory guidelines."
+  },
+  {
+   "title": "Store data in India",
+   "plain": "Keep all data on servers in India; data processed abroad must be deleted there and brought back within 24 hours.",
+   "paras": [
+    "14(4)"
+   ],
+   "due": "Within 24 hours",
+   "priority": "High",
+   "quote": "(4) A bank shall ensure that all data is stored only in servers located within India, while ensuring compliance with statutory obligations/ regulatory instructions."
+  },
+  {
+   "title": "Publish a privacy policy",
+   "plain": "The bank and its providers must publish a full privacy policy naming any third parties allowed to collect data through the app.",
+   "paras": [
+    "15"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(2) Details of third parties (where applicable) allowed to collect personal information through the DLA shall also be disclosed in the privacy policy."
+  },
+  {
+   "title": "Meet cybersecurity standards",
+   "plain": "The bank and its providers must meet RBI's and other agencies' technology and cybersecurity standards for digital lending.",
+   "paras": [
+    "16"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(1) A bank shall ensure that they and the LSPs engaged by them comply with various technology standards/ requirements on cybersecurity stipulated by RBI and other relevant agencies, or as may be specified from time to time, for undertaking digital lending."
+  },
+  {
+   "title": "Report all digital loans to CICs",
+   "plain": "Report every loan made through lending apps, including merchant-platform deferred payment products, to credit information companies.",
+   "paras": [
+    "17"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(1) As per the provisions of the Credit Information Companies (CIC) (Regulation) Act, 2005; CIC Rules, 2006; CIC Regulations, 2006 and related guidelines issued by the Reserve Bank from time to time, bank shall ensure that any lending done through their DLAs and/ or DLAs of LSPs is reported by them to CICs irrespective of its nature/ tenor."
+  },
+  {
+   "title": "Register lending apps on CIMS",
+   "plain": "Report every lending app used, own or a provider's, on RBI's CIMS portal and update it whenever apps are added or dropped.",
+   "paras": [
+    "18(1)",
+    "18(2)"
+   ],
+   "due": "On each change",
+   "priority": "High",
+   "quote": "(2) A bank shall update the aforesaid list as and when additional DLA (s) are deployed or the engagement with the existing DLA (s) ceases to exist by filing the updated data in the CIMS portal."
+  },
+  {
+   "title": "Certify app data and compliance",
+   "plain": "The Chief Compliance Officer or a Board-designated official must certify that app data on CIMS is correct and the apps comply with the rules.",
+   "paras": [
+    "18(3)",
+    "18(4)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(3) The Chief Compliance Officer of the bank or any other official designated by the Board of the bank for the purpose shall certify that the data on DLAs submitted by them on the CIMS portal is correct and the DLAs are compliant with all the extant regulatory instructions, including the provisions of this Chapter."
+  },
+  {
+   "title": "Prevent misuse of RBI listing",
+   "plain": "Make sure apps do not present their listing on RBI's site as RBI approval or endorsement, and handle app complaints directly.",
+   "paras": [
+    "18(5)",
+    "18(6)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank shall also ensure that such inclusion is not misrepresented in any marketing, promotional, or other materials issued by or on behalf of the DLAs."
+  },
+  {
+   "title": "Default loss guarantees only from eligible providers",
+   "plain": "Enter DLG arrangements only with a lending service provider incorporated as a company, under a Board policy on eligibility, cover, monitoring and fees.",
+   "paras": [
+    "19",
+    "20(1)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Further, the LSP providing DLG shall be incorporated as a company under the Companies Act, 2013."
+  },
+  {
+   "title": "Keep underwriting despite DLG cover",
+   "plain": "A loss guarantee is no substitute for credit appraisal; obtain an auditor-certified declaration from the provider each time a DLG is signed or renewed.",
+   "paras": [
+    "20(2)",
+    "20(3)"
+   ],
+   "due": "At each DLG signing or renewal",
+   "priority": "High",
+   "quote": "(2) A bank shall ensure that any DLG arrangement does not act as a substitute for credit appraisal requirements and robust credit underwriting standards need to be put in place irrespective of the DLG cover."
+  },
+  {
+   "title": "No DLG on revolving credit or guaranteed loans",
+   "plain": "Do not take loss guarantees on revolving credit offered digitally or on loans already covered by trust-fund credit guarantee schemes.",
+   "paras": [
+    "21"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(1) A bank shall not enter into DLG arrangements for revolving credit facilities offered through digital lending channel."
+  },
+  {
+   "title": "Accept DLG only in permitted forms with a contract",
+   "plain": "Back DLG with an enforceable contract and accept it only as cash, a liened fixed deposit or a bank guarantee.",
+   "paras": [
+    "22",
+    "23"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(i) Cash deposited with the bank."
+  },
+  {
+   "title": "Cap DLG at five per cent",
+   "plain": "Total DLG cover on a fixed portfolio must not exceed five per cent of the amount disbursed.",
+   "paras": [
+    "24"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(1) A bank shall ensure that the total amount of DLG cover on any outstanding portfolio which is specified upfront shall not exceed five per cent of the total amount disbursed out of that loan portfolio at any given time."
+  },
+  {
+   "title": "Recognise NPAs regardless of DLG",
+   "plain": "Classify and provide for bad loans as usual whatever the DLG cover; invoked DLG does not reduce borrower liability and cannot be reinstated.",
+   "paras": [
+    "25"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(4) DLG amount once invoked by a bank shall not be reinstated, including through loan recovery."
+  },
+  {
+   "title": "Invoke DLG within 120 days",
+   "plain": "Invoke DLG within 120 days overdue, and keep the DLG agreement in force for at least the longest loan tenor in the portfolio.",
+   "paras": [
+    "27"
+   ],
+   "due": "Within 120 days overdue",
+   "priority": "High",
+   "quote": "(1) A bank shall invoke DLG within a maximum overdue period of 120 days, unless the loan dues are made good by the borrower before that."
+  },
+  {
+   "title": "Make DLG providers publish portfolios monthly",
+   "plain": "Ensure DLG providers publish the number and amount of covered portfolios every month within seven working days.",
+   "paras": [
+    "28"
+   ],
+   "due": "Within 7 working days of month end",
+   "priority": "Medium",
+   "quote": "(2) Disclosure under para (1) above shall be made on a monthly basis, with the disclosure for any given month to be provided no later than seven (7) working days following the conclusion of that month."
+  },
+  {
+   "title": "Apply digital lending rules to debit card loans",
+   "plain": "Loans and EMI programmes offered on debit cards follow these rules too.",
+   "paras": [
+    "30(1)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(1) These Directions shall also be applicable to all loans offered on Debit Card, including EMI programmes."
+  },
+  {
+   "title": "Set gold and silver loan limits in policy",
+   "plain": "The credit policy must set borrower and portfolio limits, maximum LTV, breach actions, valuation and purity standards for gold and silver loans.",
+   "paras": [
+    "32"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The policy shall also include appropriate documentation to be obtained and maintained for loans proposed to be categorised under priority sector lending."
+  },
+  {
+   "title": "Assess repayment capacity above Rs 2.5 lakh",
+   "plain": "Do a full credit assessment, including repayment capacity, when gold or silver loans to a borrower exceed Rs 2.5 lakh.",
+   "paras": [
+    "33"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "However, detailed credit assessment, including assessment of borrower’s repayment capacity shall be undertaken in case the total loan amount against eligible collateral is above ₹2.5 lakh to a borrower."
+  },
+  {
+   "title": "Renew or top up only within LTV",
+   "plain": "Renew or top up gold loans only on request, within LTV, for standard loans, after interest is paid on bullet loans, and flag them in the system.",
+   "paras": [
+    "34"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank shall ensure that such renewals and top-ups are clearly identifiable in its Core Banking System or Loan Processing System."
+  },
+  {
+   "title": "No loans to buy gold or against bullion",
+   "plain": "Do not lend to buy gold, gold ETFs or gold mutual funds, or against primary gold or silver.",
+   "paras": [
+    "35"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(2) against primary gold or silver or financial assets backed by primary gold or silver."
+  },
+  {
+   "title": "Confirm ownership of pledged gold",
+   "plain": "Lend only where ownership is clear, take an ownership declaration, and watch frequent pledges under AML monitoring.",
+   "paras": [
+    "36"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A suitable document or declaration shall be obtained from the borrower in all cases to the effect that the borrower is the rightful owner of the eligible collateral."
+  },
+  {
+   "title": "No re-pledging of gold",
+   "plain": "Do not borrow by re-pledging customers' gold or silver, or lend against collateral pledged to other lenders.",
+   "paras": [
+    "37"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(1) Avail loans by re-pledging gold or silver pledged to it by its borrowers."
+  },
+  {
+   "title": "Cap bullet gold loans at 12 months",
+   "plain": "Consumption gold loans with bullet repayment may run up to 12 months, renewable.",
+   "paras": [
+    "38"
+   ],
+   "due": "Max 12 months",
+   "priority": "Medium",
+   "quote": "38. Tenor of consumption loans in the nature of bullet repayment loans shall be capped at 12 months, which may be renewed in terms of paragraph 34."
+  },
+  {
+   "title": "Respect weight limits on ornaments and coins",
+   "plain": "Pledges per borrower are capped at 1 kg of gold or 10 kg of silver ornaments, and 50 g of gold or 500 g of silver coins.",
+   "paras": [
+    "39"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(1) the aggregate weight of ornaments pledged for all loans to a borrower shall not exceed 1 kilogram for gold ornaments, and 10 kilograms for silver ornaments."
+  },
+  {
+   "title": "Value gold at the lower reference price",
+   "plain": "Value collateral by purity at the lower of the 30-day average or previous day's IBJA or SEBI-regulated exchange price, counting only the metal itself.",
+   "paras": [
+    "40",
+    "41",
+    "42"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "42. For the purpose of valuation, only the intrinsic value of the gold or silver contained in the eligible collateral shall be reckoned and no other cost elements, such as precious stones or gems, shall be added thereto."
+  },
+  {
+   "title": "Keep LTV within limits throughout",
+   "plain": "Consumption gold loans are capped at 85 per cent LTV up to Rs 2.5 lakh and 80 per cent up to Rs 5 lakh, with a lower cap above, maintained for the whole tenor.",
+   "paras": [
+    "43",
+    "44"
+   ],
+   "due": "Throughout loan tenor",
+   "priority": "High",
+   "quote": "44. The prescribed LTV ratio shall be maintained on an ongoing basis throughout the tenor of the loan."
+  },
+  {
+   "title": "Disburse gold loans to the borrower's account",
+   "plain": "Disburse gold loans into the borrower's account, follow KYC and Income Tax cash limits, and take repayments directly without pool accounts.",
+   "paras": [
+    "46",
+    "47"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(1) Loan disbursals are made to the borrower’s account and not to a third-party account."
+  },
+  {
+   "title": "Audit multiple gold loans closely",
+   "plain": "Multiple simultaneous loans to one borrower or related borrowers face stricter internal audit.",
+   "paras": [
+    "48"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Consequently, such practices shall be subject to stricter internal audit and supervisory examination."
+  },
+  {
+   "title": "Treat low-income collateral-free loans as microfinance",
+   "plain": "Any collateral-free loan to a household earning up to Rs 3 lakh a year is a microfinance loan and must not carry a deposit lien or hypothecation.",
+   "paras": [
+    "50",
+    "51"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Explanation: To ensure collateral-free nature of the microfinance loan, the loan shall not be linked with a lien on the deposit account of the borrower or backed by hypothecation of any security."
+  },
+  {
+   "title": "Assess household income under a Board policy",
+   "plain": "Have a Board policy for assessing household income and report household income to CICs, checking any divergence with the borrower.",
+   "paras": [
+    "52",
+    "54"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "54. Each bank shall mandatorily submit information regarding household income to the Credit Information Companies (CICs)."
+  },
+  {
+   "title": "Cap household repayments at 50 per cent",
+   "plain": "Monthly repayments on all household loans must not exceed 50 per cent of monthly household income; no new loans to households above the cap.",
+   "paras": [
+    "55",
+    "56",
+    "57"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "This shall be subject to a limit of maximum 50 per cent of the monthly household income."
+  },
+  {
+   "title": "Check household debt using CIC data",
+   "plain": "Give CICs accurate data and use CIC data, declarations, bank statements and local enquiries to check indebtedness.",
+   "paras": [
+    "58"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "58. Each bank shall provide timely and accurate data to the CICs and use the data available with them to ensure compliance with the level of indebtedness."
+  },
+  {
+   "title": "Offer flexible repayment on microfinance loans",
+   "plain": "Have a Board policy giving microfinance borrowers flexible repayment periodicity.",
+   "paras": [
+    "59"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "59. The bank shall have a board-approved policy to provide the flexibility of repayment periodicity on microfinance loans as per borrowers’ requirement."
+  },
+  {
+   "title": "Keep housing loan EMIs affordable",
+   "plain": "Housing loans run up to 15 years with instalments set realistically, normally not over 30 per cent of the borrower's income.",
+   "paras": [
+    "64"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "For this purpose, the outgo on account of housing loan repayment (including principal and interest) should not normally exceed 30 per cent of the borrower's income."
+  },
+  {
+   "title": "Housing board loans must serve lower income groups",
+   "plain": "Lend to housing boards and approved agencies only where at least 75 per cent of financed units are for economically weaker and low income groups, and require prompt recovery.",
+   "paras": [
+    "69",
+    "70"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "69. RCBs may extend term loans to Housing Boards within their State, other governmental agencies or non-governmental agencies approved by National Housing Bank / NABARD for the purpose of refinance, provided that not less than 75 per cent of the units financed by the loan are meant for EWS and LIG."
+  },
+  {
+   "title": "Link housing disbursals to construction stages",
+   "plain": "Release individual housing loans in step with construction; no upfront lump sums to builders for incomplete or under-construction projects, and explain product risks to borrowers.",
+   "paras": [
+    "75",
+    "76"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "75. In view of the higher risks associated with such lump-sum disbursal of sanctioned housing loans and customer suitability issues, the banks are advised that disbursal of housing loans sanctioned to individuals shall be closely linked to the stages of construction of the housing project / houses and upfront disbursal shall not be made in cases of incomplete / under-construction / green field housing projects."
+  },
+  {
+   "title": "No commercial real estate lending beyond CRE-RH",
+   "plain": "Do not finance commercial real estate; residential housing projects of builders may be financed within the overall housing limit of 5 per cent of total assets, with 0.75 per cent provision and 75 per cent risk weight.",
+   "paras": [
+    "77"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "77. RCBs should desist from financing Commercial Real Estate (CRE); however, RCBs can extend finance to Commercial Real Estate-Residential Housing (CRE-RH) within the existing aggregate housing finance limit of 5 per cent of their total assets."
+  },
+  {
+   "title": "Get sanctioned plans and undertakings for construction loans",
+   "plain": "Before a construction loan, obtain the sanctioned building plan and an affidavit that construction will follow it and a completion certificate will be obtained within 3 months.",
+   "paras": [
+    "78(1)",
+    "78(2)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(1) In cases where the applicant owns a plot / land and approaches bank for a credit facility to construct a house, a copy of the sanctioned plan by competent authority in the name of a person applying for such credit facility must be obtained by the bank before sanctioning the home loan."
+  },
+  {
+   "title": "Have an empanelled architect certify construction",
+   "plain": "An empanelled architect must certify construction stages and, for ready houses, that the property matches the sanctioned plan before disbursal.",
+   "paras": [
+    "78(3)",
+    "78(5)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(5) An Architect empanelled by the bank shall also certify before disbursement of the loan that the built up property is strictly as per sanctioned plan and / or building bye-laws."
+  },
+  {
+   "title": "No loans for unauthorised colonies or misuse",
+   "plain": "Do not lend on properties in unregularised unauthorised colonies or residential property the applicant plans to use commercially.",
+   "paras": [
+    "78(6)",
+    "78(7)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(6) No loan shall be given in respect of those properties which fall in the category of unauthorized colonies unless and until they have been regularized and development and other charges paid."
+  },
+  {
+   "title": "Cover non-fund based facilities in credit policy",
+   "plain": "The credit policy must cover types, limits, appraisal, security, fraud prevention, monitoring, delegation, audit and controls for guarantees and similar facilities.",
+   "paras": [
+    "82"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "82. The credit policy of the bank shall incorporate suitable provisions for issue of NFB facilities, inter alia, covering aspects relating to type of NFB facilities, limits granted, credit appraisal, security requirement, fraud prevention, overall monitoring mechanism including post-sanction monitoring, delegation matrix, audit and internal controls, compliance to uniform standards issued by standard setting bodies and other safeguards."
+  },
+  {
+   "title": "Issue guarantees only for funded customers",
+   "plain": "Issue non-fund based facilities only to customers with a funded facility, except for listed cases such as full financial collateral or a no objection certificate.",
+   "paras": [
+    "83"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "83. The bank shall issue a NFB facility only on behalf of a customer having funded credit facility from the bank."
+  },
+  {
+   "title": "No guarantees for deposits or bonds raised",
+   "plain": "Do not guarantee repayment of funds raised through deposits or bonds unless RBI permits it.",
+   "paras": [
+    "84"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "84. The bank shall not issue a NFB facility to any entity assuring redemption / repayment of funds raised by any entity via deposits, issuance of bonds, or in any other form, unless specifically permitted under any regulatory guidelines / directions issued by the Reserve Bank."
+  },
+  {
+   "title": "Make guarantees irrevocable and honour them",
+   "plain": "Guarantees must be irrevocable and unconditional with a clear invocation mechanism, and be honoured when invoked unless a court restrains it.",
+   "paras": [
+    "86",
+    "89"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "89. The bank shall honour the guarantee issued by it as and when invoked in accordance with the terms and conditions of the guarantee deed unless there is court order restraining the same"
+  },
+  {
+   "title": "Cap guarantees at 5 per cent of assets",
+   "plain": "Outstanding guarantees must not exceed 5 per cent of total assets and unsecured guarantees 1.25 per cent; banks in breach must comply by April 1, 2027.",
+   "paras": [
+    "87"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "Any such bank in breach of the above stipulation of these Directions shall meet the above threshold by April 01, 2027."
+  },
+  {
+   "title": "Set a guarantee policy",
+   "plain": "The internal guarantee policy must cover invocation, claim period, tenor, fees, release of security, renewal and fraud prevention.",
+   "paras": [
+    "88"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "88. The provisions of the internal policy relating to guarantees shall, inter alia, address aspects related to invocation and settlement mechanism, claim period, tenor, fee / commission / applicable charges, timelines for release of security, renewal, fraud prevention measures etc."
+  },
+  {
+   "title": "Run electronic guarantees under an SOP",
+   "plain": "Adopt a policy and SOP for electronic guarantees, issue them only after the transaction is in the core banking system, and integrate the full lifecycle in straight-through processing.",
+   "paras": [
+    "90",
+    "91",
+    "92",
+    "94"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Electronic Guarantees shall not be issued without ensuring that the underlying transaction has been duly reflected in the Core Banking System (CBS)/ Trade Finance System (TFS)."
+  },
+  {
+   "title": "Separate duties for electronic guarantees",
+   "plain": "Use maker, checker and authoriser roles, keep segregation of duties, ban generic user IDs, and review user access continuously.",
+   "paras": [
+    "95",
+    "96",
+    "97"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "95. The bank shall have an efficient system of ‘Maker, Checker and Authorizer’ for issuance and monitoring of electronic Guarantees, while ensuring strict access control and an effective segregation of the role and accountability."
+  },
+  {
+   "title": "Reconcile and audit electronic guarantees",
+   "plain": "Review and reconcile electronic guarantees periodically and include them in concurrent audit and risk-based internal audit.",
+   "paras": [
+    "98",
+    "99"
+   ],
+   "due": "Periodic",
+   "priority": "Medium",
+   "quote": "99. The issuance of electronic Guarantees shall be mandatorily covered within the scope of concurrent audit and RBIA of the bank."
+  },
+  {
+   "title": "Secure electronic guarantee systems",
+   "plain": "Include the systems in VA/PT and IS audit, control vendor access, connect SIEM and privileged access tools to the SOC, and keep business continuity plans.",
+   "paras": [
+    "100",
+    "101",
+    "102",
+    "103",
+    "104"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "104. Business Continuity Measures and contingency plans for system failures, shall be put in place by the bank."
+  },
+  {
+   "title": "No guarantees for another lender's loans",
+   "plain": "Do not guarantee another regulated lender's funded loan to a borrower unless RBI permits it, except for trade transactions.",
+   "paras": [
+    "105"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "105. The bank shall, not provide a guarantee favouring another RE to enable it to provide any fund based credit facility to an obligor unless specifically permitted by RBI."
+  },
+  {
+   "title": "Co-accept only genuine trade bills",
+   "plain": "Co-accept only genuine trade bills for goods actually received, keep records for internal audit, and never co-accept bills drawn by or already funded by another lender.",
+   "paras": [
+    "107",
+    "108",
+    "109"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "107. Only genuine trade bills shall be co-accepted, and it shall be ensured that the goods covered by bills co-accepted are actually received in the stock accounts of the borrowers."
+  },
+  {
+   "title": "Keep a 25 per cent margin on NSC loans",
+   "plain": "Lend against National Savings Certificates up to 75 per cent of the original investment.",
+   "paras": [
+    "114"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "However, the banks shall prescribe a margin of 25 per cent on the value of original investment in National Savings Certificates without taking into account accrued interest, if any, and grant advances to the extent of 75 per cent of such value."
+  },
+  {
+   "title": "No loans to buy small savings instruments",
+   "plain": "Do not lend for buying small savings instruments such as Kisan Vikas Patras.",
+   "paras": [
+    "115"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Banks shall, therefore, ensure that no loans are sanctioned for acquisition of/investing in Small Savings Instruments including Kisan Vikas Patras."
+  },
+  {
+   "title": "Cap loans against shares",
+   "plain": "Loans to an individual against shares or debentures are capped at Rs 5 lakh, with a 50 per cent margin on equity shares.",
+   "paras": [
+    "116"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "116. The maximum advance by an RCB to an individual borrower against the security of shares/debentures should not exceed ₹5 lakh."
+  },
+  {
+   "title": "Get RBI clearance before lending to non-residents",
+   "plain": "Do not lend to non-residents without clearance from RBI's Foreign Exchange Department.",
+   "paras": [
+    "117"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "117. The RCBs shall not grant loans to Non-Residents without obtaining clearance from the Foreign Exchange Department of RBI."
+  },
+  {
+   "title": "Get NABARD authorisation for large procurement loans",
+   "plain": "Obtain NABARD's prior authorisation for procurement loans to co-operative marketing bodies and federations above set limits.",
+   "paras": [
+    "118"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "beyond certain limits, an RCB shall obtain the prior authorisation from NABARD."
+  },
+  {
+   "title": "Follow consortium discipline on book-debt finance",
+   "plain": "In consortiums, cap book-debt finance at 75 per cent of inland credit sales limits and charge 2 per cent extra interest on the excess.",
+   "paras": [
+    "120"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "(3) Each member bank should levy the additional interest of 2 per cent on the portion of the book-debt finance in excess of 75 per cent of the limit allocated/fixed for financing inland credit sales."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under Sections 21, 35A and 56 of the Banking Regulation Act, 1949, so breaches can draw action under that Act.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "The bank stays fully liable for every act and omission of its lending service providers.",
+   "paras": [
+    "6(7)"
+   ]
+  },
+  {
+   "text": "If a borrower builds against the sanctioned plan or fails to get a completion certificate within 3 months, the bank can recall the whole loan with interest and charges.",
+   "paras": [
+    "78(2)"
+   ]
+  },
+  {
+   "text": "Penalties for breaches of the repealed instructions can still be imposed.",
+   "paras": [
+    "123"
+   ]
+  }
+ ]
+}

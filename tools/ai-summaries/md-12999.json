@@ -1,0 +1,382 @@
+{
+ "code": "md-12999",
+ "summary": [
+  "These Directions set the credit risk rules for a rural co-operative bank.",
+  "The Board approves a credit risk policy, loans to directors, their relatives and their concerns are barred except as listed, and director debts cannot be waived without RBI approval.",
+  "Related party loans above a set threshold need Board sanction, with recusal, quarterly audit and an updated list, while lending to barred sectors such as real estate and NBFCs is not allowed.",
+  "Properties are valued by independent valuers, charges are filed with CERSAI, and current and overdraft accounts for large borrowers follow eligibility, sweep and monitoring rules."
+ ],
+ "whatChanged": "An amendment of December 11, 2025 added definitions and the rules on cash credit, current and overdraft accounts, an amendment of January 5, 2026 added the related party lending rules and director loan clarifications, and an amendment of April 29, 2026 added calamity risk to credit assessment from July 1, 2026.",
+ "obligations": [
+  {
+   "title": "Adopt a Board policy on credit risk management",
+   "plain": "Have a Board-approved credit risk policy covering lending to related parties, property valuation and valuers, and running of cash credit, current and overdraft accounts.",
+   "paras": [
+    "5"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The policy shall, inter alia, cover aspects related to lending to related parties, valuation of properties including empanelment of valuers and maintenance of cash credit accounts, current accounts and overdraft accounts."
+  },
+  {
+   "title": "Factor calamity risk into credit assessment",
+   "plain": "Credit assessments must take into account how calamities could affect the borrower.",
+   "paras": [
+    "5A"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "5A. Credit assessments carried out by a bank shall suitably factor in the possible impact of calamities on borrowers who may be impacted by such events."
+  },
+  {
+   "title": "Do not lend against own shares",
+   "plain": "Never grant loans or advances secured by the bank's own shares.",
+   "paras": [
+    "7"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "In terms of Section 20(1)(a) read with Section 56 of the BR Act, 1949, an RCB cannot grant loans and advances on the security of its own shares."
+  },
+  {
+   "title": "Do not lend to directors or their concerns",
+   "plain": "Do not commit to any loan to a director, or to firms, companies or individuals in which a director is interested as set out, except the listed exemptions.",
+   "paras": [
+    "8",
+    "8A"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "In terms of Section 20(1)(b) read with Section 56 of the BR Act, an RCB shall not enter into any commitment for granting any loan or advance to or on behalf"
+  },
+  {
+   "title": "Freeze pre-existing facilities to a new director's company",
+   "plain": "Where a facility to a company predates a director's appointment, do not renew, enhance or change it until the director leaves either board.",
+   "paras": [
+    "8A(2)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Provided that, till the director relinquishes the directorship of either the bank or the company, the bank shall not further renew such a facility on or after its contracted maturity or renewal date; enhance the limit; or change any of the terms of the facility before its maturity."
+  },
+  {
+   "title": "Price permitted director loans no lower than staff loans",
+   "plain": "Staff-type and secured personal loans to directors must follow individual loan ceilings, not fund financial investments, and carry at least the employee rate.",
+   "paras": [
+    "8A(2)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Provided further that, the purpose of loans mentioned at sub-paras (iv) and (v) above shall not be for investment in financial assets and the interest rate charged on all such loans shall not be lower than the rate charged to the employees."
+  },
+  {
+   "title": "Secure director guarantees fully with cash",
+   "plain": "Non-fund facilities for a director or their related party must be fully backed by cash collateral of equal or higher value, except derivative exposures.",
+   "paras": [
+    "8A(2)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(vi) Non-Fund Based (NFB) facility on behalf of a director or his/her related party, provided that all such facilities shall be fully secured by cash collateral of equivalent or higher value."
+  },
+  {
+   "title": "Get RBI approval before writing off director debts",
+   "plain": "Do not waive any debt owed by past or present directors or their concerns without prior RBI approval; any such waiver is void.",
+   "paras": [
+    "9",
+    "10"
+   ],
+   "due": "Before any remission",
+   "priority": "High",
+   "quote": "Section 20A(1) read with Section 56 of the BR Act, 1949 stipulates that an RCB shall not, except with the prior approval of the Reserve Bank, remit in whole or in part any debt due to it"
+  },
+  {
+   "title": "Require revival plans from weak borrowers",
+   "plain": "Insist that borrowers with negative net worth or irregularities follow a time-bound revival plan, monitor it closely, and give fresh finance only with Board review and a government guarantee or adequate collateral.",
+   "paras": [
+    "11"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "11. An RCB shall insist that borrower Units with Negative Net worth / other irregularities draw and implement a time-bound realistic plan for bringing themselves back to normalcy / viability in operations."
+  },
+  {
+   "title": "Insist on State guarantee for loss-making sugar mills",
+   "plain": "For sugar mills with negative net worth, strictly require an irrevocable State Government default guarantee.",
+   "paras": [
+    "12"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "12. In respect of sugar mill having negative net worth, the condition of State Government's irrevocable default guarantee in favour of the financing bank would have to be adhered to strictly, since negative net worth is a sign of weak financial position of the sugar mills and denotes complete erosion of owned funds of such units."
+  },
+  {
+   "title": "Avoid barred sectors",
+   "plain": "Do not lend for real estate, housing beyond what RBI permits, infrastructure or power projects, or to NBFCs.",
+   "paras": [
+    "13",
+    "15"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "13. Considering their resource pattern, priorities and the expertise available, an RCB shall not grant credit facilities for certain activities / institutions, such as real estate, housing (except to the extent permitted by Reserve Bank), infrastructure, power schemes / projects especially where State Government’s budgetary support is available, and NBFCs."
+  },
+  {
+   "title": "Wind down commercial real estate exposure",
+   "plain": "Do not finance commercial real estate; keep existing exposure secured and provided for, and do not renew it, apart from permitted residential projects.",
+   "paras": [
+    "14"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "As regards the credit facilities already extended to this sector, it should be ensured that such exposures are well secured and adequate provisioning made, wherever required, as per the existing prudential guidelines."
+  },
+  {
+   "title": "Review large non-member lending with the Board quarterly",
+   "plain": "Each quarter, review lending to non-credit societies, outside units and individuals in a memorandum to the Board and share it with NABARD's Regional Office.",
+   "paras": [
+    "16"
+   ],
+   "due": "Quarterly",
+   "priority": "High",
+   "quote": "16. An RCB shall continue to review the quality of their lending to non-credit cooperative societies / units outside the cooperative fold and individuals, on a quarterly basis and submit a Memorandum thereon to their Board."
+  },
+  {
+   "title": "Set related party lending rules in the credit policy",
+   "plain": "The Board must ensure the credit policy covers related party and specified employee lending, whistleblowing, no quid pro quo, and aggregate and single-party limits.",
+   "paras": [
+    "16B",
+    "16C",
+    "16D",
+    "16E",
+    "16F"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "16F. The policy shall specify aggregate limits for loans towards related parties."
+  },
+  {
+   "title": "Do not lend to directors' relatives or their concerns",
+   "plain": "Lend to directors' relatives only against their own government securities, insurance policies or deposits, and not at all to firms or companies they are interested in.",
+   "paras": [
+    "16G",
+    "16H"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "16G. RCB shall not undertake any lending transaction with the relatives of directors except credit facility fully secured by government securities, life insurance policies or fixed deposit standing in their own name."
+  },
+  {
+   "title": "Have the Board sanction related party loans above the threshold",
+   "plain": "Set a materiality threshold no higher than Rs 25, 50 or 75 lakh by asset size, and have the Board sanction every related party loan above it.",
+   "paras": [
+    "16I",
+    "16K"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "16K. All loans above the prescribed materiality threshold shall be sanctioned by Board of the RCB."
+  },
+  {
+   "title": "Make interested persons recuse themselves",
+   "plain": "Directors, key managers and specified employees must stay out of decisions on loans and later changes involving themselves or their related parties.",
+   "paras": [
+    "16L"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "16L. Directors, KMP, or ‘specified employees’ shall recuse themselves from deliberations and decision on loan proposals, or contracts and arrangements, involving themselves or their related parties."
+  },
+  {
+   "title": "Keep an updated related party list and audit it",
+   "plain": "Maintain an updated list of related persons, parties and their loans, have internal auditors check compliance at least quarterly, and report policy deviations to the Audit Committee.",
+   "paras": [
+    "16M",
+    "16N",
+    "16O"
+   ],
+   "due": "Quarterly",
+   "priority": "High",
+   "quote": "16N. Periodic reviews shall be conducted at quarterly or shorter intervals by internal auditors to check, inter alia, whether guidelines and procedures in relation to loans to related parties are being adhered to or not."
+  },
+  {
+   "title": "Treat circumvention structures as related party lending",
+   "plain": "Any arrangement found to circumvent these rules, such as reciprocal lending, is treated as related party lending.",
+   "paras": [
+    "16P"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "16P. Any product, entity or structure formed with the objective of circumventing these Directions through various means, such as reciprocal lending or quid pro quo arrangements, and identified as such by the auditors of the bank or by the supervisory authority and investigating agencies shall always be treated as lending to related party."
+  },
+  {
+   "title": "Use independent valuers and two reports for large properties",
+   "plain": "Have a Board policy on property valuation using independent qualified valuers, with at least two reports for properties worth Rs 50 crore or more.",
+   "paras": [
+    "18"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(3) An RCB shall obtain minimum two Independent Valuation Reports for properties valued at ₹50 crore or above."
+  },
+  {
+   "title": "Revalue own properties under a sound policy",
+   "plain": "Revaluation of the bank's own fixed assets must follow a full policy and reflect true market value, with frequency based on price volatility.",
+   "paras": [
+    "19"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An RCB shall adhere to these principles meticulously while changing the frequency of revaluation / method of depreciation."
+  },
+  {
+   "title": "Keep an approved list of valuers",
+   "plain": "Have an empanelment procedure and keep a register of approved valuers, with qualifications set by asset class.",
+   "paras": [
+    "20"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(1) An RCB shall have a procedure for empanelment of professional valuers and maintain a register / record of 'approved list of valuers'."
+  },
+  {
+   "title": "File security interests with CERSAI",
+   "plain": "File all current charges with CERSAI on an ongoing basis, including non-title-deed mortgages, hypothecation, intangible assets and under-construction property.",
+   "paras": [
+    "24",
+    "25"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "25. RCBs are advised to file the charges relating to all current transactions with CERSAI on an ongoing basis."
+  },
+  {
+   "title": "Open current or overdraft accounts for large borrowers only if eligible",
+   "plain": "Where the banking system's exposure to a customer is Rs 10 crore or more, keep current or overdraft accounts only with at least a 10 per cent share of total or fund-based exposure, or under the listed exceptions.",
+   "paras": [
+    "25C",
+    "25D"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(1) A bank may maintain current accounts or OD accounts as per the needs of the customer provided that the bank has either"
+  },
+  {
+   "title": "Keep only collection accounts when not eligible",
+   "plain": "A bank that does not meet the eligibility test may keep only collection accounts for that borrower.",
+   "paras": [
+    "25D(2)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(2) A bank, not meeting the eligibility criteria at paragraph (1) above , may maintain only collection accounts."
+  },
+  {
+   "title": "Sweep collection accounts within two working days",
+   "plain": "Move funds from a collection account to the borrower's designated account within two working days, after statutory dues and the bank's own dues.",
+   "paras": [
+    "25F"
+   ],
+   "due": "Within 2 working days",
+   "priority": "High",
+   "quote": "25F. Funds credited into a collection account shall be remitted within two working days of receipt of such funds to a CC account, current account, or OD account maintained with any bank in the banking system and designated by the borrower for this purpose (hereinafter referred to as ‘designated account’ in this Chapter)."
+  },
+  {
+   "title": "Restrict exempt accounts to their purpose",
+   "plain": "Accounts exempted for foreign exchange, statutory or regulated activity must be used only for that purpose, with surplus sent to the designated account.",
+   "paras": [
+    "25G"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Provided that banks operating the above-mentioned exempted accounts shall ensure that transactions in such accounts are used only for the permitted / specified purposes."
+  },
+  {
+   "title": "Check account eligibility every half-year",
+   "plain": "Monitor current, cash credit and overdraft accounts regularly, and at least once every six months, for compliance.",
+   "paras": [
+    "25H"
+   ],
+   "due": "At least half-yearly",
+   "priority": "High",
+   "quote": "25H. For the purpose of ensuring ongoing compliance with this Chapter, all banks shall monitor accounts maintained with them on a regular basis, and in any case at least once every half-year."
+  },
+  {
+   "title": "Convert or close ineligible accounts",
+   "plain": "When an account becomes ineligible, tell the customer within one month and convert it to a collection account or close it within three months.",
+   "paras": [
+    "25I"
+   ],
+   "due": "Notify in 1 month, finish in 3 months",
+   "priority": "High",
+   "quote": "then the bank shall notify the customer(s) concerned promptly, and in any case within one month from the date of observing such ineligibility, that the account must either be converted to a collection account or closed."
+  },
+  {
+   "title": "Flag accounts in core banking and monitor at borrower level",
+   "plain": "Flag these accounts in the core banking system and monitor multiple accounts of a borrower both per account and at borrower level.",
+   "paras": [
+    "25J"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "25J. Accounts opened in terms of these Directions shall be appropriately flagged in the bank’s core banking solution (CBS) to ensure clear identification and to facilitate effective monitoring."
+  },
+  {
+   "title": "Stop accounts being used as pass-through channels",
+   "plain": "Ensure accounts are used only for the holder's own business, not for third-party pass-through, unauthorised deposit taking or payment services.",
+   "paras": [
+    "25K",
+    "25L"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "These accounts shall not, under any circumstances, be used as pass-through channels for facilitating third-party transactions."
+  },
+  {
+   "title": "Run systems to detect misuse of accounts",
+   "plain": "Use monitoring that flags unusually high volumes, frequent pass-through activity and transactions that do not match the stated business.",
+   "paras": [
+    "25M"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "25M. Robust monitoring systems shall be implemented to detect the above prohibited usage, including mechanisms to flag accounts exhibiting unusually high transaction volumes, frequent pass-through activities, or inconsistencies between the accountholder’s stated line of business and transactions carried out through the account."
+  },
+  {
+   "title": "Pay term loans directly to beneficiaries",
+   "plain": "Disburse term loans straight to the identifiable beneficiary or end-use where possible, rather than through the borrower's account.",
+   "paras": [
+    "25N"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "25N. Term loans sanctioned by the bank shall preferably be remitted directly to the intended beneficiary’s account(s) or for the specified end-use, where such beneficiary is identifiable, rather than routing the funds through the borrower’s account."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "The Reserve Bank issues these Directions under Sections 20, 21 and 35A read with Section 56 of the Banking Regulation Act, 1949, so breaches can draw penalties under that Act.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "A waiver of a director-linked debt made without RBI approval is void and of no effect.",
+   "paras": [
+    "10"
+   ]
+  },
+  {
+   "text": "Non-compliance with or circumvention of the related party rules can lead to monetary penalty, full provisioning, staff accountability exercises, forensic audits and restrictions.",
+   "paras": [
+    "16Q"
+   ]
+  },
+  {
+   "text": "Action taken and penalties incurred under the repealed instructions continue despite the repeal.",
+   "paras": [
+    "27"
+   ]
+  }
+ ]
+}

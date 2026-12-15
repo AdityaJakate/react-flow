@@ -1,0 +1,590 @@
+{
+ "code": "md-13003",
+ "summary": [
+  "These directions set how a rural co-operative bank prices its deposits: domestic savings and term deposits, NRE and NRO deposits, FCNR(B) foreign currency deposits and RFC accounts.",
+  "Rates must follow a Board-approved policy, be the same for all customers and branches, and be paid strictly as published, with no negotiation.",
+  "Current accounts earn no interest, savings interest is worked out on daily balances, and term deposits must run at least seven days.",
+  "Early withdrawal must be allowed on deposits of ₹1 crore and below, and penalties apply only if told to the depositor upfront.",
+  "FCNR(B) deposits run one to five years within set rate ceilings, and the bank may not use commissions, prizes or other inducements to raise deposits."
+ ],
+ "whatChanged": "Amendments of June 17, 2026 and August 25, 2026 lifted, until August 31, 2026, the cap tying fresh NRE deposit rates to domestic rates and the FCNR(B) rate ceiling, for deposits of three years and above.",
+ "obligations": [
+  {
+   "title": "Have a Board-approved deposit rate policy",
+   "plain": "Keep a comprehensive policy, approved by the Board or a delegated Board committee, on deposit rates and on penalties for premature withdrawal of domestic, NRE and FCNR(B) term deposits.",
+   "paras": [
+    "6(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "There shall be a comprehensive policy duly approved by the Board of Directors or any Committee of the Board"
+  },
+  {
+   "title": "Offer the same rate to everyone",
+   "plain": "Deposit rates must be the same across all branches and customers, with no difference between deposits of similar size taken on the same date.",
+   "paras": [
+    "6(2)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(2) The interest rates offered on deposits shall be uniform across all branches and for all customers and there shall be no discrimination in the matter of interest paid on the deposits, between one deposit and another deposit of similar amount, accepted on the same date, at any of its offices."
+  },
+  {
+   "title": "Pay only the published rates",
+   "plain": "Pay interest strictly as per the rate schedule published in advance, and do not negotiate rates with depositors.",
+   "paras": [
+    "6(3)",
+    "6(4)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(3) Interest rates payable on deposits shall be strictly as per the schedule of interest rates disclosed in advance."
+  },
+  {
+   "title": "Keep rates reasonable and open to review",
+   "plain": "Rates offered must be reasonable, consistent and transparent, and available for supervisory review when asked.",
+   "paras": [
+    "6(5)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(5) The interest rates offered shall be reasonable, consistent, transparent, and available for supervisory review / scrutiny as and when required."
+  },
+  {
+   "title": "Round off interest payments",
+   "plain": "Round interest to the nearest rupee on rupee deposits and to two decimal places on FCNR(B) deposits.",
+   "paras": [
+    "6(6)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "(6) All transactions, involving payment of interest on deposits shall be rounded off to the nearest rupee for rupee deposits and to two decimal places for FCNR(B) deposits."
+  },
+  {
+   "title": "Pay interest when maturity falls on a holiday",
+   "plain": "If a term deposit matures on a Sunday or holiday, pay the contracted rate for the gap until the next working day; for reinvestment and recurring deposits, pay on the maturity value.",
+   "paras": [
+    "6(7)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "If a term deposit is maturing for payment on a Sunday/ holiday/ non-business working day, a bank shall pay interest at the originally contracted rate on the original principal deposit amount for the Sunday/ holiday/ non-business working day"
+  },
+  {
+   "title": "Pay no interest on current accounts",
+   "plain": "Current accounts earn no interest.",
+   "paras": [
+    "7"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "7. No interest shall be paid on deposits held in current accounts."
+  },
+  {
+   "title": "Pay interest on a deceased holder's current account",
+   "plain": "Current account balances of a deceased individual or sole proprietor earn savings rate interest from the date of death until repayment to the claimants.",
+   "paras": [
+    "7"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Provided that balances lying in current account standing in the name of a deceased individual depositor or sole proprietorship concern shall attract interest from the date of death of the depositor till the date of repayment to the claimant(s) at the rate of interest applicable to savings deposit as on the date of payment."
+  },
+  {
+   "title": "Calculate savings interest on daily balances",
+   "plain": "Calculate savings interest on the daily product, with one uniform rate on balances up to ₹1 lakh; higher balances may get different rates.",
+   "paras": [
+    "8(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(i) A uniform interest rate shall be set on balance up to ₹1 lakh, irrespective of the amount in the account within this limit."
+  },
+  {
+   "title": "Set a minimum term deposit tenor of seven days",
+   "plain": "The bank may choose term deposit tenors, but the shortest tenor offered must be seven days.",
+   "paras": [
+    "9(1)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank shall have the freedom to determine the maturity / tenor of the deposit subject to the condition that minimum tenor of the deposit offered shall be seven days."
+  },
+  {
+   "title": "Offer different rates only on bulk deposits",
+   "plain": "A different rate by size may be offered only on bulk deposits, meaning single term deposits of ₹15 lakh and above, and not on tax-saving deposits under the Bank Term Deposit Scheme, 2006.",
+   "paras": [
+    "9(2)",
+    "5(2)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Differential interest rate shall be offered only on bulk deposits."
+  },
+  {
+   "title": "Allow early withdrawal on deposits up to ₹1 crore",
+   "plain": "Non-withdrawable term deposits may be offered, but deposits of ₹1 crore and below from individuals and HUFs must allow premature withdrawal.",
+   "paras": [
+    "9(3)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Provided that all term deposits accepted by a bank from individuals (held singly or jointly) and HUF for amount of ₹1 crore and below shall have premature withdrawal facility."
+  },
+  {
+   "title": "Pay the right rate on premature withdrawal",
+   "plain": "On early withdrawal, pay the rate for the period the deposit actually ran, and pay no interest if it ran less than the minimum period.",
+   "paras": [
+    "10"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(1) Interest shall be paid at the rate applicable to the amount and period for which the deposit remained with the bank and not at the contracted rate."
+  },
+  {
+   "title": "Follow the rules on extra interest for staff",
+   "plain": "The bank may pay staff, their associations and certain whole-time executives up to one per cent extra, within the conditions on eligibility, amalgamation and deputation.",
+   "paras": [
+    "11"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank shall, at its discretion, allow additional interest of one per cent per annum, over and above the rate of interest mentioned in the schedule of interest rates on savings or term deposits to bank’s staff and their exclusive associations"
+  },
+  {
+   "title": "Take a declaration before paying staff extra interest",
+   "plain": "Before paying staff extra interest, get the depositor's declaration that the money is theirs; it does not apply to court compensation held for a minor child or to children of a deceased staff member.",
+   "paras": [
+    "11(6)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(6) The additional interest may be paid on the following deposits after obtaining a declaration from the depositor concerned, that the monies deposited or which may be deposited from time to time into such account belong to the depositor"
+  },
+  {
+   "title": "Deny staff extra interest to employee federations",
+   "plain": "Federations of bank employees where employees are not direct members cannot get extra staff interest.",
+   "paras": [
+    "11(5)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "(5) Bank Employees’ Federations, in which bank employees are not direct members, shall not be eligible for additional interest."
+  },
+  {
+   "title": "Keep senior citizen rates for individuals only",
+   "plain": "Special senior citizen term deposit schemes may be offered to resident Indian senior citizens, but not to an HUF or its Karta.",
+   "paras": [
+    "12",
+    "13"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Provided that this facility is not offered on the term deposit standing in the name of an HUF or the Karta of the HUF, even if the Karta is a resident Indian senior citizen."
+  },
+  {
+   "title": "Pay interest on unclaimed matured deposits",
+   "plain": "Matured but unpaid term deposits earn the savings rate or the contracted rate, whichever is lower.",
+   "paras": [
+    "15"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "15. If a Term Deposit (TD) matures and proceeds are unpaid, the amount left unclaimed with a bank, shall attract rate of interest as applicable to savings account or the contracted rate of interest on the matured TD, whichever is lower."
+  },
+  {
+   "title": "Link floating rate deposits to an external benchmark",
+   "plain": "Floating rate term deposits must be tied to a directly observable, market-set external benchmark.",
+   "paras": [
+    "16"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "16. Floating rate domestic term deposits shall be linked to a directly observable and transparent market determined external benchmark."
+  },
+  {
+   "title": "Credit savings interest at least quarterly",
+   "plain": "Credit savings interest every quarter or at longer intervals.",
+   "paras": [
+    "17"
+   ],
+   "due": "Quarterly or longer",
+   "priority": "Medium",
+   "quote": "17. Interest on savings deposit shall be credited by a bank at quarterly or longer intervals."
+  },
+  {
+   "title": "Credit interest even on frozen accounts",
+   "plain": "Keep crediting savings interest regularly, including on accounts frozen by enforcement authorities and inoperative accounts.",
+   "paras": [
+    "18"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "18. Interest on savings bank accounts, including those frozen by the enforcement authorities, shall be credited on regular basis, irrespective of the operational status of the account."
+  },
+  {
+   "title": "Pay interest on deceased depositors' deposits by policy",
+   "plain": "Interest on matured deposits of a deceased depositor, or where one joint holder has died, follows the Board-approved deposit rate policy.",
+   "paras": [
+    "19"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "19. The rate of interest on matured deposits standing in the name of a deceased individual depositor or two or more joint depositors, where one of the depositors has died, shall be as per comprehensive policy on interest rate on deposits and subject to the conditions laid down in paragraph 6 of these Directions."
+  },
+  {
+   "title": "Tell depositors the early withdrawal penalty upfront",
+   "plain": "Keep a Board-approved policy on premature withdrawal penalties and tell depositors the penalty when the deposit is taken; otherwise no penalty can be charged.",
+   "paras": [
+    "20",
+    "21"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "21. The components of penalty shall be clearly brought to the notice of the depositors at the time of acceptance of deposits. If not, no penalty shall be levied."
+  },
+  {
+   "title": "Charge no penalty for splitting a deposit for claimants",
+   "plain": "Do not charge a premature withdrawal penalty when claimants of a deceased depositor or joint holders ask to split a deposit, if the period and total amount stay the same.",
+   "paras": [
+    "22"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "22. In case of splitting of the amount of term deposit at the request from the claimant(s) of deceased depositors or joint account holders, no penalty for premature withdrawal of the term deposit shall be levied if the period and aggregate amount of the deposit do not undergo any change."
+  },
+  {
+   "title": "Accept NRE and NRO deposits only if authorised",
+   "plain": "Only banks authorised under FEMA may accept NRE and NRO rupee deposits.",
+   "paras": [
+    "23"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "23. Rupee deposits of non-residents under NRE and NRO deposits shall be accepted only by those banks that are authorised under Foreign Exchange Management Act,1999 (FEMA) by Reserve Bank of India from time to time."
+  },
+  {
+   "title": "Keep NRE terms of one year and NRO terms of seven days minimum",
+   "plain": "NRE term deposits must run at least one year and NRO term deposits at least seven days; those of ₹1 crore and below from individuals must allow early withdrawal.",
+   "paras": [
+    "24(3)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall have the freedom to determine the maturity / tenor of the deposit subject to the condition that minimum tenor of NRE term deposits shall be one year and that of NRO term deposits shall be seven days."
+  },
+  {
+   "title": "Cap NRE and NRO rates at domestic rates",
+   "plain": "NRE and NRO rates may not exceed the bank's rates on comparable domestic term deposits. For fresh NRE deposits of three years and above, this cap was lifted from June 17, 2026 until August 31, 2026, but not for money moved from NRO accounts.",
+   "paras": [
+    "24(4)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(4) Interest rates on NRE / NRO deposits shall not be higher than those offered by the bank"
+  },
+  {
+   "title": "Pay no staff or senior citizen extra on NRE and NRO",
+   "plain": "Extra interest for staff or senior citizens does not apply to NRE or NRO deposits.",
+   "paras": [
+    "24(5)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(5) The benefit of additional interest rate on deposits on account of being bank’s own staff or senior citizens shall not be available to NRE and NRO deposits."
+  },
+  {
+   "title": "Pay the right rate when NRE deposits move to RFC",
+   "plain": "When a returning holder converts an NRE term deposit to an RFC account, pay no more than the RFC savings rate if it ran less than a year, and the contracted rate otherwise.",
+   "paras": [
+    "24(7)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(i) If the NRE deposit has not run for a minimum period of one year, interest shall be paid at a rate not exceeding the rate payable on savings deposits held in RFC accounts."
+  },
+  {
+   "title": "Never mark a lien on NRE savings",
+   "plain": "Do not mark any lien, direct or indirect, on NRE savings deposits.",
+   "paras": [
+    "25"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "25. A bank shall not mark any type of lien, direct or indirect, against NRE saving deposits."
+  },
+  {
+   "title": "Follow the NRE early withdrawal penalty rules",
+   "plain": "Disclose NRE penalties upfront, charge none on conversion to an RFC account, and charge them on conversion between NRE and FCNR(B).",
+   "paras": [
+    "26"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(2) No penalty shall be levied for premature withdrawal of NRE term deposits for conversion into RFC account."
+  },
+  {
+   "title": "Treat a deceased NRE deposit as domestic for resident claimants",
+   "plain": "If the claimants of a deceased NRE term depositor are residents, treat the deposit as a domestic term deposit after maturity.",
+   "paras": [
+    "27"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "27. In case the claimant(s) of an NRE term deposit account of a deceased depositor are residents, the deposit on maturity shall be treated as a domestic rupee term deposit and interest shall be paid for the subsequent period at a rate applicable to a domestic term deposit of similar maturity."
+  },
+  {
+   "title": "Accept FCNR(B) deposits only if authorised",
+   "plain": "Only banks authorised under FEMA may accept FCNR(B) foreign currency deposits.",
+   "paras": [
+    "28"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "28. Foreign Currency Deposits under FCNR(B) Scheme shall be accepted only by those banks that are authorised under Foreign Exchange Management Act,1999 (FEMA) by Reserve Bank of India from time to time."
+  },
+  {
+   "title": "Keep FCNR(B) terms between one and five years",
+   "plain": "FCNR(B) term deposits run from one year up to five years only, with no deposits over five years and no recurring deposits.",
+   "paras": [
+    "29(2)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Provided that, no bank shall accept or renew FCNR(B) deposits over five years and no recurring deposits shall be accepted under the FCNR(B) Scheme."
+  },
+  {
+   "title": "Keep FCNR(B) rates within the ceilings",
+   "plain": "Pay FCNR(B) interest within the ceiling of the overnight reference rate or swap rate plus 250 basis points for one to three years and 350 basis points for three to five years, using FBIL rates from the last working day of the previous month. For fresh deposits of three years and above, the ceiling was lifted from June 17, 2026 until August 31, 2026.",
+   "paras": [
+    "29(4)",
+    "29(6)",
+    "29(7)",
+    "29(8)"
+   ],
+   "due": "Monthly",
+   "priority": "High",
+   "quote": "(4) Interest on floating rate deposits shall be paid within the ceiling of swap rates for the respective currency / maturity and in case of fixed rate deposits, interest shall be paid within the ceiling of Overnight Alternative Reference Rate (ARR) for the respective currency / maturity."
+  },
+  {
+   "title": "Reset floating FCNR(B) rates every six months",
+   "plain": "The interest reset period for all floating rate FCNR(B) deposits is six months.",
+   "paras": [
+    "29(5)"
+   ],
+   "due": "Every six months",
+   "priority": "Medium",
+   "quote": "(5) The interest reset period shall be six months for all floating rate deposits."
+  },
+  {
+   "title": "Calculate FCNR(B) interest on a 360-day year",
+   "plain": "Calculate FCNR(B) interest on a 360-day year and pay it every 180 days, unless the depositor chooses compounding to maturity.",
+   "paras": [
+    "30",
+    "31"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "30. Interest on the deposits accepted under the Scheme shall be calculated on the basis of 360 days to a year."
+  },
+  {
+   "title": "Apply the 14-day rule on FCNR(B) renewals",
+   "plain": "If an FCNR(B) deposit is renewed within 14 days of maturity, pay the lower of the rates on the maturity date and the renewal date; later renewals are treated as fresh deposits.",
+   "paras": [
+    "32"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(1) If the period from the date of maturity till the date of renewal (both days inclusive) does not exceed 14 days, the rate of interest payable on the amount of the deposit so renewed shall be the appropriate rate of interest for the period of renewal as prevailing on the date of maturity or on the date when the depositor seeks renewal, whichever is lower."
+  },
+  {
+   "title": "Pay deceased FCNR(B) depositors correctly",
+   "plain": "For a deceased FCNR(B) depositor, pay the contracted rate at maturity, the rate for the actual period with no penalty if claimed early, and convert to rupees from maturity if claimants are residents.",
+   "paras": [
+    "33"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(2) If the deposit is claimed before the maturity date, interest shall be paid not at the contracted rate but at the rate applicable to the period for which the deposit remained with the bank and without charging penalty for pre-payment."
+  },
+  {
+   "title": "Treat FCNR(B) deposits of returning NRIs as resident",
+   "plain": "When an NRI returns for good, FCNR(B) deposits may run to maturity at the contracted rate but count as resident deposits from the date of return.",
+   "paras": [
+    "34"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "(2) Such deposits shall be treated as resident deposits from the date of return of the account holder to India."
+  },
+  {
+   "title": "Cap interest when FCNR(B) moves to RFC or rupees",
+   "plain": "On conversion of FCNR(B) to an RFC or resident rupee account, interest is paid even before the minimum period but not above the RFC savings rate.",
+   "paras": [
+    "35"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Provided that the rate of interest shall not exceed the rate payable on savings bank deposits held under RFC Account Scheme."
+  },
+  {
+   "title": "Allow premature withdrawal of FCNR(B) deposits",
+   "plain": "Permit FCNR(B) premature withdrawal on request, but pay no interest if the deposit ran less than one year.",
+   "paras": [
+    "36",
+    "37"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "36. A bank shall, on request from the depositor, permit premature withdrawal of deposits under the FCNR(B) Scheme."
+  },
+  {
+   "title": "Disclose FCNR(B) penalties or bear the exchange loss",
+   "plain": "Keep a Board-approved FCNR(B) penalty policy and disclose it upfront; if not disclosed, the bank bears any exchange loss on early withdrawal.",
+   "paras": [
+    "38(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(1) The components of penalty shall be clearly brought to the notice of the depositors at the time of acceptance of the deposits. If not, the exchange loss arising out of premature withdrawal shall be borne by the bank."
+  },
+  {
+   "title": "Charge no penalty on FCNR(B) moving to RFC on return",
+   "plain": "Do not charge a penalty when a returning NRI converts FCNR(B) balances early into an RFC account; the bank may recover swap cost in other early withdrawals.",
+   "paras": [
+    "38(4)",
+    "38(5)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(5) No penalties shall be levied in the case of premature conversion of balances held in FCNR(B) deposits into RFC Accounts by Non-Resident Indians on their return to India."
+  },
+  {
+   "title": "Set RFC rates under the Board policy",
+   "plain": "Set rates on RFC account deposits in line with the Board-approved deposit rate policy.",
+   "paras": [
+    "39"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "39. A bank shall have the freedom to determine interest on deposits of money accepted by it or renewed by it under the RFC Account Scheme"
+  },
+  {
+   "title": "Pay no commission or brokerage on deposits",
+   "plain": "Pay no fees, commission or incentives on deposits to anyone, except door-to-door collection agents, business correspondents and RBI-approved staff incentives.",
+   "paras": [
+    "40(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(1) Pay any remuneration or fees or commission or brokerage or incentives on deposits in any form or manner to any individual, firm, company, association, institution or any other person"
+  },
+  {
+   "title": "Use no prizes or lotteries to attract deposits",
+   "plain": "Do not offer prizes, lotteries, free trips or any scheme with an element of chance to mobilise deposits.",
+   "paras": [
+    "40(2)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(2) Offer prize / lottery / free trips (in India and / or abroad), etc., or any other initiative having element of chance for mobilising deposits."
+  },
+  {
+   "title": "Raise no deposits through agents for borrowers",
+   "plain": "Do not raise deposits through agents or third parties to meet borrowers' credit needs, or lend to intermediaries for bringing deposits.",
+   "paras": [
+    "40(3)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(3) Resort to unethical practices of raising of resources through agents / third parties to meet the credit needs of the existing / prospective borrowers or to grant loans to the intermediaries based on the consideration of deposit mobilisation."
+  },
+  {
+   "title": "Show the simple interest rate in deposit ads",
+   "plain": "Deposit advertisements must always show the simple annual rate, not only the compounded yield.",
+   "paras": [
+    "40(4)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Simple rate of interest per annum for the period of deposit should be indicated invariably."
+  },
+  {
+   "title": "Take interest-free deposits only in current accounts",
+   "plain": "Do not accept interest-free deposits outside current accounts or pay compensation indirectly.",
+   "paras": [
+    "40(5)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(5) Accept interest-free deposit other than in current account or pay compensation indirectly."
+  },
+  {
+   "title": "Take no deposits through private financiers",
+   "plain": "Do not accept deposits from or for private financiers or unincorporated bodies under arrangements that pay their clients at maturity.",
+   "paras": [
+    "40(6)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(6) Accept deposits from / at the instance of private financiers or unincorporated bodies"
+  },
+  {
+   "title": "Lend nothing against other banks' term deposits",
+   "plain": "Do not give advances against term deposits held with other banks.",
+   "paras": [
+    "40(7)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(7) Grant advances against term deposits maintained with other banks."
+  },
+  {
+   "title": "Open savings accounts only for eligible holders",
+   "plain": "Do not open savings accounts for government bodies relying on budget funds, political parties, businesses or other entities; only individuals, HUF Kartas and the bodies listed in Schedule I, such as self-help groups and section 8 companies, are eligible.",
+   "paras": [
+    "40(8)",
+    "Schedule I"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Savings Bank account cannot be opened in the name of a private entity for implementation of the Government funding schemes."
+  },
+  {
+   "title": "Create no charity fund with depositors",
+   "plain": "Do not create a fund for charitable purposes in consultation with depositors.",
+   "paras": [
+    "40(9)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "(9) Create any fund to be utilised for charitable purposes in consultation with the depositors."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under Sections 21 and 35A read with Section 56 of the Banking Regulation Act, 1949, so breaches can draw action under that Act.",
+   "paras": [
+    "Preamble"
+   ]
+  },
+  {
+   "text": "If the premature withdrawal penalty was not told to the depositor upfront, the bank cannot charge it.",
+   "paras": [
+    "21"
+   ]
+  },
+  {
+   "text": "If FCNR(B) penalties were not disclosed upfront, the bank must bear the exchange loss on early withdrawal.",
+   "paras": [
+    "38(1)"
+   ]
+  },
+  {
+   "text": "Penalties for breaches of the repealed instructions can still be imposed.",
+   "paras": [
+    "43"
+   ]
+  }
+ ]
+}

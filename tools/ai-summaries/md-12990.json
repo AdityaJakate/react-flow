@@ -1,0 +1,443 @@
+{
+ "code": "md-12990",
+ "summary": [
+  "These Directions set how rural co-operative banks (state and central co-operative banks) prepare and disclose their financial statements.",
+  "Banks prepare the balance sheet and profit and loss account in the Third Schedule forms and follow all ICAI Accounting Standards, with RBI guidance on AS 5, 9, 11, 17, 18, 23 to 28.",
+  "The Notes to Accounts must cover capital, maturity, investments, asset quality, exposures, related parties, concentration, derivatives, DEA Fund, complaints, RBI penalties, DICGC premium and facilities to directors.",
+  "Other rules cover provisions for inter-branch and Nostro differences, a 20 per cent transfer to the Reserve Fund, RBI approval for reserve draw downs, fraud provisioning, and a ban on window dressing."
+ ],
+ "whatChanged": "An amendment of January 5, 2026 added disclosure of exposures to related parties, and an amendment of March 16, 2026 replaced the DICGC premium disclosure, both from April 1, 2026.",
+ "obligations": [
+  {
+   "title": "Prepare the balance sheet and P&L in the Third Schedule forms",
+   "plain": "Prepare a balance sheet and profit and loss account for all business as on the last working day of the year or period, in the Third Schedule forms of the BR Act.",
+   "paras": [
+    "4"
+   ],
+   "due": "Last working day of the year",
+   "priority": "High",
+   "quote": "4. In terms of the provisions of Section 29 read with Section 56 of the Banking Regulation Act, 1949 (BR Act, 1949), a RCB shall in respect of all business transacted by it prepare a Balance Sheet and Profit and Loss Account as on the last working day of the year or the period, as the case may be, in the Forms set out in the Third Schedule of the BR Act, 1949 as substituted by clause (zl) of Section 56 of the said Act."
+  },
+  {
+   "title": "Comply with all Accounting Standards as a Level I enterprise",
+   "plain": "Follow ICAI announcements on Accounting Standards, subject to RBI directions. Co-operative banks are Level I enterprises and must comply with all standards.",
+   "paras": [
+    "5"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Level I enterprises are required to comply with all the accounting standards."
+  },
+  {
+   "title": "Apply AS 5 to prior period items above one per cent",
+   "plain": "Treat prior period income or expenditure above one per cent of total income or expenditure, or of net profit before tax, as material, and disclose its impact in the Notes on Accounts.",
+   "paras": [
+    "6(1)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(iv) Since the format of the profit and loss accounts of a bank prescribed in Form B under Third Schedule to the BR Act, 1949, does not specifically provide for disclosure of the impact of prior period items on the current year’s profit and loss, such disclosures, wherever warranted, may be made in the ‘Notes on Accounts’ to the balance sheet of a bank."
+  },
+  {
+   "title": "Record foreign currency transactions at the transaction date rate",
+   "plain": "Use the transaction date rate, or FEDAI's weekly average of the previous week if within 3.5 per cent of the actual rate. Use FEDAI's last closing spot rate as the closing rate.",
+   "paras": [
+    "6(3)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "To ensure uniformity among banks, closing rate to be applied for the purposes of AS 11 (revised 2003) for the relevant accounting period shall be the last closing spot rate of exchange announced by FEDAI for that accounting period."
+  },
+  {
+   "title": "Report segments under AS 17",
+   "plain": "Report Treasury, Corporate or Wholesale, Retail and Other banking segments, allocate costs on a consistent basis, and show extra segments that meet the AS 17 thresholds.",
+   "paras": [
+    "6(4)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "g) Besides the above-mentioned segments, a bank shall report additional segments within ‘Other Banking Business’ which meet the quantitative criterion prescribed in the AS 17 for identifying reportable segments."
+  },
+  {
+   "title": "Disclose related parties under AS 18",
+   "plain": "Disclose related party transactions by category with year-end and maximum positions. Where a category has only one party, disclose only the relationship to protect customer confidentiality.",
+   "paras": [
+    "6(5)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "ii) The name and nature of related party relationship shall be disclosed, irrespective of whether there have been transactions, where control exists within the meaning of the Standard."
+  },
+  {
+   "title": "Seek Central Government exemption to pay dividend while carrying intangibles",
+   "plain": "Intangible assets under AS 26 bar dividends under Section 15(1) of the BR Act unless the Central Government grants an exemption.",
+   "paras": [
+    "6(9)"
+   ],
+   "due": "Before declaring dividend",
+   "priority": "High",
+   "quote": "(iii) A bank desirous of paying dividend while carrying any intangible assets in its books must seek exemption from Section 15(1) of the BR Act, 1949 from the Central Government."
+  },
+  {
+   "title": "Apply AS 23, 24, 27 and 28 as clarified",
+   "plain": "Judge associates by intent to exercise significant influence, not just a 20 per cent stake. Branch mergers are not discontinuing operations. Account for joint ventures and apply impairment to fixed assets as RBI clarifies.",
+   "paras": [
+    "6(6)",
+    "6(7)",
+    "6(10)",
+    "6(11)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Hence, the test shall not be merely the proportion of investment but the intention to acquire the power to exercise significant influence."
+  },
+  {
+   "title": "Disclose the required items in Notes to Accounts with comparatives",
+   "plain": "Disclose the listed items in the Notes to Accounts, show significant accounting policies and notes as separate schedules, add material items, and give previous period figures.",
+   "paras": [
+    "7",
+    "8",
+    "9",
+    "10"
+   ],
+   "due": "Annual financial statements",
+   "priority": "High",
+   "quote": "The bank shall disclose comparative information in respect of the previous period for all amounts reported in the current period’s financial statements."
+  },
+  {
+   "title": "Disclose regulatory capital and any draw down from reserves",
+   "plain": "Disclose capital composition and ratios, capital raised in the year by instrument, and the amount and reason for any draw down from reserves.",
+   "paras": [
+    "10(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(a) Suitable disclosures mentioning the amount and the rationale for withdrawal shall be made regarding any draw down from reserves."
+  },
+  {
+   "title": "Disclose the maturity pattern of assets and liabilities",
+   "plain": "Show deposits, advances, investments, borrowings and foreign currency items by maturity bucket.",
+   "paras": [
+    "10(2)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(i) Maturity pattern of certain items of assets and liabilities"
+  },
+  {
+   "title": "Disclose investments, provisions, IFR, transfers, repo and GSL",
+   "plain": "Disclose the investment portfolio, provision and IFR movements, transfers to or from the permanent category, non-SLR holdings and NPIs, repo and government securities lending.",
+   "paras": [
+    "10(3)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In case of transfers of securities to/from permanent category, an RCB shall make disclosure in the ‘Notes to Accounts’ to the Financial Statements."
+  },
+  {
+   "title": "Disclose asset quality, NPA movements and ratios",
+   "plain": "Disclose advances and NPA movements, provisions, floating provisions, technical write-offs certified by auditors, NPA ratios and sector-wise NPAs.",
+   "paras": [
+    "10(4)(i)",
+    "10(4)(ii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Amount of Technical write-off shall be certified by statutory auditors."
+  },
+  {
+   "title": "Disclose restructured accounts and pending restructuring applications",
+   "plain": "Disclose restructured accounts by sector and asset class, plus applications under process but not yet approved.",
+   "paras": [
+    "10(4)(iv)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Note: A bank shall disclose in its published Annual Balance Sheets the amount and number of accounts in respect of which applications for restructuring are under process, but the restructuring packages have not yet been approved."
+  },
+  {
+   "title": "Disclose loan transfers every quarter",
+   "plain": "Disclose loans not in default and stressed loans transferred or acquired each quarter, excess provisions reversed, and security receipt ratings.",
+   "paras": [
+    "10(4)(v)"
+   ],
+   "due": "Quarterly",
+   "priority": "Medium",
+   "quote": "A bank shall make appropriate disclosures in its financial statements, under ‘Notes to Accounts’, relating to the total amount of loans not in default / stressed loans transferred and acquired to / from other entities as prescribed below, on a quarterly basis"
+  },
+  {
+   "title": "Disclose non-fund based facilities and frauds",
+   "plain": "Disclose guarantees, acceptances and other non-fund facilities, and the number, amount and provisioning of frauds.",
+   "paras": [
+    "10(4)(vi)",
+    "10(4)(vii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank shall disclose details on the number and amount of frauds as well as the provisioning thereon as per template given below."
+  },
+  {
+   "title": "Disclose COVID-19 resolution exposures half-yearly",
+   "plain": "Disclose exposures under the COVID-19 resolution window each half-year until they are extinguished or slip into NPA.",
+   "paras": [
+    "10(4)(viii)"
+   ],
+   "due": "Half-yearly",
+   "priority": "Low",
+   "quote": "A bank shall make disclosures in the format prescribed below every half-year, i.e., in the financial statements as on September 30 and March 31, starting from the half-year ending September 30, 2021 till all exposures on which resolution plan was implemented are either fully extinguished or completely slip into NPA, whichever is earlier."
+  },
+  {
+   "title": "Disclose real estate, capital market, country and unsecured exposures",
+   "plain": "Disclose real estate, capital market and country risk exposures, unsecured advances against intangible securities, and factoring.",
+   "paras": [
+    "10(5)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Factoring exposures shall be separately disclosed."
+  },
+  {
+   "title": "Disclose exposure to co-operative societies and other borrowers",
+   "plain": "State co-operative banks and central co-operative banks must each disclose exposure, advances and gross NPAs to societies, PACS, companies and PSUs in the set template.",
+   "paras": [
+    "10(5)(vi)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank shall disclose details of its exposure as per the template specified below"
+  },
+  {
+   "title": "Disclose gold and silver loans and auctions",
+   "plain": "Disclose loans against gold and silver by type, LTV and NPAs, plus unclaimed collateral and auction recoveries.",
+   "paras": [
+    "10(5)(vii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(ii) Information may be disclosed separately for loans against gold collateral and loans against silver collateral"
+  },
+  {
+   "title": "Disclose loans and contracts with related parties",
+   "plain": "Disclose loans sanctioned and outstanding to related parties, their share of credit exposure, SMA and NPA status, provisions, and contracts with related parties.",
+   "paras": [
+    "10(5)(viii)"
+   ],
+   "due": "From April 1, 2026",
+   "priority": "High",
+   "quote": "(viii) Exposures to Related Parties"
+  },
+  {
+   "title": "Disclose concentration of deposits, advances, exposures and NPAs",
+   "plain": "Disclose the share of the twenty largest depositors, borrowers, exposures and NPA accounts.",
+   "paras": [
+    "10(6)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(i) Concentration of deposits"
+  },
+  {
+   "title": "Disclose derivatives and their risk management",
+   "plain": "Disclose swaps, exchange traded rate derivatives and the policies, systems and accounting for derivative risk, or state that there were none.",
+   "paras": [
+    "10(7)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank shall disclose its risk management policies pertaining to derivatives with particular reference to the extent to which derivatives are used, the associated risks and business purposes served."
+  },
+  {
+   "title": "Disclose transfers to the DEA Fund",
+   "plain": "Disclose amounts moved to and reimbursed by the DEA Fund, also shown under contingent liabilities.",
+   "paras": [
+    "10(8)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(8) Transfers to Depositor Education and Awareness Fund (DEA Fund)"
+  },
+  {
+   "title": "Disclose customer complaints and Ombudsman cases",
+   "plain": "Disclose complaint numbers, Ombudsman cases and awards, and the top five grounds of complaint.",
+   "paras": [
+    "10(9)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(ii) Top five grounds of complaints received by the bank from customers"
+  },
+  {
+   "title": "Disclose RBI penalties in the next Annual Report",
+   "plain": "Disclose penalties imposed by RBI under the BR Act, PSS Act and Government Securities Act, with the nature of breach, instances and amount.",
+   "paras": [
+    "10(10)"
+   ],
+   "due": "Next Annual Report",
+   "priority": "High",
+   "quote": "(ii) A bank shall make appropriate disclosures on the nature of the breach, number of instances of default and the quantum of penalty imposed."
+  },
+  {
+   "title": "Disclose business ratios, fee income and provisions",
+   "plain": "Disclose business ratios, bancassurance and distribution fees, and provisions and contingencies.",
+   "paras": [
+    "10(11)(i)",
+    "10(11)(ii)",
+    "10(11)(iii)",
+    "10(11)(iv)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank shall disclose the details of fees / remuneration received in respect of the marketing and distribution function (excluding bancassurance business) undertaken by it."
+  },
+  {
+   "title": "State whether DICGC premium was paid on time",
+   "plain": "State in the annual report that deposit insurance premium was paid to DICGC on time, or disclose any delay.",
+   "paras": [
+    "10(11)(v)"
+   ],
+   "due": "From April 1, 2026",
+   "priority": "High",
+   "quote": "[A bank shall disclose in the annual report that ‘deposit insurance premium as applicable was paid to DICGC within the prescribed timelines’."
+  },
+  {
+   "title": "Disclose facilities granted to directors and their relatives",
+   "plain": "Disclose fund and non-fund facilities to directors, relatives and firms or companies they are interested in.",
+   "paras": [
+    "10(11)(vi)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall disclose any fund or non-fund (guarantees, letters of credit, etc.) facilities extended to directors, their relatives, companies or firms in which they are interested."
+  },
+  {
+   "title": "Provide fully for net debit in inter-branch accounts",
+   "plain": "Move credits over five years old to a Blocked Account, net unreconciled entries over six months by category, and provide 100 per cent of the net debit without offsetting categories.",
+   "paras": [
+    "11"
+   ],
+   "due": "Balance sheet date",
+   "priority": "High",
+   "quote": "(5) The net debit under all the categories of inter-branch accounts shall be aggregated and a provision equivalent to 100 per cent of the aggregate net debit shall be made."
+  },
+  {
+   "title": "Reconcile Nostro accounts and provide for old debit entries",
+   "plain": "Reconcile Nostro accounts in real time, move credits over three years old to a Blocked Account, and provide 100 per cent for debits over two years old.",
+   "paras": [
+    "12"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(5) A bank shall make 100 per cent provision in respect of all unreconciled debit entries in the Nostro accounts, which are outstanding for more than two years."
+  },
+  {
+   "title": "Transfer at least 20 per cent of profit to the Reserve Fund",
+   "plain": "Transfer at least 20 per cent of the year's profit to the Reserve Fund under Sections 17(1) and 56 of the BR Act.",
+   "paras": [
+    "13"
+   ],
+   "due": "Each year",
+   "priority": "High",
+   "quote": "13. In terms of Sections 17(1) and 56 of the BR Act, 1949 a bank is required to transfer, out of the balance of profit as disclosed in the profit and loss account, a sum equivalent to not less than 20 per cent of such profit to Reserve Fund."
+  },
+  {
+   "title": "Get RBI approval before drawing from reserves",
+   "plain": "Take prior RBI approval for any appropriation from reserves, show all expenses above the line, draw down only below the line, and disclose it.",
+   "paras": [
+    "14",
+    "15"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "14. Unless specifically allowed by extant regulations, the bank shall take prior approval from the Reserve Bank of India before any appropriation is made from the Statutory Reserve or any other reserve."
+  },
+  {
+   "title": "Use share premium only for share issue expenses",
+   "plain": "Use the share premium account without RBI approval only for incremental share issue costs, never for debt issue expenses.",
+   "paras": [
+    "15(4)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Provided that the share premium account shall not be utilised for writing off the expenses relating to the issue of debt instruments."
+  },
+  {
+   "title": "Provide for frauds within four quarters, or at once if reported late",
+   "plain": "Spread fraud provisions over up to four quarters if reported on time, debiting reserves other than the Statutory Reserve at year end if needed, but provide fully at once if reporting was late.",
+   "paras": [
+    "16",
+    "17",
+    "18"
+   ],
+   "due": "Within four quarters",
+   "priority": "High",
+   "quote": "18. Where there has been delay, beyond the prescribed period, in reporting the fraud to the Reserve Bank, the entire provisioning is required to be made at once."
+  },
+  {
+   "title": "Never take unclaimed credit balances to profit or reserves",
+   "plain": "Do not move unreconciled unclaimed balances in transitory accounts to profit or loss or to reserves.",
+   "paras": [
+    "19"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "19. Unreconciled credit balances in any transitory account representing unclaimed balances shall not be transferred to the profit and loss account or to any reserves."
+  },
+  {
+   "title": "Provide DTL on the Special Reserve",
+   "plain": "Provide for deferred tax liability on the Special Reserve under Section 36(1)(viii) of the Income Tax Act.",
+   "paras": [
+    "20"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "20. A bank shall make provisions for DTL on the Special Reserve created under Section 36(1)(viii) of Income Tax Act, 1961."
+  },
+  {
+   "title": "Show Board meeting expenses as directors' fees and allowances",
+   "plain": "Book all Board meeting costs, including amounts spent on directors' behalf, under item 3 of the profit and loss account.",
+   "paras": [
+    "21"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "All expenses on the conduct of Board meetings shall be shown against item 3 of Profit and Loss Account, i.e., ‘Directors and Local Committee Members-Fees and Allowances”."
+  },
+  {
+   "title": "Keep accounts true and fair with no window dressing",
+   "plain": "Make the accounts show a true and fair picture. Window dressing, short provisioning and NPA misclassification invite penal action.",
+   "paras": [
+    "21",
+    "22"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "21. A bank shall ensure that balance sheet and profit and loss account reflect true and fair picture of its financial position."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "This direction is issued under Section 35A read with Section 56 of the Banking Regulation Act, so failing to follow it can lead to action by RBI under that Act.",
+   "paras": [
+    "Preamble"
+   ]
+  },
+  {
+   "text": "Window dressing, short provisioning, misclassifying NPAs, under-reporting exposures, wrongly capitalising expenses or interest on NPAs, and inflating year-end figures are viewed seriously and can attract penal action under the BR Act.",
+   "paras": [
+    "22"
+   ]
+  },
+  {
+   "text": "Where a fraud was reported to RBI late, the whole provision must be made at once instead of over four quarters.",
+   "paras": [
+    "18"
+   ]
+  },
+  {
+   "text": "Penalties and proceedings for breaches of the repealed instructions continue as if they had not been repealed.",
+   "paras": [
+    "24"
+   ]
+  }
+ ]
+}

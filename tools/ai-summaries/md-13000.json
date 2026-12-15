@@ -1,0 +1,374 @@
+{
+ "code": "md-13000",
+ "summary": [
+  "These directions set how a rural co-operative bank reports borrower credit data to the four credit information companies and handles customer complaints about that data.",
+  "The bank must join all four companies, report in the standard formats, send a full monthly file by the 5th and weekly updates within four days, and report every repayment.",
+  "It must report settlements, insolvency cases, foreign currency exposure, relationship data, CKYC numbers and self-help group member data, and fix rejected data by the next reporting date.",
+  "Credit reports must be used in loan decisions, data quality reviewed every half-year, and SARFAESI possessions published on the website monthly.",
+  "Customers get alerts before a default is reported, reasons for rejected corrections, and Rs 100 a day compensation when a complaint takes more than 30 days, with the bank liable if it took over 21 days."
+ ],
+ "whatChanged": "An amendment of December 4, 2025, effective July 1, 2026, revised the reporting dates and file deadlines, added reporting of CKYC numbers, and changed the rule on rectifying rejected data.",
+ "obligations": [
+  {
+   "title": "Join all credit information companies",
+   "plain": "Become a member of all four credit information companies registered with RBI; membership fees are capped at Rs 10,000 and annual fees at Rs 5,000 each.",
+   "paras": [
+    "6",
+    "7",
+    "8"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "6. A CI shall become member of all the CICs registered with the RBI."
+  },
+  {
+   "title": "Report in the uniform credit reporting formats",
+   "plain": "Report credit data to the credit information companies in the standard consumer, commercial and microfinance formats.",
+   "paras": [
+    "9"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "These standardised data formats would be a non-proprietary reporting format and shall be known as ‘Uniform Credit Reporting Format’ (UCRF)"
+  },
+  {
+   "title": "Submit borrower data to all CICs",
+   "plain": "Submit credit information on all borrowers, including historical data, to every credit information company.",
+   "paras": [
+    "10(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(1) A CI shall submit data on credit information of its borrowers (including historical data) to all CICs."
+  },
+  {
+   "title": "Send the full monthly file by the 5th",
+   "plain": "Submit the full file of all active and recently closed accounts as on the month end to the credit information companies by the 5th of the next month.",
+   "paras": [
+    "10(2)"
+   ],
+   "due": "5th of each month",
+   "priority": "High",
+   "quote": "(ii) A CI shall submit the full file containing credit information records as on the last day of the month to the CICs, by 5th day of the next month."
+  },
+  {
+   "title": "Send weekly incremental data within four days",
+   "plain": "Submit incremental account data as on the 9th, 16th and 23rd of each month within four calendar days of each date.",
+   "paras": [
+    "10(2)"
+   ],
+   "due": "Within 4 days of 9th, 16th, 23rd",
+   "priority": "High",
+   "quote": "The CI shall submit such credit information to CICs within four (4) calendar days from the above-mentioned dates."
+  },
+  {
+   "title": "Report every repayment",
+   "plain": "Keep submitted records updated so that no repayment, including the last instalment, goes unreported.",
+   "paras": [
+    "10(3)"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "(3) A CI shall ensure that the records submitted to CICs are updated regularly and that no instances of repayment, including that of the last instalment, are left unreported."
+  },
+  {
+   "title": "Report directors, settlements and status correctly",
+   "plain": "Report company and director identifiers, compromise settlements with reasons, and use 'settled' only for real waivers, marking contested charges as 'disputed'.",
+   "paras": [
+    "12"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(4) A CI shall use 'settled' status for denoting only specific situations where due to financial inability to repay as per original terms and conditions, either a principal or an interest waiver or both is provided to the customer."
+  },
+  {
+   "title": "Report commercial paper as issuing and paying agent",
+   "plain": "When acting as issuing and paying agent, report commercial paper details and any redemption default to the CICs fortnightly.",
+   "paras": [
+    "12(5)"
+   ],
+   "due": "Fortnightly",
+   "priority": "Medium",
+   "quote": "The IPA shall also report any default in the redemption of the relevant CP issue to the CICs."
+  },
+  {
+   "title": "Report unhedged foreign currency exposure fortnightly",
+   "plain": "As sole lender, consortium leader or largest lender, report borrowers' unhedged foreign currency exposure to the CICs fortnightly.",
+   "paras": [
+    "12(6)"
+   ],
+   "due": "Fortnightly",
+   "priority": "Medium",
+   "quote": "(6) The information regarding Unhedged Foreign Currency Exposure (UFCE) of individual borrowers shall be reported on a fortnightly basis to the CICs by the lending CI (in the case of solo lenders) / consortium leader (in the case of consortium arrangements) / largest lender (in the case of multiple lending arrangements)."
+  },
+  {
+   "title": "Report insolvency cases as suit filed",
+   "plain": "Report cases admitted before NCLT or NCLAT under the IBC as suit-filed cases.",
+   "paras": [
+    "12(7)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(7) The cases admitted with National Company Law Tribunal (NCLT) / National Company Law Appellate Tribunal (NCLAT) under the Insolvency and Bankruptcy Code, 2016 shall be reported under the suit-filed cases in the Uniform Credit Reporting Format, while reporting to the CICs."
+  },
+  {
+   "title": "Report relationship and CKYC data",
+   "plain": "Report relationship segment data for all accounts opened from July 1, 2018 and the CKYC number of borrowers wherever available.",
+   "paras": [
+    "12(8)",
+    "12(10)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(8) The reporting of Relationship Segment (RS) data by a CI to CICs is mandatory for all accounts opened on or after July 01, 2018."
+  },
+  {
+   "title": "Report self-help group member data",
+   "plain": "Collect and report member-level data for self-help groups with loans above Rs 1 lakh in the microfinance format, with systems in place and responsibility kept even when outsourced.",
+   "paras": [
+    "13"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(4) A CI shall put in place necessary systems and procedures including making necessary changes to their system software for collections of the relevant information from the SHG members and reporting the required information to the CICs."
+  },
+  {
+   "title": "Tighten SHG data collection when NPAs rise",
+   "plain": "Watch NPAs in the self-help group segment and collect detailed member data from Rs 20,000 if segment gross NPA exceeds 10 per cent or the bank's own by 5 points.",
+   "paras": [
+    "13(4)"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "(ii) A CI shall monitor the NPA levels in the SHG segment on an ongoing basis and collect detailed information from SHG members availing loans exceeding a lower threshold of ₹ 20,000, if the Gross NPA in the SHG segment exceeds 10% or is higher than the gross NPA of the CI by 5 percentage points."
+  },
+  {
+   "title": "Do not deny SHG loans just for reported defaults",
+   "plain": "Have a policy for SHG members with reported defaults and judge their own credit history and viability rather than refusing loans outright.",
+   "paras": [
+    "13(5)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Care needs to be taken that the SHGs / individual members are not denied loans merely because of such defaults"
+  },
+  {
+   "title": "Keep reporting after licence cancellation",
+   "plain": "If the licence is cancelled, keep reporting existing borrowers to all four CICs until their loans end or the bank is wound up.",
+   "paras": [
+    "14(2)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(ii) Such a CI shall continue to report credit information of the borrowers on-boarded and reported to CICs prior to cancellation of their licence to all the four CICs till the loan lifecycle is completed or the credit institution is wound up, whichever is earlier."
+  },
+  {
+   "title": "Fix rejected data by the next submission",
+   "plain": "Correct data rejected by a CIC and resubmit it before or with the next reporting date's data.",
+   "paras": [
+    "15"
+   ],
+   "due": "By next reporting date",
+   "priority": "High",
+   "quote": "A CI shall rectify the rejected data shared by CICs and re-submit the same to CICs before / along with submission of data of subsequent reporting reference date."
+  },
+  {
+   "title": "Review data quality every half-year",
+   "plain": "Review the Data Quality Index for all segments each half-year and place a report on issues and fixes before top management within two months.",
+   "paras": [
+    "17"
+   ],
+   "due": "Within 2 months of each half-year",
+   "priority": "Medium",
+   "quote": "A report consisting of issues identified and corrective steps taken shall be placed before its top management by each CI for review within two months from the end of that half-year."
+  },
+  {
+   "title": "Correct credit reports within statutory timelines",
+   "plain": "Follow CICRA timelines for updating data and resolving disputes, and report deviations to the Board or its customer service committee.",
+   "paras": [
+    "18"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Deviations from stipulated time limits shall be monitored and commented upon in the periodical reports/reviews put up to the Board / Committee of Board on customer service."
+  },
+  {
+   "title": "Correct wrong data at source",
+   "plain": "Accept customer requests to fix credit report data and correct errors at source.",
+   "paras": [
+    "19"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "In order to maintain high data quality, all erroneous data shall be corrected at the source by the CI that originally submitted the data."
+  },
+  {
+   "title": "Use credit reports in loan appraisal",
+   "plain": "Loan policies must require credit reports from one or more CICs before credit decisions.",
+   "paras": [
+    "20"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "20. A CI shall include in their loan policies / credit appraisal processes, suitable provisions for obtaining CIRs from one or more CICs so that the credit decisions are based on credit information available in the system."
+  },
+  {
+   "title": "Publish SARFAESI possessions monthly",
+   "plain": "As a secured creditor, list on the website borrowers whose secured assets were taken into possession under SARFAESI, updated monthly.",
+   "paras": [
+    "21"
+   ],
+   "due": "Monthly",
+   "priority": "Medium",
+   "quote": "The list consisting of this information shall be updated on monthly basis."
+  },
+  {
+   "title": "Each consortium member lists SARFAESI possessions",
+   "plain": "Every consortium lender must show on its own website the assets taken into possession, even when the lead lender started the SARFAESI action.",
+   "paras": [
+    "21"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "(xi) While the lead lender as per the consortium agreement may initiate SARFAESI proceedings, all consortium members are required to individually display on their website the details of assets taken into possession, including outstanding amount and other details as per the pari-passu charge and consortium agreement ensuring transparency."
+  },
+  {
+   "title": "Alert customers before reporting a default",
+   "plain": "Send an SMS or email to customers when reporting a default or days past due to the credit information companies, and run campaigns asking customers to share contact details.",
+   "paras": [
+    "34(1)"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "(i) A CI shall send alerts through SMS / email to customers while submitting information to CICs regarding default / days past due (DPD) in existing credit facilities, wherever the mobile number/email ID details are available."
+  },
+  {
+   "title": "Name a nodal official for CIC grievances",
+   "plain": "Give the credit information companies a dedicated contact for customer grievances and tell them of any change within five calendar days.",
+   "paras": [
+    "34(2)"
+   ],
+   "due": "Within 5 days of a change",
+   "priority": "Medium",
+   "quote": "(ii) A CI shall inform CICs of any changes in the nodal points / official within five calendar days of such a change."
+  },
+  {
+   "title": "Explain rejected correction requests",
+   "plain": "Tell customers why their data correction request was rejected, using the CICs' standard list of reasons.",
+   "paras": [
+    "34(3)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(i) A CI shall inform the customers the reasons for the rejection of their request for data correction, if any, to enable such customers to better understand the issues in the CIR."
+  },
+  {
+   "title": "Analyse complaint causes every half-year",
+   "plain": "Run a root cause analysis of credit data grievances at least half-yearly and have top management review it at least once a year.",
+   "paras": [
+    "34(4)"
+   ],
+   "due": "Half-yearly",
+   "priority": "Medium",
+   "quote": "(i) A CI shall undertake Root Cause Analysis (RCA) of the customer grievances at least on a half yearly basis."
+  },
+  {
+   "title": "Send corrected data within 21 days",
+   "plain": "Send updated credit information to the CICs within 21 calendar days of being told of an error, or pay compensation.",
+   "paras": [
+    "35(2)"
+   ],
+   "due": "Within 21 days of complaint",
+   "priority": "High",
+   "quote": "(2) A CI shall pay compensation to the complainant if it has failed to send updated credit information to the CICs by making an appropriate correction or addition or otherwise within 21 calendar days of being informed by the complainant or a CIC."
+  },
+  {
+   "title": "Tell complainants the outcome",
+   "plain": "Inform every complainant of the action taken, with reasons where the complaint is rejected.",
+   "paras": [
+    "35(3)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(3) The complainant shall be advised by the CI / CIC of the action taken on the complaint in all cases, including the cases where the complaint has been rejected."
+  },
+  {
+   "title": "Report delays and compensation due",
+   "plain": "For complaints filed with the bank that were resolved late, tell the CICs and the complainant the total delay and the compensation each party pays.",
+   "paras": [
+    "35(6)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(6) Where the complaint has been received and registered by a CI and there has been a delay in the resolution of the complaint, the CI shall inform the concerned CIC(s) and the complainant after the final resolution, regarding total delay (in calendar days) and the amount of compensation to be paid by the CI and/ or CIC(s)."
+  },
+  {
+   "title": "Capture payment details on complaint forms",
+   "plain": "Let complainants give contact, email and bank account or UPI details in online and offline complaint forms so compensation can be paid.",
+   "paras": [
+    "35(8)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(8) A CI shall make appropriate provision in their complaint submission format (both online and offline) for enabling the complainant to submit the contact details, email ID, and bank account details/ Unified Payment Interface (UPI) ID for crediting the compensation amount."
+  },
+  {
+   "title": "Pay compensation within five working days",
+   "plain": "Credit any compensation to the complainant's bank account within five working days of resolving the complaint.",
+   "paras": [
+    "35(9)"
+   ],
+   "due": "Within 5 working days",
+   "priority": "High",
+   "quote": "(9) The compensation amount shall be credited to the bank account of the complainant within five working days of the resolution of the complaint."
+  },
+  {
+   "title": "Follow the Integrated Ombudsman Scheme",
+   "plain": "If covered by the Reserve Bank Integrated Ombudsman Scheme, comply with its directions.",
+   "paras": [
+    "36"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "36. A CI covered under the Reserve Bank – Integrated Ombudsman Scheme, (RB-IOS) as amended from time to time, shall comply with the directions provided under the said Scheme."
+  },
+  {
+   "title": "Build best practices into Board policies",
+   "plain": "Use RBI's best practices in Board-approved credit information policies, including full customer identifiers to CICs and not rejecting first-time borrowers only for lack of history.",
+   "paras": [
+    "37"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "(5) First time borrowers’ loan applications should not be rejected just because they have no credit history."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "Late updates of credit data make the bank liable for penal action by RBI under the Credit Information Companies (Regulation) Act, 2005, even where no compensation is due.",
+   "paras": [
+    "35"
+   ]
+  },
+  {
+   "text": "Customers are owed Rs 100 for each day a complaint stays unresolved beyond 30 calendar days, with the bank paying its share when it took more than 21 days.",
+   "paras": [
+    "35(1)",
+    "35(2)",
+    "35(4)"
+   ]
+  },
+  {
+   "text": "Not following the self-help group reporting rules takes those loans out of priority sector lending.",
+   "paras": [
+    "13(4)"
+   ]
+  },
+  {
+   "text": "Penalties for breaches of the repealed instructions can still be imposed.",
+   "paras": [
+    "39"
+   ]
+  }
+ ]
+}
