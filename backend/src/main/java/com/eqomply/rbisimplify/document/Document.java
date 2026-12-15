@@ -38,6 +38,10 @@ public class Document {
     @Column(name = "deadline_on") public LocalDate deadlineOn;
     @Column(name = "deadline_what") public String deadlineWhat;
     public boolean published = true;
+    /** The regulator's own id for this document, e.g. the id in an RBI Master Direction link. */
+    @Column(name = "external_id") public String externalId;
+    @ManyToOne @JoinColumn(name = "listing_id") public SourceListing listing;
+    @Column(name = "updated_as_on") public String updatedAsOn;
     @Column(name = "created_at", insertable = false, updatable = false) public Instant createdAt;
     @Column(name = "updated_at", insertable = false, updatable = false) public Instant updatedAt;
 

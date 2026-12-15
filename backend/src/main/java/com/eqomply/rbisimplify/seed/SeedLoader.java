@@ -69,10 +69,12 @@ public class SeedLoader implements ApplicationRunner {
     @Override
     @Transactional
     public void run(ApplicationArguments args) throws Exception {
-        if (enabled && documents.count() == 0) {
+        if (enabled) {
             for (Resource r : new PathMatchingResourcePatternResolver().getResources(files)) {
                 try (InputStream in = r.getInputStream()) {
-                    load(mapper.readTree(in));
+                    JsonNode pack = mapper.readTree(in);
+                    if (alreadyLoaded(pack)) continue;
+                    load(pack);
                     log.info("Loaded seed pack {}", r.getFilename());
                 }
             }
@@ -108,17 +110,26 @@ public class SeedLoader implements ApplicationRunner {
         });
         int sort = (int) entityTypes.count();
         for (JsonNode t : pack.path("entityTypes")) {
-            if (entityTypes.findByCode(t.get("code").asText()).isPresent()) continue;
-            EntityType e = new EntityType();
-            e.regulator = reg; e.code = t.get("code").asText(); e.name = t.get("name").asText();
-            e.description = text(t, "description"); e.loaded = t.path("loaded").asBoolean(false);
-            e.attributeSchema = t.has("attributeSchema") ? t.get("attributeSchema") : mapper.createObjectNode().set("fields", mapper.createArrayNode());
-            e.sortOrder = sort++;
+            // A type may already exist from a catalogue migration: keep its place and fill in what the pack adds.
+            EntityType e = entityTypes.findByCode(t.get("code").asText()).orElse(null);
+            if (e == null) {
+                e = new EntityType();
+                e.regulator = reg; e.code = t.get("code").asText(); e.sortOrder = sort++;
+                e.attributeSchema = mapper.createObjectNode().set("fields", mapper.createArrayNode());
+            }
+            e.name = t.get("name").asText();
+            if (t.hasNonNull("description")) e.description = t.get("description").asText();
+            e.loaded = e.loaded || t.path("loaded").asBoolean(false);
+            if (t.has("attributeSchema")) e.attributeSchema = t.get("attributeSchema");
             entityTypes.save(e);
         }
         Map<String, Document> byCode = new HashMap<>();
         for (JsonNode j : pack.path("documents")) {
-            Document d = new Document();
+            // A catalogue row for the same regulator document is filled in rather than duplicated.
+            String externalId = externalId(text(j, "sourceUrl"));
+            Document d = externalId == null ? null : documents.findByRegulatorAndExternalId(reg, externalId).orElse(null);
+            if (d == null) d = new Document();
+            d.externalId = externalId;
             d.regulator = reg; d.code = j.get("code").asText(); d.docType = j.get("type").asText();
             d.title = j.get("title").asText(); d.shortTitle = text(j, "shortTitle"); d.refNo = text(j, "refNo");
             d.issuedOn = LocalDate.parse(j.get("issuedOn").asText()); d.effectiveText = text(j, "effectiveText");
@@ -131,6 +142,7 @@ public class SeedLoader implements ApplicationRunner {
                 d.deadlineOn = LocalDate.parse(j.get("deadline").get("on").asText());
                 d.deadlineWhat = text(j.get("deadline"), "what");
             }
+            d.versions.clear(); d.chapters.clear();
             int vs = 0;
             for (JsonNode v : j.path("versions")) {
                 DocumentVersion dv = new DocumentVersion();
@@ -203,6 +215,21 @@ public class SeedLoader implements ApplicationRunner {
             pe.para = text(p, "para"); pe.ruleNote = text(p, "ruleNote"); pe.steps = strings(p.get("steps"));
             penalties.save(pe);
         }
+    }
+
+    private boolean alreadyLoaded(JsonNode pack) {
+        for (JsonNode j : pack.path("documents")) return documents.existsByCode(j.get("code").asText());
+        return true;
+    }
+
+    private static final java.util.regex.Pattern MD_ID =
+            java.util.regex.Pattern.compile("BS_ViewMasDirections\\.aspx\\?.*\\b[iI]d=(\\d+)");
+
+    /** RBI's id for a Master Direction, read from its link. Other links have no catalogue id. */
+    static String externalId(String url) {
+        if (url == null) return null;
+        java.util.regex.Matcher m = MD_ID.matcher(url);
+        return m.find() ? m.group(1) : null;
     }
 
     private static String text(JsonNode n, String field) {

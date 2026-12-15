@@ -12,15 +12,18 @@ export function DocumentsPage() {
   const hasProfile = !!profile?.entityType;
   const [onlyMine, setOnlyMine] = useState(true);
   const [type, setType] = useState('All');
+  const [source, setSource] = useState('All');
 
   const docs = view.data?.documents ?? [];
   const types = useMemo(() => ['All', ...Array.from(new Set(docs.map((d) => d.type)))], [docs]);
-  const rows = docs.filter((d) => (!hasProfile || !onlyMine || d.applies) && (type === 'All' || d.type === type));
+  const sources = useMemo(() => ['All', ...Array.from(new Set(docs.map((d) => d.source).filter((s): s is string => !!s))).sort()], [docs]);
+  const rows = docs.filter((d) => (!hasProfile || !onlyMine || d.applies) && (type === 'All' || d.type === type)
+    && (source === 'All' || d.source === source));
 
   const columns: Column<DocumentSummary>[] = [
     { key: 'type', header: 'Type', width: '130px', render: (d) => <TypeBadge type={d.type} />, sortValue: (d) => d.type },
     { key: 'title', header: 'Document', render: (d) => (
-        <div><div className="cell-title">{d.shortTitle ?? d.title}</div><div className="cell-sub">{d.refNo}</div></div>),
+        <div><div className="cell-title">{d.shortTitle ?? d.title}</div><div className="cell-sub">{d.refNo ?? d.source}</div></div>),
       sortValue: (d) => (d.shortTitle ?? d.title).toLowerCase() },
     { key: 'issued', header: 'Issued', width: '110px', render: (d) => fmtDate(d.issuedOn), sortValue: (d) => d.issuedOn },
     { key: 'status', header: 'Status', width: '170px', render: (d) => <span className="cell-sub">{d.status}</span>, sortValue: (d) => d.status },
@@ -40,10 +43,14 @@ export function DocumentsPage() {
       <Card padded={false}>
         <DataTable rows={rows} columns={columns} rowKey={(d) => d.code} pageSize={10}
                    initialSort={{ key: 'issued', dir: 'desc' }}
-                   searchText={(d) => `${d.title} ${d.shortTitle ?? ''} ${d.refNo ?? ''} ${d.line ?? ''}`}
+                   searchText={(d) => `${d.title} ${d.shortTitle ?? ''} ${d.refNo ?? ''} ${d.line ?? ''} ${d.source ?? ''}`}
                    searchPlaceholder="Search documents"
-                   toolbar={<label className="inline-select">Type
-                     <select value={type} onChange={(e) => setType(e.target.value)}>{types.map((t) => <option key={t}>{t}</option>)}</select></label>}
+                   toolbar={<>
+                     <label className="inline-select">Type
+                       <select value={type} onChange={(e) => setType(e.target.value)}>{types.map((t) => <option key={t}>{t}</option>)}</select></label>
+                     {sources.length > 1 && <label className="inline-select">RBI list
+                       <select value={source} onChange={(e) => setSource(e.target.value)}>{sources.map((s) => <option key={s}>{s}</option>)}</select></label>}
+                   </>}
                    emptyText="No documents match." />
       </Card>
     </>

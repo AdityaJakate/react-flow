@@ -100,7 +100,8 @@ public class ViewService {
     static DocumentSummary summary(Document d, boolean applies, String reason) {
         return new DocumentSummary(d.code, d.docType, d.title, d.shortTitle, d.refNo, d.issuedOn, d.effectiveText, d.status,
                 d.addressee, d.line, d.sourceUrl, d.actionLabel,
-                d.deadlineOn == null ? null : new Deadline(d.deadlineOn, d.deadlineWhat), applies, reason);
+                d.deadlineOn == null ? null : new Deadline(d.deadlineOn, d.deadlineWhat), applies, reason,
+                d.listing == null ? null : d.listing.label(), d.listing == null ? null : d.listing.url);
     }
 
     private ObligationView obligation(Obligation o) {

@@ -96,6 +96,8 @@ Admin, behind a session login with CSRF protection: `/api/admin/documents`, `/ap
 
 The NBFC data pack (`backend/src/main/resources/seed/rbi-nbfc.json`) was built from RBI's own pages, and each document carries its rbi.org.in link. Summaries and obligations are plain-language readings of those pages, not legal advice; the RBI page is the authority.
 
+RBI's full Master Directions catalogue is loaded by the database migration `V3__rbi_master_directions.sql`: 387 Master Directions from RBI's 32 listing pages (regulation and supervision directions for each entity type, plus subject directions such as FEMA, payments and currency). Each row has RBI's id, date, title, "updated as on" note, the RBI list it sits on and its rbi.org.in link. Rows on an entity type's list apply to that type; subject directions apply by activity, so they are shown but not marked as applying. Catalogue rows have no summaries or paragraphs; the NBFC data pack fills in the seven NBFC directions it covers. To refresh the catalogue, update `tools/rbi-catalogue/md/` and run `python3 tools/rbi-catalogue/build_md_migration.py <new migration file>` (see the script's header).
+
 ## Building on it
 
 The project is set up to grow into a compliance tool. See [docs/EXTENDING.md](docs/EXTENDING.md) for adding entity types, regulators and data packs, swapping the applicability engine, and hooking compliance tasks onto new documents.

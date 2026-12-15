@@ -26,7 +26,7 @@ Field types are `select`, `yesno`, `multi` and `text`. The website draws the for
 
 ## 2. Add a data pack
 
-A data pack is one JSON file in `backend/src/main/resources/seed/` with `regulator`, `entityTypes`, `documents`, `obligations` and `penalties`. Every `*.json` file in that folder is loaded (change the pattern with `SEED_FILES`). The seed loader only runs on an empty database; after that, editors work through the admin area.
+A data pack is one JSON file in `backend/src/main/resources/seed/` with `regulator`, `entityTypes`, `documents`, `obligations` and `penalties`. Every `*.json` file in that folder is loaded (change the pattern with `SEED_FILES`). The seed loader loads a pack once (it skips a pack whose first document already exists); after that, editors work through the admin area. A pack document whose link is an RBI Master Direction fills in the catalogue row with the same RBI id instead of adding a second row, and a pack entity type fills in the type of the same code. Catalogue rows come from migrations (`source_listing` and `document.external_id`, see `V2` and `V3`).
 
 ## 3. Write who a document applies to
 

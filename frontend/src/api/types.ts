@@ -4,6 +4,8 @@ export type DocumentSummary = {
   code: string; type: string; title: string; shortTitle?: string; refNo?: string; issuedOn: string;
   effective?: string; status?: string; addressee?: string; line?: string; sourceUrl?: string; action?: string;
   deadline?: Deadline; applies: boolean; reason?: string;
+  /** The regulator's list this document is catalogued from, e.g. "Regulation · Commercial Banks". */
+  source?: string; sourceListUrl?: string;
 };
 
 export type Obligation = {

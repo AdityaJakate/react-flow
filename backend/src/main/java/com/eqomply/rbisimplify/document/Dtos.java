@@ -14,7 +14,8 @@ public final class Dtos {
 
     public record DocumentSummary(String code, String type, String title, String shortTitle, String refNo, LocalDate issuedOn,
                                   String effective, String status, String addressee, String line, String sourceUrl,
-                                  String action, Deadline deadline, boolean applies, String reason) {}
+                                  String action, Deadline deadline, boolean applies, String reason,
+                                  String source, String sourceListUrl) {}
 
     public record ObligationView(String code, String documentCode, String documentTitle, String para, String title, String plain,
                                  String quote, List<String> steps, String priority, LocalDate dueOn) {}
