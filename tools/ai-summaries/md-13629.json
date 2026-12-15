@@ -1,0 +1,184 @@
+{
+ "code": "md-13629",
+ "summary": [
+  "These directions bring together all the supervisory returns a small finance bank must file with RBI, with their frequency, deadlines and the data governance expected behind them.",
+  "The Board and senior management must treat data quality as a risk, document and validate data aggregation, and make sure reporting works even in a crisis.",
+  "Returns must be reconciled with the bank's own records, increasingly automated, and filed only through RBI's online portals.",
+  "A list of 33 returns sets out what each covers, from asset liability, asset quality and liquidity returns to CRILC, defaulted borrowers, complaints and fraud returns. Some apply only to banks with subsidiaries, digital banking units or conglomerate status.",
+  "Standard deadlines run from the next Wednesday for weekly returns to 15 days for monthly and 21 days for quarterly, half-yearly and yearly ones, with special deadlines for some returns.",
+  "Late or wrong reporting can lead to penalties under the Banking Regulation Act."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Make data quality risk part of the risk framework",
+   "plain": "The Board and senior management must identify, assess and manage data quality risks within the overall risk framework, with standards for in-house and outsourced data processes and policies on confidentiality, integrity and availability.",
+   "paras": [
+    "6"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Board and Senior Management shall include the identification, assessment, and management of data quality risks as part of its overall risk management framework."
+  },
+  {
+   "title": "Document and independently validate risk data aggregation",
+   "plain": "Fully document how risk data is aggregated and reported, and have it validated by staff with IT, data and reporting expertise. The Board must provide enough resources.",
+   "paras": [
+    "7"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Board and Senior Management shall ensure that adequate resources are deployed for this purpose."
+  },
+  {
+   "title": "Do not let group structure block consolidated reporting",
+   "plain": "Make sure the bank can aggregate and report data at consolidated or any other level, whatever its legal or geographic structure.",
+   "paras": [
+    "8"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Data aggregation and reporting shall be independent of the choices that the bank makes regarding its legal organisation and geographical presence, subject to the statutory limitations, if any."
+  },
+  {
+   "title": "Check reporting impact in acquisitions, new products and IT changes",
+   "plain": "Due diligence for acquisitions, divestitures, new products and IT changes must consider the effect on data aggregation and reporting, and integrate them into the reporting framework within a timeframe.",
+   "paras": [
+    "9"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "the due diligence process shall consider the impact of such activities on data aggregation and reporting."
+  },
+  {
+   "title": "Build data architecture that works in stress too",
+   "plain": "Design and maintain data architecture and IT infrastructure for complete, accurate and timely aggregation and reporting in normal times and in stress, include it in business continuity planning, and set clear roles between business owners and IT.",
+   "paras": [
+    "10",
+    "11",
+    "12"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall design, build, and maintain the data architecture and supporting IT infrastructure for complete, accurate, and timely data aggregation as well as reporting not only in normal times but also during times of stress or crisis."
+  },
+  {
+   "title": "Be able to answer ad hoc supervisory data requests",
+   "plain": "Keep enough resources and infrastructure to meet on-demand and ad hoc requests, including in a crisis, and produce data subsets on scenarios supervisors ask for, such as exposure to one industry in one district.",
+   "paras": [
+    "13"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank should be able to generate subsets of data based on scenarios requested by the Supervisors."
+  },
+  {
+   "title": "Reconcile returns with the bank's own records",
+   "plain": "Reconcile all returns and risk reports with the bank's own sources, including accounting data, and keep records of sources and aggregation rules.",
+   "paras": [
+    "14",
+    "15"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall maintain proper records of sources and aggregation rules for generating returns’ data."
+  },
+  {
+   "title": "Automate return generation and monitor data accuracy",
+   "plain": "Aim for more automation in generating return data, measure data accuracy, and set up escalation and action plans when quality drops.",
+   "paras": [
+    "16",
+    "17"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank shall strive to achieve a higher degree of automation in the generation of data for filing of returns."
+  },
+  {
+   "title": "File all returns online only",
+   "plain": "Submit returns through RBI's online portals in the prescribed format. Paper or email submissions are not treated as filed unless RBI asks for them. If a portal is down and RBI allows email, file online again once it is back.",
+   "paras": [
+    "18"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "However, the bank shall re-submit the return through online mode as soon as the online portal becomes available."
+  },
+  {
+   "title": "Manage portal users and report overseas and IFSC operations",
+   "plain": "Use the Super User credential to create maker and checker users, track submissions on the portal, and include domestic and overseas operations, including IBUs and OBUs, in the data.",
+   "paras": [
+    "19",
+    "20"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank shall report data on its domestic and overseas operations, including the operations of IFSC Banking Units (IBUs) and Overseas Banking Units (OBUs), wherever applicable."
+  },
+  {
+   "title": "Submit the 33 listed supervisory returns accurately and on time",
+   "plain": "File each applicable return in the list with accurate, complete data, including ALE, RAQ, ROR, liquidity, capital adequacy, interest rate sensitivity, large credits, CRILC, red flagged accounts, defaulted borrowers, ownership, subsidiaries, consolidated prudential, balance sheet, connected exposure, Basel liquidity, leverage, loan portfolio, complaints, gold metal loans and fraud returns. Some apply only to certain banks.",
+   "paras": [
+    "21"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall submit the applicable returns with accurate and complete data, strictly within the prescribed timelines"
+  },
+  {
+   "title": "File NIL returns for CRILC and defaulted borrowers when nothing to report",
+   "plain": "If no borrower has ₹5 crore or more exposure in a month, file a NIL CRILC return. If no large borrower moved into or out of default in a week, file a NIL defaulted borrowers return.",
+   "paras": [
+    "21"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "In case the bank does not have any borrower with aggregate exposure of ₹5 crore and above for a reporting month, it shall submit a ‘NIL’ return."
+  },
+  {
+   "title": "Meet the standard filing timelines",
+   "plain": "Weekly returns are due by Wednesday of the next week, monthly within 15 days, and quarterly, half-yearly and yearly within 21 days of the reference date. Audited returns are due within five working days of the auditor's report, and ad hoc data by the date RBI gives.",
+   "paras": [
+    "22"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "All audited returns, wherever applicable, shall be filed within five working days from the date of signing of the Auditor’s report in terms of Section 134 of the Companies Act, 2013 (solo / group level as per applicability of the return), as applicable."
+  },
+  {
+   "title": "Follow the special timelines for listed returns",
+   "plain": "Some returns have their own deadlines: CPR provisional by end-June and audited by end-September (end-December for the September return), BLR 3 and BLR 7 within 15 days, financial conglomerates within 45 days, the investment portfolio review by 15 June and 15 December, red flagged accounts and gold metal loans within 7 days, fraud returns within 14 days, fraud updates immediately, and FMR4 within 15 days.",
+   "paras": [
+    "23"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The timelines for submission of returns will depend on the frequency at which the return is to be submitted"
+  },
+  {
+   "title": "Furnish true and correct information",
+   "plain": "All information in the returns must be true and correct and filed within the timelines.",
+   "paras": [
+    "24"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall furnish true and correct information in the returns prescribed in these Directions, within the stipulated timelines."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under Sections 27 and 35A of the Banking Regulation Act, 1949 and Chapter III-A of the RBI Act, 1934. If a bank breaks them, RBI may take action including a penalty or fine under the Banking Regulation Act.",
+   "paras": [
+    "Preamble",
+    "24"
+   ]
+  },
+  {
+   "text": "Penalties already incurred under the repealed instructions still stand and can be imposed as if they had not been repealed.",
+   "paras": [
+    "28"
+   ]
+  }
+ ]
+}

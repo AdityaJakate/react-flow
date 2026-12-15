@@ -1,0 +1,491 @@
+{
+ "code": "md-13130",
+ "summary": [
+  "This direction sets which financial businesses small finance banks may run and how much they may invest in other entities. It came into force on issue, November 28, 2025.",
+  "Permitted banking businesses run inside the bank, with a policy for each and RBI approval for anything new. A small finance bank cannot set up subsidiaries for non-banking financial services, and mutual funds, insurance, pension, advice, portfolio management and broking go only through an NOFHC entity.",
+  "Equity in one entity is capped at 10% of the bank's capital and reserves, and all equity investments at 20%. Holding 20% or more of any entity needs RBI approval, and a non-financial company stake is capped at 30%.",
+  "AIF investments are capped at 10% of a scheme per bank and 20% for all regulated entities, with full provisioning where the AIF invests in the bank's borrowers. Category III AIFs are off limits.",
+  "Insurance selling must be voluntary and suitable, with qualified staff, no insurer incentives to staff and a proper complaints and compensation system. Specific tests apply for joining currency, bond and commodity exchanges.",
+  "Breaches of limits go to RBI on PRAVAAH within 15 days. Banks not in line with the investment limits had to file a plan by March 31, 2026 and comply by March 31, 2028."
+ ],
+ "whatChanged": "Amended from December 5, 2025 (definitions of agency business and referral services, forms of business in paras 11 to 13B, and the investment limits). The AIF exemption paras 28 and 29 were changed and paras 30 and 31 deleted from January 1, 2026. The page was last updated on December 7, 2026.",
+ "obligations": [
+  {
+   "title": "Board approves policies for financial services",
+   "plain": "The board approves policies and oversees risk governance for every activity the bank undertakes, including those covered by this direction.",
+   "paras": [
+    "6"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Board of a bank shall be responsible for approval of policies and risk governance in respect of various activities undertaken by the bank."
+  },
+  {
+   "title": "Have a board policy on insurance distribution",
+   "plain": "Put in place a board-approved policy for selling insurance that covers customer suitability, appropriateness, grievance redressal and compensation for service problems.",
+   "paras": [
+    "7"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "insurance distribution to, inter alia, ensure customer suitability, appropriateness, a clear grievance redressal framework and compensation policy to address service-related issues effectively"
+  },
+  {
+   "title": "Have a board policy on departmental corporate agency",
+   "plain": "If the bank itself acts as corporate agent for insurers, its board policy must at least cover the distribution model, customer suitability and grievance redressal.",
+   "paras": [
+    "7"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The policy shall, at a minimum, cover the model of insurance distribution to be adopted, customer suitability and appropriateness, and the framework for grievance redressal"
+  },
+  {
+   "title": "Set clearing member risk and exposure policies",
+   "plain": "A bank that wants to act as a Professional Clearing Member in commodity derivatives needs board policies on risk controls, exposure limits per trading member and overall exposure to trading members.",
+   "paras": [
+    "7"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "governing the bank’s exposure to trading members, ensuring consistency with the overall risk appetite and regulatory requirements"
+  },
+  {
+   "title": "Board ensures grievance redressal for insurance",
+   "plain": "The board makes sure a strong internal grievance redressal system exists for the insurance distribution business.",
+   "paras": [
+    "8"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "In respect of insurance distribution business, the Board shall ensure that a robust internal grievance redressal mechanism is in place."
+  },
+  {
+   "title": "Board sets limits for without-recourse factoring",
+   "plain": "For factoring done by the bank itself, the board approves limits on underwriting the debtor's credit risk under without-recourse factoring.",
+   "paras": [
+    "9"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In respect of factoring business undertaken by the bank departmentally, the Board shall approve limits for underwriting commitments pertaining to the credit risk on the debtor under without-recourse factoring."
+  },
+  {
+   "title": "Board sets clearing member exposure and margins",
+   "plain": "A bank acting as Professional Clearing Member sets total exposure limits on its clients in relation to net worth, monitors them continuously, and sets internal margins at least as strict as the exchanges and RBI.",
+   "paras": [
+    "10"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "determine the aggregate exposure limits that the bank may assume on its registered clients, in relation to the bank’s net worth, and ensure that the exposure is monitored on an ongoing basis"
+  },
+  {
+   "title": "Run permitted businesses in the bank itself",
+   "plain": "Unless this direction says otherwise, the bank may run the businesses allowed under Sections 5(b) and 6(1) of the Banking Regulation Act inside the bank.",
+   "paras": [
+    "11"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Unless specified otherwise in these Directions, a bank may undertake businesses as permitted under Section 5(b) and Section 6(1) of the Banking Regulation Act, 1949 departmentally."
+  },
+  {
+   "title": "Get RBI approval for any new form of business",
+   "plain": "The bank needs prior RBI approval to start any form of business not permitted in this direction.",
+   "paras": [
+    "12"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall require prior approval of the Reserve Bank to undertake any new form of business, other than those permitted in these directions."
+  },
+  {
+   "title": "Have a policy for each form of business",
+   "plain": "Each business the bank undertakes needs a policy covering its risks, how they are reduced and the capital it needs.",
+   "paras": [
+    "12"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "There shall be a policy for each form of business undertaken by the bank, which comprehensively covers various aspects of the said business including identification of various risks associated with it, an appropriate risk mitigation framework, and adherence to capital allocation norms as applicable."
+  },
+  {
+   "title": "Set up no subsidiaries for non-banking financial services",
+   "plain": "A small finance bank cannot set up subsidiaries to run non-banking financial services.",
+   "paras": [
+    "13"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank cannot set up subsidiaries to undertake any nonbanking financial services activities."
+  },
+  {
+   "title": "NOFHC tells RBI within 15 days",
+   "plain": "Where the bank sits under an NOFHC, the NOFHC's entities need no prior approval for the businesses in para 13B but the NOFHC must tell RBI within 15 days of the board resolution. Any other business needs prior RBI approval.",
+   "paras": [
+    "13A"
+   ],
+   "due": "Within 15 days of the board resolution",
+   "priority": "Medium",
+   "quote": "The NOFHC shall intimate the Reserve Bank within 15 days from the date of resolution of the Board for undertaking such businesses."
+  },
+  {
+   "title": "Run mutual fund, insurance and broking only via an NOFHC entity",
+   "plain": "Mutual fund, insurance, pension fund management, investment advisory, portfolio management and broking businesses cannot be run by the bank itself, only through a group entity held under an NOFHC where applicable.",
+   "paras": [
+    "13B"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Mutual fund business, insurance business, pension fund management, investment advisory and management services, portfolio management services and broking services shall not be carried out departmentally by the bank, but only through a group entity held under NOFHC, as applicable."
+  },
+  {
+   "title": "Follow concentration rules and licence conditions too",
+   "plain": "Read this direction with the small finance bank concentration risk directions, and conduct business within the bank's licensing guidelines and conditions.",
+   "paras": [
+    "14",
+    "31E"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Further, conduct of business by Small Finance Banks shall also be subject to their respective licensing guidelines/conditions."
+  },
+  {
+   "title": "Keep equity in any one entity within 10%",
+   "plain": "Equity investment in any single entity cannot exceed 10% of the bank's paid-up capital and reserves, using the lower of the last audited or latest quarter balance sheet.",
+   "paras": [
+    "16"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Equity investment by a bank in any entity individually, shall not exceed 10 per cent of the bank’s paid-up share capital and reserves as per the last audited balance sheet or audited/unaudited balance sheet of the latest quarter, whichever is lower."
+  },
+  {
+   "title": "Keep total equity investments within 20%",
+   "plain": "All equity investments together, overseas ones included, cannot exceed 20% of paid-up capital and reserves. Held for Trading equity and up to 30% equity taken in debt restructuring are left out of this limit.",
+   "paras": [
+    "17"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The aggregate equity investments made in all entities, including overseas investments, shall not exceed 20 per cent of the bank’s paid-up share capital and reserves as per the last audited balance sheet or audited/unaudited balance sheet of the latest quarter, whichever is lower."
+  },
+  {
+   "title": "Investments under 20% of investee need conditions met",
+   "plain": "The bank may hold under 20% of an entity's equity without prior approval only if CRAR stays at or above the minimum including the conservation buffer after the investment, and it made a net profit in each of the last two years. Held for Trading holdings need no approval.",
+   "paras": [
+    "18",
+    "19"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank’s CRAR shall not be less than the minimum prescribed capital (including Capital Conservation Buffer) post the investment"
+  },
+  {
+   "title": "Get RBI approval for 20% or more of an entity",
+   "plain": "The bank needs prior RBI approval to hold 20% or more of the equity of any entity.",
+   "paras": [
+    "20"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank, with prior approval of the Reserve Bank, may make an aggregate investment of 20 percent or more in the equity share capital of an entity."
+  },
+  {
+   "title": "Limit stakes in non-financial companies to 30%",
+   "plain": "A bank may hold 20% to 30% of a non-financial services company only for a permitted business with RBI approval, or when the shares come from debt restructuring. For restructuring shares, send a time-bound disposal plan within 30 days.",
+   "paras": [
+    "21"
+   ],
+   "due": "Within 30 days of acquisition",
+   "priority": "High",
+   "quote": "The action plan shall be submitted within 30 days of such acquisition."
+  },
+  {
+   "title": "Sponsor only one ARC and stay under 20%",
+   "plain": "A bank may sponsor no more than one asset reconstruction company, and its holding in any ARC must stay below 20% of its equity.",
+   "paras": [
+    "22"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The aggregate shareholding of the bank in any ARC shall be less than 20 per cent of the equity share capital of the ARC."
+  },
+  {
+   "title": "Cover AIF investments in the investment policy",
+   "plain": "The bank's investment policy must have proper rules for investing in AIF schemes, in line with the law.",
+   "paras": [
+    "23"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank’s investment policy shall have suitable provisions governing its investments in an AIF Scheme, compliant with extant law and regulations."
+  },
+  {
+   "title": "Keep AIF contributions within 10% and 20%",
+   "plain": "A bank may put in no more than 10% of a Category I or II AIF scheme's corpus, and all regulated entities together no more than 20%. Investments RBI had approved and that were outstanding on July 29, 2025 are excluded, and RBI may exempt AIFs listed in Annex I.",
+   "paras": [
+    "24",
+    "25",
+    "28",
+    "29"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall not contribute more than 10 percent to the corpus of a Category I or Category II AIF Scheme."
+  },
+  {
+   "title": "Provide fully for AIF exposure to your debtors",
+   "plain": "If the bank holds over 5% of an AIF scheme that has invested, other than in equity, in a company that borrowed from the bank, it must provide 100% on its share of that investment, capped at its direct exposure to that company.",
+   "paras": [
+    "26"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Where a bank contributes more than five percent of the corpus of an AIF Scheme that has downstream investment (excluding equity instruments) in a debtor company of the bank, the bank shall be required to make 100 percent provision to the extent of its proportionate investment in the debtor company through the AIF Scheme, subject to a cap equivalent to bank’s direct loan and / or investment exposure to the said debtor company."
+  },
+  {
+   "title": "Deduct subordinated AIF units from capital",
+   "plain": "Where the AIF contribution is in subordinated units, deduct the whole investment from capital, proportionately from Tier 1 and Tier 2.",
+   "paras": [
+    "27"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Notwithstanding the provisions of paragraph 26 above, where a bank’s contribution is in the form of subordinated units, it shall deduct the entire investment from its capital funds – proportionately from both Tier-1 and Tier-2 capital (wherever applicable)."
+  },
+  {
+   "title": "Do not invest in Category III AIFs",
+   "plain": "A bank may not invest in a Category III AIF.",
+   "paras": [
+    "31A"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "No bank shall make any investment in the corpus of Category III AIF scheme."
+  },
+  {
+   "title": "Do not use AIFs to get around bank rules",
+   "plain": "Make sure exposure to a company through AIF schemes does not get around any rule that applies to banks.",
+   "paras": [
+    "31B"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Additionally, banks shall ensure that their exposure in an investee company through their investments in AIF schemes does not result in circumvention of any regulations applicable to banks."
+  },
+  {
+   "title": "Keep REIT and InvIT holdings within 10%",
+   "plain": "A bank may hold no more than 10% of the unit capital of a REIT or InvIT, within the overall 20% of net worth ceiling for direct capital market investments.",
+   "paras": [
+    "31C"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "No bank shall make an investment of more than 10 per cent in the unit capital of a Real Estate Investment Trust/Infrastructure Investment Trust within the overall ceiling of 20 per cent of the bank’s net worth permitted for all direct investments in shares, convertible bonds/ debentures, units of equity-oriented mutual funds and exposures to AIFs."
+  },
+  {
+   "title": "Include AIF risks in ICAAP",
+   "plain": "The bank's ICAAP must account for risks from direct equity in AIF schemes and its capital and risk policy across business lines when working out extra capital needs.",
+   "paras": [
+    "31D"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "risks arising on account of equity investments in unit/paid-up capital, as applicable, of an AIF Scheme done directly."
+  },
+  {
+   "title": "Report limit breaches within 15 days",
+   "plain": "Report any breach of the limits in this direction to RBI's Department of Regulation on the PRAVAAH portal within 15 days, with the reason and a plan to fix it.",
+   "paras": [
+    "31F"
+   ],
+   "due": "Within 15 days of the breach",
+   "priority": "High",
+   "quote": "Breach, if any, in the limits prescribed under this Master Direction shall be reported to the Department of Regulation of the Reserve Bank on PRAVAAH portal through the applicable form within 15 days, from the date of occurrence of such breach along with reason for such a breach and a plan to correct the same."
+  },
+  {
+   "title": "Plan to meet investment limits by March 2028",
+   "plain": "A bank not meeting paras 16 to 22 and 31A to 31C had to submit an action plan by March 31, 2026 and must comply by March 31, 2028 at the latest.",
+   "paras": [
+    "31G"
+   ],
+   "due": "2028-03-31",
+   "priority": "High",
+   "quote": "A bank which is not in conformity with the directions given in paragraphs 16 to 22 and 31A to 31C above, shall submit an action plan by March 31, 2026, to comply with the provisions contained herein within a specified timeline but not later than March 31, 2028."
+  },
+  {
+   "title": "Apply for RBI approvals through PRAVAAH",
+   "plain": "Applications for any investment or business needing RBI's prior approval or no-objection go to the Department of Regulation through the PRAVAAH portal.",
+   "paras": [
+    "32"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank desirous of making an investment or undertaking any business that requires prior approval / no-objection of RBI shall submit an application through Pravaah Portal"
+  },
+  {
+   "title": "Treat leasing and hire purchase like loans",
+   "plain": "Equipment leasing and hire purchase done by the bank itself follow loan prudential norms, and the bank may not enter leasing agreements with other leasing companies or NBFCs in leasing.",
+   "paras": [
+    "33"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Equipment leasing and hire purchase shall be treated on par with loans and advances and shall accordingly be subject to the extant prudential norms on loans and advances as applicable"
+  },
+  {
+   "title": "Run departmental factoring safely",
+   "plain": "Appraise debtors, factor only genuine trade invoices, treat factoring like loans, share information on common borrowers to avoid double financing, report defaults to credit bureaus, and book exposure on the assignor, debtor or import factor by type.",
+   "paras": [
+    "34"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall conduct thorough credit appraisal of debtors before entering into any factoring arrangement or establishing lines of credit with the export factor"
+  },
+  {
+   "title": "Get authorisation for primary dealership",
+   "plain": "Primary dealership in the bank itself needs authorisation from RBI's Internal Debt Management Department, which the bank approaches directly.",
+   "paras": [
+    "35"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Primary dealership business undertaken departmentally shall be subject to the authorisation from the Internal Debt Management Department (IDMD), RBI."
+  },
+  {
+   "title": "Underwrite only in the bank itself",
+   "plain": "Underwriting of shares, debentures and bonds is done only in the bank itself, under the Chapter III conditions.",
+   "paras": [
+    "36"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "A bank intending to engage in underwriting of issues of shares, debentures and bonds shall do so departmentally."
+  },
+  {
+   "title": "Do agency business for a fee, without risk",
+   "plain": "Agency business covers only products a bank may deal in and is for a fee with no risk participation.",
+   "paras": [
+    "37",
+    "38"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The service shall be provided on fee basis, without any risk participation."
+  },
+  {
+   "title": "Distribute mutual funds without risk or buy-backs",
+   "plain": "Mutual fund units are sold at the customer's risk with no assured return, applications go to the fund or registrar, units are never bought in the secondary market or back from customers to resell, and customer units in custody stay separate.",
+   "paras": [
+    "39"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Mutual fund units shall not be acquired from the secondary market or bought back from a customer for selling it to other customers"
+  },
+  {
+   "title": "Sell insurance fairly as corporate agent",
+   "plain": "Staff must hold IRDAI qualifications, investment-linked products need a needs assessment, insurers may pay no incentives to staff, any broker deposit is kept with another bank, and customers may not be forced to buy a particular insurer's product.",
+   "paras": [
+    "40"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall not follow any restrictive practices of forcing a customer to either opt for products of a specific insurance company or link sale of such products to any banking product."
+  },
+  {
+   "title": "Say insurance purchase is voluntary in publicity",
+   "plain": "All publicity material must state clearly that buying insurance is voluntary and not linked to any other bank facility.",
+   "paras": [
+    "40(6)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "It shall be prominently stated in all publicity material distributed by the bank that the purchase by a bank’s customer of any insurance product is purely voluntary and is not linked to availment of any other facility from the bank"
+  },
+  {
+   "title": "Keep insurance grievance and compensation arrangements",
+   "plain": "Have a strong grievance system and a customer compensation policy, check the insurers have proper grievance arrangements, and help customers resolve complaints.",
+   "paras": [
+    "40(7)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A robust internal grievance redressal mechanism shall be put in place along with a comprehensive customer compensation policy for resolving issues related to services offered."
+  },
+  {
+   "title": "Refer only non-insurance products, without risk",
+   "plain": "Referral services may cover only financial products other than insurance, with no risk participation.",
+   "paras": [
+    "41"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank offering referral services shall do so only for financial products other than insurance, on a non-risk participation basis."
+  },
+  {
+   "title": "Retail government securities only to non-bank clients",
+   "plain": "Retailing of government securities is done with non-bank clients under RBI's directions on the subject.",
+   "paras": [
+    "42"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "A bank intending to undertake the business of retailing of Government Securities shall do so with non-bank clients subject to the Directions issued by Reserve Bank on the subject."
+  },
+  {
+   "title": "Meet criteria to join currency derivatives exchanges",
+   "plain": "To be a trading or clearing member in currency derivatives, an AD Category I small finance bank needs ₹500 crore net worth, minimum capital, net NPA of 3% or less and profits in the last three years, and keeps its own and clients' positions apart. Others may only take part as clients.",
+   "paras": [
+    "43"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank that is a trading / clearing member shall keep its and its clients’ position distinct from one another."
+  },
+  {
+   "title": "Follow exchange rules for corporate bond membership",
+   "plain": "Membership of a stock exchange for own trades in corporate bonds needs the exchange's criteria and SEBI's and the exchange's norms to be met.",
+   "paras": [
+    "44"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "A bank which intends to become a member of a SEBI approved stock exchange for the purpose of undertaking proprietary transactions in the corporate bond market shall do so subject to satisfying the membership criteria of the stock exchanges and complying with the regulatory norms laid down by SEBI and the respective stock exchange."
+  },
+  {
+   "title": "Act as clearing member only, not trader, in commodity derivatives",
+   "plain": "As Professional Clearing Member in commodity or equity derivatives, meet the para 43 criteria, set board-approved exposure limits per trading member, do no trading on own account, meet pay-in only for clearing, and follow all margin rules.",
+   "paras": [
+    "45",
+    "45A"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank shall not undertake trading in the derivative segment of the commodity exchange on its own account and shall restrict itself only to clearing and settlement transactions done by the trading members / clients on the exchange"
+  }
+ ],
+ "penalties": [
+  {
+   "text": "This direction does not set out its own penalties. It is issued under Section 35A of the Banking Regulation Act, 1949, so failing to follow it can lead to action by RBI under that Act.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "Any breach of the limits must be reported to RBI within 15 days with the reason and a plan to correct it.",
+   "paras": [
+    "31F"
+   ]
+  },
+  {
+   "text": "Penalties already incurred under the repealed instructions still stand and can be imposed as if they had not been repealed.",
+   "paras": [
+    "47"
+   ]
+  }
+ ]
+}

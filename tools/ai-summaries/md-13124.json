@@ -1,0 +1,1350 @@
+{
+ "code": "md-13124",
+ "summary": [
+  "This is RBI's single rulebook for how small finance banks lend: Board oversight, digital lending through apps and partners, gold and silver loans, gold metal loans, microfinance, project finance, real estate, InvITs, infrastructure, bills, loans against securities, lending to capital market intermediaries, finance to NBFCs, export credit and guarantees.",
+  "Digital loans must be disbursed and repaid directly between the borrower's and the bank's accounts, with a Key Fact Statement, a cooling-off period and the bank fully responsible for its lending service providers.",
+  "Each kind of lending has its own safeguards, such as loan-to-value limits on gold and share-backed loans, a 50% cap on microfinance loans to repayment-stressed households, a 49% cap on bank exposure to an InvIT, and minimum 10% export credit.",
+  "Several chapters were rewritten during 2026, so banks should check the amendment dates against their current processes."
+ ],
+ "whatChanged": "RBI has amended this direction several times since it was issued on Nov 28, 2025. From Apr 1, 2026 the old Chapter V was deleted and a new Chapter VA on Gold Metal Loans was added. On Jun 23, 2026 a new Chapter IIA on credit lines linked to payment instruments such as UPI was added. From Jul 1, 2026 new definitions took effect, most of Chapter XI on loans against financial assets was deleted, and a new section on loans against eligible securities (Q) and a new Chapter XIA on lending to capital market intermediaries were added. On Jul 15, 2026 two explanations were added to project finance. From Oct 1, 2026 lending to InvITs (para 137A) was replaced.",
+ "obligations": [
+  {
+   "title": "Have a Board-approved credit policy",
+   "plain": "Put in place a Board-approved credit policy covering every credit activity you take up, such as digital lending, gold loans, microfinance, project finance, real estate, NBFC lending, guarantees, export credit and acquisition finance.",
+   "paras": [
+    "5"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall put in place a Board approved credit policy covering, inter alia, the areas specified below, to the extent such activities are undertaken by it."
+  },
+  {
+   "title": "Cover payment-linked credit lines in the credit policy",
+   "plain": "Treat credit lines linked to a payment mode, such as UPI credit lines, by the nature of the underlying loan, and put their terms in the credit policy.",
+   "paras": [
+    "5A, 5B"
+   ],
+   "due": "2026-06-23",
+   "priority": "Medium",
+   "quote": "Any credit facility which is designed to be linked to a specific payment mode, shall have its terms and conditions included in the bank’s credit policy and shall comply with all other applicable regulatory requirements."
+  },
+  {
+   "title": "Do enhanced due diligence on lending service providers",
+   "plain": "Sign a contract with each lending service provider, check it carefully before signing, review its conduct regularly and monitor loans it brings in.",
+   "paras": [
+    "6(1)-6(4)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall conduct enhanced due diligence before they enter into an agreement with a LSP for digital lending, taking into account LSP’s technical capabilities, robustness of data privacy policies and storage systems, fairness in conduct with borrowers, past records of conduct and ability to comply with all applicable regulations and statutes."
+  },
+  {
+   "title": "Stay fully liable for lending service providers",
+   "plain": "Remember that outsourcing to a lending service provider never reduces your duties. You are liable for everything it does.",
+   "paras": [
+    "6(7)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "As an overarching principle, any outsourcing agreement entered into by a bank with an LSP shall in no manner dilute or absolve the bank of its obligations under any statutory or regulatory provision, and the bank shall remain fully responsible and liable for all acts and omissions of the LSP."
+  },
+  {
+   "title": "Make multi-lender apps show fair, unbiased offers",
+   "plain": "Where an app works with several lenders, make sure it shows all matching offers with APR and KFS links, and does not push one lender or use dark patterns.",
+   "paras": [
+    "7"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The content displayed by the LSP shall be unbiased, objective and shall not directly / indirectly promote or push a product of a particular lender, including the use of dark patterns / deceptive patterns designed to mislead borrowers into choosing a particular loan offer."
+  },
+  {
+   "title": "Assess the borrower before a digital loan",
+   "plain": "Record at least the borrower's age, occupation and income before lending, and never raise a credit limit without an explicit request.",
+   "paras": [
+    "8"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall ensure that there is no automatic increase in credit limit unless an explicit request is received, evaluated and kept on record from the borrower for such increase."
+  },
+  {
+   "title": "Send loan documents automatically and keep a public website",
+   "plain": "Send the KFS, sanction letter, terms and statements to the borrower's email or SMS when the loan is signed, and list your digital products, apps and partners on your website.",
+   "paras": [
+    "9(1), 9(3)-9(5)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank shall maintain a website of their own in public domain, which shall be kept up to date"
+  },
+  {
+   "title": "Tell borrowers before a recovery agent calls",
+   "plain": "Inform the borrower by email or SMS of the recovery agent's details before the agent makes contact.",
+   "paras": [
+    "9(6)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "the particulars of such recovery agent authorised to approach the borrower for recovery shall be communicated to the borrower through email / SMS before the recovery agent contacts the borrower for recovery."
+  },
+  {
+   "title": "Disburse and collect only through the borrower's own account",
+   "plain": "Pay loans only into the borrower's bank account and take repayments straight into the bank's account, with no pool or pass-through account of an agent.",
+   "paras": [
+    "10(1), 10(2), 10(3)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall ensure that in no case, disbursal is made to a third-party account, including the accounts of LSP, except as provided in this Chapter."
+  },
+  {
+   "title": "Pay lending service providers yourself",
+   "plain": "Pay agent fees directly. Do not let agents charge borrowers separately, and credit any cash recovery to the account the same day.",
+   "paras": [
+    "10(4), 10(5)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank shall ensure that any fees, charges, reimbursements, etc. payable to LSP are paid directly by the bank and are not charged to or collected from the borrowers separately by LSP."
+  },
+  {
+   "title": "Give a cooling-off period on digital loans",
+   "plain": "Let the borrower exit a digital loan within a cooling-off period of at least one day by paying principal and proportionate APR, with no penalty.",
+   "paras": [
+    "11"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The cooling off period shall be determined by the bank in terms of its credit policy, subject to the period so determined not being less than one day."
+  },
+  {
+   "title": "Name nodal grievance officers for digital lending",
+   "plain": "Appoint nodal grievance officers at the bank and the agent, show their contacts on websites, apps and the KFS, and let borrowers complain in the app.",
+   "paras": [
+    "12"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Contact details of the nodal grievance redressal officers shall be prominently displayed on the websites of the bank, its LSP and on the DLA, as well as in the KFS provided to the borrower."
+  },
+  {
+   "title": "Collect only needed data with consent",
+   "plain": "Collect app data only when needed and with consent, never read contacts, files or call logs, and let borrowers revoke consent or have data deleted.",
+   "paras": [
+    "13"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "In any case, the bank shall also ensure that DLA of the bank / LSP desist from accessing mobile phone resources like file and media, contact list, call logs, telephony functions, etc."
+  },
+  {
+   "title": "Keep borrower data in India and limit what agents store",
+   "plain": "Let agents keep only basic data, collect no biometrics, store data only on servers in India and bring back data processed abroad within 24 hours.",
+   "paras": [
+    "14"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall ensure that all data is stored only in servers located within India, while ensuring compliance with statutory obligations / regulatory instructions."
+  },
+  {
+   "title": "Publish a privacy policy for digital lending",
+   "plain": "Publish a full privacy policy for the bank and each agent, naming any third parties that collect data through the app.",
+   "paras": [
+    "15"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank and LSPs engaged by the bank shall have a comprehensive privacy policy compliant with applicable laws, associated regulations and the Reserve Bank guidelines which shall be made available publicly on the website of the bank and LSP, as the case may be."
+  },
+  {
+   "title": "Report all digital loans to credit bureaus",
+   "plain": "Report every loan made through an app to credit bureaus, whatever its size or tenor, including buy-now-pay-later products on merchant platforms.",
+   "paras": [
+    "17"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "a bank shall ensure that any lending done through their DLAs and / or DLAs of LSPs is reported by them to CICs irrespective of its nature / tenor."
+  },
+  {
+   "title": "Report your lending apps on RBI's CIMS portal",
+   "plain": "Report every lending app you use on the CIMS portal, update the list when apps are added or dropped, and have the compliance officer certify it.",
+   "paras": [
+    "18"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall report all DLAs deployed / joined by them, whether their own or those of the LSPs, either exclusively or as a platform participant, on the Centralised Information Management System (CIMS) portal of the Reserve Bank in the requisite format"
+  },
+  {
+   "title": "Take default loss guarantees only from eligible agents",
+   "plain": "Take a default loss guarantee only from a lending service provider set up as a company, under a policy and with an auditor-certified declaration of its other guarantees.",
+   "paras": [
+    "19, 20"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank may enter into DLG arrangements only with a LSP / other lender engaged as an LSP."
+  },
+  {
+   "title": "Keep underwriting standards despite a guarantee",
+   "plain": "Do not use a default loss guarantee as a substitute for proper credit appraisal.",
+   "paras": [
+    "20(2)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall ensure that any DLG arrangement does not act as a substitute for credit appraisal requirements and robust credit underwriting standards need to be put in place irrespective of the DLG cover."
+  },
+  {
+   "title": "Avoid DLG on revolving credit and guaranteed loans",
+   "plain": "Do not enter default loss guarantees for revolving digital credit, credit cards, or loans already covered by credit guarantee trusts.",
+   "paras": [
+    "21"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank shall not enter into DLG arrangements for revolving credit facilities offered through digital lending channel and credit cards"
+  },
+  {
+   "title": "Cap default loss guarantees at 5 percent",
+   "plain": "Accept a guarantee only as cash, a lien-marked fixed deposit or a bank guarantee, capped at 5 percent of the amount disbursed from a fixed portfolio.",
+   "paras": [
+    "23, 24"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall ensure that the total amount of DLG cover on any outstanding portfolio which is specified upfront shall not exceed five per cent of the total amount disbursed out of that loan portfolio at any given time."
+  },
+  {
+   "title": "Classify NPAs yourself and invoke DLG within 120 days",
+   "plain": "Classify bad loans as NPA regardless of the guarantee, invoke it within 120 days overdue, and never reinstate it after invocation.",
+   "paras": [
+    "25, 27"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall invoke DLG within a maximum overdue period of 120 days, unless the loan dues are made good by the borrower before that."
+  },
+  {
+   "title": "Make DLG providers disclose their portfolios monthly",
+   "plain": "Make sure agents that give guarantees publish the number and size of guaranteed portfolios on their website each month, within seven working days.",
+   "paras": [
+    "28"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Disclosure under paragraph (1) above shall be made on a monthly basis, with the disclosure for any given month to be provided no later than seven working days following the conclusion of that month."
+  },
+  {
+   "title": "Set gold and silver loan limits in the policy",
+   "plain": "Set single borrower and portfolio limits, maximum LTV, action on LTV breach, valuation and purity standards for gold and silver loans in the credit policy.",
+   "paras": [
+    "33"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The policy shall also include appropriate documentation to be obtained and maintained for loans proposed to be categorised under priority sector lending."
+  },
+  {
+   "title": "Assess repayment capacity above Rs 2.5 lakh",
+   "plain": "Do a detailed credit assessment, including repayment capacity, when total gold or silver loans to a borrower exceed Rs 2.5 lakh.",
+   "paras": [
+    "34"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "However, detailed credit assessment, including assessment of borrower’s repayment capacity shall be undertaken in case the total loan amount against eligible collateral is above ₹2.5 lakh to a borrower."
+  },
+  {
+   "title": "Renew or top up gold loans only on request",
+   "plain": "Renew or top up a gold loan only on the borrower's formal request, within LTV, when the loan is standard and after accrued interest on bullet loans is paid.",
+   "paras": [
+    "35"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank shall ensure that such renewals and top-ups are clearly identifiable in its Core Banking System or Loan Processing System."
+  },
+  {
+   "title": "Do not lend to buy gold or against primary gold",
+   "plain": "Do not lend to buy gold or gold-backed funds, or against primary gold or silver, except working capital for manufacturers who use it.",
+   "paras": [
+    "36"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank extending such finance shall ensure that borrowers do not acquire or hold gold for investment or speculative purposes."
+  },
+  {
+   "title": "Confirm ownership of pledged gold and silver",
+   "plain": "Get a declaration of ownership, refuse loans where ownership is doubtful, and watch frequent loans under AML monitoring.",
+   "paras": [
+    "37"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall not extend a loan where ownership of the collateral is doubtful."
+  },
+  {
+   "title": "Do not re-pledge borrowers' gold",
+   "plain": "Do not borrow by re-pledging gold or silver pledged to you, or lend against gold pledged to other lenders.",
+   "paras": [
+    "38"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Avail loans by re-pledging gold or silver pledged to it by its borrowers."
+  },
+  {
+   "title": "Respect tenor and weight limits on gold loans",
+   "plain": "Cap bullet consumption loans at 12 months and limit pledged ornaments to 1 kg gold or 10 kg silver, and coins to 50 g gold or 500 g silver per borrower.",
+   "paras": [
+    "39, 40"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Tenor of consumption loans in the nature of bullet repayment loans shall be capped at 12 months, which may be renewed in terms of paragraph 35."
+  },
+  {
+   "title": "Value gold and silver at the lower reference price",
+   "plain": "Value collateral by purity at the lower of the 30-day average or previous day's IBJA or exchange price, counting only the metal, not stones.",
+   "paras": [
+    "41, 42, 43"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "For the purpose of valuation, only the intrinsic value of the gold or silver contained in the eligible collateral shall be reckoned and no other cost elements, such as precious stones or gems, shall be added thereto."
+  },
+  {
+   "title": "Keep LTV within 85, 80 or 75 percent",
+   "plain": "Keep consumption gold and silver loans within 85 percent LTV up to Rs 2.5 lakh, 80 percent up to Rs 5 lakh and 75 percent above, all through the loan.",
+   "paras": [
+    "44, 45"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The prescribed LTV ratio shall be maintained on an ongoing basis throughout the tenor of the loan."
+  },
+  {
+   "title": "Pay gold loans into the borrower's account",
+   "plain": "Disburse gold loans into the borrower's bank account, follow KYC and Income Tax cash rules, and audit multiple loans to one borrower closely.",
+   "paras": [
+    "47, 48, 49"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Loan disbursals are made to the borrower’s account and not to a third-party account"
+  },
+  {
+   "title": "Have a Gold Metal Loan policy and monitor end use",
+   "plain": "Set a GML policy with per-borrower and total limits and due diligence, and make sure borrowed gold is not sold or exported as primary gold.",
+   "paras": [
+    "60D, 60G"
+   ],
+   "due": "2026-04-01",
+   "priority": "Medium",
+   "quote": "A bank shall put in place mechanism to monitor on an ongoing basis the exposure level and the end-use of the gold being lent to borrowers under GML scheme and ensure that the gold borrowed under GML scheme is neither sold nor exported by borrowers in the form of primary gold."
+  },
+  {
+   "title": "Limit Gold Metal Loan tenor and report quarterly",
+   "plain": "Keep non-export GML tenor within 270 days, take repayment in rupees except the GMS gold option, and report GML data to RBI each quarter.",
+   "paras": [
+    "60K, 60L, 60M"
+   ],
+   "due": "2026-04-01",
+   "priority": "Medium",
+   "quote": "For all GML other than lending to jewellery exporters, a bank may fix a repayment tenor as per its policy, in alignment with working capital cycle of the jeweller, subject to a ceiling of 270 days."
+  },
+  {
+   "title": "Treat low-income collateral-free loans as microfinance",
+   "plain": "Treat every collateral-free loan to a household earning up to Rs 3 lakh a year as microfinance, with no lien on deposits.",
+   "paras": [
+    "61, 62"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A microfinance loan is defined as a collateral-free loan given to a household having annual household income up to ₹3,00,000."
+  },
+  {
+   "title": "Have a policy to assess household income",
+   "plain": "Put in place a board-approved policy for assessing household income for microfinance loans.",
+   "paras": [
+    "63"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Each bank shall put in place a board-approved policy for assessment of household income."
+  },
+  {
+   "title": "Report household income to credit bureaus",
+   "plain": "Report each microfinance borrower's household income to credit bureaus, and check any mismatch with the borrower before updating it.",
+   "paras": [
+    "65"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Each bank shall mandatorily submit information regarding household income to the Credit Information Companies (CICs)."
+  },
+  {
+   "title": "Cap microfinance repayments at 50 percent of income",
+   "plain": "Keep a household's total monthly loan repayments, across all its loans, within 50 percent of monthly household income, and give no new loan until it is back within the cap.",
+   "paras": [
+    "66, 67, 68"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The limit on the outflows on account of repayment of monthly loan obligations of a household shall be limited to a maximum 50 per cent of the monthly household income."
+  },
+  {
+   "title": "Offer flexible microfinance repayment periods",
+   "plain": "Have a board-approved policy letting microfinance borrowers choose repayment periodicity.",
+   "paras": [
+    "70"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The bank shall have a board-approved policy to provide the flexibility of repayment periodicity on microfinance loans as per borrowers’ requirement."
+  },
+  {
+   "title": "Check financial closure and DCCO before project disbursal",
+   "plain": "Before funding a project, confirm financial closure, a documented DCCO, a stage-linked disbursal schedule and a realistic repayment plan within 85 percent of economic life.",
+   "paras": [
+    "75"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Financial closure has been achieved and original DCCO is clearly spelt out and documented prior to disbursement of funds."
+  },
+  {
+   "title": "Keep one DCCO and minimum shares in consortium projects",
+   "plain": "Use the same DCCO as every other lender, and hold at least 10 percent of exposure up to Rs 1,500 crore, or the higher of 5 percent or Rs 150 crore above it, before DCCO.",
+   "paras": [
+    "76, 77"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "For a given project, original / extended / actual DCCO, as the case may be, shall be same across all lenders to the project."
+  },
+  {
+   "title": "Get clearances and land before project disbursal",
+   "plain": "Get all needed approvals before financial closure, and secure 50 percent of land for PPP projects or 75 percent for others before disbursing.",
+   "paras": [
+    "78, 80"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall ensure that all applicable approvals / clearances for implementing / constructing the project are obtained before financial closure."
+  },
+  {
+   "title": "Disburse project loans in step with progress",
+   "plain": "Release project funds in proportion to construction stages and equity infusion, certified by the lender's independent engineer.",
+   "paras": [
+    "83"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall ensure that disbursal is proportionate to the stages of completion of the project as also to the progress in equity infusion and other sources of finance, agreed as part of financial closure and receipt of remaining applicable clearances."
+  },
+  {
+   "title": "Keep a project finance database updated within 15 days",
+   "plain": "Keep project data electronically and update any change within 15 days.",
+   "paras": [
+    "85, 86"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank shall update any change in parameters of a project finance exposure at the earliest, but not later than 15 days from such change."
+  },
+  {
+   "title": "Have a real estate lending policy",
+   "plain": "Have a Board-approved policy on total real estate loans, exposure limits, margins, security and repayment.",
+   "paras": [
+    "88"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank shall put in place a comprehensive Board-approved policy relating to the ceiling on the total amount of real estate loans, single / group exposure limits for such loans, margins, security, repayment schedule and availability of supplementary finance."
+  },
+  {
+   "title": "Lend only for authorised construction",
+   "plain": "Take the sanctioned plan and undertakings, have an architect certify construction, and lend nothing for unauthorised colonies or residential property meant for commercial use.",
+   "paras": [
+    "92"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "No loan should be given in respect of those properties which fall in the category of unauthorized colonies unless and until they have been regularized and development and other charges paid."
+  },
+  {
+   "title": "Do not fund land purchase by private builders",
+   "plain": "Finance land acquisition only for public agencies as part of a complete project, never for private builders.",
+   "paras": [
+    "98, 104"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall not extend fund based or non-fund based facilities to private builders for acquisition of land even as part of a housing project."
+  },
+  {
+   "title": "Keep home loans within LTV limits",
+   "plain": "Lend within 90 percent LTV up to Rs 30 lakh, 80 percent up to Rs 75 lakh and 75 percent above, and leave out stamp duty and registration from the property cost.",
+   "paras": [
+    "111, 113"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "bank shall not include stamp duty, registration and other documentation charges in the cost of the housing property it finances so that the effectiveness of LTV norms is not diluted"
+  },
+  {
+   "title": "Link home loan disbursal to construction stages",
+   "plain": "Do not disburse home loans upfront to builders for incomplete or under-construction projects.",
+   "paras": [
+    "116"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Disbursal of housing loans sanctioned to individuals shall be closely linked to the stages of construction of the housing project / houses and upfront disbursal shall not be made in cases of incomplete / under-construction / green field housing projects."
+  },
+  {
+   "title": "Make builders disclose the mortgage",
+   "plain": "Require builders to name the mortgagee bank in brochures and ads, and release funds only once they comply.",
+   "paras": [
+    "119"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank shall ensure compliance of the above terms and conditions and funds shall not be released unless the builder / developer / company fulfils the above requirements."
+  },
+  {
+   "title": "Disburse real estate loans only after clearances",
+   "plain": "Release real estate loans only after the borrower has the required government clearances.",
+   "paras": [
+    "120"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "the disbursements shall be made only after the borrower has obtained requisite clearances from the government authorities."
+  },
+  {
+   "title": "Classify CRE exposures with a reasoned note",
+   "plain": "Decide case by case whether a loan is commercial real estate (CRE), using RBI's examples, and record a reasoned note for the call you make.",
+   "paras": [
+    "125-130"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank shall apply the principles and examples to assess other cases and record a reasoned note justifying its classification."
+  },
+  {
+   "title": "Apply CRE-RH only within the 10% commercial FSI",
+   "plain": "Treat a residential housing project loan as CRE-RH only if its commercial space is at most 10% of the project's Floor Space Index; otherwise it is CRE.",
+   "paras": [
+    "131-133"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In case the FSI of the commercial area in the predominantly residential housing complex exceeds the ceiling of 10 %, the project loans shall be classified as CRE and not CRE-RH."
+  },
+  {
+   "title": "Appraise infrastructure projects properly",
+   "plain": "Finance only technically feasible, viable and bankable infrastructure projects, with the expertise to appraise them, and make sure public sector loans do not replace or fund state budgets.",
+   "paras": [
+    "134"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall have the requisite expertise for appraising technical feasibility, financial viability and bankability of projects, with particular reference to the risk analysis and sensitivity analysis."
+  },
+  {
+   "title": "Lend to InvITs only under the same safeguards",
+   "plain": "Lend only to listed SEBI-registered InvITs under a Board policy, with at least 80% in completed revenue-generating projects, no bullet repayment, the 49% exposure cap and full security.",
+   "paras": [
+    "137A"
+   ],
+   "due": "2026-10-01",
+   "priority": "High",
+   "quote": "A bank shall put in place a Board approved policy on lending to InvITs, which shall cover, inter alia, appraisal mechanism, sanctioning conditions, underwriting norms, including metrics such as the debt service coverage ratio (DSCR) and their corresponding benchmark levels, internal limits for individual exposures as well as the aggregate portfolio, and monitoring mechanisms, including stipulation of appropriate covenants."
+  },
+  {
+   "title": "Do not let state guarantees replace appraisal",
+   "plain": "For projects of government-owned entities, appraise viability properly. A State Government guarantee is not a substitute for credit appraisal.",
+   "paras": [
+    "138-139"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "State Government guarantees shall not be taken as a substitute for satisfactory credit appraisal and such appraisal requirements shall not be diluted on the basis of any reported arrangement with the Reserve Bank or any bank for regular standing instructions / periodic payment instructions for servicing the loans / bonds."
+  },
+  {
+   "title": "Watch liquidity on long infrastructure loans",
+   "plain": "Take care that long-term infrastructure lending does not create asset-liability or liquidity mismatches, and set clear approval and monitoring procedures.",
+   "paras": [
+    "142-143"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank shall, therefore, exercise due caution on their asset-liability position to ensure that they do not run into liquidity mismatches on account of lending to such projects."
+  },
+  {
+   "title": "Set bill limits only after appraisal and Board policy",
+   "plain": "Sanction working capital and bill limits only after assessing the borrower's credit needs under a Board-approved policy, and simplify bill processing.",
+   "paras": [
+    "144-145"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank shall sanction working capital limits as also bills limit to borrowers, only after proper appraisal of their credit needs and in accordance with the Board approved policy."
+  },
+  {
+   "title": "Discount LC bills only for your own constituents",
+   "plain": "Purchase, discount or negotiate bills under letters of credit only for genuine trade of borrowers who have regular credit facilities with you, and check the documents are genuine.",
+   "paras": [
+    "146-149"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall purchase / discount / negotiate bills under LCs only in respect of genuine commercial and trade transactions of their borrower constituents who have been sanctioned regular credit facilities by the banks."
+  },
+  {
+   "title": "Keep blank LC forms in safe custody",
+   "plain": "Keep blank letter of credit forms as securely as blank cheques, check them daily, and issue them under joint signatures.",
+   "paras": [
+    "150"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank shall ensure that blank LC forms are kept in safe custody as in case of security items like blank cheques, demand drafts etc. and verified / balanced on daily basis."
+  },
+  {
+   "title": "Do not discount accommodation bills",
+   "plain": "Never buy or discount accommodation bills, keep records of the underlying trade, and do not discount non-LC bills without recourse.",
+   "paras": [
+    "151-153"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall not purchase / discounted / negotiate accommodation bills."
+  },
+  {
+   "title": "Follow limits on rediscounting and services bills",
+   "plain": "Rediscount only usance bills held by other banks, not NBFC bills except for light commercial vehicles and two or three wheelers. Treat services sector bills as unsecured and never rediscount them.",
+   "paras": [
+    "154-155"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Services sector bills shall not be eligible for rediscounting."
+  },
+  {
+   "title": "Get aging schedules and avoid repo on bills",
+   "plain": "Require larger borrowers to disclose an aging schedule of overdue payables, and do not use discounted bills as repo collateral.",
+   "paras": [
+    "156-157"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The bank shall not enter into Repo transactions using bills discounted / rediscounted as collateral."
+  },
+  {
+   "title": "No loans against other banks' deposits or small savings",
+   "plain": "Do not lend against fixed deposits of other banks, and do not lend for buying small savings instruments such as Kisan Vikas Patras.",
+   "paras": [
+    "197-200"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank shall desist from sanctioning advances against FDRs, or other term deposits of other banks."
+  },
+  {
+   "title": "Set a policy for loans against eligible securities",
+   "plain": "Lend against eligible securities only under an approved policy covering collateral selection, limits, LTVs, haircuts, valuation and margin calls.",
+   "paras": [
+    "201A, 201D"
+   ],
+   "due": "2026-07-01",
+   "priority": "High",
+   "quote": "The policy shall, at the minimum, specify the criteria for selecting securities as collateral; determining portfolio-level as well as single borrower/group borrower limits; concentration limits for exposure to single securities; LTV/margins and haircuts for different securities; and rules for ongoing valuation and margin calls."
+  },
+  {
+   "title": "Avoid barred loans against securities",
+   "plain": "Do not lend against your own securities, partly paid or locked-in shares, IDRs, short-term CPs and NCDs, or for share buy-backs.",
+   "paras": [
+    "201B"
+   ],
+   "due": "2026-07-01",
+   "priority": "High",
+   "quote": "Notwithstanding the above, following loans by a bank shall not be permitted"
+  },
+  {
+   "title": "Monitor end use and match collateral maturity",
+   "plain": "Monitor end use, set risk limits for price volatility, and keep collateral with residual maturity at least as long as the loan.",
+   "paras": [
+    "201C"
+   ],
+   "due": "2026-07-01",
+   "priority": "High",
+   "quote": "ensure that the residual maturity of the securities initially taken as collateral, or subsequently substituted for the original collateral securities, is equal to or longer than the tenor of the loan."
+  },
+  {
+   "title": "Keep LTV within ceilings for loans to individuals",
+   "plain": "Set LTVs for individuals' loans against securities within RBI's ceilings, such as 60% for listed shares and 75% for equity mutual funds.",
+   "paras": [
+    "201E-201G"
+   ],
+   "due": "2026-07-01",
+   "priority": "High",
+   "quote": "Banks shall lay down the LTV for loans against eligible securities to individuals as per their credit policy"
+  },
+  {
+   "title": "Fix LTV breaches within seven working days",
+   "plain": "Monitor LTV on loans against securities continuously and fix any breach at once, at the latest within seven working days. Value shares and fund units at the lower of the six-month average and the last close.",
+   "paras": [
+    "201H-201I"
+   ],
+   "due": "2026-07-01",
+   "priority": "High",
+   "quote": "LTV shall be monitored on an ongoing basis and a bank shall take steps to rectify the breaches immediately, but in no case later than seven working days from the day of occurrence of such a breach."
+  },
+  {
+   "title": "Replace downgraded debt collateral within 30 days",
+   "plain": "If a debt security pledged by an individual falls below BBB-, have it replaced with an eligible security within thirty working days, or a matching part of the loan repaid.",
+   "paras": [
+    "201J"
+   ],
+   "due": "2026-07-01",
+   "priority": "Medium",
+   "quote": "Provided that, during the tenor of the loan, if the credit rating of the particular debt security is downgraded below BBB(-), banks shall ensure that those securities are replaced with any other eligible security within a period of thirty working days, or proportionate portion of the exposure is repaid."
+  },
+  {
+   "title": "Cap individual loans against shares at ₹1 crore",
+   "plain": "Loans to an individual against shares and similar securities are capped at ₹1 crore across the banking system, and up to ₹25 lakh of that may fund secondary market purchases.",
+   "paras": [
+    "201K-201L"
+   ],
+   "due": "2026-07-01",
+   "priority": "High",
+   "quote": "The amount of loan from the banking system that can be granted to individuals against eligible securities other than those mentioned in paragraph 201J above shall be capped at ₹1 crore per individual."
+  },
+  {
+   "title": "Limit IPO, FPO and ESOP loans to ₹25 lakh",
+   "plain": "Lend individuals up to ₹25 lakh for IPO, FPO or ESOP subscriptions, with at least 25% cash margin and a lien on the allotted shares. Never lend staff to buy the bank's own securities.",
+   "paras": [
+    "201M-201N"
+   ],
+   "due": "2026-07-01",
+   "priority": "High",
+   "quote": "Provided that the loan amount shall not exceed 75 per cent of the subscription value, i.e., borrowers shall contribute a minimum cash margin of 25 per cent."
+  },
+  {
+   "title": "Keep business loans against securities productive",
+   "plain": "Lend to non-financial firms against securities only for working capital or productive use, or Board-approved bridge finance for promoter stakes, within LTV limits and not for speculation.",
+   "paras": [
+    "201O-201P"
+   ],
+   "due": "2026-07-01",
+   "priority": "Medium",
+   "quote": "Banks shall ensure the end use of funds in all such cases is not used for speculative purposes."
+  },
+  {
+   "title": "Issue IPCs only with a right over securities or prefunding",
+   "plain": "As a custodian, issue irrevocable payment commitments to a clearing corporation only if you have a firm right over the payout securities or the trade is fully prefunded.",
+   "paras": [
+    "201Q"
+   ],
+   "due": "2026-07-01",
+   "priority": "Medium",
+   "quote": "Such transactions are fully pre-funded i.e., either clear INR funds are available in the customer’s account or, in case of FX deals involving FPIs, the bank’s nostro account has been credited before the issuance of the IPC."
+  },
+  {
+   "title": "Lend only to regulated CMIs within set limits",
+   "plain": "Lend only to capital market intermediaries registered with a financial regulator, count it as capital market exposure, and set counterparty and aggregate limits.",
+   "paras": [
+    "201R-201U"
+   ],
+   "due": "2026-07-01",
+   "priority": "High",
+   "quote": "Credit facilities may be extended only to CMIs which are registered and regulated by a financial sector regulator and are in compliance with the prudential norms prescribed by such regulator."
+  },
+  {
+   "title": "Secure guarantees for brokers with 50% collateral",
+   "plain": "Guarantees for brokers or clearing members to exchanges need at least 50% collateral, of which 25% is cash.",
+   "paras": [
+    "201W-201X"
+   ],
+   "due": "2026-07-01",
+   "priority": "High",
+   "quote": "Such guarantees shall be secured by a minimum collateral of 50 per cent, out of which 25 percent shall be in cash."
+  },
+  {
+   "title": "Do not fund proprietary trading by CMIs",
+   "plain": "Do not lend a CMI to buy securities on its own account, except fully secured market making, 45-day debt warehousing, or loans against full cash and G-sec collateral.",
+   "paras": [
+    "201Y-201Z"
+   ],
+   "due": "2026-07-01",
+   "priority": "High",
+   "quote": "Banks shall not provide credit facilities to a CMI for acquisition of securities on its own account, including for proprietary trading or investments."
+  },
+  {
+   "title": "Keep CMI facilities fully secured",
+   "plain": "Secure all CMI facilities, including intraday, at 100% collateral, with a minimum 40% haircut on equity shares and margin calls in the agreement.",
+   "paras": [
+    "201ZA-201ZD"
+   ],
+   "due": "2026-07-01",
+   "priority": "High",
+   "quote": "A bank shall apply suitable haircuts to various types of primary securities and collateral securities, including eligible securities subject to a minimum haircut of 40 per cent in case of equity shares."
+  },
+  {
+   "title": "Lend to NBFCs under a Board loan policy",
+   "plain": "Give need-based working capital and term loans to registered NBFCs under a Board-approved loan policy, and assess unregistered NBFCs on normal credit factors.",
+   "paras": [
+    "202-205"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank shall formulate suitable loan policy with the approval of their Boards of Directors within the prudential guidelines and exposure norms prescribed by the Reserve Bank to extend various kinds of credit facilities to NBFCs"
+  },
+  {
+   "title": "Do not finance barred NBFC activities",
+   "plain": "Do not fund NBFC bill discounting (except vehicle bills), their investments, unsecured loans, loans to group firms, or lending for IPOs and share purchases.",
+   "paras": [
+    "206"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The following activities undertaken by NBFCs, are not eligible for bank credit"
+  },
+  {
+   "title": "Finance factoring companies only if they qualify",
+   "plain": "Support NBFC-Factors only if at least half their income and assets come from factoring, and their loans are secured by receivables.",
+   "paras": [
+    "208-209"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "They derive at least 50 per cent of their income from factoring activity."
+  },
+  {
+   "title": "No bridge loans or share collateral for NBFCs",
+   "plain": "Do not give NBFCs bridge or interim loans pending capital raising under any name, and do not accept shares or debentures as collateral from them.",
+   "paras": [
+    "207, 210-212"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Shares and debentures shall not be accepted as collateral securities for secured loans granted to NBFC borrowers for any purpose."
+  },
+  {
+   "title": "Adjust packing credit within 360 days",
+   "plain": "Set a packing credit period that fits each export. If not adjusted by export documents within 360 days, it stops counting as export credit from the start.",
+   "paras": [
+    "216-217"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "If pre-shipment advances are not adjusted by submission of export documents within 360 days from the date of advance, the advances shall cease to qualify for export credit to the exporter ab initio."
+  },
+  {
+   "title": "Keep packing credit in separate monitored accounts",
+   "plain": "Keep each packing credit in its own account, release it as orders need, track exporters' progress, and liquidate it from export bill proceeds.",
+   "paras": [
+    "218-222"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Generally, each packing credit sanctioned shall be maintained as separate account for the purpose of monitoring the period of sanction and end-use of funds."
+  },
+  {
+   "title": "Charge domestic rates on non-exported produce",
+   "plain": "For agro exports, charge the domestic interest rate on packing credit covering produce sold locally, and adjust excess credit for deoiled cakes within 30 days.",
+   "paras": [
+    "223"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "For the packing credit covering such non-exportable portion, the bank shall charge the rate of interest applicable to the domestic advance from the date of advance of packing credit."
+  },
+  {
+   "title": "Run account packing credit only for good exporters",
+   "plain": "Give running account packing credit only to exporters with a good record, mark off bills first in first out, and withdraw it at once on misuse. Not for sub-suppliers.",
+   "paras": [
+    "224-228"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "If it is noticed that the exporter is found to be misusing the facility, the facility shall be withdrawn forthwith."
+  },
+  {
+   "title": "Prevent double financing in shared packing credit",
+   "plain": "When packing credit is shared with sub-suppliers through inland LCs, make sure no leg of the transaction is financed twice and seek ECGC cover.",
+   "paras": [
+    "229-231"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "It shall be ensured that no double financing of the same leg of the transaction is involved."
+  },
+  {
+   "title": "Adjust contractor packing credit within 365 days",
+   "plain": "Give packing credit to construction contractors only on a firm contract abroad, in a separate account, and adjust it within 365 days.",
+   "paras": [
+    "232-234"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The advances shall be adjusted within 365 days from the date of advance by negotiation of bills relating to the contract or by remittances received from abroad in respect of the contract executed abroad."
+  },
+  {
+   "title": "Check genuineness of services export credit",
+   "plain": "For services exporters, check the export is genuine, there is a contract and a real working capital gap, avoid double financing, and repay from foreign inflows.",
+   "paras": [
+    "235-239"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The financing bank shall ensure that there is no double financing and the export credit is liquidated with remittances from abroad."
+  },
+  {
+   "title": "Use agro export credit only for working capital",
+   "plain": "Export credit for floriculture and agro products must not overlap NABARD schemes and must not fund investment items like equipment or land.",
+   "paras": [
+    "240-241"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Export credit shall not be extended for investments, such as, import of foreign technology, equipment, land development etc. or any other item which cannot be regarded as working capital."
+  },
+  {
+   "title": "Check tie-ups for agri export zone credit",
+   "plain": "Before giving export credit for inputs supplied to farmers, confirm the exporter's arrangements with farmers and buyers, then monitor end use and the final export.",
+   "paras": [
+    "242-246"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The bank shall ensure that the exporters have made the required arrangements with the farmers and overseas buyers in respect of crops to be purchased and products to be exported respectively."
+  },
+  {
+   "title": "Keep following up adjusted export bills",
+   "plain": "Liquidate post-shipment credit from export proceeds. Bills adjusted another way must still be followed up and reported in EDPMS until realised.",
+   "paras": [
+    "247-250"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Such adjusted export bills shall however continue to be followed up for realization of the export proceeds and shall continue to be reported in the Export Data Processing and Monitoring System (EDPMS)."
+  },
+  {
+   "title": "Limit post-shipment credit on usance bills to 365 days",
+   "plain": "Grant credit on demand bills for the normal transit period, and on usance bills for at most 365 days from shipment, encouraging faster realisation.",
+   "paras": [
+    "251-252"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In case of usance bills, credit shall be granted for a maximum duration of 365 days from date of shipment inclusive of Normal Transit Period (NTP) and grace period, if any."
+  },
+  {
+   "title": "Lend against retention money only on supplies",
+   "plain": "Treat retention money as a deferred liability. Do not lend against retention money on the services part of a contract, and lend on the supply part only selectively.",
+   "paras": [
+    "253-261"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Advances shall not be granted against retention money relating to services portion of the contract."
+  },
+  {
+   "title": "Adjust consignment export credit within 365 days",
+   "plain": "Move packing credit for consignment exports such as gems to a special post-shipment account at export, and adjust it within 365 days of export.",
+   "paras": [
+    "262-264"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank shall, therefore, adjust packing credit advances in the case of consignment exports, as soon as export takes place, by transfer of the outstanding balance to a special (post-shipment) account which in turn, shall be adjusted as soon as the relative proceeds are received from abroad but not later than 365 days from the date of export or such extended period as may be permitted by Foreign Exchange Department of the Reserve Bank."
+  },
+  {
+   "title": "Keep chasing dues even with ECGC cover",
+   "plain": "Consider ECGC export credit insurance and bear its premium, but do not slow recovery of long outstanding export bills because of it.",
+   "paras": [
+    "265-269"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "However, even where the post-shipment credit is insured under an ECGC policy, the bank shall not dilute their efforts towards realisation of their dues against long outstanding export bills."
+  },
+  {
+   "title": "Give deemed export credit for up to 30 days post-supply",
+   "plain": "Extend pre-shipment and post-supply credit for deemed exports, with post-supply credit for at most 30 days or until payment.",
+   "paras": [
+    "270-272"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "post-supply credit (for a maximum period of 30 days or up to the actual date of payment by the receiver of goods, whichever is earlier)"
+  },
+  {
+   "title": "Charge domestic rate plus penalty if exports fail",
+   "plain": "Set export credit rates under a Board policy. If exports do not happen at all, charge the domestic lending rate plus any penal charges under a transparent policy.",
+   "paras": [
+    "273-275"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "If exports do not materialise at all, the bank shall charge on relative packing credit domestic lending rate plus penal charges, if any, to be decided by the bank on the basis of a transparent policy approved by their Board."
+  },
+  {
+   "title": "Fund PCFC from permitted foreign currency sources",
+   "plain": "Give pre-shipment credit in foreign currency only for cash exports, funded from permitted foreign currency balances or lines of credit within your gap limits.",
+   "paras": [
+    "276-284"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank shall draw on the line of credit arranged only to the extent of loans granted by them to the exporters under the PCFC."
+  },
+  {
+   "title": "Price PCFC on an ARR under Board policy",
+   "plain": "Set interest on foreign currency export credit using a widely accepted Alternative Reference Rate under a Board-approved policy.",
+   "paras": [
+    "285"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank is free to determine interest rates on export credit in foreign currency using any widely accepted Alternative Reference Rate (ARR) in the currency concerned, in accordance with their Board-approved policy"
+  },
+  {
+   "title": "Adjust PCFC within 360 days",
+   "plain": "PCFC runs for at most 360 days. If no export happens in that time, adjust it at the TT selling rate.",
+   "paras": [
+    "286-287"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The PCFC shall be available for a maximum period of 360 days."
+  },
+  {
+   "title": "Protect exporters from rupee swings",
+   "plain": "Consider denominating export credit in foreign currency, or review limits regularly, so a falling rupee does not squeeze exporters.",
+   "paras": [
+    "288-293"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank shall consider denominating export credit facilities in foreign currency to ensure that exporters are not adversely impacted by Rupee fluctuations."
+  },
+  {
+   "title": "Disburse PCFC without delay",
+   "plain": "Once a packing credit limit is approved, do not need a separate sanction for PCFC, and consider small customers when setting minimum lots.",
+   "paras": [
+    "294-296"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The bank shall take steps to streamline their procedures so that no separate sanction is needed for PCFC once the packing credit limit has been authorised and the disbursement is not delayed at the branches."
+  },
+  {
+   "title": "Liquidate PCFC properly and allow genuine substitution",
+   "plain": "Liquidate PCFC from export documents, foreign currency loans or EEFC balances, and allow substitution of orders only when truly necessary.",
+   "paras": [
+    "297-302"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "While allowing substitution of contract in this way, the bank shall ensure that it is commercially necessary and unavoidable."
+  },
+  {
+   "title": "Withdraw PCFC running account if funds are diverted",
+   "plain": "Monitor PCFC running accounts for firm orders and end use, and withdraw the facility if funds are diverted to domestic use.",
+   "paras": [
+    "303-305"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "It shall be ensured that no diversion of funds is made for domestic use."
+  },
+  {
+   "title": "Allow forward cover only for real exchange risk",
+   "plain": "Let exporters book forward contracts under PCFC only where they are exposed to exchange risk in the underlying transaction.",
+   "paras": [
+    "306-308"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "While allowing forward contracts under the scheme, banks shall ensure compliance of the basic Foreign Exchange Management requirement that the customer is exposed to an exchange risk in the underlying transaction at different stages of the export finance."
+  },
+  {
+   "title": "Avoid double financing in shared and SEZ PCFC",
+   "plain": "When PCFC is shared with a manufacturer or between EOU, EPZ or SEZ units, make sure the same transaction is not financed twice.",
+   "paras": [
+    "309-321"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In all such cases, it shall be ensured by banks that there is no double financing for the same transaction."
+  },
+  {
+   "title": "Route exporters' direct discounting through their bank",
+   "plain": "Rediscount export bills abroad under a Bankers Acceptance Facility. Exporters' own discounting lines must go through the authorised dealer that gave the packing credit.",
+   "paras": [
+    "322-337"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Discounting of export bills shall be routed through designated bank / authorized dealer from whom the packing credit facility has been availed of."
+  },
+  {
+   "title": "Repay overseas discounters if bills are unpaid",
+   "plain": "Pay the exporter the rupee value of discounted bills against their packing credit, keep these in separate accounts, and remit to the overseas discounter if a bill is not paid.",
+   "paras": [
+    "338-346"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "In the event of export bill not being paid, the bank shall remit the amount equivalent to the value of the bill earlier discounted, to the overseas bank / agency which had discounted the bill, without the prior approval of the Reserve Bank."
+  },
+  {
+   "title": "Run the Gold Card Scheme for good exporters",
+   "plain": "Set criteria to issue Gold Cards to creditworthy exporters, including MSMEs, with better rates, simpler processing, a 20% standby limit and quick turnaround.",
+   "paras": [
+    "347-357"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank shall lay down the criteria for issuing Gold Cards under the scheme to creditworthy exporters having good track record, including those in MSME sector."
+  },
+  {
+   "title": "Process Gold Card requests on time",
+   "plain": "Decide Gold Card holders' requests within 25 days for new applications, 15 days for renewals and seven days for ad hoc limits, and publicise the scheme.",
+   "paras": [
+    "358-366"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Requests from card holders shall be processed quickly by the bank within 25 days / 15 days and seven days for fresh applications / renewal of limits and ad hoc limits, respectively."
+  },
+  {
+   "title": "Do not deny export credit only for lack of collateral",
+   "plain": "Keep export credit lines running during renewal delays, and assess limits on need and track record, not on collateral alone.",
+   "paras": [
+    "367-371"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "As long as the requirement of credit limit is justified on the basis of the exporter's performance and track record, the credit shall not be denied merely on the grounds of non-availability of collateral security."
+  },
+  {
+   "title": "Get Kimberley Process undertakings from diamond clients",
+   "plain": "Obtain the Annex III undertaking from clients who get credit for any diamond business, so no conflict diamonds are used.",
+   "paras": [
+    "372-374"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Similarly, exports from India shall also be accompanied by the KPC to the effect that no conflict / rough diamonds have been used in the process."
+  },
+  {
+   "title": "Reach export credit of 10% of net credit",
+   "plain": "Meet exporters' extra needs in full even above MPBF, and reach export credit equal to at least ten per cent of net credit, monitoring the flow.",
+   "paras": [
+    "375-377"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall reach a certain minimum level of export credit, viz., equivalent to ten per cent of each bank's net credit."
+  },
+  {
+   "title": "Issue NFB facilities under credit policy to own borrowers",
+   "plain": "Cover guarantees, LCs and other non-fund facilities in your credit policy, and issue them only for customers who have a funded facility with you, unless an exception applies.",
+   "paras": [
+    "379-383"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall issue a NFB facility only on behalf of a customer having funded credit facility from the bank."
+  },
+  {
+   "title": "Do not guarantee repayment of deposits or bonds",
+   "plain": "Do not issue a non-fund facility assuring repayment of funds an entity raised through deposits or bonds, unless RBI specifically permits it.",
+   "paras": [
+    "384-385"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall not issue a NFB facility to any entity assuring redemption / repayment of funds raised by any entity via deposits, issuance of bonds, or in any other form, unless specifically permitted under any regulatory guidelines / directions issued by the Reserve Bank."
+  },
+  {
+   "title": "Make guarantees irrevocable and honour them",
+   "plain": "Issue guarantees that are irrevocable and unconditional, set internal ceilings, and pay on invocation unless a court order stops it.",
+   "paras": [
+    "386-389"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A Bank shall honour the guarantee issued by it as and when invoked in accordance with the terms and conditions of the guarantee deed unless there is court order restraining the same."
+  },
+  {
+   "title": "Have an SOP for electronic guarantees",
+   "plain": "Frame a policy and SOP for electronic guarantees, and issue one only after the transaction is recorded in your core banking or trade finance system.",
+   "paras": [
+    "390-391"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Electronic Guarantees shall not be issued without ensuring that the underlying transaction has been duly reflected in the Core Banking System (CBS)/ Trade Finance System (TFS)."
+  },
+  {
+   "title": "Integrate and control e-guarantee systems",
+   "plain": "Integrate e-guarantee systems straight through, use maker-checker roles with no generic IDs, reconcile regularly, and cover them in audit and security testing.",
+   "paras": [
+    "392-395"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The issuance of electronic Guarantees shall be mandatorily covered within the scope of concurrent audit and RBIA of the bank."
+  },
+  {
+   "title": "No guarantees for another lender's loans",
+   "plain": "Do not guarantee another regulated entity so it can give a fund-based loan, except for trade transactions or where RBI permits.",
+   "paras": [
+    "396-397"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall, not provide a guarantee favouring another RE to enable it to provide any fund based credit facility to an obligor, unless specifically permitted by RBI."
+  },
+  {
+   "title": "Co-accept only genuine trade bills",
+   "plain": "Co-accept only genuine trade bills for goods actually received, keep records, and never co-accept bills drawn by or funded by another lender.",
+   "paras": [
+    "398-400"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Only genuine trade bills shall be co-accepted, and it shall be ensured that the goods covered by bills co-accepted are actually received in the stock accounts of the borrowers."
+  },
+  {
+   "title": "Follow FEMA for guarantees for foreign entities",
+   "plain": "Issue guarantees for overseas transactions only as FEMA allows, not to raise loans for a foreign entity outside its normal business, and monitor end use.",
+   "paras": [
+    "401-402"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Further while extending such guarantees, banks shall ensure effective monitoring of the end use of such facilities and its conformity with the business needs of such entities."
+  },
+  {
+   "title": "Keep partial credit enhancement within 50% of a bond",
+   "plain": "Provide PCE as an irrevocable subordinated line under your credit policy and a signed agreement, at most 50% of the bond issue, and not as a guarantee.",
+   "paras": [
+    "403-409"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The PCE exposure limit by a single bank shall be 50 per cent of the bond issue size."
+  },
+  {
+   "title": "Offer PCE only on BBB- or better, twice-rated bonds",
+   "plain": "Do not invest in credit-enhanced bonds. Offer PCE only if the bond's own rating is at least BBB- from two rating agencies, with both ratings disclosed.",
+   "paras": [
+    "410-412"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "To be eligible for PCE, corporate bonds shall be rated by a minimum of two ECAI at all times."
+  },
+  {
+   "title": "Recover drawn PCE within 30 days",
+   "plain": "Use PCE only to service the bond. A drawn tranche must be repaid within 30 days, and becomes an NPA if outstanding 90 days or more after that.",
+   "paras": [
+    "414-416"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "a drawn tranche of the contingent PCE facility shall be required to be repaid within 30 days from the date of its drawal (due date)."
+  },
+  {
+   "title": "Keep total PCE within 20% of Tier 1",
+   "plain": "Keep aggregate PCE at or below 20% of Tier 1 capital. For NBFC and HFC bonds, the tenor must be three years or more, proceeds only refinance debt, and exposure is 1% of capital funds per issuer.",
+   "paras": [
+    "417-420"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The aggregate PCE exposure of the bank shall not exceed 20 per cent of its Tier 1 capital."
+  },
+  {
+   "title": "Ring-fence projects with PCE and honour it in full",
+   "plain": "Ring-fence project assets and cash flows in an escrow, do your own appraisal, and honour the full PCE commitment whatever the borrower's asset class.",
+   "paras": [
+    "421-428"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall honour the full PCE commitment irrespective of the asset classification of the concerned borrower’s credit facilities."
+  },
+  {
+   "title": "Do not substitute budgets when lending to government entities",
+   "plain": "Do not let loans to government-owned entities replace budgetary resources, and do not lend against receivables from governments.",
+   "paras": [
+    "429-430"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "While extending finance to Government owned entities, banks shall specifically ensure adherence with paragraphs 96, 134, 138, and 431 of these Directions, and ensure that bank finance is not in lieu of or a substitute for budgetary resources envisaged for a project, and that finance is not extended against receivables from Governments"
+  },
+  {
+   "title": "No bridge loans against government receivables",
+   "plain": "Do not give bridge loans against subsidies, refunds or other amounts due from governments, except fertiliser subsidy up to 60 days and exporters' duty drawback.",
+   "paras": [
+    "431"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall not extend bridge loans against amounts receivable from Central / State Governments by way of subsidies, refunds, reimbursements, capital contributions, etc."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "This direction is issued under Sections 21 and 35A of the Banking Regulation Act, 1949, so failing to follow it can lead to action by RBI under that Act.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "Outsourcing lending functions to a lending service provider does not reduce the bank's obligations; the bank stays fully responsible for meeting these rules.",
+   "paras": [
+    "6(7)"
+   ]
+  },
+  {
+   "text": "A default loss guarantee, once invoked, cannot be reinstated, and a bank giving such a guarantee must deduct it from its capital.",
+   "paras": [
+    "25-26"
+   ]
+  },
+  {
+   "text": "Packing credit not adjusted by export documents within 360 days stops counting as export credit from the start, and if exports never happen the bank charges the domestic rate plus any penal charges.",
+   "paras": [
+    "217, 274-275"
+   ]
+  },
+  {
+   "text": "A drawn partial credit enhancement not repaid within 30 days becomes an NPA once it is 90 days or more past that due date, and the bank's other facilities to the borrower also become NPAs.",
+   "paras": [
+    "416"
+   ]
+  },
+  {
+   "text": "Penalties already incurred under the repealed instructions still stand and can be imposed as if they had not been repealed.",
+   "paras": [
+    "433"
+   ]
+  }
+ ]
+}

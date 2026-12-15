@@ -1,0 +1,286 @@
+{
+ "code": "md-13112",
+ "summary": [
+  "These directions set a fair and transparent process for small finance banks to classify a borrower or guarantor as a wilful defaulter, and to report wilful and large defaulters to credit information companies.",
+  "They apply to small finance banks. The bar on further credit and the large defaulter rules apply to every entity RBI regulates.",
+  "A wilful defaulter is a borrower or guarantor who defaults on ₹25 lakh or more despite being able to pay, or who diverts or siphons funds, sells secured assets without approval or breaks an equity promise.",
+  "Every NPA of ₹25 lakh or more is checked for wilful default. Classification runs through an Identification Committee, a show cause notice, written representation, a personal hearing and a reasoned order of a Review Committee.",
+  "Wilful defaulters get no further credit, and no credit for new ventures for five years after their names come off the list.",
+  "Banks report large defaulters (₹1 crore and above) and wilful defaulters to all credit information companies every month, and check these lists during credit appraisal.",
+  "The directions also cover compromise settlements, transfers of defaulted loans, accounts resolved under the IBC, end use monitoring, auditors and third parties."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Have a Board-approved wilful default policy",
+   "plain": "Frame a Board approved policy covering committee thresholds, who signs notices and orders, re-examination periods, photo publication criteria, end use measures and the forensic audit threshold.",
+   "paras": [
+    "4"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall frame a Board approved policy for the implementation of these Directions"
+  },
+  {
+   "title": "Form the Identification and Review Committees",
+   "plain": "Set up an Identification Committee chaired by a Whole-Time Director other than the MD and CEO, and a separate Review Committee chaired by the MD and CEO. No member can sit on both.",
+   "paras": [
+    "3(1)(ix)",
+    "3(1)(xv)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Review Committee shall not be comprised of members who are part of the Identification Committee."
+  },
+  {
+   "title": "Judge on track record, not one incident",
+   "plain": "Classify a wilful defaulter only where the default is intentional and deliberate, based on the borrower's track record and not on isolated transactions.",
+   "paras": [
+    "5(1)",
+    "5(2)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The default to be categorised as wilful must be intentional, deliberate, calculated and meeting the conditions set out in paragraph 3 (1) (xviii) above."
+  },
+  {
+   "title": "Issue a show cause notice with the evidence",
+   "plain": "If the Identification Committee finds wilful default, send a show cause notice, share all the material it relies on, and allow 21 days for a reply.",
+   "paras": [
+    "5(3)",
+    "5(4)"
+   ],
+   "due": "21 days to reply",
+   "priority": "High",
+   "quote": "The bank shall disclose to them all materials and information on which show cause notice is based."
+  },
+  {
+   "title": "Allow representation and a hearing",
+   "plain": "Tell the persons about the proposal with reasons, allow a written representation to the Review Committee within 15 days, and offer a personal hearing. No lawyer is allowed in this in-house process.",
+   "paras": [
+    "5(6)",
+    "5(7)",
+    "5(9)",
+    "5(10)"
+   ],
+   "due": "15 days for representation",
+   "priority": "High",
+   "quote": "An opportunity shall be provided to borrower / guarantor / promoter / director / persons who are in charge and responsible for the management of the affairs of the entity for making a written representation to Review Committee within 15 days of such a proposal from the Identification Committee."
+  },
+  {
+   "title": "Pass a reasoned order",
+   "plain": "Have the Review Committee pass a reasoned order and communicate it. Notices and orders must say they have committee approval and name the members.",
+   "paras": [
+    "5(11)",
+    "5(13)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Review Committee shall pass a reasoned order and the same shall be communicated to the wilful defaulter."
+  },
+  {
+   "title": "Protect independent and nominee directors",
+   "plain": "Do not classify a non-whole-time, independent or nominee director as a wilful defaulter unless their consent, connivance or unrecorded awareness is conclusively shown.",
+   "paras": [
+    "5(14)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A director other than whole-time director, including an independent director / nominee director, shall not be considered as wilful defaulter unless it is conclusively established"
+  },
+  {
+   "title": "Check every large NPA for wilful default",
+   "plain": "Examine wilful default in every NPA of ₹25 lakh or more, and finish any classification within six months of the NPA date.",
+   "paras": [
+    "6(1)",
+    "6(2)"
+   ],
+   "due": "Within six months of NPA",
+   "priority": "High",
+   "quote": "A bank shall examine the 'wilful default' aspect in all Non-Performing Assets (NPA) accounts with outstanding amount of ₹25 lakh and above or as may be notified by Reserve Bank of India from time to time."
+  },
+  {
+   "title": "Re-examine accounts later",
+   "plain": "Where no wilful default was found at first, re-examine the account at the periodicity set by the Board.",
+   "paras": [
+    "6(3)"
+   ],
+   "due": "As set by the Board",
+   "priority": "Medium",
+   "quote": "In respect of accounts where 'wilful default' was not observed during the initial examination as mentioned at sub-paragraphs (1) and (2), the aspects regarding 'wilful default' shall be subsequently re-examined in terms of the Board approved policy of the bank at a periodicity as may be specified by the Board."
+  },
+  {
+   "title": "Apply the credit bar",
+   "plain": "Give no additional credit to a wilful defaulter or its associated entities, a bar that lasts one year after delisting, and no credit for new ventures for five years after delisting.",
+   "paras": [
+    "7(3)"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "No additional credit facility shall be granted by the bank to the wilful defaulter or any entity with which the wilful defaulter is associated."
+  },
+  {
+   "title": "Add the no-wilful-defaulter covenant",
+   "plain": "Put a covenant in loan agreements that the borrower will not induct anyone on the wilful defaulter list onto its board or management, and do not renew, enhance or restructure while such a person stays.",
+   "paras": [
+    "7(4)"
+   ],
+   "due": "At sanction",
+   "priority": "High",
+   "quote": "A bank shall incorporate a covenant in the agreement while extending credit facility to a borrower that it shall not induct a person whose name appears in the LWD on its board or as a person in charge and responsible for the management of the affairs of the entity."
+  },
+  {
+   "title": "Publish photos only by a fair policy",
+   "plain": "Have a non-discriminatory Board policy setting the criteria for publishing photographs of wilful defaulters.",
+   "paras": [
+    "7(2)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank shall formulate a non-discriminatory board-approved policy that clearly sets out the criteria based on which the photographs of persons classified and declared as wilful defaulter shall be published."
+  },
+  {
+   "title": "Have internal audit and the Audit Committee review",
+   "plain": "Have internal auditors check compliance, and the Audit Committee periodically review wilful default cases and root causes.",
+   "paras": [
+    "9"
+   ],
+   "due": "Periodically",
+   "priority": "Medium",
+   "quote": "A bank shall require their internal auditors to specifically look into adherence to instructions for classifying a borrower as a wilful defaulter."
+  },
+  {
+   "title": "Treat refusing guarantors as wilful defaulters",
+   "plain": "Consider a guarantor, including a group company, who refuses to honour an invoked guarantee for classification as a wilful defaulter.",
+   "paras": [
+    "10(4)",
+    "10(5)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In case the said guarantor refuses to comply with the demand made by the bank, such guarantor shall also be considered for classification as a wilful defaulter by following the mechanism as set out in Paragraphs 5 and 6."
+  },
+  {
+   "title": "Report large defaulters monthly",
+   "plain": "Send the lists of suit filed and doubtful or loss large defaulter accounts of ₹1 crore and above to all credit information companies every month.",
+   "paras": [
+    "11"
+   ],
+   "due": "Monthly",
+   "priority": "High",
+   "quote": "a list of suit filed accounts of large defaulters"
+  },
+  {
+   "title": "Report wilful defaulters monthly",
+   "plain": "Send the wilful defaulter lists for suit filed and non-suit filed accounts to all credit information companies every month.",
+   "paras": [
+    "12(1)"
+   ],
+   "due": "Monthly",
+   "priority": "High",
+   "quote": "A bank shall submit at monthly intervals"
+  },
+  {
+   "title": "Remove names on time",
+   "plain": "Tell all credit information companies within 30 days when a wilful defaulter's dues fall below ₹25 lakh, but under a compromise only after the full compromise amount is paid.",
+   "paras": [
+    "12(2)",
+    "13(1)",
+    "13(2)"
+   ],
+   "due": "Within 30 days",
+   "priority": "High",
+   "quote": "Any account included in LWD, where the bank has entered into a compromise settlement with the borrower, shall be removed from the LWD only when the borrower has fully paid the compromise amount."
+  },
+  {
+   "title": "Check before transferring defaulted loans",
+   "plain": "Before transferring a defaulted loan of ₹25 lakh or more, investigate wilful default, finish any classification and reporting, and pass the details to the transferee.",
+   "paras": [
+    "14"
+   ],
+   "due": "Before transfer",
+   "priority": "High",
+   "quote": "Before transferring a defaulted loan with outstanding of ₹25 lakh and above, irrespective of its classification as NPA, to other transferees, a bank shall internally conduct a comprehensive investigation from a wilful default perspective."
+  },
+  {
+   "title": "Delist after a resolution with new owners",
+   "plain": "Remove names from the list after a resolution plan with a change of management is implemented, while the bars on old promoters continue.",
+   "paras": [
+    "15"
+   ],
+   "due": "After implementation",
+   "priority": "Medium",
+   "quote": "The penal measures as detailed in Paragraph 7(3) shall not be applicable to such entities / business enterprises after implementation of the resolution plan involving change in ownership, under IBC or the resolution framework Directions issued by the Reserve Bank."
+  },
+  {
+   "title": "Report accurately with DIN",
+   "plain": "The reporting bank is responsible for correct data. Report guarantors and directors, with full names and DIN, checked against the Registrar of Companies where possible.",
+   "paras": [
+    "16",
+    "17",
+    "18"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The responsibility for reporting correct information and also ensuring the accuracy of facts and figures rests with the reporting bank."
+  },
+  {
+   "title": "Screen the lists at appraisal",
+   "plain": "During appraisal, check directors, guarantors and managers against the large defaulter and wilful defaulter lists using DIN or PAN, and confirm doubtful identities from independent sources.",
+   "paras": [
+    "19(1)"
+   ],
+   "due": "At appraisal",
+   "priority": "High",
+   "quote": "While carrying out the credit appraisal, a bank shall verify as to whether the name of any of the directors of a company / guarantors / persons in charge of the management of affairs of the entity appears in the list of large defaulters / LWD by way of reference to DIN / PAN, etc."
+  },
+  {
+   "title": "Monitor end use of funds",
+   "plain": "Monitor end use closely, take end use certificates and put the end use measures in the loan policy. Consider legal action for false certificates.",
+   "paras": [
+    "19(2)"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "A bank shall closely monitor the end-use of funds and obtain certificates from borrowers certifying that the funds have been utilised for the purpose for which they were obtained."
+  },
+  {
+   "title": "Act on negligent auditors and third parties",
+   "plain": "Complain to NFRA or ICAI about negligent borrower auditors, report them and negligent third parties to RBI and IBA after a hearing, and consider forensic audits above the Board threshold.",
+   "paras": [
+    "20",
+    "21"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Before reporting to the Reserve Bank and IBA, a bank shall satisfy itself of the involvement of concerned auditors and also provide them with an opportunity of being heard."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "This direction does not set out its own penalties. It is issued under Sections 21 and 35A of the Banking Regulation Act, 1949 and Section 11 of the Credit Information Companies (Regulation) Act, 2005, so failing to follow it can lead to action by RBI under those Acts.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "For the borrower, being classified a wilful defaulter means no additional credit until one year after delisting, no credit for new ventures for five years after delisting, and restructuring only as the stressed assets directions allow.",
+   "paras": [
+    "7(3)"
+   ]
+  },
+  {
+   "text": "Banks may start criminal proceedings and legal action against wilful defaulters, and removal from the list does not stop criminal proceedings already started.",
+   "paras": [
+    "7(1)",
+    "7(5)"
+   ]
+  },
+  {
+   "text": "Penalties already incurred under the repealed instructions still stand and can be imposed as if they had not been repealed.",
+   "paras": [
+    "22(2)"
+   ]
+  }
+ ]
+}

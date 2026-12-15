@@ -135,7 +135,7 @@ Cost: each document is one Claude API call, billed to the key's Claude Console a
 
 ### Summaries written in advance (no API key needed)
 
-`V7__ai_summaries_nbfc.sql` and `V8__ai_summaries_banks.sql` add plain-language summaries, obligations and penalties for 84 Master Directions that have no editor write-up: 37 for NBFCs (V7) and 47 for commercial banks (V8). V8 also carries corrected quotes for 22 of the NBFC directions. Claude wrote them in advance from each direction's text on rbi.org.in, and every obligation and penalty cites RBI's paragraph numbers and quotes RBI's own words. They are stored exactly like the AI step's output (`summary_kind = 'ai'`, `ai_status = 'Done'`, `obligation.source = 'ai'`), so the reader marks them as AI text and the nightly AI step skips them. Directions an editor wrote up are left alone, and applying a document again replaces its AI obligations, so a later migration can safely correct an earlier one.
+`V7__ai_summaries_nbfc.sql`, `V8__ai_summaries_banks.sql` and `V9__ai_summaries_sfb.sql` add plain-language summaries, obligations and penalties for 125 Master Directions that have no editor write-up: 37 for NBFCs (V7), 47 for commercial banks (V8) and 41 for small finance banks (V9). V8 also carries corrected quotes for 22 of the NBFC directions. Claude wrote them in advance from each direction's text on rbi.org.in, and every obligation and penalty cites RBI's paragraph numbers and quotes RBI's own words. They are stored exactly like the AI step's output (`summary_kind = 'ai'`, `ai_status = 'Done'`, `obligation.source = 'ai'`), so the reader marks them as AI text and the nightly AI step skips them. Directions an editor wrote up are left alone, and applying a document again replaces its AI obligations, so a later migration can safely correct an earlier one.
 
 The source files are `tools/ai-summaries/md-<RBI id>.json`, one per document. To change one or add a batch, edit or add files there and build a new migration:
 
@@ -143,7 +143,7 @@ The source files are `tools/ai-summaries/md-<RBI id>.json`, one per document. To
 python3 tools/ai-summaries/build_ai_migration.py <new migration file> [code-prefix-glob | @codes.txt]
 ```
 
-Pass a glob such as `md-129*` or a file listing one code per line (`@tools/ai-summaries/v8-codes.txt` is the V8 list). Never edit a migration that has already run; put corrections in a new one. Other entity types, master circulars and notifications come in later batches.
+Pass a glob such as `md-129*` or a file listing one code per line (`@tools/ai-summaries/v8-codes.txt` and `v9-codes.txt` are the V8 and V9 lists). Never edit a migration that has already run; put corrections in a new one. Other entity types, master circulars and notifications come in later batches.
 
 ## Building on it
 

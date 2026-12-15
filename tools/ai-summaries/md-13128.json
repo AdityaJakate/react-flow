@@ -1,0 +1,556 @@
+{
+ "code": "md-13128",
+ "summary": [
+  "This direction sets how small finance banks keep the cash reserve ratio (CRR) with RBI and the statutory liquidity ratio (SLR) in approved assets, how they compute net demand and time liabilities (NDTL), and how they report both. It came into force on issue, November 28, 2025.",
+  "CRR is 3.0 per cent of NDTL from the fortnight beginning November 29, 2025, kept as an average daily balance with RBI, with NDTL taken from the last day of the second preceding fortnight. RBI pays no interest on it.",
+  "From the fortnight beginning December 1, 2026 a bank must keep at least 90 per cent of required CRR every day, down from 99 per cent, while the fortnight average still meets the full CRR.",
+  "SLR is at least 18 per cent of NDTL at close of business every day, held in cash, gold, unencumbered government securities and other eligible assets. Securities held for MSF, FALLCR and repo still count, and MSF use up to 2 per cent of NDTL needs no SLR waiver.",
+  "The direction lists liabilities left out of NDTL, such as capital, Tier 1 instruments and refinance from RBI and development institutions, and liabilities exempt from CRR, such as net inter-bank liabilities, ACU dollar balances, eligible infrastructure bonds, market repo and some FCNR(B) and NRE deposits raised in 2022 and mid 2026.",
+  "Form A is filed for the last day of each fortnight within five days, and Form VIII before the 20th of each month, both on the CIMS portal with two digital signatures. Statutory auditors certify the NDTL reporting each year.",
+  "Shortfalls bring penal interest above the Bank Rate, fines for directors and officers, a possible ban on new deposits, and for persistent SLR default, possible cancellation of licence."
+ ],
+ "whatChanged": "Amended several times since issue. From December 15, 2025 (direction of December 11, 2025) the fortnight definition changed, returns moved to a single Form A and Form VIII on the CIMS portal, the old para 35 was deleted and transition rules were added. On January 22, 2026 other development financial institutions were added to the NDTL exclusions and SDF reporting in Form VIII was clarified. In June and August 2026 new CRR and SLR exemptions were added for fresh FCNR(B) and NRE term deposits raised up to August 31, 2026. On October 9 and November 27, 2026 the daily minimum CRR was set at 99 per cent till November 30, 2026 and 90 per cent from December 1, 2026.",
+ "obligations": [
+  {
+   "title": "Report CRR in Form A and SLR in Form VIII",
+   "plain": "Report how you keep CRR in the statutory return Form A, and how you keep SLR in Form VIII.",
+   "paras": [
+    "4",
+    "5"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The maintenance of Cash Reserve Ratio (CRR) shall be reported to the RBI under the statutory return Form A."
+  },
+  {
+   "title": "Split savings deposits into demand and time parts twice a year",
+   "plain": "Work out the demand and time share of savings bank deposits as at March 31 and September 30 each year, using the average of each account's monthly minimum balance as the time part, and apply those shares to every fortnight of the next half year.",
+   "paras": [
+    "6(2)",
+    "18"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank is required to calculate the proportion of its savings bank deposits as at the close of business on March 31 and September 30, into demand and time liabilities in terms of Regulation 7 of The Reserve Bank of India Scheduled Banks' Regulations, 1951."
+  },
+  {
+   "title": "Count only unencumbered approved securities for SLR",
+   "plain": "In Form A report all approved securities in your investment book, encumbered or not. For SLR, count only the unencumbered part, except securities that are not treated as encumbered, such as unused collateral, MSF and FALLCR collateral and securities bought under LAF or market repo.",
+   "paras": [
+    "6(3)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "For SLR purpose, only unencumbered portion of investment in approved securities would qualify as specified SLR assets."
+  },
+  {
+   "title": "Count cash with BCs but not cash held only by outsourced vendors",
+   "plain": "Cash in hand includes notes and coins at branches, ATMs, cash deposit machines, cash in transit on your books and cash with business correspondents. It excludes cash physically with vendors or BCs that is not put into your ATMs or not on your books.",
+   "paras": [
+    "6(9)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "‘Cash in India / Cash in hand’ shall consist of total amount of rupee notes and coins held by bank branches / ATMs / Cash deposit machines maintained by banks in India, including transit cash on the bank’s books as also cash with Business Correspondents (BCs)"
+  },
+  {
+   "title": "Include derivative cash collateral and accrued interest in NDTL",
+   "plain": "Cash collateral received under collateralised derivative deals counts in NDTL. Calculate interest accrued on deposits every reporting fortnight so the liability shows fully in that fortnight's return.",
+   "paras": [
+    "6(22)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Cash collaterals received under collateralised derivative transactions should be included in the bank’s NDTL for the purpose of reserve requirements as these are in the nature of ‘outside liabilities’."
+  },
+  {
+   "title": "Show all ODTL together if you cannot separate bank liabilities",
+   "plain": "If you cannot separate liabilities to the banking system from other demand and time liabilities, show the whole amount against item II(c) of Form A.",
+   "paras": [
+    "6(22)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "If a bank cannot segregate the liabilities to the banking system from the total of ODTL, the entire ODTL may be shown against item II(c) 'Other Demand and Time Liabilities' of the Return in Form 'A'."
+  },
+  {
+   "title": "Convert gold borrowed abroad at the FBIL cross rate",
+   "plain": "Gold borrowed from abroad is part of ODTL. Convert it to rupees by crossing the London AM gold fixing in dollars with FBIL's rupee dollar reference rate.",
+   "paras": [
+    "6(22)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The conversion rate of gold into rupees is to be done by crossing the London AM fixing for Gold/USD rate with the rupee-dollar reference rate announced by Financial Benchmarks India Private Limited (FBIL)."
+  },
+  {
+   "title": "Keep CRR at the rate RBI notifies",
+   "plain": "Keep a cash reserve in India equal to the share of NDTL that RBI notifies in the Official Gazette, in the manner and for the dates it sets.",
+   "paras": [
+    "7"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Every SFB shall maintain in India by way of cash reserve, a sum equivalent to such percent of the total of its NDTL in India, in such manner and for such dates, as the Reserve Bank in terms of Section 42(1) of the RBI Act, 1934 and Section 18(1) of BR Act, 1949, may specify, by notification in the Official Gazette, from time to time having regard to the needs of securing the monetary stability in the country."
+  },
+  {
+   "title": "Keep any incremental CRR RBI asks for",
+   "plain": "RBI may require an extra average daily balance on the growth in NDTL over a date it notifies. Keep it if notified.",
+   "paras": [
+    "8"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In terms of Section 42(1A) of RBI Act, 1934, the Reserve Bank may require the scheduled banks to maintain, in addition to the balances prescribed under Section 42(1) of the Act, an additional average daily balance, the amount of which shall not be less than the rate specified by the Reserve Bank in the notification published in the Gazette of India from time to time."
+  },
+  {
+   "title": "Keep CRR at 3 per cent of NDTL",
+   "plain": "Keep an average daily balance with RBI of at least 3.0 per cent of NDTL from the fortnight beginning November 29, 2025, after stepped cuts from 3.75 per cent starting September 6, 2025. NDTL is taken as on the last day of the second preceding fortnight.",
+   "paras": [
+    "9"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Every SFB shall maintain in India with the Reserve Bank, an average daily balance, the amount of which shall not be less than 3.75 per cent, 3.5 per cent, 3.25 per cent and 3.0 per cent of its NDTL, as on the last day of the second preceding fortnight, effective from the reporting fortnight beginning September 6, October 4, November 1 and November 29, 2025, respectively."
+  },
+  {
+   "title": "Keep at least 90 per cent of required CRR every day",
+   "plain": "On every day of the fortnight keep at least 90 per cent of required CRR from the fortnight beginning December 1, 2026 (it was 99 per cent till November 30, 2026), while the fortnight's average still meets the full requirement.",
+   "paras": [
+    "10"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Every SFB shall maintain minimum CRR of not less than 99 percent of the required CRR on all days during the reporting fortnight till November 30, 2026, and 90 percent from the fortnight beginning December 01, 2026, in such a manner that the average of CRR maintained daily shall not be less than the CRR prescribed by the Reserve Bank."
+  },
+  {
+   "title": "Compute NDTL as net bank liabilities plus liabilities to others",
+   "plain": "NDTL is liabilities to the banking system net of assets with it, plus deposits, borrowings and other liabilities to others.",
+   "paras": [
+    "11",
+    "12"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "NDTL of a bank includes (a) liabilities towards the banking system net of assets with the banking system as defined in Section 42 of the RBI Act, 1934 for SFBs (b) liabilities towards others in the form of demand and time deposits or borrowings or other miscellaneous items of liabilities."
+  },
+  {
+   "title": "Ask RBI when unsure whether something is a liability",
+   "plain": "If you are not sure whether a transaction is a liability in India for these rules, ask RBI. Its decision is final.",
+   "paras": [
+    "13"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "If any question arises as to whether any transaction or transactions shall be regarded, for the purpose of these Directions, as liability in India of a bank, the bank shall approach the RBI."
+  },
+  {
+   "title": "Treat borrowings from abroad as liabilities to others",
+   "plain": "Loans and borrowings from abroad count as liabilities to others and need reserves. Lending to banks abroad cannot be netted off inter-bank liabilities.",
+   "paras": [
+    "14"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Loans / borrowings from abroad by banks in India shall be reckoned as 'liabilities to others' and shall be subject to reserve requirements."
+  },
+  {
+   "title": "Count Upper Tier II instruments in NDTL",
+   "plain": "Upper Tier II instruments raised in India or abroad count as a liability in NDTL.",
+   "paras": [
+    "15"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Upper Tier II instruments raised and maintained in India / abroad shall be reckoned as liability for the computation of NDTL for the purpose of reserve requirements."
+  },
+  {
+   "title": "Treat unpaid remittance drafts correctly",
+   "plain": "Unpaid drafts drawn on a correspondent bank under the Remittance Facilities Scheme are liabilities to others for the issuing bank. The correspondent bank treats the money as a liability to the banking system and may net it off.",
+   "paras": [
+    "16"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The balance amount in respect of the drafts issued by the accepting bank on its correspondent bank under the Remittance Facilities Scheme and remaining unpaid shall be reckoned as ‘Liability to others in India’ for the computation of NDTL."
+  },
+  {
+   "title": "Treat money placed for drafts and warrants as bank assets",
+   "plain": "Sums placed with banks for issuing drafts, interest or dividend warrants are assets with the banking system and may be netted off inter-bank liabilities.",
+   "paras": [
+    "17"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Sums placed by banks for issuing drafts / interest / dividend warrants shall be treated as 'Assets with banking system' and banks shall have the option to net them off from their inter-bank liabilities."
+  },
+  {
+   "title": "Leave capital and listed items out of NDTL",
+   "plain": "Leave out of CRR and SLR liabilities: capital, reserves, Tier 1 and AT1 instruments, profit balance, refinance from RBI, Exim Bank, NHB, NABARD, SIDBI, NaBFID and other DFIs, tax provision, DICGC, ECGC and NCGTC claim money held, and the other items listed.",
+   "paras": [
+    "19"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The liabilities mentioned below shall not form part of liabilities of a bank for the purpose of CRR and SLR"
+  },
+  {
+   "title": "Keep reserves on money held for AT1 preference share allotment",
+   "plain": "Money collected for additional Tier 1 preference shares and held until allotment must still be counted for reserves.",
+   "paras": [
+    "19(1)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Provided that the funds collected by various branches of the bank or other banks for the issue and held pending finalisation of allotment of the additional Tier 1 preference shares shall have to be taken into account for the purpose of calculation of reserve requirements."
+  },
+  {
+   "title": "Apply the CRR exemptions only to listed liabilities",
+   "plain": "No CRR is needed on net inter-bank liabilities, ACU dollar balances, eligible long-term infrastructure and housing bonds, market repo borrowings against government securities, and the listed special NRI deposits.",
+   "paras": [
+    "20(1)-20(5)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Scheduled Banks are exempted from maintaining CRR on the following liabilities"
+  },
+  {
+   "title": "Exempt fresh 3 to 5 year FCNR(B) deposits raised Jun 8 to Aug 31, 2026",
+   "plain": "Fresh or renewed FCNR(B) deposits of three to five years raised between June 8 and August 31, 2026 need no CRR from the fortnight beginning July 1, 2026, for the original amount while held.",
+   "paras": [
+    "20(6)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The exemption on reserves maintenance is available for the original deposit amounts till such time the deposits are held in the bank books."
+  },
+  {
+   "title": "Exempt fresh NRE term deposits of 3 years or more raised Jun 19 to Aug 31, 2026",
+   "plain": "Fresh or renewed NRE term deposits of three years or more raised between June 19 and August 31, 2026 need no CRR from the fortnight beginning July 16, 2026. Transfers from NRO to NRE accounts do not qualify.",
+   "paras": [
+    "20(7)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Any transfer from Non-Resident (Ordinary) (NRO) accounts to NRE accounts will not qualify for such exemptions."
+  },
+  {
+   "title": "Use the one fortnight lag for CRR",
+   "plain": "Keep CRR based on NDTL on the last day of the second preceding fortnight.",
+   "paras": [
+    "21"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In order to improve cash management by banks, as a measure of simplification, a lag of one fortnight is allowed to banks to maintain CRR based on the NDTL of the last day of the second preceding fortnight."
+  },
+  {
+   "title": "Expect no interest on CRR balances",
+   "plain": "RBI pays no interest on CRR balances.",
+   "paras": [
+    "22"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Reserve Bank of India does not pay any interest on the CRR balances maintained by SCBs."
+  },
+  {
+   "title": "Count FCNR(B) and IBFC loans as bank credit and convert at FBIL rates",
+   "plain": "Loans out of FCNR(B) and IBFC deposits are bank credit. Convert foreign assets and liabilities at FBIL rates, and other currencies via the New York closing rate to dollars first.",
+   "paras": [
+    "23"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Banks shall use the conversion rate announced by Financial Benchmarks India Private Limited (FBIL) for the purpose of converting foreign assets / liabilities for reporting in the statutory returns mentioned at paragraphs 4 and 5 of these directions."
+  },
+  {
+   "title": "Keep SLR at 18 per cent of NDTL every day",
+   "plain": "At the close of business on every day, keep SLR assets worth at least 18 per cent of NDTL as on the last day of the second preceding fortnight, valued as RBI specifies. RBI may set SLR up to 40 per cent.",
+   "paras": [
+    "24",
+    "25"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Every SFB shall maintain in India assets (hereinafter referred to as ‘SLR assets’) the value of which shall not, at the close of business on any day, be less than 18 per cent of its total net demand and time liabilities in India as on the last day of the second preceding fortnight in accordance with the method of valuation specified by RBI from time to time."
+  },
+  {
+   "title": "Use MSF within 2 per cent of NDTL without an SLR waiver",
+   "plain": "Eligible banks may borrow under MSF up to 2 per cent of NDTL. An SLR shortfall up to that limit caused by MSF use needs no specific waiver.",
+   "paras": [
+    "26"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The eligible banks shall have the option to borrow up to two percent of their respective NDTL outstanding at the end of the second preceding fortnight."
+  },
+  {
+   "title": "Count SLR securities as Level 1 HQLA only within allowed limits",
+   "plain": "Within the SLR requirement, securities allowed under MSF and a further share RBI sets may count as Level 1 HQLA for the LCR.",
+   "paras": [
+    "27"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Within the mandatory SLR requirement, Government securities to the extent allowed by the Reserve Bank under Marginal Standing Facility (MSF) are permitted to be reckoned as the Level 1 High Quality Liquid Assets (HQLAs) for the purpose of computing Liquidity Coverage Ratio (LCR) of banks."
+  },
+  {
+   "title": "Hold SLR only in eligible assets",
+   "plain": "SLR assets are cash, gold at no more than market price, unencumbered government securities and treasury bills, state government securities, other notified instruments and excess balances with RBI.",
+   "paras": [
+    "28(1)-28(5)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "SLR assets shall be maintained by SFBs"
+  },
+  {
+   "title": "Count reverse repo securities from RBI as SLR assets",
+   "plain": "Government securities and treasury bills acquired from RBI under reverse repo are eligible SLR assets.",
+   "paras": [
+    "28"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Provided that the instruments referred to in items (3) (i) to (iii) mentioned above, that have been acquired from Reserve Bank of India under reverse repo, shall be considered as eligible assets for SLR maintenance."
+  },
+  {
+   "title": "Count unencumbered CSGL securities at CCIL for SLR",
+   "plain": "Securities in your CCIL gilt account under the CSGL facility that are unencumbered at day end can count for SLR.",
+   "paras": [
+    "28(6)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Securities lodged in the Gilt Account of the bank maintained with Clearing Corporation of India Ltd. (CCIL) under Constituent Subsidiary General Ledger account (CSGL) facilities remaining unencumbered at the end of any day can be reckoned for SLR purposes by the bank concerned."
+  },
+  {
+   "title": "Treat repo borrowings correctly for CRR and SLR",
+   "plain": "Repo borrowings against government securities, tri-party included, are exempt from CRR and SLR, and the security got under repo counts for SLR if it is SLR eligible. Repo borrowings against corporate bonds count as liabilities, netted where owed to banks.",
+   "paras": [
+    "28(6)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Borrowings by a bank through repo in corporate bonds and debentures shall be reckoned as liabilities for Cash Reserve Ratio / Statutory Liquidity Ratio requirement and, to the extent these liabilities are to the banking system, they shall be netted as per Section 42 (1) (d) of the RBI Act, 1934."
+  },
+  {
+   "title": "Hold government securities only in SGL, CSGL or demat accounts",
+   "plain": "Keep investments in government securities only in SGL accounts with RBI, CSGL accounts with the listed entities, or demat accounts with NSDL, CDSL or NSCCL.",
+   "paras": [
+    "28(6)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "All banks shall maintain investments in Government Securities only in Subsidiary General Ledger (SGL) Accounts with Reserve Bank or in CSGL Accounts of scheduled commercial banks, Primary Dealers (PDs), State Co-operative Banks, and Stock Holding Corporation of India Ltd. (SHCIL) or in the dematerialised accounts with depositories such as National Securities Depositories Ltd (NSDL), Central Depository Services Ltd. (CDSL), and National Securities Clearing Corporation Ltd. (NSCCL)."
+  },
+  {
+   "title": "Report SDF balances in Form VIII, not for CRR",
+   "plain": "Report SDF balances with RBI in Form VIII, since they count for SLR. They do not count for CRR and are not reported in Form A.",
+   "paras": [
+    "28(6)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The balances held by banks with RBI under the SDF shall not be eligible for Cash Reserve Ratio (CRR) maintenance."
+  },
+  {
+   "title": "Check a security's SLR status in RBI's issue press release",
+   "plain": "RBI shows the SLR status of central and state government securities in its press release at issue and keeps a current list on its website. Cash management bills count as treasury bills for SLR.",
+   "paras": [
+    "28(7)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The cash management bill shall be treated as Government of India Treasury Bill and thus be reckoned as SLR security."
+  },
+  {
+   "title": "Compute SLR NDTL the same way as for CRR",
+   "plain": "Compute NDTL for SLR the same way as for CRR, leave out the paragraph 19 items, and include inter-bank term deposits and lending of all maturities on both sides.",
+   "paras": [
+    "29(1)-29(4)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Total NDTL for the purpose of SLR under Section 24 (2A) of Banking Regulation Act, 1949, shall be computed on the similar procedure as followed for CRR."
+  },
+  {
+   "title": "Apply the SLR exemptions for bonds, repo and special NRI deposits",
+   "plain": "Liabilities exempt under paragraphs 20(3) to 20(7) are also exempt from SLR.",
+   "paras": [
+    "29(5)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "are exempt from SLR requirement."
+  },
+  {
+   "title": "File Form A for the last day of each fortnight within five days",
+   "plain": "Submit Form A as at close of business on the last day of each fortnight within five days after that fortnight. If that day is a holiday for an office, use the previous working day's figures.",
+   "paras": [
+    "31",
+    "32"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "last day of each fortnight within five days after the date of the relevant fortnight to which it relates."
+  },
+  {
+   "title": "Attach the memorandum and Annexes A and B to Form A",
+   "plain": "Send Form A with its memorandum on capital, reserves, deposits, NDTL and CRR, Annex A on foreign currency items, and Annex B on investments.",
+   "paras": [
+    "33"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Annex A to the Return in Form ‘A’ showing all foreign currency liabilities and assets"
+  },
+  {
+   "title": "Report reverse repo in Form A by counterparty and tenor",
+   "plain": "Report reverse repo with banks under money at call for up to 14 days or advances to banks beyond that. With non-banks, report only those over 14 days, under loans and advances.",
+   "paras": [
+    "34"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "For original tenors up to and inclusive of 14 days - Not required to be reported in Form A."
+  },
+  {
+   "title": "Explain swings of over 20 per cent in sources and uses",
+   "plain": "If sources and uses of funds in the fortnightly return change by more than 20 per cent, give the reasons in the return.",
+   "paras": [
+    "36"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Whenever there are wide variations between the sources and uses of funds as being reported in the fortnightly Return and the variations exceed 20 percent, the banks concerned should give reasons therefor in the Return."
+  },
+  {
+   "title": "Keep RBI's list of authorised return signatories current",
+   "plain": "Give RBI the names, designations and specimen signatures of officers who sign these returns, and send a fresh set whenever the officer changes.",
+   "paras": [
+    "37"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank has to submit to the Reserve Bank fresh set of signatures whenever there is change in the incumbency."
+  },
+  {
+   "title": "File a single Form A and Form VIII on CIMS with two digital signatures",
+   "plain": "File one Form A each fortnight from December 15, 2025 and Form VIII each month from December 2025 on the CIMS portal, electronically with the digital signatures of two authorised officials. No paper returns.",
+   "paras": [
+    "38"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The banks have to submit these returns in electronic form on CIMS portal using digital signatures of two authorised officials."
+  },
+  {
+   "title": "Use the transition NDTL dates for December 2025 and January 2026",
+   "plain": "For December 16 to 31, 2025 and January 1 to 15, 2026 keep CRR and SLR on NDTL as on November 28 and December 15, 2025. For December 13 to 15, 2025 use November 28 NDTL and keep 100 per cent CRR daily.",
+   "paras": [
+    "38A",
+    "38B"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "From the subsequent fortnights starting from January 16, 2026, the maintenance shall be done, as presently applicable, i.e., based on the NDTL as on the last day of the second preceding fortnight."
+  },
+  {
+   "title": "File Form VIII before the 20th of every month",
+   "plain": "Submit Form VIII before the 20th of each month showing SLR held on the last day of each fortnight of the previous month, with DTL on those days.",
+   "paras": [
+    "39"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Every SFB shall submit to the Reserve Bank before 20th day of every month, a Return in Form VIII"
+  },
+  {
+   "title": "Attach the daily SLR position to Form VIII",
+   "plain": "With Form VIII send an annex showing the daily SLR assets, excess cash balances with RBI and how securities were valued.",
+   "paras": [
+    "40"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Every scheduled bank shall also submit a statement as Annex to Form VIII Return giving daily position of (a) assets held for the purpose of compliance with SLR, (b) excess cash balances maintained by them with RBI in the prescribed format, and (c) mode of valuation of securities."
+  },
+  {
+   "title": "Have statutory auditors certify NDTL reporting for the year",
+   "plain": "The statutory auditors must verify and certify that all outside liabilities in your books were correctly shown in NDTL in the year's returns.",
+   "paras": [
+    "41"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Statutory Auditors shall verify and certify that all items of outside liabilities, as per the bank’s books had been duly compiled by the bank and correctly reflected under NDTL in the fortnightly / monthly statutory returns submitted to Reserve Bank for the financial year."
+  },
+  {
+   "title": "Report every CRR default with its reason and fix",
+   "plain": "For any CRR default give RBI the date, amount, percentage, reason and the steps taken to stop it happening again.",
+   "paras": [
+    "43"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Banks are required to furnish the particulars such as date, amount, percentage, reason for default in maintenance of requisite CRR and also action taken to avoid recurrence of such default."
+  },
+  {
+   "title": "Keep SLR at the rate and file returns on time",
+   "plain": "RBI expects banks, in their own interest, to keep SLR at the prescribed rate and to send the required return to the RBI regional office promptly.",
+   "paras": [
+    "48"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The banks should, therefore, in their own interest ensure maintenance of statutory liquidity ratio at prescribed rates and be very prompt in submission of required Return to Regional Office concerned of Reserve Bank."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "This direction is issued under Section 35A of the Banking Regulation Act, 1949, read with Section 42 of the RBI Act, 1934 and Sections 18 and 24 of the Banking Regulation Act, so failing to follow it can lead to action by RBI under those Acts.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "A daily CRR shortfall brings penal interest of 3 per cent a year above the Bank Rate on the shortfall for that day, rising to 5 per cent above the Bank Rate if it continues the next day. A shortfall in the fortnight average brings penal interest under Section 42(3) of the RBI Act.",
+   "paras": [
+    "42"
+   ]
+  },
+  {
+   "text": "If a CRR default continues into the next fortnight, every director, manager or secretary knowingly party to it can be fined up to 500 rupees plus up to 500 rupees for each further fortnight, and RBI may stop the bank taking fresh deposits, with fines of up to 500 rupees a day for deposits kept in breach of that ban.",
+   "paras": [
+    "44"
+   ]
+  },
+  {
+   "text": "Not filing Form A, or filing it late, attracts penalties under Section 42(4) of the RBI Act.",
+   "paras": [
+    "45"
+   ]
+  },
+  {
+   "text": "An SLR shortfall on any day brings penal interest under Section 24 of the Banking Regulation Act, and a late SLR return attracts Section 46(4) of that Act.",
+   "paras": [
+    "46",
+    "47"
+   ]
+  },
+  {
+   "text": "For banks that keep defaulting despite advice, RBI may consider cancelling the banking licence on top of penalties.",
+   "paras": [
+    "48"
+   ]
+  },
+  {
+   "text": "Penalties already incurred under the repealed instructions still stand and can be imposed as if they had not been repealed.",
+   "paras": [
+    "50"
+   ]
+  }
+ ]
+}
