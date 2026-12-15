@@ -1,0 +1,326 @@
+{
+ "code": "md-13068",
+ "summary": [
+  "These directions set how local area banks spot stress in loan accounts early, restructure stressed loans, and handle compromise settlements and technical write-offs.",
+  "They are issued under Sections 21 and 35A of the Banking Regulation Act, 1949.",
+  "Banks classify an account as a special mention account (SMA-0, SMA-1 or SMA-2) as soon as it defaults, and a restructured loan stays sub-standard until it shows at least one year of satisfactory performance.",
+  "Borrowers who committed fraud or wilful default cannot be restructured, but banks may settle with them, with senior approval and a cooling period of at least 12 months before fresh non-farm credit.",
+  "From July 1, 2026 a chapter covers relief for borrowers hit by declared calamities, with invocation within 45 days and implementation within 135 days of the declaration.",
+  "Other chapters cover government debt relief schemes, non-financial assets taken over from borrowers, and trade relief measures."
+ ],
+ "whatChanged": "Updated as on October 1, 2026. From July 1, 2026, the Amendment Directions of April 29, 2026 added a chapter on resolving accounts hit by declared calamities, definitions of natural calamity and of the date of invocation, and a requirement for a calamity policy. From October 1, 2026, the Second Amendment Directions of July 16, 2026 added rules for specified non-financial assets (SNFAs) taken over from borrowers, including a definition, policy clauses and a new Chapter VA on valuation, disposal and disclosure. Also from October 1, 2026, the Governance Amendment Directions of July 14, 2026 changed who approves settlements with borrowers classified as fraud or wilful defaulters.",
+ "obligations": [
+  {
+   "title": "Have a Board-approved restructuring policy",
+   "plain": "Put in place a Board-approved policy for restructuring and rehabilitating stressed assets.",
+   "paras": [
+    "6"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall put in place a Board-approved policy for restructuring / rehabilitation of stressed assets."
+  },
+  {
+   "title": "Have a settlement and write-off policy",
+   "plain": "Have a Board-approved policy for compromise settlements and technical write-offs, covering the process, staff accountability, permissible sacrifice, valuation of security and who can approve. Approval must sit at least one level above the authority that sanctioned the loan, and no official who sanctioned it may approve its settlement.",
+   "paras": [
+    "7"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall put in place Board-approved policies for undertaking compromise settlements with the borrowers as well as for technical write-offs"
+  },
+  {
+   "title": "Get top-level approval for fraud and wilful default settlements",
+   "plain": "From October 1, 2026, settlements with borrowers classified as fraud or wilful defaulters need approval of the Management Committee of the Board, or of the Board itself where that committee approved the original loan.",
+   "paras": [
+    "7(5)(ii)"
+   ],
+   "due": "From October 1, 2026",
+   "priority": "High",
+   "quote": "Management Committee of the Board in all cases except where the original approval for underwriting was provided by the Management Committee of the Board."
+  },
+  {
+   "title": "Add calamity relief to the policy",
+   "plain": "From July 1, 2026, the Board policy must cover calamity relief: objective principles for relief terms, the relief measures and how they are decided, and who decides and implements them.",
+   "paras": [
+    "7A"
+   ],
+   "due": "From July 1, 2026",
+   "priority": "Medium",
+   "quote": "The board approved policy of the bank shall incorporate provisions for resolution as provided for under Chapter IV-A of these Directions"
+  },
+  {
+   "title": "Add SNFA clauses to the policy",
+   "plain": "From October 1, 2026, include rules for taking over and selling non-financial assets from borrowers: a limit as a share of total assets, eligibility, delegation, recovery steps first, and a disposal period of no more than seven years.",
+   "paras": [
+    "7B"
+   ],
+   "due": "From October 1, 2026",
+   "priority": "Medium",
+   "quote": "A bank's policy shall incorporate suitable clauses for acquisition of an SNFA and disposal thereof. Such provisions shall specify inter-alia the limit on SNFAs as a share of total assets, eligibility criteria, delegation matrix, recovery efforts to be explored before acquisition and maximum period for disposal not exceeding seven years."
+  },
+  {
+   "title": "Classify SMA accounts on default",
+   "plain": "Mark a loan as SMA-0 (up to 30 days overdue), SMA-1 (31 to 60 days) or SMA-2 (61 to 90 days) immediately on default. This covers all loans, including retail, except farm loans under crop season norms.",
+   "paras": [
+    "8",
+    "9"
+   ],
+   "due": "Immediately on default",
+   "priority": "High",
+   "quote": "A bank shall recognise incipient stress in loan accounts, immediately on default, by classifying such assets as special mention accounts (SMA)"
+  },
+  {
+   "title": "Submit data to information utilities",
+   "plain": "Follow the Insolvency Code rules on sending financial information to information utilities, with systems to make sure it is done.",
+   "paras": [
+    "10"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "A bank shall adhere to the relevant provisions on submission of financial information to information utilities of Insolvency and Bankruptcy Code, 2016 and Insolvency and Bankruptcy Board of India (Information Utilities) Regulations, 2017 and put in place appropriate systems and procedures to ensure compliance to the provisions of the Code and Regulations."
+  },
+  {
+   "title": "Keep restructured loans sub-standard for a year",
+   "plain": "Classify a renegotiated or rescheduled loan as sub-standard and keep it there for at least one year of satisfactory performance. Rescheduling alone cannot upgrade it.",
+   "paras": [
+    "12",
+    "13"
+   ],
+   "due": "At least one year",
+   "priority": "High",
+   "quote": "An asset where the terms of the loan agreement regarding interest and principal have been renegotiated or rescheduled, should be classified as sub-standard and should remain in such category for at least one year of satisfactory performance under the renegotiated or rescheduled terms."
+  },
+  {
+   "title": "Do not restructure fraud or wilful defaulters",
+   "plain": "Keep borrowers who committed fraud, malfeasance or wilful default, and entities linked to a wilful defaulter, out of restructuring until the name comes off the wilful defaulter list.",
+   "paras": [
+    "14",
+    "15"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Borrowers who have committed frauds/ malfeasance/ wilful default as well as any entity with which a wilful defaulter is associated shall remain ineligible for restructuring."
+  },
+  {
+   "title": "Treat long or partial settlements as restructuring",
+   "plain": "A settlement paid over more than three months, or one that settles only part of the dues, is restructuring and follows those rules.",
+   "paras": [
+    "19",
+    "20"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Notwithstanding paragraph 18, compromise settlements where the time for payment of the agreed settlement amount exceeds three months shall be treated as restructuring."
+  },
+  {
+   "title": "Apply norms to the original exposure after write-off",
+   "plain": "After a partial technical write-off, set provisioning and asset classification of the rest by reference to the original exposure.",
+   "paras": [
+    "22"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In case of partial technical write-offs, the prudential requirements in respect of residual exposure, including provisioning and asset classification, shall be with reference to the original exposure."
+  },
+  {
+   "title": "Report settlements upward quarterly",
+   "plain": "Report settlements and technical write-offs approved by each authority to the next higher authority at least quarterly, in a Board-set format. Those approved by the MD and CEO or a Board committee go to the Board.",
+   "paras": [
+    "23",
+    "24"
+   ],
+   "due": "Quarterly",
+   "priority": "Medium",
+   "quote": "There shall be a reporting mechanism to the next higher authority, at least on a quarterly basis, with respect to compromise settlements and technical write offs approved by a particular authority."
+  },
+  {
+   "title": "Apply a cooling period after settlement",
+   "plain": "Wait for the Board-set cooling period before lending again to a borrower who settled. For non-farm exposures it is at least 12 months.",
+   "paras": [
+    "25",
+    "26"
+   ],
+   "due": "At least 12 months",
+   "priority": "Medium",
+   "quote": "In respect of borrowers subject to compromise settlements, there shall be a cooling period as determined by the respective Board approved policies before the bank can assume fresh exposures to such borrowers."
+  },
+  {
+   "title": "Get a consent decree for settlements in court",
+   "plain": "Where recovery proceedings are pending before a court or tribunal, any settlement needs a consent decree from that forum.",
+   "paras": [
+    "30"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "wherever a bank had commenced recovery proceedings under a judicial forum and the same is pending before such judicial forum, any settlement arrived at with the borrower shall be subject to obtaining a consent decree from the concerned judicial authorities."
+  },
+  {
+   "title": "Convene the calamity meeting",
+   "plain": "When a calamity is declared, the SLBC or UTLBC convenor bank (or the DCC convenor for a part of the state) holds a special meeting within 15 days to decide on relief.",
+   "paras": [
+    "31D",
+    "31E"
+   ],
+   "due": "Within 15 days of declaration",
+   "priority": "Medium",
+   "quote": "Upon declaration of a calamity, if a larger part of the State / Union Territory (UT) has been affected, the SLBC / UTLBC convenor bank shall convene a special SLBC / UTLBC meeting within 15 days of such declaration."
+  },
+  {
+   "title": "Invoke and implement calamity relief on time",
+   "plain": "Invoke calamity resolution within 45 days and implement it within 135 days of the declaration. Only accounts that were standard and not more than 30 days in default on the calamity date qualify.",
+   "paras": [
+    "31K",
+    "31N"
+   ],
+   "due": "45 days to invoke, 135 days to implement",
+   "priority": "High",
+   "quote": "Resolution under this Chapter shall be invoked no later than 45 days from the date of the declaration of calamity and shall be implemented within 135 days from the date of the declaration."
+  },
+  {
+   "title": "Let borrowers opt out of deemed relief",
+   "plain": "Where the bank applies relief on its own after the committee's recommendation, tell the borrower and let them opt out until 135 days after the declaration.",
+   "paras": [
+    "31O"
+   ],
+   "due": "Until 135 days after declaration",
+   "priority": "Medium",
+   "quote": "Provided that, in such cases of deemed invocation, a bank shall communicate the same to the borrower, and shall also make available the option for the borrower to opt out of the resolution plan at any point till the end of 135 days from the date of declaration of calamity."
+  },
+  {
+   "title": "Upload calamity relief data half-yearly",
+   "plain": "Upload relief data on the CIMS portal within 30 days of each half-year end (September 30 and March 31), or a NIL statement if no relief was given.",
+   "paras": [
+    "31X",
+    "31Y"
+   ],
+   "due": "Within 30 days of each half-year",
+   "priority": "Medium",
+   "quote": "Banks shall upload the data on relief measures on a half-yearly basis within 30 days from the end of the half-year (September 30th and March 31st of every year) on the CIMS portal."
+  },
+  {
+   "title": "Explain debt relief scheme terms to borrowers",
+   "plain": "Before taking a borrower's consent for a government debt relief scheme, tell them its terms, the cooling period for fresh credit and the impact on their credit score.",
+   "paras": [
+    "36"
+   ],
+   "due": "At consent",
+   "priority": "Medium",
+   "quote": "The terms and conditions of the scheme as well as the prudential aspects, including cooling period for extending fresh credit, impact on credit score etc., shall be clearly communicated to the borrowers at the time of obtaining explicit consent from the borrower for availing benefits under a proposed DRS."
+  },
+  {
+   "title": "Treat relief scheme waivers as settlements",
+   "plain": "Any waiver of interest or principal for debt relief scheme beneficiaries counts as a compromise settlement and follows those rules.",
+   "paras": [
+    "37"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Any waiver of accrued but unrealised interest and/ or sacrifice of principal undertaken by a bank in the borrower accounts of beneficiaries of the DRS, either as part of the implementation of the scheme or subsequent to its implementation, shall be treated as a compromise settlement and shall attract the prudential treatment contained in paragraphs 16 to 31."
+  },
+  {
+   "title": "Keep the exposure on the borrower until paid",
+   "plain": "Do not book a receivable from the government under a debt relief scheme. The loan stays on the borrower, with normal asset classification and provisioning, until the funds arrive.",
+   "paras": [
+    "42",
+    "43"
+   ],
+   "due": "Until funds are received",
+   "priority": "Medium",
+   "quote": "There shall not be creation of any receivable against the Government on account of the DRS and the exposure shall continue to be on the borrower till receipt of funds by the bank."
+  },
+  {
+   "title": "Provide for old government relief dues",
+   "plain": "For relief measures announced before December 31, 2024, hold a 100% provision on dues pending from the government for more than 90 days, and follow up for settlement.",
+   "paras": [
+    "46",
+    "47"
+   ],
+   "due": "After 90 days",
+   "priority": "Medium",
+   "quote": "In respect of relief measures announced prior to December 31, 2024, any dues pending receipt from Government, for more than 90 days shall attract specific provision of 100%."
+  },
+  {
+   "title": "Bring legacy SNFAs into line",
+   "plain": "For non-financial assets held on September 30, 2026, comply with the new SNFA rules by September 30, 2027.",
+   "paras": [
+    "47B"
+   ],
+   "due": "By September 30, 2027",
+   "priority": "Medium",
+   "quote": "In respect of any SNFA outstanding in the books of a bank as September 30, 2026 ('Legacy SNFAs'), compliance with these Directions shall be achieved latest by September 30, 2027."
+  },
+  {
+   "title": "Take over SNFAs only from NPA borrowers",
+   "plain": "Acquire a non-financial asset only when the exposure is non-performing, on a non-recourse basis. A partial extinguishment counts as restructuring.",
+   "paras": [
+    "47D",
+    "47E",
+    "47F"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "SNFA shall be acquired only in cases where a bank's exposures to a borrower is classified as non-performing."
+  },
+  {
+   "title": "Value SNFAs conservatively",
+   "plain": "Record an SNFA at the lower of the net book value of the extinguished loan or the distress sale value from at least two independent external valuers.",
+   "paras": [
+    "47G"
+   ],
+   "due": "On acquisition",
+   "priority": "Medium",
+   "quote": "Upon acquisition, SNFA shall be recorded in the balance sheet at the lower of the net book value (NBV) of the extinguished exposure or the distress sale value of the SNFA arrived by at least two independent external valuers."
+  },
+  {
+   "title": "Sell SNFAs by public auction within seven years",
+   "plain": "Dispose of SNFAs within the policy period, at most seven years, preferably by public auction, and never sell them back to the borrower or its related parties.",
+   "paras": [
+    "47J",
+    "47K",
+    "47L"
+   ],
+   "due": "Within seven years",
+   "priority": "Medium",
+   "quote": "A bank shall dispose of the SNFA within the maximum period of disposal as envisaged in the bank's policy, subject to a maximum period of seven years."
+  },
+  {
+   "title": "Show and report SNFAs separately",
+   "plain": "Keep SNFAs out of NPA figures, show them as non-banking assets in the balance sheet, and report their details on the CIMS portal in the prescribed format.",
+   "paras": [
+    "47N",
+    "47O"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The same shall be disclosed under the relevant accounting head in the balance sheet of the bank as 'non-banking assets acquired in satisfaction of claims'."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "This direction is issued under Sections 21 and 35A of the Banking Regulation Act, 1949, so failing to follow it can lead to action by RBI under that Act.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "Settling with a borrower classified as fraud or wilful defaulter does not lift the penal measures that apply to that borrower under the fraud and wilful defaulter directions.",
+   "paras": [
+    "28"
+   ]
+  },
+  {
+   "text": "If a settlement leaves any future claim on the bank's balance sheet, the whole arrangement is treated as restructuring.",
+   "paras": [
+    "18"
+   ]
+  },
+  {
+   "text": "Penalties already incurred under the repealed instructions still stand and can be imposed as if they had not been repealed.",
+   "paras": [
+    "50"
+   ]
+  }
+ ]
+}

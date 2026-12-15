@@ -1,0 +1,270 @@
+{
+ "code": "md-13074",
+ "summary": [
+  "These directions limit how much a local area bank can lend to or invest in one borrower, one group, NBFCs and the capital market, so that one failure cannot sink the bank.",
+  "They came into effect immediately on issue, November 28, 2025, and are issued under Sections 21 and 35A of the Banking Regulation Act, 1949.",
+  "Credit exposure is capped at 15% of capital funds for a single borrower and 40% for a group, measured at the higher of limit or outstanding.",
+  "Exposure to a single NBFC is capped at 10% and to an NBFC group at 15%, or 7.5% for a single NBFC mainly lending against gold.",
+  "Capital market exposure is capped at 40% of net worth, with direct investments and AIFs capped at 20%, and shareholding in any company stays within the 30% limit of Section 19(2).",
+  "Food credit, loans fully guaranteed by the Government of India, loans against the bank's own deposits and exposure to NABARD are outside the borrower limits.",
+  "The Board must approve a concentration risk policy, consumer credit limits and intra-day capital market limits. Safety net schemes for public issues are not allowed."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Have a Board policy on concentration risk",
+   "plain": "Put in place a Board approved concentration risk policy that covers the size of exposure to NABARD, consumer credit sub-limits, intra-day capital market limits and an internal ceiling on capital market exposure.",
+   "paras": [
+    "6"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall put in place a comprehensive Board approved policy on Concentration Risk Management"
+  },
+  {
+   "title": "Keep borrower exposure within 15% and 40%",
+   "plain": "Keep credit exposure to any single borrower within 15% of capital funds, and to any borrower group within 40%.",
+   "paras": [
+    "7"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank’s credit exposure to a single and group borrower shall not be higher than 15 percent and 40 percent of its capital funds, respectively."
+  },
+  {
+   "title": "Measure capital funds from last year's accounts",
+   "plain": "Take capital funds from the published accounts as on March 31 of the previous year, adding only fresh Tier I and Tier II capital raised since. Never go over a limit in expectation of capital to come.",
+   "paras": [
+    "4(1)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Banks are also prohibited from taking exposure in excess of the regulatory ceiling in anticipation of infusion of capital at a future date."
+  },
+  {
+   "title": "Count the higher of limit or outstanding",
+   "plain": "Count exposure as the sanctioned limit or the outstanding, whichever is higher. A fully drawn term loan with no scope to redraw may be counted at its outstanding.",
+   "paras": [
+    "4(2)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The sanctioned limits or outstandings, whichever are higher, shall be reckoned for arriving at the exposure limit."
+  },
+  {
+   "title": "Get an auditor's certificate before counting new capital",
+   "plain": "Before counting fresh equity raised after the balance sheet date in net worth for the capital market ceiling, get an external auditor's certificate and send it to RBI's Department of Supervision.",
+   "paras": [
+    "4(4)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Banks should obtain an external auditor’s certificate on completion of the augmentation of capital and submit the same to the RBI (Department of Supervision) before reckoning the additions, as stated above."
+  },
+  {
+   "title": "Keep non-QCCP exposure within 15%",
+   "plain": "Clearing exposure to qualifying central counterparties is outside the single borrower ceiling. Other exposure to them, and all exposure to non-qualifying ones, stays within 15% of capital funds.",
+   "paras": [
+    "8",
+    "9"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank’s exposure to non-QCCPs shall be subject to the exposure ceiling of 15 percent of its capital funds applicable to single borrower."
+  },
+  {
+   "title": "Keep NBFC exposure within 10% and 15%",
+   "plain": "Keep loan and investment exposure to a single NBFC within 10% of capital funds, and to an NBFC group within 15%.",
+   "paras": [
+    "10"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank’s loan and investment exposure to a single NBFC and group NBFC borrower shall not be higher than 10 percent and 15 percent of its capital funds, respectively."
+  },
+  {
+   "title": "Keep gold loan NBFC exposure within 7.5%",
+   "plain": "Keep exposure to a single NBFC whose gold loans are 50% or more of its financial assets within 7.5% of capital funds.",
+   "paras": [
+    "11"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "shall not exceed 7.5 percent of the bank’s capital funds."
+  },
+  {
+   "title": "Apply limits to consortium lending",
+   "plain": "Apply the same exposure limits to loans made under consortium, multiple banking and syndication arrangements.",
+   "paras": [
+    "12"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The exposure limits shall also be applicable to lending under Consortium / Multiple Banking / Syndication Arrangements."
+  },
+  {
+   "title": "Book LC bill exposure on the right party",
+   "plain": "Treat bills discounted under another bank's letter of credit as exposure on the issuing bank, but on the borrower where the same bank issued the LC or the bill was negotiated under reserve.",
+   "paras": [
+    "13"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "In the case of negotiations ‘under reserve', the exposure should be treated on the borrower."
+  },
+  {
+   "title": "Set exposure to NABARD by Board policy",
+   "plain": "Exposure to NABARD is outside the single and group limits, but set its size under the Board's policy. The bar on unrated non-SLR investments still applies.",
+   "paras": [
+    "17"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The bank is free to determine the size of the exposure to NABARD as per the policy framed by its Board of Directors."
+  },
+  {
+   "title": "Set and review sectoral limits",
+   "plain": "Consider internal limits on lending to particular sectors, based on how each sector performs and its risk, and review them from time to time.",
+   "paras": [
+    "18"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank shall review and revise these limits periodically, as deemed appropriate."
+  },
+  {
+   "title": "Set consumer credit limits",
+   "plain": "Set Board approved limits for consumer credit sub-segments, including all unsecured consumer credit, and have the Risk Management Committee monitor them.",
+   "paras": [
+    "19"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "In particular, limits shall be prescribed for all unsecured consumer credit exposures."
+  },
+  {
+   "title": "Treat top-ups on vehicles as unsecured",
+   "plain": "Treat top-up loans against depreciating movable assets such as vehicles as unsecured for appraisal, prudential limits and exposure.",
+   "paras": [
+    "20"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "All top-up loans extended by a bank against movable assets which are inherently depreciating in nature, such as vehicles, shall be treated as unsecured loans for credit appraisal, prudential limits and exposure purposes."
+  },
+  {
+   "title": "Set a sub-limit for gold loan NBFCs",
+   "plain": "Keep an internal sub-limit on total exposure to NBFCs whose gold loans are half or more of their financial assets, inside any overall NBFC limit.",
+   "paras": [
+    "21",
+    "22"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank should have an internal sub-limit on its aggregate exposures to all NBFCs, having gold loans to the extent of 50 percent or more of their total financial assets, taken together."
+  },
+  {
+   "title": "Respect the 30% shareholding limit",
+   "plain": "Hold no more than 30% of a company's paid-up capital, or 30% of your own paid-up capital and reserves if lower, whether as pledgee, mortgagee or owner.",
+   "paras": [
+    "25"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall strictly adhere to these statutory provisions while granting any advance against shares, underwriting any issue of shares, or acquiring any shares on investment account or even in lieu of debt of any company."
+  },
+  {
+   "title": "Keep capital market exposure within 40%",
+   "plain": "Keep total capital market exposure, fund and non-fund, within 40% of net worth as on March 31 of the previous year, at all times. The Board may set a lower ceiling.",
+   "paras": [
+    "26",
+    "27"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The aggregate exposure of a bank to the capital markets in all forms (both fund based, and non-fund based) shall not exceed 40 percent of its net worth, as on March 31 of the previous year."
+  },
+  {
+   "title": "Keep direct investments within 20%",
+   "plain": "Within the 40% ceiling, keep direct investment in shares, convertible bonds and debentures, equity mutual funds and all AIF exposure within 20% of net worth.",
+   "paras": [
+    "26"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Within this overall ceiling, the bank’s direct investment in shares, convertible bonds / debentures, units of equity-oriented mutual funds and all exposures to Alternate Investment Funds (AIFs) shall not exceed 20 percent of its net worth."
+  },
+  {
+   "title": "Report shares from debt conversion",
+   "plain": "Shares got by converting debt under a stressed loan resolution are outside the capital market ceilings, but report them to RBI monthly, disclose them in the accounts and still respect the 30% shareholding limit.",
+   "paras": [
+    "28"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "However, these will require reporting to RBI (DoS, CO every month along with the regular DSB Return on Asset Quality) and disclosure by a bank in the Notes to Accounts in Annual Financial Statements."
+  },
+  {
+   "title": "Measure capital market exposure correctly",
+   "plain": "Count capital market loans and guarantees at the higher of limit or outstanding, and direct equity investments at cost price.",
+   "paras": [
+    "30",
+    "31"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank’s direct investment in shares, convertible bonds, convertible debentures and units of equity-oriented mutual funds shall be calculated at its cost price."
+  },
+  {
+   "title": "Set intra-day capital market limits",
+   "plain": "Have a Board approved policy on intra-day exposure limits to the capital markets, and a system to monitor them all the time.",
+   "paras": [
+    "32"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank shall put in place a Board-approved policy for fixing intra-day exposure limits to the capital markets and establish an appropriate system for ongoing monitoring of such limits."
+  },
+  {
+   "title": "Offer no safety net schemes",
+   "plain": "Do not promise investors in a public issue to buy back their securities at a fixed price during a set period.",
+   "paras": [
+    "34"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall not offer ‘Safety Net’ or any such facilities, which would entail commitments to buy the securities from the investors at a pre-determined price during a stipulated period, irrespective of the prevailing market price."
+  },
+  {
+   "title": "Limit buy-back offers to small investors",
+   "plain": "A buy-back offer to small investors in a new issue must use current market prices, not fixed ones, and stay within 25% of owned funds and the overall exposure limits.",
+   "paras": [
+    "35"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Commitments should also be limited to a moderate proportion of the total issue in terms of the amount and should not exceed 25 percent of the owned funds of the bank."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "This direction does not set out its own penalties. It is issued under Sections 21 and 35A of the Banking Regulation Act, 1949, so failing to follow it can lead to action by RBI under that Act.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "Holding shares above the limit in Section 19(2) of the Banking Regulation Act, 1949 breaks the Act itself, and the exemption for shares from debt conversion does not remove that limit.",
+   "paras": [
+    "25",
+    "28"
+   ]
+  },
+  {
+   "text": "Penalties already incurred under the repealed instructions still stand and can be imposed as if they had not been repealed.",
+   "paras": [
+    "38"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,264 @@
+{
+ "code": "md-13072",
+ "summary": [
+  "These directions set how a local area bank fixes and changes interest rates on loans, so borrowers get rates that are transparent and tied to a published benchmark.",
+  "They apply to all local area banks and came into effect immediately on issue, November 28, 2025.",
+  "Each bank needs a Board approved policy on loan interest rates, including how microfinance loans are priced, and must charge interest at monthly rests, with gentler rules for farm loans.",
+  "Floating rate loans are priced off a benchmark plus a spread: Base Rate for loans from July 2010 to March 2016, MCLR for loans from April 1, 2016, and an external benchmark such as the repo rate for retail and MSME floating loans.",
+  "MCLR is reviewed and published every month, Base Rate at least every quarter, and external benchmark loans reset at least every three months. No loan may be priced below its benchmark.",
+  "A borrower's spread can rise only if their credit risk profile gets worse. Microfinance rates and charges must not be usurious.",
+  "Some loans, such as government scheme loans, loans against own deposits, staff loans and long fixed rate loans, are exempt from the benchmark rules."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Have a Board approved loan interest rate policy",
+   "plain": "The Board or its committee approves a full policy on interest rates on advances, including how microfinance loans are priced.",
+   "paras": [
+    "5",
+    "41"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "There shall be a comprehensive policy duly approved by the Board of Directors or any committee of the Board to which powers have been delegated, in respect of interest rates on advances, including the pricing of microfinance loans"
+  },
+  {
+   "title": "Price floating loans off a benchmark",
+   "plain": "Every floating rate loan, apart from exempt ones, is priced as a benchmark plus a spread, and the benchmark is written into the loan contract.",
+   "paras": [
+    "5"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The reference benchmark rate used for pricing the loans shall form part of the terms of the loan contract."
+  },
+  {
+   "title": "Never lend below the benchmark",
+   "plain": "No loan linked to a benchmark may be priced below that benchmark for its maturity. Fixed rate loans under three years also may not go below the benchmark for a similar tenor.",
+   "paras": [
+    "5",
+    "44"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "There shall be no lending below the benchmark rate for a particular maturity for all loans linked to that benchmark."
+  },
+  {
+   "title": "Charge interest at monthly rests",
+   "plain": "Charge interest monthly on all advances. For small and marginal farmers, total interest on a short term loan may not exceed the principal, and annual rests apply only to long duration crops.",
+   "paras": [
+    "5"
+   ],
+   "due": "Monthly",
+   "priority": "High",
+   "quote": "Interest shall be charged on all advances at monthly rests."
+  },
+  {
+   "title": "Keep small loan rates justifiable",
+   "plain": "Interest on small value loans such as personal loans must be justified by the bank's cost of lending and a reasonable return.",
+   "paras": [
+    "5"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Interest charged on small value loans, particularly, personal loans and such other loans of similar nature shall be justifiable having regard to the total cost incurred by the bank in extending the loan and the extent of return that could be reasonably expected from the transaction."
+  },
+  {
+   "title": "Protect borrowers when branches change hands",
+   "plain": "When a rural or semi urban branch is taken over by another bank, existing borrowers must not lose out and may choose to stay with either bank.",
+   "paras": [
+    "5"
+   ],
+   "due": "On branch takeover",
+   "priority": "Low",
+   "quote": "Provided that the existing borrowers shall not be put into any disadvantage and shall have the option of continuing with the existing bank or the acquiring bank."
+  },
+  {
+   "title": "Adopt a microfinance pricing policy",
+   "plain": "Have a Board approved microfinance pricing policy with a documented rate model, the components of the rate, their ranges, and a ceiling on the rate and all charges.",
+   "paras": [
+    "7"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall put in place a Board-approved policy regarding pricing of microfinance loans"
+  },
+  {
+   "title": "Keep microfinance charges from being usurious",
+   "plain": "Interest rates and fees on microfinance loans must not be usurious, and RBI will check them in supervision.",
+   "paras": [
+    "8"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Interest rates and other charges / fees on microfinance loans should not be usurious."
+  },
+  {
+   "title": "Review the Base Rate every quarter",
+   "plain": "Keep one Base Rate, keep reviewing and publishing it, and review it at least every quarter with Board or ALCO approval.",
+   "paras": [
+    "11",
+    "13",
+    "38"
+   ],
+   "due": "At least quarterly",
+   "priority": "Medium",
+   "quote": "A bank shall review the Base Rate at least once in a quarter with the approval of the Board or the Asset Liability Management Committees (ALCOs) as per the bank’s practice."
+  },
+  {
+   "title": "Price loans from April 2016 on MCLR",
+   "plain": "Floating rupee loans sanctioned or renewed from April 1, 2016 use MCLR, built from marginal cost of funds, negative carry on CRR, operating costs and tenor premium, unless an external benchmark applies.",
+   "paras": [
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "All floating rate rupee loans sanctioned and renewed w.e.f. April 1, 2016 shall be priced with reference to the Marginal Cost of Funds based Lending Rate (MCLR) which will be the internal benchmark for such purposes subject to the provisions contained in paragraphs 24 to 26."
+  },
+  {
+   "title": "Publish MCLR every month",
+   "plain": "Publish overnight, one month, three month, six month and one year MCLR, and review and publish them every month on a pre-announced date.",
+   "paras": [
+    "22",
+    "23"
+   ],
+   "due": "Monthly, on a pre-announced date",
+   "priority": "High",
+   "quote": "A bank shall review and publish its MCLR of different maturities every month on a pre-announced date with the approval of the Board or any other committee to which powers have been delegated."
+  },
+  {
+   "title": "Link retail and MSME floating loans to an external benchmark",
+   "plain": "All floating rate personal and retail loans and floating rate MSME loans use an external benchmark, and one bank uses only one benchmark within each loan category.",
+   "paras": [
+    "24",
+    "26"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "All floating rate personal or retail loans (housing, auto, etc.), and floating rate loans extended by banks to Micro, Small and Medium Enterprises (MSME) shall be benchmarked to an External Benchmark Rate."
+  },
+  {
+   "title": "Have a Board approved spread policy",
+   "plain": "Set out in a Board approved policy the parts of the spread, how much each can be, the range for each borrower type, and who can price loans.",
+   "paras": [
+    "27"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall have a Board approved policy delineating the components of spread charged to a customer."
+  },
+  {
+   "title": "Raise a spread only when credit risk worsens",
+   "plain": "Don't increase an existing borrower's spread unless their credit risk profile gets worse, backed by a full risk profile review. Consortium loans are excluded.",
+   "paras": [
+    "28",
+    "30"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The spread charged to an existing borrower shall not be increased except on account of deterioration in the credit risk profile of the customer."
+  },
+  {
+   "title": "Keep spread components at zero or above",
+   "plain": "Under MCLR, the business strategy and credit risk premium parts of the spread can be positive or zero, never negative.",
+   "paras": [
+    "31"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The components of the spread i.e. business strategy and Credit risk premium shall have either a positive value or be zero."
+  },
+  {
+   "title": "Change external benchmark spreads only as allowed",
+   "plain": "Credit risk premium changes only on a substantial change in credit assessment as agreed in the contract, and other spread parts change once in three years, though they can be cut earlier for retention.",
+   "paras": [
+    "32"
+   ],
+   "due": "Once in three years",
+   "priority": "Medium",
+   "quote": "However, credit risk premium may undergo change only when borrower’s credit assessment undergoes a substantial change, as agreed upon in the loan contract."
+  },
+  {
+   "title": "Reset MCLR loans at least yearly",
+   "plain": "MCLR loan resets happen once a year or more often, match the MCLR tenor, and are written into the loan contract.",
+   "paras": [
+    "33",
+    "34",
+    "35",
+    "36"
+   ],
+   "due": "At least yearly",
+   "priority": "Medium",
+   "quote": "The periodicity of reset shall be one year or lower."
+  },
+  {
+   "title": "Reset external benchmark loans every three months",
+   "plain": "Reset the interest rate on external benchmark linked loans at least once every three months.",
+   "paras": [
+    "37"
+   ],
+   "due": "At least every three months",
+   "priority": "High",
+   "quote": "The interest rate under external benchmark shall be reset at least once in three months."
+  },
+  {
+   "title": "Let eligible borrowers switch to an external benchmark free",
+   "plain": "Borrowers who can prepay without charges may switch older loans to an external benchmark with no fee beyond reasonable admin or legal cost, at the rate a new loan would get. A switch is not a foreclosure.",
+   "paras": [
+    "39",
+    "40"
+   ],
+   "due": "On borrower request",
+   "priority": "Medium",
+   "quote": "The final rate charged to this category of borrowers, post switchover to external benchmark, shall be same as the rate charged for a new loan of the same category, type, tenor and amount, at the time of origination of the loan."
+  },
+  {
+   "title": "Price foreign currency loans off a market benchmark",
+   "plain": "Set foreign currency loan rates under the Board policy as a market determined external benchmark plus a spread.",
+   "paras": [
+    "42",
+    "43"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The interest rates shall be determined with reference to a market determined external benchmark."
+  },
+  {
+   "title": "Floor fixed rate loans up to three years",
+   "plain": "Fixed rate loans up to three years, other than bill discounting and factoring, may not be priced below marginal cost of funds plus negative carry on CRR, operating cost and tenor premium.",
+   "paras": [
+    "44"
+   ],
+   "due": "At sanction",
+   "priority": "Medium",
+   "quote": "Provided further that interest rates for fixed rate loans (including fixed rate portion of hybrid loans) of tenor up to three years (except interest rates on bill discounting and factoring facilities) shall not be less than the sum"
+  }
+ ],
+ "penalties": [
+  {
+   "text": "This direction does not set out its own penalties. It is issued under Sections 21 and 35A of the Banking Regulation Act, 1949, so failing to follow it can lead to action by RBI under that Act.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "Microfinance interest rates and charges are subject to RBI's supervisory scrutiny, which checks that they are not usurious.",
+   "paras": [
+    "8"
+   ]
+  },
+  {
+   "text": "Penalties already incurred under the repealed instructions still stand and can be imposed as if they had not been repealed.",
+   "paras": [
+    "46"
+   ]
+  }
+ ]
+}

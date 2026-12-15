@@ -1,0 +1,607 @@
+{
+ "code": "md-13609",
+ "summary": [
+  "These directions set how local area banks organise their Compliance function, which RBI treats as a key part of governance alongside internal audit and risk management.",
+  "The Board oversees compliance risk, reviews the Compliance Policy every year and the Compliance function every quarter, and keeps Compliance separate from Internal Audit.",
+  "A Compliance Department at Head Office, led by a Chief Compliance Officer, identifies risk in each product and process, vets internal circulars, tests compliance, clears new products and monitors them for six months.",
+  "The CCO is picked through a fit and proper process, is 55 or under at appointment with 15 years of experience, serves at least three years, has no business targets or conflicting roles, and RBI must be told before the CCO is appointed or removed early.",
+  "Banks must do an annual compliance risk assessment, disclose non-compliance in the annual report, close supervisory action points on time, and use an enterprise-wide compliance tool with a dashboard for senior management."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Board oversees the Compliance function and compliance risk",
+   "plain": "The Board is responsible overall for overseeing and managing the bank's Compliance function and compliance risk.",
+   "paras": [
+    "6"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Board shall have an overall responsible for the effective oversight and management of the bank’s Compliance function and compliance risk."
+  },
+  {
+   "title": "Have a Compliance Policy and review it every year",
+   "plain": "The Board makes sure there is a suitable Compliance Policy, oversees how it is carried out, and reviews it at least once a year.",
+   "paras": [
+    "7"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Board shall review the policy at least annually."
+  },
+  {
+   "title": "Make sure compliance issues are resolved quickly",
+   "plain": "The Board makes sure senior management resolves compliance issues well and quickly with help from compliance staff. It may hand this to the Audit Committee.",
+   "paras": [
+    "8"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The Board shall ensure that compliance issues are resolved effectively and expeditiously by senior management with the assistance of compliance staff."
+  },
+  {
+   "title": "Review the Compliance function every quarter and every year",
+   "plain": "The Board or Audit Committee reviews the Compliance function every quarter, gets a detailed annual review, and invites the Chief Compliance Officer to these meetings.",
+   "paras": [
+    "9"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Board or ACB shall review the Compliance function on a quarterly basis."
+  },
+  {
+   "title": "Keep Compliance separate from Internal Audit",
+   "plain": "The Board makes sure the Compliance function and the Internal Audit function are kept separate.",
+   "paras": [
+    "10"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Board shall ensure that the Compliance function and the Internal Audit function of the bank are kept separate."
+  },
+  {
+   "title": "MD and CEO ensures an independent Compliance function",
+   "plain": "The MD and CEO makes sure the bank has an independent Compliance function and follows its compliance policy.",
+   "paras": [
+    "11"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Managing Director and Chief Executive Officer (MD & CEO) shall ensure the presence of an independent Compliance function and adherence to the compliance policy of the bank."
+  },
+  {
+   "title": "Senior management writes the Compliance policy",
+   "plain": "Senior management sets up a written Compliance policy with the basic principles staff follow and the process for identifying and managing compliance risk at all levels.",
+   "paras": [
+    "12"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The senior management shall establish a written Compliance policy which should contain the basic principles to be followed by the management and staff and explain the process by which compliance risk shall be identified and managed through all levels of the bank."
+  },
+  {
+   "title": "Take remedial or disciplinary action on breaches",
+   "plain": "Senior management makes sure suitable remedial or disciplinary action follows when breaches are found.",
+   "paras": [
+    "13"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The senior management shall ensure that appropriate remedial or disciplinary action is taken if breaches are identified."
+  },
+  {
+   "title": "Assess main compliance risks every year",
+   "plain": "With the Compliance function, senior management identifies and assesses the bank's main compliance risks at least once a year and plans how to manage them.",
+   "paras": [
+    "14(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "identify and assess, at least annually, the main compliance risks facing the bank and formulate the plans to manage them"
+  },
+  {
+   "title": "Report material compliance failures to the Board promptly",
+   "plain": "Senior management reports any material compliance failure to the Board or Audit Committee promptly and takes remedial action.",
+   "paras": [
+    "14(3)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "report promptly any material compliance failure (e.g., failure that may attract a significant risk of legal or regulatory sanctions, material financial loss, or loss to reputation) to the Board / ACB and take appropriate remedial measures."
+  },
+  {
+   "title": "Cover the required contents in the Compliance policy",
+   "plain": "The policy sets out the compliance philosophy and culture, the structure and role of the function and the CCO, risk processes, a disincentive structure for breaches, and vetting of reports sent to RBI. It must also cover the 12 points RBI lists, including an independent Head Office Compliance Department, access to information, and approval of new products by Compliance before launch.",
+   "paras": [
+    "15",
+    "16",
+    "17"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The policy should emphasise building up compliance culture, vetting of the quality of reports provided to RBI by the bank."
+  },
+  {
+   "title": "Ensure adherence to laws, rules and SRO codes",
+   "plain": "The Compliance function makes sure the bank follows applicable statutory and regulatory requirements and codes of self-regulatory organisations.",
+   "paras": [
+    "18"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The Compliance function shall ensure adherence with applicable statutory and regulatory requirements as well as applicable codes, of Self-Regulatory Organisations."
+  },
+  {
+   "title": "Run compliance on a group-wide basis",
+   "plain": "Controls and procedures capture the information senior management and the Board need to manage risk across the group of parent and subsidiaries.",
+   "paras": [
+    "19"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The Compliance function shall ensure that controls and procedures capture the appropriate information to allow senior management and the Board to better perform their Risk Management functions on a group-wide basis."
+  },
+  {
+   "title": "Keep the Compliance function independent and resourced",
+   "plain": "However the bank organises it, the Compliance function is independent, has enough resources, has clear responsibilities and is reviewed periodically and independently.",
+   "paras": [
+    "20"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Regardless of how the Compliance function is organized within the bank, it should be independent and sufficiently resourced, its responsibilities should be clearly specified, and its activities should be subject to periodic and independent review."
+  },
+  {
+   "title": "Set up a Compliance Department at Head Office led by the CCO",
+   "plain": "Set up a Compliance Department at the Head Office, headed by the Chief Compliance Officer, who coordinates compliance risk management and supervises other compliance staff.",
+   "paras": [
+    "21"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The CCO shall head the Compliance Department, with the overall responsibility of coordinating the identification and management of the bank's compliance risk and supervising the activities of other Compliance function staff."
+  },
+  {
+   "title": "Name compliance officials in every unit who report to the CCO",
+   "plain": "Each Head Office department, controlling office, branch or business unit has its own designated compliance official who reports to the CCO.",
+   "paras": [
+    "23"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "the functions should be undertaken by specifically identified / designated compliance official/s who would report to the CCO."
+  },
+  {
+   "title": "Never give compliance staff audit or inspection duty",
+   "plain": "Compliance staff focus on compliance, and they are never assigned audit or inspection work, to avoid conflict of interest.",
+   "paras": [
+    "24"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Under no circumstances, the compliance staff should be assigned audit / inspection duty to avoid conflict of interest"
+  },
+  {
+   "title": "Give business-unit compliance staff a reporting line to the CCO",
+   "plain": "Compliance staff in business units or subsidiaries may report locally but must also report to the CCO for compliance work. Other departments with compliance tasks co-operate closely with the CCO.",
+   "paras": [
+    "25",
+    "26"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "they should also have a reporting line through to the CCO for their compliance responsibilities."
+  },
+  {
+   "title": "Do not link compliance pay to the business line",
+   "plain": "Pay of compliance staff is not tied to the business line they cover, though it may reflect the bank's overall results.",
+   "paras": [
+    "27"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The remuneration of the Compliance functionaries shall not be related to the business line for which they exercise Compliance responsibilities"
+  },
+  {
+   "title": "Staff the Compliance Department and plan succession",
+   "plain": "Give the Compliance Department enough staff and plan succession so compliance officer posts never stay vacant. Staff should know law, accounts and IT and be trained regularly.",
+   "paras": [
+    "28",
+    "29"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall put in place appropriate succession planning to ensure that the post of compliance officer(s) does not remain vacant."
+  },
+  {
+   "title": "Identify compliance risk in each business line and product",
+   "plain": "The Head Office Compliance Department identifies compliance risk in each business line, product and process, issues instructions, proposes mitigation, and circulates past failures to staff.",
+   "paras": [
+    "30"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "It shall periodically circulate the instances of compliance failures among staff along with preventive instructions."
+  },
+  {
+   "title": "Run a risk-based Compliance programme with testing",
+   "plain": "Carry out compliance work under a risk-based programme overseen by the CCO, with a full Compliance plan including testing and review.",
+   "paras": [
+    "31"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall implement a comprehensive Compliance plan replete with Compliance testing and review structures."
+  },
+  {
+   "title": "Use audit findings as feedback for Compliance",
+   "plain": "Inspection and audit findings feed back into the Compliance Department, and a compliance checklist may be part of inspection reports.",
+   "paras": [
+    "32"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Inspection / audit findings should serve as a feedback mechanism for the Compliance Department for assessing the areas of compliance breaches / failures."
+  },
+  {
+   "title": "Vet internal circulars and spread RBI instructions quickly",
+   "plain": "Compliance vets the bank's own circulars against regulations before they go out, makes sure RBI instructions are issued inside the bank promptly, and monitors compliance with them.",
+   "paras": [
+    "33"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Compliance function shall vet the guidelines / circulars issued by the bank, for compliance with regulatory guidelines before these are disseminated amongst the operational units."
+  },
+  {
+   "title": "Act as the reference point for regulatory questions",
+   "plain": "The Compliance Department is where staff go for clarification and interpretation of regulatory and statutory guidelines.",
+   "paras": [
+    "34"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The Compliance Department shall serve as a reference point for the bank's staff from operational departments for seeking clarifications / interpretations of various regulatory and statutory guidelines."
+  },
+  {
+   "title": "Check new products and monitor them for six months",
+   "plain": "Analyse compliance risk in every new product and process and put controls in place before launch. Monitor every new product closely for its first six months.",
+   "paras": [
+    "35"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall subject all new products to intensive monitoring for the first six months of introduction to ensure that the indicative parameters of compliance risk are adequately monitored."
+  },
+  {
+   "title": "Prepare function-wise compliance manuals",
+   "plain": "Where operating manuals have no compliance sections, prepare function-wise compliance manuals approved by the CCO and give them to staff.",
+   "paras": [
+    "36"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank shall develop function-wise compliance manuals duly approved by the CCO if their operating manuals do not already contain specific sections or chapters on compliance and provide these to the staff associated with the respective functions."
+  },
+  {
+   "title": "Give compliance officers access and investigation rights",
+   "plain": "Compliance meets Legal, Operational Risk, Tax and Audit often. Compliance officers get all the information they need and the right to investigate and report to the CCO.",
+   "paras": [
+    "37",
+    "41"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank should provide Compliance officers with access to all information they require and the right to conduct investigation and report the findings to the CCO."
+  },
+  {
+   "title": "Coordinate Compliance with business operations",
+   "plain": "Keep Compliance and Business Operations working closely, for example by making the CCO a member of inter-departmental committees.",
+   "paras": [
+    "38"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The interaction may be formalised by making the CCO a member of the various inter-departmental committees in the bank."
+  },
+  {
+   "title": "Test compliance and report results to the Board",
+   "plain": "Compliance performs enough representative compliance testing and places the results before the Board, Audit Committee or MD and CEO. It also looks for ways to measure compliance risk.",
+   "paras": [
+    "39",
+    "40"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Compliance function shall monitor and test compliance by performing sufficient and representative compliance testing, and the results of such compliance testing shall be placed before the Board / ACB / MD & CEO."
+  },
+  {
+   "title": "Let Compliance report freely with direct Board access",
+   "plain": "Compliance can report irregularities to senior management without fear and has direct access to the Board or Audit Committee, bypassing normal lines.",
+   "paras": [
+    "42"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Compliance function should also have the right of direct access to the Board or the ACB, as the case may be, bypassing normal reporting lines."
+  },
+  {
+   "title": "Disclose non-compliance in the annual report",
+   "plain": "Disclose non-compliance with regulatory guidelines, administrative actions against the bank and corrective steps in the bank's annual report.",
+   "paras": [
+    "43"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Non-compliance with any regulatory guidelines and administrative actions initiated against the bank and / or corrective steps taken to avoid recurrence of the lapses should be disclosed in the annual report of the bank."
+  },
+  {
+   "title": "Examine staff accountability for compliance failures",
+   "plain": "The code of conduct stresses fair dealing, compliance record may count in appraisals, and the bank examines staff accountability for every compliance failure.",
+   "paras": [
+    "44"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank shall examine staff accountability for all compliance failures."
+  },
+  {
+   "title": "Comply with the RBS compliance templates and beyond",
+   "plain": "Fully comply with the RBS compliance assessment templates, and build a framework that covers all RBI guidelines so breaches are found and fixed up front.",
+   "paras": [
+    "45"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Compliance function shall ensure full compliance with all specified guidelines enlisted in the templates oriented towards Compliance assessment under the Risk-Based Supervision (RBS) framework."
+  },
+  {
+   "title": "Close MAP and RMP points on time",
+   "plain": "Have a time-bound plan to close Monitorable Action Plan and Risk Mitigation Plan points from supervision, well before the next supervisory cycle or within the set period.",
+   "paras": [
+    "46"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall comply with all MAP / RMP points well before the commencement of the subsequent supervisory cycle and / or within the periods prescribed for fulfilling the requirements of MAP / RMP."
+  },
+  {
+   "title": "Carry out an annual compliance risk assessment and review",
+   "plain": "Do an annual compliance risk assessment and plan. The annual review covers past failures and losses, major new RBI guidelines, independence, scope, internal controls, fair practice codes, progress on audit and RBI inspection findings, and next year's strategy.",
+   "paras": [
+    "47"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall carry out an annual compliance risk assessment in order to identify and assess major compliance risks faced by it and prepare a plan to manage the risks."
+  },
+  {
+   "title": "Send a monthly compliance risk report to senior management",
+   "plain": "A monthly report on compliance risk may go to senior management or the MD and CEO.",
+   "paras": [
+    "48"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Apart from the exhaustive annual review, a monthly report on the position of compliance risk may be put up to the senior management / MD & CEO."
+  },
+  {
+   "title": "Advise management and issue written compliance guidance",
+   "plain": "Compliance advises senior management on laws, rules and standards and gives staff written guidance through policies, manuals and codes.",
+   "paras": [
+    "49"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The Compliance function shall advise and assist the senior management on compliance laws, rules, and standards"
+  },
+  {
+   "title": "Handle other regulators' directions and tell RBI of concerns",
+   "plain": "Compliance also covers directions from other regulators such as IRDAI and SEBI where the bank works outside banking, and tells RBI about any concern another regulator raises.",
+   "paras": [
+    "50"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The Compliance function shall bring to the notice of RBI, any discomfort conveyed to the bank on any issue by other regulators"
+  },
+  {
+   "title": "Comply with local laws in every jurisdiction",
+   "plain": "A bank working in several jurisdictions follows the laws of each, with local experts doing local compliance under the CCO's oversight.",
+   "paras": [
+    "51"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank with business across various jurisdictions shall ensure that it complies with applicable laws and regulations in all such jurisdictions"
+  },
+  {
+   "title": "Build a compliance culture with mandatory training",
+   "plain": "Repeat the need to comply to all staff through continuous mandatory training, and use disciplinary measures for non-compliance.",
+   "paras": [
+    "52"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Compliance should not be viewed as a responsibility of the Compliance Department alone but as a culture that should pervade across the bank."
+  },
+  {
+   "title": "Run a quality assurance programme with external review every 3 years",
+   "plain": "Keep a quality assurance and improvement programme for the Compliance function and get it reviewed externally at least once in three years.",
+   "paras": [
+    "53"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The quality assurance and improvement program shall be subject to independent external review periodically (at least once in three years)."
+  },
+  {
+   "title": "Subject the Compliance function to Internal Audit",
+   "plain": "Internal Audit audits the Compliance function, includes compliance risk in its risk assessment, and tells the CCO of related findings.",
+   "paras": [
+    "54"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The Compliance function shall be subject to Internal Audit."
+  },
+  {
+   "title": "Appoint the CCO through a fit and proper selection",
+   "plain": "The CCO is chosen through a defined fit and proper process, a Board-formed senior selection committee recommends candidates in merit order, and the Board decides. No vigilance case or adverse RBI observation may be pending against the candidate.",
+   "paras": [
+    "55",
+    "56",
+    "57"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "There should be no vigilance case or adverse observation from RBI pending against the candidate identified for appointment as the CCO."
+  },
+  {
+   "title": "Meet the CCO age and experience limits",
+   "plain": "The CCO is 55 or under at appointment, unless continuously in compliance since before 55, and has at least 15 years in banking or finance with five years in audit, finance, compliance, legal or risk.",
+   "paras": [
+    "58",
+    "59",
+    "60"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The CCO shall not be more than 55 years of age at the time of appointment."
+  },
+  {
+   "title": "Give the CCO a fixed tenure of at least three years",
+   "plain": "Appoint the CCO for at least three years. Transfer or removal before that needs exceptional circumstances and explicit prior Board approval.",
+   "paras": [
+    "61",
+    "62"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The CCO shall be appointed for a minimum fixed tenure of not less than three years."
+  },
+  {
+   "title": "Keep the CCO senior and independent",
+   "plain": "The CCO is a senior executive, preferably General Manager rank and not below two levels from the MD and CEO, and can deal with regulators directly.",
+   "paras": [
+    "63",
+    "64"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The CCO shall be a senior executive of the bank, preferably in the rank of a General Manager or an equivalent position (not below two levels from the MD & CEO)."
+  },
+  {
+   "title": "Give the CCO a direct reporting line and quarterly ACB meeting",
+   "plain": "The CCO reports directly to the MD and CEO or the Board or Audit Committee. If the CCO reports to the MD and CEO, the Audit Committee meets the CCO one-to-one every quarter without senior management.",
+   "paras": [
+    "65"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "In case, the CCO reports to the MD & CEO, ACB shall meet the CCO quarterly on one-to-one basis, without the presence of the senior management including MD & CEO."
+  },
+  {
+   "title": "No business targets or business reporting for the CCO",
+   "plain": "The CCO has no reporting link to business verticals and no business targets, and the Board or Audit Committee reviews the CCO's appraisal.",
+   "paras": [
+    "66"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The CCO shall not have any reporting relationship with the business verticals of the bank and shall not be given any business targets."
+  },
+  {
+   "title": "No dual hatting or conflicting committee roles for the CCO",
+   "plain": "Do not give the CCO roles that conflict with compliance, especially business roles. On any committee, such as one for purchases or sanctions, the CCO is only an adviser.",
+   "paras": [
+    "67",
+    "68"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "In case the CCO is member of a committee, they may have only advisory role."
+  },
+  {
+   "title": "Give the CCO access to all staff and records",
+   "plain": "The CCO can talk to any staff member and see all records needed for compliance work.",
+   "paras": [
+    "69"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The CCO shall have the authority to communicate with any staff member and have access to all records or files that are necessary to enable them to carry out entrusted responsibilities in respect of compliance issues."
+  },
+  {
+   "title": "Tell RBI before appointing, moving or removing the CCO",
+   "plain": "Inform RBI's Senior Supervisory Manager in advance before appointing the CCO or transferring or removing them early, with the candidate's profile, a fit and proper certificate from the MD and CEO, and the reasons.",
+   "paras": [
+    "70"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall provide prior intimation to the Senior Supervisory Manager of the RBI before appointment, premature transfer / removal of the CCO."
+  },
+  {
+   "title": "CCO submits an annual risk-based compliance activity plan",
+   "plain": "The CCO keeps the Board informed, assesses compliance risk at least once a year, sends a risk-based activity plan to the Audit Committee for approval, and reports breaches periodically.",
+   "paras": [
+    "71"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The activity plan shall be submitted to the ACB for approval and be made available to the Internal Audit function."
+  },
+  {
+   "title": "Make the CCO a member of the new product committee",
+   "plain": "The CCO sits on new product committees so new products and processes are cleared for compliance.",
+   "paras": [
+    "72"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The CCO should be a member of the 'new product' committee/s to ensure that the new products / processes have clearance from all perspectives including compliance."
+  },
+  {
+   "title": "CCO is RBI's contact and meets RBI every quarter",
+   "plain": "The CCO ensures RBI's supervisory observations are complied with on time, is the bank's point of contact with RBI, and takes part in quarterly discussions with RBI, or meets the CGM of Department of Supervision each quarter if none is held.",
+   "paras": [
+    "73"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The CCO shall necessarily be a participant in the quarterly informal discussions held with RBI."
+  },
+  {
+   "title": "Use an enterprise-wide compliance tool with a dashboard",
+   "plain": "Use integrated, workflow-based tools that bring teams onto one platform, track and escalate non-compliance, record approvals for delays, and give senior management a single dashboard.",
+   "paras": [
+    "74",
+    "75"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall implement comprehensive, integrated, enterprise-wide and workflow-based solutions / tools to enhance the effectiveness of Compliance function."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under Section 35-A of the Banking Regulation Act, 1949, so failing to follow them can lead to action by RBI under that Act.",
+   "paras": [
+    "Preamble"
+   ]
+  },
+  {
+   "text": "Banks must disclose non-compliance with regulatory guidelines and administrative actions taken against them in their annual report.",
+   "paras": [
+    "43"
+   ]
+  },
+  {
+   "text": "Penalties already incurred under the repealed instructions still stand and can be imposed as if they had not been repealed.",
+   "paras": [
+    "77"
+   ]
+  }
+ ]
+}

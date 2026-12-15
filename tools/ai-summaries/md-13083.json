@@ -1,0 +1,314 @@
+{
+ "code": "md-13083",
+ "summary": [
+  "This direction sets when local area banks may offer internet banking, mobile banking and other digital channels. It applies from January 1, 2026.",
+  "View only banking, such as balance checks and statements, needs core banking and IPv6 ready systems. Banks starting it tell RBI on PRAVAAH within 30 days, with a gap assessment report.",
+  "Transactional banking, such as transfers and loans, needs prior RBI approval. Banks must meet the minimum CRAR, have at least ₹50 crore capital or net worth, show funds and skills to run it, and have a clean compliance and cyber security record with a CERT-In certified gap assessment.",
+  "Digital channels must follow the IT outsourcing, payment security, cyber security and fraud rules listed by RBI, along with the IT Act, data protection law, FEMA and KYC rules.",
+  "Customers must give explicit, recorded consent, get clear terms in simple language, and cannot be forced to use digital banking to get other services.",
+  "Banks must set transaction limits and fraud checks, and may not show third-party products after login unless RBI allows it."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Have policies for all digital banking channels",
+   "plain": "Put in place board approved policies for every digital banking channel, covering all legal and RBI rules, including liquidity and operational risk.",
+   "paras": [
+    "5"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Banks shall put in place comprehensive policy(ies) for all digital banking channels keeping in account all statutory and regulatory requirements (including on management of liquidity and operational risks in digital banking scenario)."
+  },
+  {
+   "title": "Do not offer loans or transfers under view only banking",
+   "plain": "A bank with only view only digital banking cannot offer loans, fund transfers or anything that creates a liability or moves money. It may offer downloadable forms.",
+   "paras": [
+    "4.1(d)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Loans, funds transfers, and other such facilities, which create liability for the customer and/or involve movement of funds, cannot be provided by banks having view only facility over digital channels."
+  },
+  {
+   "title": "Meet CBS and IPv6 basics for view only banking",
+   "plain": "View only internet, mobile and other digital banking needs core banking and public facing IT that handles IPv6 traffic.",
+   "paras": [
+    "6.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "All banks which have implemented Core Banking Solution (CBS) and have enabled their public facing Information technology (IT) infrastructure to handle Internet Protocol Version 6 (IPv6) traffic are eligible to provide view only banking facility for internet banking, mobile banking, and other digital banking channels-based services."
+  },
+  {
+   "title": "Tell RBI within 30 days of deciding to launch view only banking",
+   "plain": "Tell RBI's Department of Regulation through PRAVAAH, with the GAICA report, within thirty days of the board approved decision to launch view only banking.",
+   "paras": [
+    "6.2"
+   ],
+   "due": "Within 30 days of the launch decision",
+   "priority": "High",
+   "quote": "along with a copy of the ‘Gap Assessment and Internal Controls Adequacy’ (GAICA) Report as prescribed in para 7.1(e)(i) below within thirty days from the decision to launch the facility with the approval of bank board."
+  },
+  {
+   "title": "Get RBI approval before transactional banking",
+   "plain": "Apply to RBI through PRAVAAH, with board approval and supporting papers, and launch transactional digital banking only after RBI approves.",
+   "paras": [
+    "7.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Banks shall require prior approval of the Reserve Bank for launching transactional banking facility."
+  },
+  {
+   "title": "Meet CBS, IPv6 and CRAR conditions for transactional banking",
+   "plain": "Have core banking and IPv6 ready public facing IT, and meet the minimum regulatory CRAR.",
+   "paras": [
+    "7.1(a)",
+    "7.1(b)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Compliance with minimum regulatory CRAR requirement."
+  },
+  {
+   "title": "Have at least ₹50 crore capital or net worth",
+   "plain": "Paid up capital or net worth must be at least the licensing requirement or ₹50 crore, whichever is higher, as on March 31 of the previous financial year.",
+   "paras": [
+    "7.1(c)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Minimum paid up capital/Net worth as per the applicable licensing requirement (as amended from time to time) or ₹50 crores, whichever is higher, as on March 31st of the immediately preceding financial year."
+  },
+  {
+   "title": "Show the funds, technology and staff to run transactional banking",
+   "plain": "Submit a report on expected set up, upkeep and upgrade costs, available funds, cost-benefit analysis, technology partners and skilled staff.",
+   "paras": [
+    "7.1(d)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The applicant bank shall submit detailed report indicating the expected expenditure (on set up, maintenance, and upgradation) along with availability of funds for offering the proposed facility on an ongoing basis."
+  },
+  {
+   "title": "Get a CERT-In certified gap assessment report",
+   "plain": "The GAICA report on the paragraph 8 technology controls must be certified by a third party CERT-In empanelled auditor.",
+   "paras": [
+    "7.1(e)(i)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The report shall be certified by (third party) CERT-In empaneled auditor(s)."
+  },
+  {
+   "title": "Keep a clean IS audit record for two years",
+   "plain": "There should be no major adverse findings in the information security audit reports of the last two financial years. RBI also uses supervisory inputs.",
+   "paras": [
+    "7.1(e)(ii)",
+    "7.1(e)(iii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Absence of any major adverse observations in the Information Security (IS) Audit reports for the last two financial years."
+  },
+  {
+   "title": "Meet criteria and send a GAICA report before adding a new channel",
+   "plain": "A bank approved earlier for one channel must meet the 7.1(a) to (d) criteria before launching another, and send a CERT-In certified GAICA report for the new channel through PRAVAAH within thirty days of the board approved decision.",
+   "paras": [
+    "7.2"
+   ],
+   "due": "Within 30 days of the launch decision",
+   "priority": "High",
+   "quote": "If a bank had received approval for a particular digital banking channel (like mobile banking) before the date of applicability of these Directions, it shall ensure compliance to the eligibility criteria as detailed in para 7.1(a) to (d) above before launching any other digital banking channel."
+  },
+  {
+   "title": "Follow RBI's technology rules for digital banking",
+   "plain": "Follow the IT outsourcing, payment security, information security, computer risk, cyber security and fraud risk rules listed in paragraph 8.",
+   "paras": [
+    "8"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The following instructions shall be applicable for banks offering digital banking services"
+  },
+  {
+   "title": "Apply the digital payment security controls",
+   "plain": "Chapters II, III and IV of the master direction on digital payment security controls now apply to these banks.",
+   "paras": [
+    "8(2)"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "(Chapters II, III and IV of the MD are now extended to LABs.)"
+  },
+  {
+   "title": "Control risks in computer and telecom systems",
+   "plain": "Follow the 1998 instructions on risks and controls in computer and telecommunication systems.",
+   "paras": [
+    "8(4)"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "Risks and Control in Computer and Telecommunication Systems, as amended from time to time."
+  },
+  {
+   "title": "Follow the basic and graded cyber security frameworks",
+   "plain": "Follow the basic cyber security framework of October 19, 2018 and the graded comprehensive framework of December 31, 2019 listed in paragraph 8.",
+   "paras": [
+    "8(5)",
+    "8(6)"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "Comprehensive Cyber Security Framework for Primary (Urban) Cooperative Banks (UCBs) – A Graded Approach, as amended from time to time."
+  },
+  {
+   "title": "Follow the fraud risk management master direction",
+   "plain": "Apply the July 15, 2024 master direction on fraud risk management to digital banking.",
+   "paras": [
+    "8(7)"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "Master Direction on Fraud Risk Management in Commercial Banks (including Regional Rural Banks) and All India Financial Institutions, as amended from time to time."
+  },
+  {
+   "title": "Comply with this chapter on a continuous basis",
+   "plain": "Every bank offering digital banking, view only or transactional, must keep meeting the general guidelines in Chapter IV.",
+   "paras": [
+    "Chapter IV"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "All banks offering digital banking services, regardless of type of facility, shall comply with the directions contained in this chapter on a continuous basis."
+  },
+  {
+   "title": "Comply with the IT Act and data protection law",
+   "plain": "Follow the Information Technology Act, 2000, the Digital Personal Data Protection Act, 2023 and other laws. Legal disputes are settled in India.",
+   "paras": [
+    "9(I)"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The jurisdiction of legal settlement would be within India."
+  },
+  {
+   "title": "Follow the rules for cash delivery transfers",
+   "plain": "Transfers from digital banking accounts for cash delivery to recipients must follow RBI's domestic money transfer circulars.",
+   "paras": [
+    "9(II)"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "as issued and amended from time to time by the Department of Payment and Settlement Systems (DPSS), Reserve Bank."
+  },
+  {
+   "title": "Make digital banking accessible to persons with disabilities",
+   "plain": "Follow RBI's conduct directions and the Finance Ministry's accessibility standards of February 2, 2024 for customers with disabilities.",
+   "paras": [
+    "9(III)"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "and other authorities on provision of banking facilities to persons with disabilities including ‘Accessibility Standards and Guidelines for Banking Sector’ as notified by the Ministry of Finance, Government of India on February 02, 2024."
+  },
+  {
+   "title": "Follow FEMA, payment system and KYC rules",
+   "plain": "Keep digital banking in line with FEMA, payment system instructions under the PSS Act, 2007 and RBI's KYC, AML and CFT directions.",
+   "paras": [
+    "9(IV)",
+    "9(V)",
+    "9(VI)"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The instructions/Directions on KYC/AML/CFT issued and as amended by the Reserve Bank from time to time."
+  },
+  {
+   "title": "Get and record explicit consent for digital banking",
+   "plain": "Get each customer's explicit consent to register or de-register for digital banking, record it, and tell them alerts go to their registered mobile and email.",
+   "paras": [
+    "10.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Banks shall obtain explicit consent from the customer for registering/de-registering (in case of existing customers) for digital banking services and the consent shall be duly recorded/documented."
+  },
+  {
+   "title": "Give clear terms in simple language",
+   "plain": "Offer several ways to register, and give terms in simple language, preferably English, Hindi and the local language, covering charges, stop payment, helpdesk, grievances and customer liability.",
+   "paras": [
+    "10.2",
+    "10.3"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "For registration, banks shall provide the terms and conditions in clear and simple language (preferably in English, Hindi, and the local language) which is easily comprehensible to the customer."
+  },
+  {
+   "title": "Follow customer protection and alert rules",
+   "plain": "Follow the customer protection rules, including limited liability for unauthorised electronic transactions, send alerts, and keep the terms in line with them.",
+   "paras": [
+    "10.4"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "(as amended from time to time), sending of alerts (through SMS, email, etc.), and ensure that the terms and conditions provided to customers are compliant with the instructions."
+  },
+  {
+   "title": "Do not force customers onto digital banking",
+   "plain": "Do not make digital banking a condition for other services such as debit cards, and do not bundle services. Mobile numbers may still be collected for alerts.",
+   "paras": [
+    "10.5"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Banks shall not make it mandatory for the customer to opt for any digital banking channel to avail any other banking facility like debit cards."
+  },
+  {
+   "title": "Keep USSD and SMS banking network independent",
+   "plain": "Mobile banking offered other than through apps must work across all mobile network operators.",
+   "paras": [
+    "10.6"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Banks offering mobile banking service (other than through mobile applications) must ensure that customers across mobile network operators can avail of the service, i.e., the service shall be network independent."
+  },
+  {
+   "title": "Set transaction limits and fraud checks",
+   "plain": "Set transaction and velocity limits and fraud checks based on your risk view. Where RBI or a payment system operator sets a rule, follow the stricter one.",
+   "paras": [
+    "10.7"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "Banks shall put in place appropriate risk mitigation measures in accordance with their policies like transaction limit (per transaction, daily, weekly, monthly), transaction velocity limit, fraud checks, etc. depending on their risk perception."
+  },
+  {
+   "title": "Do not show third-party products after login",
+   "plain": "After a customer logs in, do not show third-party products or services unless RBI rules specifically allow it.",
+   "paras": [
+    "10.8"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Post customer login, third-party products and services, shall not be displayed on banks’ digital banking channels"
+  }
+ ],
+ "penalties": [
+  {
+   "text": "This direction does not set out its own penalties. It is issued under Section 35A of the Banking Regulation Act, 1949, so failing to follow it can lead to action by RBI under that Act.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "Penalties already incurred under the repealed instructions still stand and can be imposed as if they had not been repealed.",
+   "paras": [
+    "12.2"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,508 @@
+{
+ "code": "md-13080",
+ "summary": [
+  "These directions set how much capital a local area bank must hold against credit risk and market risk. They are issued under Section 35A of the Banking Regulation Act, 1949 and came into effect on issue, November 28, 2025.",
+  "A local area bank must keep total capital of at least 9% of risk weighted assets at all times, made up of Tier 1 and Tier 2 capital, with Tier 2 counted only up to 100% of Tier 1.",
+  "Tier 1 is mainly paid-up capital and reserves, plus perpetual preference shares and perpetual debt within set limits. Tier 2 covers discounted revaluation reserves, general provisions up to 1.25% of RWAs, hybrid instruments and subordinated debt.",
+  "Each capital instrument has set terms on tenor, call options, lock-in, foreign investors, reporting to RBI and balance sheet treatment. The bank may not lend against its own capital instruments.",
+  "Intangibles, losses and deferred tax assets come off Tier 1, and investments in the capital of other banks and FIs are capped at 10% of the bank's own capital.",
+  "Credit risk uses fixed risk weights and credit conversion factors. Market risk on the trading book uses specific risk charges and the standardised duration method, with 9% on foreign exchange and gold open positions."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Keep a minimum 9% CRAR at all times",
+   "plain": "Maintain total capital of at least 9% of risk weighted assets on an ongoing basis, counting Tier 1 and Tier 2 capital.",
+   "paras": [
+    "6",
+    "7"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An LAB shall maintain a minimum Capital to Risk-weighted Assets Ratio (CRAR) of 9 per cent on an ongoing basis."
+  },
+  {
+   "title": "Count only eligible items in Tier 1",
+   "plain": "Tier 1 is paid-up capital, statutory, AFS and free reserves, eligible perpetual preference shares and debt, and capital reserves from asset sales. Deduct any negative AFS reserve.",
+   "paras": [
+    "8"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Any negative balance in the AFS - Reserve shall be deducted from Tier 1 capital"
+  },
+  {
+   "title": "Count interim profits only when audited",
+   "plain": "Quarterly or half yearly profits count in Tier 1 only if the statutory auditors have audited them, not after a limited review.",
+   "paras": [
+    "8(v)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An LAB may include quarterly / half yearly profits for computation of Tier 1 Capital only if the quarterly / half yearly results are audited by statutory auditors and not when the results are subjected to limited review."
+  },
+  {
+   "title": "Keep Tier 1 preference shares and debt within 40%",
+   "plain": "Perpetual non-cumulative preference shares (PNCPS) and perpetual debt (PDI) together stay within 40% of Tier 1. Any excess counts as upper Tier 2.",
+   "paras": [
+    "9(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The outstanding amount of Tier 1 PNCPS along with Tier 1 PDIs shall not exceed 40 per cent of total Tier 1 Capital at any point of time."
+  },
+  {
+   "title": "Issue capital instruments without put or step-up options",
+   "plain": "PNCPS, PDI, upper Tier 2 and subordinated debt carry no put or step-up option. A call is allowed only after ten years (five for subordinated debt) and only with RBI's prior approval.",
+   "paras": [
+    "9(4)",
+    "10(5)",
+    "13(6)",
+    "14(4)",
+    "15(4)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Call option shall be exercised only with the prior approval of the Reserve Bank (Department of Regulation)."
+  },
+  {
+   "title": "Pay PNCPS dividend only within the conditions",
+   "plain": "Pay PNCPS dividend only from current year profits while CRAR stays above the minimum and no accumulated loss shows. Missed dividends are never paid later.",
+   "paras": [
+    "9(6)(i)",
+    "9(6)(ii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The dividend shall not be cumulative."
+  },
+  {
+   "title": "Report skipped dividends and interest to RBI",
+   "plain": "Report every case of unpaid or reduced dividend or coupon, and every use of a lock-in clause, to the Chief General Managers of RBI's Department of Regulation and Department of Supervision.",
+   "paras": [
+    "9(6)(iii)",
+    "10(6)(iv)",
+    "13(7)(iv)",
+    "14(6)(ii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "All instances of invocation of the said lock-in clause shall be notified by the issuing LAB to the Chief General Managers-in-Charge of Department of Regulation and Department of Supervision of the Reserve Bank of India, Mumbai."
+  },
+  {
+   "title": "Keep foreign investor shares within limits",
+   "plain": "FIIs may hold up to 49% and NRIs up to 24% of a PNCPS, PDI or preference share issue, with each FII at most 10% and each NRI at most 5%.",
+   "paras": [
+    "9(8)(ii)",
+    "10(9)(ii)",
+    "14(10)(ii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Investment by Foreign Institutional Investors (FIIs) and Non-Resident Indians (NRIs) shall be within an overall limit of 49 per cent and 24 per cent of the issue respectively"
+  },
+  {
+   "title": "Report each capital issue to RBI",
+   "plain": "After each capital issue, send RBI's Department of Regulation the amount, terms and offer document. Report PNCPS raised from FIIs and NRIs to the Foreign Exchange Department within 30 days in the Annex I format.",
+   "paras": [
+    "9(10)",
+    "10(12)",
+    "13(13)",
+    "14(12)",
+    "15(12)"
+   ],
+   "due": "Soon after each issue; FII and NRI details within 30 days",
+   "priority": "High",
+   "quote": "An LAB issuing PNCPS shall submit a report to the Chief General Manager-in-Charge, Department of Regulation of the Reserve Bank, giving details of the capital raised, including the terms of issue together with a copy of the offer document soon after the issue is completed."
+  },
+  {
+   "title": "Lend nothing against own capital instruments",
+   "plain": "Do not grant advances against the security of the bank's own PNCPS, PDI, upper Tier 2 instruments, preference shares or bonds.",
+   "paras": [
+    "9(12)",
+    "10(14)",
+    "13(15)",
+    "14(14)",
+    "15(7)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An LAB shall not grant advances against the security of the PNCPS issued by them."
+  },
+  {
+   "title": "Keep PDI within 15% of Tier 1",
+   "plain": "Perpetual debt counts in Tier 1 only up to 15% of Tier 1 as on March 31 of the previous year. Any excess counts as Tier 2.",
+   "paras": [
+    "10(2)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The total amount raised by an LAB through PDI [including the existing Innovative Perpetual Debt Instruments (IPDI)] shall not exceed 15 per cent of total Tier 1 Capital."
+  },
+  {
+   "title": "Pay no PDI interest while CRAR is short",
+   "plain": "PDI interest is not paid if CRAR is below the minimum or would fall below it. Paying when it causes or increases a net loss needs RBI approval. Interest is not cumulative.",
+   "paras": [
+    "10(6)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "PDI shall be subjected to a lock-in clause in terms of which the issuing LAB shall not be liable to pay interest"
+  },
+  {
+   "title": "Keep foreign currency PDI within 49%",
+   "plain": "No more than 49% of the eligible PDI amount may be raised in foreign currency, on the same terms as rupee PDI.",
+   "paras": [
+    "10(10)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Not more than 49 per cent of the eligible amount can be issued in foreign currency."
+  },
+  {
+   "title": "Show PDI and Tier 2 instruments under Borrowings",
+   "plain": "Show PDI, upper Tier 2 bonds, redeemable preference shares and subordinated debt under Schedule 4, Borrowings, in the balance sheet. PNCPS goes under Schedule I, Capital.",
+   "paras": [
+    "9(13)",
+    "10(15)",
+    "13(16)",
+    "14(15)",
+    "15(13)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "An LAB shall indicate the amount raised by issue of PDI in the Balance Sheet under Schedule 4 - ‘Borrowings’."
+  },
+  {
+   "title": "Count Tier 2 items only within their limits",
+   "plain": "Revaluation reserves count at a 55% discount. General provisions and loss reserves count only up to 1.25% of risk weighted assets, and only after all known losses are provided for.",
+   "paras": [
+    "11(i)",
+    "11(ii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "General provisions and loss reserves shall be admitted up to a maximum of 1.25 per cent of RWAs."
+  },
+  {
+   "title": "Swap no Tier 1 or Tier 2 bonds into foreign currency",
+   "plain": "Do not swap fixed rate rupee liabilities on Tier 1 or Tier 2 bonds into floating rate foreign currency liabilities.",
+   "paras": [
+    "12"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An LAB shall not enter into swap transactions involving conversion of fixed rate rupee liabilities in respect of Tier 1 / Tier 2 bonds into floating rate foreign currency liabilities."
+  },
+  {
+   "title": "Meet the upper Tier 2 bond terms",
+   "plain": "Upper Tier 2 bonds run at least 15 years, foreign currency issues stay within 25% of unimpaired Tier 1, they are discounted over the last five years, and redemption needs RBI approval.",
+   "paras": [
+    "13(1)",
+    "13(4)",
+    "13(9)",
+    "13(10)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Upper Tier 2 instruments shall have a minimum maturity of 15 years."
+  },
+  {
+   "title": "Apply the upper Tier 2 lock-in",
+   "plain": "Pay no interest or principal on upper Tier 2 bonds, even at maturity, while CRAR is below the minimum or would fall below it. Unpaid interest may be paid later once CRAR recovers.",
+   "paras": [
+    "13(7)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Upper Tier 2 instruments shall be subjected to a lock-in clause in terms of which the issuing LAB shall not be liable to pay either interest or principal, even at maturity"
+  },
+  {
+   "title": "Meet the Tier 2 preference share terms",
+   "plain": "Perpetual cumulative and redeemable preference shares run at least 15 years for dated ones, pay coupon only while CRAR holds and there is no net loss, are discounted over the last five years, and are redeemed only with RBI approval.",
+   "paras": [
+    "14(1)",
+    "14(6)(i)",
+    "14(7)",
+    "14(9)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Redemption of these instruments at maturity shall be made only with the prior approval of the Reserve Bank (Department of Regulation), subject inter alia to the following conditions"
+  },
+  {
+   "title": "Treat Tier 2 instruments as liabilities for CRR and SLR",
+   "plain": "Money raised through upper Tier 2 bonds, Tier 2 preference shares and subordinated debt counts in net demand and time liabilities and attracts CRR and SLR. PNCPS and PDI do not.",
+   "paras": [
+    "9(9)",
+    "10(11)",
+    "13(12)",
+    "14(11)",
+    "15(8)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The total amount of subordinated debt raised by an LAB shall be reckoned as liability for the calculation of net demand and time liabilities for the purpose of reserve requirements and, as such, shall attract CRR / SLR requirements."
+  },
+  {
+   "title": "Meet the subordinated debt terms",
+   "plain": "Subordinated debt runs at least five years (63 months if issued from January to March), is unsecured and fully paid, is discounted over its last five years, and counts only up to 50% of Tier 1.",
+   "paras": [
+    "15(2)",
+    "15(5)",
+    "15(6)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Subordinated debt instruments shall be limited to 50 per cent of Tier 1 Capital of the LAB."
+  },
+  {
+   "title": "Get approvals for foreign subordinated debt",
+   "plain": "Get the Foreign Exchange Department's permission before issuing to NRIs or FIIs, and approach RBI case by case for subordinated debt in foreign currency.",
+   "paras": [
+    "15(5)(ii)",
+    "15(10)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An LAB shall approach the Reserve Bank on a case-to-case basis for issue of subordinated debt in foreign currency."
+  },
+  {
+   "title": "Protect retail buyers of subordinated debt",
+   "plain": "Get each retail investor's sign-off that they understood the terms, do not benchmark floating rates to the bank's FD rate, and state in bold Arial 14 that the bond differs from a deposit and has no deposit insurance.",
+   "paras": [
+    "15(11)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "For floating rate instruments, an LAB shall not use its Fixed Deposit rate as benchmark."
+  },
+  {
+   "title": "Deduct intangibles, losses and DTA from Tier 1",
+   "plain": "Deduct intangible assets, current and past losses, deferred tax assets and net unrealised gains on Level 3 derivatives from Tier 1.",
+   "paras": [
+    "16"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The net unrealised gains arising on fair valuation of Level 3 financial instruments (derivatives) shall be deducted from Tier 1 Capital."
+  },
+  {
+   "title": "Deduct subsidiary, AIF and DLG holdings from capital",
+   "plain": "Deduct investments in a subsidiary's regulatory capital 50% each from Tier 1 and Tier 2, subordinated AIF units in full, and any outstanding default loss guarantee in full.",
+   "paras": [
+    "17"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "If a LAB’s contribution is in the form of subordinated units of any AIF scheme, then it shall deduct the entire investment from its capital funds – proportionately from both Tier-1 and Tier-2 capital (wherever applicable)."
+  },
+  {
+   "title": "Keep Tier 2 within 100% of Tier 1",
+   "plain": "Total Tier 2 can count only up to 100% of Tier 1 for capital adequacy.",
+   "paras": [
+    "18"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Tier 2 elements shall be limited to a maximum of 100 per cent of total Tier 1 elements for the purpose of compliance with the capital adequacy norms."
+  },
+  {
+   "title": "Keep capital cross holdings within 10%",
+   "plain": "Investments in capital instruments of other banks and FIs stay within 10% of the bank's total capital, and those not deducted carry a 100% risk weight. Statutory and some overseas holdings are excluded.",
+   "paras": [
+    "19(1)",
+    "19(2)",
+    "19(4)",
+    "19(6)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Investments in the instruments issued by a bank / FI which are listed at paragraph 19(2) above, which are not deducted from capital of the investing LAB, shall attract 100 per cent risk weight for credit risk for capital adequacy purposes."
+  },
+  {
+   "title": "Hold group capital to cover subsidiary shortfalls",
+   "plain": "As a group, keep the parent's 9% CRAR and cover any subsidiary's capital shortfall. Deduct shortfalls in deconsolidated entities equally from Tier 1 and Tier 2 in proportion to the stake.",
+   "paras": [
+    "20"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In case of any shortfall in the capital adequacy ratio of any of the subsidiaries, the parent shall maintain capital in addition to its own regulatory requirements to cover the shortfall."
+  },
+  {
+   "title": "Apply the set risk weights to on-balance sheet items",
+   "plain": "Weight each asset as the table in paragraph 21(1) sets, for example 0% for cash and government securities, 20% for bank claims, 125% for consumer credit and capital market exposure, and 150% for venture capital funds.",
+   "paras": [
+    "21(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An LAB shall manage the credit risk in its books on an ongoing basis"
+  },
+  {
+   "title": "Weight housing loans by loan size and LTV",
+   "plain": "Individual housing loans carry 50% risk weight up to ₹75 lakh within LTV limits of 90% and 80%, and 75% above ₹75 lakh with LTV up to 75%. CRE-RH carries 75% and other CRE 100%.",
+   "paras": [
+    "21(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An LAB’s exposure to third dwelling unit onwards to an individual shall also be treated as CRE exposures."
+  },
+  {
+   "title": "Use the highest weight for an exposure in several categories",
+   "plain": "Where an exposure falls in more than one category, count it against every limit and apply the highest risk weight among them.",
+   "paras": [
+    "21(1)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "For the purpose of capital adequacy, the largest of the risk weights applicable among all the categories shall be applicable for the exposure."
+  },
+  {
+   "title": "Convert off-balance sheet items with set CCFs",
+   "plain": "Multiply each off-balance sheet item by its credit conversion factor, from 0% to 150%, then by the counterparty's risk weight. Non-funded CRE exposure takes 150%.",
+   "paras": [
+    "21(3)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "This shall then have to be again multiplied by the risk weights attributable to the relevant counterparty as specified in paragraph 21(1) above."
+  },
+  {
+   "title": "Net off only allowed items before weighting",
+   "plain": "Before assigning risk weights to a borrower's exposure, net off only cash margins and deposits, free credit balances, provisions, DICGC or ECGC claims held separately, and scheme subsidies held separately.",
+   "paras": [
+    "21(4)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "While calculating the aggregate of funded and non-funded exposure of a borrower for the purpose of assignment of risk weight, an LAB shall ‘net-off’ against the total outstanding exposure of the borrower."
+  },
+  {
+   "title": "Apply extra capital for unhedged currency exposures",
+   "plain": "Raise the risk weight by 25 percentage points on exposures to entities whose likely loss from unhedged foreign currency exposure exceeds 75% of their EBID.",
+   "paras": [
+    "21(7)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Exposures to entities with unhedged foreign currency exposures shall attract incremental capital requirements"
+  },
+  {
+   "title": "Net derivative contracts only with valid netting",
+   "plain": "Net exposures only under a netting contract backed by written legal opinions and kept under review. Contracts with walkaway clauses cannot be netted.",
+   "paras": [
+    "21(8)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Contracts containing walkaway clauses shall not be eligible for netting for the purpose of calculating capital requirements under these guidelines."
+  },
+  {
+   "title": "Give 0% only to guaranteed portions of eligible schemes",
+   "plain": "Apply zero risk weight to CGTMSE, CRGFTLIH and NCGTC cover only up to the maximum claim, deduct any first loss borne by the bank in full, and use the counterparty weight for the rest.",
+   "paras": [
+    "21(9)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "In case of a portfolio-level guarantee, effective from April 1, 2023, the extent of exposure subjected to first loss absorption by the MLI, if any, shall be subjected to full capital deduction"
+  },
+  {
+   "title": "Manage market risk every day",
+   "plain": "Manage market risks on an ongoing basis and keep strict systems to monitor and control intra-day exposure. Foreign exchange and derivative activity is not yet allowed.",
+   "paras": [
+    "22",
+    "23"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An LAB shall also maintain strict risk management systems to monitor and control intra-day exposures to market risks."
+  },
+  {
+   "title": "Hold specific risk capital on trading book securities",
+   "plain": "Hold a specific risk charge on each trading book security by issuer type, from nil for government securities to 9% for other investments and 13.5% for venture capital and security receipts.",
+   "paras": [
+    "24",
+    "25"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The specific risk charge is graduated for various exposures under three heads"
+  },
+  {
+   "title": "Use the standardised duration method for general market risk",
+   "plain": "Work out the general market risk charge by the modified duration of each position, the yield changes and time bands in Table A, a 5% vertical disallowance and the horizontal disallowances in Table B.",
+   "paras": [
+    "26"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An LAB shall adopt the standardised duration method for computation of capital charge for market risk."
+  },
+  {
+   "title": "Hold capital on interest rate derivatives in the trading book",
+   "plain": "Convert interest rate derivatives into positions in the underlying and include them in specific and general market risk, offsetting only closely matched positions.",
+   "paras": [
+    "27"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The derivatives shall be converted into positions in the relevant underlying and be subjected to specific and general market risk charges."
+  },
+  {
+   "title": "Hold 11.25% and 9% on trading book equities",
+   "plain": "Equities in the trading book attract 11.25% specific risk and 9% general market risk on gross positions. Venture capital fund units carry 13.5% specific risk in the trading book.",
+   "paras": [
+    "28"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Capital charge for specific risk (akin to credit risk) shall be 11.25 per cent."
+  },
+  {
+   "title": "Hold 9% on foreign exchange and gold open positions",
+   "plain": "Weight foreign exchange and gold open positions at 100% and hold 9% capital on the higher of the limit or actual position.",
+   "paras": [
+    "29"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Foreign exchange open positions and gold open positions shall be risk weighted at 100 per cent."
+  },
+  {
+   "title": "Work out total RWAs and the capital ratio as set",
+   "plain": "Add credit risk RWAs and market risk capital charge multiplied by 100 divided by 9, then work out the capital ratio. Capital for market risk is what is left after credit risk capital.",
+   "paras": [
+    "30",
+    "31",
+    "32"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Capital required for supporting credit risk shall be deducted from total capital funds to arrive at capital available for supporting market risk"
+  }
+ ],
+ "penalties": [
+  {
+   "text": "This direction is issued under Section 35A of the Banking Regulation Act, 1949, so failing to follow it can lead to action by RBI under that Act.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "A bank holding securitisation exposures must keep capital equal to the exposure and is subject to supervisory scrutiny and suitable action.",
+   "paras": [
+    "21(1)"
+   ]
+  },
+  {
+   "text": "Penalties already incurred under the repealed instructions still stand and can be imposed as if they had not been repealed.",
+   "paras": [
+    "35"
+   ]
+  }
+ ]
+}

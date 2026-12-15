@@ -1,0 +1,397 @@
+{
+ "code": "md-13071",
+ "summary": [
+  "These directions set how a local area bank classifies, values and runs its investment portfolio, from the Board approved policy to daily trading controls, audit and provisioning.",
+  "They apply to all local area banks and came into effect on the date of issue, November 28, 2025.",
+  "Every investment, except those in the bank's own subsidiaries, joint ventures and associates, goes into one of three categories: Held to Maturity (HTM), Available for Sale (AFS) or Fair Value through Profit and Loss (FVTPL), with Held for Trading (HFT) inside FVTPL.",
+  "HTM is carried at cost, AFS is fair valued at least quarterly through an AFS Reserve, and HFT is fair valued daily through profit and loss. Moving investments between categories needs Board and RBI approval, and HTM sales above 5% a year need RBI approval.",
+  "Non-SLR investments have tight limits: listed securities by default, unlisted ones capped at 10% of non-SLR investments, no unrated or long zero coupon bonds, and a quarterly Board review.",
+  "The bank must separate trading, settlement, control and accounting, keep a reviewed broker panel with a 5% per broker limit, run concurrent audit of treasury, and send RBI the half yearly portfolio review.",
+  "Non-performing investments follow the same rules as bad loans. The Investment Fluctuation Reserve was discontinued from May 18, 2026."
+ ],
+ "whatChanged": "Updated as on October 1, 2026. From May 18, 2026, the Amendment Directions of May 18, 2026 ended the Investment Fluctuation Reserve requirement (para 104) and deleted paras 105 to 107. From September 22, 2026, the Second Amendment Directions of September 22, 2026 added paras 83A and 83B on valuing InvIT and REIT units. From October 1, 2026, the Governance Amendment Directions of July 14, 2026 let the Board hand its portfolio reviews to its Risk Management Committee.",
+ "obligations": [
+  {
+   "title": "Adopt a Board approved Investment Policy",
+   "plain": "The Board approves a full Investment Policy covering how the bank invests, its prudential limits and its risk management.",
+   "paras": [
+    "6",
+    "16"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall adopt a comprehensive Investment Policy duly approved by the Board."
+  },
+  {
+   "title": "Analyse investment proposals like loans",
+   "plain": "Every investment proposal gets the same credit risk analysis as a loan proposal.",
+   "paras": [
+    "23"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Investment proposals shall be subjected to the same degree of credit risk analysis as any loan proposal."
+  },
+  {
+   "title": "Check defaulter lists before investing",
+   "plain": "Look at the defaulter lists from credit information companies and CRILC when deciding on an investment.",
+   "paras": [
+    "24"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall refer to the list of defaulters obtained from Credit Information Companies and Central Repository of Information on Large Credits (CRILC) while taking investment decisions."
+  },
+  {
+   "title": "Do your own credit rating",
+   "plain": "Do an internal credit analysis and rating even for rated issues, and don't rely only on outside rating agencies.",
+   "paras": [
+    "25"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank shall undertake its own internal credit analysis and credit rating even in respect of rated issues and shall not entirely rely on the ratings of external credit rating agencies."
+  },
+  {
+   "title": "Hold investments only in demat form",
+   "plain": "All securities, privately placed or not, must be held in dematerialised form.",
+   "paras": [
+    "28"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall hold its investments in securities, privately placed or otherwise, only in dematerialized form."
+  },
+  {
+   "title": "Classify every investment as HTM, AFS or FVTPL",
+   "plain": "Put each investment into HTM, AFS or FVTPL at or before buying it and record the decision. Own subsidiaries, joint ventures and associates are held separately.",
+   "paras": [
+    "32",
+    "41"
+   ],
+   "due": "At or before purchase",
+   "priority": "High",
+   "quote": "A bank shall classify its entire investment portfolio (except investments in its own subsidiaries, joint ventures, and associates) under three categories, viz., Held to Maturity (HTM), Available for Sale (AFS), and Fair Value through Profit and Loss (FVTPL)."
+  },
+  {
+   "title": "Fair value HFT holdings daily",
+   "plain": "Value all Held for Trading instruments every day and put the change through profit and loss. HFT policies need at least a yearly internal audit.",
+   "paras": [
+    "40"
+   ],
+   "due": "Daily",
+   "priority": "High",
+   "quote": "A bank shall fair value daily all HFT instruments and recognise any valuation change in the Profit and Loss Account."
+  },
+  {
+   "title": "Record investments at fair value when bought",
+   "plain": "Measure every investment at fair value on day one. A Level 3 day one loss is booked at once, while a Level 3 day one gain is deferred.",
+   "paras": [
+    "42",
+    "45",
+    "46"
+   ],
+   "due": "At purchase",
+   "priority": "Medium",
+   "quote": "A bank shall measure all investments at fair value on initial recognition."
+  },
+  {
+   "title": "Fair value AFS holdings at least quarterly",
+   "plain": "Value AFS securities at least every quarter and take the gains and losses to the AFS Reserve.",
+   "paras": [
+    "49",
+    "50"
+   ],
+   "due": "At least quarterly",
+   "priority": "High",
+   "quote": "A bank shall fair value securities classified under AFS at least on a quarterly basis, if not more frequently."
+  },
+  {
+   "title": "Test subsidiary investments for impairment quarterly",
+   "plain": "Check investments in subsidiaries, associates and joint ventures for impairment at least each quarter, using an independent registered valuer where needed.",
+   "paras": [
+    "63",
+    "64"
+   ],
+   "due": "At least quarterly",
+   "priority": "Medium",
+   "quote": "A bank shall evaluate investments in subsidiaries, associates, or joint ventures for impairment at least on a quarterly, if not more frequent basis."
+  },
+  {
+   "title": "Get Board and RBI approval to reclassify",
+   "plain": "Moving investments between HTM, AFS and FVTPL needs the Board's approval and prior approval from RBI's Department of Supervision.",
+   "paras": [
+    "65"
+   ],
+   "due": "Before any reclassification",
+   "priority": "High",
+   "quote": "A bank shall not reclassify investments between categories (viz., HTM, AFS, and FVTPL) without the approval of its Board. In addition, such reclassification shall also require the prior approval of the Department of Supervision (DoS), RBI."
+  },
+  {
+   "title": "Keep HTM sales within 5% a year",
+   "plain": "HTM sales follow a Board policy and are disclosed. Sales above 5% of the opening HTM value in a year need RBI's prior approval, and the profit goes to the Capital Reserve.",
+   "paras": [
+    "68",
+    "69",
+    "70",
+    "71"
+   ],
+   "due": "Each financial year",
+   "priority": "High",
+   "quote": "In any financial year, the carrying value of investments sold out of HTM shall not exceed five per cent of the opening carrying value of the HTM portfolio."
+  },
+  {
+   "title": "Disclose the fair value hierarchy",
+   "plain": "Disclose investments by fair value Level 1, 2 and 3 in the financial statements, starting with the year ending March 31, 2026.",
+   "paras": [
+    "85"
+   ],
+   "due": "From FY ending March 31, 2026",
+   "priority": "Medium",
+   "quote": "effective from the audited financial statements for the financial year ending March 31, 2026, onwards"
+  },
+  {
+   "title": "No dividends from Level 3 gains",
+   "plain": "Don't pay dividends from net unrealised Level 3 gains in profit and loss, and deduct those gains from CET1. The same applies to Level 3 derivatives.",
+   "paras": [
+    "86",
+    "110"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall not pay dividends out of net unrealised gains recognised in the Profit and Loss Account arising on fair valuation of Level 3 investments on its Balance Sheet."
+  },
+  {
+   "title": "Book G-sec deals on settlement date",
+   "plain": "Reflect every G-sec deal, repo or outright, in the investment account the same day, and use settlement date accounting.",
+   "paras": [
+    "88"
+   ],
+   "due": "Same day",
+   "priority": "Medium",
+   "quote": "A bank shall follow ‘Settlement Date’ accounting for recording purchase and sale of transactions in Government Securities."
+  },
+  {
+   "title": "Cap unlisted non-SLR at 10%",
+   "plain": "Invest in listed non-SLR debt by default. Unlisted non-SLR securities may not exceed 10% of total non-SLR investments as at the previous March 31, with an extra 10% only for infrastructure securitisation notes and ARC bonds.",
+   "paras": [
+    "89"
+   ],
+   "due": "Ongoing, against March 31 base",
+   "priority": "High",
+   "quote": "The carrying amount of a bank’s investment in unlisted non-SLR securities shall not exceed 10 per cent of the carrying amount (i.e., value carried to the Balance Sheet) of its total investment in non-SLR securities as at the end (i.e., 31st March) of the previous financial year."
+  },
+  {
+   "title": "Avoid unrated, short and zero coupon bonds",
+   "plain": "Don't invest in unrated non-SLR securities (except infrastructure bonds within the 10% limit), in non-SLR securities under one year (except CPs, CDs and short NCDs), or in long zero or low coupon corporate bonds without a sinking fund.",
+   "paras": [
+    "89"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall not invest in unrated non-SLR securities."
+  },
+  {
+   "title": "Cap liquid mutual fund investments at 10% of net worth",
+   "plain": "Total investment in liquid and short term debt mutual fund schemes may not exceed 10% of net worth at the end of the previous year.",
+   "paras": [
+    "89"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "The total investment by bank in liquid / short term debt schemes (by whatever name called) of mutual funds with weighted average maturity of portfolio of not more than one year, shall be subject to a prudential cap of 10 per cent of its net worth as at the end of the previous financial year."
+  },
+  {
+   "title": "Follow limits on other banks' infrastructure bonds",
+   "plain": "Per issue, hold the lower of 2% of own Tier 1 capital or 5% of the issue. In total, stay within 10% of non-SLR investments, and never hold your own bonds.",
+   "paras": [
+    "89"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The investment in a specific issue of such bonds shall be capped at lower of the two per cent of the investing bank’s Tier 1 Capital or five per cent of the issue size"
+  },
+  {
+   "title": "Report OTC corporate bond trades in 15 minutes",
+   "plain": "Report secondary market OTC trades in corporate bonds and securitisation notes on a recognised stock exchange within 15 minutes, and settle them through a SEBI recognised clearing corporation.",
+   "paras": [
+    "89"
+   ],
+   "due": "Within 15 minutes of trade",
+   "priority": "High",
+   "quote": "All the secondary market Over-the-Counter (OTC) trades in corporate bonds and securitisation notes shall be reported within 15 minutes of the trade on any of the recognised stock exchanges"
+  },
+  {
+   "title": "File private placement documents with a credit bureau",
+   "plain": "For privately placed debt, file all offer documents with an RBI registered credit information company and report any default on it to all of them.",
+   "paras": [
+    "89"
+   ],
+   "due": "On investment and on default",
+   "priority": "Medium",
+   "quote": "In case of private placement of debt, the investing bank shall file a copy of all offer documents with an RBI registered Credit Information Company (CIC)."
+  },
+  {
+   "title": "Board reviews non-SLR investments quarterly",
+   "plain": "The Board, or its Risk Management Committee from October 1, 2026, reviews non-SLR business, limit compliance, rating moves and non-performing investments at least every quarter.",
+   "paras": [
+    "12",
+    "89"
+   ],
+   "due": "At least quarterly",
+   "priority": "High",
+   "quote": "The Board shall also review the following aspects of non-SLR investments at least on quarterly intervals"
+  },
+  {
+   "title": "Separate trading, settlement, control and accounting",
+   "plain": "Keep these four functions clearly apart, and prepare a serially numbered deal slip for every transaction.",
+   "paras": [
+    "90"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "There shall be a clear functional separation of (a) trading, (b) settlement, (c) monitoring and control, and (d) accounting."
+  },
+  {
+   "title": "Reconcile G-sec balances monthly",
+   "plain": "Reconcile the investment book at least quarterly, and reconcile G-sec balances with the Public Debt Office at least monthly, checked by internal audit.",
+   "paras": [
+    "90"
+   ],
+   "due": "Monthly",
+   "priority": "High",
+   "quote": "Balances of Government securities as per bank's books shall be reconciled at least at monthly intervals with the balances in the books of the Public Debt Office (PDO)."
+  },
+  {
+   "title": "Report transactions to top management weekly",
+   "plain": "Send top management a weekly report on securities transactions, SGL bouncing and a review of the period's investment deals.",
+   "paras": [
+    "90"
+   ],
+   "due": "Weekly",
+   "priority": "Medium",
+   "quote": "A system shall be put in place for reporting transactions to Top Management, on a weekly basis which shall include the details of transactions in securities, details of SGL bouncing, and a review of investment transactions undertaken during the period."
+  },
+  {
+   "title": "Keep a broker panel reviewed yearly",
+   "plain": "Top management approves a panel of brokers, reviewed at least yearly. Each broker is limited to 5% of the year's broker deals, and any breach is recorded and reported to the Board.",
+   "paras": [
+    "91"
+   ],
+   "due": "Yearly",
+   "priority": "Medium",
+   "quote": "A bank shall, subject to approval of its Top Management, prepare a panel of approved brokers which shall be reviewed annually or more often if so warranted."
+  },
+  {
+   "title": "Use no brokers between banks",
+   "plain": "Don't use brokers in inter-bank deals, except through members of a recognised stock exchange, and never let brokers settle deals.",
+   "paras": [
+    "91"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank shall not engage the services of any broker in inter-bank transactions."
+  },
+  {
+   "title": "Send the half yearly review to RBI",
+   "plain": "The half yearly portfolio review as of March 31 and September 30 goes to the Board by end-May and end-November, and a copy goes to RBI's Department of Supervision by June 15 and December 15.",
+   "paras": [
+    "14",
+    "92"
+   ],
+   "due": "June 15 and December 15",
+   "priority": "High",
+   "quote": "A copy of the half yearly review reports put up to the bank’s Board for March 31st and September 30th shall be forwarded to the DoS, RBI by June 15th and December 15th respectively"
+  },
+  {
+   "title": "Audit treasury and broker business monthly",
+   "plain": "Concurrent auditors audit treasury and broker business and report to the Chief Executive every month.",
+   "paras": [
+    "92"
+   ],
+   "due": "Monthly",
+   "priority": "Medium",
+   "quote": "The business done through brokers shall be audited by the same concurrent auditors who audit the treasury operations of the bank, and the audit report shall be included in their monthly report to the Chief Executive of the bank"
+  },
+  {
+   "title": "Audit Committee reviews capital market exposure",
+   "plain": "The Audit Committee of the Board reviews total capital market exposure at every meeting and keeps the Board informed.",
+   "paras": [
+    "92"
+   ],
+   "due": "Every ACB meeting",
+   "priority": "Medium",
+   "quote": "The Audit Committee of the Board (ACB) shall review in every meeting the total fund based and non-fund based capital market exposure of bank"
+  },
+  {
+   "title": "File the yearly reconciliation statement",
+   "plain": "Send RBI an auditor certified statement reconciling investments within one month of the year end.",
+   "paras": [
+    "93"
+   ],
+   "due": "Within one month of year end",
+   "priority": "High",
+   "quote": "The statement shall be submitted to DoS, RBI, within one month from the close of the financial year."
+  },
+  {
+   "title": "Treat bad investments like bad loans",
+   "plain": "Classify an investment as non-performing on the same rules as advances, stop accruing income on it, and provide the higher of the loan provision or the depreciation.",
+   "paras": [
+    "98",
+    "100",
+    "101"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall not accrue any income on NPIs."
+  },
+  {
+   "title": "Move the old IFR balance to reserves",
+   "plain": "The Investment Fluctuation Reserve has ended. Transfer the balance as on May 17, 2026 below the line to statutory or general reserve or profit and loss balance.",
+   "paras": [
+    "104"
+   ],
+   "due": "One time, from May 18, 2026",
+   "priority": "Medium",
+   "quote": "The balance in the IFR as on May 17, 2026, shall be transferred ‘below the line’ to Statutory Reserve, General Reserve, or Balance of Profit & Loss Account."
+  },
+  {
+   "title": "Account for and disclose derivatives",
+   "plain": "Follow the ICAI guidance note on derivatives (except its paragraph 63), and disclose derivatives by fair value Level 1, 2 and 3.",
+   "paras": [
+    "108",
+    "109"
+   ],
+   "due": "With financial statements",
+   "priority": "Medium",
+   "quote": "A bank shall categorize its derivatives portfolio into three fair value hierarchies, viz., Level 1, Level 2, and Level 3 as defined in paragraph 4 above and disclose the same in the notes to accounts of its financial statements"
+  }
+ ],
+ "penalties": [
+  {
+   "text": "This direction does not set out its own penalties. It is issued under Section 35A of the Banking Regulation Act, 1949, so failing to follow it can lead to action by RBI under that Act.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "If unlisted securities expected to list within a year do not list and the bank then breaches the 10% unlisted limit, it may make no further non-SLR investments, primary or secondary, until it is back within the limit.",
+   "paras": [
+    "89"
+   ]
+  },
+  {
+   "text": "Net unrealised gains on Level 3 investments and derivatives taken to profit and loss are deducted from CET1 capital and cannot be paid out as dividends.",
+   "paras": [
+    "86",
+    "110"
+   ]
+  },
+  {
+   "text": "Penalties already incurred under the repealed instructions still stand and can be imposed as if they had not been repealed.",
+   "paras": [
+    "112"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,479 @@
+{
+ "code": "md-13063",
+ "summary": [
+  "These directions set out how a Local Area Bank must treat its customers, from branch service and basic accounts to deposits, lockers, claims of deceased customers, loans and recovery.",
+  "The Board, or a committee it delegates to, must approve the main customer policies, such as service charges, lockers, doorstep banking, claim settlement, penal charges and the microfinance fair practices code.",
+  "Every bank must offer a Basic Savings Bank Deposit account with no minimum balance and at least four free withdrawals a month, and must convert a savings account to one within seven days of a written request.",
+  "Inoperative accounts must be reviewed every year, reactivated free within three working days, and never charged for a low balance.",
+  "Claims of deceased customers must be settled within 15 calendar days of getting all documents, with simple paperwork up to Rs 15 lakh.",
+  "Loans need a Key Facts Statement, penal charges instead of penal interest, no prepayment charges on floating rate personal loans, and return of property documents within 30 days of full repayment.",
+  "Delays in locker claims, property documents or pledged gold and silver cost the bank Rs 5,000 for each day of delay."
+ ],
+ "whatChanged": "Updated as on October 1, 2026. From April 1, 2026 the Basic Savings Bank Deposit account rules (paras 18 to 24) were replaced by the Amendment Directions of December 4, 2025, and the new rules on settling claims of deceased customers apply from the same date. From July 1, 2026 a new section on banking services in calamity-hit areas (paras 26A to 26D) was added by the Amendment Directions of April 29, 2026. From October 1, 2026 many Board approvals can be given by a Board committee instead, under the Governance Amendment Directions dated July 14, 2026.",
+ "obligations": [
+  {
+   "title": "Get service charges approved and keep them reasonable",
+   "plain": "Service charges must be approved by the Board or a delegated committee, be close to the real cost of the service, and must not penalise customers with few transactions.",
+   "paras": [
+    "17"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "These charges shall be reasonable and not out of line with the average cost of providing these services."
+  },
+  {
+   "title": "Keep branches open the minimum public hours",
+   "plain": "Branches must serve the public at least four hours on weekdays and two hours on Saturdays, and give notice before closing on a day that is not a public holiday.",
+   "paras": [
+    "7",
+    "9"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "An LAB shall normally function for public transactions at least for four hours on weekdays and two hours on Saturdays in the larger interest of public and trading community."
+  },
+  {
+   "title": "Offer a Basic Savings Bank Deposit account to everyone",
+   "plain": "Every customer must be able to open a basic savings account with no minimum balance, no opening deposit, and free cash deposits, cheque book, ATM card, internet and mobile banking and passbook.",
+   "paras": [
+    "18",
+    "18A",
+    "19",
+    "21"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Every LAB shall offer a BSBD account which shall be considered a normal banking service available to all."
+  },
+  {
+   "title": "Allow at least four free withdrawals a month in basic accounts",
+   "plain": "Basic account holders get at least four free withdrawals a month, including ATM use. Digital payments such as UPI, NEFT and IMPS do not count as withdrawals.",
+   "paras": [
+    "18(8)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Digital payment transactions excluding ATM transactions, i.e., Point of Sale transfers, NEFT, RTGS, UPI, IMPS, etc., shall not be counted as withdrawals for this purpose."
+  },
+  {
+   "title": "Convert a savings account to a basic account within seven days",
+   "plain": "When a customer asks in writing, convert their savings account to a basic account within seven days, and offer the option through digital channels too.",
+   "paras": [
+    "22"
+   ],
+   "due": "Within seven days of the written request",
+   "priority": "Medium",
+   "quote": "The LAB shall convert the existing savings bank account to a BSBD account within seven days of receipt of request in writing from the customer for such conversion."
+  },
+  {
+   "title": "Take a declaration that the customer has no other basic account",
+   "plain": "A person may hold only one basic account. Get a declaration before opening or converting one.",
+   "paras": [
+    "23"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The holder of a BSBD account shall not be eligible to open another BSBD account in the same LAB or any other bank."
+  },
+  {
+   "title": "Offer doorstep banking to senior citizens and differently abled persons",
+   "plain": "Have a policy on doorstep banking, publish the branches that offer it and the charges, and report progress to the Customer Service Committee every quarter.",
+   "paras": [
+    "26"
+   ],
+   "due": "Every quarter",
+   "priority": "Medium",
+   "quote": "The list of branches offering such doorstep banking services shall be displayed / updated on the LAB’s website regularly."
+  },
+  {
+   "title": "Keep calamity-hit branches running",
+   "plain": "Branches hit by a declared calamity may work from temporary premises. RBI approval is needed beyond 30 days. ATM services must be restored quickly and fees may be waived for up to a year.",
+   "paras": [
+    "26A",
+    "26B",
+    "26C",
+    "26D"
+   ],
+   "due": "RBI approval needed beyond 30 days",
+   "priority": "Medium",
+   "quote": "An LAB shall take immediate action for restoration of ATM services at the earliest."
+  },
+  {
+   "title": "Never let a minor's account go overdrawn",
+   "plain": "Minors can open accounts through a guardian, or on their own from age 10, but the account must always stay in credit.",
+   "paras": [
+    "30",
+    "31",
+    "34"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An LAB shall ensure that accounts of minors, whether operated independently or through a guardian, are not allowed to be overdrawn and that they always remain in credit balance."
+  },
+  {
+   "title": "Review inactive accounts every year and warn customers",
+   "plain": "Review accounts with no customer transaction for over a year, and tell customers that the account will become inoperative after another year without use.",
+   "paras": [
+    "36",
+    "37",
+    "38"
+   ],
+   "due": "Every year",
+   "priority": "High",
+   "quote": "An LAB shall undertake at least an annual review in respect of accounts, where there is no customer-induced transaction for more than a year."
+  },
+  {
+   "title": "Reactivate inoperative accounts within three working days",
+   "plain": "Let customers update KYC at any branch to reactivate an account, use maker-checker, send an alert once it is active, and finish within three working days. No charge may be levied.",
+   "paras": [
+    "48",
+    "50",
+    "51",
+    "54"
+   ],
+   "due": "Within three working days of a complete application",
+   "priority": "High",
+   "quote": "The LAB shall process requests for activation of inoperative account / unclaimed deposits within three working days from the receipt of the complete application."
+  },
+  {
+   "title": "Do not charge minimum balance penalties on inoperative accounts",
+   "plain": "An account classified as inoperative must not be charged for not keeping the minimum balance.",
+   "paras": [
+    "53"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An LAB shall not levy penal charges for non-maintenance of minimum balances in any account that is classified as an inoperative account."
+  },
+  {
+   "title": "Publish unclaimed deposits on the website every month",
+   "plain": "List unclaimed deposits moved to the DEA Fund on the website with a name and address search, updated at least monthly, without showing account numbers or balances.",
+   "paras": [
+    "55"
+   ],
+   "due": "At least monthly",
+   "priority": "Medium",
+   "quote": "An LAB shall host the details of unclaimed deposits (only name, address (without PIN code) and Unclaimed Deposit Reference Number (UDRN)), which have been transferred to DEA Fund of Reserve Bank on its website, which shall be updated regularly, at least on a monthly basis."
+  },
+  {
+   "title": "Block debits in inoperative accounts until the customer reactivates",
+   "plain": "No debit is allowed in an inoperative account until the customer reactivates it, and customer data in such accounts must be protected.",
+   "paras": [
+    "56",
+    "57"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An LAB shall not allow any debit transaction in an inoperative account unless there is a customer-induced activation as per the procedure mentioned in paragraphs 48 to 51 above."
+  },
+  {
+   "title": "Run a transparent locker waitlist",
+   "plain": "Keep a branch-wise list of vacant lockers and a waitlist in the system, acknowledge every application and give a waitlist number.",
+   "paras": [
+    "60",
+    "65"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The LAB shall acknowledge the receipt of all applications for allotment of locker and provide a waitlist number to the customers, if the lockers are not available for allotment."
+  },
+  {
+   "title": "Use a fair locker agreement",
+   "plain": "Every locker hirer must sign a stamped agreement, based on the IBA model, with no unfair terms. A copy goes to the customer.",
+   "paras": [
+    "66",
+    "67",
+    "68"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The LAB shall ensure that any unfair terms or conditions are not incorporated in its locker agreements."
+  },
+  {
+   "title": "Alert customers after every locker visit",
+   "plain": "Send an email and SMS the same day confirming the date and time of each locker operation and how to complain about unauthorised access.",
+   "paras": [
+    "79",
+    "81"
+   ],
+   "due": "Before the end of the day of operation",
+   "priority": "High",
+   "quote": "An LAB shall send an email and SMS alert to the registered email address and mobile number of the customer before the end of the day as a positive confirmation intimating the date and time of the locker operation and the redressal mechanism available in case of unauthorised locker access."
+  },
+  {
+   "title": "Keep locker room CCTV footage for 180 days",
+   "plain": "Secure the locker area, control access and keep CCTV recordings for at least 180 days, or until any complaint or police case is settled.",
+   "paras": [
+    "73",
+    "74"
+   ],
+   "due": "At least 180 days",
+   "priority": "Medium",
+   "quote": "As per its internal security policy, the LAB may cover the entry and exit of the strong room and the common areas of operation under CCTV camera and preserve its recording for a period of not less than 180 days."
+  },
+  {
+   "title": "Follow due process before breaking open a locker",
+   "plain": "A locker can be broken open after three years of unpaid rent or seven years without use, but only after notice, in front of witnesses, on video, with an inventory.",
+   "paras": [
+    "93",
+    "94",
+    "95",
+    "98"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The locker shall be broken open in the presence of an officer of an LAB and two independent witnesses."
+  },
+  {
+   "title": "Do not sell insurance for locker contents",
+   "plain": "The bank must not offer any insurance product to locker hirers for the contents of their locker.",
+   "paras": [
+    "104"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The LAB shall under no circumstances offer, directly or indirectly, any insurance product to its locker hirers for insurance of locker contents."
+  },
+  {
+   "title": "Never refuse an account because the customer skips nomination",
+   "plain": "Explain nomination when an account is opened. If the customer declines, take a written declaration and open the account anyway.",
+   "paras": [
+    "111",
+    "112",
+    "113"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Under no circumstances shall a prospective customer be denied or delayed in opening an account solely on the ground of refusal to make a nomination, provided all other requirements for account opening are satisfactorily met."
+  },
+  {
+   "title": "Acknowledge nomination forms within three working days",
+   "plain": "Acknowledge every nomination, cancellation or change within three working days, and give written reasons within the same time if it is rejected.",
+   "paras": [
+    "117",
+    "119",
+    "120"
+   ],
+   "due": "Within three working days",
+   "priority": "Medium",
+   "quote": "Such acknowledgement shall be given to the customers within three working days of receiving the forms of registration, cancellation and / or variation of nomination, irrespective of whether the same is asked for by the customers."
+  },
+  {
+   "title": "Show nomination status on passbooks and deposit receipts",
+   "plain": "Print Nomination Registered and the nominee's name on the passbook, statement and term deposit receipt.",
+   "paras": [
+    "121",
+    "122"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "An LAB shall record the status regarding registration of nomination on the face of the passbook / statement of account and TDR, with the legend \"Nomination Registered\"."
+  },
+  {
+   "title": "Pay nominees without asking for succession papers",
+   "plain": "When there is a nominee or survivor, pay against a claim form, death certificate and ID only. Do not ask for a succession certificate, probate or indemnity bond.",
+   "paras": [
+    "130"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Therefore, in such cases, while making payment to the nominee(s) / survivor(s) of the deceased depositor(s), the LAB shall not insist on production of legal documents such as Succession Certificate, Letter of Administration, Probate of Will, etc., or seek any bond of indemnity / surety from the nominee(s) / survivor(s) / third-party, irrespective of the amount standing to the credit of the deceased account holder(s)."
+  },
+  {
+   "title": "Use the simple claim process up to Rs 15 lakh",
+   "plain": "Where there is no nominee, no Will and no dispute, settle claims up to Rs 15 lakh, or a higher limit the bank sets, on standard forms without court papers or a third-party surety.",
+   "paras": [
+    "127(3)",
+    "131",
+    "132",
+    "133"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "No bond of surety from a third-party shall be obtained in case of claims up to the threshold limit."
+  },
+  {
+   "title": "Settle deposit claims of deceased customers within 15 days",
+   "plain": "Settle a deceased customer's deposit claim within 15 calendar days of receiving all documents. Standard forms must be available at all branches and on the website.",
+   "paras": [
+    "160",
+    "163",
+    "165"
+   ],
+   "due": "Within 15 calendar days of all documents",
+   "priority": "High",
+   "quote": "An LAB shall settle a claim in respect of deposit accounts of a deceased customer within a period not exceeding 15 calendar days from the date of receipt of all the required documents associated with the claim."
+  },
+  {
+   "title": "Process locker claims of deceased customers within 15 days",
+   "plain": "Within 15 calendar days of all documents, process a deceased customer's locker or safe custody claim and fix a date for the inventory.",
+   "paras": [
+    "164",
+    "166"
+   ],
+   "due": "Within 15 calendar days of all documents",
+   "priority": "High",
+   "quote": "In case of safe deposit locker / articles in safe custody, an LAB shall, within 15 calendar days of receipt of all the required documents, process the claim and communicate with the claimant(s) for fixing the date for making inventory of the locker / articles in safe custody."
+  },
+  {
+   "title": "Allow penalty-free early closure of deposits on death",
+   "plain": "The account opening form must say that term deposits can be closed early without penalty if the depositor dies, even in a lock-in period.",
+   "paras": [
+    "140"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An LAB shall incorporate a clause in the account opening form itself to the effect that in the event of death of the depositor, premature termination of term deposits would be allowed without any penal charge, even if the deposit is within the lock-in-period."
+  },
+  {
+   "title": "Give a Key Facts Statement before every retail and MSME loan",
+   "plain": "Give borrowers a Key Facts Statement in their language with the annual percentage rate and repayment schedule. Fees not shown in it cannot be charged without consent.",
+   "paras": [
+    "170"
+   ],
+   "due": "Valid at least three working days",
+   "priority": "High",
+   "quote": "Any fees, charges, etc. which are not mentioned in the KFS, cannot be charged by the LAB to the borrower at any stage during the term of the loan, without explicit consent of the borrower."
+  },
+  {
+   "title": "Use penal charges, not penal interest",
+   "plain": "Charge reasonable penal charges for breaking loan terms, under a Board approved policy, and never add penal interest to the loan rate or charge interest on penal charges.",
+   "paras": [
+    "171(1)",
+    "171(3)",
+    "171(6)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Penalty, if charged, for non-compliance of material terms and conditions of loan contract by the borrower shall be treated as ‘penal charges’ and shall not be levied in the form of ‘penal interest’ that is added to the rate of interest charged on the advances."
+  },
+  {
+   "title": "Do not charge prepayment fees on floating rate personal loans",
+   "plain": "For loans sanctioned or renewed from January 1, 2026, individuals with floating rate loans for non-business purposes pay no prepayment charge. Any charge on other loans must be disclosed upfront.",
+   "paras": [
+    "172(1)",
+    "172(7)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "For all floating rate loans granted for purposes other than business to individuals, with or without co-obligant(s), an LAB shall not levy pre-payment charges."
+  },
+  {
+   "title": "Return property documents within 30 days of full repayment",
+   "plain": "Release original property documents and remove charges within 30 days of full repayment, at the branch the borrower prefers, and say so in the sanction letter.",
+   "paras": [
+    "173",
+    "174",
+    "175",
+    "177"
+   ],
+   "due": "Within 30 days of full repayment",
+   "priority": "High",
+   "quote": "An LAB shall release all the original movable / immovable property documents and remove charges registered with any registry within a period of 30 days after full repayment / settlement of the loan account."
+  },
+  {
+   "title": "Return pledged gold and silver within seven working days",
+   "plain": "Release pledged gold or silver the same day, and never later than seven working days after full repayment, checked against the assay certificate.",
+   "paras": [
+    "196",
+    "197",
+    "207"
+   ],
+   "due": "Within seven working days of full repayment",
+   "priority": "High",
+   "quote": "An LAB shall release or return the pledged eligible collateral held as security to the borrower(s) / legal heir(s) on the same day but in any case, not exceeding a maximum period of seven working days upon full repayment or settlement of the loan."
+  },
+  {
+   "title": "Auction gold and silver fairly",
+   "plain": "Give notice before auction, advertise in two newspapers, set a reserve price of at least 90 per cent of current value, and refund any surplus within seven working days.",
+   "paras": [
+    "198",
+    "199",
+    "201",
+    "204"
+   ],
+   "due": "Surplus refund within seven working days",
+   "priority": "Medium",
+   "quote": "An LAB shall declare a reserve price for the gold and silver collateral at the time of auction, which shall not be less than 90 per cent of its current value."
+  },
+  {
+   "title": "Review unclaimed gold and silver every six months",
+   "plain": "Gold or silver left more than two years after repayment is unclaimed. Trace the owners and report to the Customer Service Committee or Board every six months.",
+   "paras": [
+    "209",
+    "210"
+   ],
+   "due": "Every six months",
+   "priority": "Medium",
+   "quote": "A report on unclaimed gold and silver collateral shall be put up to the Customer Service Committee or the Board, as the case may be, at half-yearly intervals for a review."
+  },
+  {
+   "title": "Treat microfinance borrowers fairly",
+   "plain": "Adopt a fair practices code, give a loan card in the borrower's language, charge no prepayment fee and charge late fees only on the overdue amount.",
+   "paras": [
+    "214",
+    "216",
+    "219"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "There shall be no pre-payment charges levied on microfinance loans."
+  },
+  {
+   "title": "Do not harass borrowers when recovering loans",
+   "plain": "No threats, abuse or public shaming. Do not call borrowers before 8 a.m. or after 7 p.m., or before 9 a.m. or after 6 p.m. for microfinance loans.",
+   "paras": [
+    "229",
+    "236"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An LAB or its agent shall not engage in any harsh methods towards recovery."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "This direction does not set out a separate fine. It is issued under Sections 21, 35A, 45ZC(3) and 45ZE(4) of the Banking Regulation Act, 1949, so failing to follow it can lead to action by RBI under that Act.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "If a deceased customer's deposit claim is not settled within 15 days through the bank's fault, it must pay interest of at least the Bank Rate plus 4 per cent a year on the amount for the period of delay.",
+   "paras": [
+    "165"
+   ]
+  },
+  {
+   "text": "If the bank misses the 15-day timeline for a deceased customer's locker or safe custody claim, it must pay the claimant Rs 5,000 for each day of delay.",
+   "paras": [
+    "166"
+   ]
+  },
+  {
+   "text": "If the bank is at fault for not releasing property documents within 30 days of full repayment, it must pay the borrower Rs 5,000 for each day of delay. If the documents are lost, it must also bear the cost of copies.",
+   "paras": [
+    "177",
+    "178"
+   ]
+  },
+  {
+   "text": "If the bank is at fault for a delay in returning pledged gold or silver beyond seven working days, it must pay Rs 5,000 for each day of delay.",
+   "paras": [
+    "207"
+   ]
+  },
+  {
+   "text": "If locker contents are lost through fire, theft, burglary, building collapse or employee fraud, the bank is liable for an amount equal to 100 times the annual locker rent.",
+   "paras": [
+    "102"
+   ]
+  },
+  {
+   "text": "Penalties already incurred under the repealed instructions still stand and can be imposed as if they had not been repealed.",
+   "paras": [
+    "241"
+   ]
+  }
+ ]
+}

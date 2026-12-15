@@ -1,0 +1,213 @@
+{
+ "code": "md-13070",
+ "summary": [
+  "These directions set how a local area bank manages its assets and liabilities, so it can meet cash needs on time and knows how interest rate changes affect its earnings and net worth.",
+  "They apply to all local area banks and took effect on the date of issue, November 28, 2025.",
+  "The Board owns risk management, sets limits for liquidity, interest rate, foreign exchange and equity price risk, and names a committee to oversee the system. An ALCO headed by the CEO runs it day to day.",
+  "Liquidity is tracked daily in a structural liquidity statement. Net cumulative negative mismatches may not exceed 5%, 10%, 15% and 20% of outflows for next day, 2 to 7 days, 8 to 14 days and 15 to 28 days.",
+  "Inter-bank liabilities are capped at 200% of net worth, or 300% for a bank with a capital ratio of at least 11.25%.",
+  "Interest rate risk is measured with traditional gap analysis in a monthly interest rate sensitivity statement, within Board approved gap and earnings at risk limits.",
+  "The liquidity statement goes to RBI every fortnight and the interest rate statement every month."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Board sets risk limits",
+   "plain": "Have the Board own risk management and set limits for liquidity, interest rate, foreign exchange and equity price risks.",
+   "paras": [
+    "6",
+    "7"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Board shall set limits for liquidity, interest rate, foreign exchange, and equity price risks."
+  },
+  {
+   "title": "Name a committee to oversee ALM",
+   "plain": "Have the Board set up a Management Committee or other committee to oversee the ALM system and review how it works from time to time.",
+   "paras": [
+    "8"
+   ],
+   "due": "Periodically",
+   "priority": "Medium",
+   "quote": "The Board shall constitute a Management Committee of the Board or any other specific committee to oversee the implementation of the Asset Liability Management (ALM) system and review its functioning periodically."
+  },
+  {
+   "title": "Approve mismatch limits beyond 28 days",
+   "plain": "Get Board approval for internal limits on cumulative mismatches in all time buckets beyond 28 days, based on the bank's own asset and liability profile.",
+   "paras": [
+    "9",
+    "27"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Board shall approve the internal prudential limits for cumulative mismatches (running total) across all time buckets beyond 1-28 days of the structural liquidity statement (SLS)."
+  },
+  {
+   "title": "Approve trading book parameters",
+   "plain": "Have the Board or ALCO approve the size, mix, holding period, cut loss and other limits of the trading book.",
+   "paras": [
+    "10"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The Board / Asset Liability Management Committee (ALCO) shall approve the volume, composition, holding / defeasance period, cut loss, and other parameters of the 'Trading Book'"
+  },
+  {
+   "title": "Approve gap and earnings at risk limits",
+   "plain": "Have the Board or Management Committee approve limits on interest rate gaps in each time bucket and a prudent level of earnings at risk or net interest margin.",
+   "paras": [
+    "11",
+    "12",
+    "42(2)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Board / Management Committee shall approve the prudential limits on 'Gaps' across individual time buckets for measurement of interest rate sensitivity."
+  },
+  {
+   "title": "Run an ALCO headed by the CEO",
+   "plain": "Set up an ALCO of top management, headed by the CEO, CMD or Executive Director, to keep to Board limits and decide funding and pricing, supported by an ALM support group.",
+   "paras": [
+    "19",
+    "20"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The CEO / CMD or the Executive Director of the bank shall head the ALCO."
+  },
+  {
+   "title": "Prepare the structural liquidity statement daily",
+   "plain": "Prepare the structural liquidity statement every day in the set format and time buckets, and put it up to the ALCO or top management.",
+   "paras": [
+    "23",
+    "25",
+    "46"
+   ],
+   "due": "Daily",
+   "priority": "High",
+   "quote": "A bank shall prepare the SLS on a daily basis and put up to ALCO / Top Management."
+  },
+  {
+   "title": "Keep short-term mismatches within limits",
+   "plain": "Keep net cumulative negative mismatches within 5%, 10%, 15% and 20% of cumulative outflows for next day, 2 to 7 days, 8 to 14 days and 15 to 28 days.",
+   "paras": [
+    "26"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The net cumulative negative mismatches during the Next day, 2-7 days, 8-14 days, and 15-28 days buckets shall not exceed 5 per cent, 10 per cent, 15 per cent, and 20 per cent of the cumulative cash outflows in the respective time buckets."
+  },
+  {
+   "title": "Place investments by residual maturity",
+   "plain": "Show SLR and other investments in the bucket of their residual maturity. Trading securities may go in the 1 to 90 day buckets by defeasance period.",
+   "paras": [
+    "28",
+    "29"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The investments in SLR securities and other investments shall be shown under respective maturity buckets, corresponding to the residual maturity."
+  },
+  {
+   "title": "Keep inter-bank liabilities within 200% of net worth",
+   "plain": "Keep fund-based inter-bank liabilities in India within 200% of last March's net worth, or 300% if the capital ratio was at least 11.25%. TREPS borrowing and refinance are excluded.",
+   "paras": [
+    "31"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "IBL of a bank shall not exceed 200 per cent of its Net Worth as on March 31 of the previous year."
+  },
+  {
+   "title": "Control dependence on wholesale deposits",
+   "plain": "If wholesale or large deposits are concentrated, have a policy to monitor these volatile liabilities in normal and stress times.",
+   "paras": [
+    "32"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank having high concentration of wholesale deposits or deposits in excess of threshold as approved by the Board shall frame suitable policies to monitor volatile liabilities and contain the liquidity risk arising out of excessive dependence on such deposits, both in normal and stress situations."
+  },
+  {
+   "title": "Manage currency mismatches",
+   "plain": "Manage mismatched currency positions. A bank with an AD licence must set gap limits and use value at risk for forward exposures.",
+   "paras": [
+    "33",
+    "34"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank with Authorised Dealer (AD) license shall set gap limits and also adopt Value at Risk (VaR) approach to measure the risk associated with forward exposures."
+  },
+  {
+   "title": "Measure interest rate risk with gap analysis",
+   "plain": "Measure interest rate risk with traditional gap analysis, grouping rate sensitive assets and liabilities into the set time buckets in the interest rate sensitivity statement.",
+   "paras": [
+    "37",
+    "39",
+    "40"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall use the Traditional Gap Analysis (TGA) to measure the IRR."
+  },
+  {
+   "title": "Send behavioural bucketing note to RBI",
+   "plain": "If the bank buckets items on its own behavioural studies instead of the benchmark, get ALCO or Board approval and send the approved note to RBI's supervision department.",
+   "paras": [
+    "13",
+    "43",
+    "44"
+   ],
+   "due": "When adopted",
+   "priority": "Medium",
+   "quote": "A copy of the note approved by the ALCO / Board shall be sent to the Department of Supervision (DoS), RBI."
+  },
+  {
+   "title": "Use internal transfer pricing",
+   "plain": "Run an internal transfer pricing model based on current market rates to manage margins and centralise interest rate risk.",
+   "paras": [
+    "45"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank shall implement scientifically evolved ITP model as part of the ALM system."
+  },
+  {
+   "title": "Prepare the interest rate statement monthly",
+   "plain": "Prepare the interest rate sensitivity statement every month for the ALCO, place it before the Board at its next meeting, and act on what it shows.",
+   "paras": [
+    "14",
+    "47"
+   ],
+   "due": "Monthly",
+   "priority": "High",
+   "quote": "For reporting INR rate sensitive assets, liabilities and off-balance sheet positions, the IRS statement shall be prepared on a monthly basis and submitted to the ALCO / Top Management."
+  },
+  {
+   "title": "File liquidity and rate statements with RBI",
+   "plain": "Send the structural liquidity statement to RBI on the first and third Wednesday of each month, and the interest rate sensitivity statement monthly.",
+   "paras": [
+    "48"
+   ],
+   "due": "Fortnightly and monthly",
+   "priority": "High",
+   "quote": "A bank shall submit SLS to DoS, RBI, on fortnightly basis (first and third Wednesday of every month) and IRS statement on a monthly basis."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "This direction does not set out its own penalties. It is issued under Section 35A of the Banking Regulation Act, 1949, so failing to follow it can lead to action by RBI under that Act.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "Penalties already incurred under the repealed instructions still stand and can be imposed as if they had not been repealed.",
+   "paras": [
+    "50"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,129 @@
+{
+ "code": "md-13324",
+ "summary": [
+  "This direction sets when local area banks may pay dividends on equity shares and how much they may pay. It takes effect from FY 2026-27.",
+  "To pay, a bank must meet its capital requirement at the end of the previous year and the current year, stay compliant after paying, have positive adjusted profit after tax, and face no restriction from RBI or another authority.",
+  "Adjusted profit after tax means the year's profit minus 50 per cent of net NPA on March 31.",
+  "The share of adjusted profit a bank can pay depends on its capital to risk-weighted assets ratio (CRAR) at the end of the previous year, from nothing at 9 per cent or below to 100 per cent above 21 per cent, but never more than 80 per cent of profit after tax.",
+  "Exceptional or extraordinary profit, profit that an auditor's modified opinion shows is overstated, and unrealised Level 3 fair value gains cannot fund a dividend.",
+  "Every dividend must be reported to RBI's Department of Supervision within a fortnight."
+ ],
+ "whatChanged": "It replaces the local area bank dividend directions of November 28, 2025, which Annex III lists as repealed.",
+ "obligations": [
+  {
+   "title": "Board to weigh four factors before a dividend",
+   "plain": "Before proposing a dividend, the board must consider NPA divergence found by RBI, the auditor's report, current and projected capital, and long term growth plans.",
+   "paras": [
+    "6"
+   ],
+   "due": "Before each dividend proposal",
+   "priority": "High",
+   "quote": "The Board of Directors while considering the proposal for declaration of dividend of a bank"
+  },
+  {
+   "title": "Meet capital requirements before and after paying",
+   "plain": "Be compliant with regulatory capital at the end of the previous year and the current year, and stay above the requirement after the payout.",
+   "paras": [
+    "7(1)",
+    "7(2)"
+   ],
+   "due": "Each dividend",
+   "priority": "High",
+   "quote": "The regulatory capital of the bank shall not fall below the applicable regulatory capital requirement even after the payment of dividend."
+  },
+  {
+   "title": "Have positive adjusted profit after tax",
+   "plain": "Profit after tax for the year, minus 50 per cent of net NPA on March 31, must be positive.",
+   "paras": [
+    "4(1)",
+    "7(3)"
+   ],
+   "due": "Each dividend",
+   "priority": "High",
+   "quote": "The bank shall have positive adjusted Profit After Tax (PAT) for the financial year for which the dividend is proposed."
+  },
+  {
+   "title": "Check there is no restriction on paying",
+   "plain": "Confirm that neither RBI nor any other authority has placed an explicit restriction on dividends.",
+   "paras": [
+    "7(4)"
+   ],
+   "due": "Each dividend",
+   "priority": "Medium",
+   "quote": "The bank shall not be under any explicit restrictions for declaration of dividends from the Reserve Bank or any other authority."
+  },
+  {
+   "title": "Keep the payout within the CRAR bucket and 80 per cent cap",
+   "plain": "Pay only the share of adjusted profit allowed for your CRAR bucket in Table 1, and never more than 80 per cent of profit after tax in total. Annex I has worked examples.",
+   "paras": [
+    "8",
+    "9"
+   ],
+   "due": "Each dividend",
+   "priority": "High",
+   "quote": "but in aggregate not exceeding 80% of the PAT for the period for which the dividend is being proposed."
+  },
+  {
+   "title": "Exclude extraordinary and overstated profit",
+   "plain": "Do not pay dividends out of exceptional or extraordinary income, or out of profit that the auditor's modified opinion shows is overstated.",
+   "paras": [
+    "10(1)",
+    "10(2)"
+   ],
+   "due": "Each dividend",
+   "priority": "Medium",
+   "quote": "Any exceptional and / or extra-ordinary profits / income shall not be available for payment of dividend."
+  },
+  {
+   "title": "Do not pay out of Level 3 fair value gains",
+   "plain": "Do not use net unrealised gains from fair valuing Level 3 instruments, including derivatives, to pay dividends.",
+   "paras": [
+    "10(3)"
+   ],
+   "due": "Each dividend",
+   "priority": "Medium",
+   "quote": "a bank shall not pay dividend out of net unrealised gains arising on fair valuation of Level 3 financial instruments (including derivatives)."
+  },
+  {
+   "title": "Follow the credit risk transfer rules for reversed provisions",
+   "plain": "Dividends from reversed excess provisions, and unrealised profit on transferring loans or government guaranteed security receipts, follow the Transfer and Distribution of Credit Risk Directions.",
+   "paras": [
+    "10(4)"
+   ],
+   "due": "Each dividend",
+   "priority": "Low",
+   "quote": "The prudential treatment of reversal of excess provision, dividend payment by a bank on reversal of such provisions and unrealized profits arising on account of transfer of loans and Security Receipts guaranteed by the Government of India"
+  },
+  {
+   "title": "Report each dividend to RBI within a fortnight",
+   "plain": "Send the Annex II report to RBI's Department of Supervision within a fortnight of declaring a dividend.",
+   "paras": [
+    "11"
+   ],
+   "due": "Within a fortnight of the dividend",
+   "priority": "High",
+   "quote": "The report shall be furnished to the Department of Supervision of the Reserve Bank within a fortnight of declaration of dividend."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "Not following these directions can lead to supervisory or enforcement action by RBI.",
+   "paras": [
+    "14"
+   ]
+  },
+  {
+   "text": "RBI can restrict dividends for a bank that does not comply with its laws or rules, and a bank that misses the eligibility criteria gets no special exemption for that period.",
+   "paras": [
+    "12",
+    "13"
+   ]
+  },
+  {
+   "text": "Penalties already incurred under the repealed 2025 directions still stand and can be imposed as if they had not been repealed.",
+   "paras": [
+    "17"
+   ]
+  }
+ ]
+}

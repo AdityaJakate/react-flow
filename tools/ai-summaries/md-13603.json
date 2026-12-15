@@ -1,0 +1,537 @@
+{
+ "code": "md-13603",
+ "summary": [
+  "These supervisory directions bring together RBI's instructions for local area banks on fair interest charging, inoperative accounts, fraud prevention, whistleblowing, vigilance, IPv6 and cyber security at ATM switch providers.",
+  "Banks must fix unfair interest charging practices, cut inoperative accounts and pending KYC updates, and report progress to RBI every quarter on DAKSH.",
+  "Fraud prevention measures cover collusion by staff, large value frauds, fake title deeds, custody of security items and staff accounts held elsewhere.",
+  "Banks must run the Protected Disclosure (whistleblower) Scheme with a Board-approved policy, and an internal vigilance system headed by a Chief of Internal Vigilance.",
+  "Banks that run their ATM switch through a shared third party provider must make sure the provider meets a detailed set of cyber security controls."
+ ],
+ "whatChanged": "Updated on October 1, 2026 after the Local Area Banks Governance Amendment Directions, 2026: the wording on who the CIV reports to (paragraph 50) and the staff rotation and mandatory leave paragraph 52 were substituted, so a Board committee can also receive reports and approve the policy.",
+ "obligations": [
+  {
+   "title": "Review interest charging practices and fix unfair ones",
+   "plain": "Review how loans are disbursed and how interest, charges and EMIs are applied, and fix unfair practices such as charging interest from the sanction date, charging EMIs on the sanctioned rather than disbursed amount, or charging a full month's interest.",
+   "paras": [
+    "6",
+    "7"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "These are matters of serious concern to the RBI."
+  },
+  {
+   "title": "Prefer online transfers for loan disbursal",
+   "plain": "The bank may disburse loans by online transfer instead of cheque, so interest does not start before the customer gets the money.",
+   "paras": [
+    "8"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The bank may use online account transfers in lieu of cheques for loan disbursal."
+  },
+  {
+   "title": "Reduce inoperative accounts and pending KYC updates",
+   "plain": "Cut the number of inoperative accounts and accounts awaiting KYC updates, make updating easy through mobile and internet banking, other branches and video KYC, and take an empathetic view of government scheme beneficiaries' accounts.",
+   "paras": [
+    "9",
+    "10",
+    "11",
+    "12"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The bank shall take necessary steps to reduce the number of inoperative accounts and accounts pending for updation / periodic updation of ‘Know Your Customer’ (KYC)"
+  },
+  {
+   "title": "Board committee monitors progress on inoperative accounts",
+   "plain": "The Customer Service Committee of the Board tracks how inoperative accounts and pending KYC updates are being reduced.",
+   "paras": [
+    "13"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "The Customer Service Committee of the Board shall monitor the progress in reduction of inoperative accounts and accounts pending for updation of KYC and the special efforts made by the bank in this regard."
+  },
+  {
+   "title": "Report inoperative account progress quarterly on DAKSH",
+   "plain": "Report progress on inoperative accounts and pending KYC updates to the Senior Supervisory Manager at RBI every quarter through DAKSH.",
+   "paras": [
+    "14"
+   ],
+   "due": "Every quarter",
+   "priority": "High",
+   "quote": "The bank shall report the progress on reduction of inoperative accounts and accounts pending for updation of KYC on a quarterly basis to the Senior Supervisory Manager (SSM), RBI through DAKSH portal."
+  },
+  {
+   "title": "Guard against frauds from collusion of officials",
+   "plain": "Balance books at set intervals, talk to concurrent auditors about problems at branches, and examine staff accountability for lapses at once.",
+   "paras": [
+    "15"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "immediately examine staff accountability and take appropriate action for the lapses / irregularities noticed."
+  },
+  {
+   "title": "Take measures against large value frauds",
+   "plain": "Put safeguards on letters of credit and guarantees, run a management audit system, keep critical stationery safe and reward staff who spot frauds early.",
+   "paras": [
+    "16"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A scheme to honour alert bank staff for timely detection of frauds."
+  },
+  {
+   "title": "Verify title deeds through the bank's own advocates",
+   "plain": "Check documents offered as security through the bank's own advocates and searches of land and municipal records, take only originals, and get the advocate's certificate that the title is clear.",
+   "paras": [
+    "17",
+    "18"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank should obtain a certificate from the advocate / solicitor certifying the title to concerned property being original and not duplicate or fake and that the title is clear, marketable and free from encumbrances."
+  },
+  {
+   "title": "Confirm third party property owners in writing",
+   "plain": "Where an owner offers property as security for someone else's loan, the bank may ask them to open an account and should write to them by registered letter to confirm their address and consent.",
+   "paras": [
+    "19"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank should communicate with the owners of the property through registered letter to confirm proof of residence and their willingness to offer the security as collateral."
+  },
+  {
+   "title": "Keep security items under dual control",
+   "plain": "Keep proper records, dual control and regular balancing for critical documents. Hold blank drafts, pay orders and similar forms in joint custody, balance them daily and keep them away from unauthorised people.",
+   "paras": [
+    "20",
+    "21",
+    "22",
+    "23"
+   ],
+   "due": "Daily",
+   "priority": "High",
+   "quote": "The bank shall ensure that no unauthorised person has access to security items like blank cheques, drafts, fixed deposit receipts, pay orders, account opening forms, specimen signature cards / books, loose ledger sheets, and blank Letter of Credit forms."
+  },
+  {
+   "title": "Staff must disclose accounts held elsewhere",
+   "plain": "Require staff to tell the bank in writing about accounts they open at another branch or another bank, and amend conduct rules to match.",
+   "paras": [
+    "24"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank shall make it incumbent on the part of the staff members to intimate in writing about the accounts opened by them with another branch of the bank or another bank."
+  },
+  {
+   "title": "Act on loan officials with a prima facie case",
+   "plain": "Where loan officials have a prima facie case against them, start action under CVC guidelines to put them on the doubtful integrity list, in consultation with the CBI.",
+   "paras": [
+    "25"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "appropriate action in terms of Central Vigilance Commission guidelines, for their inclusion in the list of officers with doubtful integrity, should be initiated by the bank in consultation with the Central Bureau of Investigation."
+  },
+  {
+   "title": "Hold regular minuted meetings with investigators",
+   "plain": "Vigilance officers should meet investigating authorities periodically, record the meetings and act within the agreed time.",
+   "paras": [
+    "26"
+   ],
+   "due": "Periodically",
+   "priority": "Medium",
+   "quote": "should hold meetings with the investigating authorities at periodical intervals which should be minutised and action be taken within a time frame agreed to at the meetings."
+  },
+  {
+   "title": "Implement the Protected Disclosure Scheme",
+   "plain": "Implement the whistleblower scheme under which staff, customers and the public can complain to RBI about corruption, fraud or rule breaches. RBI keeps the complainant's identity secret and anonymous complaints are not taken up.",
+   "paras": [
+    "27",
+    "28",
+    "29",
+    "30",
+    "31"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall take necessary action for implementing the Protected Disclosure Scheme."
+  },
+  {
+   "title": "Give a hearing before acting on a vexatious complaint",
+   "plain": "If RBI advises that a complaint was motivated or vexatious, the bank must hear the complainant before taking any action against them.",
+   "paras": [
+    "31(1)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An opportunity of hearing will, however, be given by the bank to the complainant before taking such action."
+  },
+  {
+   "title": "Act on RBI's findings and protect complainants",
+   "plain": "If RBI finds allegations substantiated it recommends action to the bank. RBI may also direct the bank not to take adverse personnel action against an employee who complained.",
+   "paras": [
+    "39(5)",
+    "39(6)",
+    "39(7)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "RBI may give suitable directions to the concerned bank, preventing initiation of any adverse personnel action against the complainant."
+  },
+  {
+   "title": "Frame a Board-approved protected disclosure policy",
+   "plain": "Adopt a Board-approved whistleblower policy that protects the identity of staff who complain and shields them from adverse action, define the Board's role, and tell new recruits about it.",
+   "paras": [
+    "40"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall frame a 'Protected Disclosure Scheme' duly approved by its Board, keeping in view the broad framework given above."
+  },
+  {
+   "title": "Set up Board-approved internal vigilance",
+   "plain": "Put in place an internal vigilance system approved by the Board to deal with corruption, malpractice and fraud by staff.",
+   "paras": [
+    "41",
+    "42",
+    "43"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall put in place a system of internal vigilance machinery as per the guidelines furnished below with the approval of the Board"
+  },
+  {
+   "title": "Apply the vigilance angle to corrupt acts and serious lapses",
+   "plain": "Bribery, illegal gains, disproportionate assets, forgery and similar acts carry a vigilance angle. For gross negligence or reckless decisions, the disciplinary authority and the CIV judge whether integrity is in doubt.",
+   "paras": [
+    "44",
+    "45"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "the disciplinary authority with the help of the Chief of Internal Vigilance (CIV) should carefully study the case and weigh the circumstances to arrive at a conclusion whether there is reasonable ground to doubt the integrity of the officer concerned."
+  },
+  {
+   "title": "Appoint a Chief of Internal Vigilance with a set tenure",
+   "plain": "Designate a senior officer of proven integrity as CIV to head internal vigilance, normally for three years, extendable by two, with an overall limit of six years.",
+   "paras": [
+    "46",
+    "47",
+    "48"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall designate an officer of suitable seniority as CIV who will head the Internal Vigilance Division of the bank."
+  },
+  {
+   "title": "Keep vigilance staff out of sensitive decisions",
+   "plain": "Vigilance staff should not take part in processing or deciding matters that carry a clear vigilance angle.",
+   "paras": [
+    "49"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The vigilance functionaries should not be a party to processing and decision-making processes or be involved in other administrative transactions of such nature, which are likely to have clear vigilance sensitivity."
+  },
+  {
+   "title": "CIV reviews pending cases monthly and reports to the Board",
+   "plain": "The CIV reviews all pending vigilance matters in the first week of each month, arranges review meetings with the CEO and reports periodically to the Board, a Board committee or the Local Governing Council.",
+   "paras": [
+    "50"
+   ],
+   "due": "First week of every month",
+   "priority": "High",
+   "quote": "CIV should invariably review all pending matters, such as investigation reports, disciplinary cases, and other vigilance complaints / cases in the first week of every month and take necessary steps for expediting action on those matters."
+  },
+  {
+   "title": "Run preventive vigilance and post only trusted staff to risky areas",
+   "plain": "The CIV may study procedures that allow corruption or delay, control discretionary powers and post only officers of proven integrity to corruption-prone areas.",
+   "paras": [
+    "51"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "identify the areas in his organisation which are prone to corruption and to ensure that the officers of proven integrity only are posted in those areas"
+  },
+  {
+   "title": "Have a Board policy on staff rotation and mandatory leave",
+   "plain": "Identify sensitive positions and adopt a policy approved by the Board or a Board committee on rotating staff and mandatory leave.",
+   "paras": [
+    "52"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank should identify sensitive positions and frame policy approved by the Board or any committee of the Board on staff matters such as rotation of staff in general and in respect of sensitive desks in particular."
+  },
+  {
+   "title": "Handle vigilance complaints and pick the right investigating agency",
+   "plain": "Treat information on staff corruption from any source as a complaint, decide quickly whether to inquire departmentally or involve the police, avoid reviewing police cases alone, and consider action against false complainants.",
+   "paras": [
+    "53",
+    "54",
+    "55",
+    "56",
+    "57"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "As soon as a decision has been taken to investigate the allegations contained in a complaint, the bank shall decide whether the allegations should be inquired into departmentally or whether a police investigation is necessary."
+  },
+  {
+   "title": "CIV liaises with the police and SFIO",
+   "plain": "The CIV should work closely with the police and SFIO during inquiries and share information through periodic meetings.",
+   "paras": [
+    "58"
+   ],
+   "due": "Periodically",
+   "priority": "Medium",
+   "quote": "The CIV should closely liaise and co-operate with the Police / Serious Fraud Investigation Office (SFIO) during the course of an inquiry and investigation and the processing of individual cases"
+  },
+  {
+   "title": "Make public facing IT ready for IPv6",
+   "plain": "Enable the bank's public facing IT infrastructure to handle IPv6 traffic.",
+   "paras": [
+    "59"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank shall enable its public facing IT infrastructure to handle Internet Protocol Version 6 (IPv6) traffic."
+  },
+  {
+   "title": "Make sure ATM switch providers meet RBI's cyber controls",
+   "plain": "Where the bank runs its ATM switch through a shared third party provider, ensure the provider implements and keeps up the controls in Chapter VIII, and share RBI's instructions on ATM switches with it.",
+   "paras": [
+    "60"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "Further the bank shall share regulatory instructions (including circulars / advisories / alerts) issued from time to time, as applicable to the ATM switch ecosystem with the ASPs for necessary compliance."
+  },
+  {
+   "title": "Provider blocks unauthorised software and patches fast",
+   "plain": "The provider controls software installation, blocks unauthorised software, applies security patches quickly, deploys emergency patches for actively exploited flaws and has a policy for exceptions.",
+   "paras": [
+    "61",
+    "62",
+    "63"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "expeditiously apply the security patches as per the patch management policy of the ASP."
+  },
+  {
+   "title": "Provider secures its sites",
+   "plain": "The provider protects the physical location of critical assets and monitors temperature, water, smoke, access and power alerts.",
+   "paras": [
+    "64",
+    "65"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The ASP shall put in place appropriate controls for securing the physical location of critical assets from natural and man-made threats."
+  },
+  {
+   "title": "Provider manages and secures its network",
+   "plain": "The provider keeps a current network diagram and device inventory, connects only authorised devices, changes default passwords, segregates networks, uses layered firewalls, IPS and IDS, and blocks backdoor connections.",
+   "paras": [
+    "66",
+    "67",
+    "68",
+    "69",
+    "70",
+    "71",
+    "72",
+    "73",
+    "74",
+    "75",
+    "76"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The default passwords of all the network devices / systems of the ASP shall be changed after installation."
+  },
+  {
+   "title": "Provider applies secure configurations",
+   "plain": "The provider sets and reviews security baselines for all devices, disables remote connections into the ATM switch network, restricts SWIFT and switch access to authorised systems and protects software integrity.",
+   "paras": [
+    "77",
+    "78",
+    "79",
+    "80",
+    "81"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The ASP shall disable remote connections from outside machines to the network hosting the ATM Switch infrastructure."
+  },
+  {
+   "title": "Provider builds applications securely",
+   "plain": "The provider follows secure coding, separates development, test and production, masks test data, audits source code of critical applications and assures the bank they are free of malicious code.",
+   "paras": [
+    "82",
+    "83",
+    "84",
+    "85",
+    "86",
+    "87",
+    "88",
+    "89"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "They shall provide assurance to the bank that the application is free from embedded malicious / fraudulent code."
+  },
+  {
+   "title": "Provider manages patches and changes",
+   "plain": "The provider follows a risk-based patching strategy, tests applications after changes, finds root causes of incidents and records every production change with test cases, approvals and a rollback plan.",
+   "paras": [
+    "90",
+    "91",
+    "92",
+    "93",
+    "94",
+    "95"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Such a change management process must clearly mention the test cases, chain of approving authority for the particular change, deployment plan, and rollback plan."
+  },
+  {
+   "title": "Provider controls user access",
+   "plain": "The provider encrypts data, protects credentials, deactivates dormant accounts, uses central identity and access management with multi-factor authentication and least privilege, watches logon patterns and database access, and never uses default passwords.",
+   "paras": [
+    "96",
+    "97",
+    "98",
+    "99",
+    "100",
+    "101",
+    "102",
+    "103"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The ASP shall not use trivial and / or default passwords."
+  },
+  {
+   "title": "Provider prevents data leaks",
+   "plain": "The provider has a data leak prevention strategy covering data on devices, in transit and in storage.",
+   "paras": [
+    "104"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The ASP shall develop a comprehensive data loss / leakage prevention strategy to safeguard sensitive (including confidential) business and customer data / information."
+  },
+  {
+   "title": "Provider keeps and reviews audit logs",
+   "plain": "The provider captures detailed logs from devices and applications, alerts on any change to log settings and analyses logs to detect attacks.",
+   "paras": [
+    "105",
+    "106",
+    "107",
+    "108",
+    "109"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The ASP shall set an alert mechanism to monitor any change in the log settings."
+  },
+  {
+   "title": "Provider responds to incidents and tells the bank",
+   "plain": "The provider has a written incident response procedure and BCP and DR plans, stays responsible even for outsourced systems and informs the bank of cyber incidents in time.",
+   "paras": [
+    "110",
+    "111",
+    "112"
+   ],
+   "due": "Promptly",
+   "priority": "High",
+   "quote": "This shall include, among other things, informing the bank about any cyber incident occurring in respect of the bank on a timely basis to mitigate the risk at the earliest as well as to meet extant regulatory requirements."
+  },
+  {
+   "title": "Provider defends against malware",
+   "plain": "The provider runs anti-malware with behavioural detection on all endpoints, servers and gateways, managed centrally.",
+   "paras": [
+    "113",
+    "114"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The ASP shall build a robust defence against the installation, spread, and execution of malicious code at multiple points in its environment."
+  },
+  {
+   "title": "Provider runs VA and PT and shares reports",
+   "plain": "The provider periodically tests applications, servers and networks for vulnerabilities, fixes findings promptly and shares reports with the bank or RBI on request.",
+   "paras": [
+    "115",
+    "116",
+    "117"
+   ],
+   "due": "Periodically",
+   "priority": "High",
+   "quote": "The ASP shall ensure to share the VA / PT report(s) and compliance to its findings with the bank / RBI as and when requested."
+  },
+  {
+   "title": "Provider keeps forensic and DDoS support ready",
+   "plain": "The provider has network forensics, forensic investigation and DDoS mitigation services on standby.",
+   "paras": [
+    "118"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The ASP shall have support / arrangement for network forensics / forensic investigation / DDOS mitigation services on stand-by."
+  },
+  {
+   "title": "Provider runs a cyber security operations centre",
+   "plain": "The provider sets up a CSOC that collects and correlates logs in a SIEM for continuous monitoring and tracks new threats.",
+   "paras": [
+    "119"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The ASP shall set up a Cyber Security Operations Centre (CSOC)."
+  },
+  {
+   "title": "Provider complies with PCI standards",
+   "plain": "The provider complies with PCI-DSS and PCI-SSF where they apply.",
+   "paras": [
+    "120"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The ASP shall comply with the relevant standards including Payment Card Industry Data Security Standard (PCI-DSS) and Payment Card Industry - Software Security Framework (PCI-SSF), as applicable to the IT ecosystem."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under Section 35-A of the Banking Regulation Act, 1949, so failing to follow them can lead to action by RBI under that Act.",
+   "paras": [
+    "Preamble"
+   ]
+  },
+  {
+   "text": "Loan officials with a prima facie case against them may be placed on the doubtful integrity list.",
+   "paras": [
+    "25"
+   ]
+  },
+  {
+   "text": "RBI can act against anyone who discloses a whistleblower's identity against its directions, and can direct them to compensate the complainant.",
+   "paras": [
+    "39(10)"
+   ]
+  },
+  {
+   "text": "Penalties already incurred under the repealed instructions still stand and can be imposed as if they had not been repealed.",
+   "paras": [
+    "122"
+   ]
+  }
+ ]
+}

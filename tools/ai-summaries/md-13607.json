@@ -1,0 +1,437 @@
+{
+ "code": "md-13607",
+ "summary": [
+  "These directions set how local area banks prevent, detect early, investigate and report frauds to law enforcement and RBI, under a Board-approved fraud risk management policy.",
+  "Before declaring anyone a fraud, the bank must follow natural justice: a detailed show cause notice, at least 21 days to reply, and a reasoned order, as the Supreme Court required in 2023.",
+  "A Special Committee of the Board monitors frauds, a General Manager level official owns fraud reporting, and the Risk Management Committee oversees the early warning and red flagging framework.",
+  "Early warning alerts are examined within about 30 days. Red flagged accounts of ₹3 crore or more go on CRILC within seven days, and must be classified as fraud or cleared within 180 days.",
+  "Frauds are reported to State or UT police, and also to SFIO at ₹1 crore or more, and to RBI in a Fraud Monitoring Return within 14 days of classification. Staff accountability is examined in every case.",
+  "People and entities reported as fraud are barred from new credit from RBI regulated entities for five years after full repayment or settlement.",
+  "Banks also need legal audit of title deeds for loans of ₹1 crore or more, must finish fraud checks before selling loans, and report robberies and thefts within seven days."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Have a Board-approved fraud risk management policy",
+   "plain": "Put in place a Board-approved policy setting roles of the Board, its committees and senior management, covering prevention, early detection, investigation, staff accountability, monitoring, recovery and reporting of frauds, plus an early warning and red flagging framework.",
+   "paras": [
+    "5"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The LAB shall put in place a Board approved policy on Fraud Risk Management delineating roles and responsibilities of Board / Board Committees and Senior Management of the LAB."
+  },
+  {
+   "title": "Give a detailed show cause notice before declaring fraud",
+   "plain": "Before classifying anyone as fraud, issue a detailed show cause notice to the persons, entities, promoters and whole time directors involved, including third party professionals, with full details of the transactions relied on. Take care before acting against non-whole-time directors.",
+   "paras": [
+    "6(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The SCN shall provide complete details of transactions / actions / events basis which declaration and reporting of a fraud is being contemplated under these Directions."
+  },
+  {
+   "title": "Allow at least 21 days to reply to the show cause notice",
+   "plain": "Give the persons or entities served at least 21 days to respond, and have a clear system to examine their replies before any fraud declaration.",
+   "paras": [
+    "6(2)",
+    "6(3)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The LAB shall provide a reasonable time of not less than 21 days to the Persons / Entities on whom the SCN was served to respond to the said SCN."
+  },
+  {
+   "title": "Serve a reasoned order on the fraud decision",
+   "plain": "Serve a reasoned order giving the facts relied on, the reply to the notice and the reasons for classifying the account as fraud or not. Natural justice applies in every fraud classification that has civil consequences.",
+   "paras": [
+    "6(4)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Such Order(s) must contain relevant facts / circumstances relied upon, the submission made against the SCN and the reasons for classification as fraud or otherwise."
+  },
+  {
+   "title": "Review the fraud policy at least every three years",
+   "plain": "The Board reviews the fraud risk management policy at least once in three years, or more often if it decides.",
+   "paras": [
+    "7"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The Board shall review the Fraud Risk Management Policy at least once in three years, or more frequently, as may be prescribed by the Board."
+  },
+  {
+   "title": "Set up a Special Committee of the Board on frauds",
+   "plain": "Form the Special Committee of the Board for Monitoring and Follow-up of cases of Frauds with at least three Board members, including a whole time director and two independent or non-executive directors, headed by an independent or non-executive director. It reviews frauds and root causes, and the Board sets the threshold of cases it sees.",
+   "paras": [
+    "8"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Committee shall be headed by one of the independent directors / non-Executive Directors."
+  },
+  {
+   "title": "Senior management implements the policy and reports frauds to the Board",
+   "plain": "Senior management implements the fraud policy and places periodic reviews of fraud incidents before the Board or Audit Committee.",
+   "paras": [
+    "9"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The Senior Management of the LAB shall also place a periodic review of incidents of fraud before Board / Audit Committee of Board (ACB), as appropriate."
+  },
+  {
+   "title": "Examine whistle blower complaints on possible fraud",
+   "plain": "Have a transparent mechanism so whistle blower complaints about possible fraud or suspicious account activity are examined and concluded under the Whistle Blower Policy.",
+   "paras": [
+    "10"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The LAB shall put in place a transparent mechanism to ensure that Whistle Blower complaints on possible fraud cases / suspicious activities in account(s) are examined and concluded appropriately under its Whistle Blower Policy."
+  },
+  {
+   "title": "Make a General Manager responsible for fraud monitoring",
+   "plain": "Set up a fraud risk management structure within risk management, with an official of at least General Manager rank responsible for monitoring and reporting frauds.",
+   "paras": [
+    "11"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A senior official in the rank of at least a General Manager or equivalent shall be responsible for monitoring and reporting of frauds."
+  },
+  {
+   "title": "Risk Management Committee oversees early warning and red flagging",
+   "plain": "Keep an early warning and red flagging framework under the fraud policy. The Risk Management Committee of the Board oversees it, approves the warning indicators, reviews red flagged accounts and directs validation of the framework.",
+   "paras": [
+    "12",
+    "13",
+    "15",
+    "16"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Risk Management Committee of the Board (RMCB) shall oversee the effectiveness of the Board-approved framework for EWS and RFA."
+  },
+  {
+   "title": "Examine early warning alerts within about 30 days",
+   "plain": "The Risk Management Committee sets a turnaround time, preferably not more than 30 days, for examining early warning alerts.",
+   "paras": [
+    "14"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The RMCB shall prescribe appropriate Turnaround Time (TAT), preferably not more than 30 days, for examination of EWS alerts / triggers."
+  },
+  {
+   "title": "Integrate early warning with core banking and keep upgrading it",
+   "plain": "The early warning system must be integrated with Core Banking or other systems, trigger timely action, review credit and controls, use CRILC and the Central Fraud Registry, include quantitative and qualitative indicators, and be upgraded continuously.",
+   "paras": [
+    "17",
+    "18",
+    "19"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A system of robust EWS which is integrated with Core Banking Solution (CBS) or other operational systems"
+  },
+  {
+   "title": "Set up a Data Analytics and Market Intelligence Unit",
+   "plain": "Set up a dedicated Data Analytics and Market Intelligence Unit sized to the bank, to help detect and prevent fraud early, including in digital transactions.",
+   "paras": [
+    "20",
+    "25"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The LAB shall set up a dedicated Data Analytics and MI Unit keeping in view its size, complexity, business mix and risk profile."
+  },
+  {
+   "title": "Report red flagged accounts of ₹3 crore or more on CRILC within seven days",
+   "plain": "An alert must lead to a check on whether to red flag the account. Red flagged accounts with total fund and non-fund exposure of ₹3 crore or more go into the Red Flagged Account Return on CRILC within seven days.",
+   "paras": [
+    "21",
+    "22",
+    "29"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "on the Reserve Bank’s CRILC platform within seven days of being red flagged."
+  },
+  {
+   "title": "Monitor non-credit transactions in real time, including mule accounts",
+   "plain": "Build warning indicators for non-credit transactions, test them periodically, monitor in real time or close to it, protect customer data, and watch non-KYC compliant and money mule accounts closely.",
+   "paras": [
+    "23",
+    "24"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The LAB shall remain vigilant in monitoring transactions / unusual activities, specifically in the non-KYC compliant and money mule accounts, to contain unauthorised / fraudulent transactions and to prevent misuse of banking channel."
+  },
+  {
+   "title": "Investigate red flagged loans through external or internal audit",
+   "plain": "Use external audit, or internal audit under the Board policy, to investigate red flagged loan accounts. Have a policy for engaging external auditors with timelines in their contracts, and put audit clauses in loan agreements.",
+   "paras": [
+    "26",
+    "27",
+    "28"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "In case of a credit facility / loan account classified as red-flagged account, the LAB shall use an external audit, or an internal audit as per its Board approved Policy, for further investigation in such accounts."
+  },
+  {
+   "title": "Decide fraud status even if the audit is inconclusive",
+   "plain": "If the audit is inconclusive or delayed by the borrower, decide on fraud status from the bank's own records and investigation, always following natural justice. In consortium lending each bank follows natural justice.",
+   "paras": [
+    "28",
+    "30"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "the LAB shall conclude on status of the account as a fraud or otherwise based on the material available on its record and its own internal investigation / assessment in such cases."
+  },
+  {
+   "title": "Close red flagged status within 180 days",
+   "plain": "Classify a red flagged account as fraud or remove the red flag within 180 days of first reporting it on CRILC. Longer cases go to the Special Committee with reasons and are subject to RBI review.",
+   "paras": [
+    "31"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Once an account has been red-flagged, the entire process of classification of the account as fraud or removal of red-flagged status shall ordinarily be completed within 180 days from the date of first reporting of the account as red-flagged on CRILC platform."
+  },
+  {
+   "title": "Examine group company accounts and red flag on LEA investigation",
+   "plain": "When an account is fraud, examine other group companies with common promoters or whole time directors. When law enforcement starts its own investigation of a borrower, red flag the account immediately and finish classification within 180 days.",
+   "paras": [
+    "32",
+    "33"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "the LAB shall immediately red-flag the account and follow the usual process for classification of account as fraud and complete the same within the stipulated period as specified at Paragraph 31 above."
+  },
+  {
+   "title": "Hold third parties accountable and report them to IBA",
+   "plain": "Agreements with valuers, lawyers, chartered accountants and other third parties may make them accountable for wilful negligence causing fraud. After natural justice, report such parties to the Indian Banks' Association for its caution lists.",
+   "paras": [
+    "34",
+    "35"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The LAB shall, after complying with the principles of natural justice, report to Indian Banks’ Association (IBA) the details of such third parties or professionals involved in frauds."
+  },
+  {
+   "title": "Complete staff accountability in every fraud case on time",
+   "plain": "Start and finish staff accountability examination in all fraud cases on time. For the MD and CEO, executive directors or executives of equal rank, the Audit Committee examines and reports to the Board, and they stay out of those meetings.",
+   "paras": [
+    "36",
+    "37"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The LAB shall initiate and complete the examination of staff accountability in all fraud cases in a time-bound manner in accordance with its internal policy."
+  },
+  {
+   "title": "Debar fraud borrowers from fresh credit for five years",
+   "plain": "Persons and entities reported as fraud, and their associated entities, cannot raise funds or get more credit from RBI regulated entities for five years from full repayment or settlement. After that, lending is the bank's own decision.",
+   "paras": [
+    "38",
+    "39"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "shall be debarred from raising of funds and / or seeking additional credit facilities from financial entities regulated by RBI, for a period of five years from the date of full repayment of the defrauded amount / settlement amount agreed upon in case of a compromise settlement."
+  },
+  {
+   "title": "Review fraud status after a resolution that changes control",
+   "plain": "If a fraud entity goes through IBC or RBI resolution with a change in control, examine whether the fraud tag can be removed. The penal measures stop for the resolved entity but continue for the old promoters and directors.",
+   "paras": [
+    "40",
+    "41",
+    "42"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The penal measures detailed in Paragraphs 38 and 39 shall continue to apply to the erstwhile promoter(s) / director(s) / persons who were in charge and responsible for the management of the affairs of the entity / business enterprise."
+  },
+  {
+   "title": "Report frauds to police, SFIO or CBI immediately",
+   "plain": "Report frauds to law enforcement immediately: State or UT police for all frauds, and also SFIO in FMR format for ₹1 crore or more. RBI advises reporting every fraud of ₹1 lakh or more. Designate nodal officers for this.",
+   "paras": [
+    "43",
+    "44"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The LAB shall establish suitable nodal point(s) / designate officer(s) for reporting incidents of fraud to LEAs and for proper coordination to meet the requirements of the LEAs."
+  },
+  {
+   "title": "Report each fraud in FMR within 14 days of classification",
+   "plain": "File a Fraud Monitoring Return for every fraud, whatever the amount, immediately and no later than 14 days from classifying it as fraud, choosing the most fitting of the 11 categories. Send updates through the FMR Update Application.",
+   "paras": [
+    "45",
+    "48"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The LAB shall furnish FMR in individual fraud cases, irrespective of the amount involved, immediately, but not later than 14 days from the date of classification of an incident / account as fraud."
+  },
+  {
+   "title": "Use the Central Fraud Registry and report payment frauds to CPFIR",
+   "plain": "Use Central Fraud Registry data in credit and fraud risk management. Report disputed or attempted payment system frauds to CPFIR, and report them in FMR too if they turn out to be frauds on the bank.",
+   "paras": [
+    "46",
+    "47"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The LAB shall put in place systems and procedures to ensure that the information available in Central Fraud Registry (CFR) is used for credit risk and fraud risk management effectively."
+  },
+  {
+   "title": "Report frauds in unregulated group entities to RBI",
+   "plain": "Report frauds in group entities, domestic or overseas, that no financial regulator oversees to RBI separately by e-mail. Those entities must also follow natural justice before declaring fraud.",
+   "paras": [
+    "49"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The LAB shall also report frauds perpetrated in its group entities to RBI separately"
+  },
+  {
+   "title": "Fix staff accountability for delays in reporting fraud",
+   "plain": "Keep to the reporting timelines, since delay lets similar frauds happen elsewhere, and fix staff accountability for delays in identifying and reporting frauds.",
+   "paras": [
+    "50"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The LAB shall examine and fix staff accountability for delays in identification of fraud cases and in reporting to RBI."
+  },
+  {
+   "title": "Do not name uninvolved people in the FMR",
+   "plain": "Make sure people and entities not involved in the fraud are not reported in the FMR.",
+   "paras": [
+    "51"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "While reporting frauds, the LAB shall ensure that persons / entities who / which are not involved / associated with the fraud are not reported in the FMR."
+  },
+  {
+   "title": "Withdraw an FMR only with whole time director approval",
+   "plain": "An FMR can be withdrawn, or names removed, only in exceptional cases with justification and approval of at least a whole time director. If a court directs it, act immediately and inform the whole time director afterwards.",
+   "paras": [
+    "52",
+    "53"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Such withdrawal / removal shall, however, be made with due justification and with the approval of an official at least in the rank of a WTD."
+  },
+  {
+   "title": "Close fraud cases only when court cases and staff accountability are done",
+   "plain": "Close fraud cases in the Closure Module once law enforcement and court cases are disposed of and staff accountability is complete. Cases up to ₹1 crore can be closed for statistics if investigation or trial has been pending over three years from the FIR. Keep closure details for auditors.",
+   "paras": [
+    "54",
+    "55",
+    "56"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In all closure cases of reported frauds, the LAB shall maintain details of such cases for examination by auditors."
+  },
+  {
+   "title": "Paying bank reports forged cheque frauds",
+   "plain": "For forged or fake instruments the paying bank reports the fraud, and the presenting bank must hand over the instrument on demand. If a genuine cheque is paid to the wrong person, or credit is given before realisation and the cheque proves fake, the presenting bank that lost money reports it.",
+   "paras": [
+    "57",
+    "58"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "reporting of frauds involving forged instruments, including fake / forged instruments sent in clearing in respect of truncated instruments, shall continue to be done by the paying banker and not by the presenting banker."
+  },
+  {
+   "title": "Legal audit of title deeds for loans of ₹1 crore or more",
+   "plain": "Title deeds and related documents for all credit facilities of ₹1 crore or more must get periodic legal audit and re-verification until the loan is fully repaid, as the Board policy sets.",
+   "paras": [
+    "59"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The LAB shall subject the title deeds and other related title documents in respect of all credit facilities of ₹1 crore and above to periodic legal audit and re-verification, till the loan is fully repaid."
+  },
+  {
+   "title": "Finish fraud investigation before selling a loan to another lender or ARC",
+   "plain": "Complete the fraud investigation before transferring a loan, report any fraud to RBI before the sale, and keep reporting later developments in accounts sold to ARCs.",
+   "paras": [
+    "60"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The LAB shall complete the investigation from fraud angle before transferring the loan account / credit facility to other lenders / Asset Reconstruction Companies (ARCs)."
+  },
+  {
+   "title": "Auditors flag possible fraud and internal audit covers fraud processes",
+   "plain": "Auditors who spot possible fraud tell senior management and if needed the Audit Committee at once. Internal audit covers every stage of fraud handling, from prevention to closure and withdrawal, including delays, non-reporting, staff accountability and provisioning.",
+   "paras": [
+    "61",
+    "62"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "In such a situation, the auditor should immediately bring it to the notice of the senior management and if necessary, to the ACB of the LAB for appropriate action."
+  },
+  {
+   "title": "Report thefts, burglaries, dacoities and robberies within seven days",
+   "plain": "Report each theft, burglary, dacoity or robbery, including attempts, to RBI's Fraud Monitoring Group within seven days in the RBR format by e-mail, and file a quarterly RBR return on the portal within 15 days of quarter end.",
+   "paras": [
+    "63",
+    "64"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "This shall be submitted within 15 days from the end of the quarter to which it relates."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under Sections 21 and 35-A of the Banking Regulation Act, 1949, so failing to follow them can lead to action by RBI under that Act.",
+   "paras": [
+    "Preamble"
+   ]
+  },
+  {
+   "text": "Borrowers and others classified as fraud, and their associated entities, are debarred from raising funds or getting more credit from RBI regulated entities for five years from full repayment or settlement.",
+   "paras": [
+    "38",
+    "39"
+   ]
+  },
+  {
+   "text": "The bank must fix staff accountability for delays in identifying and reporting frauds, and the Audit Committee examines the accountability of top executives.",
+   "paras": [
+    "37",
+    "50"
+   ]
+  },
+  {
+   "text": "Red flagged accounts left open beyond 180 days go to the Special Committee with reasons and are subject to supervisory review by RBI.",
+   "paras": [
+    "31"
+   ]
+  },
+  {
+   "text": "Penalties already incurred under the repealed instructions still stand and can be imposed as if they had not been repealed.",
+   "paras": [
+    "66"
+   ]
+  }
+ ]
+}
