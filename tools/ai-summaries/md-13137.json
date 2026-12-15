@@ -1,0 +1,155 @@
+{
+ "code": "md-13137",
+ "summary": [
+  "This direction collects Basel III rules that RBI has already written for commercial banks but has not yet switched on; RBI will announce the start date separately.",
+  "It applies to commercial banks other than small finance, local area, payments and regional rural banks.",
+  "It covers four areas: the SA-CCR method for derivative counterparty exposure, capital for exposures to central counterparties, the new standardised approach for operational risk, and interest rate risk in the banking book (IRRBB).",
+  "Under SA-CCR, exposure for each netting set is 1.4 times replacement cost plus potential future exposure.",
+  "Trade exposure to a qualifying central counterparty gets a 2 per cent risk weight, while default fund contributions to a non-qualifying one get 1250 per cent.",
+  "Operational risk capital will move from the Basic Indicator Approach to a Basel III standardised approach built on a business indicator and the bank's own loss history.",
+  "For IRRBB, banks need a Board-approved risk appetite and limits, and a bank whose economic value of equity falls by more than 15 per cent of Tier 1 capital in any shock scenario is treated as an outlier. Quarterly IRRBB disclosures go to RBI even before the start date."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Get ready for the new rules before RBI sets the date",
+   "plain": "RBI will announce the start date later, but banks should already be ready to measure, monitor and disclose interest rate risk in the banking book this way.",
+   "paras": [
+    "2",
+    "48"
+   ],
+   "due": "Date to be announced by RBI",
+   "priority": "Medium",
+   "quote": "Banks are, however, advised to be in preparedness for measuring, monitoring, and disclosing its exposure to interest rate risk in the banking book in terms of these Directions."
+  },
+  {
+   "title": "Send quarterly IRRBB disclosures to RBI now",
+   "plain": "Ahead of the start date, email the Table 12 quarterly IRRBB disclosures to RBI's Department of Regulation.",
+   "paras": [
+    "49"
+   ],
+   "due": "Every quarter",
+   "priority": "High",
+   "quote": "Ahead of the implementation, a bank shall submit the quarterly disclosures stipulated in Table 12 below to the Department of Regulation, RBI"
+  },
+  {
+   "title": "Compute derivative exposure with SA-CCR",
+   "plain": "Once in force, work out exposure at default for OTC derivatives, exchange-traded derivatives and long settlement trades with SA-CCR, separately for each netting set.",
+   "paras": [
+    "7",
+    "9"
+   ],
+   "due": "From the date RBI notifies",
+   "priority": "High",
+   "quote": "The SA-CCR shall be used for computing Exposure at Default (EAD) for OTC derivatives, exchange-traded derivatives, and long settlement transactions. Exposure shall be calculated separately for each netting set."
+  },
+  {
+   "title": "Apply 2 per cent to trade exposure with a qualifying CCP",
+   "plain": "As a clearing member clearing for itself, risk weight trade exposure to a qualifying central counterparty at 2 per cent.",
+   "paras": [
+    "19(1)"
+   ],
+   "due": "From the date RBI notifies",
+   "priority": "Medium",
+   "quote": "Where a bank acts as a clearing member of a QCCP for its own purposes, a risk weight of two per cent shall be applied to the bank’s trade exposure to the QCCP in respect of OTC derivatives transactions, exchange traded derivatives transactions, SFTs and long settlement transactions."
+  },
+  {
+   "title": "Apply 1250 per cent to default fund money at a non-qualifying CCP",
+   "plain": "Risk weight trade exposure to a non-qualifying central counterparty by counterparty category, and default fund contributions to it at 1250 per cent.",
+   "paras": [
+    "20"
+   ],
+   "due": "From the date RBI notifies",
+   "priority": "Medium",
+   "quote": "Further, a risk weight of 1250 per cent shall apply to its default fund contributions to a non-qualifying CCP."
+  },
+  {
+   "title": "Move operational risk capital to the Basel III approach",
+   "plain": "Replace the Basic Indicator Approach with the Basel III standardised approach for operational risk once these directions start.",
+   "paras": [
+    "22"
+   ],
+   "due": "From the date RBI notifies",
+   "priority": "High",
+   "quote": "The existing Basic Indicator Approach (BIA) for measuring minimum operational risk capital (ORC) requirements shall be replaced by the new Standardised Approach (hereafter referred to as the ‘Basel III Standardised Approach’ or ‘Basel III SA’) with coming into effect of these Directions."
+  },
+  {
+   "title": "Document how internal loss data is collected",
+   "plain": "Write down the procedures for identifying, collecting and treating internal operational loss data.",
+   "paras": [
+    "Section H"
+   ],
+   "due": "Before the start date",
+   "priority": "Medium",
+   "quote": "Therefore, a bank shall document procedures and processes for the identification, collection, and treatment of internal loss data."
+  },
+  {
+   "title": "Set a Board-approved IRRBB risk appetite",
+   "plain": "Have a Board-approved risk appetite statement and aggregate limit for interest rate risk in the banking book, covering both economic value and earnings.",
+   "paras": [
+    "54"
+   ],
+   "due": "Before the start date",
+   "priority": "High",
+   "quote": "A bank shall have a clearly defined Board approved risk appetite statement which lays down policies and procedures for limiting and controlling IRRBB."
+  },
+  {
+   "title": "Review new products for IRRBB before launch",
+   "plain": "Identify IRRBB in products and activities, approve major hedging plans before use, and review new products before taking them on.",
+   "paras": [
+    "55"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "A bank shall identify the IRRBB inherent in products and activities and ensure that these are subject to adequate procedures and controls."
+  },
+  {
+   "title": "Have internal audit review IRRBB models yearly",
+   "plain": "Include the IRRBB model risk management process in internal audit's annual risk assessment and audit plan.",
+   "paras": [
+    "77"
+   ],
+   "due": "Every year",
+   "priority": "Medium",
+   "quote": "Internal audit shall review the model risk management process as part of its annual risk assessment and audit plans."
+  },
+  {
+   "title": "Watch the 15 per cent outlier test",
+   "plain": "Check whether the fall in economic value of equity under any of the six shock scenarios exceeds 15 per cent of Tier 1 capital, which makes the bank an outlier.",
+   "paras": [
+    "83",
+    "88"
+   ],
+   "due": "Each measurement",
+   "priority": "High",
+   "quote": "A bank which generate a decline in EVE (i.e. ΔEVE) of more than 15 per cent of its Tier 1 capital under any one of the six prescribed interest rate shock scenarios mentioned in paragraph 88, shall be identified as an ‘outlier’ potentially having undue IRRBB exposure."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "This direction does not set out its own penalties. It is issued under Section 35A of the Banking Regulation Act, 1949, so failing to follow it can lead to action by RBI under that Act.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "A bank found to be an IRRBB outlier can be required by RBI to take one or more corrective actions.",
+   "paras": [
+    "83"
+   ]
+  },
+  {
+   "text": "A central counterparty that fails to do the required default fund capital computation is treated as non-qualifying, which raises the bank's capital charge on exposures to it.",
+   "paras": [
+    "19(13)",
+    "20"
+   ]
+  },
+  {
+   "text": "Penalties already incurred under the repealed instructions still stand and can be imposed as if they had not been repealed.",
+   "paras": [
+    "99"
+   ]
+  }
+ ]
+}

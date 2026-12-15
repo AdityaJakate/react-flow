@@ -1,0 +1,200 @@
+{
+ "code": "md-13400",
+ "summary": [
+  "This direction moves commercial banks from incurred-loss provisioning to an expected credit loss (ECL) framework, and also restates the rules for classifying non-performing assets.",
+  "It applies to commercial banks and comes into effect on April 1, 2027, when the Income Recognition, Asset Classification and Provisioning Directions, 2025 are repealed.",
+  "A loan still becomes an NPA when it is overdue for more than ninety days, and classification is done at borrower level, so one bad facility makes all of that borrower's loans NPA.",
+  "Every loan sits in one of three stages: Stage 1 needs 12-month ECL, while Stage 2 (significant increase in credit risk, presumed at 30 days past due) and Stage 3 (credit-impaired) need lifetime ECL.",
+  "Prudential floors apply on a portfolio basis, for example 0.40 per cent (Stage 1) and 5 per cent (Stage 2) for secured retail and corporate loans, and 1 per cent and 5 per cent for unsecured retail.",
+  "On transition the whole loan book is fair valued, loans move to the effective interest rate method by March 31, 2030, and the extra provisions can be added back to CET1 in steps until March 31, 2031.",
+  "Banks need a documented ECL model inventory, independent model validation, and new disclosures, with the first ECL reporting based on June 30, 2027."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Classify NPAs at borrower level",
+   "plain": "When one facility of a borrower turns NPA, treat all of that borrower's facilities as NPA, not just the one account.",
+   "paras": [
+    "8(9)"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "NPA classification shall be applied at the level of the borrower."
+  },
+  {
+   "title": "Report credit cards as past due only after three days",
+   "plain": "Report a credit card account to credit bureaus as past due, or charge late fees, only once it is more than three days past due, counted from the statement due date.",
+   "paras": [
+    "8(7)"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "A bank shall report a credit card account as ‘past due’ to credit information companies (CICs) or levy penal charges, viz. late payment charges, etc., if any, only when a credit card account remains ‘past due’ for more than three days."
+  },
+  {
+   "title": "Fair value the loan book on transition day",
+   "plain": "On April 1, 2027 fair value all outstanding loans and take any difference to opening retained earnings, not to profit and loss.",
+   "paras": [
+    "19"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "On the date of transition to the ECL framework, i.e., April 1, 2027, banks shall fair value their entire loan portfolio, including all outstanding advances."
+  },
+  {
+   "title": "Move existing loans to the EIR method by 2030",
+   "plain": "Bring every loan outstanding on March 31, 2027 under the effective interest rate method, and record the adjustments in the financial statements.",
+   "paras": [
+    "21"
+   ],
+   "due": "By March 31, 2030",
+   "priority": "High",
+   "quote": "All loans outstanding as on March 31, 2027 shall be brought under the EIR regime no later than March 31, 2030."
+  },
+  {
+   "title": "Re-estimate EIR for floating rate loans",
+   "plain": "Recalculate the effective interest rate on floating rate loans each time the benchmark rate changes.",
+   "paras": [
+    "20"
+   ],
+   "due": "Each benchmark change",
+   "priority": "Medium",
+   "quote": "Banks are required to re-estimate EIR for floating-rate instruments whenever there is a change in the benchmark rate."
+  },
+  {
+   "title": "Document the SICR criteria",
+   "plain": "Write down the criteria used to decide whether credit risk has increased significantly, and apply them consistently.",
+   "paras": [
+    "29"
+   ],
+   "due": "Before April 1, 2027",
+   "priority": "High",
+   "quote": "The criteria adopted for determining SICR in all cases must be duly documented."
+  },
+  {
+   "title": "Keep evidence for every rebuttal of the 30 day presumption",
+   "plain": "Where you rebut the presumption that 30 days past due means a significant increase in risk, keep the rationale, evidence and periodic review, and stop the rebuttal if its basis is weak.",
+   "paras": [
+    "33",
+    "36"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "A bank shall maintain adequate documentation supporting each instance, or class of instances, where the presumption referred to in paragraph 33 has been rebutted, including the rationale, supporting evidence, validation and periodic review thereof."
+  },
+  {
+   "title": "Apply Stage 3 by borrower and Stage 2 by facility",
+   "plain": "Classify Stage 3 at borrower level and Stage 2 at individual facility level.",
+   "paras": [
+    "76"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "Stage 3 classification shall be applied at the borrower-level and Stage 2 classification shall be applied at the facility level."
+  },
+  {
+   "title": "Have LGD estimates independently validated",
+   "plain": "Get loss given default estimates checked by an independent internal team and document the method used.",
+   "paras": [
+    "99"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "The computation or estimation of LGD shall be subject to internal validation by an independent team. The detailed rationale and methodology used for such computation or estimation shall be appropriately documented by the bank."
+  },
+  {
+   "title": "Work out the transitional adjustment amount",
+   "plain": "Compare the ECL needed on April 1, 2027 with provisions held under the old IRACP norms on March 31, 2027, and adjust the excess against opening earnings.",
+   "paras": [
+    "107"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "The transitional adjustment amount shall be the excess, if any, of the ECL required as on April 1, 2027, computed on the basis of the balance sheet position as on March 31, 2027, over the provisions held as per the extant IRACP norms as on March 31, 2027."
+  },
+  {
+   "title": "Decide whether to add back the transition amount to CET1",
+   "plain": "Optionally add back a falling share of the transitional adjustment to CET1: four fifths in 2027-28, then three, two and one fifth, ending March 31, 2031.",
+   "paras": [
+    "108"
+   ],
+   "due": "Until March 31, 2031",
+   "priority": "Medium",
+   "quote": "For the purpose of regulatory capital, a bank may, at its option, add back to Common Equity Tier 1 (CET1) capital a fraction of the transitional adjustment amount, net of applicable taxes, during the transition period ending March 31, 2031"
+  },
+  {
+   "title": "Keep full ECL provisions whatever the capital choice",
+   "plain": "Hold provisions under the ECL framework from 2027-28 even if you use the capital add-back.",
+   "paras": [
+    "111"
+   ],
+   "due": "From FY 2027-28",
+   "priority": "High",
+   "quote": "A bank shall continue to calculate and maintain provisions as per the ECL framework from FY 2027-28 onwards, irrespective of whether it avails of the transitional arrangement under these Directions."
+  },
+  {
+   "title": "Keep an ECL model inventory",
+   "plain": "Catalogue every model used in the ECL process, with owners, users, risk tiering and dependencies.",
+   "paras": [
+    "120"
+   ],
+   "due": "Before April 1, 2027",
+   "priority": "Medium",
+   "quote": "A bank shall maintain a robust model inventory framework to systematically identify and catalogue all models used in ECL lifecycle."
+  },
+  {
+   "title": "Validate ECL models before and after going live",
+   "plain": "Set up a documented validation framework, validate models before use, and back-test them against actual outcomes afterwards.",
+   "paras": [
+    "130",
+    "131"
+   ],
+   "due": "Before implementation and ongoing",
+   "priority": "Medium",
+   "quote": "A bank shall put in place a robust model validation framework entailing critical aspects, that shall be duly documented."
+  },
+  {
+   "title": "Disclose ECL inputs and assumptions",
+   "plain": "Explain in the financial statements the inputs, assumptions, forward-looking information and estimation techniques used for ECL.",
+   "paras": [
+    "142",
+    "143",
+    "146"
+   ],
+   "due": "From first ECL reporting",
+   "priority": "Medium",
+   "quote": "A bank shall explain the inputs, assumptions and estimation techniques used to apply the requirements of ECL estimation in terms of these Directions."
+  },
+  {
+   "title": "Start ECL reporting from June 30, 2027",
+   "plain": "Base the first ECL reporting on the June 30, 2027 position, and keep reporting quarterly results under the old IRACP rules in parallel up to December 31, 2027.",
+   "paras": [
+    "147",
+    "149"
+   ],
+   "due": "June 30, 2027",
+   "priority": "High",
+   "quote": "As the date of transition for banks is April 1, 2027, their first reporting as per the ECL framework shall be based on financial position as on June 30, 2027."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "This direction does not set out its own penalties. It is issued under Sections 21 and 35A of the Banking Regulation Act, 1949, so failing to follow it can lead to action by RBI under that Act.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "Where a bank cannot properly support its rebuttal of the 30 day presumption, it must stop applying the rebuttal, which means higher Stage 2 lifetime provisions.",
+   "paras": [
+    "36"
+   ]
+  },
+  {
+   "text": "The repeal of the 2025 IRACP Directions does not cancel any penalty already incurred under them, and RBI can still investigate and impose such penalties as if they had not been repealed.",
+   "paras": [
+    "152"
+   ]
+  }
+ ]
+}

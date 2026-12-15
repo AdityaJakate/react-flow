@@ -3,7 +3,7 @@
 Each md-NNNNN.json file holds a plain-language summary, obligations and penalties
 written in advance from RBI's own text, each tied to RBI paragraph numbers.
 
-Usage: python3 build_ai_migration.py <output.sql> [code-prefix-glob]
+Usage: python3 build_ai_migration.py <output.sql> [code-prefix-glob | @codes.txt]
 """
 import glob, json, os, re, sys
 
@@ -29,11 +29,12 @@ def check(d, f):
         assert 0 < len(s) <= 500, (code, s)
     for o in d["obligations"]:
         assert o["title"] and len(o["title"]) <= 400, (code, o["title"])
+        assert isinstance(o["paras"], list), (code, "paras must be a list", o["paras"])
         assert o["paras"] and len(", ".join(o["paras"])) <= 60, (code, o["paras"])
         assert o["priority"] in PRIORITIES, (code, o["priority"])
         assert o.get("quote"), (code, o["title"])
     for p in d["penalties"]:
-        assert p["text"] and p["paras"], (code, p)
+        assert p["text"] and isinstance(p["paras"], list) and p["paras"], (code, p)
 
 
 def block(d):
@@ -65,7 +66,12 @@ def block(d):
 def main():
     target = sys.argv[1]
     pattern = sys.argv[2] if len(sys.argv) > 2 else "md-*"
-    files = sorted(glob.glob(os.path.join(HERE, pattern + ".json")))
+    if pattern.startswith("@"):
+        with open(pattern[1:], encoding="utf-8") as fh:
+            codes = [c.strip() for c in fh if c.strip()]
+        files = sorted(os.path.join(HERE, c + ".json") for c in codes)
+    else:
+        files = sorted(glob.glob(os.path.join(HERE, pattern + ".json")))
     docs = []
     for f in files:
         with open(f, encoding="utf-8") as fh:

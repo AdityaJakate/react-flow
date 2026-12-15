@@ -1,0 +1,198 @@
+{
+ "code": "md-13705",
+ "summary": [
+  "This direction sets the minimum capital that commercial banks must hold for market risk, the risk of losses from movements in interest rates, equity prices, exchange rates and gold.",
+  "It applies to commercial banks (not small finance, payments or local area banks) and comes into effect on April 1, 2027.",
+  "Only instruments classified as Held for Trading are in the trading book; everything else is banking book and does not attract market risk capital, except foreign exchange risk, which covers both books.",
+  "Banks must use the simplified standardised approach: the charge is the sum of interest rate, equity and foreign exchange risk charges, and risk-weighted assets are that charge multiplied by 12.5.",
+  "Equity positions attract 9 per cent specific risk and 9 per cent general market risk; foreign exchange and gold positions attract 9 per cent of the overall Net Open Position.",
+  "Reclassifying instruments between books to lower capital is not allowed, and any capital saving from a reclassification must be kept as a disclosed Pillar 1 surcharge.",
+  "Market risk capital must be met at the close of each business day at both solo and consolidated level, and disclosed in Pillar 3; it replaces Section D of Chapter IV of the Capital Adequacy Directions, 2025."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Keep only Held for Trading instruments in the trading book",
+   "plain": "Treat instruments classified Held for Trading as the trading book; HTM, AFS, non-HFT FVTPL and investments in subsidiaries, joint ventures and associates stay in the banking book.",
+   "paras": [
+    "6"
+   ],
+   "due": "From April 1, 2027",
+   "priority": "High",
+   "quote": "Trading book, for the purpose of capital adequacy, shall include all instruments that are classified as ‘Held for Trading’"
+  },
+  {
+   "title": "Do not reclassify between books for regulatory arbitrage",
+   "plain": "Do not move instruments between the trading and banking books to get lower capital requirements.",
+   "paras": [
+    "8"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall not reclassify instruments between the trading book and the banking book for regulatory arbitrage, i.e., with the intention of achieving lower capital requirements."
+  },
+  {
+   "title": "Hold a surcharge when reclassification lowers capital",
+   "plain": "Compare total capital just before and after any reclassification; if it falls, keep the difference as a disclosed Pillar 1 capital surcharge. A run-off may be agreed with the Department of Supervision.",
+   "paras": [
+    "9",
+    "10"
+   ],
+   "due": "At each reclassification",
+   "priority": "High",
+   "quote": "if the bank’s total capital requirement is reduced as a result of reclassification, the bank shall maintain the difference as a disclosed Pillar 1 capital surcharge"
+  },
+  {
+   "title": "Ignore trading book to banking book risk transfers",
+   "plain": "Do not recognise internal risk transfers from the trading book to the banking book when setting capital.",
+   "paras": [
+    "11"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank shall not take into account any internal risk transfers from the trading book to the banking book when determining the regulatory capital requirements."
+  },
+  {
+   "title": "Recognise internal credit hedges only with a matching external hedge",
+   "plain": "A banking book credit exposure hedged through the trading book counts as hedged only if the trading book has an exactly matching external hedge with an eligible protection provider.",
+   "paras": [
+    "13"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "the trading book enters into an external hedge with an eligible third-party protection provider that exactly matches the internal risk transfer"
+  },
+  {
+   "title": "Use an approved GIRR internal risk transfer desk",
+   "plain": "Interest rate risk transfers from the banking book count only if documented and done with a dedicated GIRR desk approved by the Department of Supervision and capitalised on a stand-alone basis.",
+   "paras": [
+    "17"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "the internal risk transfer is conducted with a dedicated ‘GIRR internal risk transfer desk’, which has been specifically approved by the Department of Supervision, RBI for this purpose"
+  },
+  {
+   "title": "Document internal CVA risk transfers",
+   "plain": "Internal transfers between the CVA portfolio and the trading book get capital recognition only if documented with the CVA risk hedged and its sources.",
+   "paras": [
+    "24"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Such internal CVA risk transfers shall only receive regulatory capital recognition if the internal risk transfer is documented with respect to the CVA risk being hedged and the sources of such risk."
+  },
+  {
+   "title": "Cover the right risks in the right books",
+   "plain": "Include interest rate and equity risk for trading book instruments, and foreign exchange risk (including gold and precious metals) for both trading and banking book instruments.",
+   "paras": [
+    "26"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Foreign exchange risk (including gold and precious metals) for trading book and banking book instruments."
+  },
+  {
+   "title": "Maintain market risk capital at solo and group level, every day",
+   "plain": "Compute and hold market risk capital at both consolidated and standalone level, and meet it at the close of each business day whatever the reporting frequency.",
+   "paras": [
+    "27",
+    "28"
+   ],
+   "due": "Close of each business day",
+   "priority": "High",
+   "quote": "Irrespective of the reporting frequency, a bank shall meet the capital requirements for market risk on a continuous basis, i.e., at the close of each business day."
+  },
+  {
+   "title": "Exclude deducted holdings and NPA securities",
+   "plain": "Leave out positions deducted from capital or risk weighted at 1250 per cent, and securities that have matured unpaid or are non-performing; these attract only credit risk capital.",
+   "paras": [
+    "29",
+    "30",
+    "31"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank shall not apply market risk capital requirements for securities which are a) already matured and remain unpaid; or b) have been classified as a non-performing asset / investment."
+  },
+  {
+   "title": "Meet the conditions for excluding structural FX positions",
+   "plain": "If excluding structural foreign currency investments from Net Open Position, limit the amount to what neutralises capital ratio sensitivity, keep the exclusion for at least six months, follow a risk policy, apply it consistently and document it for supervisory review.",
+   "paras": [
+    "32",
+    "35"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank shall document and have available for supervisory review the positions and amounts to be excluded from market risk capital requirements."
+  },
+  {
+   "title": "Recalculate structural exemptions every quarter",
+   "plain": "Use the quarter-end CET1 ratio, cap the exemption at eligible structural positions per currency, and recalculate it quarterly.",
+   "paras": [
+    "38"
+   ],
+   "due": "Quarterly",
+   "priority": "Medium",
+   "quote": "A bank shall re-calculate the amount of structural exemptions on a quarterly basis."
+  },
+  {
+   "title": "Use the simplified standardised approach",
+   "plain": "Compute market risk RWAs using the simplified standardised approach, multiplying the summed interest rate, equity and FX capital charges by 12.5.",
+   "paras": [
+    "39",
+    "40"
+   ],
+   "due": "From April 1, 2027",
+   "priority": "High",
+   "quote": "A bank shall use the simplified standardised approach (SSA) for computing risk-weighted assets for market risk."
+  },
+  {
+   "title": "Apply 9 per cent charges on equity and FX",
+   "plain": "Apply 9 per cent specific risk on gross equity positions and 9 per cent general market risk on net equity positions; FX and gold attract 9 per cent of the overall Net Open Position.",
+   "paras": [
+    "63",
+    "82"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The capital requirement for foreign exchange positions, including gold, shall be 9 per cent of the overall Net Open Position computed using the shorthand method."
+  },
+  {
+   "title": "Monitor other option risks",
+   "plain": "A bank with significant options business must at least closely monitor rho and theta risks.",
+   "paras": [
+    "99"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "a bank undertaking significant options business shall, at a minimum, monitor such risks closely."
+  },
+  {
+   "title": "Disclose market risk in Pillar 3",
+   "plain": "Publish the qualitative table and the simplified standardised approach table on market risk at the frequency set in Annex I.",
+   "paras": [
+    "100",
+    "101"
+   ],
+   "due": "As per Annex I frequency",
+   "priority": "High",
+   "quote": "A bank shall disclose the following qualitative as well as quantitative information on its market risk as part of its Pillar 3 disclosure requirements under the Basel III framework"
+  }
+ ],
+ "penalties": [
+  {
+   "text": "This direction does not set out its own penalties. It is issued under Section 35A of the Banking Regulation Act, 1949. Any capital saving from moving instruments between books must be held as a disclosed Pillar 1 surcharge, and RBI may require the delta-plus method if not satisfied with a bank's scenario analysis.",
+   "paras": [
+    "9",
+    "98"
+   ]
+  },
+  {
+   "text": "The repealed Section D of the Capital Adequacy Directions is treated as having been in force until these directions start, so a bank's earlier market risk compliance is still judged under it.",
+   "paras": [
+    "102"
+   ]
+  }
+ ]
+}

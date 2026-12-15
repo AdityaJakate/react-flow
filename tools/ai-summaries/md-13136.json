@@ -1,0 +1,233 @@
+{
+ "code": "md-13136",
+ "summary": [
+  "This direction gathers many smaller rules for commercial banks in one place, from unclaimed deposits and donations to staff leave and court matters.",
+  "It applies to commercial banks other than small finance, payments and local area banks, and has been in force since November 28, 2025.",
+  "Deposits and balances left unclaimed or inoperative for ten years or more must be moved, with interest, to RBI's Depositor Education and Awareness (DEA) Fund through e-Kuber, and repaid to customers who later claim them.",
+  "Monthly, half-yearly and annual DEA Fund returns, audited and signed, must reach RBI on fixed timelines, and records of transferred accounts must be kept permanently.",
+  "Donations are capped at one per cent of the previous year's published profit, or ₹5 lakh for a loss-making bank, under a Board-approved policy.",
+  "Staff in sensitive positions must take a surprise mandatory leave of at least 10 working days each year, and staff in areas like treasury, risk, accounts and credit need certification before posting.",
+  "Banks must not take deposits for private financiers, join prize chit schemes or sell lottery tickets, and must register under FATCA and stop dealings with the companies listed by the Patna High Court."
+ ],
+ "whatChanged": "From October 1, 2026 the Board approvals for certification courses and the mandatory leave list can be delegated to a Board committee (Governance Amendment Directions of July 14, 2026). From October 19, 2026 the section on limits for non-option derivative contracts was deleted (Second Amendment Directions).",
+ "obligations": [
+  {
+   "title": "Transfer unclaimed amounts to the DEA Fund with interest",
+   "plain": "Move balances not operated or claimed for ten years or more, including interest accrued to the transfer date, to the DEA Fund.",
+   "paras": [
+    "11",
+    "12"
+   ],
+   "due": "Each month",
+   "priority": "High",
+   "quote": "A bank shall transfer to the Fund the entire amount as specified in the above paragraph, including the accrued interest that the bank would have been required to pay to the customer / depositor as on the date of transfer to the Fund."
+  },
+  {
+   "title": "Use the monthly transfer window",
+   "plain": "Transfer the amounts falling due each month through e-Kuber during the last five working days of the next month, with only one transfer a month.",
+   "paras": [
+    "22",
+    "23(1)"
+   ],
+   "due": "Last five working days of each month",
+   "priority": "High",
+   "quote": "A bank shall ensure correctness of the amount and transfer unclaimed amounts / deposits to the Fund through e-Kuber during the last five working days of every month."
+  },
+  {
+   "title": "Repay claimants first, then claim from the Fund",
+   "plain": "When a customer or legal heir asks for money already moved to the Fund, pay them with interest and then claim refund from the Fund, after doing KYC checks.",
+   "paras": [
+    "15",
+    "24(1)",
+    "24(6)"
+   ],
+   "due": "On each claim",
+   "priority": "High",
+   "quote": "a bank shall repay the customer / depositor, along with interest if applicable, and lodge a claim for refund from the Fund for an equivalent amount paid to the customer / depositor."
+  },
+  {
+   "title": "Submit one consolidated claim in the claim window",
+   "plain": "Lodge refund claims from the Fund in e-Kuber during the first 10 working days of the month, one claim a month, and send the signed and audited Form II within three working days.",
+   "paras": [
+    "23(2)",
+    "24(2)"
+   ],
+   "due": "First 10 working days of each month",
+   "priority": "Medium",
+   "quote": "A bank shall ensure correctness of the amount and submit claim from the Fund in e-Kuber system during the first 10 working days of every month."
+  },
+  {
+   "title": "Run maker-checker and report errors at once",
+   "plain": "Have an internal procedure with maker-checker on all Fund entries, and report any error to RBI immediately with its cause and fixes.",
+   "paras": [
+    "25",
+    "26"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "Accordingly, the bank shall implement a Maker-Checker process to verify all deposit and claim entries for processing the entries."
+  },
+  {
+   "title": "Prepare the half-yearly reconciliation certificate",
+   "plain": "At the end of March and September, prepare Form III showing the general ledger tallies with the Fund account, signed by two senior officers and the auditors, within one month.",
+   "paras": [
+    "27(3)"
+   ],
+   "due": "By April 30 and October 31",
+   "priority": "Medium",
+   "quote": "This certificate shall be prepared and completed with auditor(s) certification within a period of one month from the end of every half-year, i.e., April 30 and October 31 respectively."
+  },
+  {
+   "title": "File the statutory auditor's annual certificate",
+   "plain": "Send the annual certificate on amounts due, even if nil, within one month of the statutory audit and no later than September 30.",
+   "paras": [
+    "27(4)"
+   ],
+   "due": "By September 30 each year",
+   "priority": "Medium",
+   "quote": "A bank shall furnish the AC, even if it is a ‘NIL’ return, to the RBI within the above stipulated period."
+  },
+  {
+   "title": "Keep DEA Fund records permanently",
+   "plain": "Keep records of accounts transferred to the Fund permanently, and records of refunded accounts for at least five years after the refund.",
+   "paras": [
+    "31"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "a bank shall preserve records or documents containing details of all accounts and transactions, including deposit accounts in respect of which amounts are required to be credited to the Fund permanently"
+  },
+  {
+   "title": "Keep donations within one per cent of profit",
+   "plain": "Under a Board-approved policy, keep donations in a year within one per cent of the previous year's published profit, or ₹5 lakh if the bank made a loss, and review them annually with the Board.",
+   "paras": [
+    "7(1)",
+    "49",
+    "50"
+   ],
+   "due": "Each financial year",
+   "priority": "Medium",
+   "quote": "A bank may make donations during a financial year aggregating up to one per cent of the published profit of the bank for the previous year."
+  },
+  {
+   "title": "Do not take deposits for private financiers",
+   "plain": "Refuse arrangements where deposit receipts are issued in favour of a private financier's clients or where those clients are authorised to collect the deposits.",
+   "paras": [
+    "52"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "A bank shall not accept deposits at the instance of private financiers / unincorporated bodies under any arrangement which provides for either the issue of deposit receipts favouring the clients of private financiers or the giving of authority by power of attorney, nomination or otherwise for such clients to receive such deposits at maturity."
+  },
+  {
+   "title": "Stay away from prize chits and lotteries",
+   "plain": "Do not associate with prize chit schemes or lottery schemes, check companies opening accounts, and instruct branches accordingly.",
+   "paras": [
+    "53",
+    "54",
+    "55",
+    "56"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "A bank shall not associate itself directly or indirectly with lottery schemes of organisations of any description."
+  },
+  {
+   "title": "Block dealings with the Patna High Court defaulted companies",
+   "plain": "Allow no money transactions for the 918 companies declared defaulted by the Patna High Court, listed in Annex X.",
+   "paras": [
+    "45"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "A bank shall ensure that no money transaction of the company(ies), declared as 'defaulted companies' by the Hon'ble Patna High Court vide its order dated April 10, 2007, be permitted."
+  },
+  {
+   "title": "Register under FATCA",
+   "plain": "Register with US authorities and get a Global Intermediary Identification Number if not already done.",
+   "paras": [
+    "47",
+    "48"
+   ],
+   "due": "If not already registered",
+   "priority": "Low",
+   "quote": "A bank, if not already registered with US authorities as per the Government of India’s Inter-Governmental Agreement (IGA) with US to implement Foreign Accounts Tax Compliance Act (FATCA), shall register itself and obtain a Global Intermediary Identification Number (GIIN)."
+  },
+  {
+   "title": "Circulate RBI circulars to branches quickly",
+   "plain": "Send RBI circulars to branches by the fastest means and make sure they are implemented in the field.",
+   "paras": [
+    "40"
+   ],
+   "due": "On each circular",
+   "priority": "Medium",
+   "quote": "A bank shall take steps to circulate RBI circulars among its branches without delay, using the fastest means available to avoid time lags, and ensure speedy implementation of the instructions at the field level."
+  },
+  {
+   "title": "Make certification mandatory for key roles",
+   "plain": "Require staff to hold a recognised certificate before posting in treasury, risk management, accounting, credit management and third-party product sales, under a Board-approved policy.",
+   "paras": [
+    "7(2)",
+    "59",
+    "60"
+   ],
+   "due": "Before posting",
+   "priority": "Medium",
+   "quote": "it shall make acquiring of a certificate course mandatory for staff before their posting"
+  },
+  {
+   "title": "Send sensitive staff on surprise mandatory leave",
+   "plain": "List sensitive positions and send those staff on unannounced leave of at least 10 working days in one spell every year, with no access to work systems.",
+   "paras": [
+    "61",
+    "62",
+    "63"
+   ],
+   "due": "Every year",
+   "priority": "High",
+   "quote": "the employees posted in sensitive positions or areas of operation shall be compulsorily sent on leave for a few days (not less than 10 working days) in a single spell every year, without giving any prior intimation to these employees, thereby maintaining an element of surprise."
+  },
+  {
+   "title": "Have a staff rotation policy audited",
+   "plain": "Put a staff rotation policy in place and have internal and concurrent auditors check rotation and mandatory leave and report breaches.",
+   "paras": [
+    "63A",
+    "63B"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "A bank shall put in place ‘staff rotation’ policy."
+  },
+  {
+   "title": "Foreign banks: get approval for extra expatriates",
+   "plain": "Foreign bank branches need RBI approval to engage more than six expatriates for head office functions or four per branch.",
+   "paras": [
+    "64"
+   ],
+   "due": "Before engaging",
+   "priority": "Low",
+   "quote": "A foreign bank, operating in India in branch mode, shall seek specific prior approval of RBI in any case where the engagement of an expatriate exceeds the entitlement"
+  }
+ ],
+ "penalties": [
+  {
+   "text": "This direction does not set out its own penalties. It is issued under Sections 26A and 35A of the Banking Regulation Act, 1949, so failing to follow it can lead to action by RBI under that Act.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "A DEA Fund refund claim sent without the latest Form III and annual certificate will not be considered, and the bank alone answers for the accuracy of its claims.",
+   "paras": [
+    "24(2)",
+    "24(4)"
+   ]
+  },
+  {
+   "text": "Penalties already incurred under the repealed instructions still stand and can be imposed as if they had not been repealed.",
+   "paras": [
+    "67"
+   ]
+  }
+ ]
+}

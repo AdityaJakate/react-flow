@@ -1,171 +1,216 @@
 {
-  "code": "md-12945",
-  "summary": [
-    "This direction sets how NBFCs prepare their balance sheet and profit and loss account and what they must disclose in the notes to accounts. It applies to most NBFC types, with some parts left out for SPDs, MGCs, P2P platforms and account aggregators, and it does not apply to NOFHCs, Type I NBFCs or Base Layer NBFCs with customer interface that take no public funds.",
-    "Accounts are made up to March 31 each year and finalised within three months. Moving the balance sheet date needs RBI's prior approval.",
-    "NBFCs on Ind AS need Board approved business model and expected credit loss policies. If the Ind AS impairment allowance is lower than the provision RBI's asset classification rules require, the gap goes to a separate Impairment Reserve that cannot be withdrawn without RBI permission.",
-    "All NBFCs disclose items such as gold and silver loans, project finance, co-lending, securitisation, loan transfers, restructuring, real estate and capital market exposure, related parties, complaints and liquidity. Middle and Upper Layer NBFCs disclose more, including capital ratios, penalties imposed on them, covenant breaches, divergence found by RBI and their liquidity coverage ratio.",
-    "An Upper Layer NBFC must list within three years of being identified, unless it is fully owned and controlled by the Government."
-  ],
-  "whatChanged": "Three changes in 2026. From April 1, 2026, the January 5, 2026 amendment added a new disclosure table on exposures to related parties. The June 24, 2026 second amendment exempted Government owned and controlled Upper Layer NBFCs from the listing and listed company disclosure rule. From July 1, 2026, the April 29, 2026 Scale Based Regulation amendment changed the exclusion list so that NBFCs holding a Certificate of Registration as a Type I NBFC are left out.",
-  "obligations": [
-    {
-      "title": "Close accounts on March 31 and finalise in three months",
-      "plain": "Prepare the balance sheet and profit and loss account as on March 31 each year and finalise the balance sheet within three months. Get RBI's prior approval before asking the Registrar of Companies to extend the date, and still send RBI an unaudited proforma balance sheet as on March 31.",
-      "paras": ["9"],
-      "due": "Within three months of March 31",
-      "priority": "High",
-      "quote": "Every NBFC shall finalise its balance sheet within a period of 3 months from the date to which it pertains."
-    },
-    {
-      "title": "Use the right accounting standards",
-      "plain": "NBFCs covered by the Ind AS rules prepare accounts under Ind AS and follow RBI's guidance. Others follow the Companies (Accounting Standards) Rules, 2021, where not inconsistent with RBI directions.",
-      "paras": ["10"],
-      "due": null,
-      "priority": "Medium",
-      "quote": "An NBFC covered by Rule 4 of the Companies (Indian Accounting Standards) Rules, 2015, (‘Ind AS’) shall prepare its financial statements in accordance with Ind AS notified by the Government of India"
-    },
-    {
-      "title": "Approve business model and ECL policies at the Board",
-      "plain": "Ind AS NBFCs should have Board approved policies on business models and portfolios, a policy on sales from amortised cost portfolios disclosed in the notes, and Board approved expected credit loss methods. Do not change ECL inputs to smooth profit; model changes need Board approval and management overlays need Audit Committee approval.",
-      "paras": ["12(1)"],
-      "due": null,
-      "priority": "High",
-      "quote": "An NBFC shall not make changes in the parameters, assumptions and other aspects of its ECL model for the purposes of profit smoothening."
-    },
-    {
-      "title": "Document rebuttals of the 30 and 90 day presumptions",
-      "plain": "Document and get Audit Committee approval for any account past due over 90 days not treated as impaired, and disclose their number and amounts. Rebut the 30 day significant credit risk presumption only with documented reasons placed before the Audit Committee, and never for accounts overdue beyond 60 days.",
-      "paras": ["12(1)"],
-      "due": null,
-      "priority": "High",
-      "quote": "The NBFC shall not defer the recognition of significant increase in credit risk for any exposure that is overdue beyond 60 days."
-    },
-    {
-      "title": "Keep an Impairment Reserve for any shortfall",
-      "plain": "Ind AS NBFCs must still compute provisions under RBI's IRACP norms. If the Ind AS impairment allowance is lower, move the difference from profit after tax to an Impairment Reserve. It does not count as regulatory capital and cannot be withdrawn without RBI's Department of Supervision approval.",
-      "paras": ["12(2)"],
-      "due": null,
-      "priority": "High",
-      "quote": "Where impairment allowance under Ind AS 109 is lower than the provisioning required under IRACP (including standard asset provisioning), the NBFC shall appropriate the difference from its net profit or loss after tax to a separate ‘Impairment Reserve’."
-    },
-    {
-      "title": "Show provisions separately",
-      "plain": "Show RBI required provisions separately in the balance sheet, not netted from income or assets, under separate heads for bad and doubtful debts and for depreciation in investments. Charge each year's provisions to profit and loss.",
-      "paras": ["13", "14", "15"],
-      "due": null,
-      "priority": "Medium",
-      "quote": "An NBFC shall separately disclose in its balance sheet the provisions made as per the Reserve Bank’s guidelines without netting them from the income or against the value of assets."
-    },
-    {
-      "title": "Give previous year figures and the balance sheet schedule",
-      "plain": "Disclose previous period figures for every amount reported, and attach to the balance sheet the schedule in Annex I.",
-      "paras": ["19", "20"],
-      "due": null,
-      "priority": "Medium",
-      "quote": "An NBFC shall disclose comparative information in respect of the previous period for all amounts reported in the current period’s financial statements."
-    },
-    {
-      "title": "Make the disclosures required of all NBFCs",
-      "plain": "In the notes to accounts, disclose gold and silver loans and auctions, project finance (quarterly from October 1, 2025), non fund credit, co-lending, securitisation, loan transfers, restructuring, real estate, capital market and sector exposure, intra-group and foreign currency exposure, related parties, complaints, loans to directors and senior officers, credit default swaps and, for Ind AS NBFCs, the IRACP versus Ind AS provision comparison.",
-      "paras": ["21"],
-      "due": "Annual financial statements",
-      "priority": "High",
-      "quote": "An NBFC shall make following disclosures in ‘Notes to Accounts’ to the financial statements."
-    },
-    {
-      "title": "Disclose related party exposures in the new table",
-      "plain": "From April 1, 2026, disclose loans to related parties (sanctioned, outstanding, share of total credit, SMA and NPA amounts, provisions) and contracts with related parties, for the current and previous year.",
-      "paras": ["21(9A)"],
-      "due": "From April 1, 2026",
-      "priority": "High",
-      "quote": "Details of exposures to related parties as defined in"
-    },
-    {
-      "title": "List active co-lending partners on the website",
-      "plain": "Publish a list of all active co-lending partners on your website and disclose aggregate co-lending details in the notes to accounts.",
-      "paras": ["21(4)"],
-      "due": null,
-      "priority": "Medium",
-      "quote": "In addition to the applicable disclosure requirements under extant regulations, an NBFC shall also prominently disclose on their website, a list of all active CLA partners."
-    },
-    {
-      "title": "Publish liquidity disclosures every quarter",
-      "plain": "Non-deposit NBFCs with assets of Rs 100 crore and above, CICs and all deposit taking NBFCs must publish funding concentration, top 20 deposits, top 10 borrowings and stock ratios on their website every quarter and in the annual notes.",
-      "paras": ["21(13)"],
-      "due": "Every quarter",
-      "priority": "High",
-      "quote": "An NBFC shall publicly disclose information as given below on a quarterly basis on the official website and in the annual financial statements as ‘Notes to Accounts’."
-    },
-    {
-      "title": "Middle and Upper Layer: make the extra disclosures",
-      "plain": "Middle and Upper Layer NBFCs also disclose accounting policies, capital ratios, investments, derivatives, maturity pattern, limit breaches, corporate governance details, covenant breaches, ratings, provisions, concentration of deposits, advances and NPAs, NPA movement and off balance sheet items.",
-      "paras": ["22"],
-      "due": "Annual financial statements",
-      "priority": "High",
-      "quote": "An NBFC shall make following disclosures in ‘Notes to Accounts’ to the financial statements."
-    },
-    {
-      "title": "Disclose penalties and strictures publicly",
-      "plain": "Middle and Upper Layer NBFCs must disclose publicly and in the notes any penalties or strictures imposed by RBI or any other authority, and directions based on inspection reports or other adverse findings.",
-      "paras": ["22(7)"],
-      "due": null,
-      "priority": "High",
-      "quote": "An NBFC shall disclose in public domain and in ‘Notes to Accounts’, the details of penalties or stricture imposed on it by the Reserve Bank or any other statutory / regulatory authority."
-    },
-    {
-      "title": "Disclose breaches of loan or debt covenants",
-      "plain": "Disclose every breach of covenant on loans taken or debt securities issued.",
-      "paras": ["22(8)"],
-      "due": null,
-      "priority": "Medium",
-      "quote": "An NBFC shall disclose all instances of breach of covenant of loan availed or debt securities issued."
-    },
-    {
-      "title": "Disclose divergence found by RBI above 5 per cent",
-      "plain": "Disclose the divergence table if RBI's extra provisioning is more than 5 per cent of reported profit before tax and impairment, or RBI's extra Gross NPAs are more than 5 per cent of reported Gross NPAs.",
-      "paras": ["22(9)"],
-      "due": null,
-      "priority": "High",
-      "quote": "the additional Gross NPAs identified by RBI exceeds five per cent of the reported Gross NPAs for the reference period."
-    },
-    {
-      "title": "Disclose the liquidity coverage ratio for all four quarters",
-      "plain": "NBFCs covered by LCR (not non-deposit NBFCs below Rs 5,000 crore, CICs or SPDs) disclose LCR for all four quarters using 90 day daily averages, with a short explanation of what drives it.",
-      "paras": ["22(23)"],
-      "due": "Annual financial statements",
-      "priority": "Medium",
-      "quote": "An NBFC shall disclose information on its LCR covering all the four quarters of relevant financial year (whether audited or otherwise) in the template given below."
-    },
-    {
-      "title": "Upper Layer: list within three years",
-      "plain": "An Upper Layer NBFC must be listed within three years of being identified as one, and an unlisted one must have a Board approved roadmap to meet listed company disclosure rules. This does not apply if it is fully owned and controlled by the Government.",
-      "paras": ["23"],
-      "due": "Within three years of being identified as Upper Layer",
-      "priority": "High",
-      "quote": "An NBFC-UL shall be mandatorily listed within three years of identification as NBFC-UL."
-    },
-    {
-      "title": "Consolidate all subsidiaries",
-      "plain": "A parent presenting consolidated accounts must include all domestic and foreign subsidiaries and disclose the reasons for leaving any out.",
-      "paras": ["24"],
-      "due": null,
-      "priority": "Medium",
-      "quote": "A parent company, presenting the consolidated financial statements (CFS), shall consolidate the financial statements of all subsidiaries - domestic as well as foreign."
-    }
-  ],
-  "penalties": [
-    {
-      "text": "Money in the Impairment Reserve does not count as regulatory capital and cannot be withdrawn without RBI's prior permission.",
-      "paras": ["12(2)"]
-    },
-    {
-      "text": "If the auditors think a subsidiary that should have been consolidated was left out, they must say so in the Auditors Report.",
-      "paras": ["24"]
-    },
-    {
-      "text": "Penalties and proceedings for breaches of the older repealed disclosure rules still apply as if those rules had not been repealed.",
-      "paras": ["26"]
-    }
-  ]
+ "code": "md-12945",
+ "summary": [
+  "This direction sets how NBFCs prepare their balance sheet and profit and loss account and what they must disclose in the notes to accounts. It applies to most NBFC types, with some parts left out for SPDs, MGCs, P2P platforms and account aggregators, and it does not apply to NOFHCs, Type I NBFCs or Base Layer NBFCs with customer interface that take no public funds.",
+  "Accounts are made up to March 31 each year and finalised within three months. Moving the balance sheet date needs RBI's prior approval.",
+  "NBFCs on Ind AS need Board approved business model and expected credit loss policies. If the Ind AS impairment allowance is lower than the provision RBI's asset classification rules require, the gap goes to a separate Impairment Reserve that cannot be withdrawn without RBI permission.",
+  "All NBFCs disclose items such as gold and silver loans, project finance, co-lending, securitisation, loan transfers, restructuring, real estate and capital market exposure, related parties, complaints and liquidity. Middle and Upper Layer NBFCs disclose more, including capital ratios, penalties imposed on them, covenant breaches, divergence found by RBI and their liquidity coverage ratio.",
+  "An Upper Layer NBFC must list within three years of being identified, unless it is fully owned and controlled by the Government."
+ ],
+ "whatChanged": "Three changes in 2026. From April 1, 2026, the January 5, 2026 amendment added a new disclosure table on exposures to related parties. The June 24, 2026 second amendment exempted Government owned and controlled Upper Layer NBFCs from the listing and listed company disclosure rule. From July 1, 2026, the April 29, 2026 Scale Based Regulation amendment changed the exclusion list so that NBFCs holding a Certificate of Registration as a Type I NBFC are left out.",
+ "obligations": [
+  {
+   "title": "Close accounts on March 31 and finalise in three months",
+   "plain": "Prepare the balance sheet and profit and loss account as on March 31 each year and finalise the balance sheet within three months. Get RBI's prior approval before asking the Registrar of Companies to extend the date, and still send RBI an unaudited proforma balance sheet as on March 31.",
+   "paras": [
+    "9"
+   ],
+   "due": "Within three months of March 31",
+   "priority": "High",
+   "quote": "Every NBFC shall finalise its balance sheet within a period of 3 months from the date to which it pertains."
+  },
+  {
+   "title": "Use the right accounting standards",
+   "plain": "NBFCs covered by the Ind AS rules prepare accounts under Ind AS and follow RBI's guidance. Others follow the Companies (Accounting Standards) Rules, 2021, where not inconsistent with RBI directions.",
+   "paras": [
+    "10"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An NBFC covered by Rule 4 of the Companies (Indian Accounting Standards) Rules, 2015, (‘Ind AS’) shall prepare its financial statements in accordance with Ind AS notified by the Government of India"
+  },
+  {
+   "title": "Approve business model and ECL policies at the Board",
+   "plain": "Ind AS NBFCs should have Board approved policies on business models and portfolios, a policy on sales from amortised cost portfolios disclosed in the notes, and Board approved expected credit loss methods. Do not change ECL inputs to smooth profit; model changes need Board approval and management overlays need Audit Committee approval.",
+   "paras": [
+    "12(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An NBFC shall not make changes in the parameters, assumptions and other aspects of its ECL model for the purposes of profit smoothening."
+  },
+  {
+   "title": "Document rebuttals of the 30 and 90 day presumptions",
+   "plain": "Document and get Audit Committee approval for any account past due over 90 days not treated as impaired, and disclose their number and amounts. Rebut the 30 day significant credit risk presumption only with documented reasons placed before the Audit Committee, and never for accounts overdue beyond 60 days.",
+   "paras": [
+    "12(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The NBFC shall not defer the recognition of significant increase in credit risk for any exposure that is overdue beyond 60 days."
+  },
+  {
+   "title": "Keep an Impairment Reserve for any shortfall",
+   "plain": "Ind AS NBFCs must still compute provisions under RBI's IRACP norms. If the Ind AS impairment allowance is lower, move the difference from profit after tax to an Impairment Reserve. It does not count as regulatory capital and cannot be withdrawn without RBI's Department of Supervision approval.",
+   "paras": [
+    "12(2)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Where impairment allowance under Ind AS 109 is lower than the provisioning required under IRACP (including standard asset provisioning), the NBFC shall appropriate the difference from its net profit or loss after tax to a separate ‘Impairment Reserve’."
+  },
+  {
+   "title": "Show provisions separately",
+   "plain": "Show RBI required provisions separately in the balance sheet, not netted from income or assets, under separate heads for bad and doubtful debts and for depreciation in investments. Charge each year's provisions to profit and loss.",
+   "paras": [
+    "13",
+    "14",
+    "15"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An NBFC shall separately disclose in its balance sheet the provisions made as per the Reserve Bank’s guidelines without netting them from the income or against the value of assets."
+  },
+  {
+   "title": "Give previous year figures and the balance sheet schedule",
+   "plain": "Disclose previous period figures for every amount reported, and attach to the balance sheet the schedule in Annex I.",
+   "paras": [
+    "19",
+    "20"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An NBFC shall disclose comparative information in respect of the previous period for all amounts reported in the current period’s financial statements."
+  },
+  {
+   "title": "Make the disclosures required of all NBFCs",
+   "plain": "In the notes to accounts, disclose gold and silver loans and auctions, project finance (quarterly from October 1, 2025), non fund credit, co-lending, securitisation, loan transfers, restructuring, real estate, capital market and sector exposure, intra-group and foreign currency exposure, related parties, complaints, loans to directors and senior officers, credit default swaps and, for Ind AS NBFCs, the IRACP versus Ind AS provision comparison.",
+   "paras": [
+    "21"
+   ],
+   "due": "Annual financial statements",
+   "priority": "High",
+   "quote": "An NBFC shall make following disclosures in ‘Notes to Accounts’ to the financial statements."
+  },
+  {
+   "title": "Disclose related party exposures in the new table",
+   "plain": "From April 1, 2026, disclose loans to related parties (sanctioned, outstanding, share of total credit, SMA and NPA amounts, provisions) and contracts with related parties, for the current and previous year.",
+   "paras": [
+    "21(9A)"
+   ],
+   "due": "From April 1, 2026",
+   "priority": "High",
+   "quote": "Details of exposures to related parties"
+  },
+  {
+   "title": "List active co-lending partners on the website",
+   "plain": "Publish a list of all active co-lending partners on your website and disclose aggregate co-lending details in the notes to accounts.",
+   "paras": [
+    "21(4)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In addition to the applicable disclosure requirements under extant regulations, an NBFC shall also prominently disclose on their website, a list of all active CLA partners."
+  },
+  {
+   "title": "Publish liquidity disclosures every quarter",
+   "plain": "Non-deposit NBFCs with assets of Rs 100 crore and above, CICs and all deposit taking NBFCs must publish funding concentration, top 20 deposits, top 10 borrowings and stock ratios on their website every quarter and in the annual notes.",
+   "paras": [
+    "21(13)"
+   ],
+   "due": "Every quarter",
+   "priority": "High",
+   "quote": "An NBFC shall publicly disclose information as given below on a quarterly basis on the official website and in the annual financial statements as ‘Notes to Accounts’."
+  },
+  {
+   "title": "Middle and Upper Layer: make the extra disclosures",
+   "plain": "Middle and Upper Layer NBFCs also disclose accounting policies, capital ratios, investments, derivatives, maturity pattern, limit breaches, corporate governance details, covenant breaches, ratings, provisions, concentration of deposits, advances and NPAs, NPA movement and off balance sheet items.",
+   "paras": [
+    "22"
+   ],
+   "due": "Annual financial statements",
+   "priority": "High",
+   "quote": "An NBFC shall make following disclosures in ‘Notes to Accounts’ to the financial statements."
+  },
+  {
+   "title": "Disclose penalties and strictures publicly",
+   "plain": "Middle and Upper Layer NBFCs must disclose publicly and in the notes any penalties or strictures imposed by RBI or any other authority, and directions based on inspection reports or other adverse findings.",
+   "paras": [
+    "22(7)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An NBFC shall disclose in public domain and in ‘Notes to Accounts’, the details of penalties or stricture imposed on it by the Reserve Bank or any other statutory / regulatory authority."
+  },
+  {
+   "title": "Disclose breaches of loan or debt covenants",
+   "plain": "Disclose every breach of covenant on loans taken or debt securities issued.",
+   "paras": [
+    "22(8)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An NBFC shall disclose all instances of breach of covenant of loan availed or debt securities issued."
+  },
+  {
+   "title": "Disclose divergence found by RBI above 5 per cent",
+   "plain": "Disclose the divergence table if RBI's extra provisioning is more than 5 per cent of reported profit before tax and impairment, or RBI's extra Gross NPAs are more than 5 per cent of reported Gross NPAs.",
+   "paras": [
+    "22(9)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "the additional Gross NPAs identified by RBI exceeds five per cent of the reported Gross NPAs for the reference period."
+  },
+  {
+   "title": "Disclose the liquidity coverage ratio for all four quarters",
+   "plain": "NBFCs covered by LCR (not non-deposit NBFCs below Rs 5,000 crore, CICs or SPDs) disclose LCR for all four quarters using 90 day daily averages, with a short explanation of what drives it.",
+   "paras": [
+    "22(23)"
+   ],
+   "due": "Annual financial statements",
+   "priority": "Medium",
+   "quote": "An NBFC shall disclose information on its LCR covering all the four quarters of relevant financial year (whether audited or otherwise)"
+  },
+  {
+   "title": "Upper Layer: list within three years",
+   "plain": "An Upper Layer NBFC must be listed within three years of being identified as one, and an unlisted one must have a Board approved roadmap to meet listed company disclosure rules. This does not apply if it is fully owned and controlled by the Government.",
+   "paras": [
+    "23"
+   ],
+   "due": "Within three years of being identified as Upper Layer",
+   "priority": "High",
+   "quote": "An NBFC-UL shall be mandatorily listed within three years of identification as NBFC-UL."
+  },
+  {
+   "title": "Consolidate all subsidiaries",
+   "plain": "A parent presenting consolidated accounts must include all domestic and foreign subsidiaries and disclose the reasons for leaving any out.",
+   "paras": [
+    "24"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A parent company, presenting the consolidated financial statements (CFS), shall consolidate the financial statements of all subsidiaries - domestic as well as foreign."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "Money in the Impairment Reserve does not count as regulatory capital and cannot be withdrawn without RBI's prior permission.",
+   "paras": [
+    "12(2)"
+   ]
+  },
+  {
+   "text": "If the auditors think a subsidiary that should have been consolidated was left out, they must say so in the Auditors Report.",
+   "paras": [
+    "24"
+   ]
+  },
+  {
+   "text": "Penalties and proceedings for breaches of the older repealed disclosure rules still apply as if those rules had not been repealed.",
+   "paras": [
+    "26"
+   ]
+  }
+ ]
 }

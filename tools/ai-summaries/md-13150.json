@@ -1,0 +1,376 @@
+{
+ "code": "md-13150",
+ "summary": [
+  "These directions set the rules for commercial banks that securitise loans, meaning they pool loans into a special purpose entity that issues notes to investors, and for banks that invest in or support such deals.",
+  "They apply to commercial banks other than small finance banks, payments banks and local area banks, and came into effect on the day they were placed on RBI's website, November 28, 2025.",
+  "Only standard loans that meet the minimum holding period can be securitised. Re-securitisation, synthetic securitisation, revolving credit, restructured loans in their specified period and loans with less than a year left are not allowed.",
+  "The originator must keep a stake: 5% of the loans for loans of 24 months or less and for home loan backed deals, and 10% for longer loans. It cannot hedge or sell that stake, and its total exposure to one deal is capped at 20%.",
+  "The special purpose entity must be independent of the originator, notes need a minimum ticket of ₹1 crore, and sales to the entity are for cash with notes issued within 30 days.",
+  "Simple, transparent and comparable (STC) deals that meet a long list of criteria can get lighter capital treatment. Credit enhancement, liquidity, underwriting and servicing support must each meet set conditions.",
+  "Investing banks must check that the originator met the retention and holding rules, understand the pool, stress test and value their positions under a Board policy, and hold capital against all securitisation exposures."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Stay out of banned securitisation types",
+   "plain": "Don't take part in re-securitisation, synthetic securitisation, short paper rolled over against long assets, or deals backed by revolving credit, restructured loans in their specified period, loans to other lenders, AIFI refinance, bullet loans or loans with under 365 days left.",
+   "paras": [
+    "5"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank, including overseas branches of Indian banks, shall not undertake the securitisation activities or assume securitisation exposures"
+  },
+  {
+   "title": "Securitise only standard loans after the holding period",
+   "plain": "Only standard loans and advances can be securitised, and each loan must meet the minimum holding period first. For mortgages the period starts at full disbursement or CERSAI registration, whichever is later.",
+   "paras": [
+    "7",
+    "8",
+    "9"
+   ],
+   "due": "Before securitising",
+   "priority": "High",
+   "quote": "Subject to the above, all other on-balance sheet exposures of originators, which are in the nature of loans and advances and are classified as Standard, are eligible as underlying assets in a securitisation transaction."
+  },
+  {
+   "title": "Protect borrowers' rights",
+   "plain": "The deal must not breach the rights of the underlying borrowers. Include enabling clauses in the servicing contract and get any needed borrower consents.",
+   "paras": [
+    "10"
+   ],
+   "due": "Before the deal",
+   "priority": "Medium",
+   "quote": "The transactions undertaken in terms of these directions must not contravene the rights of underlying obligors."
+  },
+  {
+   "title": "Keep the minimum retention",
+   "plain": "Keep 5% of the book value for loans of 24 months or less, 10% for longer loans and bullet loans, and 5% for home loan backed securities, held in the set order of first loss, equity tranche and then other tranches.",
+   "paras": [
+    "11",
+    "12",
+    "13"
+   ],
+   "due": "From issue, for the life of the deal",
+   "priority": "High",
+   "quote": "For underlying loans with original maturity of 24 months or less, the MRR shall be 5 per cent of the book value of the loans being securitised."
+  },
+  {
+   "title": "Never hedge, sell or shift the retained stake",
+   "plain": "The retained stake cannot be cut by hedging, selling or pledging it, must be held by the bank itself and not a group entity, must keep the same form, and is maintained on an ongoing basis. Interest only strips don't count toward it.",
+   "paras": [
+    "14",
+    "15",
+    "16"
+   ],
+   "due": "For the life of the deal",
+   "priority": "High",
+   "quote": "MRR should not be reduced either through hedging of credit risk or selling or encumbering the retained interest."
+  },
+  {
+   "title": "Underwrite securitised loans as strictly as kept loans",
+   "plain": "Underwriting standards for securitised loans must be at least as strict as for loans kept on the books, and any change must be disclosed to investors with its timing and purpose.",
+   "paras": [
+    "17",
+    "18"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Underwriting standards for exposures securitised should not be less stringent than those applied to exposures retained on the balance sheet of the originator."
+  },
+  {
+   "title": "Define payment priorities and disclose triggers",
+   "plain": "Set out payment priorities clearly at the start with legal comfort, and disclose all triggers that affect the cash flow waterfall in offer documents and investor reports.",
+   "paras": [
+    "19",
+    "20",
+    "21",
+    "22"
+   ],
+   "due": "At securitisation and ongoing",
+   "priority": "Medium",
+   "quote": "the priorities of payments for all liabilities in all circumstances should be clearly defined at the time of securitisation and appropriate legal comfort regarding their enforceability should be provided."
+  },
+  {
+   "title": "Tell investors of material risk changes in 14 days",
+   "plain": "If any party's action materially changes the risk profile of the notes, inform investors, rating agencies and service providers within 14 calendar days.",
+   "paras": [
+    "23"
+   ],
+   "due": "Within 14 calendar days",
+   "priority": "High",
+   "quote": "the originator shall ensure that same is adequately informed and disclosed to investors, credit rating agencies and other service providers within a maximum time frame of 14 calendar days."
+  },
+  {
+   "title": "Cap originator exposure to one deal at 20%",
+   "plain": "The originator's total exposure to one securitisation structure may not exceed 20% of all exposures it creates, excluding credit enhancing interest only strips and swaps with the entity.",
+   "paras": [
+    "24",
+    "25",
+    "26"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The total exposure of an originator to the securitisation exposures belonging to a particular securitisation structure or scheme should not exceed 20 per cent of the total securitisation exposures created by such structure or scheme."
+  },
+  {
+   "title": "Issue notes with a ₹1 crore minimum ticket",
+   "plain": "Each investor's ticket must be at least ₹1 crore. An offer to 50 or more people must be listed under SEBI rules.",
+   "paras": [
+    "27",
+    "28"
+   ],
+   "due": "At issuance",
+   "priority": "Medium",
+   "quote": "The minimum ticket size for issuance of securitisation notes shall be ₹ 1 crore."
+  },
+  {
+   "title": "Keep the special purpose entity independent",
+   "plain": "Deal with the entity at arm's length, hold no share capital in it, use no similar name, keep at most one board seat without veto, and don't cover its losses or running costs.",
+   "paras": [
+    "29",
+    "30"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Any transaction between the originator and the SPE should be strictly on arm’s length basis."
+  },
+  {
+   "title": "Report replacements and damages to RBI",
+   "plain": "Tell RBI's Department of Supervision every time the bank agrees to replace assets or pay damages under a representation or warranty. Replacements must happen within 120 days of transfer.",
+   "paras": [
+    "31"
+   ],
+   "due": "Each instance",
+   "priority": "Medium",
+   "quote": "An originator should notify RBI (Department of Supervision) of all instances where it has agreed to replace assets sold to SPE or pay damages arising out of any representation or warranty."
+  },
+  {
+   "title": "Sell for cash and issue notes within 30 days",
+   "plain": "Sell assets to the entity only for cash received by the time of transfer, and issue notes no more than 30 days after the transfer.",
+   "paras": [
+    "32"
+   ],
+   "due": "Within 30 days of transfer",
+   "priority": "High",
+   "quote": "Originators shall sell assets to SPE only on cash basis and the sale consideration should be received not later than the transfer of the asset to the SPE."
+  },
+  {
+   "title": "Hold unrealised sale gains in a separate account",
+   "plain": "Don't book unrealised gains such as future margin income in profit and loss. Hold them under Unrealised Gain on Loan Transfer Transactions until received in cash.",
+   "paras": [
+    "33",
+    "34"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The unrealised gains should not be recognised in Profit and Loss account; instead the bank shall hold the unrealised profit under an accounting head styled as “Unrealised Gain on Loan Transfer Transactions”."
+  },
+  {
+   "title": "Meet every STC criterion for lighter capital",
+   "plain": "A deal gets the simple, transparent and comparable capital treatment only if it meets all the criteria at all times, including asset history, data, granularity and risk weight limits, and the investor makes its own assessment.",
+   "paras": [
+    "35",
+    "40",
+    "73",
+    "74",
+    "76"
+   ],
+   "due": "At all times",
+   "priority": "Medium",
+   "quote": "STC criteria need to be met at all times."
+  },
+  {
+   "title": "Structure support facilities properly",
+   "plain": "Credit enhancement, liquidity, underwriting and servicing facilities must be separately documented, at arm's length, limited in amount and time, and with no recourse beyond the contract.",
+   "paras": [
+    "80",
+    "81"
+   ],
+   "due": "At origination",
+   "priority": "Medium",
+   "quote": "The facility is provided on an 'arm's length basis' on market terms and conditions and subjected to the facility provider’s normal credit approval and review process."
+  },
+  {
+   "title": "Give credit enhancement only at the start",
+   "plain": "Provide credit enhancement only when the deal starts, keep it available for the life of the notes, and write off any draw on it immediately.",
+   "paras": [
+    "83"
+   ],
+   "due": "At initiation",
+   "priority": "High",
+   "quote": "Credit enhancement facility should be provided only at the initiation of the securitisation transaction."
+  },
+  {
+   "title": "Reset credit enhancement only within limits",
+   "plain": "Reset external credit enhancement only after re-rating with no downgrade, investor consent, the set amortisation steps, at least six months between resets, and the reserve floors of 30% or 20%.",
+   "paras": [
+    "84",
+    "85",
+    "86",
+    "87"
+   ],
+   "due": "At least six months between resets",
+   "priority": "Medium",
+   "quote": "A minimum gap of six months should be maintained between successive resets."
+  },
+  {
+   "title": "Classify liquidity drawings over 90 days as NPA",
+   "plain": "Use liquidity facilities only for short timing gaps. Drawings outstanding for more than 90 days are classified as NPA and fully provided for.",
+   "paras": [
+    "89",
+    "91"
+   ],
+   "due": "After 90 days",
+   "priority": "High",
+   "quote": "If the drawings under the facility are outstanding for more than 90 days, it should be classified as NPA and fully provided for."
+  },
+  {
+   "title": "Underwrite only investment grade senior notes",
+   "plain": "An originator may underwrite only investment grade senior notes and must sell devolved notes to unrelated parties within three months to stay outside the 20% cap.",
+   "paras": [
+    "94"
+   ],
+   "due": "Within three months",
+   "priority": "Medium",
+   "quote": "An originator may underwrite only investment grade senior notes issued by the SPE."
+  },
+  {
+   "title": "Hold collections in trust as servicer",
+   "plain": "As servicer, hold collections in trust for investors, don't mix them with own funds, and pass them to the entity as agreed.",
+   "paras": [
+    "95"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The service provider shall hold in trust, on behalf of the investors, the cash flows arising from the underlying and should avoid co-mingling of these cash flows with their own cash flows."
+  },
+  {
+   "title": "Invest only after retention and KYC are disclosed",
+   "plain": "Invest in securitisation notes only if the originator has disclosed that it met the retention, holding period and KYC requirements.",
+   "paras": [
+    "97",
+    "98",
+    "99"
+   ],
+   "due": "Before investing",
+   "priority": "High",
+   "quote": "Bank can invest in securitised notes only if the originator has explicitly disclosed to the purchasing bank that it has adhered to the MRR and MHP requirements and will adhere to MRR on an ongoing basis, as applicable and advised in this direction."
+  },
+  {
+   "title": "Understand the pool and the deal structure",
+   "plain": "Know the risks of each securitisation exposure and its pool at all times, with formal policies, access to ongoing pool data, and a record of the originator's track record.",
+   "paras": [
+    "100",
+    "101",
+    "102",
+    "103"
+   ],
+   "due": "At all times",
+   "priority": "High",
+   "quote": "Bank shall have a comprehensive understanding of the risk characteristics of its individual securitisation exposures as well as the risk characteristics of the pools underlying its securitisation exposures, at all times."
+  },
+  {
+   "title": "Stress test securitisation positions",
+   "plain": "Run regular stress tests on securitisation positions and hold more capital if the results call for it.",
+   "paras": [
+    "104"
+   ],
+   "due": "Regularly",
+   "priority": "Medium",
+   "quote": "Bank should regularly perform its own stress tests appropriate to its securitisation positions."
+  },
+  {
+   "title": "Have a Board approved valuation policy",
+   "plain": "Value securitisation notes under a Board approved policy that sets out models, assumptions, back testing and stress testing.",
+   "paras": [
+    "105"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Bank shall have Board approved policies detailing valuation of the securitisation notes in which they have invested."
+  },
+  {
+   "title": "Monitor underlying loans on an ongoing basis",
+   "plain": "Track the performance of the loans behind each position in a timely way, using formal procedures and data such as days past due and default rates, and act on it.",
+   "paras": [
+    "106",
+    "107",
+    "108"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "Bank needs to monitor on an ongoing basis and in a timely manner, performance information on the exposures underlying their securitisation positions and take appropriate action, if any, required."
+  },
+  {
+   "title": "Hold capital against all securitisation exposures",
+   "plain": "Keep capital against every securitisation exposure, including retained tranches, investments, credit enhancement and liquidity facilities, as the capital adequacy directions set.",
+   "paras": [
+    "109"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "A bank shall maintain capital against all securitisation exposure amounts, including those arising from the provision of credit risk mitigants to a securitisation transaction, investments in asset-backed or mortgage-backed securities, retention of a subordinated tranche, and extension of a liquidity facility or credit enhancement."
+  },
+  {
+   "title": "Disclose holding period and retention half yearly",
+   "plain": "Disclose the weighted average holding period and retention level at origination, then at least every September and March and on any breach, separately for each deal in the Annex format.",
+   "paras": [
+    "111",
+    "113",
+    "114"
+   ],
+   "due": "Half yearly, September and March",
+   "priority": "High",
+   "quote": "The disclosure should be made at origination of the transaction, and should be confirmed thereafter at a minimum half yearly (September and March), and at any point where the requirement is breached."
+  },
+  {
+   "title": "Get third party servicer data audited yearly",
+   "plain": "Where a third party services the loans, set up binding data sharing and get the data certified by its auditors, preferably at least once a year.",
+   "paras": [
+    "110"
+   ],
+   "due": "Yearly",
+   "priority": "Low",
+   "quote": "In such cases of obtaining data from third-party entities, originator must get information duly certified by the respective third-party auditors, preferably at a frequency of no more than a year."
+  },
+  {
+   "title": "Report securitisation deals to RBI quarterly",
+   "plain": "Send RBI details of the securitisation deals done and the notes issued every quarter, in the format RBI will communicate.",
+   "paras": [
+    "116"
+   ],
+   "due": "Quarterly",
+   "priority": "High",
+   "quote": "The originator must also submit the details of the securitisation transactions undertaken, including the details of the securitisation notes issued, to the Reserve Bank on a quarterly basis."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "This direction does not set out its own penalties. It is issued under Sections 21 and 35A of the Banking Regulation Act, 1949, so failing to follow it can lead to action by RBI under that Act.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "If a deal claimed as STC does not meet the criteria, RBI may take supervisory action, including extra Pillar 2 capital and denying the lighter capital treatment for that deal and possibly others.",
+   "paras": [
+    "79"
+   ]
+  },
+  {
+   "text": "A credit enhancement provider that does not meet the conditions must hold capital equal to the full value of the securitised assets. A liquidity or underwriting facility that does not meet its conditions is treated as credit enhancement.",
+   "paras": [
+    "83",
+    "90",
+    "93"
+   ]
+  },
+  {
+   "text": "Penalties already incurred under the repealed instructions still stand and can be imposed as if they had not been repealed.",
+   "paras": [
+    "118"
+   ]
+  }
+ ]
+}

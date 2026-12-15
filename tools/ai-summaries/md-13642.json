@@ -1,0 +1,570 @@
+{
+ "code": "md-13642",
+ "summary": [
+  "These directions set the minimum security controls a commercial bank must have for its digital payment products, such as internet banking, mobile banking, mobile payment apps and cards, and the IT systems behind them.",
+  "The Board approves the digital payment policy and reviews it at least once a year. The policy must cover functionality, security and performance, and every product needs a mapped payment flow, multi-stage user acceptance testing and sign offs.",
+  "Banks assess risk before launch and regularly after, keep a database of systems holding customer payment data with their PCI compliance, test backups every six months, and use firewalls, DDoS protection and strong, current encryption.",
+  "Payment apps are built secure by design. Vulnerability assessment runs at least every six months and penetration testing at least every year, vulnerabilities are fixed on time, and fake look-alike apps are taken down.",
+  "Payments need multi-factor authentication with at least one dynamic factor, alerts for payments and beneficiary changes, merchant names in OTPs, lockout after failed logins, fraud alert rules and reconciliation within 24 hours.",
+  "Customers get secure usage guidelines inside the app, a way to raise grievances and mark a transaction as fraud, and services only on their own request. Separate chapters add controls for internet banking, mobile apps, cards, HSMs and ATMs."
+ ],
+ "whatChanged": "From October 1, 2026, the Commercial Banks Governance Amendment Directions substituted the wording of para 7, which covers Board approval of digital payment policies and delegation of their review to the IT Strategy Committee.",
+ "obligations": [
+  {
+   "title": "Board approves digital payment policies and reviews them yearly",
+   "plain": "The Board approves policies for digital payment products and services. Review can be delegated to the IT Strategy Committee, but material changes need the Board, and review happens at least once a year.",
+   "paras": [
+    "7"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Board of Directors shall approve the policies related to digital payment products and services."
+  },
+  {
+   "title": "Cover functionality, security and performance in the digital payment policy",
+   "plain": "The Board-approved policy for digital payment products must cover data confidentiality and integrity, infrastructure with backup, secure build and testing, scalability, high availability, dispute resolution, and quick correction when any of these slips. Foreign banks can rely on their global policy if it covers this.",
+   "paras": [
+    "8"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall formulate a policy for digital payment products and services with the approval of its Board."
+  },
+  {
+   "title": "Board and senior management implement the policy and review it yearly",
+   "plain": "The Board and senior management are responsible for implementing the digital payment policy, which is reviewed at least once a year and can be per product or part of the product policy.",
+   "paras": [
+    "9"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The Board and Senior Management shall be responsible for implementation of this policy."
+  },
+  {
+   "title": "Map every payment flow end to end with multi-stage UAT",
+   "plain": "For each digital payment product, define the full payment cycle from start to settlement, its security checks and exceptions, a pictorial path, multi-stage user acceptance tests with stakeholder sign off, and data archival.",
+   "paras": [
+    "10"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "mechanism for carrying out User Acceptance Tests (UAT) in multiple stages before roll-out, sign off from multiple stakeholders [post User Acceptance Tests (UAT)], and data archival requirements."
+  },
+  {
+   "title": "Plan for an external assessment of payment applications",
+   "plain": "Set out the need for an external assessment of the whole process, including logic, build and security, of the applications behind each digital product.",
+   "paras": [
+    "11"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank shall clearly articulate the need for an external assessment of the entire process including the logic, build, and security aspects of the application(s) supporting the digital product or service."
+  },
+  {
+   "title": "Manage digital payment risks continuously and set product-level limits",
+   "plain": "Build processes to identify and manage risks including compliance and fraud risk across digital payment products. Senior management sets performance indicators, product-level limits on acceptable security risk and benchmarks, and changes strategy when security performance requires.",
+   "paras": [
+    "12",
+    "13"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "the bank shall define product-level limits on the level of acceptable security risk, document specific security objectives, and performance criteria including quantitative benchmarks"
+  },
+  {
+   "title": "Have trained staff and oversee third-party personnel",
+   "plain": "Keep trained staff to run the digital payment infrastructure, and monitor third-party service provider staff where the bank depends on them.",
+   "paras": [
+    "14"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Wherever the bank is dependent on third-party service providers, adequate oversight, and controls for monitoring the activities of the third-party personnel shall be put in place."
+  },
+  {
+   "title": "Assess risk before launch and regularly after",
+   "plain": "Assess safety, security and suitability of each digital payment product before launch and regularly after, covering technology, vulnerabilities, third parties, integrations, reconciliation, data privacy, fraud, continuity and cybersecurity compliance.",
+   "paras": [
+    "15"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall conduct risk assessments with regard to the safety and security of digital payment products / services and associated processes as well as suitability and appropriateness of the same vis-à-vis the target users, both prior to establishing the service(s) and regularly thereafter."
+  },
+  {
+   "title": "Run a risk and control self-assessment and list systems holding customer data",
+   "plain": "The risk and control self-assessment covers inherent risks and controls to reach residual risk. Keep a database of all systems storing customer payment data with their PCI compliance, and evaluate vendors' self-assessments.",
+   "paras": [
+    "16"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall maintain database of all systems and applications storing customer data in the payment ecosystem and compliance with applicable Payment Card Industry (PCI) standards in each of the systems"
+  },
+  {
+   "title": "Review risks before major changes and control unused features",
+   "plain": "Evaluate platform and architecture risks, review risk scenarios after incidents, before major changes and when new threats appear, and tightly control unused platform features.",
+   "paras": [
+    "17",
+    "18"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Further, unused, or unwanted features of the platform shall be closely controlled to minimise risk."
+  },
+  {
+   "title": "Keep payment architecture scalable with a capacity plan",
+   "plain": "Digital payment architecture must be robust and scalable for volumes and customer growth, with a capacity management plan and periodic review of the IT and security architecture.",
+   "paras": [
+    "19"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank shall ensure that its digital payment architecture is robust and scalable, commensurate with the transaction volumes and customer growth."
+  },
+  {
+   "title": "Test backups of payment data at least every six months",
+   "plain": "Test backed-up data and applications for digital products at least half-yearly, so recovery is possible without losing transactions or audit trails.",
+   "paras": [
+    "20"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "These facilities shall be tested at least on a half-yearly basis."
+  },
+  {
+   "title": "Use secure protocols, strong encryption and renew certificates on time",
+   "plain": "Use secure communication standards and suitable encryption, strong non-deprecated keys, algorithms and cipher suites, and renew digital certificates well in time.",
+   "paras": [
+    "21",
+    "24",
+    "25"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall adopt internationally accepted and published standards that are not deprecated / demonstrated to be insecure / vulnerable and shall ensure that the configurations involved in implementing such controls are compliant with extant laws and regulatory instructions."
+  },
+  {
+   "title": "Keep sensitive data out of client-side storage",
+   "plain": "Payment web applications must not store sensitive information in HTML hidden fields, cookies or other client-side storage.",
+   "paras": [
+    "22"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Web applications providing the digital payment products and services shall not store sensitive information in Hyper-Text Mark-up Language (HTML) hidden fields, cookies, or any other client-side storage to avoid any compromise in the integrity of the data."
+  },
+  {
+   "title": "Deploy a Web Application Firewall and DDoS protection",
+   "plain": "Protect internet-facing digital payment services with a Web Application Firewall and DDoS mitigation.",
+   "paras": [
+    "23"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall implement Web Application Firewall (WAF) solution and DDoS mitigation techniques to secure the digital payment products and services offered over internet."
+  },
+  {
+   "title": "Log and monitor user activity in mobile and internet banking apps",
+   "plain": "Mobile and internet banking applications must log and monitor user activity and security changes and spot unusual behaviour and transactions.",
+   "paras": [
+    "26"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The mobile application (mobile banking / mobile payment applications of the bank) and internet banking application shall have effective logging and monitoring capabilities to track user activity, security changes, and identify anomalous behaviour and transactions."
+  },
+  {
+   "title": "Build payment apps secure by design with multi-tier architecture",
+   "plain": "Use a multi-tier architecture separating application, database and presentation layers, follow secure by design, set security objectives at every lifecycle stage from requirements to decommissioning, and use threat modelling, including in co-branded apps.",
+   "paras": [
+    "27",
+    "28",
+    "29",
+    "30"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall follow a ‘secure by design’ approach in the development of digital payment products and services."
+  },
+  {
+   "title": "Keep a source code escrow for vendor-licensed apps",
+   "plain": "For payment applications licensed from a vendor, keep a source code escrow or similar arrangement so services continue if the vendor fails.",
+   "paras": [
+    "31"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "For digital payment applications licensed by a third-party vendor, the bank shall put in place a source code escrow arrangement or other arrangements for ensuring continuity of services in case the vendor defaults or is unable to provide services."
+  },
+  {
+   "title": "Run VA every six months and PT every year",
+   "plain": "Security test payment apps, including source code review and OWASP compliance. Do vulnerability assessment at least half-yearly and penetration testing at least yearly, and also on new systems or major changes. Where the bank does not own the code, get a certificate from the developer that the app is free of known vulnerabilities and malware, and put penal clauses in vendor contracts.",
+   "paras": [
+    "32"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The VA shall be conducted at least on a half-yearly basis; PT shall be conducted at least annually."
+  },
+  {
+   "title": "Fix vulnerabilities on time and scan in authenticated mode",
+   "plain": "Compare scan results to confirm vulnerabilities are patched, controlled or formally accepted and do not recur, fix them in a time-bound way, scan in authenticated mode, and optionally scan critical systems continuously.",
+   "paras": [
+    "33",
+    "34",
+    "35"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The identified vulnerabilities shall be fixed in a time-bound manner."
+  },
+  {
+   "title": "Test functionality and security before going live",
+   "plain": "Verify and fully test functionality and security controls of payment products before launch or moving to production.",
+   "paras": [
+    "36"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall verify and thoroughly test the functionality (to validate whether the system meets the functional requirements / specifications) and security controls of payment products and services before their launch / moving to the production environment."
+  },
+  {
+   "title": "Take down fake apps and block non-genuine apps at the server",
+   "plain": "Actively watch app stores and the web for fake or malicious look-alike apps and get them taken down, and make sure the server blocks transactions from non-genuine apps.",
+   "paras": [
+    "37",
+    "38"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall institute a mechanism to actively monitor for non-genuine / unauthorised / malicious applications (with similar name / features) on popular app-stores and the web and respond appropriately to bring them down."
+  },
+  {
+   "title": "Follow OWASP and NIST standards for application security",
+   "plain": "Secure how apps handle, store and protect payment data, use storage and communication APIs correctly, and test against OWASP MASVS, ASVS, Mobile Top 10, ISO 12812, NIST guides and OS provider requirements.",
+   "paras": [
+    "39"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank shall refer to standards such as OWASP-Mobile Application Security Verification Standard (OWASP-MASVS), OWASP-Application Security Verification Standard (OWASP-ASVS), and other relevant OWASP standards"
+  },
+  {
+   "title": "Mask account and card numbers in SMS and e-mail",
+   "plain": "Redact or mask account numbers, card numbers and other sensitive details sent by SMS or e-mail, including attachments.",
+   "paras": [
+    "40"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall redact / mask customer information such as account numbers / card numbers / other sensitive information when transmitted via SMS / emails (including attachments)."
+  },
+  {
+   "title": "Use multi-factor authentication with one dynamic factor",
+   "plain": "Use multi-factor authentication for electronic payments, fund transfers and cash withdrawals through apps, ATMs, micro-ATMs and business correspondents unless relaxed, with at least one dynamic or non-replicable factor such as OTP, device binding, biometrics or EMV chip.",
+   "paras": [
+    "41",
+    "42"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "At least one of the authentication methodologies shall be dynamic or non-replicable."
+  },
+  {
+   "title": "Choose authentication methods based on risk",
+   "plain": "Base authentication on a risk assessment of customer type, transaction pattern, data sensitivity and value, considering usability and scalability. Adaptive authentication is allowed.",
+   "paras": [
+    "43",
+    "44",
+    "45"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The implementation of appropriate authentication methods shall be based on an assessment of the risks posed by the bank’s digital payment products and services."
+  },
+  {
+   "title": "Send alerts and require MFA for payments and beneficiary changes",
+   "plain": "Use multi-factor authentication and SMS or e-mail alerts for all payment debits and credits, adding or changing beneficiaries, changing account details and changing transfer limits. Alerts and OTPs should name the merchant, not the payment aggregator.",
+   "paras": [
+    "46",
+    "47"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The alerts and OTPs received by the customer for online transactions shall identify the merchant name, wherever applicable, rather than the payment aggregator through which the transaction was effected."
+  },
+  {
+   "title": "Protect against man-in-the-middle and keep sessions intact",
+   "plain": "Guard against man-in-the-middle, man-in-the-browser and man-in-the-application attacks. Keep authenticated sessions intact, end them on interference or app closure, resolve or reverse affected transactions and notify the customer promptly.",
+   "paras": [
+    "48",
+    "49"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The customer shall be promptly notified about the status of the transaction by email, SMS, or other means."
+  },
+  {
+   "title": "Block access after failed logins and notify customers",
+   "plain": "Set the maximum failed login or authentication attempts before blocking access, have a secure re-activation process, and notify customers of failed attempts.",
+   "paras": [
+    "50",
+    "51"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall notify the customer of failed login or authentication attempts."
+  },
+  {
+   "title": "Document rules for spotting suspicious transactions",
+   "plain": "Document and implement rules, preventive and detective controls, customer alerts on failed authentication and response timelines for suspicious transaction behaviour.",
+   "paras": [
+    "52"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall document and implement the configuration requirements for identifying suspicious transactional behaviour, including rules, preventive and detective controls, mechanism to alert the customers in case of failed authentication attempts, and the applicable time frames."
+  },
+  {
+   "title": "Set and monitor fraud alert parameters",
+   "plain": "Parameterise and monitor system alerts, such as transaction velocity, high risk merchant codes, invalid CVV or PIN strings, activity on new accounts, geo-location, rogue IPs, and payments to numbers or VPAs already linked to fraud.",
+   "paras": [
+    "53"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall parameterise and monitor system alerts in terms of various applicable parameters."
+  },
+  {
+   "title": "Analyse each fraud and train fraud control staff",
+   "plain": "Analyse why each fraud happened and how to prevent it, and train staff, especially in fraud control, in tools, investigation, rule setting, monitoring exceptions, escalation and telling false positives apart.",
+   "paras": [
+    "54",
+    "55"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank shall conduct fraud analysis to identify the reason for fraud occurrence and determine mechanism to prevent such frauds."
+  },
+  {
+   "title": "Keep incident contacts current and have payment incident SOPs",
+   "plain": "Keep up-to-date contact details of service providers and other stakeholders for incident response, verify them with those stakeholders, and write SOPs for payment ecosystem incidents.",
+   "paras": [
+    "56"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank shall also formulate specific Standard Operating Procedures (SOPs) to handle incidents related to payment ecosystem to mitigate the loss either to the customer or the bank."
+  },
+  {
+   "title": "Reconcile all digital payments within 24 hours",
+   "plain": "Reconcile every digital payment with operators, card networks, aggregators, gateways and other participants in real or near-real time, no later than 24 hours after receiving the settlement file, and monitor that this works.",
+   "paras": [
+    "57"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall also have a mechanism to monitor the implementation and effectiveness of such framework."
+  },
+  {
+   "title": "Make customers go through secure usage guidelines in the app",
+   "plain": "Put secure usage guidelines inside the payment app and make customers go through them, in their preferred language, at onboarding and after each app update or major guideline update, recording their confirmation.",
+   "paras": [
+    "58"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank shall incorporate secure, safe, and responsible usage guidelines and training materials for end users within the digital payment applications."
+  },
+  {
+   "title": "Offer grievance filing and online dispute resolution in the app",
+   "plain": "Show in the app how to lodge a grievance, with forms and contacts kept current, let customers register a grievance there, define dispute timelines, and follow RBI's Online Dispute Resolution circular of August 6, 2020.",
+   "paras": [
+    "59",
+    "60"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The reporting facility on the application shall provide an option for registering a grievance."
+  },
+  {
+   "title": "Tell customers the risks, terms and their rights before they sign up",
+   "plain": "Explain risks, benefits, liabilities, rights and responsibilities before customers subscribe, keep terms and the privacy policy available in the product, and never bundle digital channels without the customer's knowledge.",
+   "paras": [
+    "62"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "All digital channels shall be offered on express willingness of customers and shall not be bundled without their knowledge."
+  },
+  {
+   "title": "Educate customers on device security, new features and common scams",
+   "plain": "Teach customers to keep devices updated and protected, explain new security features clearly, and warn them about phishing, vishing, reverse phishing and remote access of their phones.",
+   "paras": [
+    "61",
+    "63",
+    "64"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank shall caution the customers against commonly observed threats including phishing, vishing, reverse phishing, remote access of mobile devices, and educate them to secure and safeguard their account details, credentials, PIN, card details, devices and other authentication information."
+  },
+  {
+   "title": "Activate digital payment services only on the customer's request",
+   "plain": "Provide digital payment products only at the customer's option, on a written or authenticated electronic request with positive acceptance of terms.",
+   "paras": [
+    "65"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall provide digital payment products and services to a customer only at their option based on a specific written or authenticated electronic requisition along with a positive acknowledgement of the terms and conditions."
+  },
+  {
+   "title": "Let customers mark a transaction as fraud in the app",
+   "plain": "Give mobile and internet banking users an authenticated way to flag a transaction as fraudulent for immediate notice to the bank, and work toward instant reporting to the beneficiary's entity.",
+   "paras": [
+    "66"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall provide a mechanism on its mobile and internet banking application for its customers, with necessary authentication, to identify / mark a transaction as fraudulent for seamless and immediate notification to the bank."
+  },
+  {
+   "title": "Harden internet banking logins and sessions",
+   "plain": "For internet banking, add authentication layers like adaptive authentication or strong CAPTCHA against brute force and DoS, prevent DNS cache poisoning, offer a virtual keyboard, time out idle sessions, and force a change of bank-issued passwords at first login.",
+   "paras": [
+    "67"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An online session shall be automatically terminated after a fixed period of inactivity."
+  },
+  {
+   "title": "Enforce mobile app device policy and keep only one app version",
+   "plain": "For mobile apps, enforce device baseline checks, secure download, phase out older versions within six months of a new release, block remote access apps, encrypt stored data, keep permissions minimal, and use sandboxing and code obfuscation or equal controls.",
+   "paras": [
+    "68(1)",
+    "68(2)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall be able to verify the version of the mobile application before the transactions are enabled."
+  },
+  {
+   "title": "Publish the app checksum and bind the app to the device",
+   "plain": "Host the checksum of the current app version publicly, or link directly to the authorised app from the website, and bind the app to the device, notifying users of every new device and letting them disable one.",
+   "paras": [
+    "68(5)",
+    "68(6)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall ensure device binding of the mobile application."
+  },
+  {
+   "title": "Re-authenticate users and protect data on the phone",
+   "plain": "Require re-authentication on each launch and after idle time, add checks on unsecured networks, store no credentials or keys on the device, wipe sensitive data on exit, protect temp files, avoid raw SQL, guard against SQL injection and show certificate errors.",
+   "paras": [
+    "68(8)",
+    "68(9)",
+    "68(10)",
+    "68(11)",
+    "68(13)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The mobile application shall require re-authentication whenever the device or application remains unused for a designated period and each time the user launches the application."
+  },
+  {
+   "title": "Follow PCI card standards and report status to the ITSC",
+   "plain": "Card issuers follow PCI-PIN, PCI-PTS, PCI-HSM and PCI-P2PE as applicable, as issuer and acquirer, get confirmations from third parties, and report compliance status to the IT Strategy Committee.",
+   "paras": [
+    "69(1)",
+    "69(2)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The standards shall apply to the bank in its capacity as both issuer and acquirer."
+  },
+  {
+   "title": "Use PCI-approved merchant terminals and secure acquiring keys",
+   "plain": "Merchant terminals must use PCI-approved P2PE solutions and PIN PoS terminals must be PCI-PTS approved, with new PoS terminals certified at deployment, and acquiring infrastructure must use UKPT, DUKPT or TLE.",
+   "paras": [
+    "69(3)",
+    "69(4)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "While deploying any new PoS terminals, the bank shall ensure that such terminals are certified in accordance with PCI-PTS requirements."
+  },
+  {
+   "title": "Secure hardware security modules",
+   "plain": "Keep tamper proof HSM logs, cluster HSMs with secure backups, control access through per-application ACLs and privileged access management, validate keys, PINs and CVVs at the HSM, use secure PIN block formats and manage keys and physical keys securely.",
+   "paras": [
+    "69(5)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The HSMs shall have logging enabled and the logs must themselves be tamper proof."
+  },
+  {
+   "title": "Harden ATMs",
+   "plain": "Use BIOS passwords, disable USB ports and auto-run, patch software, use terminal security and time-based admin access, add anti-skimming and whitelisting, and run supported operating systems on all ATMs.",
+   "paras": [
+    "69(6)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "upgrade all ATMs with supported versions of operating system."
+  },
+  {
+   "title": "Set card transaction limits at the network switch and watch them 24x7",
+   "plain": "Monitor card transactions, especially overseas cash withdrawals, set limits at card, BIN and bank level at the card network switch, cap transactions on breach, review limits, and watch breaches round the clock with incident response.",
+   "paras": [
+    "69(7)(i)",
+    "69(7)(ii)",
+    "69(7)(iii)",
+    "69(7)(iv)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Such limits shall be mandatorily set at the card network switch itself."
+  },
+  {
+   "title": "Never store card details in plain text",
+   "plain": "Make sure card details are not stored in plain text at the bank or its vendors, and handle readable card data securely.",
+   "paras": [
+    "69(7)(v)",
+    "69(7)(vi)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "ensure that card details of the customers are not stored in plain text at the bank and its vendor(s) locations, systems, and applications"
+  },
+  {
+   "title": "Run card data scans only on bank premises and devices",
+   "plain": "Test card data scanning tools first, install them only on bank devices at bank premises, never scan remotely, keep findings in the tool, take no card data out, and give service providers limited access on bank devices only.",
+   "paras": [
+    "69(8)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "card data scanning shall not be done remotely"
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under the Banking Regulation Act, 1949 and Chapter IV of the Payment and Settlement Systems Act, 2007, so failing to follow them can lead to action by RBI under those Acts.",
+   "paras": [
+    "Preamble"
+   ]
+  },
+  {
+   "text": "Penalties already incurred under the repealed instructions still stand and can be imposed as if they had not been repealed.",
+   "paras": [
+    "71"
+   ]
+  }
+ ]
+}

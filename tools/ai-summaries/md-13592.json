@@ -1,45 +1,432 @@
-{"code":"md-13592",
-"summary":[
-"These Directions set the rules for technology, information security and cybersecurity at all NBFCs, including housing finance companies.",
-"The rules grow with size: Chapter III covers Base Layer NBFCs below ₹500 crore and Core Investment Companies, Chapter IV covers Base Layer NBFCs of ₹500 crore and above, and Chapter V covers Middle Layer and above, excluding Core Investment Companies.",
-"The Board approves the technology and cybersecurity strategies and reviews them at least once a year, and cyber incidents must be reported to RBI on the DAKSH platform within six hours of detection.",
-"Larger NBFCs also need an IT Strategy Committee, a CISO, regular vulnerability and penetration tests, half-yearly disaster recovery drills and a yearly IS audit.",
-"They replace the earlier directions on the IT Framework and IT Governance for NBFCs, which were repealed by RBI's circular dated July 31, 2026."
-],
-"whatChanged":null,
-"obligations":[
-{"title":"Board approves technology and cybersecurity strategies and reviews them yearly","plain":"For every NBFC, the Board approves the strategies and policies for its technology and cybersecurity frameworks and reviews them at least once a year.","paras":["6"],"due":"Review at least once a year","priority":"High","quote":"The Board of Directors (Board) shall approve the strategies and policies related to Technology and Cybersecurity frameworks which shall be reviewed at least annually by it."},
-{"title":"Small NBFCs and CICs: put basic IT systems and a Board approved IT and IS policy in place","plain":"Base Layer NBFCs below ₹500 crore and Core Investment Companies digitise and secure their main business data first. Their Board approved IT and IS policy covers access controls and passwords, user roles, maker-checker, security controls, digital signatures, mobile and social media, management reports, the ability to file returns with RBI, a BCP policy reported to the Board at least once a year, and tested backups. IT is scaled up as the business grows.","paras":["7","8","9"],"due":"BCP report to the Board at least once a year","priority":"High","quote":"The NBFC shall put in place a Board approved IT / IS policy. This policy shall be designed considering the undermentioned basic standards."},
-{"title":"Base Layer ₹500 crore and above: set up an IT Governance framework with clear roles","plain":"The NBFC builds an IT Governance framework tied to its corporate governance, with IT strategy driving IT policy. Roles for the Board, ITSC, CEO, CIO, CTO, IT Steering Committee, Chief Risk Officer and Risk Committee are written down and shared, and everyone knows the quality, budget and timelines expected.","paras":["10","11","12","13","14"],"due":null,"priority":"Medium","quote":"The NBFC shall formally document and communicate the well-defined roles, authorities, and responsibilities for all IT Governance stakeholders, to ensure effective project control."},
-{"title":"Form an IT Strategy Committee chaired by an independent director","plain":"The ITSC is chaired by an independent director, with the CIO and CTO as members. It meets at least every six months, reviews the IT strategy and cybersecurity arrangements, oversees IT outsourcing risks, and its discussions go to the Board.","paras":["15","16","17"],"due":"No more than six months between meetings","priority":"High","quote":"The ITSC shall meet at an appropriate frequency but not more than six months should elapse between two meetings."},
-{"title":"Adopt a Board approved IT policy with a CIO and IPv6 ready public systems","plain":"The IT policy sets an IT structure that fits the business, names a senior CIO or In-Charge of IT, checks IT training needs regularly, and makes public facing IT infrastructure able to handle IPv6 traffic.","paras":["18"],"due":null,"priority":"Medium","quote":"The NBFC shall enable its public facing IT infrastructure to handle Internet Protocol Version 6 (IPv6) traffic."},
-{"title":"Adopt a Board approved Information Security policy","plain":"The policy protects confidentiality, integrity, availability and authenticity. It covers an asset inventory, separating IT from IS security, role-based access, background checks for privileged staff, physical security, maker-checker approval by at least two people, incident handling, audit trails and wider use of PKI.","paras":["19","20","21"],"due":null,"priority":"High","quote":"The NBFC shall have a Board approved Information Security policy which shall incorporate the following basic tenets of information security:"},
-{"title":"Adopt a cybersecurity policy with vulnerability management and preparedness indicators","plain":"A Board approved cybersecurity policy sets how the NBFC fights cyber threats and makes sure security concerns are escalated quickly. It includes a process to find and remove vulnerabilities, and indicators of cyber preparedness that independent professionals test.","paras":["22","23","24"],"due":null,"priority":"High","quote":"The NBFC shall establish a vulnerability management process to identify, manage, and eliminate the vulnerabilities in the information systems."},
-{"title":"Put a Cyber Crisis Management Plan in place","plain":"The plan is part of the Board approved strategy and covers detection, response, recovery and containment. It prepares for threats such as zero-day attacks, ransomware, DDoS, phishing and business email fraud.","paras":["25","26","27"],"due":null,"priority":"High","quote":"CCMP shall address the four aspects of crisis resilience lifecycle viz., Detection, Response, Recovery, and Containment."},
-{"title":"Report cyber incidents to RBI on DAKSH within six hours","plain":"Every cyber incident is reported on RBI's DAKSH platform within six hours of detection. Middle Layer and above NBFCs also notify CERT-In. Housing finance companies keep reporting to NHB instead of RBI.","paras":["28","141"],"due":"Within six hours of detection","priority":"High","quote":"The NBFC shall report cyber incidents on DAKSH platform (Reserve Bank’s Advanced Supervisory Monitoring System - https://daksh.rbi.org.in) within six hours of detection."},
-{"title":"Run cybersecurity awareness and training, and track how well it works","plain":"The Board and senior management get familiarisation programmes on cyber threats, customers and vendors are told about cyber resilience goals, and all users get ongoing security training whose effect is tested and recorded.","paras":["29","30","35","36"],"due":null,"priority":"Medium","quote":"The NBFC shall deploy a formal mechanism to measure and track the effectiveness of such training through periodic assessments or testing."},
-{"title":"Use digital signatures and secure mobile and social media channels","plain":"Digital Signature Certificates are used for online transactions and important electronic documents. Mobile services use end-to-end encryption, and social media accounts used for marketing are protected against takeover and impersonation.","paras":["31","33","34"],"due":null,"priority":"Medium","quote":"The technology used for mobile services shall ensure confidentiality, integrity, authenticity, and end-to-end encryption."},
-{"title":"Do a full IT risk assessment at least once a year","plain":"The NBFC assesses threats and vulnerabilities to its IT assets and its existing controls every year, to decide what controls it needs.","paras":["32"],"due":"At least once a year","priority":"High","quote":"The NBFC shall undertake a comprehensive risk assessment of its IT systems at least on an annual basis."},
-{"title":"Manage IT projects and changes under a Board approved change management policy","plain":"IT risks are matched to the risk tolerance, defects are fixed during design and testing, a steering committee tracks each project, and changes follow a Board approved change management policy that senior management makes sure is followed.","paras":["37","38","39","40","41","42"],"due":null,"priority":"Medium","quote":"For this purpose, the NBFC shall have a board approved change management policy that encompasses the following:"},
-{"title":"Run a system driven MIS and give RBI read-only access","plain":"The MIS covers dashboards for senior management, system based SMA and NPA classification, regulatory compliance, fraud analysis and incident reports. All regulatory and supervisory returns come from the system, and RBI supervisors get read-only access to the MIS.","paras":["43","44","45","46"],"due":null,"priority":"High","quote":"The NBFC shall ensure that all regulatory and supervisory returns are system-driven with seamless integration between the MIS and the supervisory reporting system. The NBFC shall provide ‘read-only’ access to RBI supervisors, to the MIS."},
-{"title":"Conduct an IS audit at least once a year under an ACB approved framework","plain":"IS audit is part of internal audit, follows a framework approved by the Audit Committee, covers IT controls, BCP and DR, and is done by skilled independent staff or an outside agency. It is done at least yearly, ideally before the statutory audit, using computer-assisted audit techniques where useful.","paras":["47","49","52","53","55","56","57","58"],"due":"At least once a year, before the statutory audit","priority":"High","quote":"The periodicity of IS audit shall ideally be based on the size and operations of the NBFC but may be conducted at least once in a year."},
-{"title":"Keep a Board approved BCP and test it at least once a year","plain":"The BCP includes a business impact analysis, a recovery strategy and backup sites for critical systems. The CIO owns it, it is tested at least yearly and after big changes using worst case scenarios, and results go to the CIO and the Board.","paras":["59"],"due":"Test at least once a year","priority":"High","quote":"The NBFC shall test its BCP at least annually and whenever significant IT or business changes occur, to determine whether the entity can be restored to an acceptable level of operations within the timeframe specified in the contingency plan."},
-{"title":"Assess risks and write strong contracts before outsourcing IT services","plain":"Before any IT outsourcing, the NBFC assesses its risks. Contracts are vetted by legal counsel and give the NBFC monitoring rights, access to records and logs, audit rights, and access for RBI. The Board stays responsible, and outsourcing must not weaken business continuity.","paras":["60","61","62","63","64"],"due":null,"priority":"High","quote":"The Board shall be ultimately responsible for outsourcing operations and for managing risks inherent in such outsourcing relationships."},
-{"title":"Middle Layer and above: ITSC of three directors with an IT expert chair, meeting quarterly","plain":"The Board approves IT, business continuity and cybersecurity strategies and reviews them yearly. The ITSC has at least three directors, its chair is an independent director with at least seven years of IT experience, and it meets at least every quarter to oversee IT strategy, cyber risk, budgets and DR.","paras":["65","66","67","68","69","70","71","72","73"],"due":"ITSC meets at least every quarter","priority":"High","quote":"The ITSC shall meet at least on a quarterly basis."},
-{"title":"Middle Layer and above: set up an IT Steering Committee and an Information Security Committee","plain":"Senior management carries out the IT strategy. An IT Steering Committee of senior IT and business heads meets quarterly, and an Information Security Committee headed by someone from risk management and including the CISO manages cyber and information security.","paras":["74","75","76","77"],"due":"IT Steering Committee meets every quarter","priority":"High","quote":"The NBFC shall establish an IT Steering Committee with representation at Senior Management level from IT and business functions which shall meet on a quarterly basis."},
-{"title":"Middle Layer and above: appoint a Head of IT and an independent CISO","plain":"A senior Head of IT owns IT controls and DR. A senior CISO, ideally at General Manager level, does not report to the Head of IT, has no business targets, runs the SOC, reports to the executive in charge of risk, and reviews cyber risks with the Board, RMCB or ITSC at least every quarter.","paras":["78","79","80","81","82"],"due":"CISO review at least every quarter","priority":"High","quote":"The CISO shall not have any direct reporting relationship with the Head of IT Function and shall not be given any business targets."},
-{"title":"Middle Layer and above: keep security policies, project management and IT service management in place","plain":"The NBFC has an Information Security Policy, a Cybersecurity Policy and a CCMP, a defined project management approach, product approval for new IT applications, and an IT service management framework. It classifies information assets, avoids unsupported hardware and software, tracks end-of-support dates and keeps a technology refresh plan.","paras":["83","84","85","88","89","91","92","93"],"due":null,"priority":"Medium","quote":"For seamless continuity of business operations, an NBFC shall avoid using outdated and unsupported hardware or software and shall monitor software end-of-support (EOS) dates and Annual Maintenance Contract (AMC) dates of IT hardware on an ongoing basis."},
-{"title":"Middle Layer and above: review IT risks and security yearly","plain":"The risk management policy covers IT and cyber risks and is reviewed at least yearly by the Risk Committee with the ITSC. A risk management framework covers controls, roles and critical systems, and security infrastructure and policies are reviewed at least once a year.","paras":["94","95","96","97","98"],"due":"At least once a year","priority":"High","quote":"The NBFC shall review the security infrastructure and security policies at least annually, factoring in its own experiences and emerging threats and risks."},
-{"title":"Middle Layer and above: control data migration, audit trails and patches","plain":"The NBFC keeps a data migration policy with audit trails and sign-offs, an enterprise data dictionary, secure and well separated DC and DR sites, audit logs on systems that touch sensitive data that are monitored regularly, and documented change and patch management.","paras":["99","100","101","102","109","111","112"],"due":null,"priority":"Medium","quote":"The NBFC shall ensure that every IT application / system that can access or affect critical or sensitive information has necessary audit logging capabilities and provides audit trails."},
-{"title":"Middle Layer and above: get source code or escrow and a clean code certificate from vendors","plain":"Vendors support their software under formal agreements. The NBFC gets source code for critical applications or an escrow arrangement, and a written confirmation that the application is free of known vulnerabilities and malware, again after material changes. It also plans IT capacity at least once a year.","paras":["104","105","106","107","108"],"due":"Capacity check at least once a year","priority":"Medium","quote":"The NBFC shall obtain the source codes for all critical applications from its vendors."},
-{"title":"Middle Layer and above: use multi-factor authentication and secure remote work","plain":"Access is given only on a valid business need, privileged users are supervised and logged, and multi-factor authentication is used for privileged users of critical systems and for remote access to critical systems. Remote devices connected to NBFC systems are identified.","paras":["113","114","115","116"],"due":null,"priority":"High","quote":"The NBFC, based on the risk assessment, shall implement two-factor or multi-factor authentication for privileged users of (i) critical information systems and (ii) for critical activities."},
-{"title":"Middle Layer and above: manage IT vendor risk, cryptography and straight through processing","plain":"IT vendors outside the outsourcing directions are risk assessed for concentration, conflicts, single points of failure and supply chain risk. Strong, current cryptographic standards are used, and data moving between critical applications is automated with no manual changes.","paras":["117","118","119","120"],"due":null,"priority":"Medium","quote":"In order to prevent unauthorised modification of data, the NBFC shall ensure that there is no manual intervention or manual modification in data while it is being transferred from one process to another or from one application to another, in respect of critical applications."},
-{"title":"Middle Layer and above: run vulnerability scans every six months and penetration tests yearly","plain":"Critical systems and those in the DMZ facing customers get a vulnerability assessment at least every six months and a penetration test at least every 12 months, by independent experts, with findings fixed on time. Other systems follow a risk based schedule.","paras":["121","122","123","124","125","126"],"due":"VA every six months, PT every 12 months","priority":"High","quote":"The NBFC shall conduct vulnerability assessment (VA) at least once in every six months and penetration testing (PT) at least once in 12 months for critical information systems and / or those in the De-Militarised Zone (DMZ) having customer interface."},
-{"title":"Middle Layer and above: run DR drills every six months for critical systems","plain":"The BCP and DR policy follows best practice such as ISO 22301. DR drills for critical systems run at least half-yearly and switch to the DR site for at least a full working day. Backups are restored to test them, RTO is kept minimal and RPO near zero, and DC and DR configurations match.","paras":["127","129","130","131","133","134","135","137"],"due":"DR drill at least every six months","priority":"High","quote":"Periodicity of DR drills for critical information systems shall be at least on a half-yearly basis and for other information systems, as per the NBFC’s risk assessment."},
-{"title":"Middle Layer and above: keep a cyber incident response policy and notify CERT-In","plain":"A cyber incident response and recovery policy covers classifying incidents, communication and containment. Incidents are analysed for root cause, reported to RBI within six hours and to CERT-In, escalated to the Board, and lessons are fed back through drills.","paras":["139","140","141","142","143","145","146"],"due":"Report to RBI within six hours of detection","priority":"High","quote":"The NBFC shall also pro-actively notify Indian Computer Emergency Response Team (CERT-In) regarding cyber incidents."},
-{"title":"Middle Layer and above: keep an ACB approved IS Audit Policy reviewed yearly","plain":"The Audit Committee oversees IS audit and approves an IS Audit Policy that it reviews at least yearly. IS audit is risk based and done by a separate team or skilled resources in internal audit, with continuous auditing for critical systems where possible. Metrics such as RPO and RTO are set for critical systems.","paras":["147","149","150","151","152","153","154"],"due":"Policy review at least once a year","priority":"High","quote":"The ACB shall approve the policy and review it at least annually."}
-],
-"penalties":[
-{"text":"The Information Security Policy of Middle Layer and above NBFCs must set out penal measures for staff who do not comply with the policies.","paras":["83"]},
-{"text":"Penalties and proceedings under the older repealed IT directions still apply as if those directions had not been repealed.","paras":["156"]}
-]}
+{
+ "code": "md-13592",
+ "summary": [
+  "These Directions set the rules for technology, information security and cybersecurity at all NBFCs, including housing finance companies.",
+  "The rules grow with size: Chapter III covers Base Layer NBFCs below ₹500 crore and Core Investment Companies, Chapter IV covers Base Layer NBFCs of ₹500 crore and above, and Chapter V covers Middle Layer and above, excluding Core Investment Companies.",
+  "The Board approves the technology and cybersecurity strategies and reviews them at least once a year, and cyber incidents must be reported to RBI on the DAKSH platform within six hours of detection.",
+  "Larger NBFCs also need an IT Strategy Committee, a CISO, regular vulnerability and penetration tests, half-yearly disaster recovery drills and a yearly IS audit.",
+  "They replace the earlier directions on the IT Framework and IT Governance for NBFCs, which were repealed by RBI's circular dated July 31, 2026."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Board approves technology and cybersecurity strategies and reviews them yearly",
+   "plain": "For every NBFC, the Board approves the strategies and policies for its technology and cybersecurity frameworks and reviews them at least once a year.",
+   "paras": [
+    "6"
+   ],
+   "due": "Review at least once a year",
+   "priority": "High",
+   "quote": "The Board of Directors (Board) shall approve the strategies and policies related to Technology and Cybersecurity frameworks which shall be reviewed at least annually by it."
+  },
+  {
+   "title": "Small NBFCs and CICs: put basic IT systems and a Board approved IT and IS policy in place",
+   "plain": "Base Layer NBFCs below ₹500 crore and Core Investment Companies digitise and secure their main business data first. Their Board approved IT and IS policy covers access controls and passwords, user roles, maker-checker, security controls, digital signatures, mobile and social media, management reports, the ability to file returns with RBI, a BCP policy reported to the Board at least once a year, and tested backups. IT is scaled up as the business grows.",
+   "paras": [
+    "7",
+    "8",
+    "9"
+   ],
+   "due": "BCP report to the Board at least once a year",
+   "priority": "High",
+   "quote": "The NBFC shall put in place a Board approved IT / IS policy. This policy shall be designed considering the undermentioned basic standards."
+  },
+  {
+   "title": "Base Layer ₹500 crore and above: set up an IT Governance framework with clear roles",
+   "plain": "The NBFC builds an IT Governance framework tied to its corporate governance, with IT strategy driving IT policy. Roles for the Board, ITSC, CEO, CIO, CTO, IT Steering Committee, Chief Risk Officer and Risk Committee are written down and shared, and everyone knows the quality, budget and timelines expected.",
+   "paras": [
+    "10",
+    "11",
+    "12",
+    "13",
+    "14"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The NBFC shall formally document and communicate the well-defined roles, authorities, and responsibilities for all IT Governance stakeholders, to ensure effective project control."
+  },
+  {
+   "title": "Form an IT Strategy Committee chaired by an independent director",
+   "plain": "The ITSC is chaired by an independent director, with the CIO and CTO as members. It meets at least every six months, reviews the IT strategy and cybersecurity arrangements, oversees IT outsourcing risks, and its discussions go to the Board.",
+   "paras": [
+    "15",
+    "16",
+    "17"
+   ],
+   "due": "No more than six months between meetings",
+   "priority": "High",
+   "quote": "The ITSC shall meet at an appropriate frequency but not more than six months should elapse between two meetings."
+  },
+  {
+   "title": "Adopt a Board approved IT policy with a CIO and IPv6 ready public systems",
+   "plain": "The IT policy sets an IT structure that fits the business, names a senior CIO or In-Charge of IT, checks IT training needs regularly, and makes public facing IT infrastructure able to handle IPv6 traffic.",
+   "paras": [
+    "18"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The NBFC shall enable its public facing IT infrastructure to handle Internet Protocol Version 6 (IPv6) traffic."
+  },
+  {
+   "title": "Adopt a Board approved Information Security policy",
+   "plain": "The policy protects confidentiality, integrity, availability and authenticity. It covers an asset inventory, separating IT from IS security, role-based access, background checks for privileged staff, physical security, maker-checker approval by at least two people, incident handling, audit trails and wider use of PKI.",
+   "paras": [
+    "19",
+    "20",
+    "21"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The NBFC shall have a Board approved Information Security policy"
+  },
+  {
+   "title": "Adopt a cybersecurity policy with vulnerability management and preparedness indicators",
+   "plain": "A Board approved cybersecurity policy sets how the NBFC fights cyber threats and makes sure security concerns are escalated quickly. It includes a process to find and remove vulnerabilities, and indicators of cyber preparedness that independent professionals test.",
+   "paras": [
+    "22",
+    "23",
+    "24"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The NBFC shall establish a vulnerability management process to identify, manage, and eliminate the vulnerabilities in the information systems."
+  },
+  {
+   "title": "Put a Cyber Crisis Management Plan in place",
+   "plain": "The plan is part of the Board approved strategy and covers detection, response, recovery and containment. It prepares for threats such as zero-day attacks, ransomware, DDoS, phishing and business email fraud.",
+   "paras": [
+    "25",
+    "26",
+    "27"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "CCMP shall address the four aspects of crisis resilience lifecycle viz., Detection, Response, Recovery, and Containment."
+  },
+  {
+   "title": "Report cyber incidents to RBI on DAKSH within six hours",
+   "plain": "Every cyber incident is reported on RBI's DAKSH platform within six hours of detection. Middle Layer and above NBFCs also notify CERT-In. Housing finance companies keep reporting to NHB instead of RBI.",
+   "paras": [
+    "28",
+    "141"
+   ],
+   "due": "Within six hours of detection",
+   "priority": "High",
+   "quote": "The NBFC shall report cyber incidents on DAKSH platform (Reserve Bank’s Advanced Supervisory Monitoring System - https://daksh.rbi.org.in) within six hours of detection."
+  },
+  {
+   "title": "Run cybersecurity awareness and training, and track how well it works",
+   "plain": "The Board and senior management get familiarisation programmes on cyber threats, customers and vendors are told about cyber resilience goals, and all users get ongoing security training whose effect is tested and recorded.",
+   "paras": [
+    "29",
+    "30",
+    "35",
+    "36"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The NBFC shall deploy a formal mechanism to measure and track the effectiveness of such training through periodic assessments or testing."
+  },
+  {
+   "title": "Use digital signatures and secure mobile and social media channels",
+   "plain": "Digital Signature Certificates are used for online transactions and important electronic documents. Mobile services use end-to-end encryption, and social media accounts used for marketing are protected against takeover and impersonation.",
+   "paras": [
+    "31",
+    "33",
+    "34"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The technology used for mobile services shall ensure confidentiality, integrity, authenticity, and end-to-end encryption."
+  },
+  {
+   "title": "Do a full IT risk assessment at least once a year",
+   "plain": "The NBFC assesses threats and vulnerabilities to its IT assets and its existing controls every year, to decide what controls it needs.",
+   "paras": [
+    "32"
+   ],
+   "due": "At least once a year",
+   "priority": "High",
+   "quote": "The NBFC shall undertake a comprehensive risk assessment of its IT systems at least on an annual basis."
+  },
+  {
+   "title": "Manage IT projects and changes under a Board approved change management policy",
+   "plain": "IT risks are matched to the risk tolerance, defects are fixed during design and testing, a steering committee tracks each project, and changes follow a Board approved change management policy that senior management makes sure is followed.",
+   "paras": [
+    "37",
+    "38",
+    "39",
+    "40",
+    "41",
+    "42"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "For this purpose, the NBFC shall have a board approved change management policy"
+  },
+  {
+   "title": "Run a system driven MIS and give RBI read-only access",
+   "plain": "The MIS covers dashboards for senior management, system based SMA and NPA classification, regulatory compliance, fraud analysis and incident reports. All regulatory and supervisory returns come from the system, and RBI supervisors get read-only access to the MIS.",
+   "paras": [
+    "43",
+    "44",
+    "45",
+    "46"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The NBFC shall ensure that all regulatory and supervisory returns are system-driven with seamless integration between the MIS and the supervisory reporting system. The NBFC shall provide ‘read-only’ access to RBI supervisors, to the MIS."
+  },
+  {
+   "title": "Conduct an IS audit at least once a year under an ACB approved framework",
+   "plain": "IS audit is part of internal audit, follows a framework approved by the Audit Committee, covers IT controls, BCP and DR, and is done by skilled independent staff or an outside agency. It is done at least yearly, ideally before the statutory audit, using computer-assisted audit techniques where useful.",
+   "paras": [
+    "47",
+    "49",
+    "52",
+    "53",
+    "55",
+    "56",
+    "57",
+    "58"
+   ],
+   "due": "At least once a year, before the statutory audit",
+   "priority": "High",
+   "quote": "The periodicity of IS audit shall ideally be based on the size and operations of the NBFC but may be conducted at least once in a year."
+  },
+  {
+   "title": "Keep a Board approved BCP and test it at least once a year",
+   "plain": "The BCP includes a business impact analysis, a recovery strategy and backup sites for critical systems. The CIO owns it, it is tested at least yearly and after big changes using worst case scenarios, and results go to the CIO and the Board.",
+   "paras": [
+    "59"
+   ],
+   "due": "Test at least once a year",
+   "priority": "High",
+   "quote": "The NBFC shall test its BCP at least annually and whenever significant IT or business changes occur, to determine whether the entity can be restored to an acceptable level of operations within the timeframe specified in the contingency plan."
+  },
+  {
+   "title": "Assess risks and write strong contracts before outsourcing IT services",
+   "plain": "Before any IT outsourcing, the NBFC assesses its risks. Contracts are vetted by legal counsel and give the NBFC monitoring rights, access to records and logs, audit rights, and access for RBI. The Board stays responsible, and outsourcing must not weaken business continuity.",
+   "paras": [
+    "60",
+    "61",
+    "62",
+    "63",
+    "64"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Board shall be ultimately responsible for outsourcing operations and for managing risks inherent in such outsourcing relationships."
+  },
+  {
+   "title": "Middle Layer and above: ITSC of three directors with an IT expert chair, meeting quarterly",
+   "plain": "The Board approves IT, business continuity and cybersecurity strategies and reviews them yearly. The ITSC has at least three directors, its chair is an independent director with at least seven years of IT experience, and it meets at least every quarter to oversee IT strategy, cyber risk, budgets and DR.",
+   "paras": [
+    "65",
+    "66",
+    "67",
+    "68",
+    "69",
+    "70",
+    "71",
+    "72",
+    "73"
+   ],
+   "due": "ITSC meets at least every quarter",
+   "priority": "High",
+   "quote": "The ITSC shall meet at least on a quarterly basis."
+  },
+  {
+   "title": "Middle Layer and above: set up an IT Steering Committee and an Information Security Committee",
+   "plain": "Senior management carries out the IT strategy. An IT Steering Committee of senior IT and business heads meets quarterly, and an Information Security Committee headed by someone from risk management and including the CISO manages cyber and information security.",
+   "paras": [
+    "74",
+    "75",
+    "76",
+    "77"
+   ],
+   "due": "IT Steering Committee meets every quarter",
+   "priority": "High",
+   "quote": "The NBFC shall establish an IT Steering Committee with representation at Senior Management level from IT and business functions which shall meet on a quarterly basis."
+  },
+  {
+   "title": "Middle Layer and above: appoint a Head of IT and an independent CISO",
+   "plain": "A senior Head of IT owns IT controls and DR. A senior CISO, ideally at General Manager level, does not report to the Head of IT, has no business targets, runs the SOC, reports to the executive in charge of risk, and reviews cyber risks with the Board, RMCB or ITSC at least every quarter.",
+   "paras": [
+    "78",
+    "79",
+    "80",
+    "81",
+    "82"
+   ],
+   "due": "CISO review at least every quarter",
+   "priority": "High",
+   "quote": "The CISO shall not have any direct reporting relationship with the Head of IT Function and shall not be given any business targets."
+  },
+  {
+   "title": "Middle Layer and above: keep security policies, project management and IT service management in place",
+   "plain": "The NBFC has an Information Security Policy, a Cybersecurity Policy and a CCMP, a defined project management approach, product approval for new IT applications, and an IT service management framework. It classifies information assets, avoids unsupported hardware and software, tracks end-of-support dates and keeps a technology refresh plan.",
+   "paras": [
+    "83",
+    "84",
+    "85",
+    "88",
+    "89",
+    "91",
+    "92",
+    "93"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "For seamless continuity of business operations, an NBFC shall avoid using outdated and unsupported hardware or software and shall monitor software end-of-support (EOS) dates and Annual Maintenance Contract (AMC) dates of IT hardware on an ongoing basis."
+  },
+  {
+   "title": "Middle Layer and above: review IT risks and security yearly",
+   "plain": "The risk management policy covers IT and cyber risks and is reviewed at least yearly by the Risk Committee with the ITSC. A risk management framework covers controls, roles and critical systems, and security infrastructure and policies are reviewed at least once a year.",
+   "paras": [
+    "94",
+    "95",
+    "96",
+    "97",
+    "98"
+   ],
+   "due": "At least once a year",
+   "priority": "High",
+   "quote": "The NBFC shall review the security infrastructure and security policies at least annually, factoring in its own experiences and emerging threats and risks."
+  },
+  {
+   "title": "Middle Layer and above: control data migration, audit trails and patches",
+   "plain": "The NBFC keeps a data migration policy with audit trails and sign-offs, an enterprise data dictionary, secure and well separated DC and DR sites, audit logs on systems that touch sensitive data that are monitored regularly, and documented change and patch management.",
+   "paras": [
+    "99",
+    "100",
+    "101",
+    "102",
+    "109",
+    "111",
+    "112"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The NBFC shall ensure that every IT application / system that can access or affect critical or sensitive information has necessary audit logging capabilities and provides audit trails."
+  },
+  {
+   "title": "Middle Layer and above: get source code or escrow and a clean code certificate from vendors",
+   "plain": "Vendors support their software under formal agreements. The NBFC gets source code for critical applications or an escrow arrangement, and a written confirmation that the application is free of known vulnerabilities and malware, again after material changes. It also plans IT capacity at least once a year.",
+   "paras": [
+    "104",
+    "105",
+    "106",
+    "107",
+    "108"
+   ],
+   "due": "Capacity check at least once a year",
+   "priority": "Medium",
+   "quote": "The NBFC shall obtain the source codes for all critical applications from its vendors."
+  },
+  {
+   "title": "Middle Layer and above: use multi-factor authentication and secure remote work",
+   "plain": "Access is given only on a valid business need, privileged users are supervised and logged, and multi-factor authentication is used for privileged users of critical systems and for remote access to critical systems. Remote devices connected to NBFC systems are identified.",
+   "paras": [
+    "113",
+    "114",
+    "115",
+    "116"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The NBFC, based on the risk assessment, shall implement two-factor or multi-factor authentication for privileged users of (i) critical information systems and (ii) for critical activities."
+  },
+  {
+   "title": "Middle Layer and above: manage IT vendor risk, cryptography and straight through processing",
+   "plain": "IT vendors outside the outsourcing directions are risk assessed for concentration, conflicts, single points of failure and supply chain risk. Strong, current cryptographic standards are used, and data moving between critical applications is automated with no manual changes.",
+   "paras": [
+    "117",
+    "118",
+    "119",
+    "120"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In order to prevent unauthorised modification of data, the NBFC shall ensure that there is no manual intervention or manual modification in data while it is being transferred from one process to another or from one application to another, in respect of critical applications."
+  },
+  {
+   "title": "Middle Layer and above: run vulnerability scans every six months and penetration tests yearly",
+   "plain": "Critical systems and those in the DMZ facing customers get a vulnerability assessment at least every six months and a penetration test at least every 12 months, by independent experts, with findings fixed on time. Other systems follow a risk based schedule.",
+   "paras": [
+    "121",
+    "122",
+    "123",
+    "124",
+    "125",
+    "126"
+   ],
+   "due": "VA every six months, PT every 12 months",
+   "priority": "High",
+   "quote": "The NBFC shall conduct vulnerability assessment (VA) at least once in every six months and penetration testing (PT) at least once in 12 months for critical information systems and / or those in the De-Militarised Zone (DMZ) having customer interface."
+  },
+  {
+   "title": "Middle Layer and above: run DR drills every six months for critical systems",
+   "plain": "The BCP and DR policy follows best practice such as ISO 22301. DR drills for critical systems run at least half-yearly and switch to the DR site for at least a full working day. Backups are restored to test them, RTO is kept minimal and RPO near zero, and DC and DR configurations match.",
+   "paras": [
+    "127",
+    "129",
+    "130",
+    "131",
+    "133",
+    "134",
+    "135",
+    "137"
+   ],
+   "due": "DR drill at least every six months",
+   "priority": "High",
+   "quote": "Periodicity of DR drills for critical information systems shall be at least on a half-yearly basis and for other information systems, as per the NBFC’s risk assessment."
+  },
+  {
+   "title": "Middle Layer and above: keep a cyber incident response policy and notify CERT-In",
+   "plain": "A cyber incident response and recovery policy covers classifying incidents, communication and containment. Incidents are analysed for root cause, reported to RBI within six hours and to CERT-In, escalated to the Board, and lessons are fed back through drills.",
+   "paras": [
+    "139",
+    "140",
+    "141",
+    "142",
+    "143",
+    "145",
+    "146"
+   ],
+   "due": "Report to RBI within six hours of detection",
+   "priority": "High",
+   "quote": "The NBFC shall also pro-actively notify Indian Computer Emergency Response Team (CERT-In) regarding cyber incidents."
+  },
+  {
+   "title": "Middle Layer and above: keep an ACB approved IS Audit Policy reviewed yearly",
+   "plain": "The Audit Committee oversees IS audit and approves an IS Audit Policy that it reviews at least yearly. IS audit is risk based and done by a separate team or skilled resources in internal audit, with continuous auditing for critical systems where possible. Metrics such as RPO and RTO are set for critical systems.",
+   "paras": [
+    "147",
+    "149",
+    "150",
+    "151",
+    "152",
+    "153",
+    "154"
+   ],
+   "due": "Policy review at least once a year",
+   "priority": "High",
+   "quote": "The ACB shall approve the policy and review it at least annually."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "The Information Security Policy of Middle Layer and above NBFCs must set out penal measures for staff who do not comply with the policies.",
+   "paras": [
+    "83"
+   ]
+  },
+  {
+   "text": "Penalties and proceedings under the older repealed IT directions still apply as if those directions had not been repealed.",
+   "paras": [
+    "156"
+   ]
+  }
+ ]
+}

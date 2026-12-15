@@ -1,0 +1,373 @@
+{
+ "code": "md-13147",
+ "summary": [
+  "These directions set how commercial banks manage liquidity risk and interest rate risk, so they can pay what they owe on time and know how rate changes hit earnings and equity.",
+  "They apply to commercial banks other than small finance banks, payments banks and local area banks, and came into effect on the date of issue, November 28, 2025.",
+  "The Board owns liquidity risk. It sets the risk tolerance and limits, approves the policy and reviews it at least once a year, while ALCO runs day to day management and the RMC evaluates the risk.",
+  "Banks track cash flow mismatches in a structural liquidity statement. Net cumulative negative mismatches may not exceed 5%, 10%, 15% and 20% of outflows for next day, 2 to 7 days, 8 to 14 days and 15 to 30 days.",
+  "Banks must keep a Liquidity Coverage Ratio (LCR) and a Net Stable Funding Ratio (NSFR) of at least 100% on an ongoing basis, run stress tests and keep a tested contingency funding plan.",
+  "Intraday liquidity is watched through seven monitoring tools. Interest rate risk is measured with traditional gap and duration gap analysis, with Board approved limits on earnings at risk and equity value.",
+  "The directions also list the returns to RBI and how often to file them, and replace the earlier asset liability management instructions for commercial banks."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Board owns liquidity risk and reviews policy yearly",
+   "plain": "The Board decides liquidity strategy, policies and procedures, and the Board or its committee approves and reviews the liquidity policies at least once a year.",
+   "paras": [
+    "6",
+    "10"
+   ],
+   "due": "At least yearly",
+   "priority": "High",
+   "quote": "The Board or its Committee shall oversee the establishment and approval of policies, strategies, and procedures to manage liquidity risk, and review them at least annually."
+  },
+  {
+   "title": "Set liquidity limits and risk tolerance",
+   "plain": "The Board approves internal limits for liquidity stock ratios and sets an explicit liquidity risk tolerance that fits the bank's financial condition and funding capacity.",
+   "paras": [
+    "11",
+    "46",
+    "48"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Board shall approve the internal limits for liquidity stock ratios, based on a bank’s liquidity risk management capabilities, experience, and risk profile."
+  },
+  {
+   "title": "Approve mismatch, EaR and MVE limits",
+   "plain": "The Board or RMC approves limits for cumulative mismatches in the structural liquidity statement and limits on earnings at risk and changes in market value of equity, and reviews them against rate scenarios.",
+   "paras": [
+    "13",
+    "14",
+    "274"
+   ],
+   "due": "Periodic review",
+   "priority": "High",
+   "quote": "A bank shall, with the approval of its Board / RMC, set appropriate internal limits on Earnings at Risk (EaR) and volatility in the MVE, based on its risk bearing and risk management capacity."
+  },
+  {
+   "title": "Run an ALCO headed by the CEO or ED",
+   "plain": "Have an ALCO led by the CEO, CMD or an Executive Director that keeps to the Board limits, decides the funding mix and maturity profile, reviews stress tests and reports the liquidity profile to the Board or RMC.",
+   "paras": [
+    "24",
+    "25",
+    "26"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The ALCO shall be headed by the CEO / CMD or the Executive Director (ED) of a bank."
+  },
+  {
+   "title": "Keep a liquidity risk management policy",
+   "plain": "Write a policy covering risk tolerance, funding strategy, prudential limits, measurement and reporting, stress testing, contingency funding and review of assumptions, including currencies, group entities and business lines.",
+   "paras": [
+    "29",
+    "30"
+   ],
+   "due": "Reviewed yearly",
+   "priority": "High",
+   "quote": "A bank shall put in place an effective liquidity risk management policy, which inter alia, shall spell out the liquidity risk tolerance, funding strategies, prudential limits, system for measuring, assessing and reporting / reviewing liquidity, framework for stress testing, liquidity planning under alternative scenarios / formal contingent funding plan, nature and frequency of management reporting, and periodical review of assumptions used in liquidity projection."
+  },
+  {
+   "title": "Prepare the structural liquidity statement",
+   "plain": "Prepare the domestic rupee structural liquidity statement every day and report it to RBI fortnightly. Report overseas branch statements monthly.",
+   "paras": [
+    "34",
+    "35"
+   ],
+   "due": "Daily; fortnightly to RBI",
+   "priority": "High",
+   "quote": "A bank shall prepare domestic SLS (₹) on a daily basis and report to RBI on a fortnightly basis."
+  },
+  {
+   "title": "Validate behavioural assumptions twice a year",
+   "plain": "Analyse behavioural maturity of on and off balance sheet items and run a variance analysis at least once every six months to check the assumptions.",
+   "paras": [
+    "36",
+    "37",
+    "39"
+   ],
+   "due": "At least every six months",
+   "priority": "Medium",
+   "quote": "A bank shall undertake variance analysis, at least once in six months to validate the assumptions used in the behavioral analysis."
+  },
+  {
+   "title": "Keep short-term mismatches within limits",
+   "plain": "Keep net cumulative negative mismatches within 5%, 10%, 15% and 20% of cumulative outflows for the next day, 2 to 7 days, 8 to 14 days and 15 to 30 days, for domestic, overseas and consolidated statements.",
+   "paras": [
+    "42",
+    "43"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The net cumulative negative mismatches in the domestic and overseas SLS (Refer"
+  },
+  {
+   "title": "Track liquidity in each major currency",
+   "plain": "Measure and control liquidity in every major currency, prepare Part A2 of the liquidity return for foreign currency, and plan for each major currency using stress test results.",
+   "paras": [
+    "44",
+    "45"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank shall have a measurement, monitoring, and control system for liquidity positions in the major currencies in which it is active."
+  },
+  {
+   "title": "Maintain liquidity MIS for Board and ALCO",
+   "plain": "Keep an MIS that gives the Board and ALCO timely, forward-looking liquidity information under normal and stress conditions, covering cash flow gaps, concentrations, limit compliance, stress results and early warning signs.",
+   "paras": [
+    "15",
+    "49",
+    "50"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "A bank shall maintain a reliable MIS designed to provide timely and forward-looking information on the liquidity position of the bank and the group to the Board and ALCO, both under normal and stress situations."
+  },
+  {
+   "title": "Get an independent review of liquidity risk management",
+   "plain": "Top management must make sure an independent party regularly reviews the liquidity risk process and reports non-compliance for prompt action.",
+   "paras": [
+    "51",
+    "52"
+   ],
+   "due": "Regularly",
+   "priority": "Medium",
+   "quote": "Top Management (direct reporting to the MD & CEO and / or the Board) shall ensure that an independent party regularly reviews and evaluates the various components of the bank’s liquidity risk management process."
+  },
+  {
+   "title": "Keep inter-bank liabilities within 200% of net worth",
+   "plain": "Limit fund-based inter-bank liabilities in India to 200% of net worth as on March 31 of the previous year, or 300% if CRAR was at least 11.25%. Call borrowing is a sub-limit.",
+   "paras": [
+    "53"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "IBL of a bank shall not exceed 200 per cent of its Net Worth as on March 31 of the previous year."
+  },
+  {
+   "title": "Control dependence on bulk deposits",
+   "plain": "If bulk deposits are concentrated or above the Board threshold, frame policies to monitor these volatile liabilities in normal and stress times.",
+   "paras": [
+    "54"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank having high concentration of bulk deposits or deposits in excess of threshold as approved by the Board shall frame suitable policies to monitor volatile liabilities and contain the liquidity risk arising out of excessive dependence on such deposits, both in normal and stress situations."
+  },
+  {
+   "title": "Monitor off-balance sheet and SPV liquidity needs",
+   "plain": "Estimate cash flows from guarantees, derivatives, commitments and SPVs, including support for securitisation programmes, under normal and stress conditions.",
+   "paras": [
+    "55",
+    "56",
+    "57"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "A bank shall estimate and monitor the cash flows arising from OBS exposures (contingent liabilities) such as those related to special purpose vehicles (SPVs), financial derivatives, guarantees, and commitments under normal situation and the scope for increase in cash flows during periods of stress."
+  },
+  {
+   "title": "Hold and track enough collateral",
+   "plain": "Keep enough collateral for expected and unexpected borrowing and margin needs, and calculate pledged and unencumbered positions on time.",
+   "paras": [
+    "59",
+    "60"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "A bank shall have sufficient collateral to meet expected and unexpected borrowing needs and potential increases in margin requirements over different timeframes, depending upon its funding profile."
+  },
+  {
+   "title": "Diversify funding sources",
+   "plain": "Set a funding strategy that spreads sources and tenors, avoids reliance on a single source, and feeds into stress tests and the contingency funding plan.",
+   "paras": [
+    "63",
+    "64"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank shall avoid over-reliance on a single source of funding."
+  },
+  {
+   "title": "Run liquidity stress tests and act on them",
+   "plain": "Stress test regularly for bank-specific and market-wide scenarios, discuss results in ALCO, report any vulnerability to the Board with a plan of action, and inform RBI's Department of Supervision immediately.",
+   "paras": [
+    "66",
+    "67",
+    "68"
+   ],
+   "due": "Regularly; DoS informed immediately",
+   "priority": "High",
+   "quote": "If the stress test results indicate any vulnerability, these shall be reported to the Board and a plan of action charted out immediately. In such cases, the Department of Supervision (DoS), RBI shall be informed immediately."
+  },
+  {
+   "title": "Keep and test a contingency funding plan",
+   "plain": "Have a contingency funding plan listing funding sources and amounts, escalation steps, lead times, roles and contacts. Test it regularly and have the Board review it at least yearly.",
+   "paras": [
+    "69",
+    "70",
+    "72",
+    "73"
+   ],
+   "due": "Board review at least yearly",
+   "priority": "High",
+   "quote": "The CFPs must be tested regularly to ensure their effectiveness and operational feasibility and shall be reviewed by the Board at least on an annual basis."
+  },
+  {
+   "title": "Manage liquidity of overseas branches and subsidiaries",
+   "plain": "Prepare country-wise overseas statements daily and report monthly, apply the same mismatch limits, keep long-term resources at least 70% of long-term assets, and follow host or home rules, whichever is stricter.",
+   "paras": [
+    "74",
+    "76"
+   ],
+   "due": "Daily; monthly to RBI",
+   "priority": "Medium",
+   "quote": "For measuring and managing net funding requirements, a SLS in respect of overseas operations shall be prepared country-wise on a daily basis"
+  },
+  {
+   "title": "Monitor intraday liquidity with the seven tools",
+   "plain": "Use the seven intraday monitoring tools that apply to the bank, keep access to intraday liquidity that covers the largest daily negative position, and report them in BLR-6.",
+   "paras": [
+    "81",
+    "86",
+    "89"
+   ],
+   "due": "Monthly in BLR-6",
+   "priority": "High",
+   "quote": "A bank shall employ the following seven monitoring tools, grouped into three categories, to identify and monitor the intraday liquidity risk"
+  },
+  {
+   "title": "Report intraday stress results yearly",
+   "plain": "Agree relevant intraday stress scenarios with RBI's Department of Supervision and report their impact on the monitoring tools once a year.",
+   "paras": [
+    "87",
+    "88"
+   ],
+   "due": "Annual",
+   "priority": "Medium",
+   "quote": "The bank shall report the impact of these stress scenarios on the monitoring tools to the DoS, RBI on an annual basis."
+  },
+  {
+   "title": "Keep LCR at least 100%",
+   "plain": "Hold enough high quality liquid assets (HQLA) to cover total net cash outflows over 30 days, on an ongoing basis.",
+   "paras": [
+    "102"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "A bank shall maintain LCR at a minimum of 100 per cent (i.e., the stock of HQLA shall be at least equal to total net cash outflows) on an ongoing basis."
+  },
+  {
+   "title": "Report any LCR shortfall at once",
+   "plain": "If LCR falls below 100% during stress because HQLA is used, report the shortfall to RBI's Department of Supervision immediately with reasons and corrective steps.",
+   "paras": [
+    "103"
+   ],
+   "due": "Immediately",
+   "priority": "High",
+   "quote": "In such a case, the bank shall immediately report the shortfall to DoS, RBI. The report shall include reasons for such usage and corrective steps initiated to rectify the situation."
+  },
+  {
+   "title": "Respect HQLA composition caps",
+   "plain": "Keep Level 2 assets within 40% of the HQLA stock after haircuts, and Level 2B within 15%, with a well diversified Level 2 portfolio.",
+   "paras": [
+    "142",
+    "149"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "Level 2 assets, comprising of Level 2A assets and Level 2B assets, after the application of haircuts, shall comprise no more than 40 per cent of the overall stock of HQLA."
+  },
+  {
+   "title": "Test HQLA by monetising part of it",
+   "plain": "Periodically sell or repo a representative part of the HQLA stock to test market access and processes.",
+   "paras": [
+    "126"
+   ],
+   "due": "Periodically",
+   "priority": "Medium",
+   "quote": "A bank shall periodically monetise a representative proportion of the assets in its stock of HQLA through repo or outright sale, in order to test its access to the market, the effectiveness of processes for monetisation, the availability of the assets, and to minimise the risk of negative signalling during a period of actual stress."
+  },
+  {
+   "title": "Apply the LCR changes from April 1, 2026",
+   "plain": "From April 1, 2026, apply LAF and MSF haircuts to government securities in Level 1 HQLA, and add 2.5% run-off for retail deposits enabled with internet and mobile banking.",
+   "paras": [
+    "140",
+    "168"
+   ],
+   "due": "From April 1, 2026",
+   "priority": "High",
+   "quote": "With effect from April 01, 2026, a bank shall assign an additional 2.5 per cent run-off factor for retail deposits which are enabled with internet and mobile banking facilities (IMB)"
+  },
+  {
+   "title": "Keep NSFR at least 100%",
+   "plain": "Maintain the Net Stable Funding Ratio at 100% or more at all times, have systems to calculate it, and report it each quarter in BLR-7.",
+   "paras": [
+    "211"
+   ],
+   "due": "Ongoing; quarterly report",
+   "priority": "High",
+   "quote": "A bank shall maintain NSFR of at a minimum of 100 per cent on an ongoing basis."
+  },
+  {
+   "title": "Measure interest rate risk with TGA and DGA",
+   "plain": "Apply traditional gap and duration gap analysis to all rate sensitive items globally, in each currency, compute earnings at risk over one year, and file the interest rate sensitivity statement monthly.",
+   "paras": [
+    "252",
+    "255",
+    "256",
+    "286"
+   ],
+   "due": "Monthly",
+   "priority": "High",
+   "quote": "A bank shall submit IRS Statement under TGA and DGA approaches on a monthly basis."
+  },
+  {
+   "title": "File liquidity returns on time",
+   "plain": "Submit the liquidity return parts fortnightly, monthly or quarterly as listed, and Basel III liquidity returns, with LCR monthly, and be able to report LCR weekly or daily if RBI asks during stress.",
+   "paras": [
+    "282",
+    "283",
+    "284"
+   ],
+   "due": "As per the return table",
+   "priority": "High",
+   "quote": "A bank shall submit the Basel III Liquidity Returns (BLR)"
+  },
+  {
+   "title": "Disclose LCR and NSFR",
+   "plain": "Publish LCR and NSFR disclosures using the templates in the financial statements presentation and disclosures directions.",
+   "paras": [
+    "204",
+    "250"
+   ],
+   "due": "With financial statements",
+   "priority": "Medium",
+   "quote": "For LCR disclosure template and related instructions, a bank shall refer to relevant instructions"
+  }
+ ],
+ "penalties": [
+  {
+   "text": "This direction does not set out its own penalties. It is issued under Section 35A of the Banking Regulation Act, 1949, so failing to follow it can lead to action by RBI under that Act.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "If a 200 basis point rate shock drops the value of equity by more than 20%, the interest rate risk is treated as excessive and RBI may require corrective action under the capital adequacy directions. A bank whose banking book value falls that much is also treated as an outlier under Pillar II.",
+   "paras": [
+    "265",
+    "277"
+   ]
+  },
+  {
+   "text": "Penalties already incurred under the repealed instructions still stand and can be imposed as if they had not been repealed.",
+   "paras": [
+    "288"
+   ]
+  }
+ ]
+}

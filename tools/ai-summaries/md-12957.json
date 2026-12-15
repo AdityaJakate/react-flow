@@ -1,238 +1,344 @@
 {
-  "code": "md-12957",
-  "summary": [
-    "This direction brings together RBI's rules on how NBFCs extend credit: digital lending, loans against gold and silver, microfinance, project finance, partial credit enhancement of bonds, and several other lending limits.",
-    "It applies to deposit taking NBFCs, investment and credit companies, factors, MFIs, IFCs, IDF-NBFCs and HFCs at all layers. Only a few paragraphs apply to core investment companies and P2P platforms, and Type I NBFCs, mortgage guarantee companies, account aggregators, primary dealers and NOFHCs are left out.",
-    "For digital loans, money must move only between the borrower's and the NBFC's own bank accounts, borrowers get a cooling-off period, apps may collect only the data they need, and default loss guarantees are capped at 5 per cent.",
-    "Gold and silver loans have loan to value caps of 85, 80 and 75 per cent by loan size, microfinance repayments are capped at half of household income, and project loans need financial closure, land and a common start date across lenders before money is released."
-  ],
-  "whatChanged": "From February 13, 2026 loans covered by a default loss guarantee are classified as NPA under the general asset classification rules. From April 1, 2026 paragraph 31 was deleted. From July 1, 2026 Type I NBFCs are no longer covered. From July 15, 2026 NBFCs may finance independent units of a project as separate projects, and generation projects with their own transmission lines may set the right of way rule for the transmission part.",
-  "obligations": [
-    {
-      "title": "Keep a Board approved credit policy for each lending area",
-      "plain": "Cover digital lending and default loss guarantees, gold and silver loans, microfinance, project finance, demand and call loans, and housing finance, to the extent you do them.",
-      "paras": ["5"],
-      "due": null,
-      "priority": "High",
-      "quote": "An NBFC shall put in place Board approved credit policy covering, inter alia, the areas specified below, to the extent such activities are undertaken by it."
-    },
-    {
-      "title": "Do due diligence on lending service providers and stay liable",
-      "plain": "Sign a clear contract with each lending service provider, check their technology, data privacy and conduct first, review them regularly, and remember the NBFC stays fully liable for what they do.",
-      "paras": ["6"],
-      "due": null,
-      "priority": "High",
-      "quote": "As an overarching principle, any outsourcing agreement entered into by an NBFC with an LSP shall in no manner dilute or absolve the NBFC of its obligations under any statutory or regulatory provision, and the NBFC shall remain fully responsible and liable for all acts and omissions of the LSP."
-    },
-    {
-      "title": "Show fair loan comparisons when an LSP works with many lenders",
-      "plain": "The app must show all matching offers with lender name, amount, tenor, APR, monthly payment and penal charges, link each KFS, and not push one lender through dark patterns.",
-      "paras": ["7"],
-      "due": null,
-      "priority": "Medium",
-      "quote": "The content displayed by the LSP shall be unbiased, objective and shall not directly/ indirectly promote or push a product of a particular lender, including the use of dark patterns/deceptive patterns designed to mislead borrowers into choosing a particular loan offer."
-    },
-    {
-      "title": "Assess creditworthiness and never raise limits automatically",
-      "plain": "Record at least age, occupation and income before lending, and raise a credit limit only on the borrower's explicit request.",
-      "paras": ["8"],
-      "due": null,
-      "priority": "High",
-      "quote": "An NBFC shall ensure that there is no automatic increase in credit limit unless an explicit request is received, evaluated and kept on record from the borrower for such increase."
-    },
-    {
-      "title": "Send loan documents and keep a public digital lending page",
-      "plain": "Send the KFS, sanction letter, terms and privacy policies digitally signed to the borrower's email or SMS, and keep one website page listing digital lending products, apps, LSPs, grievance contacts and links to CMS and Sachet.",
-      "paras": ["9"],
-      "due": null,
-      "priority": "High",
-      "quote": "An NBFC shall maintain a website of its own in public domain, which shall be kept up to date, inter-alia, with the following details at a prominent single place on the website for ease of accessibility:"
-    },
-    {
-      "title": "Move loan money only between borrower and NBFC accounts",
-      "plain": "Disburse into the borrower's bank account and collect repayments straight into the NBFC's account, with no pool accounts or LSP control over the money. Pay LSP fees yourself, never from the borrower.",
-      "paras": ["10"],
-      "due": null,
-      "priority": "High",
-      "quote": "An NBFC shall ensure that all loan servicing, repayment, etc. is executed by the borrower directly in the NBFC’s bank account without any pass-through account/ pool account of any third party, including the accounts of LSP."
-    },
-    {
-      "title": "Offer a cooling-off period on digital loans",
-      "plain": "Let borrowers exit a digital loan without penalty by paying principal and proportionate APR during a cooling-off period of at least one day. Any one-time processing fee kept must be shown upfront in the KFS.",
-      "paras": ["11"],
-      "due": "At least one day",
-      "priority": "High",
-      "quote": "The borrower shall be given an explicit option to exit a digital loan by paying the principal and the proportionate APR without any penalty during an initial “cooling-off period”."
-    },
-    {
-      "title": "Name grievance officers for digital lending",
-      "plain": "The NBFC and any LSP facing borrowers must name nodal grievance officers, show their contacts on websites, the app and the KFS, and let borrowers complain in the app.",
-      "paras": ["12"],
-      "due": null,
-      "priority": "Medium",
-      "quote": "An NBFC, and their LSP which has an interface with the borrower, shall designate nodal grievance redressal officers to deal with digital lending related complaints/ issues raised by the borrower."
-    },
-    {
-      "title": "Collect only needed data with consent and keep it in India",
-      "plain": "Apps may not read files, contacts or call logs. Take explicit consent, let borrowers revoke it and have data deleted, store no biometrics, keep data on servers in India, and bring back anything processed abroad within 24 hours.",
-      "paras": ["13", "14", "15", "16"],
-      "due": null,
-      "priority": "High",
-      "quote": "An NBFC shall ensure that all data is stored only in servers located within India, while ensuring compliance with statutory obligations/ regulatory instructions."
-    },
-    {
-      "title": "Report digital loans to bureaus and digital apps to RBI",
-      "plain": "Report every loan made through digital apps to the credit bureaus, and list every app on RBI's CIMS portal, kept current and certified by the Chief Compliance Officer.",
-      "paras": ["17", "18"],
-      "due": "Update CIMS whenever an app is added or dropped",
-      "priority": "High",
-      "quote": "An NBFC shall report all DLAs deployed / joined by them, whether their own or those of the LSPs, either exclusively or as a platform participant, on the Centralised Information Management System (CIMS) portal of the Reserve Bank in the requisite format as given in the Annex-I to these Directions."
-    },
-    {
-      "title": "Keep default loss guarantees within the rules",
-      "plain": "Take guarantees only from an LSP that is a company, in cash, a bank FD with lien or a bank guarantee, capped at 5 per cent of the amount disbursed, under a written contract. Invoke within 120 days overdue and never reinstate it.",
-      "paras": ["19", "20", "22", "23", "24", "25", "27"],
-      "due": "Invoke within 120 days overdue",
-      "priority": "High",
-      "quote": "An NBFC shall ensure that the total amount of DLG cover on any outstanding portfolio which is specified upfront shall not exceed five per cent of the total amount disbursed out of that loan portfolio at any given time."
-    },
-    {
-      "title": "Have guarantee providers publish their portfolios monthly",
-      "plain": "LSPs giving default loss guarantees must publish the number and amount of covered portfolios each month, within seven working days of month end.",
-      "paras": ["28"],
-      "due": "Within 7 working days of month end",
-      "priority": "Medium",
-      "quote": "Disclosure under sub-paragraph (1) above shall be made on a monthly basis, with the disclosure for any given month to be provided no later than seven (7) working days following the conclusion of that month."
-    },
-    {
-      "title": "Set gold and silver loan policy and assess larger loans",
-      "plain": "Set borrower and portfolio limits, LTV and purity standards in the policy, and do a full repayment capacity check when a borrower's loans against gold or silver exceed ₹2.5 lakh.",
-      "paras": ["32", "33", "34"],
-      "due": null,
-      "priority": "High",
-      "quote": "However, detailed credit assessment, including assessment of borrower’s repayment capacity shall be undertaken in case the total loan amount against eligible collateral is above ₹2.5 lakh to a borrower."
-    },
-    {
-      "title": "Follow the bans and weight limits on gold and silver loans",
-      "plain": "Do not lend to buy gold or against bullion, re-pledge collateral, or lend where ownership is doubtful. Cap bullet consumption loans at 12 months and pledges at 1 kg gold or 10 kg silver ornaments, and 50 g gold or 500 g silver coins.",
-      "paras": ["35", "36", "37", "38", "39"],
-      "due": null,
-      "priority": "High",
-      "quote": "The aggregate weight of ornaments pledged for all loans to a borrower shall not exceed 1 kilogram for gold ornaments, and 10 kilograms for silver ornaments."
-    },
-    {
-      "title": "Value gold and silver correctly and keep LTV caps throughout",
-      "plain": "Value collateral at the lower of the 30 day average and the previous day's price for its purity, ignore stones, and keep LTV within 85, 80 or 75 per cent by loan size for the whole tenor.",
-      "paras": ["40", "42", "43", "44"],
-      "due": null,
-      "priority": "High",
-      "quote": "The prescribed LTV ratio shall be maintained on an ongoing basis throughout the tenor of the loan."
-    },
-    {
-      "title": "Disclose gold and silver loans in the balance sheet",
-      "plain": "Show gold and silver backed loans separately as a percentage of total assets, and route disbursals and repayments through bank accounts.",
-      "paras": ["46", "47", "50"],
-      "due": null,
-      "priority": "Medium",
-      "quote": "All NBFCs shall disclose in their balance sheet the percentage of loans extended against these collaterals, separately for gold and silver, to their total assets."
-    },
-    {
-      "title": "Assess household income for microfinance loans",
-      "plain": "Treat collateral-free loans to households earning up to ₹3 lakh a year as microfinance, assess income under a Board policy, and report household income to the credit bureaus.",
-      "paras": ["51", "52", "54"],
-      "due": null,
-      "priority": "High",
-      "quote": "The NBFC shall mandatorily submit information regarding household income to the Credit Information Companies (CICs)."
-    },
-    {
-      "title": "Cap microfinance repayments at half of household income",
-      "plain": "All loan repayments of a household, including the new loan, may not exceed 50 per cent of monthly household income. Households already above it get no new loans until they are back within the limit.",
-      "paras": ["55", "56", "57", "58"],
-      "due": null,
-      "priority": "High",
-      "quote": "This shall be subject to a limit of maximum 50 per cent of the monthly household income."
-    },
-    {
-      "title": "Price microfinance loans under a documented policy",
-      "plain": "Document the interest rate model and its components, set a ceiling on rates and charges, offer flexible repayment periods, and keep pricing from being usurious.",
-      "paras": ["59", "60", "61"],
-      "due": null,
-      "priority": "High",
-      "quote": "Interest rates and other charges / fees on microfinance loans should not be usurious."
-    },
-    {
-      "title": "Meet the sanction conditions for project loans",
-      "plain": "Before disbursing, achieve financial closure with a documented start date, keep repayment within 85 per cent of the project's economic life, use the same start date as other lenders, hold the minimum share of the loan, and get all clearances.",
-      "paras": ["66", "67", "68", "69", "70"],
-      "due": null,
-      "priority": "High",
-      "quote": "For a given project, original / extended / actual DCCO, as the case may be, shall be same across all lenders to the project."
-    },
-    {
-      "title": "Release project funds only as the project progresses",
-      "plain": "Have 50 per cent of land for PPP projects or 75 per cent for others before disbursing, start PPP disbursals only after the appointed date, and tie releases to certified stages of completion.",
-      "paras": ["72", "73", "75"],
-      "due": null,
-      "priority": "High",
-      "quote": "An NBFC shall ensure that disbursal is proportionate to the stages of completion of the project as also to the progress in equity infusion and other sources of finance, agreed as part of financial closure and receipt of remaining applicable clearances."
-    },
-    {
-      "title": "Keep a project finance database up to date",
-      "plain": "Hold project data in electronic form and update any change within 15 days.",
-      "paras": ["77", "78"],
-      "due": "Within 15 days of a change",
-      "priority": "Medium",
-      "quote": "An NBFC shall update any change in parameters of a project finance exposure at the earliest, but not later than 15 days from such change."
-    },
-    {
-      "title": "Give partial credit enhancement only within the limits",
-      "plain": "Only middle layer NBFCs and above may do it, as an irrevocable line of credit, not a guarantee, up to 50 per cent of the bond issue, for bonds rated BBB minus or better by two agencies, within 20 per cent of Tier 1 capital in total.",
-      "paras": ["80", "83", "85", "86", "88", "89", "95"],
-      "due": null,
-      "priority": "Medium",
-      "quote": "The aggregate PCE exposure of the NBFC shall not exceed 20 per cent of its Tier 1 capital."
-    },
-    {
-      "title": "Get drawn credit enhancement repaid within 30 days",
-      "plain": "A drawn tranche must be repaid within 30 days. If it stays unpaid 90 days past that due date, it and the borrower's other loans become NPA.",
-      "paras": ["94"],
-      "due": "Within 30 days of drawal",
-      "priority": "Medium",
-      "quote": "Keeping this aspect in view, a drawn tranche of the contingent PCE facility shall be required to be repaid within 30 days from the date of its drawal (due date)."
-    },
-    {
-      "title": "Follow the limits on IPO, share and demand loans",
-      "plain": "Cap IPO funding at ₹1 crore per borrower and never lend against your own shares. NBFCs with ₹100 crore of assets or more keep 50 per cent LTV on share loans, fixing shortfalls within seven working days, and report pledged shares quarterly. Demand loans need a call date, interest terms and a six month review.",
-      "paras": ["104", "105", "106", "107"],
-      "due": "Fix LTV shortfall within 7 working days",
-      "priority": "Medium",
-      "quote": "The NBFC shall not lend against its own shares."
-    },
-    {
-      "title": "Set conditions on housing and real estate project loans",
-      "plain": "Require builders to disclose the mortgage in brochures and adverts and to provide an NOC for sales, and release funds only after government clearances are in place.",
-      "paras": ["108", "109"],
-      "due": null,
-      "priority": "Medium",
-      "quote": "Further, the NBFC shall ensure compliance with the above stipulations and funds shall not be released unless the builder / developer / owner / company fulfil the above requirements."
-    }
-  ],
-  "penalties": [
-    {
-      "text": "The NBFC stays fully responsible and liable for everything its lending service providers do or fail to do.",
-      "paras": ["6(7)"]
-    },
-    {
-      "text": "A drawn credit enhancement unpaid for 90 days after its due date becomes an NPA, and the NBFC's other loans to that borrower must also be classified as NPA.",
-      "paras": ["94"]
-    },
-    {
-      "text": "Microfinance interest rates and charges are subject to RBI's supervisory scrutiny, and running many loans to one borrower or group faces stricter audit and supervisory checks.",
-      "paras": ["61", "48"]
-    },
-    {
-      "text": "Penalties and proceedings for breaches of the older repealed rules still apply as if those rules had not been repealed.",
-      "paras": ["113"]
-    }
-  ]
+ "code": "md-12957",
+ "summary": [
+  "This direction brings together RBI's rules on how NBFCs extend credit: digital lending, loans against gold and silver, microfinance, project finance, partial credit enhancement of bonds, and several other lending limits.",
+  "It applies to deposit taking NBFCs, investment and credit companies, factors, MFIs, IFCs, IDF-NBFCs and HFCs at all layers. Only a few paragraphs apply to core investment companies and P2P platforms, and Type I NBFCs, mortgage guarantee companies, account aggregators, primary dealers and NOFHCs are left out.",
+  "For digital loans, money must move only between the borrower's and the NBFC's own bank accounts, borrowers get a cooling-off period, apps may collect only the data they need, and default loss guarantees are capped at 5 per cent.",
+  "Gold and silver loans have loan to value caps of 85, 80 and 75 per cent by loan size, microfinance repayments are capped at half of household income, and project loans need financial closure, land and a common start date across lenders before money is released."
+ ],
+ "whatChanged": "From February 13, 2026 loans covered by a default loss guarantee are classified as NPA under the general asset classification rules. From April 1, 2026 paragraph 31 was deleted. From July 1, 2026 Type I NBFCs are no longer covered. From July 15, 2026 NBFCs may finance independent units of a project as separate projects, and generation projects with their own transmission lines may set the right of way rule for the transmission part.",
+ "obligations": [
+  {
+   "title": "Keep a Board approved credit policy for each lending area",
+   "plain": "Cover digital lending and default loss guarantees, gold and silver loans, microfinance, project finance, demand and call loans, and housing finance, to the extent you do them.",
+   "paras": [
+    "5"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An NBFC shall put in place Board approved credit policy covering, inter alia, the areas specified below, to the extent such activities are undertaken by it."
+  },
+  {
+   "title": "Do due diligence on lending service providers and stay liable",
+   "plain": "Sign a clear contract with each lending service provider, check their technology, data privacy and conduct first, review them regularly, and remember the NBFC stays fully liable for what they do.",
+   "paras": [
+    "6"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "As an overarching principle, any outsourcing agreement entered into by an NBFC with an LSP shall in no manner dilute or absolve the NBFC of its obligations under any statutory or regulatory provision, and the NBFC shall remain fully responsible and liable for all acts and omissions of the LSP."
+  },
+  {
+   "title": "Show fair loan comparisons when an LSP works with many lenders",
+   "plain": "The app must show all matching offers with lender name, amount, tenor, APR, monthly payment and penal charges, link each KFS, and not push one lender through dark patterns.",
+   "paras": [
+    "7"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The content displayed by the LSP shall be unbiased, objective and shall not directly/ indirectly promote or push a product of a particular lender, including the use of dark patterns/deceptive patterns designed to mislead borrowers into choosing a particular loan offer."
+  },
+  {
+   "title": "Assess creditworthiness and never raise limits automatically",
+   "plain": "Record at least age, occupation and income before lending, and raise a credit limit only on the borrower's explicit request.",
+   "paras": [
+    "8"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An NBFC shall ensure that there is no automatic increase in credit limit unless an explicit request is received, evaluated and kept on record from the borrower for such increase."
+  },
+  {
+   "title": "Send loan documents and keep a public digital lending page",
+   "plain": "Send the KFS, sanction letter, terms and privacy policies digitally signed to the borrower's email or SMS, and keep one website page listing digital lending products, apps, LSPs, grievance contacts and links to CMS and Sachet.",
+   "paras": [
+    "9"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An NBFC shall maintain a website of its own in public domain, which shall be kept up to date"
+  },
+  {
+   "title": "Move loan money only between borrower and NBFC accounts",
+   "plain": "Disburse into the borrower's bank account and collect repayments straight into the NBFC's account, with no pool accounts or LSP control over the money. Pay LSP fees yourself, never from the borrower.",
+   "paras": [
+    "10"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An NBFC shall ensure that all loan servicing, repayment, etc. is executed by the borrower directly in the NBFC’s bank account without any pass-through account/ pool account of any third party, including the accounts of LSP."
+  },
+  {
+   "title": "Offer a cooling-off period on digital loans",
+   "plain": "Let borrowers exit a digital loan without penalty by paying principal and proportionate APR during a cooling-off period of at least one day. Any one-time processing fee kept must be shown upfront in the KFS.",
+   "paras": [
+    "11"
+   ],
+   "due": "At least one day",
+   "priority": "High",
+   "quote": "The borrower shall be given an explicit option to exit a digital loan by paying the principal and the proportionate APR without any penalty during an initial “cooling-off period”."
+  },
+  {
+   "title": "Name grievance officers for digital lending",
+   "plain": "The NBFC and any LSP facing borrowers must name nodal grievance officers, show their contacts on websites, the app and the KFS, and let borrowers complain in the app.",
+   "paras": [
+    "12"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An NBFC, and their LSP which has an interface with the borrower, shall designate nodal grievance redressal officers to deal with digital lending related complaints/ issues raised by the borrower."
+  },
+  {
+   "title": "Collect only needed data with consent and keep it in India",
+   "plain": "Apps may not read files, contacts or call logs. Take explicit consent, let borrowers revoke it and have data deleted, store no biometrics, keep data on servers in India, and bring back anything processed abroad within 24 hours.",
+   "paras": [
+    "13",
+    "14",
+    "15",
+    "16"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An NBFC shall ensure that all data is stored only in servers located within India, while ensuring compliance with statutory obligations/ regulatory instructions."
+  },
+  {
+   "title": "Report digital loans to bureaus and digital apps to RBI",
+   "plain": "Report every loan made through digital apps to the credit bureaus, and list every app on RBI's CIMS portal, kept current and certified by the Chief Compliance Officer.",
+   "paras": [
+    "17",
+    "18"
+   ],
+   "due": "Update CIMS whenever an app is added or dropped",
+   "priority": "High",
+   "quote": "An NBFC shall report all DLAs deployed / joined by them, whether their own or those of the LSPs, either exclusively or as a platform participant, on the Centralised Information Management System (CIMS) portal of the Reserve Bank in the requisite format as given in the Annex-I to these Directions."
+  },
+  {
+   "title": "Keep default loss guarantees within the rules",
+   "plain": "Take guarantees only from an LSP that is a company, in cash, a bank FD with lien or a bank guarantee, capped at 5 per cent of the amount disbursed, under a written contract. Invoke within 120 days overdue and never reinstate it.",
+   "paras": [
+    "19",
+    "20",
+    "22",
+    "23",
+    "24",
+    "25",
+    "27"
+   ],
+   "due": "Invoke within 120 days overdue",
+   "priority": "High",
+   "quote": "An NBFC shall ensure that the total amount of DLG cover on any outstanding portfolio which is specified upfront shall not exceed five per cent of the total amount disbursed out of that loan portfolio at any given time."
+  },
+  {
+   "title": "Have guarantee providers publish their portfolios monthly",
+   "plain": "LSPs giving default loss guarantees must publish the number and amount of covered portfolios each month, within seven working days of month end.",
+   "paras": [
+    "28"
+   ],
+   "due": "Within 7 working days of month end",
+   "priority": "Medium",
+   "quote": "Disclosure under sub-paragraph (1) above shall be made on a monthly basis, with the disclosure for any given month to be provided no later than seven (7) working days following the conclusion of that month."
+  },
+  {
+   "title": "Set gold and silver loan policy and assess larger loans",
+   "plain": "Set borrower and portfolio limits, LTV and purity standards in the policy, and do a full repayment capacity check when a borrower's loans against gold or silver exceed ₹2.5 lakh.",
+   "paras": [
+    "32",
+    "33",
+    "34"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "However, detailed credit assessment, including assessment of borrower’s repayment capacity shall be undertaken in case the total loan amount against eligible collateral is above ₹2.5 lakh to a borrower."
+  },
+  {
+   "title": "Follow the bans and weight limits on gold and silver loans",
+   "plain": "Do not lend to buy gold or against bullion, re-pledge collateral, or lend where ownership is doubtful. Cap bullet consumption loans at 12 months and pledges at 1 kg gold or 10 kg silver ornaments, and 50 g gold or 500 g silver coins.",
+   "paras": [
+    "35",
+    "36",
+    "37",
+    "38",
+    "39"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The aggregate weight of ornaments pledged for all loans to a borrower shall not exceed 1 kilogram for gold ornaments, and 10 kilograms for silver ornaments."
+  },
+  {
+   "title": "Value gold and silver correctly and keep LTV caps throughout",
+   "plain": "Value collateral at the lower of the 30 day average and the previous day's price for its purity, ignore stones, and keep LTV within 85, 80 or 75 per cent by loan size for the whole tenor.",
+   "paras": [
+    "40",
+    "42",
+    "43",
+    "44"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The prescribed LTV ratio shall be maintained on an ongoing basis throughout the tenor of the loan."
+  },
+  {
+   "title": "Disclose gold and silver loans in the balance sheet",
+   "plain": "Show gold and silver backed loans separately as a percentage of total assets, and route disbursals and repayments through bank accounts.",
+   "paras": [
+    "46",
+    "47",
+    "50"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "All NBFCs shall disclose in their balance sheet the percentage of loans extended against these collaterals, separately for gold and silver, to their total assets."
+  },
+  {
+   "title": "Assess household income for microfinance loans",
+   "plain": "Treat collateral-free loans to households earning up to ₹3 lakh a year as microfinance, assess income under a Board policy, and report household income to the credit bureaus.",
+   "paras": [
+    "51",
+    "52",
+    "54"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The NBFC shall mandatorily submit information regarding household income to the Credit Information Companies (CICs)."
+  },
+  {
+   "title": "Cap microfinance repayments at half of household income",
+   "plain": "All loan repayments of a household, including the new loan, may not exceed 50 per cent of monthly household income. Households already above it get no new loans until they are back within the limit.",
+   "paras": [
+    "55",
+    "56",
+    "57",
+    "58"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "This shall be subject to a limit of maximum 50 per cent of the monthly household income."
+  },
+  {
+   "title": "Price microfinance loans under a documented policy",
+   "plain": "Document the interest rate model and its components, set a ceiling on rates and charges, offer flexible repayment periods, and keep pricing from being usurious.",
+   "paras": [
+    "59",
+    "60",
+    "61"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Interest rates and other charges / fees on microfinance loans should not be usurious."
+  },
+  {
+   "title": "Meet the sanction conditions for project loans",
+   "plain": "Before disbursing, achieve financial closure with a documented start date, keep repayment within 85 per cent of the project's economic life, use the same start date as other lenders, hold the minimum share of the loan, and get all clearances.",
+   "paras": [
+    "66",
+    "67",
+    "68",
+    "69",
+    "70"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "For a given project, original / extended / actual DCCO, as the case may be, shall be same across all lenders to the project."
+  },
+  {
+   "title": "Release project funds only as the project progresses",
+   "plain": "Have 50 per cent of land for PPP projects or 75 per cent for others before disbursing, start PPP disbursals only after the appointed date, and tie releases to certified stages of completion.",
+   "paras": [
+    "72",
+    "73",
+    "75"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An NBFC shall ensure that disbursal is proportionate to the stages of completion of the project as also to the progress in equity infusion and other sources of finance, agreed as part of financial closure and receipt of remaining applicable clearances."
+  },
+  {
+   "title": "Keep a project finance database up to date",
+   "plain": "Hold project data in electronic form and update any change within 15 days.",
+   "paras": [
+    "77",
+    "78"
+   ],
+   "due": "Within 15 days of a change",
+   "priority": "Medium",
+   "quote": "An NBFC shall update any change in parameters of a project finance exposure at the earliest, but not later than 15 days from such change."
+  },
+  {
+   "title": "Give partial credit enhancement only within the limits",
+   "plain": "Only middle layer NBFCs and above may do it, as an irrevocable line of credit, not a guarantee, up to 50 per cent of the bond issue, for bonds rated BBB minus or better by two agencies, within 20 per cent of Tier 1 capital in total.",
+   "paras": [
+    "80",
+    "83",
+    "85",
+    "86",
+    "88",
+    "89",
+    "95"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The aggregate PCE exposure of the NBFC shall not exceed 20 per cent of its Tier 1 capital."
+  },
+  {
+   "title": "Get drawn credit enhancement repaid within 30 days",
+   "plain": "A drawn tranche must be repaid within 30 days. If it stays unpaid 90 days past that due date, it and the borrower's other loans become NPA.",
+   "paras": [
+    "94"
+   ],
+   "due": "Within 30 days of drawal",
+   "priority": "Medium",
+   "quote": "Keeping this aspect in view, a drawn tranche of the contingent PCE facility shall be required to be repaid within 30 days from the date of its drawal (due date)."
+  },
+  {
+   "title": "Follow the limits on IPO, share and demand loans",
+   "plain": "Cap IPO funding at ₹1 crore per borrower and never lend against your own shares. NBFCs with ₹100 crore of assets or more keep 50 per cent LTV on share loans, fixing shortfalls within seven working days, and report pledged shares quarterly. Demand loans need a call date, interest terms and a six month review.",
+   "paras": [
+    "104",
+    "105",
+    "106",
+    "107"
+   ],
+   "due": "Fix LTV shortfall within 7 working days",
+   "priority": "Medium",
+   "quote": "The NBFC shall not lend against its own shares."
+  },
+  {
+   "title": "Set conditions on housing and real estate project loans",
+   "plain": "Require builders to disclose the mortgage in brochures and adverts and to provide an NOC for sales, and release funds only after government clearances are in place.",
+   "paras": [
+    "108",
+    "109"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Further, the NBFC shall ensure compliance with the above stipulations and funds shall not be released unless the builder / developer / owner / company fulfil the above requirements."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "The NBFC stays fully responsible and liable for everything its lending service providers do or fail to do.",
+   "paras": [
+    "6(7)"
+   ]
+  },
+  {
+   "text": "A drawn credit enhancement unpaid for 90 days after its due date becomes an NPA, and the NBFC's other loans to that borrower must also be classified as NPA.",
+   "paras": [
+    "94"
+   ]
+  },
+  {
+   "text": "Microfinance interest rates and charges are subject to RBI's supervisory scrutiny, and running many loans to one borrower or group faces stricter audit and supervisory checks.",
+   "paras": [
+    "61",
+    "48"
+   ]
+  },
+  {
+   "text": "Penalties and proceedings for breaches of the older repealed rules still apply as if those rules had not been repealed.",
+   "paras": [
+    "113"
+   ]
+  }
+ ]
 }

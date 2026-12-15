@@ -1,0 +1,406 @@
+{
+ "code": "md-13152",
+ "summary": [
+  "These directions limit how much a commercial bank can lend to or invest in one borrower, one group, one sector, the capital market, its own group entities and foreign countries, so that a single failure cannot sink the bank.",
+  "They apply to commercial banks other than small finance banks, payments banks and local area banks, and came into effect on issue, November 28, 2025.",
+  "Under the Large Exposures Framework, exposure to a single counterparty is capped at 20% of the bank's Tier 1 capital base, or 25% in exceptional cases with Board approval, and to a group of connected counterparties at 25%.",
+  "Banks must group counterparties that are linked by control or by economic dependence, look through funds and other structures to the real borrowers, and report all large exposures to RBI.",
+  "Capital market exposure is capped at 40% of the capital base, with direct investments and acquisition finance each capped at 20%. Real estate needs internal limits, with REITs capped at 10%.",
+  "Intra-group exposure is capped at 5% or 10% per entity and 10% or 20% in total, depending on the type of entity, under a Board policy that keeps group dealings at arm's length.",
+  "Country exposure limits are set by the Board against regulatory capital and reviewed at least once a year."
+ ],
+ "whatChanged": "Updated as on October 1, 2026. From January 1, 2026, the Amendment Directions of December 4, 2025 deleted several definitions and the chapter on enhancing credit supply for large borrowers, and added the policy on ultra-large borrowers in para 6. From April 1, 2026, the same amendment changed the eligible capital base definition and the intra-group exposure limits, with six months to fix existing breaches. From July 1, 2026, the Amendment Directions (Revised) of March 30, 2026 rewrote the capital market exposure rules (paras 95A, 98A, 101A and 107A). From October 1, 2026, the Third Amendment Directions of June 10, 2026 replaced para 94 with real estate limits in para 94A, and the Governance Amendment Directions of July 14, 2026 changed the Board review wording in paras 6(2)(iii) and 120.",
+ "obligations": [
+  {
+   "title": "Have concentration risk policies",
+   "plain": "Keep policies on exposures to single counterparties, connected groups and sectors, and systems to watch exposures to ultra-large, highly leveraged borrowers.",
+   "paras": [
+    "6"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "Banks shall have policies on Concentration Risk Management of their exposures towards a single counterparty, groups of interconnected counterparties, specific sectors of the economy as also systems to monitor and address the risks emanating to them from their exposures to ultra-large borrowers who are excessively leveraged and have substantial borrowings from the banking system."
+  },
+  {
+   "title": "Apply the framework at group and solo level",
+   "plain": "Apply the Large Exposures Framework both on a consolidated group basis and on a standalone basis.",
+   "paras": [
+    "7"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "Large Exposures Framework (LEF) shall be applied by a Commercial Bank at the same level as the risk-based capital requirements are required to be applied"
+  },
+  {
+   "title": "Report large exposures to RBI",
+   "plain": "Report to RBI's Department of Supervision all exposures of 10% or more of the capital base, exempted ones too, and your 20 largest exposures, in the Annex I template.",
+   "paras": [
+    "11",
+    "14"
+   ],
+   "due": "As per reporting template",
+   "priority": "High",
+   "quote": "A bank shall report its large exposure to the RBI, Department of Supervision, Central Office, (DOS, CO)"
+  },
+  {
+   "title": "Keep single counterparty exposure within 20%",
+   "plain": "Keep total exposure to one counterparty at or below 20% of the available eligible capital base at all times. The Board can allow 5% more in exceptional cases under a policy.",
+   "paras": [
+    "15"
+   ],
+   "due": "At all times",
+   "priority": "High",
+   "quote": "The sum of all the exposure values of a bank to a single counterparty shall not be higher than 20 percent of the bank’s available eligible capital base at all times."
+  },
+  {
+   "title": "Keep connected group exposure within 25%",
+   "plain": "Keep total exposure to a group of connected counterparties at or below 25% of the available eligible capital base at all times.",
+   "paras": [
+    "16"
+   ],
+   "due": "At all times",
+   "priority": "High",
+   "quote": "The sum of all the exposure values of a bank to a group of connected counterparties (as defined in paragraphs 19 to 31) shall not be higher than 25 percent of the bank’s available eligible capital base at all times."
+  },
+  {
+   "title": "Report and fix any large exposure breach",
+   "plain": "Breach the limits only in exceptional conditions beyond your control, report it to RBI at once and correct it quickly.",
+   "paras": [
+    "18"
+   ],
+   "due": "Immediately",
+   "priority": "High",
+   "quote": "Any breach of the LE limits prescribed in paragraphs 15 and 16 above shall be under exceptional conditions beyond the control of the bank, and shall be reported to the RBI (DOS, CO) immediately and rapidly rectified."
+  },
+  {
+   "title": "Group connected counterparties",
+   "plain": "Treat counterparties linked by control (including more than 50% of voting rights) or by economic dependence as one counterparty.",
+   "paras": [
+    "19",
+    "20",
+    "21",
+    "25"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "A bank shall assess the relationship amongst counterparties with reference to paragraphs 20(1) and 20(2) in order to establish the existence of a group of connected counterparties."
+  },
+  {
+   "title": "Check economic links above 5%",
+   "plain": "Look for economic interdependence wherever total exposure to one counterparty is more than 5% of the capital base.",
+   "paras": [
+    "28"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "a bank is expected to identify possible connected counterparties on the basis of economic interdependence in all cases where the sum of all exposures to one individual counterparty exceeds five percent of the eligible capital base, and not in other cases."
+  },
+  {
+   "title": "Have a Board policy on connectedness",
+   "plain": "Frame a Board approved policy for deciding when counterparties are connected.",
+   "paras": [
+    "31"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "The bank shall frame a Board-approved policy for determining connectedness using the criteria mentioned above."
+  },
+  {
+   "title": "Count exposure to credit protection providers",
+   "plain": "When a guarantee or other credit protection reduces exposure to a borrower, record the same amount as exposure to the protection provider.",
+   "paras": [
+    "46"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "Where a bank reduces its exposure to the original counterparty on account of an eligible CRM instrument provided by another counterparty (CRM provider) with respect to that exposure, it shall also recognise an exposure to the CRM provider."
+  },
+  {
+   "title": "Keep interbank exposure within 25%",
+   "plain": "Keep exposure to another bank, other than intra-day, within 25% of Tier 1 capital, with lower limits for G-SIBs.",
+   "paras": [
+    "62",
+    "82",
+    "83"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The interbank exposures, except intra-day interbank exposures, shall be subject to the large exposure limit of 25 percent of a bank’s Tier 1 capital (also refer to paragraphs 82 to 85)."
+  },
+  {
+   "title": "Look through funds and structures",
+   "plain": "For investments in funds, securitisations, REITs, InvITs and similar structures, assign the exposure to the underlying assets of 0.25% of the capital base or more. Treat unidentified ones as one unknown client.",
+   "paras": [
+    "63",
+    "65",
+    "66"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The bank shall look through the structure to identify those underlying assets for which the underlying exposure value is equal to or above 0.25 percent of its eligible capital base."
+  },
+  {
+   "title": "Show no limit arbitrage when not looking through",
+   "plain": "Be able to show that you did not split investments to avoid the large exposure limit when you chose not to look through.",
+   "paras": [
+    "67"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "Where the LTA is not required (paragraph 64), a bank shall nevertheless be able to demonstrate that regulatory arbitrage considerations have not influenced the decision whether to look through or not"
+  },
+  {
+   "title": "Cap exposure to a single NBFC",
+   "plain": "Keep exposure to one NBFC within 20% of the capital base, to a gold loan NBFC within 7.5% of capital funds (12.5% for infrastructure on-lending), and to a connected NBFC group within 25% of Tier 1.",
+   "paras": [
+    "79",
+    "80",
+    "81"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "A bank’s exposure to a single NBFC will be restricted to 20 percent of its eligible capital base."
+  },
+  {
+   "title": "Set sectoral and consumer credit limits",
+   "plain": "Consider internal limits for specific sectors, and set Board approved limits for consumer credit sub-segments, including all unsecured consumer credit, monitored by the Risk Management Committee.",
+   "paras": [
+    "89",
+    "90"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "In particular, limits shall be prescribed for all unsecured consumer credit exposures."
+  },
+  {
+   "title": "Treat top-ups on vehicles as unsecured",
+   "plain": "Treat top-up loans against depreciating movable assets such as vehicles as unsecured for appraisal, limits and exposure.",
+   "paras": [
+    "91"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "All top-up loans extended by a bank against movable assets which are inherently depreciating in nature, such as vehicles, shall be treated as unsecured loans for credit appraisal, prudential limits and exposure purposes."
+  },
+  {
+   "title": "Set a sub-limit for gold loan NBFCs",
+   "plain": "Keep an internal sub-limit on total exposure to all NBFCs whose gold loans are 50% or more of their financial assets.",
+   "paras": [
+    "92",
+    "93"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "The bank should have an internal sub-limit on its aggregate exposures to all NBFCs, having gold loans to the extent of 50 percent or more of their total financial assets, taken together."
+  },
+  {
+   "title": "Set real estate limits",
+   "plain": "Fix internal limits for total real estate exposure and its sub-categories. Exposure to REITs is capped at 10% of the capital base.",
+   "paras": [
+    "94A"
+   ],
+   "due": "From October 1, 2026",
+   "priority": "High",
+   "quote": "A bank shall fix internal limits for its aggregate exposure to real estate sector, as also sub-limits for various sub-categories of real estate exposures in accordance with its business model."
+  },
+  {
+   "title": "Respect the 30% shareholding limit",
+   "plain": "Do not hold shares in any company above 30% of its paid-up capital or 30% of your own capital and reserves, whichever is less.",
+   "paras": [
+    "96"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "A bank shall strictly adhere to these statutory provisions while granting any advance against shares, underwriting any issue of shares, or acquiring any shares on investment account or even in lieu of debt of any company."
+  },
+  {
+   "title": "Keep capital market exposure within 40%",
+   "plain": "Keep total capital market exposure within 40% of the capital base, solo and consolidated, on an ongoing basis.",
+   "paras": [
+    "98A"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The aggregate CME of a bank, on both solo and consolidated basis, shall not exceed 40 per cent of its eligible capital base."
+  },
+  {
+   "title": "Cap direct investments and acquisition finance at 20%",
+   "plain": "Keep direct capital market investments within 20% of the capital base, and acquisition finance within 20%, inside the 40% ceiling.",
+   "paras": [
+    "98A"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "A bank's aggregate exposure to acquisition finance shall not exceed 20 per cent of its eligible capital base, within the aggregate CME ceiling of 40 per cent, both on a solo and consolidated basis."
+  },
+  {
+   "title": "Set intra-day capital market limits",
+   "plain": "Within the capital market limit, set a sub-limit for intra-day exposure to a single counterparty and an aggregate intra-day limit, under a Board policy.",
+   "paras": [
+    "6",
+    "98A"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "Within its aggregate CME limit, a bank shall have a separate sub-limit for intra-day exposure to a single counterparty, as well as an aggregate limit for all intra-day exposures."
+  },
+  {
+   "title": "Report shares from debt conversion",
+   "plain": "Report shares acquired through debt conversion in restructuring or insolvency to RBI every month and disclose them in the Notes to Accounts.",
+   "paras": [
+    "100"
+   ],
+   "due": "Monthly",
+   "priority": "Medium",
+   "quote": "However, these will require reporting to RBI (DoS, CO every month along with the regular DSB Return on Asset Quality) and disclosure by banks in the Notes to Accounts in Annual Financial Statements."
+  },
+  {
+   "title": "Cap exposure to Indian joint ventures abroad",
+   "plain": "Keep credit and non-credit facilities to Indian joint ventures, wholly owned subsidiaries abroad and their step-down subsidiaries within 20% of unimpaired capital funds.",
+   "paras": [
+    "108"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "The above exposure will, however, be subject to a limit of 20 percent of the bank’s unimpaired capital funds (Tier I and Tier II capital)"
+  },
+  {
+   "title": "Offer no safety net schemes",
+   "plain": "Do not offer safety net facilities that commit to buy securities from investors at a fixed price. Keep buy-back commitments to 25% of owned funds.",
+   "paras": [
+    "112",
+    "113"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "A bank or its subsidiary shall not offer ‘Safety Net’ or any such facilities, which would entail commitments to buy the securities from the investors at a pre-determined price during a stipulated period, irrespective of the prevailing market price."
+  },
+  {
+   "title": "Keep within intra-group exposure limits",
+   "plain": "Keep exposure to one group entity within 5% (non-financial and unregulated) or 10% (regulated financial) of the capital base, and total group exposure within 10% or 20%.",
+   "paras": [
+    "115",
+    "116"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "A bank shall adhere to the following intra-group exposure limits"
+  },
+  {
+   "title": "Take no exposure on the NOFHC or promoters",
+   "plain": "Where the bank sits under a NOFHC, take no credit or investment exposure on the NOFHC, its promoters or promoter group.",
+   "paras": [
+    "118"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The bank cannot take any credit or investments (including investments in the equity / debt capital instruments) exposure on NOFHC, its Promoters / Promoter Group entities or individuals associated with the Promoter Group."
+  },
+  {
+   "title": "Have a Board policy on intra-group exposures",
+   "plain": "Put in place a Board policy on intra-group transactions covering arm's length terms, transfer pricing, conflicts of interest and audit, and review it periodically.",
+   "paras": [
+    "119",
+    "120"
+   ],
+   "due": "Periodic review",
+   "priority": "High",
+   "quote": "A bank shall put in place a Board-approved comprehensive policy on monitoring and management of ITEs."
+  },
+  {
+   "title": "Take off-market group dealings to the Board",
+   "plain": "Put group dealings that differ from third-party benchmarks to the Board with reasons.",
+   "paras": [
+    "121"
+   ],
+   "due": "Each case",
+   "priority": "Medium",
+   "quote": "they shall be put up to the Board by the sanctioning authority with justifications."
+  },
+  {
+   "title": "Avoid cross-default and low quality asset deals",
+   "plain": "Do not agree to cross-default clauses with group entities, and do not buy or sell low quality assets with them except as RBI allows.",
+   "paras": [
+    "122",
+    "123"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "A bank shall not enter into cross-default clauses whereby a default by a group entity on an obligation (whether financial or otherwise) is deemed to trigger a default of the bank on its obligations."
+  },
+  {
+   "title": "Set limits on intra-group liquidity support",
+   "plain": "Set internal limits on liquidity support to group entities and account for funding commitments to them in stress planning.",
+   "paras": [
+    "126",
+    "127"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "The bank should establish internal limits on intra-group liquidity support to mitigate the risk of contagion from other group entities when these entities are under liquidity stress."
+  },
+  {
+   "title": "Report group entities and intra-group exposures",
+   "plain": "Submit the list of group entities, intra-group support arrangements and intra-group exposures to RBI, and report any breach at the earliest with reasons.",
+   "paras": [
+    "128"
+   ],
+   "due": "As prescribed by DoS",
+   "priority": "High",
+   "quote": "A bank shall submit the following data / information to the RBI (DOS, CO) in the format and at the frequency prescribed by the DoS."
+  },
+  {
+   "title": "Set and review country exposure limits",
+   "plain": "Have the Board set country exposure limits against regulatory capital and review them at least once a year. No country limit can exceed regulatory capital, except insignificant risk.",
+   "paras": [
+    "130",
+    "131"
+   ],
+   "due": "At least yearly",
+   "priority": "High",
+   "quote": "The country exposure limits set by the Board shall be reviewed periodically, and in any case, at least once a year."
+  },
+  {
+   "title": "Count indirect country risk",
+   "plain": "Count indirect country risk where net funded exposure to a country is 1% or more of total assets, at 50% of the exposure.",
+   "paras": [
+    "135"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "Banks should take into account indirect country risk where its net funded exposure to a country is one per cent or more of its total assets."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "This direction does not set out its own penalties. It is issued under Sections 21 and 35A of the Banking Regulation Act, 1949, so failing to follow it can lead to action by RBI under that Act.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "A breach of the single or group large exposure limit must be reported to RBI at once and fixed quickly, and is only acceptable in exceptional conditions beyond the bank's control.",
+   "paras": [
+    "18"
+   ]
+  },
+  {
+   "text": "For risks from third parties in fund and securitisation structures, RBI may require the bank to cut its exposure or raise extra capital.",
+   "paras": [
+    "71"
+   ]
+  },
+  {
+   "text": "If intra-group exposure goes over the limit, the bank cannot add any more until it is back within the limit. If it misses the timeline RBI allows, the excess is deducted from CET1 capital until the limit is restored, and frequent breaches can lead to penalties from RBI.",
+   "paras": [
+    "128"
+   ]
+  },
+  {
+   "text": "Penalties already incurred under the repealed instructions still stand and can be imposed as if they had not been repealed.",
+   "paras": [
+    "139"
+   ]
+  }
+ ]
+}

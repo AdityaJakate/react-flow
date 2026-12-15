@@ -1,0 +1,177 @@
+{
+ "code": "md-13729",
+ "summary": [
+  "This direction sets how commercial banks must hold capital for Credit Valuation Adjustment (CVA) risk, the risk of losses when the market value of derivatives falls because a counterparty's credit worsens.",
+  "It applies to commercial banks only, not to small finance banks, payments banks or local area banks, and it comes into effect on April 1, 2027.",
+  "Banks must calculate CVA capital for all covered derivative transactions in both the banking book and trading book; securities financing transactions are left out.",
+  "Banks normally use the Basic Approach (BA-CVA), either the reduced version (no hedges recognised) or the full version (recognises eligible credit default swap hedges).",
+  "A bank with non-centrally cleared derivatives of ₹10 lakh crore or less may instead set CVA capital equal to 100 per cent of its counterparty credit risk capital, unless the supervisor refuses.",
+  "Risk-weighted assets for CVA risk are the capital charge multiplied by 12.5, and banks must disclose CVA risk in their Pillar 3 disclosures using the templates in Annex 2.",
+  "When these directions start, paragraph 85(3) of the Capital Adequacy Directions, 2025 is repealed."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Calculate CVA capital for all covered transactions",
+   "plain": "Work out CVA risk capital on a standalone basis for all covered derivative transactions in the banking book and trading book, including eligible CVA hedges, and leave out securities financing transactions.",
+   "paras": [
+    "6"
+   ],
+   "due": "From April 1, 2027",
+   "priority": "High",
+   "quote": "A bank shall calculate the capital requirements for Credit Valuation Adjustment (CVA) risk on a standalone basis for all covered transactions in both banking book and trading book."
+  },
+  {
+   "title": "Include overseas branch transactions",
+   "plain": "Count eligible transactions from domestic operations and overseas branches; treat trades with one counterparty booked in different branches as one netting set only where the netting agreement is legally enforceable in every relevant jurisdiction.",
+   "paras": [
+    "6"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "For the purposes of this paragraph, “Covered Transactions” shall include all eligible transactions of the bank globally, comprising transactions undertaken through both its domestic operations and overseas branches."
+  },
+  {
+   "title": "Treat client trades as bilateral when a clearing member",
+   "plain": "If the bank is a clearing member of a CCP, capitalise CVA risk on client exposures as bilateral trades; a margin period of risk of at least five business days may be used for exposure at default.",
+   "paras": [
+    "6"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank that is a clearing member of a CCP shall capitalise its CVA risk exposure to clients as bilateral trades, irrespective of whether the clearing member guarantees the trade or acts as an intermediary between the client and the CCP."
+  },
+  {
+   "title": "Use the Basic Approach (BA-CVA)",
+   "plain": "Compute the CVA capital charge with the Basic Approach in Chapter IV, unless the bank qualifies for and adopts the alternate treatment.",
+   "paras": [
+    "7(1)"
+   ],
+   "due": "From April 1, 2027",
+   "priority": "High",
+   "quote": "A bank shall, for computation of capital charge for CVA, use the Basic Approach for Credit Valuation Adjustment (BA-CVA), as provided in Chapter IV of these Directions, subject to the exception provided in Section B under Chapter III of these Directions."
+  },
+  {
+   "title": "Check eligibility for the alternate treatment",
+   "plain": "The alternate treatment is open only where aggregate non-centrally cleared derivatives notional on a group-wide basis is ₹10 lakh crore or less at the reporting date; once over the threshold, switch to BA-CVA from that date.",
+   "paras": [
+    "8"
+   ],
+   "due": "Each reporting date",
+   "priority": "Medium",
+   "quote": "Where a bank exceeds the prescribed threshold as at the reporting date, it shall apply the BA-CVA with effect from that reporting date."
+  },
+  {
+   "title": "Apply the alternate treatment correctly",
+   "plain": "Under the alternate treatment, set CVA capital equal to 100 per cent of the counterparty credit risk capital, recognise no CVA hedges, and apply it to the entire portfolio.",
+   "paras": [
+    "9"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank shall set its CVA capital requirement equal to 100 per cent of its capital requirement for counterparty credit risk (CCR)"
+  },
+  {
+   "title": "Convert the CVA charge into risk-weighted assets",
+   "plain": "Multiply the CVA capital charge by 12.5 to get risk-weighted assets for CVA risk.",
+   "paras": [
+    "11"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The risk-weighted assets for CVA risk shall be determined by multiplying the capital charge, calculated as provided in paragraph 10 of these Directions, by 12.5."
+  },
+  {
+   "title": "Always calculate the reduced BA-CVA",
+   "plain": "Even a bank choosing the full version must calculate the reduced version, because it is part of the full calculation and limits hedge recognition.",
+   "paras": [
+    "12",
+    "20"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "However, a bank shall calculate the reduced version of BA-CVA capital requirements, as it is also part of the full BA-CVA capital calculations as a conservative means to limit hedging recognition."
+  },
+  {
+   "title": "Assign supervisory risk weights by sector and rating",
+   "plain": "Use Table 1 risk weights based on counterparty sector and credit quality (investment grade, high yield or not rated), use the worst rating where there are several, and use the issuer rating.",
+   "paras": [
+    "16"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In case a counterparty has more than one credit rating, the worst of the ratings shall be used to decide on the credit quality and resultant risk weight."
+  },
+  {
+   "title": "Adopt a sector classification policy",
+   "plain": "Put in place an internal policy approved by the appropriate authority that maps counterparties to the Table 1 sectors, apply it consistently, and put unmapped counterparties in Other Sectors.",
+   "paras": [
+    "16(d)"
+   ],
+   "due": "Before April 1, 2027",
+   "priority": "High",
+   "quote": "A bank shall put in place an internal policy, approved by the appropriate authority, governing the granular classification of sectors, with such classification mapped to the sectors specified in Table 1."
+  },
+  {
+   "title": "Use only eligible credit rating agency ratings",
+   "plain": "Use ratings from the Eligible Credit Rating Agencies listed in the Standardised Approach directions when assigning CVA risk weights.",
+   "paras": [
+    "16(e)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "A bank shall use the ratings assigned by Eligible Credit Rating Agencies (ECRA), as specified in paragraph 24 of the Reserve Bank of India (Commercial Banks – Capital Charge for Credit Risk – Standardised Approach) Directions, 2026, as amended from time to time, for the purpose of assigning supervisory risk weights for CVA risk."
+  },
+  {
+   "title": "Calculate effective maturity with the one-year floor",
+   "plain": "Compute effective maturity for each netting set, apply the one-year floor except for qualifying fully collateralised short-dated OTC derivatives with daily re-margining, and weight by contractual trade notional.",
+   "paras": [
+    "17"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The effective maturity (MNS) is subject to a floor of one year"
+  },
+  {
+   "title": "Recognise only eligible hedges under full BA-CVA",
+   "plain": "Only single-name CDS and index CDS used to mitigate counterparty credit spread risk count as hedges; single-name contingent CDS are not permitted.",
+   "paras": [
+    "18",
+    "19"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank is currently not permitted to engage in single-name contingent CDS."
+  },
+  {
+   "title": "Capitalise external and internal CVA hedges correctly",
+   "plain": "Include all external CVA hedges that are covered transactions in the CVA of the hedge provider, exclude eligible external hedges from market risk capital, and treat ineligible ones as trading book.",
+   "paras": [
+    "26"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank shall exclude all eligible external CVA hedges from its market risk capital requirement."
+  },
+  {
+   "title": "Disclose CVA risk in Pillar 3",
+   "plain": "Publish Table CVAA and Templates CVA1 and CVA2 as part of Pillar 3 disclosures, at the frequency given in Annex 2.",
+   "paras": [
+    "27",
+    "28"
+   ],
+   "due": "As per Annex 2 frequency",
+   "priority": "High",
+   "quote": "A bank shall make disclosures on CVA risk, as part of its Pillar 3 disclosure requirements."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "This direction does not set out its own penalties. It is issued under Section 35A of the Banking Regulation Act, 1949, so a breach is a breach of RBI directions under that Act. The supervisor may also refuse a bank the alternate treatment if its derivatives materially add to its overall risk.",
+   "paras": [
+    "Introduction",
+    "8"
+   ]
+  }
+ ]
+}

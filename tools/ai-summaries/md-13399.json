@@ -1,0 +1,177 @@
+{
+ "code": "md-13399",
+ "summary": [
+  "This direction brings in the revised Basel III Standardised Approach for credit risk, setting the risk weights commercial banks must use to calculate capital on banking book exposures.",
+  "It applies to commercial banks (not small finance, payments or local area banks) and comes into effect on April 1, 2027.",
+  "Exposures are risk weighted either by fixed weights for each exposure class or by ratings from eligible credit rating agencies, net of specific provisions.",
+  "Banks must run due diligence on counterparties at origination and at least once a year, and due diligence can never lower a risk weight below the rating-based weight.",
+  "Key weights include 0 per cent for the Central Government and RBI, 75 per cent for the regulatory retail portfolio, and 125 per cent for most personal loans and non-transactor credit card balances.",
+  "Borrowers with unhedged foreign currency exposure attract extra capital, and banks must use chosen rating agencies consistently without cherry-picking ratings.",
+  "Chapter V sets the credit risk mitigation rules for collateral, netting and guarantees; on April 1, 2027 the corresponding provisions in the Capital Adequacy Directions, 2025 are repealed."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Risk weight exposures net of specific provisions",
+   "plain": "Calculate risk-weighted assets as risk weight times exposure, after deducting specific provisions and partial write-offs.",
+   "paras": [
+    "5(2)"
+   ],
+   "due": "From April 1, 2027",
+   "priority": "High",
+   "quote": "Risk weighted assets (RWAs) shall be calculated as the product of the standardised risk weights and the exposure amount. The exposures shall be risk-weighted net of specific provisions (including partial write-offs)."
+  },
+  {
+   "title": "Run counterparty due diligence at least annually",
+   "plain": "Understand each counterparty's risk profile at origination and at least once a year, and check that the assigned risk weight is broadly in line with the internal credit assessment. Sovereigns and central banks are exempt.",
+   "paras": [
+    "6(1)"
+   ],
+   "due": "At origination and at least annually",
+   "priority": "High",
+   "quote": "The banks shall put in place a system of due diligence to ensure that, (i) they have an adequate understanding, at origination and thereafter on a regular basis (at least annually), of the risk profile and characteristics of the counterparty"
+  },
+  {
+   "title": "Never lower a risk weight through due diligence",
+   "plain": "Due diligence may raise but must never reduce the risk weight below the base weight from the external rating.",
+   "paras": [
+    "6(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Provided further that, due diligence analysis must never result in the application of a risk weight lower than the applicable base risk weight as per the external credit rating."
+  },
+  {
+   "title": "Do group due diligence at solo level",
+   "plain": "For entities in a group, do due diligence on the solo entity the bank lends to, considering both group support and contagion from group problems.",
+   "paras": [
+    "6(3)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "For exposures to entities belonging to consolidated groups, due diligence shall be performed at the solo level to which there is a credit exposure."
+  },
+  {
+   "title": "Be able to show due diligence to the supervisor",
+   "plain": "Keep evidence that due diligence followed the Board-approved policy.",
+   "paras": [
+    "6(4)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Banks shall demonstrate to the supervisor that due diligence has been performed as per the policy approved by the Board."
+  },
+  {
+   "title": "Apply sovereign risk weights only to rupee exposures",
+   "plain": "The 0 and 20 per cent sovereign-related weights apply only where exposures are denominated and funded in Indian rupees and remain standard.",
+   "paras": [
+    "7(6)",
+    "7(7)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The risk weights prescribed under paragraphs 7(1) to 7(5) shall be applied only if such exposures are denominated in Indian Rupees and also funded in Indian Rupees."
+  },
+  {
+   "title": "Restrict credit guarantee scheme relief to the permissible claim",
+   "plain": "Give 0 per cent risk weight under CGTMSE, CRGFTLIH and NCGTC schemes only up to the maximum permissible claim; deduct first-loss portions from capital and risk weight the rest at the counterparty weight.",
+   "paras": [
+    "7(4)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "the zero per cent (0%) risk weight shall be restricted to the maximum permissible claim and the residual exposure shall be subjected to risk weight as applicable to the counterparty in terms of these Directions."
+  },
+  {
+   "title": "Keep the regulatory retail portfolio granular",
+   "plain": "To use the 75 per cent retail weight, no aggregated exposure to one counterparty may exceed 0.2 per cent of the regulatory retail portfolio.",
+   "paras": [
+    "14(2)",
+    "14(3)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "No aggregated exposure to one counterparty can exceed 0.2 per cent of the overall regulatory retail portfolio."
+  },
+  {
+   "title": "Apply 125 per cent to personal loans and revolving card balances",
+   "plain": "Personal loans (other than the listed exceptions) and credit card receivables of non-transactors attract a 125 per cent risk weight.",
+   "paras": [
+    "14"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Credit card receivables other than those which qualify as transactors under regulatory retail portfolio asset class shall attract a risk weight of 125 per cent"
+  },
+  {
+   "title": "Risk weight large unrated MSME exposures at 150 per cent",
+   "plain": "Unrated MSMEs (other than specialised lending) with banking system exposure above ₹500 crore attract 150 per cent.",
+   "paras": [
+    "15"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "unrated exposures to MSMEs (excluding specialised lending exposures under Corporate Exposures) having aggregate exposure from banking system of more than ₹500 crore shall attract a risk weight of 150 per cent."
+  },
+  {
+   "title": "Set real estate underwriting and valuation policies",
+   "plain": "For real estate exposures, adopt underwriting policies that assess the borrower's ability to repay, and a prudently conservative, independent property valuation policy.",
+   "paras": [
+    "16"
+   ],
+   "due": "Before April 1, 2027",
+   "priority": "High",
+   "quote": "Banks shall put in place a policy for valuation of properties accepted as security for their exposures. The valuation shall be appraised independently using prudently conservative valuation criteria."
+  },
+  {
+   "title": "Deduct fund investments when look-through is not possible",
+   "plain": "For equity in funds, use the look-through or mandate-based approach; if neither is feasible, deduct the investment fully from CET1.",
+   "paras": [
+    "18"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Where neither the LTA nor the MBA is feasible, banks shall apply the FBA. Under FBA the bank’s equity investment in the investee fund shall be subject to full capital deduction from CET1 capital."
+  },
+  {
+   "title": "Add capital for unhedged foreign currency exposure",
+   "plain": "Hold incremental capital for entities with unhedged foreign currency exposure, and apply a 1.5 times multiplier (max 150 per cent) to unhedged retail and housing loans to individuals in a currency different from their income.",
+   "paras": [
+    "20"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "banks shall apply a 1.5 times multiplier to the applicable risk weight, subject to a maximum risk weight of 150 per cent."
+  },
+  {
+   "title": "Use rating agencies consistently",
+   "plain": "Use the chosen rating agencies and their ratings consistently for each type of claim, for both risk weighting and risk management, without cherry-picking.",
+   "paras": [
+    "25(1)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Banks will not be allowed to “cherry pick” the assessments provided by different credit rating agencies and to arbitrarily change the use of credit rating agencies."
+  },
+  {
+   "title": "Floor Issuer Not Cooperating exposures",
+   "plain": "Where a rating becomes Issuer Not Cooperating, apply at least 100 per cent for the first six months and 150 per cent after that until the INC rating is withdrawn.",
+   "paras": [
+    "31"
+   ],
+   "due": "Within six months of INC classification",
+   "priority": "Medium",
+   "quote": "Where the INC classification continues beyond six months, the exposure shall attract a risk weight of 150 per cent until such time the INC rating is withdrawn by the ECRA."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "This direction does not set out its own penalties. It is issued under Sections 21 and 35A of the Banking Regulation Act, 1949. RBI can still act on specific exposures for macroprudential reasons, and as part of supervisory review may require a higher risk weight than 75 per cent on a bank's retail claims if their credit quality warrants it.",
+   "paras": [
+    "2(1)",
+    "5(3)",
+    "14(6)"
+   ]
+  }
+ ]
+}

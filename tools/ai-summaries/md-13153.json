@@ -1,0 +1,448 @@
+{
+ "code": "md-13153",
+ "summary": [
+  "These directions set out how a commercial bank (other than small finance, payments and local area banks) must manage credit risk.",
+  "The bank needs a Board approved credit risk policy, must do its own credit appraisal, and must stress test projects and set limits for unsecured consumer credit.",
+  "The law bars loans against the bank's own shares and to its directors and their companies, and loans to companies to buy back their shares.",
+  "Loans to related parties need a Board policy, limits, a materiality threshold for sanction by the Board or a committee, recusal of interested people and regular review.",
+  "Banks must manage country risk, price in the risk of borrowers' unhedged foreign currency exposure through extra provisions and capital, and make sure large borrowers have a Legal Entity Identifier.",
+  "Other chapters cover empanelling valuers, filing security interests with CERSAI, who may keep current and overdraft accounts for a borrower, and a minimum 60 per cent loan component for large working capital borrowers."
+ ],
+ "whatChanged": "Updated as on October 1, 2026. From April 1, 2026, the Amendment Directions of January 5, 2026 added the Board policy on credit risk and the chapter on lending to related parties, and changed the statutory restrictions, and the Amendment Directions of December 11, 2025 replaced Chapter XI with the new rules on cash credit, current and overdraft accounts (Chapter XIA). From July 1, 2026, the Third Amendment Directions of April 29, 2026 added para 12A on the impact of calamities. From October 1, 2026, the Commercial Banks Governance Amendment Directions, 2026 let the Risk Management Committee of the Board review country risk in place of the Board (paras 44 and 54).",
+ "obligations": [
+  {
+   "title": "Have a Board approved credit risk policy",
+   "plain": "Put in place a full credit risk management policy approved by the Board.",
+   "paras": [
+    "5"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall put in place a comprehensive Board approved policy on Credit Risk Management."
+  },
+  {
+   "title": "Do your own credit appraisal",
+   "plain": "Appraise every loan yourself. Do not rely on reports by outside consultants, especially the borrower's own consultants.",
+   "paras": [
+    "7"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall carry out their independent and objective credit appraisal in all cases and must not depend on credit appraisal reports prepared by outside consultants, especially the in-house consultants of the borrowing entity."
+  },
+  {
+   "title": "Check parent debt is not used as SPV equity",
+   "plain": "At appraisal, make sure the parent's borrowed money is not being put in as equity of the subsidiary or SPV.",
+   "paras": [
+    "9"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "a lender shall ensure at the time of credit appraisal that debt of the parent company is not infused as equity capital of the subsidiary / Special Purpose Vehicle (SPV)."
+  },
+  {
+   "title": "Set limits for unsecured consumer credit",
+   "plain": "Set sub-segment limits for consumer credit, and in particular for all unsecured consumer credit.",
+   "paras": [
+    "10"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "In particular, limits shall be prescribed for all unsecured consumer credit exposures."
+  },
+  {
+   "title": "Get credit reports from credit bureaus",
+   "plain": "Build into loan policy the step of getting credit information reports from one or more credit information companies.",
+   "paras": [
+    "11"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall include in their loan policies / credit appraisal processes, suitable provisions for obtaining Credit Information Reports (CIRs) from one or more Credit Information Companies (CICs) so that the credit decisions are based on credit information available in the system."
+  },
+  {
+   "title": "Factor calamity risk into credit assessment",
+   "plain": "When assessing borrowers, consider how a natural calamity could affect them.",
+   "paras": [
+    "12A"
+   ],
+   "due": "2026-07-01",
+   "priority": "Medium",
+   "quote": "Credit assessments carried out by a bank shall suitably factor in the possible impact of calamities on borrowers who may be impacted by such events."
+  },
+  {
+   "title": "No loans against the bank's own shares",
+   "plain": "Do not lend on the security of the bank's own shares.",
+   "paras": [
+    "13"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "In terms of Section 20(1)(a) of the Banking Regulation Act (BR Act), 1949, a bank cannot grant any loans and advances on the security of its own shares."
+  },
+  {
+   "title": "No loans for share buy-back",
+   "plain": "Do not lend to companies so they can buy back their shares or securities.",
+   "paras": [
+    "23"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Therefore, a bank shall not provide loans to companies for buy-back of shares / securities."
+  },
+  {
+   "title": "Board oversees related party lending",
+   "plain": "The Board must make sure there are working arrangements to carry out the related party lending policy.",
+   "paras": [
+    "42B"
+   ],
+   "due": "2026-04-01",
+   "priority": "High",
+   "quote": "The Board shall have the overall responsibility of ensuring that suitable mechanisms are put in place for implementation of the policy on lending to related parties by the bank."
+  },
+  {
+   "title": "Cover related party lending in the credit policy",
+   "plain": "Add specific rules and extra safeguards for lending to related parties to the credit policy.",
+   "paras": [
+    "42C"
+   ],
+   "due": "2026-04-01",
+   "priority": "High",
+   "quote": "The policy shall prescribe, inter alia, additional safeguards to address the risks emanating from lending to related parties."
+  },
+  {
+   "title": "Cover loans to specified employees",
+   "plain": "Add rules in the policy for lending to specified employees and their relatives.",
+   "paras": [
+    "42D"
+   ],
+   "due": "2026-04-01",
+   "priority": "Medium",
+   "quote": "The policy shall also have specific provisions for lending to ’specified employees’ of the bank and their relatives."
+  },
+  {
+   "title": "Set related party lending limits",
+   "plain": "Set an overall limit for related party loans, with sub-limits for one related party and for a group, within RBI's exposure limits.",
+   "paras": [
+    "42F"
+   ],
+   "due": "2026-04-01",
+   "priority": "High",
+   "quote": "The policy shall specify aggregate limits for loans towards related parties. Within this aggregate limit, there shall be sub-limits for loans to a single related party and a group of related parties."
+  },
+  {
+   "title": "No exposure to promoters and large shareholders",
+   "plain": "Do not lend to or invest in promoters, their relatives, shareholders holding 10 per cent or more, or entities they control, except the non-strategic investor carve-out.",
+   "paras": [
+    "42H"
+   ],
+   "due": "2026-04-01",
+   "priority": "High",
+   "quote": "a bank shall not have any exposure (including investments in the equity / debt capital instruments) to its promoters and their relatives; shareholders with shareholding of 10 per cent or more in the paid-up equity capital of the bank"
+  },
+  {
+   "title": "Get Board or committee sanction above the threshold",
+   "plain": "Related party loans above the materiality threshold (at most 25, 10 or 5 crore by asset size) need sanction by the Board or the Committee on Lending to Related Parties.",
+   "paras": [
+    "42I, 42K"
+   ],
+   "due": "2026-04-01",
+   "priority": "High",
+   "quote": "All loans above the prescribed materiality threshold shall be sanctioned either by the Board or by the ‘Committee on Lending to Related Parties’ of the bank."
+  },
+  {
+   "title": "Make interested people step aside",
+   "plain": "Directors, KMP and specified employees must stay out of decisions on loans involving themselves or their related parties, including later changes like write-offs.",
+   "paras": [
+    "42L"
+   ],
+   "due": "2026-04-01",
+   "priority": "High",
+   "quote": "Directors, KMP, or ‘specified employees’ shall recuse themselves from deliberations and decision on loan proposals, or contracts and arrangements, involving themselves or their related parties."
+  },
+  {
+   "title": "Keep a list of related persons and their loans",
+   "plain": "Maintain and update a list of all related persons and parties and the loans given to them.",
+   "paras": [
+    "42M"
+   ],
+   "due": "2026-04-01",
+   "priority": "Medium",
+   "quote": "A bank shall put in place a suitable mechanism for maintaining and periodically updating the list of all the related persons, and the related parties thereof, as well as the loans sanctioned by the bank to such related persons and related parties."
+  },
+  {
+   "title": "Report employee loans to the Board yearly",
+   "plain": "Report credit facilities given to specified employees and their relatives to the Board every year.",
+   "paras": [
+    "42N"
+   ],
+   "due": "2026-04-01",
+   "priority": "Medium",
+   "quote": "Credit facilities sanctioned to 'specified employees’ and their relatives shall be reported to the Board on an annual basis."
+  },
+  {
+   "title": "Have internal audit review related party loans quarterly",
+   "plain": "Internal auditors must check at least every quarter that related party lending rules are followed.",
+   "paras": [
+    "42O"
+   ],
+   "due": "2026-04-01",
+   "priority": "Medium",
+   "quote": "Periodic reviews shall be conducted at quarterly or shorter intervals by internal auditors to check, inter alia, whether guidelines and procedures in relation to loans to related parties are being adhered to or not."
+  },
+  {
+   "title": "Report policy deviations to the Audit Committee",
+   "plain": "Tell the Audit Committee of the Board about any deviation from the related party lending policy and why.",
+   "paras": [
+    "42P"
+   ],
+   "due": "2026-04-01",
+   "priority": "Medium",
+   "quote": "Any deviation from the policy relating to lending to related parties and reasons therefor shall be reported to the Audit Committee of the Board."
+  },
+  {
+   "title": "No finance for ozone depleting units",
+   "plain": "Do not finance new units that produce or consume ozone depleting substances.",
+   "paras": [
+    "43"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "A bank shall not extend finance for setting up of new units consuming / producing the Ozone Depleting Substances (ODS)."
+  },
+  {
+   "title": "Have a country risk policy",
+   "plain": "Within the credit risk policy, have a Board approved country risk management policy, reviewed periodically by the Board or its Risk Management Committee.",
+   "paras": [
+    "44, 45"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank shall formulate appropriate, well documented, and clearly defined 'Country Risk Management' policy within the Credit Risk Management policy prescribed in Chapter II of these Directions, with the approval of its Board."
+  },
+  {
+   "title": "Do not rate a country better than rating agencies",
+   "plain": "A bank's own country rating must not be better than the international rating agency's rating.",
+   "paras": [
+    "49"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "However, the rating accorded by a bank to any country shall not be better than the rating of that country by an international rating agency."
+  },
+  {
+   "title": "Review country ratings at least yearly",
+   "plain": "Review country risk ratings at least once a year, and sooner after major events where exposure is high.",
+   "paras": [
+    "50"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The frequency of periodic reviews of country risk ratings shall be at least once a year"
+  },
+  {
+   "title": "Monitor country exposures in real time",
+   "plain": "Track exposures to each country on a real time basis.",
+   "paras": [
+    "52"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank shall monitor their country exposures on a real time basis."
+  },
+  {
+   "title": "Find out borrowers' foreign currency exposure yearly",
+   "plain": "Work out the foreign currency exposure of all entities at least once a year.",
+   "paras": [
+    "57(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall ascertain the Foreign Currency Exposure (FCE) of all entities at least on an annual basis."
+  },
+  {
+   "title": "Get unhedged exposure data quarterly",
+   "plain": "Get each entity's unhedged foreign currency exposure every quarter, audited by its statutory auditors at least once a year.",
+   "paras": [
+    "57(2)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Provided that the information on UFCE shall be obtained from entities on a quarterly basis based on statutory audit, internal audit, or self-declaration by the concerned entity."
+  },
+  {
+   "title": "Hold extra provisions and capital for unhedged exposure",
+   "plain": "Based on potential loss over EBID, add 0 to 80 basis points of provision and up to 25 percentage points more risk weight, computed at least quarterly.",
+   "paras": [
+    "58(3), 58(4)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall calculate the incremental provisioning and capital requirements at a minimum on a quarterly basis."
+  },
+  {
+   "title": "Set internal limits for unhedged exposure",
+   "plain": "Include unhedged foreign currency risk in internal ratings and set internal limits for it.",
+   "paras": [
+    "59"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank shall stipulate internal limits for UFCE within the overall Board approved risk policy of the bank."
+  },
+  {
+   "title": "Make borrowers of 5 crore and above get an LEI",
+   "plain": "Non-individual borrowers with aggregate exposure of 5 crore or more must obtain an LEI. Without it, give no new, renewed or enhanced exposure.",
+   "paras": [
+    "64, 65"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Borrowers who fail to obtain LEI codes from an authorised Local Operating Unit (LOU) shall not be sanctioned any new exposure nor shall they be granted renewal / enhancement of any existing exposure."
+  },
+  {
+   "title": "Make sure borrowers renew their LEI",
+   "plain": "After an LEI is obtained, make sure the borrower renews it as GLEIF requires.",
+   "paras": [
+    "68"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "After obtaining LEI code, a bank shall also ensure that borrowers renew the codes as per GLEIF guidelines."
+  },
+  {
+   "title": "Have a property valuation policy",
+   "plain": "Have a Board approved valuation policy, use independent valuers, and get two valuations for property of 50 crore or more.",
+   "paras": [
+    "70"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank shall obtain minimum two Independent valuation reports for properties valued at ₹50 crore or above."
+  },
+  {
+   "title": "Keep an approved list of valuers",
+   "plain": "Have a procedure to empanel valuers and keep a register of approved valuers.",
+   "paras": [
+    "72(1)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "A bank shall have a procedure for empanelment of professional valuers and maintain a register / record of 'approved list of valuers'."
+  },
+  {
+   "title": "File security interests with CERSAI",
+   "plain": "File charges for all current transactions with CERSAI on an ongoing basis.",
+   "paras": [
+    "77"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank is advised to file the charges relating to all current transactions with CERSAI on an ongoing basis."
+  },
+  {
+   "title": "Only eligible banks keep current or OD accounts",
+   "plain": "For borrowers with banking system exposure of 10 crore or more, keep current or OD accounts only if you hold at least 10 per cent of the exposure; otherwise keep only collection accounts.",
+   "paras": [
+    "91D"
+   ],
+   "due": "2026-04-01",
+   "priority": "High",
+   "quote": "A bank, not meeting the eligibility criteria at paragraph (1) above , may maintain only collection accounts."
+  },
+  {
+   "title": "Pass collection account funds on within two days",
+   "plain": "Remit money credited into a collection account to the borrower's designated account within two working days.",
+   "paras": [
+    "91F"
+   ],
+   "due": "2026-04-01",
+   "priority": "High",
+   "quote": "Funds credited into a collection account shall be remitted within two working days of receipt of such funds to a CC account, current account, or OD account maintained with any bank in the banking system and designated by the borrower for this purpose"
+  },
+  {
+   "title": "Check account eligibility every half-year",
+   "plain": "Monitor accounts at least every half-year. If no longer eligible, tell the customer within a month and convert or close the account within three months.",
+   "paras": [
+    "91I, 91J"
+   ],
+   "due": "2026-04-01",
+   "priority": "High",
+   "quote": "all banks shall monitor accounts maintained with them on a regular basis, and in any case at least once every half-year."
+  },
+  {
+   "title": "Flag these accounts in the core banking system",
+   "plain": "Flag accounts opened under these rules in the CBS and monitor them at borrower and account level.",
+   "paras": [
+    "91K"
+   ],
+   "due": "2026-04-01",
+   "priority": "Medium",
+   "quote": "Accounts opened in terms of these Directions shall be appropriately flagged in the bank’s core banking solution (CBS) to ensure clear identification and to facilitate effective monitoring."
+  },
+  {
+   "title": "Stop accounts being used as pass-through channels",
+   "plain": "Make sure accounts are used only for the holder's own business, never to pass on third-party transactions, and run monitoring to catch misuse.",
+   "paras": [
+    "91L, 91N"
+   ],
+   "due": "2026-04-01",
+   "priority": "High",
+   "quote": "These accounts shall not, under any circumstances, be used as pass-through channels for facilitating third-party transactions."
+  },
+  {
+   "title": "Keep a 60 per cent loan component for large borrowers",
+   "plain": "For borrowers with fund based working capital limits of 150 crore or more, at least 60 per cent of the limit must be drawn as a working capital loan, kept at each bank's level.",
+   "paras": [
+    "92(1), 92(2)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "the outstanding ‘loan component’ (Working Capital Loan) must be equal to at least 60 per cent of the sanctioned fund based working capital limit, including ad hoc limits and TODs."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "This direction is issued under Sections 20, 21 and 35A of the Banking Regulation Act, 1949, so failing to follow it can lead to action by RBI under that Act.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "Under Section 20A of the Banking Regulation Act, a debt due from a director cannot be remitted without RBI's prior approval, and any remission made in breach of this is void.",
+   "paras": [
+    "20, 21"
+   ]
+  },
+  {
+   "text": "Any breach or circumvention of the related party lending rules can lead to supervisory and enforcement action, including a monetary penalty, full provisioning, staff accountability exercises, forensic audits and restrictions.",
+   "paras": [
+    "42T"
+   ]
+  },
+  {
+   "text": "Any product, entity or structure set up to get around these rules, such as reciprocal lending, is always treated as lending to a related party.",
+   "paras": [
+    "42Q"
+   ]
+  },
+  {
+   "text": "Borrowers without an LEI get no new, renewed or enhanced exposure.",
+   "paras": [
+    "65"
+   ]
+  },
+  {
+   "text": "If a bank cannot get enough data on a borrower's unhedged foreign currency exposure, it must use the highest bucket: 80 basis points of extra provision and 25 percentage points more risk weight.",
+   "paras": [
+    "58(6)"
+   ]
+  },
+  {
+   "text": "Penalties already incurred under the repealed instructions still stand and can be imposed as if they had not been repealed.",
+   "paras": [
+    "94"
+   ]
+  }
+ ]
+}

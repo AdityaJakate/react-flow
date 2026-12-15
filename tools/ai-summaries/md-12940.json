@@ -1,99 +1,124 @@
 {
-  "code": "md-12940",
-  "summary": [
-    "This direction sets the framework for green deposits and climate finance. It applies only to deposit taking NBFCs and deposit taking Housing Finance Companies.",
-    "Raising green deposits is optional. An NBFC that wants to raise them needs a Board approved Green Deposits policy and a Board approved Financing Framework, both published on its website.",
-    "Green deposit money can go only to eligible green activities, such as renewable energy, energy efficiency, clean transport, climate adaptation, water and waste management, green buildings and biodiversity. Fossil fuels, nuclear power, landfill, big hydropower plants above 25 MW and similar projects are excluded.",
-    "Green deposits are in Indian rupees only and follow the normal public deposit rules on tenor, size and interest. Interest is paid as agreed even if the money has not yet been allocated.",
-    "Each year the use of the money must be checked by an independent third party, and an impact assessment must be done. Both reports go on the website, and a review report goes to the Board within three months of the year end."
-  ],
-  "whatChanged": null,
-  "obligations": [
-    {
-      "title": "Adopt Board policies before raising green deposits",
-      "plain": "Put in place Board approved policies on Green Deposits and on the Financing Framework before raising any green deposits.",
-      "paras": ["6"],
-      "due": null,
-      "priority": "High",
-      "quote": "An NBFC desirous of raising green deposits shall put in place comprehensive Board-approved policies on Green Deposits and Financing Framework"
-    },
-    {
-      "title": "Publish the green deposits policy",
-      "plain": "Put a copy of the Green Deposits policy on your website. Do not finance a green project first and raise green deposits for it afterwards.",
-      "paras": ["8"],
-      "due": null,
-      "priority": "Medium",
-      "quote": "A copy of the policy on ‘Green Deposits’ shall be made available on the website of the NBFC."
-    },
-    {
-      "title": "Issue green deposits in rupees only",
-      "plain": "Issue green deposits as cumulative or non-cumulative rupee deposits, under the same tenor, size and interest rules as other public deposits, and pay interest as agreed whether or not the money has been allocated.",
-      "paras": ["9"],
-      "due": null,
-      "priority": "Medium",
-      "quote": "The green deposits shall only be denominated in Indian Rupees and not in any foreign currency."
-    },
-    {
-      "title": "Cover the required points in the Financing Framework",
-      "plain": "The Financing Framework must list eligible projects, the evaluation and selection process, how proceeds are allocated and reported, third party checks, impact assessment, and temporary parking of unused money in liquid assets of up to one year.",
-      "paras": ["10"],
-      "due": null,
-      "priority": "Medium",
-      "quote": "The Board-approved Financing Framework (FF) put in place by an NBFC shall cover, inter-alia, the following for effective allocation of green deposits:"
-    },
-    {
-      "title": "Get an external review of the framework and publish it",
-      "plain": "Have the Financing Framework reviewed externally, and publish it on your website with the reviewer's opinion before you start using it.",
-      "paras": ["11", "12"],
-      "due": "Before the framework is implemented",
-      "priority": "High",
-      "quote": "Before the implementation of FF, a copy of the FF shall be made available on the website of the NBFC along with the opinion of external reviewer."
-    },
-    {
-      "title": "Use proceeds only for eligible green projects",
-      "plain": "Allocate green deposit money only to the eligible categories listed by RBI, until the official Indian green taxonomy is final, and never to the excluded activities such as fossil fuels or nuclear power.",
-      "paras": ["13"],
-      "due": null,
-      "priority": "High",
-      "quote": "The allocation of proceeds raised from green deposits shall be based on the official Indian green taxonomy."
-    },
-    {
-      "title": "Get an annual third party verification",
-      "plain": "Have the year's allocation of green deposit money verified every year by an independent third party, covering use of proceeds and internal controls. You stay responsible for end use.",
-      "paras": ["14", "15"],
-      "due": "Every financial year",
-      "priority": "High",
-      "quote": "The allocation of funds raised through green deposits by an NBFC during a financial year shall be subject to an annual independent third-party verification / assurance."
-    },
-    {
-      "title": "Do an annual impact assessment",
-      "plain": "With help from external firms, assess each year the impact of the money lent to or invested in green projects. If you cannot measure it, disclose why and a time bound plan.",
-      "paras": ["16"],
-      "due": "Every financial year",
-      "priority": "Medium",
-      "quote": "An NBFC shall, with the assistance of external firms, assess annually the impact associated of the funds lent for or invested in green finance activities / projects during a financial year through an Impact Assessment Report."
-    },
-    {
-      "title": "Publish both reports on the website",
-      "plain": "Place the third party verification report and the impact assessment report on your website.",
-      "paras": ["17"],
-      "due": null,
-      "priority": "Medium",
-      "quote": "An NBFC shall place the report of the Third-Party Verification / Assurance and the Impact Assessment Report on its website."
-    },
-    {
-      "title": "Give the Board a review report within three months",
-      "plain": "Within three months of the financial year end, place a review report before the Board with the amount raised, the projects funded, the amount allocated, and the two reports.",
-      "paras": ["7", "18"],
-      "due": "Within three months of the financial year end",
-      "priority": "High",
-      "quote": "A review report shall be placed by an NBFC before its Board of Directors within three months of the end of the financial year"
-    }
-  ],
-  "penalties": [
-    {
-      "text": "RBI says there is no penalty for not allocating green deposit money to eligible projects, but this is subject to supervisory review.",
-      "paras": ["10"]
-    }
-  ]
+ "code": "md-12940",
+ "summary": [
+  "This direction sets the framework for green deposits and climate finance. It applies only to deposit taking NBFCs and deposit taking Housing Finance Companies.",
+  "Raising green deposits is optional. An NBFC that wants to raise them needs a Board approved Green Deposits policy and a Board approved Financing Framework, both published on its website.",
+  "Green deposit money can go only to eligible green activities, such as renewable energy, energy efficiency, clean transport, climate adaptation, water and waste management, green buildings and biodiversity. Fossil fuels, nuclear power, landfill, big hydropower plants above 25 MW and similar projects are excluded.",
+  "Green deposits are in Indian rupees only and follow the normal public deposit rules on tenor, size and interest. Interest is paid as agreed even if the money has not yet been allocated.",
+  "Each year the use of the money must be checked by an independent third party, and an impact assessment must be done. Both reports go on the website, and a review report goes to the Board within three months of the year end."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Adopt Board policies before raising green deposits",
+   "plain": "Put in place Board approved policies on Green Deposits and on the Financing Framework before raising any green deposits.",
+   "paras": [
+    "6"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An NBFC desirous of raising green deposits shall put in place comprehensive Board-approved policies on Green Deposits and Financing Framework"
+  },
+  {
+   "title": "Publish the green deposits policy",
+   "plain": "Put a copy of the Green Deposits policy on your website. Do not finance a green project first and raise green deposits for it afterwards.",
+   "paras": [
+    "8"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A copy of the policy on ‘Green Deposits’ shall be made available on the website of the NBFC."
+  },
+  {
+   "title": "Issue green deposits in rupees only",
+   "plain": "Issue green deposits as cumulative or non-cumulative rupee deposits, under the same tenor, size and interest rules as other public deposits, and pay interest as agreed whether or not the money has been allocated.",
+   "paras": [
+    "9"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The green deposits shall only be denominated in Indian Rupees and not in any foreign currency."
+  },
+  {
+   "title": "Cover the required points in the Financing Framework",
+   "plain": "The Financing Framework must list eligible projects, the evaluation and selection process, how proceeds are allocated and reported, third party checks, impact assessment, and temporary parking of unused money in liquid assets of up to one year.",
+   "paras": [
+    "10"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The Board-approved Financing Framework (FF) put in place by an NBFC"
+  },
+  {
+   "title": "Get an external review of the framework and publish it",
+   "plain": "Have the Financing Framework reviewed externally, and publish it on your website with the reviewer's opinion before you start using it.",
+   "paras": [
+    "11",
+    "12"
+   ],
+   "due": "Before the framework is implemented",
+   "priority": "High",
+   "quote": "Before the implementation of FF, a copy of the FF shall be made available on the website of the NBFC along with the opinion of external reviewer."
+  },
+  {
+   "title": "Use proceeds only for eligible green projects",
+   "plain": "Allocate green deposit money only to the eligible categories listed by RBI, until the official Indian green taxonomy is final, and never to the excluded activities such as fossil fuels or nuclear power.",
+   "paras": [
+    "13"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The allocation of proceeds raised from green deposits shall be based on the official Indian green taxonomy."
+  },
+  {
+   "title": "Get an annual third party verification",
+   "plain": "Have the year's allocation of green deposit money verified every year by an independent third party, covering use of proceeds and internal controls. You stay responsible for end use.",
+   "paras": [
+    "14",
+    "15"
+   ],
+   "due": "Every financial year",
+   "priority": "High",
+   "quote": "The allocation of funds raised through green deposits by an NBFC during a financial year shall be subject to an annual independent third-party verification / assurance."
+  },
+  {
+   "title": "Do an annual impact assessment",
+   "plain": "With help from external firms, assess each year the impact of the money lent to or invested in green projects. If you cannot measure it, disclose why and a time bound plan.",
+   "paras": [
+    "16"
+   ],
+   "due": "Every financial year",
+   "priority": "Medium",
+   "quote": "An NBFC shall, with the assistance of external firms, assess annually the impact associated of the funds lent for or invested in green finance activities / projects during a financial year through an Impact Assessment Report."
+  },
+  {
+   "title": "Publish both reports on the website",
+   "plain": "Place the third party verification report and the impact assessment report on your website.",
+   "paras": [
+    "17"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An NBFC shall place the report of the Third-Party Verification / Assurance and the Impact Assessment Report on its website."
+  },
+  {
+   "title": "Give the Board a review report within three months",
+   "plain": "Within three months of the financial year end, place a review report before the Board with the amount raised, the projects funded, the amount allocated, and the two reports.",
+   "paras": [
+    "7",
+    "18"
+   ],
+   "due": "Within three months of the financial year end",
+   "priority": "High",
+   "quote": "A review report shall be placed by an NBFC before its Board of Directors within three months of the end of the financial year"
+  }
+ ],
+ "penalties": [
+  {
+   "text": "RBI says there is no penalty for not allocating green deposit money to eligible projects, but this is subject to supervisory review.",
+   "paras": [
+    "10"
+   ]
+  }
+ ]
 }

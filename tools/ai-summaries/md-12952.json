@@ -1,223 +1,307 @@
 {
-  "code": "md-12952",
-  "summary": [
-    "This direction sets the rules for NBFCs that sell or buy loans, transfer stressed loans including to asset reconstruction companies, and lend jointly with other lenders under co-lending arrangements.",
-    "It applies to deposit taking NBFCs, investment and credit companies, factors, MFIs, infrastructure finance companies, IDF-NBFCs and HFCs at all layers. CICs, P2P, account aggregators, mortgage guarantee companies, standalone primary dealers, NOFHCs, Type I NBFCs and base layer NBFCs with customer interface and no public funds are left out.",
-    "Loans not in default can be sold only after a minimum holding period of three or six months, for cash, with no credit enhancement, and buyers must do their own due diligence on each loan.",
-    "Stressed loans can be sold only by assignment or novation, under a Board policy, with two external valuations at ₹100 crore or more and a Swiss Challenge auction where bilateral deals reach ₹100 crore. The seller cannot lend to that borrower again for at least 12 months.",
-    "From January 1, 2026, new co-lending deals require each lender to keep at least 10 percent of every loan, a blended interest rate, transfer of the partner's share within 15 days, an escrow account, shared asset classification and website disclosure of partners."
-  ],
-  "whatChanged": "The April 29, 2026 Scale Based Regulation amendment, from July 1, 2026, left NBFCs holding a Type I NBFC registration outside these directions. Part B on co-lending applies to new arrangements from January 1, 2026, or earlier if the NBFC's policy chooses.",
-  "obligations": [
-    {
-      "title": "Adopt a Board policy on loan transfers and acquisitions",
-      "plain": "Set Board approved standards for due diligence, valuation, IT systems, risk management and Board oversight, and keep the staff who transfer or buy loans independent of those who originate them.",
-      "paras": ["13"],
-      "due": null,
-      "priority": "High",
-      "quote": "The NBFC shall put in place a comprehensive Board approved policy for transfer and acquisition of loan exposures under these guidelines."
-    },
-    {
-      "title": "Buy loans only from permitted lenders and in permitted ways",
-      "plain": "Acquire loans only from the lenders listed in the direction and make no loan transfers or purchases outside Part A, other than securitisation, guarantees or products RBI allows.",
-      "paras": ["7", "8"],
-      "due": null,
-      "priority": "High",
-      "quote": "No NBFC shall undertake any loan transfers or acquisitions other than those permitted under Part A of this direction and in the manner prescribed therein."
-    },
-    {
-      "title": "Give no credit enhancement and do not buy back transferred loans",
-      "plain": "Do not offer credit enhancement or liquidity support on a loan transfer, and do not re-acquire a loan you sold except under a resolution plan or an IBC resolution.",
-      "paras": ["16", "17", "20"],
-      "due": null,
-      "priority": "High",
-      "quote": "Lenders referred to in paragraph 12(4), regardless of whether they are transferors or otherwise, should not offer credit enhancements or liquidity facilities in any form in the case of loan transfers."
-    },
-    {
-      "title": "Tell RBI when you replace a sold loan or pay damages",
-      "plain": "Notify the RBI Department of Supervision of every case where you replaced a transferred loan or paid damages for a representation or warranty.",
-      "paras": ["24"],
-      "due": null,
-      "priority": "Medium",
-      "quote": "A transferor should notify RBI (Department of Supervision) of all instances where it has replaced loans transferred to a transferee or paid damages arising out of any representation or warranty."
-    },
-    {
-      "title": "Meet the servicing conditions when you service sold loans",
-      "plain": "If you service loans after selling them, do it under a written agreement at arm's length, hold the collections in trust without mixing them with your own, and let the buyer choose another servicer. Otherwise you must hold capital as if the loans were still yours.",
-      "paras": ["30"],
-      "due": null,
-      "priority": "Medium",
-      "quote": "The NBFC shall hold in trust, on behalf of the transferee(s), the cash flows arising from the underlying loans and shall avoid co-mingling of these cash flows with its own cash flows."
-    },
-    {
-      "title": "Hold standard loans for the minimum period before selling",
-      "plain": "Hold a loan at least three months if its tenor is up to 2 years and six months if longer, counted from CERSAI registration, first repayment or start of commercial operations, and six months for loans you bought in.",
-      "paras": ["43", "25"],
-      "due": null,
-      "priority": "High",
-      "quote": "Three months in case of loans with tenor of up to 2 years;"
-    },
-    {
-      "title": "Do your own due diligence on loans you buy",
-      "plain": "Due diligence on acquired loans cannot be outsourced and must be done loan by loan. For portfolios, at least one third by value and number must be checked individually, and then the seller must keep at least 10 percent.",
-      "paras": ["39", "40"],
-      "due": null,
-      "priority": "High",
-      "quote": "The due diligence in respect of the loans cannot be outsourced by the transferee(s) and should be carried out by its own staff with the same rigour and as per the same policies as would have been done for originating any loan."
-    },
-    {
-      "title": "Sell standard loans only for cash at arm's length",
-      "plain": "Transfers must be for cash received no later than the transfer, at a transparent arm's length price, with the same underwriting standards used for sold and retained loans.",
-      "paras": ["37", "38"],
-      "due": null,
-      "priority": "Medium",
-      "quote": "The transfer shall be only on cash basis and the consideration shall be received not later than at the time of transfer of loans."
-    },
-    {
-      "title": "Monitor acquired loans and apply norms borrower by borrower",
-      "plain": "Track acquired loans with stress tests and act on the results, keep borrower wise accounts, and apply income recognition, asset classification, provisioning and exposure norms for each borrower, checked by auditors.",
-      "paras": ["41", "46", "49", "50"],
-      "due": null,
-      "priority": "Medium",
-      "quote": "The transferee(s), as well as transferor(s) shall apply the extant income recognition, asset classification and provisioning as well as exposure norms, on individual obligor basis in all cases to the extent of retained economic interest."
-    },
-    {
-      "title": "Deduct unrealised profit on loan sales from capital",
-      "plain": "Book realised profit or loss on a transfer in that period, but deduct any unrealised profit from CET1 capital or net owned funds until the loans mature.",
-      "paras": ["45"],
-      "due": null,
-      "priority": "Medium",
-      "quote": "However, unrealised profits, if any, arising out of such transfers, shall be deducted from CET 1 capital or net owned funds for meeting regulatory capital adequacy requirements till the maturity of such loans."
-    },
-    {
-      "title": "Adopt a Board policy on stressed loan transfers and review NPAs",
-      "plain": "The policy must cover procedure, valuation, delegated powers, objectives and risk premium. The head office leads identification, and the Board or a Board committee periodically reviews NPAs above a set threshold and records a decision on each.",
-      "paras": ["55", "56"],
-      "due": null,
-      "priority": "High",
-      "quote": "At a minimum, all loans classified as NPA above a threshold amount decided by the Board/Board Committee shall be reviewed by the Board/Board Committee at periodic intervals and a view, with documented rationale, be taken on transfer or otherwise."
-    },
-    {
-      "title": "Get two external valuations for stressed sales of ₹100 crore or more",
-      "plain": "The valuation policy must state when internal or external valuation is used and the discount rate, at least the contract rate. A stressed exposure of ₹100 crore or more needs two external valuation reports, paid for by the seller.",
-      "paras": ["57"],
-      "due": null,
-      "priority": "High",
-      "quote": "However, in case the credit exposure being transferred (without netting for provisions), singly, jointly, or severally, is ₹100 crore or more, the transferor shall obtain two external valuation reports."
-    },
-    {
-      "title": "Use a Swiss Challenge auction for large bilateral stressed sales",
-      "plain": "Sell stressed loans only to permitted transferees and ARCs. A bilateral deal where lenders' total exposure is ₹100 crore or more must be followed by a Swiss Challenge auction, with a Board set mark up of 5 to 15 percent.",
-      "paras": ["58", "60", "89"],
-      "due": null,
-      "priority": "High",
-      "quote": "However, when negotiated on a bilateral basis, such negotiations must necessarily be followed by an auction through Swiss Challenge method if the aggregate exposure (including investment exposure) of lenders to the borrower/s whose loan is being transferred is ₹100 crore or more."
-    },
-    {
-      "title": "Keep a 12 month cooling period after selling a stressed loan",
-      "plain": "After selling a stressed loan, take no risk on it, give no further funding, and lend to that borrower again only after the Board set cooling period of at least 12 months.",
-      "paras": ["61"],
-      "due": "At least 12 months after transfer",
-      "priority": "High",
-      "quote": "Subsequently, fresh exposure may be taken on the borrower after a cooling period laid down in the respective Board approved policy of the transferor, which in any case, shall not be less than 12 months from the date of such transfer."
-    },
-    {
-      "title": "Sell stressed loans for cash with no contingent price",
-      "plain": "Do not agree to bear any shortfall in the price. Sell to buyers other than ARCs only for full cash at transfer, and remove the loan from the books only once the full price is received.",
-      "paras": ["65", "66"],
-      "due": null,
-      "priority": "Medium",
-      "quote": "The transferor(s) shall ensure that no transfer of a stressed loan is made at a contingent price whereby in the event of shortfall in the realization of the agreed price, the transferor(s) would have to bear a part of the shortfall."
-    },
-    {
-      "title": "Provide on stressed loans you buy and hold them six months",
-      "plain": "Provide on acquired stressed loans by their classification, plus any amount by which the price exceeds the present value of expected cash flows, using a risk premium of at least 3 percent. Hold them at least six months before selling on.",
-      "paras": ["71", "74"],
-      "due": null,
-      "priority": "High",
-      "quote": "The risk premium will be subject to a floor of 3 per cent."
-    },
-    {
-      "title": "Account correctly for sales to ARCs and security receipts",
-      "plain": "Charge any shortfall below net book value to profit and loss in the year of sale, reverse excess provisions only as cash comes in, value security receipts at the lower of NAV based value and net book value, and fully provide receipts not redeemed by the end of the resolution period.",
-      "paras": ["80", "81", "82", "85"],
-      "due": null,
-      "priority": "Medium",
-      "quote": "SRs/PTCs which are not redeemed as at the end of the resolution period (i.e., five years or eight years as the case may be) shall be treated as loss asset in books of the lender and fully provided for."
-    },
-    {
-      "title": "Keep a database of loan transfers for trade reporting",
-      "plain": "Report every loan transfer to the trade reporting platform RBI notifies, and until then keep a database with MIS on each transaction.",
-      "paras": ["94"],
-      "due": null,
-      "priority": "Medium",
-      "quote": "In anticipation of the same, NBFC shall maintain a database of loan transfer transactions with adequate MIS concerning each transaction till the reporting platform is notified and the related instructions are issued."
-    },
-    {
-      "title": "Keep at least 10 percent of each co-lent loan",
-      "plain": "Under a co-lending arrangement each NBFC must keep at least 10 percent of every individual loan, and the credit policy must cover co-lending limits, target segments, partner due diligence and grievance handling.",
-      "paras": ["102", "103"],
-      "due": null,
-      "priority": "High",
-      "quote": "NBFCs under a CLA shall be required to retain a minimum 10 per cent share of the individual loans in its books."
-    },
-    {
-      "title": "Disclose co-lending roles and the blended rate to borrowers",
-      "plain": "The loan agreement and Key Facts Statement must state each lender's role, the single point of contact, the blended interest rate weighted by funding shares, all fees in the APR, and grievance arrangements. Tell the borrower before any change in contact.",
-      "paras": ["105", "106", "108", "110"],
-      "due": null,
-      "priority": "High",
-      "quote": "The loan agreement signed with the borrower shall make an upfront disclosure regarding the segregation of the roles and responsibilities (such as sourcing, and servicing) of concerned REs, including clear identification of the entity being the single point of interface with the customer."
-    },
-    {
-      "title": "Book the partner's share within 15 days through an escrow account",
-      "plain": "Each lender's share must be in its books within 15 calendar days of disbursement, all money must pass through a bank escrow account, and each keeps its own borrower account. If the share is not taken in 15 days the loan stays with the originator.",
-      "paras": ["113", "115", "116", "117"],
-      "due": "Within 15 calendar days of disbursement",
-      "priority": "High",
-      "quote": "The CLA shall ensure that the respective shares of the REs are reflected in the books of both REs without delay after disbursement by the originating RE to the borrower, in any case not later than 15 calendar days from the date of disbursement."
-    },
-    {
-      "title": "Share asset classification with co-lenders by next working day",
-      "plain": "If either lender classifies the borrower as SMA or NPA, the other must apply the same classification. Share this information near real time, at the latest by the end of the next working day.",
-      "paras": ["124"],
-      "due": "By end of next working day",
-      "priority": "High",
-      "quote": "NBFCs shall put in place a robust mechanism for sharing relevant information in this regard on a near-real time basis, and in any case latest by end of the next working day."
-    },
-    {
-      "title": "Cover co-lending in audit and keep a continuity plan",
-      "plain": "Include co-lent loans in internal and statutory audit, keep a business continuity plan to serve borrowers if the arrangement ends, report your share to credit bureaus, and limit any default loss guarantee to 5 percent.",
-      "paras": ["118", "119", "122", "123"],
-      "due": null,
-      "priority": "Medium",
-      "quote": "NBFCs shall implement a business continuity plan to ensure uninterrupted service to their borrowers till repayment of the loans, in the event of termination of CLA between the REs."
-    },
-    {
-      "title": "Publish co-lending partners and disclose totals in the accounts",
-      "plain": "Show a list of all active co-lending partners on the website, and disclose aggregate co-lending details in the notes to accounts, such as volume, average rate, fees, sectors, performance and any default loss guarantee.",
-      "paras": ["126", "127"],
-      "due": "Annually in the accounts",
-      "priority": "Medium",
-      "quote": "In addition to the applicable disclosure requirements under extant regulations, NBFCs shall also prominently disclose on their website, a list of all active CLA partners."
-    }
-  ],
-  "penalties": [
-    {
-      "text": "Where a transfer does not meet these directions, the buyer must hold capital on the full exposure and the seller must keep the loan on its books as if never transferred, treating the money received as an advance.",
-      "paras": ["27"]
-    },
-    {
-      "text": "A seller that services sold loans without meeting the servicing conditions must hold capital as if the loans were still on its books.",
-      "paras": ["30"]
-    },
-    {
-      "text": "If an NBFC decides not to sell to the winning Swiss Challenge bidder, it must provide at once for the higher of the bid discount or the normal provisioning.",
-      "paras": ["92(5)"]
-    },
-    {
-      "text": "Penalties and proceedings for breaches of the older repealed rules on credit risk transfer still apply as if those rules had not been repealed.",
-      "paras": ["129"]
-    }
-  ]
+ "code": "md-12952",
+ "summary": [
+  "This direction sets the rules for NBFCs that sell or buy loans, transfer stressed loans including to asset reconstruction companies, and lend jointly with other lenders under co-lending arrangements.",
+  "It applies to deposit taking NBFCs, investment and credit companies, factors, MFIs, infrastructure finance companies, IDF-NBFCs and HFCs at all layers. CICs, P2P, account aggregators, mortgage guarantee companies, standalone primary dealers, NOFHCs, Type I NBFCs and base layer NBFCs with customer interface and no public funds are left out.",
+  "Loans not in default can be sold only after a minimum holding period of three or six months, for cash, with no credit enhancement, and buyers must do their own due diligence on each loan.",
+  "Stressed loans can be sold only by assignment or novation, under a Board policy, with two external valuations at ₹100 crore or more and a Swiss Challenge auction where bilateral deals reach ₹100 crore. The seller cannot lend to that borrower again for at least 12 months.",
+  "From January 1, 2026, new co-lending deals require each lender to keep at least 10 percent of every loan, a blended interest rate, transfer of the partner's share within 15 days, an escrow account, shared asset classification and website disclosure of partners."
+ ],
+ "whatChanged": "The April 29, 2026 Scale Based Regulation amendment, from July 1, 2026, left NBFCs holding a Type I NBFC registration outside these directions. Part B on co-lending applies to new arrangements from January 1, 2026, or earlier if the NBFC's policy chooses.",
+ "obligations": [
+  {
+   "title": "Adopt a Board policy on loan transfers and acquisitions",
+   "plain": "Set Board approved standards for due diligence, valuation, IT systems, risk management and Board oversight, and keep the staff who transfer or buy loans independent of those who originate them.",
+   "paras": [
+    "13"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The NBFC shall put in place a comprehensive Board approved policy for transfer and acquisition of loan exposures under these guidelines."
+  },
+  {
+   "title": "Buy loans only from permitted lenders and in permitted ways",
+   "plain": "Acquire loans only from the lenders listed in the direction and make no loan transfers or purchases outside Part A, other than securitisation, guarantees or products RBI allows.",
+   "paras": [
+    "7",
+    "8"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "No NBFC shall undertake any loan transfers or acquisitions other than those permitted under Part A of this direction and in the manner prescribed therein."
+  },
+  {
+   "title": "Give no credit enhancement and do not buy back transferred loans",
+   "plain": "Do not offer credit enhancement or liquidity support on a loan transfer, and do not re-acquire a loan you sold except under a resolution plan or an IBC resolution.",
+   "paras": [
+    "16",
+    "17",
+    "20"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Lenders referred to in paragraph 12(4), regardless of whether they are transferors or otherwise, should not offer credit enhancements or liquidity facilities in any form in the case of loan transfers."
+  },
+  {
+   "title": "Tell RBI when you replace a sold loan or pay damages",
+   "plain": "Notify the RBI Department of Supervision of every case where you replaced a transferred loan or paid damages for a representation or warranty.",
+   "paras": [
+    "24"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A transferor should notify RBI (Department of Supervision) of all instances where it has replaced loans transferred to a transferee or paid damages arising out of any representation or warranty."
+  },
+  {
+   "title": "Meet the servicing conditions when you service sold loans",
+   "plain": "If you service loans after selling them, do it under a written agreement at arm's length, hold the collections in trust without mixing them with your own, and let the buyer choose another servicer. Otherwise you must hold capital as if the loans were still yours.",
+   "paras": [
+    "30"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The NBFC shall hold in trust, on behalf of the transferee(s), the cash flows arising from the underlying loans and shall avoid co-mingling of these cash flows with its own cash flows."
+  },
+  {
+   "title": "Hold standard loans for the minimum period before selling",
+   "plain": "Hold a loan at least three months if its tenor is up to 2 years and six months if longer, counted from CERSAI registration, first repayment or start of commercial operations, and six months for loans you bought in.",
+   "paras": [
+    "43",
+    "25"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Three months in case of loans with tenor of up to 2 years"
+  },
+  {
+   "title": "Do your own due diligence on loans you buy",
+   "plain": "Due diligence on acquired loans cannot be outsourced and must be done loan by loan. For portfolios, at least one third by value and number must be checked individually, and then the seller must keep at least 10 percent.",
+   "paras": [
+    "39",
+    "40"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The due diligence in respect of the loans cannot be outsourced by the transferee(s) and should be carried out by its own staff with the same rigour and as per the same policies as would have been done for originating any loan."
+  },
+  {
+   "title": "Sell standard loans only for cash at arm's length",
+   "plain": "Transfers must be for cash received no later than the transfer, at a transparent arm's length price, with the same underwriting standards used for sold and retained loans.",
+   "paras": [
+    "37",
+    "38"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The transfer shall be only on cash basis and the consideration shall be received not later than at the time of transfer of loans."
+  },
+  {
+   "title": "Monitor acquired loans and apply norms borrower by borrower",
+   "plain": "Track acquired loans with stress tests and act on the results, keep borrower wise accounts, and apply income recognition, asset classification, provisioning and exposure norms for each borrower, checked by auditors.",
+   "paras": [
+    "41",
+    "46",
+    "49",
+    "50"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The transferee(s), as well as transferor(s) shall apply the extant income recognition, asset classification and provisioning as well as exposure norms, on individual obligor basis in all cases to the extent of retained economic interest."
+  },
+  {
+   "title": "Deduct unrealised profit on loan sales from capital",
+   "plain": "Book realised profit or loss on a transfer in that period, but deduct any unrealised profit from CET1 capital or net owned funds until the loans mature.",
+   "paras": [
+    "45"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "However, unrealised profits, if any, arising out of such transfers, shall be deducted from CET 1 capital or net owned funds for meeting regulatory capital adequacy requirements till the maturity of such loans."
+  },
+  {
+   "title": "Adopt a Board policy on stressed loan transfers and review NPAs",
+   "plain": "The policy must cover procedure, valuation, delegated powers, objectives and risk premium. The head office leads identification, and the Board or a Board committee periodically reviews NPAs above a set threshold and records a decision on each.",
+   "paras": [
+    "55",
+    "56"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "At a minimum, all loans classified as NPA above a threshold amount decided by the Board/Board Committee shall be reviewed by the Board/Board Committee at periodic intervals and a view, with documented rationale, be taken on transfer or otherwise."
+  },
+  {
+   "title": "Get two external valuations for stressed sales of ₹100 crore or more",
+   "plain": "The valuation policy must state when internal or external valuation is used and the discount rate, at least the contract rate. A stressed exposure of ₹100 crore or more needs two external valuation reports, paid for by the seller.",
+   "paras": [
+    "57"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "However, in case the credit exposure being transferred (without netting for provisions), singly, jointly, or severally, is ₹100 crore or more, the transferor shall obtain two external valuation reports."
+  },
+  {
+   "title": "Use a Swiss Challenge auction for large bilateral stressed sales",
+   "plain": "Sell stressed loans only to permitted transferees and ARCs. A bilateral deal where lenders' total exposure is ₹100 crore or more must be followed by a Swiss Challenge auction, with a Board set mark up of 5 to 15 percent.",
+   "paras": [
+    "58",
+    "60",
+    "89"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "However, when negotiated on a bilateral basis, such negotiations must necessarily be followed by an auction through Swiss Challenge method if the aggregate exposure (including investment exposure) of lenders to the borrower/s whose loan is being transferred is ₹100 crore or more."
+  },
+  {
+   "title": "Keep a 12 month cooling period after selling a stressed loan",
+   "plain": "After selling a stressed loan, take no risk on it, give no further funding, and lend to that borrower again only after the Board set cooling period of at least 12 months.",
+   "paras": [
+    "61"
+   ],
+   "due": "At least 12 months after transfer",
+   "priority": "High",
+   "quote": "Subsequently, fresh exposure may be taken on the borrower after a cooling period laid down in the respective Board approved policy of the transferor, which in any case, shall not be less than 12 months from the date of such transfer."
+  },
+  {
+   "title": "Sell stressed loans for cash with no contingent price",
+   "plain": "Do not agree to bear any shortfall in the price. Sell to buyers other than ARCs only for full cash at transfer, and remove the loan from the books only once the full price is received.",
+   "paras": [
+    "65",
+    "66"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The transferor(s) shall ensure that no transfer of a stressed loan is made at a contingent price whereby in the event of shortfall in the realization of the agreed price, the transferor(s) would have to bear a part of the shortfall."
+  },
+  {
+   "title": "Provide on stressed loans you buy and hold them six months",
+   "plain": "Provide on acquired stressed loans by their classification, plus any amount by which the price exceeds the present value of expected cash flows, using a risk premium of at least 3 percent. Hold them at least six months before selling on.",
+   "paras": [
+    "71",
+    "74"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The risk premium will be subject to a floor of 3 per cent."
+  },
+  {
+   "title": "Account correctly for sales to ARCs and security receipts",
+   "plain": "Charge any shortfall below net book value to profit and loss in the year of sale, reverse excess provisions only as cash comes in, value security receipts at the lower of NAV based value and net book value, and fully provide receipts not redeemed by the end of the resolution period.",
+   "paras": [
+    "80",
+    "81",
+    "82",
+    "85"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "SRs/PTCs which are not redeemed as at the end of the resolution period (i.e., five years or eight years as the case may be) shall be treated as loss asset in books of the lender and fully provided for."
+  },
+  {
+   "title": "Keep a database of loan transfers for trade reporting",
+   "plain": "Report every loan transfer to the trade reporting platform RBI notifies, and until then keep a database with MIS on each transaction.",
+   "paras": [
+    "94"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In anticipation of the same, NBFC shall maintain a database of loan transfer transactions with adequate MIS concerning each transaction till the reporting platform is notified and the related instructions are issued."
+  },
+  {
+   "title": "Keep at least 10 percent of each co-lent loan",
+   "plain": "Under a co-lending arrangement each NBFC must keep at least 10 percent of every individual loan, and the credit policy must cover co-lending limits, target segments, partner due diligence and grievance handling.",
+   "paras": [
+    "102",
+    "103"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "NBFCs under a CLA shall be required to retain a minimum 10 per cent share of the individual loans in its books."
+  },
+  {
+   "title": "Disclose co-lending roles and the blended rate to borrowers",
+   "plain": "The loan agreement and Key Facts Statement must state each lender's role, the single point of contact, the blended interest rate weighted by funding shares, all fees in the APR, and grievance arrangements. Tell the borrower before any change in contact.",
+   "paras": [
+    "105",
+    "106",
+    "108",
+    "110"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The loan agreement signed with the borrower shall make an upfront disclosure regarding the segregation of the roles and responsibilities (such as sourcing, and servicing) of concerned REs, including clear identification of the entity being the single point of interface with the customer."
+  },
+  {
+   "title": "Book the partner's share within 15 days through an escrow account",
+   "plain": "Each lender's share must be in its books within 15 calendar days of disbursement, all money must pass through a bank escrow account, and each keeps its own borrower account. If the share is not taken in 15 days the loan stays with the originator.",
+   "paras": [
+    "113",
+    "115",
+    "116",
+    "117"
+   ],
+   "due": "Within 15 calendar days of disbursement",
+   "priority": "High",
+   "quote": "The CLA shall ensure that the respective shares of the REs are reflected in the books of both REs without delay after disbursement by the originating RE to the borrower, in any case not later than 15 calendar days from the date of disbursement."
+  },
+  {
+   "title": "Share asset classification with co-lenders by next working day",
+   "plain": "If either lender classifies the borrower as SMA or NPA, the other must apply the same classification. Share this information near real time, at the latest by the end of the next working day.",
+   "paras": [
+    "124"
+   ],
+   "due": "By end of next working day",
+   "priority": "High",
+   "quote": "NBFCs shall put in place a robust mechanism for sharing relevant information in this regard on a near-real time basis, and in any case latest by end of the next working day."
+  },
+  {
+   "title": "Cover co-lending in audit and keep a continuity plan",
+   "plain": "Include co-lent loans in internal and statutory audit, keep a business continuity plan to serve borrowers if the arrangement ends, report your share to credit bureaus, and limit any default loss guarantee to 5 percent.",
+   "paras": [
+    "118",
+    "119",
+    "122",
+    "123"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "NBFCs shall implement a business continuity plan to ensure uninterrupted service to their borrowers till repayment of the loans, in the event of termination of CLA between the REs."
+  },
+  {
+   "title": "Publish co-lending partners and disclose totals in the accounts",
+   "plain": "Show a list of all active co-lending partners on the website, and disclose aggregate co-lending details in the notes to accounts, such as volume, average rate, fees, sectors, performance and any default loss guarantee.",
+   "paras": [
+    "126",
+    "127"
+   ],
+   "due": "Annually in the accounts",
+   "priority": "Medium",
+   "quote": "In addition to the applicable disclosure requirements under extant regulations, NBFCs shall also prominently disclose on their website, a list of all active CLA partners."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "Where a transfer does not meet these directions, the buyer must hold capital on the full exposure and the seller must keep the loan on its books as if never transferred, treating the money received as an advance.",
+   "paras": [
+    "27"
+   ]
+  },
+  {
+   "text": "A seller that services sold loans without meeting the servicing conditions must hold capital as if the loans were still on its books.",
+   "paras": [
+    "30"
+   ]
+  },
+  {
+   "text": "If an NBFC decides not to sell to the winning Swiss Challenge bidder, it must provide at once for the higher of the bid discount or the normal provisioning.",
+   "paras": [
+    "92(5)"
+   ]
+  },
+  {
+   "text": "Penalties and proceedings for breaches of the older repealed rules on credit risk transfer still apply as if those rules had not been repealed.",
+   "paras": [
+    "129"
+   ]
+  }
+ ]
 }

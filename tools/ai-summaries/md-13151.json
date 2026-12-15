@@ -1,0 +1,457 @@
+{
+ "code": "md-13151",
+ "summary": [
+  "These directions set the rules for commercial banks that transfer or buy loans, lend jointly with other lenders under co-lending arrangements, lend in consortiums, issue inter-bank participations, or take over a borrower's account from another bank.",
+  "They came into effect on the day they were placed on RBI's website. The co-lending part applies from January 1, 2026, or earlier if the bank's policy says so, and co-lending agreements signed before that follow the earlier rules.",
+  "A loan transfer must move legal ownership and the risks and rewards at once. The seller cannot give credit enhancement or liquidity support, cannot buy the loan back, and the loan terms cannot change.",
+  "Loans can only be sold after a minimum holding period: three months for loans of up to 2 years and six months for longer loans. Sales are for cash only, and the buyer must do its own due diligence with its own staff.",
+  "Stressed loans move only by assignment or novation, to permitted buyers and ARCs, under a Board policy with set valuation rules. Bilateral deals of ₹100 crore or more must go through a Swiss Challenge auction.",
+  "In co-lending, each bank keeps at least 10% of every loan, the partner must book its share within 15 calendar days, all money flows through an escrow account, and the borrower pays one blended rate shown in the Key Facts Statement.",
+  "Banks lending to a borrower who also borrows elsewhere must collect declarations and share account information at least quarterly. Inter-bank participations have set periods and cannot be transferred."
+ ],
+ "whatChanged": "Updated as on October 1, 2026. From October 1, 2026, the Commercial Banks Governance Amendment Directions, 2026 substituted para 58(2), so the periodic review of NPAs for transfer is done by any committee to which the Board has delegated powers.",
+ "obligations": [
+  {
+   "title": "Buy loans only from permitted lenders",
+   "plain": "Acquire loans only from the lenders listed in para 13(4), unless RBI has specifically allowed otherwise.",
+   "paras": [
+    "7"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "Banks shall acquire loans only from a transferor specified as a lender in paragraph 13(4) unless specifically permitted."
+  },
+  {
+   "title": "Transfer loans only as these directions allow",
+   "plain": "Do not transfer or acquire loans in any way other than what Part A permits, and follow its method.",
+   "paras": [
+    "9",
+    "10"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "No bank shall undertake any loan transfers or acquisitions other than those permitted under Part A of this direction and in the manner prescribed therein."
+  },
+  {
+   "title": "Check the buyer is not disqualified",
+   "plain": "Before transferring, verify that the buyer is not barred under Section 29A of the IBC and, in fraud cases, is not from the promoter group.",
+   "paras": [
+    "13(14)"
+   ],
+   "due": "Before each transfer",
+   "priority": "High",
+   "quote": "Provided that a transferee shall not be a person disqualified in terms of Section 29A of the Insolvency and Bankruptcy Code, 2016"
+  },
+  {
+   "title": "Have a Board policy on loan transfers",
+   "plain": "Put in place a full Board approved policy for transferring and acquiring loan exposures.",
+   "paras": [
+    "14"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The bank shall put in place a comprehensive Board approved policy for transfer and acquisition of loan exposures under these guidelines."
+  },
+  {
+   "title": "Give no credit enhancement or liquidity support",
+   "plain": "Do not offer credit enhancement or liquidity facilities in any form on a loan transfer, whether you are the seller or not.",
+   "paras": [
+    "17"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "Lenders referred to in Paragraph 13(4), regardless of whether they are transferors or otherwise, should not offer credit enhancements or liquidity facilities in any form in the case of loan transfers."
+  },
+  {
+   "title": "Separate fully from the loans sold",
+   "plain": "Make sure a transfer immediately separates you from the risks and rewards of the loans, to the extent of the interest transferred, and do not buy them back except under a resolution plan.",
+   "paras": [
+    "18",
+    "19",
+    "21"
+   ],
+   "due": "At each transfer",
+   "priority": "High",
+   "quote": "A loan transfer should result in immediate separation of the transferor from the risks and rewards associated with loans to the extent that the economic interest has been transferred."
+  },
+  {
+   "title": "Report replacements and damages to RBI",
+   "plain": "Tell RBI's Department of Supervision every time you replace transferred loans or pay damages under a representation or warranty.",
+   "paras": [
+    "25",
+    "54"
+   ],
+   "due": "Each instance",
+   "priority": "Medium",
+   "quote": "A transferor should notify RBI (Department of Supervision) of all instances where it has replaced loans transferred to a transferee or paid damages arising out of any representation or warranty."
+  },
+  {
+   "title": "Hold servicing cash in trust",
+   "plain": "When you service loans you sold, hold their cash flows in trust for the buyer and keep them apart from your own money.",
+   "paras": [
+    "32"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "shall hold in trust, on behalf of the transferee(s), the cash flows arising from the underlying loans and shall avoid co-mingling of these cash flows with its own cash flows."
+  },
+  {
+   "title": "Sell only for cash",
+   "plain": "Transfer loans only for cash, with the price received no later than the transfer itself.",
+   "paras": [
+    "40"
+   ],
+   "due": "At each transfer",
+   "priority": "High",
+   "quote": "The transfer shall be only on cash basis and the consideration shall be received not later than at the time of transfer of loans."
+  },
+  {
+   "title": "Do your own due diligence as buyer",
+   "plain": "As buyer, carry out due diligence with your own staff and the same rigour as for loans you originate. It cannot be outsourced.",
+   "paras": [
+    "41",
+    "42"
+   ],
+   "due": "Before each acquisition",
+   "priority": "High",
+   "quote": "The due diligence in respect of the loans cannot be outsourced by the transferee(s) and should be carried out by its own staff with the same rigour and as per the same policies as would have been done for originating any loan."
+  },
+  {
+   "title": "Monitor acquired loans",
+   "plain": "Track the performance of loans you bought on an ongoing basis, including stress tests and sensitivity analyses, under formal policies.",
+   "paras": [
+    "43",
+    "44"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "Bank needs to monitor on an ongoing basis and in a timely manner performance information on the loans acquired, including through conducting periodic stress tests and sensitivity analyses, and take appropriate action required, if any."
+  },
+  {
+   "title": "Meet the minimum holding period",
+   "plain": "Sell a loan only after holding it three months if its tenor is up to 2 years, or six months if longer, counted from CERSAI registration (or as the provisos set out).",
+   "paras": [
+    "45",
+    "46"
+   ],
+   "due": "Before each transfer",
+   "priority": "High",
+   "quote": "The transferor can transfer loans only after a minimum holding period (MHP)"
+  },
+  {
+   "title": "Deduct unrealised profit from CET1",
+   "plain": "Book realised profit or loss on transfer in the year it completes, and deduct any unrealised profit from CET1 until the loans mature.",
+   "paras": [
+    "47"
+   ],
+   "due": "Each transfer",
+   "priority": "Medium",
+   "quote": "However, unrealised profits, if any, arising out of such transfers, shall be deducted from CET 1 capital for meeting regulatory capital adequacy requirements till the maturity of such loans."
+  },
+  {
+   "title": "Apply prudential norms loan by loan",
+   "plain": "Apply income recognition, asset classification, provisioning and exposure norms on each borrower, to the extent of the interest you hold.",
+   "paras": [
+    "48",
+    "51",
+    "52"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "The transferee(s), as well as transferor(s) shall apply the extant income recognition, asset classification and provisioning as well as exposure norms, on individual obligor basis in all cases to the extent of retained economic interest."
+  },
+  {
+   "title": "Transfer stressed loans only by assignment or novation",
+   "plain": "Move stressed loans only by assignment or novation. Loan participation is not allowed for them.",
+   "paras": [
+    "56"
+   ],
+   "due": "Each transfer",
+   "priority": "High",
+   "quote": "The transfer of stressed loans must be done through assignment or novation only; loan participation is not permitted in the case of stressed loans."
+  },
+  {
+   "title": "Have a Board policy on stressed loans",
+   "plain": "Cover norms, valuation method, delegation of powers, objectives and risk premium in the Board policy on transferring or buying stressed loans.",
+   "paras": [
+    "57"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The Board approved policies of banks on transfer and / or acquisition of stressed loans"
+  },
+  {
+   "title": "Review NPAs for transfer periodically",
+   "plain": "Have NPAs above the Board's threshold reviewed at set intervals by a committee the Board has delegated powers to, and record the reasons for the decision.",
+   "paras": [
+    "58"
+   ],
+   "due": "Periodic",
+   "priority": "Medium",
+   "quote": "At a minimum, all loans classified as NPA above a threshold amount decided by the Board/Board Committee shall be reviewed by any Committee to which powers have been delegated by the Board"
+  },
+  {
+   "title": "Get two external valuations at ₹100 crore",
+   "plain": "For a stressed exposure of ₹100 crore or more, get two external valuation reports. The seller pays for valuation.",
+   "paras": [
+    "59"
+   ],
+   "due": "Before each transfer",
+   "priority": "High",
+   "quote": "However, in case the credit exposure being transferred (without netting for provisions), singly, jointly, or severally, is ₹100 crore or more, the transferor shall obtain two external valuation reports."
+  },
+  {
+   "title": "Sell stressed loans only to permitted buyers",
+   "plain": "Transfer stressed loans only to permitted transferees and ARCs, unless the transfer is a resolution plan that takes all lenders out.",
+   "paras": [
+    "60",
+    "64"
+   ],
+   "due": "Each transfer",
+   "priority": "High",
+   "quote": "In general, bank shall transfer stressed loans, including through bilateral sales, only to permitted transferees and ARCs."
+  },
+  {
+   "title": "Run a Swiss Challenge for large bilateral deals",
+   "plain": "When a stressed loan sale is negotiated bilaterally and total lender exposure is ₹100 crore or more, follow it with a Swiss Challenge auction.",
+   "paras": [
+    "62",
+    "90",
+    "93"
+   ],
+   "due": "Each transfer",
+   "priority": "High",
+   "quote": "However, when negotiated on a bilateral basis, such negotiations must necessarily be followed by an auction through Swiss Challenge method if the aggregate exposure (including investment exposure) of lenders to the borrower/s whose loan is being transferred is ₹100 crore or more."
+  },
+  {
+   "title": "Keep a cooling period after selling stressed loans",
+   "plain": "Take on no risk on a stressed loan after selling it, and lend to that borrower again only after the policy's cooling period of at least 12 months.",
+   "paras": [
+    "63"
+   ],
+   "due": "After each transfer",
+   "priority": "Medium",
+   "quote": "which in any case, shall not be less than 12 months from the date of such transfer."
+  },
+  {
+   "title": "Sell stressed loans at no contingent price",
+   "plain": "Do not sell a stressed loan at a price that makes you bear part of any shortfall in what the buyer recovers.",
+   "paras": [
+    "67"
+   ],
+   "due": "Each transfer",
+   "priority": "High",
+   "quote": "The transferor(s) shall ensure that no transfer of a stressed loan is made at a contingent price whereby in the event of shortfall in the realization of the agreed price, the transferor(s) would have to bear a part of the shortfall."
+  },
+  {
+   "title": "Provide for acquired stressed loans",
+   "plain": "Provide for bought stressed loans by their classification, and also for any amount by which the price paid exceeds the present value of expected cash flows, using a risk premium of at least 3%.",
+   "paras": [
+    "73"
+   ],
+   "due": "On acquisition",
+   "priority": "High",
+   "quote": "The risk premium will be subject to a floor of 3 per cent."
+  },
+  {
+   "title": "Hold acquired stressed loans six months",
+   "plain": "Keep bought stressed loans for at least six months before selling them on, except to an ARC or under a resolution plan.",
+   "paras": [
+    "75"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "The bank shall hold the acquired stressed loans in its books for a period of at least six months before transferring to other lenders."
+  },
+  {
+   "title": "Keep fixing staff accountability on NPAs sold",
+   "plain": "Continue to pursue staff accountability for NPAs you transferred, including loans sold to ARCs.",
+   "paras": [
+    "76",
+    "79"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "The transferor shall continue to pursue the staff accountability aspects as per the existing instructions in respect of the NPAs transferred to other lenders."
+  },
+  {
+   "title": "Report each loan transfer and keep a database",
+   "plain": "Report every loan transfer to the trade reporting platform RBI notifies, and until then keep a database of transfers with MIS.",
+   "paras": [
+    "95"
+   ],
+   "due": "Each transfer",
+   "priority": "Medium",
+   "quote": "Banks shall report each loan transfer transaction undertaken under these directions to a trade reporting platform as notified by the Reserve Bank."
+  },
+  {
+   "title": "Keep at least 10% of each co-lent loan",
+   "plain": "Under a co-lending arrangement, retain at least 10% of each individual loan in your books.",
+   "paras": [
+    "101"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "Banks under a CLA shall be required to retain a minimum 10 per cent share of the individual loans in its books."
+  },
+  {
+   "title": "Cover co-lending in credit policy and agreements",
+   "plain": "Include co-lending limits, target segments, partner due diligence and grievance redressal in credit policy, and detailed terms in the partner agreement.",
+   "paras": [
+    "102",
+    "103"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "The credit policy of banks shall suitably incorporate provisions relating to CLAs, including the internal limit for the proportion of their lending portfolio under CLAs; target borrower segments; due diligence of the partner entities; customer service and grievance redressal mechanism."
+  },
+  {
+   "title": "Disclose co-lending roles to the borrower",
+   "plain": "State upfront in the loan agreement which lender does what and who is the single point of contact, and show co-lending details in the Key Facts Statement.",
+   "paras": [
+    "104",
+    "105"
+   ],
+   "due": "At sanction",
+   "priority": "High",
+   "quote": "The loan agreement signed with the borrower shall make an upfront disclosure regarding the segregation of the roles and responsibilities (such as sourcing, and servicing) of concerned REs, including clear identification of the entity being the single point of interface with the customer."
+  },
+  {
+   "title": "Charge one blended rate",
+   "plain": "Charge the co-lent borrower a blended rate weighted by each lender's share, and include other fees in the APR shown in the KFS.",
+   "paras": [
+    "107",
+    "108",
+    "109"
+   ],
+   "due": "At sanction and on changes",
+   "priority": "High",
+   "quote": "Specifically, the final interest rate charged to the borrower shall be the blended interest rate which is calculated as an average rate of interest derived from the interest rates charged by respective REs, as per their internal lending policies and risk profile of the same or similar borrower, weighted by the proportionate funding share of concerned REs under CLA."
+  },
+  {
+   "title": "Book co-lent shares within 15 days",
+   "plain": "Make sure each lender's share shows in its books no later than 15 calendar days after disbursement. If not, the loan stays with the originating bank.",
+   "paras": [
+    "112",
+    "114"
+   ],
+   "due": "Within 15 calendar days of disbursement",
+   "priority": "High",
+   "quote": "in any case not later than 15 calendar days from the date of disbursement."
+  },
+  {
+   "title": "Route co-lending money through escrow",
+   "plain": "Send all disbursements and repayments between lenders and with the borrower through an escrow account kept with a bank.",
+   "paras": [
+    "116"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "All transactions (disbursements / repayments) between the REs, as well as with the borrower, shall be routed through an escrow account maintained with a bank (which could also be one of the REs involved in CLA)."
+  },
+  {
+   "title": "Cap default loss guarantee at 5%",
+   "plain": "As originating bank, give default loss guarantee on co-lent loans of no more than 5% of loans outstanding.",
+   "paras": [
+    "122"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "Originating bank may provide default loss guarantee up to five per cent of loans outstanding in respect of loans under CLA."
+  },
+  {
+   "title": "Classify co-lent borrowers at borrower level",
+   "plain": "If either lender marks a co-lent borrower as SMA or NPA, apply the same to your exposure, and share the information by the end of the next working day.",
+   "paras": [
+    "123"
+   ],
+   "due": "By end of next working day",
+   "priority": "High",
+   "quote": "Banks shall put in place a robust mechanism for sharing relevant information in this regard on a near-real time basis, and in any case latest by end of the next working day."
+  },
+  {
+   "title": "Disclose co-lending partners and figures",
+   "plain": "List all active co-lending partners on your website and give aggregate co-lending details in the Notes to Accounts.",
+   "paras": [
+    "125",
+    "126"
+   ],
+   "due": "Ongoing and quarterly/annual",
+   "priority": "Medium",
+   "quote": "In addition to the applicable disclosure requirements under extant regulations, Banks shall also prominently disclose on their website, a list of all active CLA partners."
+  },
+  {
+   "title": "Share information on multiple-bank borrowers",
+   "plain": "Get declarations of other borrowings from borrowers, exchange account conduct information with other lenders at least quarterly, and get professional compliance certificates.",
+   "paras": [
+    "128"
+   ],
+   "due": "At sanction and quarterly",
+   "priority": "Medium",
+   "quote": "Subsequently, banks shall exchange information about the conduct of the borrowers' accounts with other lenders (participating REs under consortium/ Multiple Banking Arrangements)"
+  },
+  {
+   "title": "Follow inter-bank participation limits",
+   "plain": "Issue risk-sharing participations only on advances not in default, up to 40% of the outstanding, for 91 to 180 days. Without risk sharing, keep tenure to 90 days. Neither can be transferred.",
+   "paras": [
+    "131",
+    "132",
+    "134",
+    "139",
+    "141"
+   ],
+   "due": "Each participation",
+   "priority": "Medium",
+   "quote": "The aggregate amount of such Participations in any account should not exceed 40 per cent of the outstanding in the account at the time of issue."
+  },
+  {
+   "title": "Have a Board policy on account take-overs",
+   "plain": "Put in place a Board policy for taking over accounts from another bank at the borrower's request, and get the transferor bank's credit information first.",
+   "paras": [
+    "145",
+    "146"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "The banks shall put in place a Board approved policy with regard to take-over of accounts from another bank at the request/instance of the borrower."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "This direction does not set out its own penalties. It is issued under Sections 21 and 35A of the Banking Regulation Act, 1949, so failing to follow it can lead to action by RBI under that Act.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "If a loan transfer does not meet these directions, the buyer must hold capital equal to the full exposure it acquired, and the seller keeps the loan on its books and treats the price received as an advance.",
+   "paras": [
+    "29"
+   ]
+  },
+  {
+   "text": "If the servicing conditions are not met, the seller must keep capital as if it still held the loans it sold.",
+   "paras": [
+    "32"
+   ]
+  },
+  {
+   "text": "If a bank decides not to sell a stressed loan to the winning Swiss Challenge bidder, it must make an immediate provision of the higher of the challenger bid's discount and the normal provisioning requirement.",
+   "paras": [
+    "93"
+   ]
+  },
+  {
+   "text": "If the co-lending partner's share is not moved within 15 calendar days, the loan stays on the originating bank's books and can only be sold under the loan transfer rules.",
+   "paras": [
+    "114"
+   ]
+  },
+  {
+   "text": "Penalties already incurred under the repealed instructions still stand and can be imposed as if they had not been repealed.",
+   "paras": [
+    "148"
+   ]
+  }
+ ]
+}

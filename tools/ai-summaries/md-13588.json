@@ -1,110 +1,146 @@
 {
-  "code": "md-13588",
-  "summary": [
-    "This direction sets the rules every NBFC, including housing finance companies, follows when it appoints or reappoints its statutory auditors. Non-deposit taking NBFCs with assets below ₹1,000 crore may keep their existing procedure.",
-    "The Board or Audit Committee decides how many auditors to appoint under a published policy, checks their independence every year, and reports serious lapses by auditors to RBI.",
-    "NBFCs with assets of ₹15,000 crore or more need a joint audit by at least two firms, and every audit firm must meet minimum partner, experience and staff norms that grow with the NBFC's size.",
-    "Auditors are appointed for a continuous three years, cannot return for six years after that, and the NBFC tells RBI about each appointment in Form A within one month."
-  ],
-  "whatChanged": null,
-  "obligations": [
-    {
-      "title": "Adopt and publish a Board policy for appointing auditors",
-      "plain": "Have a Board approved policy and procedure for appointing statutory auditors, and put the policy on your website or in the public domain.",
-      "paras": ["10"],
-      "due": null,
-      "priority": "High",
-      "quote": "The NBFC shall formulate a Board approved policy to be hosted on its official website / public domain and formulate necessary procedure thereunder to be followed for appointment of SCAs / SAs."
-    },
-    {
-      "title": "Decide the number of auditors within RBI's limits",
-      "plain": "Set the number of auditors under the Board policy based on size, spread and risk, within the maximum for your asset size: 4 up to ₹5 lakh crore, rising to 12 above ₹20 lakh crore.",
-      "paras": ["6", "12"],
-      "due": null,
-      "priority": "Medium",
-      "quote": "The NBFC shall decide on the number of SCAs / SAs based on a Board approved policy, inter alia, taking into account the relevant factors such as the size and spread of assets, accounting and administrative units, complexity of transactions, level of computerisation, availability of other independent audit inputs, identified risks in financial reporting and any other relevant factors."
-    },
-    {
-      "title": "Use a joint audit of two firms at ₹15,000 crore or more",
-      "plain": "NBFCs with assets of ₹15,000 crore and above at the end of the previous year need at least two audit firms with no common partners and not in the same network. Others need at least one firm. Agree the work split before the audit starts.",
-      "paras": ["11"],
-      "due": "Before the statutory audit starts",
-      "priority": "High",
-      "quote": "The NBFCs with asset size of ₹15,000 crore and above as at the end of previous year, shall ensure to get their statutory audit conducted under joint audit by a minimum of two audit firms."
-    },
-    {
-      "title": "Have auditors cover the top branches and 15% of advances",
-      "plain": "Except for Core Investment Companies, auditors visit the top 20 branches, or the top 20 per cent if there are fewer than 100 branches, covering at least 15 per cent of gross advances.",
-      "paras": ["13"],
-      "due": null,
-      "priority": "Medium",
-      "quote": "For NBFCs (excluding Core Investment Companies), the SCAs / SAs shall visit and audit at least top 20 branches / the top 20 per cent of the branches of the NBFC (in case of NBFCs having less than 100 branches), selected in order of the level of outstanding advances, in such a manner so as to cover a minimum of 15 per cent of total gross advances of the NBFC."
-    },
-    {
-      "title": "Appoint only audit firms that meet the eligibility norms",
-      "plain": "The firm must meet the minimum full-time partners, FCA partners, CISA or ISA qualified staff, years of experience and professional staff set for your asset size, must be qualified under the Companies Act and must not be debarred.",
-      "paras": ["14", "15"],
-      "due": null,
-      "priority": "High",
-      "quote": "The NBFC shall appoint audit firm(s) as its SCA(s) / SA(s) fulfilling the eligibility norms as prescribed below:"
-    },
-    {
-      "title": "Monitor auditor independence and conflicts of interest",
-      "plain": "The Audit Committee, or the Board where there is none, monitors auditor independence and flags concerns to the Board and RBI. Concurrent auditors cannot be statutory auditors, and non-audit work needs a one-year gap before and after the term.",
-      "paras": ["7", "18", "19", "20"],
-      "due": null,
-      "priority": "High",
-      "quote": "Any concerns in this regard shall be flagged by the ACB to the Board of Directors of the NBFC and concerned Senior Supervisory Manager (SSM), Department of Supervision (DoS), RBI."
-    },
-    {
-      "title": "Review auditors each year and report serious lapses",
-      "plain": "The Board or Audit Committee reviews auditor performance every year, and the NBFC reports any serious lapse or conduct issue to RBI within two months of finishing the annual audit.",
-      "paras": ["8"],
-      "due": "Within two months of completing the annual audit",
-      "priority": "Medium",
-      "quote": "The NBFC shall report any serious lapses / negligence in audit responsibilities or conduct issues on part of the SCAs / SAs or any other matter considered as relevant to DoS, RBI within two months from completion of the annual audit."
-    },
-    {
-      "title": "Appoint for three years and observe the six-year cooling off",
-      "plain": "Appoint auditors for a continuous three years if they stay eligible. If you remove one early, tell RBI with reasons within a month. A firm cannot be reappointed for six years after a full or part term.",
-      "paras": ["23", "24"],
-      "due": "Inform RBI within one month of an early removal",
-      "priority": "High",
-      "quote": "In order to protect the independence of the auditor, the NBFC shall appoint the SCAs / SAs for a continuous period of three years, subject to the firms satisfying the eligibility norms each year."
-    },
-    {
-      "title": "Keep audit fees reasonable and set as the rules require",
-      "plain": "The Board or Audit Committee recommends audit fees, which must match the scope of the audit, size, complexity and risks.",
-      "paras": ["9", "28", "29"],
-      "due": null,
-      "priority": "Low",
-      "quote": "The audit fees for SCAs / SAs shall be reasonable and commensurate with the scope and coverage of audit, size and spread of assets, accounting and administrative units, complexity of transactions, level of computerisation and identified risks in financial reporting."
-    },
-    {
-      "title": "Shortlist two firms per vacancy and verify Form B",
-      "plain": "Shortlist at least two audit firms for each vacancy, get a signed Form B eligibility certificate from the proposed firm, and verify it before appointing.",
-      "paras": ["30(2)", "30(3)", "30(4)"],
-      "due": null,
-      "priority": "Medium",
-      "quote": "The NBFC shall shortlist minimum of two audit firms for every vacancy of SCAs / SAs so that even if an audit firm at first preference is found to be ineligible or refuses appointment, the audit firm at second preference can be appointed and the process of appointment of SCAs / SAs does not get delayed."
-    },
-    {
-      "title": "Inform RBI of each year's appointment in Form A",
-      "plain": "No prior RBI approval is needed, but send the Form A certificate to RBI's Department of Supervision within one month of the appointment. Mumbai region NBFCs send it to the Central Office, others to their Regional Office.",
-      "paras": ["30(1)"],
-      "due": "Within one month of appointment",
-      "priority": "High",
-      "quote": "While NBFCs do not have to take prior approval of RBI for appointment of SCAs / SAs, those under Mumbai Region shall approach and inform the Central Office of RBI (Department of Supervision) about the appointment of SCAs / SAs for each year by way of a certificate in Annex I (Form A) within one month of such appointment."
-    }
-  ],
-  "penalties": [
-    {
-      "text": "Auditors whose lapses lead to a misstatement of the NBFC's accounts, or who breach RBI's directions on their role, can be dealt with under the relevant statutory and regulatory framework.",
-      "paras": ["22"]
-    },
-    {
-      "text": "Penalties and proceedings under the older repealed rules still apply as if those rules had not been repealed.",
-      "paras": ["32"]
-    }
-  ]
+ "code": "md-13588",
+ "summary": [
+  "This direction sets the rules every NBFC, including housing finance companies, follows when it appoints or reappoints its statutory auditors. Non-deposit taking NBFCs with assets below ₹1,000 crore may keep their existing procedure.",
+  "The Board or Audit Committee decides how many auditors to appoint under a published policy, checks their independence every year, and reports serious lapses by auditors to RBI.",
+  "NBFCs with assets of ₹15,000 crore or more need a joint audit by at least two firms, and every audit firm must meet minimum partner, experience and staff norms that grow with the NBFC's size.",
+  "Auditors are appointed for a continuous three years, cannot return for six years after that, and the NBFC tells RBI about each appointment in Form A within one month."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Adopt and publish a Board policy for appointing auditors",
+   "plain": "Have a Board approved policy and procedure for appointing statutory auditors, and put the policy on your website or in the public domain.",
+   "paras": [
+    "10"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The NBFC shall formulate a Board approved policy to be hosted on its official website / public domain and formulate necessary procedure thereunder to be followed for appointment of SCAs / SAs."
+  },
+  {
+   "title": "Decide the number of auditors within RBI's limits",
+   "plain": "Set the number of auditors under the Board policy based on size, spread and risk, within the maximum for your asset size: 4 up to ₹5 lakh crore, rising to 12 above ₹20 lakh crore.",
+   "paras": [
+    "6",
+    "12"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The NBFC shall decide on the number of SCAs / SAs based on a Board approved policy, inter alia, taking into account the relevant factors such as the size and spread of assets, accounting and administrative units, complexity of transactions, level of computerisation, availability of other independent audit inputs, identified risks in financial reporting and any other relevant factors."
+  },
+  {
+   "title": "Use a joint audit of two firms at ₹15,000 crore or more",
+   "plain": "NBFCs with assets of ₹15,000 crore and above at the end of the previous year need at least two audit firms with no common partners and not in the same network. Others need at least one firm. Agree the work split before the audit starts.",
+   "paras": [
+    "11"
+   ],
+   "due": "Before the statutory audit starts",
+   "priority": "High",
+   "quote": "The NBFCs with asset size of ₹15,000 crore and above as at the end of previous year, shall ensure to get their statutory audit conducted under joint audit by a minimum of two audit firms."
+  },
+  {
+   "title": "Have auditors cover the top branches and 15% of advances",
+   "plain": "Except for Core Investment Companies, auditors visit the top 20 branches, or the top 20 per cent if there are fewer than 100 branches, covering at least 15 per cent of gross advances.",
+   "paras": [
+    "13"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "For NBFCs (excluding Core Investment Companies), the SCAs / SAs shall visit and audit at least top 20 branches / the top 20 per cent of the branches of the NBFC (in case of NBFCs having less than 100 branches), selected in order of the level of outstanding advances, in such a manner so as to cover a minimum of 15 per cent of total gross advances of the NBFC."
+  },
+  {
+   "title": "Appoint only audit firms that meet the eligibility norms",
+   "plain": "The firm must meet the minimum full-time partners, FCA partners, CISA or ISA qualified staff, years of experience and professional staff set for your asset size, must be qualified under the Companies Act and must not be debarred.",
+   "paras": [
+    "14",
+    "15"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The NBFC shall appoint audit firm(s) as its SCA(s) / SA(s)"
+  },
+  {
+   "title": "Monitor auditor independence and conflicts of interest",
+   "plain": "The Audit Committee, or the Board where there is none, monitors auditor independence and flags concerns to the Board and RBI. Concurrent auditors cannot be statutory auditors, and non-audit work needs a one-year gap before and after the term.",
+   "paras": [
+    "7",
+    "18",
+    "19",
+    "20"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Any concerns in this regard shall be flagged by the ACB to the Board of Directors of the NBFC and concerned Senior Supervisory Manager (SSM), Department of Supervision (DoS), RBI."
+  },
+  {
+   "title": "Review auditors each year and report serious lapses",
+   "plain": "The Board or Audit Committee reviews auditor performance every year, and the NBFC reports any serious lapse or conduct issue to RBI within two months of finishing the annual audit.",
+   "paras": [
+    "8"
+   ],
+   "due": "Within two months of completing the annual audit",
+   "priority": "Medium",
+   "quote": "The NBFC shall report any serious lapses / negligence in audit responsibilities or conduct issues on part of the SCAs / SAs or any other matter considered as relevant to DoS, RBI within two months from completion of the annual audit."
+  },
+  {
+   "title": "Appoint for three years and observe the six-year cooling off",
+   "plain": "Appoint auditors for a continuous three years if they stay eligible. If you remove one early, tell RBI with reasons within a month. A firm cannot be reappointed for six years after a full or part term.",
+   "paras": [
+    "23",
+    "24"
+   ],
+   "due": "Inform RBI within one month of an early removal",
+   "priority": "High",
+   "quote": "In order to protect the independence of the auditor, the NBFC shall appoint the SCAs / SAs for a continuous period of three years, subject to the firms satisfying the eligibility norms each year."
+  },
+  {
+   "title": "Keep audit fees reasonable and set as the rules require",
+   "plain": "The Board or Audit Committee recommends audit fees, which must match the scope of the audit, size, complexity and risks.",
+   "paras": [
+    "9",
+    "28",
+    "29"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The audit fees for SCAs / SAs shall be reasonable and commensurate with the scope and coverage of audit, size and spread of assets, accounting and administrative units, complexity of transactions, level of computerisation and identified risks in financial reporting."
+  },
+  {
+   "title": "Shortlist two firms per vacancy and verify Form B",
+   "plain": "Shortlist at least two audit firms for each vacancy, get a signed Form B eligibility certificate from the proposed firm, and verify it before appointing.",
+   "paras": [
+    "30(2)",
+    "30(3)",
+    "30(4)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The NBFC shall shortlist minimum of two audit firms for every vacancy of SCAs / SAs so that even if an audit firm at first preference is found to be ineligible or refuses appointment, the audit firm at second preference can be appointed and the process of appointment of SCAs / SAs does not get delayed."
+  },
+  {
+   "title": "Inform RBI of each year's appointment in Form A",
+   "plain": "No prior RBI approval is needed, but send the Form A certificate to RBI's Department of Supervision within one month of the appointment. Mumbai region NBFCs send it to the Central Office, others to their Regional Office.",
+   "paras": [
+    "30(1)"
+   ],
+   "due": "Within one month of appointment",
+   "priority": "High",
+   "quote": "While NBFCs do not have to take prior approval of RBI for appointment of SCAs / SAs, those under Mumbai Region shall approach and inform the Central Office of RBI (Department of Supervision) about the appointment of SCAs / SAs for each year by way of a certificate in Annex I (Form A) within one month of such appointment."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "Auditors whose lapses lead to a misstatement of the NBFC's accounts, or who breach RBI's directions on their role, can be dealt with under the relevant statutory and regulatory framework.",
+   "paras": [
+    "22"
+   ]
+  },
+  {
+   "text": "Penalties and proceedings under the older repealed rules still apply as if those rules had not been repealed.",
+   "paras": [
+    "32"
+   ]
+  }
+ ]
 }

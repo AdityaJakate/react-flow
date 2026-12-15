@@ -1,86 +1,106 @@
 {
-  "code": "md-12962",
-  "summary": [
-    "This direction sets when an NBFC may open or close branches in India and whether it may set up branches or representative offices abroad.",
-    "Most NBFCs may open branches in India without RBI's prior approval, but a deposit taking NBFC may open branches or appoint agents outside its home state only if its net owned fund is above ₹50 crore and its credit rating is AA or above.",
-    "Closing a branch needs at least three months public notice in newspapers, and a deposit taking NBFC must also send the notice to RBI or NHB within seven days.",
-    "Branches abroad are generally not allowed, and a representative office abroad needs RBI's prior approval through the PRAVAAH portal and may only do liaison and market study work."
-  ],
-  "whatChanged": "From April 15, 2026 the rules on opening branches in India were rewritten so that NBFCs generally need no prior approval, the branch and agent rules for deposit taking NBFCs were brought into this direction, older paragraphs 7 to 9 were deleted, and the rules on branches and representative offices abroad were amended, with applications now made on the PRAVAAH portal.",
-  "obligations": [
-    {
-      "title": "Check for any specific restriction before opening a branch in India",
-      "plain": "You may open branches in India without RBI's prior approval, unless RBI has specifically restricted you.",
-      "paras": ["5"],
-      "due": null,
-      "priority": "Low",
-      "quote": "An NBFC is generally permitted to open branches without having the need to obtain prior approval from RBI, unless otherwise specifically restricted."
-    },
-    {
-      "title": "Deposit taking NBFCs: open branches only where your size allows",
-      "plain": "With net owned fund up to ₹50 crore or a rating below AA, open branches or appoint agents only in the state of your registered office. Above ₹50 crore and rated AA or above, you may do so anywhere in India.",
-      "paras": ["6"],
-      "due": null,
-      "priority": "High",
-      "quote": "If its NOF is up to ₹ 50 crore or has a credit rating below AA then it may open a branch or appoint agents within the State where its registered office is situated; and"
-    },
-    {
-      "title": "Do not open branches abroad",
-      "plain": "NBFCs are generally not allowed branches abroad. Branches already set up and reported to RBI, except by CICs and HFCs, may continue only if they follow the Undertaking of Financial Services directions.",
-      "paras": ["10"],
-      "due": null,
-      "priority": "Medium",
-      "quote": "As a general policy, an NBFC shall not be allowed to open a branch abroad."
-    },
-    {
-      "title": "Give three months public notice before closing a branch",
-      "plain": "Publish the closure at least three months ahead in a leading national newspaper and a local language newspaper, saying why and how depositors will be served.",
-      "paras": ["11"],
-      "due": "At least 3 months before closure",
-      "priority": "High",
-      "quote": "NBFCs shall give at least three months public notice prior to the date of closure of any of its branches/offices in, at least, one leading national newspaper and a leading local (covering the place of branch/ office) vernacular newspaper indicating therein the purpose and arrangements being made to service the depositors, etc."
-    },
-    {
-      "title": "Deposit taking NBFCs: send the closure notice to RBI or NHB",
-      "plain": "Send a copy of the published closure notice to the RBI or NHB Regional Office for your registered office within seven days of publication.",
-      "paras": ["12"],
-      "due": "Within 7 days of publication",
-      "priority": "High",
-      "quote": "A deposit taking NBFC shall send intimation along with a copy of the notice in respect of above within seven days of its publication in the newspapers to the Regional Office of RBI/ NHB under whose jurisdiction the registered office of the company is located."
-    },
-    {
-      "title": "Get RBI approval before opening a representative office abroad",
-      "plain": "Apply for RBI's prior approval through the PRAVAAH portal before setting up a representative office outside India.",
-      "paras": ["13"],
-      "due": "Before opening",
-      "priority": "Medium",
-      "quote": "Prior approval of RBI shall be obtained in cases of opening of representative office abroad by an NBFC."
-    },
-    {
-      "title": "Limit a representative office abroad to liaison work",
-      "plain": "The office may only do liaison, market study and research, with no activity that involves spending funds and no line of credit, and must follow the host country's rules.",
-      "paras": ["14"],
-      "due": null,
-      "priority": "Medium",
-      "quote": "The representative offices can be set up abroad for the purpose of liaison work, undertaking market study and research but not for undertaking any activity which involves outlay of funds."
-    },
-    {
-      "title": "Get periodic reports from representative offices abroad",
-      "plain": "The parent NBFC must regularly collect reports on what its representative offices abroad are doing.",
-      "paras": ["15"],
-      "due": "Periodically",
-      "priority": "Low",
-      "quote": "The parent NBFC shall obtain periodical reports about the business undertaken by the representative offices abroad."
-    }
-  ],
-  "penalties": [
-    {
-      "text": "If a representative office abroad does nothing or its reports do not come in, RBI may review or recall its approval.",
-      "paras": ["15"]
-    },
-    {
-      "text": "Penalties and proceedings under the older repealed rules still apply as if those rules had not been repealed.",
-      "paras": ["17"]
-    }
-  ]
+ "code": "md-12962",
+ "summary": [
+  "This direction sets when an NBFC may open or close branches in India and whether it may set up branches or representative offices abroad.",
+  "Most NBFCs may open branches in India without RBI's prior approval, but a deposit taking NBFC may open branches or appoint agents outside its home state only if its net owned fund is above ₹50 crore and its credit rating is AA or above.",
+  "Closing a branch needs at least three months public notice in newspapers, and a deposit taking NBFC must also send the notice to RBI or NHB within seven days.",
+  "Branches abroad are generally not allowed, and a representative office abroad needs RBI's prior approval through the PRAVAAH portal and may only do liaison and market study work."
+ ],
+ "whatChanged": "From April 15, 2026 the rules on opening branches in India were rewritten so that NBFCs generally need no prior approval, the branch and agent rules for deposit taking NBFCs were brought into this direction, older paragraphs 7 to 9 were deleted, and the rules on branches and representative offices abroad were amended, with applications now made on the PRAVAAH portal.",
+ "obligations": [
+  {
+   "title": "Check for any specific restriction before opening a branch in India",
+   "plain": "You may open branches in India without RBI's prior approval, unless RBI has specifically restricted you.",
+   "paras": [
+    "5"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "An NBFC is generally permitted to open branches without having the need to obtain prior approval from RBI, unless otherwise specifically restricted."
+  },
+  {
+   "title": "Deposit taking NBFCs: open branches only where your size allows",
+   "plain": "With net owned fund up to ₹50 crore or a rating below AA, open branches or appoint agents only in the state of your registered office. Above ₹50 crore and rated AA or above, you may do so anywhere in India.",
+   "paras": [
+    "6"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "If its NOF is up to ₹ 50 crore or has a credit rating below AA then it may open a branch or appoint agents within the State where its registered office is situated"
+  },
+  {
+   "title": "Do not open branches abroad",
+   "plain": "NBFCs are generally not allowed branches abroad. Branches already set up and reported to RBI, except by CICs and HFCs, may continue only if they follow the Undertaking of Financial Services directions.",
+   "paras": [
+    "10"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "As a general policy, an NBFC shall not be allowed to open a branch abroad."
+  },
+  {
+   "title": "Give three months public notice before closing a branch",
+   "plain": "Publish the closure at least three months ahead in a leading national newspaper and a local language newspaper, saying why and how depositors will be served.",
+   "paras": [
+    "11"
+   ],
+   "due": "At least 3 months before closure",
+   "priority": "High",
+   "quote": "NBFCs shall give at least three months public notice prior to the date of closure of any of its branches/offices in, at least, one leading national newspaper and a leading local (covering the place of branch/ office) vernacular newspaper indicating therein the purpose and arrangements being made to service the depositors, etc."
+  },
+  {
+   "title": "Deposit taking NBFCs: send the closure notice to RBI or NHB",
+   "plain": "Send a copy of the published closure notice to the RBI or NHB Regional Office for your registered office within seven days of publication.",
+   "paras": [
+    "12"
+   ],
+   "due": "Within 7 days of publication",
+   "priority": "High",
+   "quote": "A deposit taking NBFC shall send intimation along with a copy of the notice in respect of above within seven days of its publication in the newspapers to the Regional Office of RBI/ NHB under whose jurisdiction the registered office of the company is located."
+  },
+  {
+   "title": "Get RBI approval before opening a representative office abroad",
+   "plain": "Apply for RBI's prior approval through the PRAVAAH portal before setting up a representative office outside India.",
+   "paras": [
+    "13"
+   ],
+   "due": "Before opening",
+   "priority": "Medium",
+   "quote": "Prior approval of RBI shall be obtained in cases of opening of representative office abroad by an NBFC."
+  },
+  {
+   "title": "Limit a representative office abroad to liaison work",
+   "plain": "The office may only do liaison, market study and research, with no activity that involves spending funds and no line of credit, and must follow the host country's rules.",
+   "paras": [
+    "14"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The representative offices can be set up abroad for the purpose of liaison work, undertaking market study and research but not for undertaking any activity which involves outlay of funds."
+  },
+  {
+   "title": "Get periodic reports from representative offices abroad",
+   "plain": "The parent NBFC must regularly collect reports on what its representative offices abroad are doing.",
+   "paras": [
+    "15"
+   ],
+   "due": "Periodically",
+   "priority": "Low",
+   "quote": "The parent NBFC shall obtain periodical reports about the business undertaken by the representative offices abroad."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "If a representative office abroad does nothing or its reports do not come in, RBI may review or recall its approval.",
+   "paras": [
+    "15"
+   ]
+  },
+  {
+   "text": "Penalties and proceedings under the older repealed rules still apply as if those rules had not been repealed.",
+   "paras": [
+    "17"
+   ]
+  }
+ ]
 }

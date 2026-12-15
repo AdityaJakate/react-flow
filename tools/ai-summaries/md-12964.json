@@ -1,78 +1,100 @@
 {
-  "code": "md-12964",
-  "summary": [
-    "This direction sets when a change in an NBFC's ownership or control needs RBI's prior written permission, and how to apply and announce it.",
-    "Taking over control, or any change that moves 26 per cent or more of paid up equity, needs prior permission, and for a deposit taking HFC a foreign investor reaching 10 per cent also needs it.",
-    "The NBFC applies on the PRAVAAH portal with details of the new shareholders, and after approval must publish a public notice at least 30 days before the transfer.",
-    "New investors from countries that FATF lists as weak on money laundering controls must together stay below 20 per cent of voting power."
-  ],
-  "whatChanged": null,
-  "obligations": [
-    {
-      "title": "Get RBI's prior permission before any takeover or change of control",
-      "plain": "Any takeover or acquisition of control of the NBFC needs RBI's prior written permission, whether or not management changes.",
-      "paras": ["6(1)"],
-      "due": "Before the change",
-      "priority": "High",
-      "quote": "Any takeover or acquisition of control of the NBFC, which may or may not result in change of management;"
-    },
-    {
-      "title": "Get prior permission when 26 per cent or more of shares change hands",
-      "plain": "Any change in shareholding, including gradual increases, that moves 26 per cent or more of paid up equity needs prior permission. A court approved buyback or capital reduction crossing 26 per cent needs no approval but must be reported within one month.",
-      "paras": ["6(2)"],
-      "due": "Before the change; report buyback cases within 1 month",
-      "priority": "High",
-      "quote": "Any change in the shareholding of the NBFC, including progressive increases over time, which would result in acquisition/ transfer of shareholding of 26 percent or more of the paid-up equity capital of the NBFC."
-    },
-    {
-      "title": "Deposit taking HFCs: get approval for a 10 per cent foreign stake",
-      "plain": "A foreign investor reaching 10 per cent or more of a deposit taking HFC's paid up equity needs prior approval. Court approved buyback cases must be reported to NHB within one month.",
-      "paras": ["6(3)"],
-      "due": "Before the change",
-      "priority": "High",
-      "quote": "any change in the shareholding of an HFC accepting / holding public deposits, including progressive increases over time, which would result in acquisition / transfer of shareholding of 10 per cent or more of the paid-up equity capital of the HFC by / to a foreign investor"
-    },
-    {
-      "title": "Primary dealers: get approval for any change in shareholding",
-      "plain": "Any change in a standalone primary dealer's shareholding pattern or capital structure needs prior approval, and other material changes affecting its licence must be reported at once.",
-      "paras": ["6(4)"],
-      "due": "Before the change; report other changes immediately",
-      "priority": "High",
-      "quote": "Any change in the shareholding pattern / capital structure of a SPD shall need prior approval of the Reserve Bank."
-    },
-    {
-      "title": "Apply on PRAVAAH with the required shareholder documents",
-      "plain": "Apply on the company's letterhead through PRAVAAH with the Annex I details of the proposed shareholders, their sources of funds, their declarations and a bankers' report on them.",
-      "paras": ["7"],
-      "due": null,
-      "priority": "Medium",
-      "quote": "An NBFC shall submit an application, through PRAVAAH, in the company’s letter head, for obtaining prior approval of the Reserve Bank, along with the following documents:"
-    },
-    {
-      "title": "Publish a public notice 30 days before the transfer",
-      "plain": "After RBI's permission, the NBFC and the buyer publish a notice in a national and a local language newspaper at least 30 days before the transfer, giving the intention, the buyer's details and the reasons.",
-      "paras": ["8", "9", "10"],
-      "due": "At least 30 days before the transfer",
-      "priority": "High",
-      "quote": "a public notice shall be given in at least one leading national and in one leading local (covering the place of registered office) vernacular newspaper, at least 30 days before effecting: (i) the transfer of the ownership of the company by sale of shares, or (ii) transfer of control of the company, with or without sale of shares."
-    },
-    {
-      "title": "Keep new investors from FATF non-compliant countries below 20 per cent",
-      "plain": "New investors from or through jurisdictions on the FATF lists may not gain significant influence, so together they must stay below 20 per cent of voting power, including potential voting power. Investors who were in before the listing may continue.",
-      "paras": ["11", "12", "13"],
-      "due": null,
-      "priority": "High",
-      "quote": "Consequently, fresh investors (directly or indirectly) from such jurisdictions in aggregate should be less than the threshold of 20 per cent of the voting power (including potential voting power) of the NBFC."
-    }
-  ],
-  "penalties": [
-    {
-      "text": "When control of a deposit taking HFC changes, RBI may review its permission to accept public deposits.",
-      "paras": ["6(3)"]
-    },
-    {
-      "text": "Penalties and proceedings under the older repealed rules still apply as if those rules had not been repealed.",
-      "paras": ["15"]
-    }
-  ]
+ "code": "md-12964",
+ "summary": [
+  "This direction sets when a change in an NBFC's ownership or control needs RBI's prior written permission, and how to apply and announce it.",
+  "Taking over control, or any change that moves 26 per cent or more of paid up equity, needs prior permission, and for a deposit taking HFC a foreign investor reaching 10 per cent also needs it.",
+  "The NBFC applies on the PRAVAAH portal with details of the new shareholders, and after approval must publish a public notice at least 30 days before the transfer.",
+  "New investors from countries that FATF lists as weak on money laundering controls must together stay below 20 per cent of voting power."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Get RBI's prior permission before any takeover or change of control",
+   "plain": "Any takeover or acquisition of control of the NBFC needs RBI's prior written permission, whether or not management changes.",
+   "paras": [
+    "6(1)"
+   ],
+   "due": "Before the change",
+   "priority": "High",
+   "quote": "Any takeover or acquisition of control of the NBFC, which may or may not result in change of management"
+  },
+  {
+   "title": "Get prior permission when 26 per cent or more of shares change hands",
+   "plain": "Any change in shareholding, including gradual increases, that moves 26 per cent or more of paid up equity needs prior permission. A court approved buyback or capital reduction crossing 26 per cent needs no approval but must be reported within one month.",
+   "paras": [
+    "6(2)"
+   ],
+   "due": "Before the change; report buyback cases within 1 month",
+   "priority": "High",
+   "quote": "Any change in the shareholding of the NBFC, including progressive increases over time, which would result in acquisition/ transfer of shareholding of 26 percent or more of the paid-up equity capital of the NBFC."
+  },
+  {
+   "title": "Deposit taking HFCs: get approval for a 10 per cent foreign stake",
+   "plain": "A foreign investor reaching 10 per cent or more of a deposit taking HFC's paid up equity needs prior approval. Court approved buyback cases must be reported to NHB within one month.",
+   "paras": [
+    "6(3)"
+   ],
+   "due": "Before the change",
+   "priority": "High",
+   "quote": "any change in the shareholding of an HFC accepting / holding public deposits, including progressive increases over time, which would result in acquisition / transfer of shareholding of 10 per cent or more of the paid-up equity capital of the HFC by / to a foreign investor"
+  },
+  {
+   "title": "Primary dealers: get approval for any change in shareholding",
+   "plain": "Any change in a standalone primary dealer's shareholding pattern or capital structure needs prior approval, and other material changes affecting its licence must be reported at once.",
+   "paras": [
+    "6(4)"
+   ],
+   "due": "Before the change; report other changes immediately",
+   "priority": "High",
+   "quote": "Any change in the shareholding pattern / capital structure of a SPD shall need prior approval of the Reserve Bank."
+  },
+  {
+   "title": "Apply on PRAVAAH with the required shareholder documents",
+   "plain": "Apply on the company's letterhead through PRAVAAH with the Annex I details of the proposed shareholders, their sources of funds, their declarations and a bankers' report on them.",
+   "paras": [
+    "7"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An NBFC shall submit an application, through PRAVAAH, in the company’s letter head, for obtaining prior approval of the Reserve Bank"
+  },
+  {
+   "title": "Publish a public notice 30 days before the transfer",
+   "plain": "After RBI's permission, the NBFC and the buyer publish a notice in a national and a local language newspaper at least 30 days before the transfer, giving the intention, the buyer's details and the reasons.",
+   "paras": [
+    "8",
+    "9",
+    "10"
+   ],
+   "due": "At least 30 days before the transfer",
+   "priority": "High",
+   "quote": "a public notice shall be given in at least one leading national and in one leading local (covering the place of registered office) vernacular newspaper, at least 30 days before effecting: (i) the transfer of the ownership of the company by sale of shares, or (ii) transfer of control of the company, with or without sale of shares."
+  },
+  {
+   "title": "Keep new investors from FATF non-compliant countries below 20 per cent",
+   "plain": "New investors from or through jurisdictions on the FATF lists may not gain significant influence, so together they must stay below 20 per cent of voting power, including potential voting power. Investors who were in before the listing may continue.",
+   "paras": [
+    "11",
+    "12",
+    "13"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Consequently, fresh investors (directly or indirectly) from such jurisdictions in aggregate should be less than the threshold of 20 per cent of the voting power (including potential voting power) of the NBFC."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "When control of a deposit taking HFC changes, RBI may review its permission to accept public deposits.",
+   "paras": [
+    "6(3)"
+   ]
+  },
+  {
+   "text": "Penalties and proceedings under the older repealed rules still apply as if those rules had not been repealed.",
+   "paras": [
+    "15"
+   ]
+  }
+ ]
 }

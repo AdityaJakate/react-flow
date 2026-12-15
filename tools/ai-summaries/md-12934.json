@@ -1,144 +1,186 @@
 {
-  "code": "md-12934",
-  "summary": [
-    "This direction covers NBFC-P2P companies, which run online platforms that connect individual lenders with borrowers.",
-    "A P2P platform needs RBI registration and at least 2 crore rupees of net owned fund, and it always stays in the Base Layer.",
-    "The platform is only a middleman: it cannot take deposits, lend its own money, guarantee loans, allow secured loans or hold participants' money on its own books.",
-    "Money must move only through two bank escrow accounts run by a bank promoted trustee, and funds cannot stay there longer than T+1 bank working day.",
-    "Exposure caps apply: 50 lakh rupees per lender across all platforms, 10 lakh rupees per borrower, 50,000 rupees from one lender to one borrower, and loans up to 36 months.",
-    "The platform must disclose borrower risk, fees and portfolio losses, take a risk declaration from lenders, settle complaints within one month and file quarterly statements with RBI."
-  ],
-  "whatChanged": null,
-  "obligations": [
-    {
-      "title": "Get RBI registration and 2 crore rupees net owned fund",
-      "plain": "Do not run a P2P platform without a Certificate of Registration from RBI, and keep net owned fund of at least 2 crore rupees.",
-      "paras": ["12", "13"],
-      "due": null,
-      "priority": "High",
-      "quote": "No NBFC-P2P shall commence or carry on the business of a Peer to Peer Lending Platform without obtaining a Certificate of Registration (CoR) from the Reserve Bank."
-    },
-    {
-      "title": "Act only as an intermediary",
-      "plain": "Do not take deposits, lend on your own, give credit guarantees, allow secured loans, hold lenders' or borrowers' funds on your balance sheet, or allow money to flow abroad. Lenders bear all losses.",
-      "paras": ["22"],
-      "due": null,
-      "priority": "High",
-      "quote": "(4) not provide or arrange any credit enhancement or credit guarantee. An NBFC-P2P shall not assume any credit risk, either directly or indirectly, arising out of transactions carried out on its platform."
-    },
-    {
-      "title": "Store all data in India",
-      "plain": "Store and process all data about the platform's activities and participants on hardware located in India.",
-      "paras": ["22"],
-      "due": null,
-      "priority": "Medium",
-      "quote": "(10) store and process all data relating to its activities and participants on hardware located within India;"
-    },
-    {
-      "title": "Keep leverage ratio at two or less",
-      "plain": "Keep outside liabilities at no more than twice owned funds. Customers' money on the platform does not count as a liability.",
-      "paras": ["25"],
-      "due": null,
-      "priority": "Medium",
-      "quote": "An NBFC-P2P shall maintain a Leverage Ratio not exceeding two."
-    },
-    {
-      "title": "Enforce lender and borrower exposure caps",
-      "plain": "Apply the caps of 50 lakh rupees per lender, 10 lakh rupees per borrower, 50,000 rupees per lender to one borrower and 36 months tenure, and take a certificate from each participant that they keep to them. Lenders above 10 lakh rupees must give a CA net worth certificate.",
-      "paras": ["26", "27", "28", "29", "30"],
-      "due": null,
-      "priority": "High",
-      "quote": "The aggregate loans taken by a borrower at any point of time, across all NBFC-P2Ps, shall be subject to a cap of ₹10,00,000/-."
-    },
-    {
-      "title": "Disburse only after matching and signed contracts",
-      "plain": "Disburse a loan only after lenders and borrowers are matched under the Board policy, each lender approves the borrower and everyone signs the loan contract.",
-      "paras": ["34"],
-      "due": null,
-      "priority": "High",
-      "quote": "No loan shall be disbursed unless the lenders and the borrowers have been matched / mapped as per the board approved policy framed in terms of sub-paragraph (3) of paragraph 32, the individual lender(s) have approved the individual recipient(s) of the loan, and all concerned participants have signed the loan contract."
-    },
-    {
-      "title": "Fixed, upfront fees",
-      "plain": "Disclose fees at the time of lending. Fees must be a fixed amount or fixed share of the principal and cannot depend on whether the borrower repays.",
-      "paras": ["35"],
-      "due": null,
-      "priority": "Medium",
-      "quote": "The fees shall be a fixed amount or a fixed proportion of the principal amount involved in the lending transaction. The fees shall not be dependent upon the repayment by the borrower(s)."
-    },
-    {
-      "title": "Use two escrow accounts and clear funds by T+1",
-      "plain": "Move all money through a lenders' escrow and a borrowers' escrow account run by a bank promoted trustee, never in cash, and do not let funds stay in escrow beyond T+1 bank working day.",
-      "paras": ["37", "38"],
-      "due": "Within T+1 bank working day of receipt",
-      "priority": "High",
-      "quote": "The funds transferred into the Lenders’ Escrow Account and Borrowers’ Escrow Account shall not remain in these Escrow Accounts for a period exceeding ‘T+1’ day, where ‘T’ is the date on which the funds are received in these Escrow Accounts."
-    },
-    {
-      "title": "Disclose portfolio performance on the website",
-      "plain": "Publish on the website the credit scoring approach, data use, grievance process, monthly NPA share including lender losses, and the business model.",
-      "paras": ["40"],
-      "due": "Monthly",
-      "priority": "Medium",
-      "quote": "(iv) portfolio performance including share of non-performing assets (NPAs) on a monthly basis and segregation by age. It may be noted that such disclosures shall also include all losses borne by the lenders on principal or interest or both; and"
-    },
-    {
-      "title": "Take lender risk declarations and show the RBI caveat",
-      "plain": "Get each lender to declare they understand they may lose their entire principal, do not sell P2P as an investment with assured returns, and show the RBI caveat on the website and apps.",
-      "paras": ["46", "50"],
-      "due": null,
-      "priority": "High",
-      "quote": "An NBFC-P2P shall be required to obtain explicit declaration from the lenders stating that they have understood all the risks associated with the lending transactions and that the NBFC-P2P platform does not assure return of principal / payment of interest."
-    },
-    {
-      "title": "Resolve complaints within one month",
-      "plain": "Have a Board-approved grievance policy and dispose of complaints within one month. Show the Grievance Redressal Officer's details on the website.",
-      "paras": ["51", "52"],
-      "due": "Within one month of receiving the complaint",
-      "priority": "Medium",
-      "quote": "Complaints shall be handled / disposed of by the NBFC-P2P within such time and in such manner as provided for in its Board approved policy, but in any case, not beyond a period of one month from the date of receipt."
-    },
-    {
-      "title": "IS audit every two years",
-      "plain": "Get an external CISA-certified Information System audit at least once in two years and send the report to the RBI Regional Office within one month.",
-      "paras": ["57"],
-      "due": "Report within one month of the auditor's report",
-      "priority": "Medium",
-      "quote": "Information System Audit of the internal systems and processes shall be in place and shall be conducted at least once in two years by CISA certified external auditors."
-    },
-    {
-      "title": "Report director changes and fit and proper status",
-      "plain": "Certify to RBI half-yearly that directors are fit and proper, and report any change of directors or key management within 15 days.",
-      "paras": ["63"],
-      "due": "Half-yearly, and within 15 days of a change",
-      "priority": "Medium",
-      "quote": "(1) ensure that Directors meet the fit and proper criteria at the time of their appointment and on an ongoing basis, certify and inform the same to the Reserve Bank on a half-yearly basis;"
-    },
-    {
-      "title": "Prior RBI approval for 26 percent holding",
-      "plain": "Get RBI's prior written permission before any share allotment that takes a person or group to 26 percent or more, or any change that gives the right to nominate a director.",
-      "paras": ["67"],
-      "due": null,
-      "priority": "High",
-      "quote": "(1) any allotment of shares which will take the aggregate holding of an individual or group to equivalent of 26 per cent and more of the paid-up capital of the NBFC-P2P;"
-    },
-    {
-      "title": "Quarterly statements to RBI",
-      "plain": "Within 15 days after each quarter, send RBI the loan numbers, escrow balances, complaint numbers and the leverage ratio.",
-      "paras": ["75"],
-      "due": "Within 15 days after each quarter",
-      "priority": "High",
-      "quote": "The following quarterly statements shall be submitted to the aforesaid Regional Office within 15 days after the quarter to which these relate:"
-    }
-  ],
-  "penalties": [
-    {
-      "text": "RBI may cancel the platform's Certificate of Registration if it stops the business, breaks a condition of registration, fails to comply with RBI directions, or does not keep accounts or produce its books when asked.",
-      "paras": ["20"]
-    },
-    {
-      "text": "RBI may tell the platform to remove a director it finds not fit and proper, and the platform must do so.",
-      "paras": ["64"]
-    }
-  ]
+ "code": "md-12934",
+ "summary": [
+  "This direction covers NBFC-P2P companies, which run online platforms that connect individual lenders with borrowers.",
+  "A P2P platform needs RBI registration and at least 2 crore rupees of net owned fund, and it always stays in the Base Layer.",
+  "The platform is only a middleman: it cannot take deposits, lend its own money, guarantee loans, allow secured loans or hold participants' money on its own books.",
+  "Money must move only through two bank escrow accounts run by a bank promoted trustee, and funds cannot stay there longer than T+1 bank working day.",
+  "Exposure caps apply: 50 lakh rupees per lender across all platforms, 10 lakh rupees per borrower, 50,000 rupees from one lender to one borrower, and loans up to 36 months.",
+  "The platform must disclose borrower risk, fees and portfolio losses, take a risk declaration from lenders, settle complaints within one month and file quarterly statements with RBI."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Get RBI registration and 2 crore rupees net owned fund",
+   "plain": "Do not run a P2P platform without a Certificate of Registration from RBI, and keep net owned fund of at least 2 crore rupees.",
+   "paras": [
+    "12",
+    "13"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "No NBFC-P2P shall commence or carry on the business of a Peer to Peer Lending Platform without obtaining a Certificate of Registration (CoR) from the Reserve Bank."
+  },
+  {
+   "title": "Act only as an intermediary",
+   "plain": "Do not take deposits, lend on your own, give credit guarantees, allow secured loans, hold lenders' or borrowers' funds on your balance sheet, or allow money to flow abroad. Lenders bear all losses.",
+   "paras": [
+    "22"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(4) not provide or arrange any credit enhancement or credit guarantee. An NBFC-P2P shall not assume any credit risk, either directly or indirectly, arising out of transactions carried out on its platform."
+  },
+  {
+   "title": "Store all data in India",
+   "plain": "Store and process all data about the platform's activities and participants on hardware located in India.",
+   "paras": [
+    "22"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(10) store and process all data relating to its activities and participants on hardware located within India"
+  },
+  {
+   "title": "Keep leverage ratio at two or less",
+   "plain": "Keep outside liabilities at no more than twice owned funds. Customers' money on the platform does not count as a liability.",
+   "paras": [
+    "25"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An NBFC-P2P shall maintain a Leverage Ratio not exceeding two."
+  },
+  {
+   "title": "Enforce lender and borrower exposure caps",
+   "plain": "Apply the caps of 50 lakh rupees per lender, 10 lakh rupees per borrower, 50,000 rupees per lender to one borrower and 36 months tenure, and take a certificate from each participant that they keep to them. Lenders above 10 lakh rupees must give a CA net worth certificate.",
+   "paras": [
+    "26",
+    "27",
+    "28",
+    "29",
+    "30"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The aggregate loans taken by a borrower at any point of time, across all NBFC-P2Ps, shall be subject to a cap of ₹10,00,000/-."
+  },
+  {
+   "title": "Disburse only after matching and signed contracts",
+   "plain": "Disburse a loan only after lenders and borrowers are matched under the Board policy, each lender approves the borrower and everyone signs the loan contract.",
+   "paras": [
+    "34"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "No loan shall be disbursed unless the lenders and the borrowers have been matched / mapped as per the board approved policy framed in terms of sub-paragraph (3) of paragraph 32, the individual lender(s) have approved the individual recipient(s) of the loan, and all concerned participants have signed the loan contract."
+  },
+  {
+   "title": "Fixed, upfront fees",
+   "plain": "Disclose fees at the time of lending. Fees must be a fixed amount or fixed share of the principal and cannot depend on whether the borrower repays.",
+   "paras": [
+    "35"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The fees shall be a fixed amount or a fixed proportion of the principal amount involved in the lending transaction. The fees shall not be dependent upon the repayment by the borrower(s)."
+  },
+  {
+   "title": "Use two escrow accounts and clear funds by T+1",
+   "plain": "Move all money through a lenders' escrow and a borrowers' escrow account run by a bank promoted trustee, never in cash, and do not let funds stay in escrow beyond T+1 bank working day.",
+   "paras": [
+    "37",
+    "38"
+   ],
+   "due": "Within T+1 bank working day of receipt",
+   "priority": "High",
+   "quote": "The funds transferred into the Lenders’ Escrow Account and Borrowers’ Escrow Account shall not remain in these Escrow Accounts for a period exceeding ‘T+1’ day, where ‘T’ is the date on which the funds are received in these Escrow Accounts."
+  },
+  {
+   "title": "Disclose portfolio performance on the website",
+   "plain": "Publish on the website the credit scoring approach, data use, grievance process, monthly NPA share including lender losses, and the business model.",
+   "paras": [
+    "40"
+   ],
+   "due": "Monthly",
+   "priority": "Medium",
+   "quote": "(iv) portfolio performance including share of non-performing assets (NPAs) on a monthly basis and segregation by age. It may be noted that such disclosures shall also include all losses borne by the lenders on principal or interest or both"
+  },
+  {
+   "title": "Take lender risk declarations and show the RBI caveat",
+   "plain": "Get each lender to declare they understand they may lose their entire principal, do not sell P2P as an investment with assured returns, and show the RBI caveat on the website and apps.",
+   "paras": [
+    "46",
+    "50"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An NBFC-P2P shall be required to obtain explicit declaration from the lenders stating that they have understood all the risks associated with the lending transactions and that the NBFC-P2P platform does not assure return of principal / payment of interest."
+  },
+  {
+   "title": "Resolve complaints within one month",
+   "plain": "Have a Board-approved grievance policy and dispose of complaints within one month. Show the Grievance Redressal Officer's details on the website.",
+   "paras": [
+    "51",
+    "52"
+   ],
+   "due": "Within one month of receiving the complaint",
+   "priority": "Medium",
+   "quote": "Complaints shall be handled / disposed of by the NBFC-P2P within such time and in such manner as provided for in its Board approved policy, but in any case, not beyond a period of one month from the date of receipt."
+  },
+  {
+   "title": "IS audit every two years",
+   "plain": "Get an external CISA-certified Information System audit at least once in two years and send the report to the RBI Regional Office within one month.",
+   "paras": [
+    "57"
+   ],
+   "due": "Report within one month of the auditor's report",
+   "priority": "Medium",
+   "quote": "Information System Audit of the internal systems and processes shall be in place and shall be conducted at least once in two years by CISA certified external auditors."
+  },
+  {
+   "title": "Report director changes and fit and proper status",
+   "plain": "Certify to RBI half-yearly that directors are fit and proper, and report any change of directors or key management within 15 days.",
+   "paras": [
+    "63"
+   ],
+   "due": "Half-yearly, and within 15 days of a change",
+   "priority": "Medium",
+   "quote": "(1) ensure that Directors meet the fit and proper criteria at the time of their appointment and on an ongoing basis, certify and inform the same to the Reserve Bank on a half-yearly basis"
+  },
+  {
+   "title": "Prior RBI approval for 26 percent holding",
+   "plain": "Get RBI's prior written permission before any share allotment that takes a person or group to 26 percent or more, or any change that gives the right to nominate a director.",
+   "paras": [
+    "67"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(1) any allotment of shares which will take the aggregate holding of an individual or group to equivalent of 26 per cent and more of the paid-up capital of the NBFC-P2P"
+  },
+  {
+   "title": "Quarterly statements to RBI",
+   "plain": "Within 15 days after each quarter, send RBI the loan numbers, escrow balances, complaint numbers and the leverage ratio.",
+   "paras": [
+    "75"
+   ],
+   "due": "Within 15 days after each quarter",
+   "priority": "High",
+   "quote": "The following quarterly statements shall be submitted to the aforesaid Regional Office within 15 days after the quarter to which these relate"
+  }
+ ],
+ "penalties": [
+  {
+   "text": "RBI may cancel the platform's Certificate of Registration if it stops the business, breaks a condition of registration, fails to comply with RBI directions, or does not keep accounts or produce its books when asked.",
+   "paras": [
+    "20"
+   ]
+  },
+  {
+   "text": "RBI may tell the platform to remove a director it finds not fit and proper, and the platform must do so.",
+   "paras": [
+    "64"
+   ]
+  }
+ ]
 }

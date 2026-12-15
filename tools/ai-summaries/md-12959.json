@@ -1,174 +1,242 @@
 {
-  "code": "md-12959",
-  "summary": [
-    "This direction sets how much capital an NBFC must hold against the risk in its assets, what counts as capital, and how each asset is risk weighted.",
-    "It applies to deposit taking NBFCs, ICCs, factors, IFCs, IDF-NBFCs and MFIs by layer, and only some paragraphs apply to HFCs, mortgage guarantee companies, CICs and standalone primary dealers. P2P platforms, account aggregators, NOFHCs, Type I NBFCs and base layer NBFCs without public funds are left out.",
-    "Middle layer NBFCs and above need total capital of at least 15 per cent of risk weighted assets with Tier 1 of at least 10 per cent, upper layer NBFCs also need 9 per cent common equity, gold loan NBFCs need 15 and 12 per cent, and base layer NBFCs keep leverage at seven times or less.",
-    "It also lists the deductions from capital, the risk weight for each kind of asset and off balance sheet item, the treatment of securitisation and credit default swaps, and an internal capital assessment for middle layer NBFCs and above."
-  ],
-  "whatChanged": "From March 10, 2026 owned fund may include quarterly profits that the auditors have reviewed, reduced by a share of the average dividend. From April 1, 2026 the risk weights for loans to high quality infrastructure projects were changed. From June 16, 2026 loans guaranteed under the Emergency Credit Line Guarantee Scheme 5.0 get zero risk weight on 75 per cent of the guaranteed part. From July 1, 2026 Type I NBFCs are no longer covered.",
-  "obligations": [
-    {
-      "title": "Keep the minimum capital ratios for your layer at all times",
-      "plain": "Middle layer and above: CRAR of 15 per cent and Tier 1 of 10 per cent of risk weighted assets, with Tier 2 no more than Tier 1. Upper layer also needs CET1 of 9 per cent. Top layer gets higher requirements from RBI.",
-      "paras": ["6(2)", "6(3)", "6(4)", "6(5)"],
-      "due": null,
-      "priority": "High",
-      "quote": "An NBFC – ML and above shall maintain a minimum CRAR of 15 per cent of the aggregate RWAs. The Tier 2 capital of the NBFC, at any point of time, shall not exceed 100 per cent of Tier 1 capital."
-    },
-    {
-      "title": "Hold higher capital if you mainly lend against gold jewellery",
-      "plain": "If gold loans are half or more of financial assets, keep Tier 1 at 12 per cent and CRAR at 15 per cent of risk weighted assets.",
-      "paras": ["4(8)", "6(1)"],
-      "due": null,
-      "priority": "High",
-      "quote": "An NBFC primarily engaged in lending against gold jewellery shall maintain a minimum Tier 1 capital and Capital to Risk-weighted Asset Ratio (CRAR) of 12 per cent and 15 per cent respectively of the aggregate Risk Weighted Assets (RWAs)."
-    },
-    {
-      "title": "Keep base layer leverage at seven times or less",
-      "plain": "Total outside liabilities divided by owned fund may not exceed seven for a base layer NBFC.",
-      "paras": ["4(7)", "17"],
-      "due": null,
-      "priority": "High",
-      "quote": "The leverage ratio of an NBFC - BL shall not be more than seven at any point of time."
-    },
-    {
-      "title": "Count only allowed items in CET1 and owned fund",
-      "plain": "Use paid up equity, premiums, statutory and free reserves and retained earnings. Revaluation reserves count at a 55 per cent discount with two valuers every three years, and current year profits only if audited or reviewed.",
-      "paras": ["7", "9"],
-      "due": null,
-      "priority": "High",
-      "quote": "Profits in current financial year may be included on a quarterly basis if it has been audited or subject to limited review by the statutory auditors of the NBFC."
-    },
-    {
-      "title": "Make the required deductions from capital",
-      "plain": "Deduct goodwill and intangibles, deferred tax assets, investments in your own shares, pension fund assets, and investments in and loans to group companies and other NBFCs above 10 per cent of owned fund. Impairment reserve does not count.",
-      "paras": ["8", "10", "14"],
-      "due": null,
-      "priority": "High",
-      "quote": "Goodwill and all other intangible assets shall be deducted from CET1 capital."
-    },
-    {
-      "title": "Deduct AIF subordinated units, co-lending gains and DLG",
-      "plain": "Deduct subordinated units of AIFs, unrealised profit on co-lending until the loans mature, and the full outstanding default loss guarantee you have given.",
-      "paras": ["15"],
-      "due": null,
-      "priority": "High",
-      "quote": "if an NBFC is the Default Loss Guarantee (DLG) provider, it shall deduct the full amount of DLG, which is outstanding, from its capital."
-    },
-    {
-      "title": "Issue perpetual debt only on the set terms",
-      "plain": "PDI must be rupee denominated, perpetual, at least ₹5 lakh per investor, callable only after 10 years with RBI approval, stepped up once by at most 100 bps, and must defer interest if CRAR falls below the minimum. It counts in Tier 1 only up to 15 per cent. Base layer NBFCs cannot count PDI.",
-      "paras": ["10", "11", "12"],
-      "due": null,
-      "priority": "Medium",
-      "quote": "PDI shall be eligible to be treated as Tier 1 capital up to 15 per cent of total Tier 1 capital as on March 31 of previous year after deduction of goodwill and other intangible assets but before the deduction of investments."
-    },
-    {
-      "title": "Report and disclose each perpetual debt issue",
-      "plain": "Send RBI's Regional Office the issue details and offer document after each issue, report every use of the lock-in clause, lend nothing against your own PDI, and disclose PDI raised and unpaid interest in the annual report.",
-      "paras": ["12(8)", "12(12)", "12(14)", "12(15)"],
-      "due": "Soon after each issue",
-      "priority": "Medium",
-      "quote": "A non-deposit taking NBFC issuing PDI shall submit a report to the Regional Office of Department of Supervision of the Reserve Bank under whose jurisdiction it is registered giving details of the debt raised, including the terms of issue together with a copy of the offer document soon after the issue is completed;"
-    },
-    {
-      "title": "Count Tier 2 capital within its limits",
-      "plain": "Tier 2 may include non-convertible preference shares, discounted revaluation reserves, general provisions up to 1.25 per cent of risk weighted assets, hybrid debt and subordinated debt discounted by remaining maturity and capped at half of Tier 1.",
-      "paras": ["13"],
-      "due": null,
-      "priority": "Medium",
-      "quote": "General provisions (including that for Standard Assets) and loss reserves to the extent these are not attributable to actual diminution in value or identifiable potential loss in any specific asset and are available to meet unexpected losses, to the extent of 1.25 per cent of RWAs;"
-    },
-    {
-      "title": "Apply the Ind AS rules when working out capital",
-      "plain": "Leave out net unrealised fair value gains but count losses, ignore own credit risk and cash flow hedge reserves, count 12 month ECL in Tier 2, and reduce lifetime ECL from risk weighted assets.",
-      "paras": ["16"],
-      "due": null,
-      "priority": "Medium",
-      "quote": "Any net unrealised gains arising on fair valuation of financial instruments, including such gains arising on transition to Ind AS, shall not be included in owned fund and CET1 capital whereas all such net losses shall be considered."
-    },
-    {
-      "title": "Risk weight every asset using the RBI table",
-      "plain": "Apply the set weights, for example 0 per cent for cash and government securities, 100 per cent for most loans and shares, and 125 per cent for consumer credit and credit card receivables.",
-      "paras": ["18(1)", "18(2)"],
-      "due": null,
-      "priority": "High",
-      "quote": "The value of each on balance sheet asset / item shall be multiplied with applicable risk weights to arrive at risk-adjusted value of on balance sheet assets / items."
-    },
-    {
-      "title": "Use zero risk weight on credit guarantees only on the set terms",
-      "plain": "Loans guaranteed by CGTMSE, CRGFTLIH and NCGTC schemes get zero risk weight only up to the claim the scheme will really pay. First loss you bear is deducted from capital.",
-      "paras": ["18(2)(iv)", "18(2)(iv)(f)"],
-      "due": null,
-      "priority": "Medium",
-      "quote": "Where the terms of the guarantee schemes restrict the maximum permissible claims through features like specified extent of guarantee coverage, clause on first loss absorption by member lending institutions (MLI), payout cap, etc., the zero percent risk weight shall be restricted to the maximum permissible claim and the residual exposure shall be subjected to risk weight as applicable to the counterparty in terms of extant regulations."
-    },
-    {
-      "title": "Convert off balance sheet items and derivatives into exposure",
-      "plain": "Multiply guarantees, commitments and similar items by the set credit conversion factors, measure derivatives by the current exposure method, and recognise netting only with legal opinions and no walkaway clauses.",
-      "paras": ["18(3)", "18(4)", "18(7)", "18(8)", "18(9)"],
-      "due": null,
-      "priority": "Medium",
-      "quote": "The notional amount of an off-balance sheet transaction shall be converted into a credit equivalent amount, by multiplying the notional amount with the specified CCF or by applying the current exposure method;"
-    },
-    {
-      "title": "Hold capital for partial credit enhancement you provide",
-      "plain": "Keep capital on the PCE amount, monitor the bond rating, and hold full capital for the PCE if the bond's own rating falls below BBB minus.",
-      "paras": ["18(6)"],
-      "due": null,
-      "priority": "Medium",
-      "quote": "In situations where the pre-enhanced rating of the bond slips below investment grade (BBB minus), full capital to the extent of PCE provided shall be maintained."
-    },
-    {
-      "title": "Hold capital against every securitisation exposure",
-      "plain": "Keep capital on all securitisation exposures, deduct gains on sale until maturity, keep sold assets on your books unless the derecognition conditions and a legal opinion are met, use SEC-ERBA, and hold capital equal to the exposure if unrated.",
-      "paras": ["19", "27", "28", "29"],
-      "due": null,
-      "priority": "High",
-      "quote": "An NBFC shall apply Securitisation External Ratings Based approach (SEC-ERBA) for calculation of RWA for credit risk of securitisation exposures. For unrated securitisation exposures, an NBFC shall maintain capital charge equal to the actual exposure."
-    },
-    {
-      "title": "Use credit default swaps only to buy protection on bonds you hold",
-      "plain": "NBFCs may only buy CDS to hedge corporate bonds they hold, never sell protection. Contracts must meet the operational conditions, and protection is cut for maturity mismatch and lost under three months.",
-      "paras": ["18(11)", "52", "53"],
-      "due": null,
-      "priority": "Medium",
-      "quote": "It shall not sell protection and hence shall not enter into short positions in the CDS contracts."
-    },
-    {
-      "title": "Report quarterly any exposure above limits due to protection",
-      "plain": "Each quarter, tell RBI's Regional Office of total exposure to any borrower above the normal single or group limit because of CDS, guarantees or other risk transfer.",
-      "paras": ["53(7)"],
-      "due": "Quarterly",
-      "priority": "Medium",
-      "quote": "On a quarterly basis, an NBFC shall report ‘total exposure’ in all cases where it has assumed exposures against borrowers in excess of the normal single / group exposure limits due to the credit protections obtained by it through CDS, guarantees or any other permitted instruments of credit risk transfer, to the Regional Office of Department of Supervision of the Reserve Bank where it is registered."
-    },
-    {
-      "title": "Run an internal capital adequacy assessment",
-      "plain": "Middle layer NBFCs and above must assess their own capital needs for credit, market, operational and other risks under a Board approved method suited to their size.",
-      "paras": ["54"],
-      "due": null,
-      "priority": "High",
-      "quote": "An NBFC shall make a thorough internal assessment of the need for capital, commensurate with the risks in its business."
-    }
-  ],
-  "penalties": [
-    {
-      "text": "Securitisation exposures outside these rules need capital equal to the full exposure and face supervisory scrutiny and action.",
-      "paras": ["26"]
-    },
-    {
-      "text": "If interest on perpetual debt would push CRAR below the minimum, the interest must be deferred.",
-      "paras": ["12(8)"]
-    },
-    {
-      "text": "Exposure above the single or group borrower limit because of credit protection is risk weighted at 667 per cent.",
-      "paras": ["53(5)(iii)"]
-    },
-    {
-      "text": "Penalties and proceedings under the older repealed rules still apply as if those rules had not been repealed.",
-      "paras": ["56"]
-    }
-  ]
+ "code": "md-12959",
+ "summary": [
+  "This direction sets how much capital an NBFC must hold against the risk in its assets, what counts as capital, and how each asset is risk weighted.",
+  "It applies to deposit taking NBFCs, ICCs, factors, IFCs, IDF-NBFCs and MFIs by layer, and only some paragraphs apply to HFCs, mortgage guarantee companies, CICs and standalone primary dealers. P2P platforms, account aggregators, NOFHCs, Type I NBFCs and base layer NBFCs without public funds are left out.",
+  "Middle layer NBFCs and above need total capital of at least 15 per cent of risk weighted assets with Tier 1 of at least 10 per cent, upper layer NBFCs also need 9 per cent common equity, gold loan NBFCs need 15 and 12 per cent, and base layer NBFCs keep leverage at seven times or less.",
+  "It also lists the deductions from capital, the risk weight for each kind of asset and off balance sheet item, the treatment of securitisation and credit default swaps, and an internal capital assessment for middle layer NBFCs and above."
+ ],
+ "whatChanged": "From March 10, 2026 owned fund may include quarterly profits that the auditors have reviewed, reduced by a share of the average dividend. From April 1, 2026 the risk weights for loans to high quality infrastructure projects were changed. From June 16, 2026 loans guaranteed under the Emergency Credit Line Guarantee Scheme 5.0 get zero risk weight on 75 per cent of the guaranteed part. From July 1, 2026 Type I NBFCs are no longer covered.",
+ "obligations": [
+  {
+   "title": "Keep the minimum capital ratios for your layer at all times",
+   "plain": "Middle layer and above: CRAR of 15 per cent and Tier 1 of 10 per cent of risk weighted assets, with Tier 2 no more than Tier 1. Upper layer also needs CET1 of 9 per cent. Top layer gets higher requirements from RBI.",
+   "paras": [
+    "6(2)",
+    "6(3)",
+    "6(4)",
+    "6(5)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An NBFC – ML and above shall maintain a minimum CRAR of 15 per cent of the aggregate RWAs. The Tier 2 capital of the NBFC, at any point of time, shall not exceed 100 per cent of Tier 1 capital."
+  },
+  {
+   "title": "Hold higher capital if you mainly lend against gold jewellery",
+   "plain": "If gold loans are half or more of financial assets, keep Tier 1 at 12 per cent and CRAR at 15 per cent of risk weighted assets.",
+   "paras": [
+    "4(8)",
+    "6(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An NBFC primarily engaged in lending against gold jewellery shall maintain a minimum Tier 1 capital and Capital to Risk-weighted Asset Ratio (CRAR) of 12 per cent and 15 per cent respectively of the aggregate Risk Weighted Assets (RWAs)."
+  },
+  {
+   "title": "Keep base layer leverage at seven times or less",
+   "plain": "Total outside liabilities divided by owned fund may not exceed seven for a base layer NBFC.",
+   "paras": [
+    "4(7)",
+    "17"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The leverage ratio of an NBFC - BL shall not be more than seven at any point of time."
+  },
+  {
+   "title": "Count only allowed items in CET1 and owned fund",
+   "plain": "Use paid up equity, premiums, statutory and free reserves and retained earnings. Revaluation reserves count at a 55 per cent discount with two valuers every three years, and current year profits only if audited or reviewed.",
+   "paras": [
+    "7",
+    "9"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Profits in current financial year may be included on a quarterly basis if it has been audited or subject to limited review by the statutory auditors of the NBFC."
+  },
+  {
+   "title": "Make the required deductions from capital",
+   "plain": "Deduct goodwill and intangibles, deferred tax assets, investments in your own shares, pension fund assets, and investments in and loans to group companies and other NBFCs above 10 per cent of owned fund. Impairment reserve does not count.",
+   "paras": [
+    "8",
+    "10",
+    "14"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Goodwill and all other intangible assets shall be deducted from CET1 capital."
+  },
+  {
+   "title": "Deduct AIF subordinated units, co-lending gains and DLG",
+   "plain": "Deduct subordinated units of AIFs, unrealised profit on co-lending until the loans mature, and the full outstanding default loss guarantee you have given.",
+   "paras": [
+    "15"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "if an NBFC is the Default Loss Guarantee (DLG) provider, it shall deduct the full amount of DLG, which is outstanding, from its capital."
+  },
+  {
+   "title": "Issue perpetual debt only on the set terms",
+   "plain": "PDI must be rupee denominated, perpetual, at least ₹5 lakh per investor, callable only after 10 years with RBI approval, stepped up once by at most 100 bps, and must defer interest if CRAR falls below the minimum. It counts in Tier 1 only up to 15 per cent. Base layer NBFCs cannot count PDI.",
+   "paras": [
+    "10",
+    "11",
+    "12"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "PDI shall be eligible to be treated as Tier 1 capital up to 15 per cent of total Tier 1 capital as on March 31 of previous year after deduction of goodwill and other intangible assets but before the deduction of investments."
+  },
+  {
+   "title": "Report and disclose each perpetual debt issue",
+   "plain": "Send RBI's Regional Office the issue details and offer document after each issue, report every use of the lock-in clause, lend nothing against your own PDI, and disclose PDI raised and unpaid interest in the annual report.",
+   "paras": [
+    "12(8)",
+    "12(12)",
+    "12(14)",
+    "12(15)"
+   ],
+   "due": "Soon after each issue",
+   "priority": "Medium",
+   "quote": "A non-deposit taking NBFC issuing PDI shall submit a report to the Regional Office of Department of Supervision of the Reserve Bank under whose jurisdiction it is registered giving details of the debt raised, including the terms of issue together with a copy of the offer document soon after the issue is completed"
+  },
+  {
+   "title": "Count Tier 2 capital within its limits",
+   "plain": "Tier 2 may include non-convertible preference shares, discounted revaluation reserves, general provisions up to 1.25 per cent of risk weighted assets, hybrid debt and subordinated debt discounted by remaining maturity and capped at half of Tier 1.",
+   "paras": [
+    "13"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "General provisions (including that for Standard Assets) and loss reserves to the extent these are not attributable to actual diminution in value or identifiable potential loss in any specific asset and are available to meet unexpected losses, to the extent of 1.25 per cent of RWAs"
+  },
+  {
+   "title": "Apply the Ind AS rules when working out capital",
+   "plain": "Leave out net unrealised fair value gains but count losses, ignore own credit risk and cash flow hedge reserves, count 12 month ECL in Tier 2, and reduce lifetime ECL from risk weighted assets.",
+   "paras": [
+    "16"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Any net unrealised gains arising on fair valuation of financial instruments, including such gains arising on transition to Ind AS, shall not be included in owned fund and CET1 capital whereas all such net losses shall be considered."
+  },
+  {
+   "title": "Risk weight every asset using the RBI table",
+   "plain": "Apply the set weights, for example 0 per cent for cash and government securities, 100 per cent for most loans and shares, and 125 per cent for consumer credit and credit card receivables.",
+   "paras": [
+    "18(1)",
+    "18(2)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The value of each on balance sheet asset / item shall be multiplied with applicable risk weights to arrive at risk-adjusted value of on balance sheet assets / items."
+  },
+  {
+   "title": "Use zero risk weight on credit guarantees only on the set terms",
+   "plain": "Loans guaranteed by CGTMSE, CRGFTLIH and NCGTC schemes get zero risk weight only up to the claim the scheme will really pay. First loss you bear is deducted from capital.",
+   "paras": [
+    "18(2)(iv)",
+    "18(2)(iv)(f)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Where the terms of the guarantee schemes restrict the maximum permissible claims through features like specified extent of guarantee coverage, clause on first loss absorption by member lending institutions (MLI), payout cap, etc., the zero percent risk weight shall be restricted to the maximum permissible claim and the residual exposure shall be subjected to risk weight as applicable to the counterparty in terms of extant regulations."
+  },
+  {
+   "title": "Convert off balance sheet items and derivatives into exposure",
+   "plain": "Multiply guarantees, commitments and similar items by the set credit conversion factors, measure derivatives by the current exposure method, and recognise netting only with legal opinions and no walkaway clauses.",
+   "paras": [
+    "18(3)",
+    "18(4)",
+    "18(7)",
+    "18(8)",
+    "18(9)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The notional amount of an off-balance sheet transaction shall be converted into a credit equivalent amount, by multiplying the notional amount with the specified CCF or by applying the current exposure method"
+  },
+  {
+   "title": "Hold capital for partial credit enhancement you provide",
+   "plain": "Keep capital on the PCE amount, monitor the bond rating, and hold full capital for the PCE if the bond's own rating falls below BBB minus.",
+   "paras": [
+    "18(6)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In situations where the pre-enhanced rating of the bond slips below investment grade (BBB minus), full capital to the extent of PCE provided shall be maintained."
+  },
+  {
+   "title": "Hold capital against every securitisation exposure",
+   "plain": "Keep capital on all securitisation exposures, deduct gains on sale until maturity, keep sold assets on your books unless the derecognition conditions and a legal opinion are met, use SEC-ERBA, and hold capital equal to the exposure if unrated.",
+   "paras": [
+    "19",
+    "27",
+    "28",
+    "29"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An NBFC shall apply Securitisation External Ratings Based approach (SEC-ERBA) for calculation of RWA for credit risk of securitisation exposures. For unrated securitisation exposures, an NBFC shall maintain capital charge equal to the actual exposure."
+  },
+  {
+   "title": "Use credit default swaps only to buy protection on bonds you hold",
+   "plain": "NBFCs may only buy CDS to hedge corporate bonds they hold, never sell protection. Contracts must meet the operational conditions, and protection is cut for maturity mismatch and lost under three months.",
+   "paras": [
+    "18(11)",
+    "52",
+    "53"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "It shall not sell protection and hence shall not enter into short positions in the CDS contracts."
+  },
+  {
+   "title": "Report quarterly any exposure above limits due to protection",
+   "plain": "Each quarter, tell RBI's Regional Office of total exposure to any borrower above the normal single or group limit because of CDS, guarantees or other risk transfer.",
+   "paras": [
+    "53(7)"
+   ],
+   "due": "Quarterly",
+   "priority": "Medium",
+   "quote": "On a quarterly basis, an NBFC shall report ‘total exposure’ in all cases where it has assumed exposures against borrowers in excess of the normal single / group exposure limits due to the credit protections obtained by it through CDS, guarantees or any other permitted instruments of credit risk transfer, to the Regional Office of Department of Supervision of the Reserve Bank where it is registered."
+  },
+  {
+   "title": "Run an internal capital adequacy assessment",
+   "plain": "Middle layer NBFCs and above must assess their own capital needs for credit, market, operational and other risks under a Board approved method suited to their size.",
+   "paras": [
+    "54"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An NBFC shall make a thorough internal assessment of the need for capital, commensurate with the risks in its business."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "Securitisation exposures outside these rules need capital equal to the full exposure and face supervisory scrutiny and action.",
+   "paras": [
+    "26"
+   ]
+  },
+  {
+   "text": "If interest on perpetual debt would push CRAR below the minimum, the interest must be deferred.",
+   "paras": [
+    "12(8)"
+   ]
+  },
+  {
+   "text": "Exposure above the single or group borrower limit because of credit protection is risk weighted at 667 per cent.",
+   "paras": [
+    "53(5)(iii)"
+   ]
+  },
+  {
+   "text": "Penalties and proceedings under the older repealed rules still apply as if those rules had not been repealed.",
+   "paras": [
+    "56"
+   ]
+  }
+ ]
 }

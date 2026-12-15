@@ -1,57 +1,70 @@
 {
-  "code": "md-12963",
-  "summary": [
-    "This direction sets when an NBFC needs RBI's no objection or prior approval for a voluntary amalgamation, before it goes to the Tribunal.",
-    "It covers an NBFC merging with another NBFC, an NBFC merging into a company RBI does not regulate, and such a company merging into an NBFC, and it applies to all NBFCs in all layers.",
-    "The scheme still needs the National Company Law Tribunal's approval under the Companies Act, but RBI's no objection or approval must come first, and the NBFC that ceases to exist must surrender its certificate of registration."
-  ],
-  "whatChanged": null,
-  "obligations": [
-    {
-      "title": "Get RBI's no objection or approval before going to the Tribunal",
-      "plain": "Seek RBI's no objection certificate or prior approval before approaching any Court or Tribunal for an amalgamation order.",
-      "paras": ["7"],
-      "due": "Before approaching the Tribunal",
-      "priority": "High",
-      "quote": "However, an NBFC shall seek No Objection Certificate (NOC) / prior approval of RBI before approaching any Court or Tribunal seeking orders for amalgamation as set out hereunder:"
-    },
-    {
-      "title": "NBFC with NBFC: both seek RBI's no objection",
-      "plain": "Both NBFCs seek RBI's no objection, and the NBFC that merges in surrenders its registration after the merger.",
-      "paras": ["7(1)"],
-      "due": null,
-      "priority": "High",
-      "quote": "Where an NBFC is proposed to be amalgamated with another NBFC, both the entities shall seek NOC of RBI and the amalgamated NBFC shall surrender its Certificate of Registration for cancellation post-amalgamation."
-    },
-    {
-      "title": "Get prior approval if the merger changes control, shares or board",
-      "plain": "The surviving NBFC needs RBI's prior approval if the merger changes its control, changes 26 per cent or more of its paid up equity, or changes more than 30 per cent of its directors other than independent directors.",
-      "paras": ["7(1)", "7(3)"],
-      "due": null,
-      "priority": "High",
-      "quote": "The amalgamating NBFC shall also seek prior approval of RBI if such an amalgamation satisfies any one or all of the conditions i.e., (i) change in its control as defined under clause (e) of sub-regulation (1) of regulation 2 of Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011, (ii) change in shareholding of 26 percent or more of the paid up equity capital, (iii) change in its management which would result in change in more than 30 percent of the directors (excluding independent directors)."
-    },
-    {
-      "title": "NBFC into a non-NBFC: get prior approval and surrender registration",
-      "plain": "The NBFC seeks RBI's prior approval and surrenders its registration after the merger. The surviving company applies for NBFC registration if it will meet the principal business criteria.",
-      "paras": ["7(2)"],
-      "due": null,
-      "priority": "High",
-      "quote": "Where an NBFC is proposed to be amalgamated with another entity (non-NBFC), the amalgamated NBFC shall seek prior approval of RBI and surrender its Certificate of Registration for cancellation post-amalgamation."
-    },
-    {
-      "title": "Non-NBFC into an NBFC: seek no objection and keep meeting the test",
-      "plain": "The NBFC seeks RBI's no objection, or prior approval where control, shares or board change, and must still meet the principal business criteria after the merger to keep its registration.",
-      "paras": ["7(3)"],
-      "due": null,
-      "priority": "High",
-      "quote": "Provided that the amalgamating NBFC shall continue to fulfil the Principal Business Criteria after amalgamation to be eligible to hold the Certificate of Registration as an NBFC as per the relevant guidelines / directions, as amended from time to time."
-    }
-  ],
-  "penalties": [
-    {
-      "text": "If the NBFC no longer meets the principal business criteria after the merger, it is not eligible to keep its certificate of registration.",
-      "paras": ["7(3)"]
-    }
-  ]
+ "code": "md-12963",
+ "summary": [
+  "This direction sets when an NBFC needs RBI's no objection or prior approval for a voluntary amalgamation, before it goes to the Tribunal.",
+  "It covers an NBFC merging with another NBFC, an NBFC merging into a company RBI does not regulate, and such a company merging into an NBFC, and it applies to all NBFCs in all layers.",
+  "The scheme still needs the National Company Law Tribunal's approval under the Companies Act, but RBI's no objection or approval must come first, and the NBFC that ceases to exist must surrender its certificate of registration."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Get RBI's no objection or approval before going to the Tribunal",
+   "plain": "Seek RBI's no objection certificate or prior approval before approaching any Court or Tribunal for an amalgamation order.",
+   "paras": [
+    "7"
+   ],
+   "due": "Before approaching the Tribunal",
+   "priority": "High",
+   "quote": "However, an NBFC shall seek No Objection Certificate (NOC) / prior approval of RBI before approaching any Court or Tribunal seeking orders for amalgamation"
+  },
+  {
+   "title": "NBFC with NBFC: both seek RBI's no objection",
+   "plain": "Both NBFCs seek RBI's no objection, and the NBFC that merges in surrenders its registration after the merger.",
+   "paras": [
+    "7(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Where an NBFC is proposed to be amalgamated with another NBFC, both the entities shall seek NOC of RBI and the amalgamated NBFC shall surrender its Certificate of Registration for cancellation post-amalgamation."
+  },
+  {
+   "title": "Get prior approval if the merger changes control, shares or board",
+   "plain": "The surviving NBFC needs RBI's prior approval if the merger changes its control, changes 26 per cent or more of its paid up equity, or changes more than 30 per cent of its directors other than independent directors.",
+   "paras": [
+    "7(1)",
+    "7(3)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The amalgamating NBFC shall also seek prior approval of RBI if such an amalgamation satisfies any one or all of the conditions i.e., (i) change in its control as defined under clause (e) of sub-regulation (1) of regulation 2 of Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011, (ii) change in shareholding of 26 percent or more of the paid up equity capital, (iii) change in its management which would result in change in more than 30 percent of the directors (excluding independent directors)."
+  },
+  {
+   "title": "NBFC into a non-NBFC: get prior approval and surrender registration",
+   "plain": "The NBFC seeks RBI's prior approval and surrenders its registration after the merger. The surviving company applies for NBFC registration if it will meet the principal business criteria.",
+   "paras": [
+    "7(2)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Where an NBFC is proposed to be amalgamated with another entity (non-NBFC), the amalgamated NBFC shall seek prior approval of RBI and surrender its Certificate of Registration for cancellation post-amalgamation."
+  },
+  {
+   "title": "Non-NBFC into an NBFC: seek no objection and keep meeting the test",
+   "plain": "The NBFC seeks RBI's no objection, or prior approval where control, shares or board change, and must still meet the principal business criteria after the merger to keep its registration.",
+   "paras": [
+    "7(3)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Provided that the amalgamating NBFC shall continue to fulfil the Principal Business Criteria after amalgamation to be eligible to hold the Certificate of Registration as an NBFC as per the relevant guidelines / directions, as amended from time to time."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "If the NBFC no longer meets the principal business criteria after the merger, it is not eligible to keep its certificate of registration.",
+   "paras": [
+    "7(3)"
+   ]
+  }
+ ]
 }

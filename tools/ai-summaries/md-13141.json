@@ -1,0 +1,249 @@
+{
+ "code": "md-13141",
+ "summary": [
+  "These directions set the Know Your Customer and anti-money laundering rules for commercial banks, under the Prevention of Money-Laundering Act and Rules.",
+  "They apply to commercial banks other than small finance banks, payments banks and local area banks, and to their branches and majority-owned subsidiaries abroad.",
+  "Each bank needs a Board-approved KYC policy covering customer acceptance, risk management, customer identification and transaction monitoring.",
+  "Customers must be identified and verified before an account opens, sorted into low, medium and high risk, and their KYC refreshed at least every 2, 8 or 10 years by risk.",
+  "Banks must keep records for at least five years, report to the Financial Intelligence Unit, upload KYC records to the central registry, and screen customers daily against sanctions lists.",
+  "From November 27, 2026 banks can place a debit hold on highly suspicious transactions or money mule accounts, but must follow strict notice, decision and police reporting timelines."
+ ],
+ "whatChanged": "Updated as on November 27, 2026. From December 29, 2025 a bank that downloads KYC records from the central registry need not verify identity and address again, if the records are current. From September 18, 2026 new wording was inserted in the definition of certified copy for non-resident Indians and persons of Indian origin. From October 1, 2026 risk policies can be approved by a Board committee under the Governance Amendment Directions 2026. From November 27, 2026 the Second Amendment Directions added definitions of debit hold, money mule and highly suspicious accounts, a new procedure for debit holds (para 68) and a five-year record rule for them.",
+ "obligations": [
+  {
+   "title": "Have a Board-approved KYC policy",
+   "plain": "Adopt a KYC policy approved by the Board or a delegated committee, covering customer acceptance, risk management, identification and monitoring.",
+   "paras": [
+    "6"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall have a KYC policy. The Board of Directors of the bank, or any committee to which the Board has delegated power, shall duly approve the KYC policy."
+  },
+  {
+   "title": "Run a money laundering and terrorist financing risk assessment every year",
+   "plain": "Assess and document money laundering and terrorist financing risks, review it at least once a year, and present the outcome to the Board or its committee.",
+   "paras": [
+    "10"
+   ],
+   "due": "At least annually",
+   "priority": "High",
+   "quote": "However, the bank shall review it at least annually."
+  },
+  {
+   "title": "Send quarterly KYC audit notes to the Audit Committee",
+   "plain": "Check KYC compliance through concurrent or internal audit and submit audit notes every quarter.",
+   "paras": [
+    "12"
+   ],
+   "due": "Every quarter",
+   "priority": "Medium",
+   "quote": "submission of quarterly audit notes and compliance to the Audit Committee."
+  },
+  {
+   "title": "Name a Designated Director and a Principal Officer",
+   "plain": "Appoint both, keep them as different people, and send their contact details to FIU-IND and RBI.",
+   "paras": [
+    "14",
+    "15"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall not nominate the Principal Officer as the 'Designated Director'."
+  },
+  {
+   "title": "Never open anonymous or benami accounts",
+   "plain": "Do not open accounts in anonymous, fictitious or benami names, or where due diligence cannot be done.",
+   "paras": [
+    "17"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "not open any account in an anonymous or fictitious / benami name."
+  },
+  {
+   "title": "Do not refuse an account without recording reasons",
+   "plain": "Customer acceptance must not shut out disadvantaged people, and every rejection needs a recorded reason.",
+   "paras": [
+    "18"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank shall not reject an application for onboarding or periodic updation of KYC without application of mind."
+  },
+  {
+   "title": "Sort customers into risk categories",
+   "plain": "Place every customer in low, medium or high risk, and keep the category confidential from the customer.",
+   "paras": [
+    "20"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall categorise customers into low, medium, and high-risk categories, based on its assessment and risk perception."
+  },
+  {
+   "title": "Identify walk-in customers at Rs 50,000 and above",
+   "plain": "Carry out customer identification for walk-in transactions of Rs 50,000 or more, including connected transactions.",
+   "paras": [
+    "21"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Carrying out transactions for a non-account-based customer, i.e., a walk-in customer, where the amount involved is equal to or exceeds ₹50,000, whether conducted as a single transaction or several transactions that appear to be connected."
+  },
+  {
+   "title": "Limit accounts opened by OTP e-KYC to one year",
+   "plain": "Accounts opened by Aadhaar OTP e-KYC cannot run beyond one year unless full identification or video KYC is done.",
+   "paras": [
+    "25"
+   ],
+   "due": "Within one year of opening",
+   "priority": "High",
+   "quote": "The bank shall not allow accounts, both deposit and borrowal, opened using OTP based e-KYC to operate for more than one year unless it carries out identification as per paragraph 23 or as per paragraphs 26 and 27 (V-CIP)."
+  },
+  {
+   "title": "Monitor transactions on an ongoing basis",
+   "plain": "Check that customer transactions fit what the bank knows about their business, risk profile and source of funds.",
+   "paras": [
+    "39"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall undertake ongoing due diligence of customers to ensure that their transactions are consistent with their knowledge about the customers, customers’ business and risk profile, the source of funds / wealth."
+  },
+  {
+   "title": "Refresh KYC every 2, 8 or 10 years by risk",
+   "plain": "Update KYC at least every two years for high risk, eight years for medium risk and ten years for low risk customers, with three advance notices and three reminders.",
+   "paras": [
+    "42"
+   ],
+   "due": "Every 2, 8 or 10 years by risk category",
+   "priority": "High",
+   "quote": "However, the bank shall carry out periodic updation at least once in every two years for high-risk customers, once in every eight years for medium risk customers and once in every 10 years for low-risk customers from the date of opening of the account / last KYC updation."
+  },
+  {
+   "title": "Apply extra checks to accounts opened without meeting the customer",
+   "plain": "Offer video KYC first, allow transactions only from the account-opening mobile number, treat these customers as high risk, and make the first transaction a credit from a KYC-compliant account.",
+   "paras": [
+    "44"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall categorise such customers as high-risk customers and shall subject accounts opened in non-face-to-face mode to enhanced monitoring until the identity of the customer is verified in face-to-face manner or through V-CIP."
+  },
+  {
+   "title": "Get senior management approval for politically exposed persons",
+   "plain": "Open or continue accounts of foreign politically exposed persons, their family and close associates only with senior management approval and enhanced monitoring.",
+   "paras": [
+    "45"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "the bank shall obtain approval to open an account for a PEP from the senior management"
+  },
+  {
+   "title": "Keep records for at least five years",
+   "plain": "Keep transaction records for five years from the transaction, and identification records for five years after the relationship ends.",
+   "paras": [
+    "50"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "maintain all necessary records of transactions between the bank and the customer, both domestic and international, for at least five years from the date of transaction"
+  },
+  {
+   "title": "Report to FIU-IND on time",
+   "plain": "Send the reports required under the PML Rules to FIU-IND; each day of delay counts as a separate violation, and a filed STR alone is no reason to restrict the account.",
+   "paras": [
+    "52",
+    "53",
+    "54"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall not put any restriction on operations in the accounts merely on the basis of the STR filed."
+  },
+  {
+   "title": "Screen customers against sanctions lists every day",
+   "plain": "Check the UNSC and government sanctions lists daily and report any matching accounts to FIU-IND and the Ministry of Home Affairs.",
+   "paras": [
+    "56",
+    "57",
+    "58"
+   ],
+   "due": "Daily",
+   "priority": "High",
+   "quote": "The bank shall verify the aforementioned lists, i.e., UNSC Sanctions Lists and lists as available in the Schedules to the Prevention and Suppression of Terrorism (Implementation of Security Council Resolutions) Order, 2007, as amended from time to time, on a daily basis"
+  },
+  {
+   "title": "Upload KYC records to the central registry within 10 days",
+   "plain": "Upload each new customer's KYC records to CKYCR within 10 days of opening the relationship, and send updates within seven days.",
+   "paras": [
+    "65"
+   ],
+   "due": "Within 10 days of account opening",
+   "priority": "High",
+   "quote": "In terms of provision of Rule 9(1A) of the PML Rules, the bank shall capture customer’s KYC records and upload onto CKYCR within 10 days of commencement of an account-based relationship with the customer."
+  },
+  {
+   "title": "Notify the customer when a debit hold is placed",
+   "plain": "Tell the account holder promptly, giving reasons and the removal process, and allow seven calendar days for their explanation.",
+   "paras": [
+    "68"
+   ],
+   "due": "By end of the next working day",
+   "priority": "High",
+   "quote": "Upon placing the debit hold, the bank shall promptly notify the account holder, if communicating through digital mode (if mobile number / email address is on record), otherwise by the End of Day (EOD) of the next working day."
+  },
+  {
+   "title": "Decide on a debit hold within seven days of the explanation",
+   "plain": "Either remove the hold or keep it and report to the police with reasons, within seven calendar days of the customer's explanation.",
+   "paras": [
+    "68"
+   ],
+   "due": "Within seven calendar days of the explanation",
+   "priority": "High",
+   "quote": "The bank shall examine the explanation and documentation, if any, received from the account holder, and take a decision promptly and, in any case, not later than seven calendar days from the date of receipt of such explanation"
+  },
+  {
+   "title": "Resolve debit hold complaints within 30 days",
+   "plain": "Name nodal officers, display their details at branches and online, and resolve complaints under the debit hold procedure within 30 calendar days.",
+   "paras": [
+    "68"
+   ],
+   "due": "Within 30 calendar days",
+   "priority": "Medium",
+   "quote": "Complaints shall be acknowledged on receipt and resolved within 30 calendar days."
+  },
+  {
+   "title": "Allot a Unique Customer Identification Code",
+   "plain": "Give every individual customer, new and existing, a single customer code.",
+   "paras": [
+    "70"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank shall allot Unique Customer Identification Code (UCIC) while entering into new relationships with individual customers as also the existing individual customers."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "This direction does not set out its own penalties. It is issued under Section 35A of the Banking Regulation Act, 1949, the Payment and Settlement Systems Act, 2007, the Foreign Exchange Management Act, 1999 and Rule 9(14) of the PML Rules, 2005, so failing to follow it can lead to action under those laws.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "Each day of delay in reporting a transaction to FIU-IND, or in correcting a misreported one, counts as a separate violation.",
+   "paras": [
+    "54"
+   ]
+  },
+  {
+   "text": "Penalties already incurred under the repealed instructions still stand and can be imposed as if they had not been repealed.",
+   "paras": [
+    "81"
+   ]
+  }
+ ]
+}

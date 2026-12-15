@@ -1,0 +1,367 @@
+{
+ "code": "md-13145",
+ "summary": [
+  "These directions set the framework for commercial banks to spot stress in loan accounts early, report it, and resolve it within fixed timelines. They also cover compromise settlements and technical write-offs.",
+  "They apply to commercial banks other than small finance banks, payments banks and local area banks, and do not replace specific directions issued under Section 35AA for cases under the Insolvency and Bankruptcy Code.",
+  "Banks classify an account as a special mention account (SMA-0, SMA-1 or SMA-2) as soon as it defaults, report large borrowers to CRILC monthly, and report defaults by large borrowers every Friday.",
+  "When a borrower defaults, lenders review the account within 30 days, sign an inter-creditor agreement for a resolution plan, and must implement the plan within 180 days or hold additional provisions of 20%, rising to 35% after 365 days.",
+  "Restructuring normally turns a standard account into an NPA. It can be upgraded only after satisfactory performance through the monitoring period, and large accounts also need an investment grade rating.",
+  "Compromise settlements need a Board-approved policy, approval above the sanctioning level, quarterly reporting upward and a cooling period of at least 12 months before fresh non-farm credit.",
+  "Other chapters cover projects whose start date slips, borrowers hit by declared calamities, government debt relief schemes, non-financial assets taken over in settlement, and instruments received in restructuring."
+ ],
+ "whatChanged": "Updated as on October 1, 2026. From July 1, 2026, the Second Amendment Directions of April 29, 2026 added a chapter on resolving accounts hit by declared calamities, a definition of natural calamity and of the date of invocation, and a requirement for a calamity policy, and removed Section E of Chapter VI along with paragraph 103. From October 1, 2026, the Third Amendment Directions of July 16, 2026 added rules for specified non-financial assets (SNFAs) taken over from borrowers, including a definition, policy clauses and a new Chapter VII-A on valuation, disposal and disclosure. Also from October 1, 2026, the Governance Amendment Directions of July 14, 2026 changed who approves settlements with borrowers classified as fraud or wilful defaulters.",
+ "obligations": [
+  {
+   "title": "Have Board-approved stressed asset policies",
+   "plain": "Put in place Board-approved policies for resolving stressed assets, with timelines and clear quantitative and qualitative signs of financial difficulty.",
+   "paras": [
+    "9"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall put in place Board-approved policies for resolution of stressed assets, including the timelines for resolution as well as detailed policies on various signs of financial difficulty, providing quantitative as well as qualitative parameters, for determining financial difficulty."
+  },
+  {
+   "title": "Have a settlement and write-off policy",
+   "plain": "Have a Board-approved policy for compromise settlements and technical write-offs, covering the process, conditions, valuation and who can approve. Approval must sit at least one level above the official who sanctioned the loan.",
+   "paras": [
+    "12"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall put in place Board-approved policies for undertaking compromise settlements with the borrowers as well as for technical write-offs"
+  },
+  {
+   "title": "Add SNFA clauses to the policy",
+   "plain": "From October 1, 2026, include rules for taking over and selling non-financial assets from borrowers: a limit as a share of total assets, eligibility, delegation, recovery steps first, and a disposal period of no more than seven years.",
+   "paras": [
+    "13B"
+   ],
+   "due": "From October 1, 2026",
+   "priority": "Medium",
+   "quote": "A bank’s policy shall incorporate suitable clauses for acquisition of an SNFA and disposal thereof. Such provisions shall specify inter-alia the limit on SNFAs as a share of total assets, eligibility criteria, delegation matrix, recovery efforts to be explored before acquisition and maximum period for disposal not exceeding seven years."
+  },
+  {
+   "title": "Classify SMA accounts on default",
+   "plain": "Mark a loan as SMA-0 (up to 30 days overdue), SMA-1 (31 to 60 days) or SMA-2 (61 to 90 days) immediately on default.",
+   "paras": [
+    "15"
+   ],
+   "due": "Immediately on default",
+   "priority": "High",
+   "quote": "A bank shall recognise incipient stress in loan accounts, immediately on default, by classifying such assets as special mention accounts (SMA)"
+  },
+  {
+   "title": "Report large borrowers to CRILC monthly",
+   "plain": "Report credit information, including SMA status, to CRILC every month for all borrowers with aggregate exposure of ₹5 crore and above.",
+   "paras": [
+    "17"
+   ],
+   "due": "Monthly",
+   "priority": "High",
+   "quote": "A bank shall report credit information, including classification of an account as SMA, to Central Repository of Information on Large Credits (CRILC), on all borrowers having aggregate exposure of ₹5 crore and above with them, on a monthly basis."
+  },
+  {
+   "title": "Send the weekly default report",
+   "plain": "Report every default by borrowers with exposure of ₹5 crore and above by close of business each Friday, or the previous working day if Friday is a holiday.",
+   "paras": [
+    "18"
+   ],
+   "due": "Every Friday",
+   "priority": "High",
+   "quote": "A bank shall submit a weekly report of instances of default by all borrowers (with aggregate exposure of ₹5 crore and above) by close of business on every Friday, or the preceding working day if Friday happens to be a holiday."
+  },
+  {
+   "title": "Review a defaulted account jointly",
+   "plain": "Once any lender other than an NBFC reports a default, the lenders jointly carry out a prima facie review within the 30 day Review Period.",
+   "paras": [
+    "23"
+   ],
+   "due": "Within the Review Period",
+   "priority": "High",
+   "quote": "Once a borrower is reported to be in default by any of the specified lenders other than a NBFC, the specified lenders shall jointly undertake a prima facie review of the borrower account within the Review Period."
+  },
+  {
+   "title": "Sign an inter-creditor agreement",
+   "plain": "Where a resolution plan will be implemented, all lenders sign an inter-creditor agreement during the Review Period. Decisions bind at 75% by value and 60% by number, and dissenting lenders get at least liquidation value.",
+   "paras": [
+    "27",
+    "28"
+   ],
+   "due": "During the Review Period",
+   "priority": "High",
+   "quote": "In cases where resolution plan is to be implemented, all specified lenders shall enter into an inter-creditor agreement, during the Review Period, to provide for ground rules for finalisation and implementation of the resolution plan in respect of borrowers with credit facilities from more than one specified lender."
+  },
+  {
+   "title": "Get independent credit evaluations",
+   "plain": "For restructuring or a change in ownership where lenders' exposure is ₹100 crore and above, get the residual debt rated by an RBI-authorised agency. At ₹500 crore and above, two evaluations are needed, and only RP4 or better counts.",
+   "paras": [
+    "32",
+    "34",
+    "35"
+   ],
+   "due": "Before implementation",
+   "priority": "High",
+   "quote": "A resolution plan involving restructuring / change in ownership in respect of accounts where the aggregate exposure of specified lenders is ₹100 crore and above, shall require independent credit evaluation of the residual debt by credit rating agencies specifically authorised by the Reserve Bank for this purpose."
+  },
+  {
+   "title": "Implement the plan within 180 days",
+   "plain": "For large accounts, implement the resolution plan within 180 days of the end of the Review Period.",
+   "paras": [
+    "41"
+   ],
+   "due": "Within 180 days of the Review Period end",
+   "priority": "High",
+   "quote": "resolution plan shall be implemented within 180 days from the end of Review Period"
+  },
+  {
+   "title": "Hold extra provisions for delays",
+   "plain": "If the plan is not implemented in 180 days, hold an additional 20% provision on the total outstanding, rising to 35% if it is not implemented within 365 days from the start of the Review Period.",
+   "paras": [
+    "47",
+    "48"
+   ],
+   "due": "After 180 and 365 days",
+   "priority": "High",
+   "quote": "Additional specific provisions to be made as a per cent of total outstanding (fund based as well non-fund based), if RP not implemented within the timeline"
+  },
+  {
+   "title": "Downgrade on restructuring",
+   "plain": "Downgrade a standard account to NPA (sub-standard to begin with) as soon as it is restructured. An NPA stays in the same category.",
+   "paras": [
+    "52",
+    "53"
+   ],
+   "due": "On restructuring",
+   "priority": "High",
+   "quote": "An account classified as 'standard' shall be immediately downgraded as non-performing assets, i.e., sub-standard’ to begin with, following a restructuring by a bank."
+  },
+  {
+   "title": "Upgrade only after the monitoring period",
+   "plain": "Upgrade a restructured account only when every facility performs satisfactorily with all lenders through the monitoring period.",
+   "paras": [
+    "58"
+   ],
+   "due": "After the monitoring period",
+   "priority": "High",
+   "quote": "Standard accounts classified as non-performing and non-performing accounts retained in the same category on restructuring by a bank may be upgraded only when all the outstanding loan / credit facilities in the account demonstrate ‘satisfactory performance’ with respect to all the specified lenders during the monitoring period."
+  },
+  {
+   "title": "Need an investment grade rating for large upgrades",
+   "plain": "For accounts of ₹100 crore and above, an upgrade also needs an investment grade rating, from two agencies at ₹500 crore and above.",
+   "paras": [
+    "60"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In addition to the requirement in paragraph 58, for accounts where the aggregate exposure of specified lenders is ₹100 crore and above at the time of implementation of resolution plan, to qualify for an upgrade, in addition to demonstration of satisfactory performance, the credit facilities of the borrower shall also be rated as investment grade"
+  },
+  {
+   "title": "Do not restructure fraud or wilful defaulters",
+   "plain": "Keep borrowers who committed fraud, malfeasance or wilful default, and entities linked to a wilful defaulter, out of restructuring.",
+   "paras": [
+    "84"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Borrowers who have committed frauds/ malfeasance/ wilful default as well as any entity with which a wilful defaulter is associated shall remain ineligible for restructuring."
+  },
+  {
+   "title": "Report settlements upward quarterly",
+   "plain": "Report settlements and technical write-offs approved by each authority to the next higher authority at least quarterly. Those approved by the MD and CEO or a Board committee go to the Board.",
+   "paras": [
+    "94"
+   ],
+   "due": "Quarterly",
+   "priority": "Medium",
+   "quote": "There shall be a reporting mechanism to the next higher authority, at least on a quarterly basis, with respect to compromise settlements and technical write offs approved by a particular authority."
+  },
+  {
+   "title": "Apply a cooling period after settlement",
+   "plain": "Wait for the Board-set cooling period before lending again to a borrower who settled. For non-farm exposures it is at least 12 months.",
+   "paras": [
+    "96"
+   ],
+   "due": "At least 12 months",
+   "priority": "Medium",
+   "quote": "In respect of borrowers subject to compromise settlements, there shall be a cooling period as determined by the respective Board approved policies before the bank can assume fresh exposures to such borrowers."
+  },
+  {
+   "title": "Get a consent decree for settlements in court",
+   "plain": "Where recovery proceedings are pending before a court or tribunal, any settlement needs a consent decree from that forum.",
+   "paras": [
+    "101"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Wherever a bank had commenced recovery proceedings under a judicial forum and the same is pending before such judicial forum, any settlement arrived at with the borrower shall be subject to obtaining a consent decree from the concerned judicial authorities."
+  },
+  {
+   "title": "Downgrade failed DCCO deferments",
+   "plain": "If a plan that defers a project's start date (DCCO) does not meet the conditions, downgrade the account to NPA at once. Deferment is allowed up to 3 years for infrastructure and 2 years for other projects.",
+   "paras": [
+    "113",
+    "116"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "If a resolution plan involving change in DCCO is not successfully implemented in terms of paragraph 113 and / or 115, then the account shall be downgraded to NPA immediately."
+  },
+  {
+   "title": "Provide for each quarter of DCCO deferment",
+   "plain": "For standard project loans with a deferred DCCO, hold an extra 0.375% (infrastructure) or 0.5625% (other projects) for each quarter of deferment, reversed once commercial operations start.",
+   "paras": [
+    "120",
+    "121"
+   ],
+   "due": "Each quarter of deferment",
+   "priority": "Medium",
+   "quote": "a bank shall maintain additional specific provisions of 0.375% for infrastructure project loans and 0.5625% for non-infrastructure project loans (including CRE and CRE-RH), for each quarter of deferment, over and above the applicable standard asset provision"
+  },
+  {
+   "title": "Convene the calamity meeting",
+   "plain": "When a calamity is declared, the SLBC or UTLBC convenor bank (or the DCC convenor for a part of the state) holds a special meeting within 15 days to decide on relief.",
+   "paras": [
+    "124C",
+    "124D"
+   ],
+   "due": "Within 15 days of declaration",
+   "priority": "Medium",
+   "quote": "Upon declaration of a calamity, if a larger part of the State / Union Territory (UT) has been affected, the SLBC / UTLBC convenor bank shall convene a special SLBC / UTLBC meeting within 15 days of such declaration."
+  },
+  {
+   "title": "Invoke and implement calamity relief on time",
+   "plain": "Invoke calamity resolution within 45 days and implement it within 135 days of the declaration. Only accounts that were standard and not more than 30 days in default on the calamity date qualify.",
+   "paras": [
+    "124J",
+    "124M"
+   ],
+   "due": "45 days to invoke, 135 days to implement",
+   "priority": "High",
+   "quote": "Resolution under this Chapter shall be invoked no later than 45 days from the date of the declaration of the calamity and shall be implemented within 135 days from the date of the declaration."
+  },
+  {
+   "title": "Upload calamity relief data half-yearly",
+   "plain": "Upload relief data on the CIMS portal within 30 days of each half-year end (September 30 and March 31), or a NIL statement if no relief was given.",
+   "paras": [
+    "124W",
+    "124X"
+   ],
+   "due": "Within 30 days of each half-year",
+   "priority": "Medium",
+   "quote": "Banks shall upload the data on relief measures on a half-yearly basis within 30 days from the end of the half-year (September 30th and March 31st of every year) on the CIMS portal."
+  },
+  {
+   "title": "Explain debt relief scheme terms to borrowers",
+   "plain": "Before taking a borrower's consent for a government debt relief scheme, tell them its terms, the cooling period for fresh credit and the impact on their credit score.",
+   "paras": [
+    "129"
+   ],
+   "due": "At consent",
+   "priority": "Medium",
+   "quote": "The terms and conditions of the scheme as well as the prudential aspects, including cooling period for extending fresh credit, impact on credit score etc., shall be clearly communicated to the borrowers at the time of obtaining explicit consent from the borrower for availing benefits under a proposed DRS."
+  },
+  {
+   "title": "Provide for old government relief dues",
+   "plain": "For relief measures announced before December 31, 2024, hold a 100% provision on dues pending from the government for more than 90 days, and follow up for settlement.",
+   "paras": [
+    "139",
+    "140"
+   ],
+   "due": "After 90 days",
+   "priority": "Medium",
+   "quote": "In respect of relief measures announced prior to December 31, 2024, any dues pending receipt from Government, for more than 90 days shall attract specific provision of 100%."
+  },
+  {
+   "title": "Bring legacy SNFAs into line",
+   "plain": "For non-financial assets held on September 30, 2026, comply with the new SNFA rules by September 30, 2027.",
+   "paras": [
+    "140B"
+   ],
+   "due": "By September 30, 2027",
+   "priority": "Medium",
+   "quote": "In respect of any SNFA outstanding in the books of a bank as on September 30, 2026 (‘Legacy SNFAs’), compliance with these Directions shall be achieved latest by September 30, 2027."
+  },
+  {
+   "title": "Value SNFAs conservatively",
+   "plain": "Record an SNFA at the lower of the net book value of the extinguished loan or the distress sale value from at least two independent external valuers.",
+   "paras": [
+    "140G"
+   ],
+   "due": "On acquisition",
+   "priority": "Medium",
+   "quote": "Upon acquisition, SNFA shall be recorded in the balance sheet at the lower of the net book value (NBV) of the extinguished exposure or the distress sale value of the SNFA arrived by at least two independent external valuers."
+  },
+  {
+   "title": "Sell SNFAs by public auction within seven years",
+   "plain": "Dispose of SNFAs within the policy period, at most seven years, preferably by public auction, and never sell them back to the borrower or its related parties.",
+   "paras": [
+    "140J",
+    "140K",
+    "140L"
+   ],
+   "due": "Within seven years",
+   "priority": "Medium",
+   "quote": "A bank shall dispose of the SNFA within the maximum period of disposal as envisaged in the bank’s policy, subject to a maximum period of seven years."
+  },
+  {
+   "title": "Report SNFAs on the CIMS portal",
+   "plain": "Keep SNFAs out of NPA figures, show them as non-banking assets in the balance sheet, and report their details on the CIMS portal in the prescribed format.",
+   "paras": [
+    "140N",
+    "140O"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "A bank shall report the details of the SNFAs"
+  },
+  {
+   "title": "Classify and value restructuring instruments",
+   "plain": "Put FITL, debt and equity instruments received in restructuring in the same asset class as the restructured loan, and value them conservatively.",
+   "paras": [
+    "142",
+    "145"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The Funded Interest Term Loan (FITL) / debt / equity instruments created by conversion of principal / unpaid interest, as the case may be, shall be placed in the same asset classification category by a bank in which the restructured advance has been classified."
+  },
+  {
+   "title": "Report debt-to-equity conversions",
+   "plain": "Report shares acquired by converting debt during restructuring to the Department of Supervision every month and disclose them in the Notes to Accounts.",
+   "paras": [
+    "158"
+   ],
+   "due": "Monthly",
+   "priority": "Low",
+   "quote": "Notwithstanding paragraph 157, such acquisition shall require reporting to Department of Supervision, Reserve Bank of India, CO every month along with the regular DBS Return on Asset Quality) and disclosure by the bank in the Notes to Accounts in Annual Financial Statements."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "This direction is issued under Sections 21 and 35A of the Banking Regulation Act, 1949, so failing to follow it can lead to action by RBI under that Act.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "Any step to hide the real status of accounts or to evergreen stressed accounts will face stringent supervisory or enforcement action, including higher provisioning and monetary penalties. RBI may also direct a bank to file for insolvency.",
+   "paras": [
+    "21",
+    "22"
+   ]
+  },
+  {
+   "text": "If a resolution plan is not implemented in time, the bank must hold additional provisions of 20% after 180 days and 35% in total after 365 days.",
+   "paras": [
+    "47"
+   ]
+  },
+  {
+   "text": "Penalties already incurred under the repealed instructions still stand and can be imposed as if they had not been repealed.",
+   "paras": [
+    "164(2)"
+   ]
+  }
+ ]
+}

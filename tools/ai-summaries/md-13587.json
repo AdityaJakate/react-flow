@@ -1,106 +1,141 @@
 {
-  "code": "md-13587",
-  "summary": [
-    "This direction lists every supervisory return an NBFC, other than an HFC, must file with RBI, how often, and by when, and sets rules for the data behind them.",
-    "The Board and senior management must treat data quality as a risk, keep data systems that can report accurately even in a crisis, and reconcile every return with the NBFC's own books.",
-    "Returns are filed online only, with weekly returns due by the next Wednesday, monthly returns within 15 days, and quarterly and yearly returns within 21 days, with separate timelines for the auditor's certificate, Form A and fraud returns.",
-    "Wrong or late returns can lead to penalties under the RBI Act."
-  ],
-  "whatChanged": null,
-  "obligations": [
-    {
-      "title": "Manage data quality risk as part of the risk framework",
-      "plain": "The Board and senior management include data quality risk in risk management, with standards for in-house and outsourced data work and policies on confidentiality, integrity and availability.",
-      "paras": ["6"],
-      "due": null,
-      "priority": "Medium",
-      "quote": "The Board and Senior Management shall include the identification, assessment, and management of data quality risks as part of its overall risk management framework."
-    },
-    {
-      "title": "Document and independently validate risk data and reporting",
-      "plain": "Fully document how risk data is aggregated and reported, have it validated by staff with IT and data skills, and give it enough resources.",
-      "paras": ["7"],
-      "due": null,
-      "priority": "Medium",
-      "quote": "The NBFC shall ensure that the risk data aggregation capabilities and risk reporting practices are fully documented and subjected to high standards of validation that are aligned with the NBFC’s other independent risk management reviews."
-    },
-    {
-      "title": "Keep group structure and new projects from breaking reporting",
-      "plain": "Make sure group structure does not stop consolidated reporting, and check the reporting impact of any acquisition, new product or IT change.",
-      "paras": ["8", "9"],
-      "due": null,
-      "priority": "Low",
-      "quote": "While considering any acquisition / divestiture, new product development, IT change initiatives, the due diligence process shall consider the impact of such activities on data aggregation and reporting."
-    },
-    {
-      "title": "Build data systems that report accurately even under stress",
-      "plain": "Design data architecture and IT for complete, accurate and timely reporting in normal and crisis times, cover it in business continuity planning, and be able to answer ad hoc supervisory data requests.",
-      "paras": ["10", "11", "12", "13"],
-      "due": null,
-      "priority": "High",
-      "quote": "The NBFC shall design, build, and maintain the data architecture and supporting IT infrastructure for complete, accurate, and timely data aggregation as well as reporting not only in normal times but also during times of stress or crisis."
-    },
-    {
-      "title": "Reconcile every return with your own books",
-      "plain": "Reconcile returns with your own sources, keep records of data sources and aggregation rules, automate as much as possible, and monitor and fix data accuracy.",
-      "paras": ["14", "15", "16", "17"],
-      "due": null,
-      "priority": "High",
-      "quote": "All returns / risk reports shall be reconciled with the NBFC’s own sources, including accounting data where appropriate, to ensure accuracy, consistency, and completeness of the same."
-    },
-    {
-      "title": "File all returns online only",
-      "plain": "Submit returns through RBI's online portals. Paper or email returns do not count unless RBI asks for them, and anything sent by email during a portal outage must be filed online again later.",
-      "paras": ["18", "19", "20"],
-      "due": null,
-      "priority": "High",
-      "quote": "The NBFC shall submit all the returns through online mode in the formats and in the manner as communicated to them, unless specified otherwise."
-    },
-    {
-      "title": "File each return that applies to your layer and type",
-      "plain": "File the returns listed for your category, such as DNBS01 to DNBS04, CRILC, DNBS09, DNBS10, DNBS13 for overseas investment, the Large Exposure return for upper layer, and fraud returns, including NIL returns where required.",
-      "paras": ["21"],
-      "due": null,
-      "priority": "High",
-      "quote": "The NBFC shall submit the applicable returns with accurate and complete data, strictly within the prescribed timelines as given below:"
-    },
-    {
-      "title": "Meet the standard filing deadlines",
-      "plain": "Weekly returns by Wednesday of the next week, monthly returns within 15 days, and quarterly and yearly returns within 21 days. Audited returns go within five working days of signing the audit report.",
-      "paras": ["22"],
-      "due": "Weekly by Wednesday; monthly 15 days; quarterly and yearly 21 days",
-      "priority": "High",
-      "quote": "All audited returns, wherever applicable, shall be filed within five working days from the date of signing of the Auditor’s report in terms of Section 134 of the Companies Act, 2013 (solo / group level as per applicability of the return), as applicable."
-    },
-    {
-      "title": "Meet the special deadlines for auditor, Form A and fraud returns",
-      "plain": "DNBS10 within five working days of the audit report and by December 31, Form A within one month of appointing the auditor, FMR within 14 days of classifying a fraud, FUA immediately, and FMR4 within 15 days of quarter end.",
-      "paras": ["23"],
-      "due": "As listed for each return",
-      "priority": "High",
-      "quote": "The timelines for submission of returns will depend on the frequency at which the return is to be submitted, except as mentioned below:"
-    },
-    {
-      "title": "Furnish true and correct information on time",
-      "plain": "Every return must be accurate and filed within its deadline.",
-      "paras": ["24"],
-      "due": null,
-      "priority": "High",
-      "quote": "The NBFC shall furnish true and correct information in the returns prescribed in these Directions, within the stipulated timelines."
-    }
-  ],
-  "penalties": [
-    {
-      "text": "RBI may take action, including a penalty or fine under the RBI Act, if an NBFC breaks these directions.",
-      "paras": ["24"]
-    },
-    {
-      "text": "Returns sent on paper or by email are treated as not submitted unless RBI has asked for that format.",
-      "paras": ["18"]
-    },
-    {
-      "text": "Penalties and proceedings under the older repealed rules still apply as if those rules had not been repealed.",
-      "paras": ["28"]
-    }
-  ]
+ "code": "md-13587",
+ "summary": [
+  "This direction lists every supervisory return an NBFC, other than an HFC, must file with RBI, how often, and by when, and sets rules for the data behind them.",
+  "The Board and senior management must treat data quality as a risk, keep data systems that can report accurately even in a crisis, and reconcile every return with the NBFC's own books.",
+  "Returns are filed online only, with weekly returns due by the next Wednesday, monthly returns within 15 days, and quarterly and yearly returns within 21 days, with separate timelines for the auditor's certificate, Form A and fraud returns.",
+  "Wrong or late returns can lead to penalties under the RBI Act."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Manage data quality risk as part of the risk framework",
+   "plain": "The Board and senior management include data quality risk in risk management, with standards for in-house and outsourced data work and policies on confidentiality, integrity and availability.",
+   "paras": [
+    "6"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The Board and Senior Management shall include the identification, assessment, and management of data quality risks as part of its overall risk management framework."
+  },
+  {
+   "title": "Document and independently validate risk data and reporting",
+   "plain": "Fully document how risk data is aggregated and reported, have it validated by staff with IT and data skills, and give it enough resources.",
+   "paras": [
+    "7"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The NBFC shall ensure that the risk data aggregation capabilities and risk reporting practices are fully documented and subjected to high standards of validation that are aligned with the NBFC’s other independent risk management reviews."
+  },
+  {
+   "title": "Keep group structure and new projects from breaking reporting",
+   "plain": "Make sure group structure does not stop consolidated reporting, and check the reporting impact of any acquisition, new product or IT change.",
+   "paras": [
+    "8",
+    "9"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "While considering any acquisition / divestiture, new product development, IT change initiatives, the due diligence process shall consider the impact of such activities on data aggregation and reporting."
+  },
+  {
+   "title": "Build data systems that report accurately even under stress",
+   "plain": "Design data architecture and IT for complete, accurate and timely reporting in normal and crisis times, cover it in business continuity planning, and be able to answer ad hoc supervisory data requests.",
+   "paras": [
+    "10",
+    "11",
+    "12",
+    "13"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The NBFC shall design, build, and maintain the data architecture and supporting IT infrastructure for complete, accurate, and timely data aggregation as well as reporting not only in normal times but also during times of stress or crisis."
+  },
+  {
+   "title": "Reconcile every return with your own books",
+   "plain": "Reconcile returns with your own sources, keep records of data sources and aggregation rules, automate as much as possible, and monitor and fix data accuracy.",
+   "paras": [
+    "14",
+    "15",
+    "16",
+    "17"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "All returns / risk reports shall be reconciled with the NBFC’s own sources, including accounting data where appropriate, to ensure accuracy, consistency, and completeness of the same."
+  },
+  {
+   "title": "File all returns online only",
+   "plain": "Submit returns through RBI's online portals. Paper or email returns do not count unless RBI asks for them, and anything sent by email during a portal outage must be filed online again later.",
+   "paras": [
+    "18",
+    "19",
+    "20"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The NBFC shall submit all the returns through online mode in the formats and in the manner as communicated to them, unless specified otherwise."
+  },
+  {
+   "title": "File each return that applies to your layer and type",
+   "plain": "File the returns listed for your category, such as DNBS01 to DNBS04, CRILC, DNBS09, DNBS10, DNBS13 for overseas investment, the Large Exposure return for upper layer, and fraud returns, including NIL returns where required.",
+   "paras": [
+    "21"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The NBFC shall submit the applicable returns with accurate and complete data, strictly within the prescribed timelines"
+  },
+  {
+   "title": "Meet the standard filing deadlines",
+   "plain": "Weekly returns by Wednesday of the next week, monthly returns within 15 days, and quarterly and yearly returns within 21 days. Audited returns go within five working days of signing the audit report.",
+   "paras": [
+    "22"
+   ],
+   "due": "Weekly by Wednesday; monthly 15 days; quarterly and yearly 21 days",
+   "priority": "High",
+   "quote": "All audited returns, wherever applicable, shall be filed within five working days from the date of signing of the Auditor’s report in terms of Section 134 of the Companies Act, 2013 (solo / group level as per applicability of the return), as applicable."
+  },
+  {
+   "title": "Meet the special deadlines for auditor, Form A and fraud returns",
+   "plain": "DNBS10 within five working days of the audit report and by December 31, Form A within one month of appointing the auditor, FMR within 14 days of classifying a fraud, FUA immediately, and FMR4 within 15 days of quarter end.",
+   "paras": [
+    "23"
+   ],
+   "due": "As listed for each return",
+   "priority": "High",
+   "quote": "The timelines for submission of returns will depend on the frequency at which the return is to be submitted"
+  },
+  {
+   "title": "Furnish true and correct information on time",
+   "plain": "Every return must be accurate and filed within its deadline.",
+   "paras": [
+    "24"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The NBFC shall furnish true and correct information in the returns prescribed in these Directions, within the stipulated timelines."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "RBI may take action, including a penalty or fine under the RBI Act, if an NBFC breaks these directions.",
+   "paras": [
+    "24"
+   ]
+  },
+  {
+   "text": "Returns sent on paper or by email are treated as not submitted unless RBI has asked for that format.",
+   "paras": [
+    "18"
+   ]
+  },
+  {
+   "text": "Penalties and proceedings under the older repealed rules still apply as if those rules had not been repealed.",
+   "paras": [
+    "28"
+   ]
+  }
+ ]
 }

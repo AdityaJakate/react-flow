@@ -1,139 +1,188 @@
 {
-  "code": "md-12953",
-  "summary": [
-    "This direction limits how much an NBFC can lend to or invest in one borrower or one group of connected borrowers, so that a single failure cannot sink the company.",
-    "It applies to deposit taking NBFCs, investment and credit companies, factors, MFIs, infrastructure finance companies and IDF-NBFCs, and with some exceptions to HFCs. CICs, P2P, account aggregators, NOFHCs, Type I NBFCs and base layer NBFCs with customer interface and no public funds are left out.",
-    "Base layer NBFCs set their own Board limits, cap IPO funding at ₹1 crore per borrower, set limits for unsecured consumer credit and treat top-up loans on vehicles as unsecured.",
-    "Middle layer NBFCs may not exceed 25 percent of Tier 1 capital to one party and 40 percent to one group, with higher limits for infrastructure finance companies, and must set internal limits for capital market and commercial real estate exposure.",
-    "Upper layer NBFCs follow the Large Exposure Framework: 20 percent to one counterparty, up to 25 percent with Board approval, 25 percent to a group, and must report large exposures to RBI."
-  ],
-  "whatChanged": "From March 10, 2026 Owned Fund and Tier 1 capital follow the capital adequacy direction, and added capital counts only after an external auditor's certificate is sent to RBI. From April 1, 2026 lending to high-quality infrastructure projects has its own definition. The June 24, 2026 amendment withdrew the exemptions for Government owned NBFCs, raised the group limit for upper layer IFCs to 45 percent and deleted paragraph 19. From July 1, 2026 Type I NBFCs are out of scope. The August 25, 2026 amendment applied the IFC large exposure limits to upper layer IDF-NBFCs.",
-  "obligations": [
-    {
-      "title": "Adopt a Board policy on concentration risk",
-      "plain": "Set Board approved limits for single borrowers and groups, and limits for consumer credit sub-segments, especially unsecured consumer credit, which the Risk Management Committee must monitor.",
-      "paras": ["6", "8", "9"],
-      "due": null,
-      "priority": "High",
-      "quote": "The limits so fixed shall be strictly adhered to and monitored on an ongoing basis by the Risk Management Committee."
-    },
-    {
-      "title": "Treat top-up loans on vehicles as unsecured",
-      "plain": "Top-up loans against depreciating movable assets such as vehicles count as unsecured for appraisal, limits and exposure.",
-      "paras": ["10"],
-      "due": null,
-      "priority": "Medium",
-      "quote": "All top-up loans extended by an NBFC against movable assets which are inherently depreciating in nature, such as vehicles, shall be treated as unsecured loans for credit appraisal, prudential limits and exposure purposes."
-    },
-    {
-      "title": "Cap IPO funding at ₹1 crore per borrower",
-      "plain": "Do not lend more than ₹1 crore to one borrower to subscribe to an IPO. You may set a lower limit.",
-      "paras": ["11", "24(2)"],
-      "due": null,
-      "priority": "Medium",
-      "quote": "There shall be a ceiling of ₹1 crore per borrower for financing subscription to Initial Public Offer (IPO)."
-    },
-    {
-      "title": "Keep no exposure to promoters if held by an NOFHC",
-      "plain": "An NBFC held by an NOFHC must have no exposure to its promoters or promoter group, and must not invest in other entities under the NOFHC or in other NOFHCs.",
-      "paras": ["7"],
-      "due": null,
-      "priority": "Medium",
-      "quote": "have any exposure (credit and investments including investments in the equity / debt capital instruments) to the Promoters / Promoter Group entities or individuals associated with the Promoter Group or the NOFHC;"
-    },
-    {
-      "title": "Stay within single party and group limits (middle layer)",
-      "plain": "Middle layer NBFCs may lend to or invest in one party up to 25 percent and one group up to 40 percent of Tier 1 capital, plus 5 and 10 percent more for infrastructure. IFCs may go to 30 and 50 percent.",
-      "paras": ["13", "14", "21"],
-      "due": null,
-      "priority": "High",
-      "quote": "25 per cent of its Tier 1 capital to a single party; and"
-    },
-    {
-      "title": "Use the latest financial statements for Tier 1 capital",
-      "plain": "Measure Tier 1 capital for these limits from the latest audited or limited review statements, and count new capital only after an external auditor's certificate is sent to RBI's Department of Supervision.",
-      "paras": ["4(8)", "14(3)"],
-      "due": null,
-      "priority": "Medium",
-      "quote": "However, for the purpose of concentration norms, the NBFC shall obtain an external auditor’s certificate on completion of the augmentation of capital and submit the same to the Department of Supervision of the RBI before reckoning the additions to capital funds."
-    },
-    {
-      "title": "Set internal limits for capital market and real estate exposure",
-      "plain": "Fix Board limits for sensitive sector exposure, separately for capital markets and commercial real estate, with a sub-limit for financing land acquisition.",
-      "paras": ["12", "24"],
-      "due": null,
-      "priority": "High",
-      "quote": "A sub-limit within the commercial real estate exposure ceiling shall be fixed internally for financing land acquisition."
-    },
-    {
-      "title": "Count factoring exposure on the right party",
-      "plain": "For factoring with recourse, count the exposure on the seller of the receivable. Without recourse, count it on the debtor.",
-      "paras": ["22", "23"],
-      "due": null,
-      "priority": "Low",
-      "quote": "In case of factoring on ‘with-recourse’ basis, the exposure shall be reckoned on the assignor."
-    },
-    {
-      "title": "Apply Government owned NBFC limits by layer",
-      "plain": "Government owned NBFCs now follow the limits of their layer. Existing breaches may run off to maturity only if no further exposure is taken.",
-      "paras": ["3(1)"],
-      "due": null,
-      "priority": "Medium",
-      "quote": "Consequently, the exemptions from concentration norms granted to Government owned NBFCs shall stand withdrawn."
-    },
-    {
-      "title": "Stay within large exposure limits (upper layer)",
-      "plain": "Upper layer NBFCs may have at most 20 percent of eligible capital with one counterparty, up to 25 percent with a Board policy and written reasons, and 25 percent with one group, with extra room for IFCs and infrastructure.",
-      "paras": ["33", "34", "35", "39"],
-      "due": null,
-      "priority": "High",
-      "quote": "The sum of all the exposure values of an NBFC to a single counterparty shall not be higher than 20 per cent of the NBFC’s available eligible capital base at all times."
-    },
-    {
-      "title": "Adopt a policy to identify connected counterparties",
-      "plain": "Upper layer NBFCs need a Board policy to find groups linked by control or economic dependence, open to supervisory review.",
-      "paras": ["25(2)", "36"],
-      "due": null,
-      "priority": "Medium",
-      "quote": "An NBFC shall frame a policy approved by its board to determine the existence of a group of connected counterparties."
-    },
-    {
-      "title": "Report any large exposure breach to RBI at once",
-      "plain": "A breach must be beyond your control, reported immediately to RBI's Department of Supervision and quickly fixed, and you take no further exposure until back within the limit.",
-      "paras": ["45", "46"],
-      "due": "Immediately",
-      "priority": "High",
-      "quote": "Any breach of Large Exposure limits shall be under exceptional conditions beyond the control of the NBFC, and it shall be reported to the RBI (DOS, CO) immediately and rapidly rectified."
-    },
-    {
-      "title": "Report large exposures to RBI in the Annex I format",
-      "plain": "Report all large exposures, other and exempt exposures of 10 percent or more of eligible capital, and your 10 largest exposures.",
-      "paras": ["48"],
-      "due": null,
-      "priority": "High",
-      "quote": "An NBFC shall report its Large Exposures to the RBI (DOS, CO) as per the reporting template given in Annex - I."
-    },
-    {
-      "title": "Set internal limits for key sectors and the NBFC sector",
-      "plain": "Upper layer NBFCs must set Board limits for other important sectors and for exposure to other NBFCs.",
-      "paras": ["25(3)", "25(4)", "49"],
-      "due": null,
-      "priority": "Medium",
-      "quote": "Further, the NBFC shall put in place an internal Board-approved limit for exposure to the NBFC sector."
-    }
-  ],
-  "penalties": [
-    {
-      "text": "Failing to keep within the large exposure limit can lead the supervisor to impose penalties on the NBFC.",
-      "paras": ["47"]
-    },
-    {
-      "text": "After a large exposure breach the NBFC cannot take any further exposure to that entity or group until it is back within the limit.",
-      "paras": ["46"]
-    },
-    {
-      "text": "Penalties and proceedings for breaches of the older repealed rules still apply as if those rules had not been repealed.",
-      "paras": ["51"]
-    }
-  ]
+ "code": "md-12953",
+ "summary": [
+  "This direction limits how much an NBFC can lend to or invest in one borrower or one group of connected borrowers, so that a single failure cannot sink the company.",
+  "It applies to deposit taking NBFCs, investment and credit companies, factors, MFIs, infrastructure finance companies and IDF-NBFCs, and with some exceptions to HFCs. CICs, P2P, account aggregators, NOFHCs, Type I NBFCs and base layer NBFCs with customer interface and no public funds are left out.",
+  "Base layer NBFCs set their own Board limits, cap IPO funding at ₹1 crore per borrower, set limits for unsecured consumer credit and treat top-up loans on vehicles as unsecured.",
+  "Middle layer NBFCs may not exceed 25 percent of Tier 1 capital to one party and 40 percent to one group, with higher limits for infrastructure finance companies, and must set internal limits for capital market and commercial real estate exposure.",
+  "Upper layer NBFCs follow the Large Exposure Framework: 20 percent to one counterparty, up to 25 percent with Board approval, 25 percent to a group, and must report large exposures to RBI."
+ ],
+ "whatChanged": "From March 10, 2026 Owned Fund and Tier 1 capital follow the capital adequacy direction, and added capital counts only after an external auditor's certificate is sent to RBI. From April 1, 2026 lending to high-quality infrastructure projects has its own definition. The June 24, 2026 amendment withdrew the exemptions for Government owned NBFCs, raised the group limit for upper layer IFCs to 45 percent and deleted paragraph 19. From July 1, 2026 Type I NBFCs are out of scope. The August 25, 2026 amendment applied the IFC large exposure limits to upper layer IDF-NBFCs.",
+ "obligations": [
+  {
+   "title": "Adopt a Board policy on concentration risk",
+   "plain": "Set Board approved limits for single borrowers and groups, and limits for consumer credit sub-segments, especially unsecured consumer credit, which the Risk Management Committee must monitor.",
+   "paras": [
+    "6",
+    "8",
+    "9"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The limits so fixed shall be strictly adhered to and monitored on an ongoing basis by the Risk Management Committee."
+  },
+  {
+   "title": "Treat top-up loans on vehicles as unsecured",
+   "plain": "Top-up loans against depreciating movable assets such as vehicles count as unsecured for appraisal, limits and exposure.",
+   "paras": [
+    "10"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "All top-up loans extended by an NBFC against movable assets which are inherently depreciating in nature, such as vehicles, shall be treated as unsecured loans for credit appraisal, prudential limits and exposure purposes."
+  },
+  {
+   "title": "Cap IPO funding at ₹1 crore per borrower",
+   "plain": "Do not lend more than ₹1 crore to one borrower to subscribe to an IPO. You may set a lower limit.",
+   "paras": [
+    "11",
+    "24(2)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "There shall be a ceiling of ₹1 crore per borrower for financing subscription to Initial Public Offer (IPO)."
+  },
+  {
+   "title": "Keep no exposure to promoters if held by an NOFHC",
+   "plain": "An NBFC held by an NOFHC must have no exposure to its promoters or promoter group, and must not invest in other entities under the NOFHC or in other NOFHCs.",
+   "paras": [
+    "7"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "have any exposure (credit and investments including investments in the equity / debt capital instruments) to the Promoters / Promoter Group entities or individuals associated with the Promoter Group or the NOFHC"
+  },
+  {
+   "title": "Stay within single party and group limits (middle layer)",
+   "plain": "Middle layer NBFCs may lend to or invest in one party up to 25 percent and one group up to 40 percent of Tier 1 capital, plus 5 and 10 percent more for infrastructure. IFCs may go to 30 and 50 percent.",
+   "paras": [
+    "13",
+    "14",
+    "21"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "25 per cent of its Tier 1 capital to a single party"
+  },
+  {
+   "title": "Use the latest financial statements for Tier 1 capital",
+   "plain": "Measure Tier 1 capital for these limits from the latest audited or limited review statements, and count new capital only after an external auditor's certificate is sent to RBI's Department of Supervision.",
+   "paras": [
+    "4(8)",
+    "14(3)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "However, for the purpose of concentration norms, the NBFC shall obtain an external auditor’s certificate on completion of the augmentation of capital and submit the same to the Department of Supervision of the RBI before reckoning the additions to capital funds."
+  },
+  {
+   "title": "Set internal limits for capital market and real estate exposure",
+   "plain": "Fix Board limits for sensitive sector exposure, separately for capital markets and commercial real estate, with a sub-limit for financing land acquisition.",
+   "paras": [
+    "12",
+    "24"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A sub-limit within the commercial real estate exposure ceiling shall be fixed internally for financing land acquisition."
+  },
+  {
+   "title": "Count factoring exposure on the right party",
+   "plain": "For factoring with recourse, count the exposure on the seller of the receivable. Without recourse, count it on the debtor.",
+   "paras": [
+    "22",
+    "23"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "In case of factoring on ‘with-recourse’ basis, the exposure shall be reckoned on the assignor."
+  },
+  {
+   "title": "Apply Government owned NBFC limits by layer",
+   "plain": "Government owned NBFCs now follow the limits of their layer. Existing breaches may run off to maturity only if no further exposure is taken.",
+   "paras": [
+    "3(1)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Consequently, the exemptions from concentration norms granted to Government owned NBFCs shall stand withdrawn."
+  },
+  {
+   "title": "Stay within large exposure limits (upper layer)",
+   "plain": "Upper layer NBFCs may have at most 20 percent of eligible capital with one counterparty, up to 25 percent with a Board policy and written reasons, and 25 percent with one group, with extra room for IFCs and infrastructure.",
+   "paras": [
+    "33",
+    "34",
+    "35",
+    "39"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The sum of all the exposure values of an NBFC to a single counterparty shall not be higher than 20 per cent of the NBFC’s available eligible capital base at all times."
+  },
+  {
+   "title": "Adopt a policy to identify connected counterparties",
+   "plain": "Upper layer NBFCs need a Board policy to find groups linked by control or economic dependence, open to supervisory review.",
+   "paras": [
+    "25(2)",
+    "36"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An NBFC shall frame a policy approved by its board to determine the existence of a group of connected counterparties."
+  },
+  {
+   "title": "Report any large exposure breach to RBI at once",
+   "plain": "A breach must be beyond your control, reported immediately to RBI's Department of Supervision and quickly fixed, and you take no further exposure until back within the limit.",
+   "paras": [
+    "45",
+    "46"
+   ],
+   "due": "Immediately",
+   "priority": "High",
+   "quote": "Any breach of Large Exposure limits shall be under exceptional conditions beyond the control of the NBFC, and it shall be reported to the RBI (DOS, CO) immediately and rapidly rectified."
+  },
+  {
+   "title": "Report large exposures to RBI in the Annex I format",
+   "plain": "Report all large exposures, other and exempt exposures of 10 percent or more of eligible capital, and your 10 largest exposures.",
+   "paras": [
+    "48"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An NBFC shall report its Large Exposures to the RBI (DOS, CO) as per the reporting template given in Annex - I."
+  },
+  {
+   "title": "Set internal limits for key sectors and the NBFC sector",
+   "plain": "Upper layer NBFCs must set Board limits for other important sectors and for exposure to other NBFCs.",
+   "paras": [
+    "25(3)",
+    "25(4)",
+    "49"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Further, the NBFC shall put in place an internal Board-approved limit for exposure to the NBFC sector."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "Failing to keep within the large exposure limit can lead the supervisor to impose penalties on the NBFC.",
+   "paras": [
+    "47"
+   ]
+  },
+  {
+   "text": "After a large exposure breach the NBFC cannot take any further exposure to that entity or group until it is back within the limit.",
+   "paras": [
+    "46"
+   ]
+  },
+  {
+   "text": "Penalties and proceedings for breaches of the older repealed rules still apply as if those rules had not been repealed.",
+   "paras": [
+    "51"
+   ]
+  }
+ ]
 }

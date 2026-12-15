@@ -1,0 +1,729 @@
+{
+ "code": "md-13164",
+ "summary": [
+  "These directions set the rules for commercial banks opening, shifting, merging and closing banking outlets, branches, offices, ATMs, cash deposit machines, digital banking units and business correspondent outlets.",
+  "Domestic banks with general permission can open outlets without asking RBI each time, but at least 25 percent of outlets opened each year must be in unbanked rural centres.",
+  "Rural outlets and the only semi-urban outlet in a centre need District Consultative Committee approval to merge, close or move, and customers must be told in time.",
+  "Foreign banks in branch mode have no general permission. They need an annual branch expansion plan, US$25 million assigned capital and RBI approval to shift branches between centres.",
+  "Digital banking units must be housed separately, offer a minimum set of digital products, be secure against cyber risk and give real-time help and complaint handling.",
+  "Banks may use business correspondents and doorstep banking, but stay fully responsible for them, including KYC, customer protection, fees and grievance redressal.",
+  "Banks must keep their outlet data on RBI's CISBI portal correct, confirm it monthly and report any opening, closure or shift within one week."
+ ],
+ "whatChanged": "Amended with effect from October 1, 2026 by the Commercial Banks Governance Amendment Directions, 2026. Paragraphs 6, 6A, 7, 19 and 84 were substituted so that the Board or a committee it delegates can approve and review these matters, and paragraph 6(v) was deleted.",
+ "obligations": [
+  {
+   "title": "Have Board policies on outlets, offices, DBUs and doorstep banking",
+   "plain": "Put in place policies, approved by the Board or a committee it delegates to, for opening, merging, shifting and closing banking outlets, other offices and ATMs, leased premises, digital banking units and doorstep banking.",
+   "paras": [
+    "6"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Opening, merging, shifting, conversion and closure of Banking Outlets for strict compliance with these directions, in letter and spirit as prescribed in paragraphs 8 to 21."
+  },
+  {
+   "title": "Have a separate Board policy for business correspondents",
+   "plain": "Have a separate Board-approved policy for engaging business correspondents, with proper oversight, customer service and a working complaints system.",
+   "paras": [
+    "6A",
+    "7(3)(i)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall put in place separate Board-approved policy for the engagement of Business Correspondents (BCs) with the objectives of adequate oversight of the BCs as well as provision of services to customers, putting in place an effective complaints redressal system as prescribed in paragraphs 65 to 87."
+  },
+  {
+   "title": "Monitor banking outlets on-site and off-site",
+   "plain": "The Board makes sure outlets are monitored on-site and off-site for supervision, uninterrupted service and timely handling of complaints.",
+   "paras": [
+    "4(3)",
+    "7(1)(i)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Board shall ensure regular off-site and on-site monitoring system of the ‘Banking Outlet’ to ensure proper supervision, ‘uninterrupted service’ and timely addressing of customer grievances."
+  },
+  {
+   "title": "Set and review financial inclusion targets",
+   "plain": "The Board or its committee sets internal financial inclusion targets, captures centre-wise and tier-wise account and transaction data, reviews progress regularly, for example quarterly, and gives the data to RBI when asked.",
+   "paras": [
+    "7(1)(ii)",
+    "7(1)(iii)",
+    "7(1)(iv)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Board or any committee to which such powers have been delegated by the Board shall set internal targets for financial inclusion."
+  },
+  {
+   "title": "Review digital banking units' performance",
+   "plain": "The Board ensures on-site and off-site monitoring of DBUs, and it or its committee reviews progress and key indicators of digital banking, including DBUs separately, on business and risk.",
+   "paras": [
+    "7(2)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The review shall cover both business and risk aspects of the segment."
+  },
+  {
+   "title": "Review business correspondents every six months",
+   "plain": "The Board decides which transactions BCs may handle and sets complaint redressal for them. The Board or its committee reviews BC operations at least every six months so prefunding by BCs tapers down, and reviews BC pay with top management monitoring.",
+   "paras": [
+    "7(3)(ii)",
+    "7(3)(iii)",
+    "7(3)(iv)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Board or any committee to which such powers have been delegated by the Board shall review the operations of BCs at least once every six months with a view to ensuring that requirement of prefunding of Corporate BCs and BC Agents should progressively taper down with the passage of time as specified in paragraph 84."
+  },
+  {
+   "title": "Review doorstep banking regularly",
+   "plain": "The Board or its committee reviews doorstep banking every half year in its first year and every year after that.",
+   "paras": [
+    "7(4)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The Board or any committee to which such powers have been delegated by the Board shall review the operation of doorstep banking facility on a half-yearly basis, during the first year of its operation and subsequently on an annual basis."
+  },
+  {
+   "title": "Meet the definition of a banking outlet",
+   "plain": "A banking outlet offers deposits, cash withdrawal or lending for at least four hours a day, five days a week, with uniform signage, contact and complaint escalation details, and working hours on display. Fewer hours make it a part-time outlet.",
+   "paras": [
+    "4(3)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The working hours/days need to be displayed prominently."
+  },
+  {
+   "title": "Open outlets without case-by-case approval unless restricted",
+   "plain": "A scheduled commercial bank may open banking outlets in Tier 1 to 6 centres without RBI permission each time, unless restricted. A bank whose general permission is withdrawn needs prior approval.",
+   "paras": [
+    "8"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "However, a bank from which general permission has been withdrawn shall require prior approval"
+  },
+  {
+   "title": "Open at least 25% of new outlets in unbanked rural centres",
+   "plain": "At least a quarter of outlets opened each year must be in unbanked rural centres. Part-time outlets count pro rata. Outlets in Tier 3 to 6 centres of the North East, Sikkim and listed LWE districts, and some other rural cases, count as URC outlets.",
+   "paras": [
+    "9(i)",
+    "9(ii)",
+    "9(iii)",
+    "9(iv)",
+    "9(v)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "At least 25 percent of the total number of ‘Banking Outlets’ opened during a financial year shall be opened in Unbanked Rural Centres (URCs), as defined in paragraph 4(8) above."
+  },
+  {
+   "title": "Open the URC outlet within the financial year",
+   "plain": "A bank has one financial year to open its URC outlets. Excess URC outlets can be carried forward for the next two years only. The bank coordinates with the SLBC convenor to earmark centres.",
+   "paras": [
+    "9(vi)",
+    "10",
+    "11"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The time given to a bank for opening an outlet in a URC is one financial year."
+  },
+  {
+   "title": "Get approval before doing government business at an outlet",
+   "plain": "Doing government business at an outlet needs prior approval from the government authority and RBI's Department of Government and Bank Accounts, applied for on PRAVAAH.",
+   "paras": [
+    "12"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "If a bank proposes to undertake government business at any of the Banking Outlets / part-time banking outlets, it shall require prior approval of the Government authority concerned as also of Department of Government and Bank Accounts, Central Office, RBI."
+  },
+  {
+   "title": "Foreign bank subsidiaries need approval for sensitive locations",
+   "plain": "Wholly owned subsidiaries of foreign banks follow the domestic rules, but need prior RBI authorisation to open branches at locations sensitive for national security, which RBI lists for them.",
+   "paras": [
+    "13"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "WOS, however, shall require prior authorisation of RBI for opening branches at certain locations that are sensitive from the perspective of national security and the general permission provided vide paragraph 8 above shall not be applicable to opening of branches in such centres."
+  },
+  {
+   "title": "Get DCC or DLRC approval to close rural or sole semi-urban outlets",
+   "plain": "Other outlets may be shifted, merged or closed at the bank's discretion. A rural outlet or the sole semi-urban outlet needs District Consultative Committee or DLRC approval to merge, close or move outside its revenue centre, and the centre's banking needs must still be met.",
+   "paras": [
+    "14",
+    "15"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Any rural ‘Banking Outlet’ as well as a sole semi urban ‘Banking Outlet’ shall require approval of the District Consultative Committee (DCC) / District Level Review Committee (DLRC) for merger, closure and shifting outside a revenue centre."
+  },
+  {
+   "title": "Tell customers in time before merging, closing or shifting",
+   "plain": "Inform customers well in advance and keep up the outlet's role in government schemes and direct benefit transfers.",
+   "paras": [
+    "16"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall also ensure that customers of the Banking Outlet, which is being merged / closed / shifted are informed well in time so as to avoid inconvenience to them."
+  },
+  {
+   "title": "Shift outlets only to the same or smaller centres",
+   "plain": "Outlets may be shifted only within the same or a lower population category, such as semi-urban to semi-urban or rural.",
+   "paras": [
+    "17"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank shall further ensure that ‘Banking Outlets’ are shifted within the same or to a lesser population category, i.e., semi urban ‘Banking Outlets’ to semi urban or rural centres and rural ‘Banking Outlets’ to other rural centres."
+  },
+  {
+   "title": "Banks without general permission need prior authorisation",
+   "plain": "A bank whose general permission is withdrawn needs RBI's prior authorisation for all branches and for BC outlets outside Tier 5 and 6, and files an Annual Banking Outlet Expansion Plan and Form VI proposals on PRAVAAH with a certified Board approval.",
+   "paras": [
+    "18",
+    "19"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank from which general permission has been withdrawn, shall obtain prior authorisation of Department of Regulation, Central Office (DoR, CO), RBI for opening all its branches (i.e. Banking Outlet manned by bank’s employee)."
+  },
+  {
+   "title": "Use an authorisation within one year",
+   "plain": "An authorisation is valid for one year. The bank may ask before expiry for one more year for genuine reasons, after which it lapses and must be proposed again. Changing the centre is allowed only in exceptional cases, to a similar or smaller centre.",
+   "paras": [
+    "20",
+    "21",
+    "30"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The validity of any authorisation granted shall be one year from the date of the issue of the letter of authorisation / permission."
+  },
+  {
+   "title": "Keep NBFC branches only with approval when converting",
+   "plain": "An NBFC becoming a universal bank may keep its branches as banking outlets only with prior RBI approval and within the branch rules.",
+   "paras": [
+    "22"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "RBI will consider allowing retaining existing branches of an NBFC which is converting into a universal bank, as Banking Outlets, with prior approval and subject to conformity / compliance with the extant guidelines on branch authorisation."
+  },
+  {
+   "title": "Approval rules for offices, back offices and call centres",
+   "plain": "Banks with general permission need no approval for head, regional or zonal offices, training centres, back offices, treasury branches and call centres. Banks without it need prior approval. Back offices must have no direct customer contact.",
+   "paras": [
+    "23",
+    "24",
+    "25"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank shall ensure that the back offices do not have any direct interface with customers for them to be not considered as Banking Outlets."
+  },
+  {
+   "title": "Operate only from lawful premises",
+   "plain": "Banking outlets may not run from premises unauthorised in law, must meet local municipal or panchayat rules, and landlords' grievances must be handled at a senior level quickly.",
+   "paras": [
+    "26",
+    "27"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "While the norms and procedures for acquisition of accommodation on lease / rental basis by a bank for its use is left to be determined by the bank itself, it shall ensure that its Banking Outlets are not functioning from premises unauthorised in law."
+  },
+  {
+   "title": "Foreign bank branches need a yearly expansion plan",
+   "plain": "A foreign bank in branch mode has no general permission. It files an Annual Branch Expansion Plan on PRAVAAH, brings US$25 million assigned capital before its first branch, or before a second if it has only one, and RBI also weighs its track record and home country factors.",
+   "paras": [
+    "28",
+    "29"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall bring an assigned capital of US$25 million upfront at the time of opening the first branch in India."
+  },
+  {
+   "title": "Foreign banks need approval to shift between centres",
+   "plain": "A foreign bank may move a branch within its revenue centre freely, but needs RBI permission to move to another centre, which must be the same or smaller. Sole rural branches may not leave the centre except in emergencies with DCC approval. Customers must be told in time.",
+   "paras": [
+    "31",
+    "32",
+    "33"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "However, the bank shall require prior permission of DoR, CO, for the purpose of shifting its branch from one revenue centre to another."
+  },
+  {
+   "title": "Meet conditions for part-shifting a foreign bank branch",
+   "plain": "Part-shifting needs RBI approval and is not allowed within three years of opening. It is limited to one branch per metro or state capital a year, within 250 metres, once per branch, into no larger space, and without the same activity at both places.",
+   "paras": [
+    "34"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The new location for part shifting shall be within 250 meters of the existing location."
+  },
+  {
+   "title": "Foreign banks may not close a sole rural or semi-urban branch",
+   "plain": "A foreign bank may merge or close metro, urban and semi-urban branches with notice to customers, but not a sole rural or semi-urban branch except in emergencies with DCC approval in the annual plan. Converted specialised branches must keep serving existing customers.",
+   "paras": [
+    "35",
+    "36",
+    "37"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "As a matter of policy, closure / merger of a sole rural branch / semi-urban branch is not permitted, as merging the same with a branch outside the centre would render the centre unbanked."
+  },
+  {
+   "title": "Foreign banks need approval for CPCs and report call centres",
+   "plain": "A foreign bank's processing centres and back offices need RBI approval and may not become general branches or deal with customers. Call centres need no permission but their opening, closure and shifting must be reported.",
+   "paras": [
+    "38",
+    "39"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "These CPCs / Back Offices shall have no direct interface with customers."
+  },
+  {
+   "title": "Run ATMs properly",
+   "plain": "Record off-site ATM business in the base branch books, keep standby cash, load only sorted and checked notes, show only the bank's own products on screens, and use only rupees in SEZ ATMs.",
+   "paras": [
+    "40",
+    "41",
+    "43",
+    "44",
+    "45",
+    "46"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank shall ensure that only properly sorted and examined notes are put into circulation through the ATM."
+  },
+  {
+   "title": "Keep counterfeit notes out of cash deposit machines",
+   "plain": "Cash deposit machines need proper security, must never return a suspect or counterfeit note to the customer, and must keep an audit trail for reporting counterfeits.",
+   "paras": [
+    "47"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "CDMs / BNAMs shall not return any note which is suspect / counterfeit to the customer."
+  },
+  {
+   "title": "Open DBUs only with past digital banking experience",
+   "plain": "A domestic scheduled commercial bank with past digital banking experience may open digital banking units in any tier without case-by-case approval. DBUs count as banking outlets, placed by where most customers and business come from or their location.",
+   "paras": [
+    "48",
+    "49"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A domestic scheduled commercial bank (including WOS of a foreign bank subject to paragraph 13) with past digital banking experience is permitted to open DBUs in Tier 1 to Tier 6 centres, unless otherwise specifically restricted, without having the need to take permission from RBI in each case."
+  },
+  {
+   "title": "House DBUs separately with suitable equipment",
+   "plain": "Each DBU needs its own entry, exit and boundary apart from any branch, and suitable self-service and assisted equipment. Outsourcing must follow RBI's outsourcing rules.",
+   "paras": [
+    "50",
+    "51",
+    "54"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Each DBU shall be housed distinctly, with the separate entry and exit provisions and separate boundary from the existing Banking Outlet, if any."
+  },
+  {
+   "title": "Test third-party APIs before connecting them",
+   "plain": "Any API layer linking the digital banking segment to outside apps must be tested in an isolated environment, with full risk evaluation and documentation, before joining core systems.",
+   "paras": [
+    "53"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "If the digital banking segment of the bank uses an API layer (integration layer) to connect with external third-party application providers, the same shall be tested in an isolated / test environment before being integrated to the bank’s core systems backed by comprehensive risk evaluation and adequate documentation."
+  },
+  {
+   "title": "Staff and head DBUs properly",
+   "plain": "Plan the right mix of human assistance, align DBU governance with the digital banking segment, and put a qualified, trained and experienced officer in charge.",
+   "paras": [
+    "55",
+    "56"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A DBU shall be headed by an officer / executive having qualification, training, and sufficient experience in handling such digital banking segment."
+  },
+  {
+   "title": "Secure DBUs physically and against cyber risk",
+   "plain": "Protect DBU infrastructure physically and put adequate cyber security safeguards in place.",
+   "paras": [
+    "57"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "In addition to ensuring physical security of the infrastructure of the DBU, a bank shall also ensure adequate safeguards for cyber security of the DBUs."
+  },
+  {
+   "title": "Offer the minimum DBU products and services",
+   "plain": "Each DBU offers deposit and loan products and digital services such as account opening, digital kits, loan applications, passbook printing, fund transfers, KYC updates and grievance lodging. Cash is handled only through ATMs and cash deposit machines, and nothing a bank may not offer is allowed.",
+   "paras": [
+    "58",
+    "59",
+    "60",
+    "61"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Each DBU shall offer certain minimum digital banking products and services."
+  },
+  {
+   "title": "Educate customers on safe digital banking",
+   "plain": "DBUs give hands-on education on safe digital banking in their district and track the resulting growth in digital use.",
+   "paras": [
+    "62"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "This effort has to be clearly translated to incremental digital penetration of the financial services a DBU is catering to and the progress shall be monitored."
+  },
+  {
+   "title": "Provide real-time digital help and complaint handling",
+   "plain": "Give adequate digital means for real-time help and grievance redressal for DBU services, including those through facilitators and correspondents.",
+   "paras": [
+    "63",
+    "64"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall ensure adequate digital mechanism to offer real time assistance and redress customer grievances arising from business and services offered by the DBUs directly or through Business Facilitators / Correspondents."
+  },
+  {
+   "title": "Use business facilitators only for listed support work",
+   "plain": "Business facilitators such as NGOs, SHGs, cooperatives, post offices and panchayats may help identify borrowers, collect and process applications, educate customers, support SHGs, monitor and follow up recovery.",
+   "paras": [
+    "65",
+    "66",
+    "67"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Under the ‘Business Facilitator’ model, a bank may use the services of intermediaries"
+  },
+  {
+   "title": "Do due diligence before engaging BCs",
+   "plain": "Check each BC's reputation, finances, governance, cash handling and technology ability before engaging them, and attach every BC outlet to a base branch staffed by bank employees.",
+   "paras": [
+    "68",
+    "69",
+    "70"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Due diligence shall be carried out on the individuals / entities to be engaged as BCs prior to their engagement."
+  },
+  {
+   "title": "Engage only eligible BCs, with NBFC safeguards",
+   "plain": "BCs may be listed individuals, NGOs and MFIs, cooperatives, post offices, payments banks, companies with wide retail networks and non-deposit NBFCs. With an NBFC, keep funds apart, cover conflicts by contract and stop restrictive practices or forced bundling.",
+   "paras": [
+    "71"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "It shall be ensured that there is no comingling of bank funds and those of the NBFC-ND appointed as BC"
+  },
+  {
+   "title": "Allow BC interoperability only online on CBS",
+   "plain": "A BC outlet represents the appointing bank. Interoperability is allowed only for online, CBS-based transactions following IBA's standard procedures.",
+   "paras": [
+    "72"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "the transactions and authentications at such retail outlets or sub-agents of BCs are carried out on-line"
+  },
+  {
+   "title": "Write and vet BC agreements, and own BC actions",
+   "plain": "BC contracts must be written, legally vetted and follow RBI's outsourcing rules. The bank is fully responsible for what BCs and their agents do.",
+   "paras": [
+    "73"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall be fully responsible for the actions of the BCs and their retail outlets / sub agents."
+  },
+  {
+   "title": "Keep BC work within the normal course of banking",
+   "plain": "BC activities must stay within normal banking business, such as finding borrowers, handling loan applications, small deposits and credit, recovery, small remittances, third-party products and distributing notes and coins.",
+   "paras": [
+    "74"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The activities to be undertaken by the BCs shall be within the normal course of banking business."
+  },
+  {
+   "title": "Stay responsible for KYC done through BCs",
+   "plain": "BCs may do preliminary account opening and KYC updating, but the bank remains responsible for KYC and AML compliance.",
+   "paras": [
+    "75"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "However, ensuring compliance with KYC and AML norms under the BC model shall be the responsibility of the bank."
+  },
+  {
+   "title": "Protect customer data held by BCs",
+   "plain": "Keep customer information in a BC's custody secure and confidential.",
+   "paras": [
+    "76"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall ensure the preservation and protection of the security and confidentiality of customer information in the custody or possession of BC."
+  },
+  {
+   "title": "Make sure BC equipment is of high standard",
+   "plain": "Equipment and technology used by BCs must be of high standards.",
+   "paras": [
+    "77"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank shall ensure that equipment and technology used by the BC are of high standards."
+  },
+  {
+   "title": "Set BC distance limits in the Board policy",
+   "plain": "The usual limit is 30 km from the base outlet in rural, semi-urban and urban areas and 5 km in metros. Domestic scheduled commercial banks no longer have a fixed limit but must set one in their Board policy with oversight in mind.",
+   "paras": [
+    "78",
+    "79"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The bank shall, however, while formulating the Board approved policy for engaging BCs, keep in mind the objectives of adequate oversight of the BCs as well as provision of services to customers while deciding how to modify extant distance criteria."
+  },
+  {
+   "title": "Pay BCs fairly and stop them charging customers",
+   "plain": "Pay BCs a reasonable commission tied partly to customer satisfaction, not just volume. The BC agreement must bar BCs from charging customers directly. Only the bank may levy transparent service charges.",
+   "paras": [
+    "80",
+    "81"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The agreement with the BC shall specifically prohibit them from charging any fee to the customers directly for services rendered by them on behalf of the bank."
+  },
+  {
+   "title": "Run BC transactions in real time on CBS",
+   "plain": "Manage BC risks with technology. Transactions go through devices linked to the core banking system, are accounted for in real time and customers get immediate confirmation.",
+   "paras": [
+    "82"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The transactions shall be accounted for on a real time basis and the customers shall receive immediate verification of their transactions through visuals (screen based) or other means (debit or credit slip)."
+  },
+  {
+   "title": "Put cash limits and receipts in BC arrangements",
+   "plain": "BC arrangements set cash holding and per-customer limits, require receipts for cash, get offline transactions into the books the same day, keep the bank liable to customers for BC acts, and leave insuring BC cash to the bank.",
+   "paras": [
+    "83"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "As the cash handled by BCs is the bank’s cash, the responsibility for insuring this cash shall rest with the bank."
+  },
+  {
+   "title": "Review BCs yearly and the Board every six months",
+   "plain": "Review each BC's performance at least yearly, monitor through controlling offices and lead bank forums, and visit BCs. The Board or a delegated committee reviews BC operations every six months so prefunding tapers toward 15 percent for deposits and 30 percent for guarantees within two years.",
+   "paras": [
+    "84"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall carry out a detailed review of the performance of various BCs engaged by it at least once in a year and it shall monitor the activities of BCs through its Controlling Offices and also through various fora under Lead Bank Scheme i.e. (SLBC, DCC, DLRC)."
+  },
+  {
+   "title": "Protect customers dealing with BCs",
+   "plain": "Introduce BC agents publicly, approve all products, display local-language signs with contacts, the Ombudsman and fees, avoid tied selling, publish charges, train agents, hold social audits, keep a continuity plan and keep each bank's data separate.",
+   "paras": [
+    "85"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall take all measures to protect the interests of the customers."
+  },
+  {
+   "title": "Set up grievance redressal for BC services",
+   "plain": "Create a grievance system for BC services, publicise the Grievance Redressal Officer and put the procedure and timelines on the website. Customers can go to the RBI Ombudsman if rejected or unanswered within 30 days.",
+   "paras": [
+    "86"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The designated officer shall ensure that grievances of customers are redressed promptly."
+  },
+  {
+   "title": "Report BC progress in the Annual Report",
+   "plain": "Educate customers in local languages and report progress under the BC model in the Annual Report.",
+   "paras": [
+    "87"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The Annual Report of the bank shall also include the progress in respect of extending banking services through the BC model and the initiatives taken by the bank in this regard."
+  },
+  {
+   "title": "Offer doorstep banking only with Board approval and risk limits",
+   "plain": "A scheduled commercial bank may offer cash and instrument pickup and cash or draft delivery with Board approval, after weighing the risks and setting cash limits for agents and customers.",
+   "paras": [
+    "88",
+    "89",
+    "90"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank shall specifically consider prescribing cash limits for their agents and customers in this regard."
+  },
+  {
+   "title": "Control doorstep banking agents",
+   "plain": "Doorstep services go through own staff or agents. For agents, the Board policy sets selection and fees, outsourcing rules apply and agents are trained to spot forged and mutilated notes.",
+   "paras": [
+    "91"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "suitable steps are taken to educate its ‘Agents’ to enable them to detect forged and mutilated notes so as to avoid frauds and disputes with the customers."
+  },
+  {
+   "title": "Credit doorstep cash on time and give receipts",
+   "plain": "Issue a receipt for cash collected, credit it the same or next working day, and tell the customer the date of credit.",
+   "paras": [
+    "92",
+    "93",
+    "94"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Cash collected from the customer shall be credited to the customer’s account on the same day or next working day, depending on the time of collection."
+  },
+  {
+   "title": "Do not deliver cash on telephone requests",
+   "plain": "Cash delivery cannot be done on a phone request, and drafts are delivered only by debit to the account on a written requisition or cheque.",
+   "paras": [
+    "95",
+    "96"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Cash delivery services cannot be provided against telephonic request."
+  },
+  {
+   "title": "Keep doorstep liability the same as at the branch",
+   "plain": "The customer agreement must not make the bank liable for failures beyond its control, gives no right to claim the service, and keeps liability as if done at the branch.",
+   "paras": [
+    "97"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The services shall be seen as a mere extension of banking services offered at the branch and the liability of the bank shall be the same as if the transactions were conducted at the branch."
+  },
+  {
+   "title": "Disclose doorstep charges",
+   "plain": "Put doorstep charges in the Board policy and the customer agreement, and show them clearly on brochures.",
+   "paras": [
+    "98"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The charges shall be prominently indicated on brochures offering doorstep services."
+  },
+  {
+   "title": "Offer doorstep services only to KYC-compliant customers",
+   "plain": "Serve only customers with proper KYC, at the residence or office named in the agreement, keep the bank liable for its agents, do not restrict it to a class of customers, and follow Section 10(1)(b)(ii)(b) of the BR Act on payments.",
+   "paras": [
+    "99"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "services are offered at either the residence or office of the customer, the address of which shall be clearly and explicitly mentioned in the agreement"
+  },
+  {
+   "title": "Redress doorstep banking complaints",
+   "plain": "Set up internal grievance redressal for agents' services and publish the Grievance Redressal Officer's details, including on the website. Unresolved complaints after 30 days can go to the RBI Ombudsman.",
+   "paras": [
+    "100",
+    "101"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The designated officer shall ensure that genuine grievances of customers are redressed promptly."
+  },
+  {
+   "title": "Keep CISBI data correct and confirm it monthly",
+   "plain": "Report outlets, offices and customer service points on the CISBI portal in the single proforma, and submit a monthly report that the bank's CISBI information is correct and updated.",
+   "paras": [
+    "102",
+    "103",
+    "104"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Bank shall submit a monthly report through CISBI that its information in CISBI is correct and updated; it can also use the facility to access/download the data relating to its bank."
+  },
+  {
+   "title": "Report outlet changes on CISBI within a week",
+   "plain": "Report the opening, closure, merger, shifting and conversion of outlets, branches, offices, ATMs and NAIOs on CISBI immediately and within one week at most.",
+   "paras": [
+    "105"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall submit immediately, and in any case not later than one week, the information relating to opening, closure, merger, shifting and conversion of banking outlets / bank branches / Offices / ATMs / NAIO, etc. online through CISBI portal to RBI."
+  },
+  {
+   "title": "Report DBU performance monthly and DBU changes on CISBI",
+   "plain": "Show the Digital Banking Segment as a sub-segment of Retail Banking, send monthly DBU performance updates to Department of Supervision and a summary in the Annual Report, and report DBU openings, closures, mergers and shifts on CISBI.",
+   "paras": [
+    "106",
+    "107",
+    "108"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Performance update with respect to DBU shall be furnished in a pre-defined reporting format to Department of Supervision, RBI on monthly basis and in a consolidated form in Annual Report of the bank."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under Section 35A and Section 23 read with Section 51 of the Banking Regulation Act, 1949, so failing to follow them can lead to action by RBI under that Act.",
+   "paras": [
+    "Preamble"
+   ]
+  },
+  {
+   "text": "A bank that does not meet the 25 percent unbanked rural centre norm can face penal measures, including restrictions on opening outlets in Tier 1 centres.",
+   "paras": [
+    "9(vi)"
+   ]
+  },
+  {
+   "text": "Penalties already incurred under the repealed instructions still stand and can be imposed as if they had not been repealed.",
+   "paras": [
+    "110"
+   ]
+  }
+ ]
+}
