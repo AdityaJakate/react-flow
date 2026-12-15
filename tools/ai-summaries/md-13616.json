@@ -1,0 +1,953 @@
+{
+ "code": "md-13616",
+ "summary": [
+  "These directions, issued on July 31, 2026 and effective immediately, set a cybersecurity and IT governance framework for urban co-operative banks.",
+  "Each bank places itself in one of four levels based on its digital services and payment system links, and meets the controls for its level and every level below.",
+  "Every bank needs a Board-approved cyber policy, asset register, two-factor core banking login, offline backups, vendor checks and incident reports to RBI within six hours.",
+  "Higher levels add six-monthly vulnerability scans and yearly penetration tests, payment network lockdown, and at Level IV a 24x7 security operations centre and an independent CISO."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Board approves technology and cybersecurity policies",
+   "plain": "The Board approves the strategies and policies for the bank's technology and cybersecurity frameworks.",
+   "paras": [
+    "7"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "7. The Board of Directors (Board) shall approve the strategies and policies related to Technology and Cybersecurity frameworks."
+  },
+  {
+   "title": "Self-assess your level and meet its controls",
+   "plain": "Work out which of the four levels the bank falls into, based on its digital services and payment links, and meet every control for that level.",
+   "paras": [
+    "4",
+    "10"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "10. The UCB shall undertake a self-assessment of the level in which it fits into, based on the above-mentioned criteria, and ensure compliance with the applicable controls."
+  },
+  {
+   "title": "Keep a Board-approved cybersecurity policy",
+   "plain": "Have a cybersecurity policy approved by the Board or Administrator, sized to the bank's business complexity and risk appetite.",
+   "paras": [
+    "11"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "11. The UCB shall put in place a Cybersecurity Policy duly approved by its Board / Administrator, containing a suitable approach to check cyber threats depending on the level of complexity of business and acceptable levels of risk."
+  },
+  {
+   "title": "Keep the cyber policy separate and rate each risk",
+   "plain": "Keep the cybersecurity policy apart from the IT security policy, assess inherent risks from channels, products and threats, and rate each one low to very high.",
+   "paras": [
+    "12"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The UCB shall rate each identified risk as low, medium, high, or very high."
+  },
+  {
+   "title": "Review the IT architecture and close weak spots",
+   "plain": "The IT Strategy Committee, or the Board, periodically reviews the IT architecture; the bank finds weak areas, limits access, costs the impact of breaches and adds controls.",
+   "paras": [
+    "13"
+   ],
+   "due": "Periodically",
+   "priority": "High",
+   "quote": "13. The Board level ITSC (or the Board, wherever ITSC is not constituted) shall review the IT architecture of the UCB periodically."
+  },
+  {
+   "title": "Record the architecture review for supervisors",
+   "plain": "Keep a proper record of the whole architecture review process so RBI can assess it.",
+   "paras": [
+    "14"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "14. The UCB shall ensure to maintain proper record of the entire process mentioned in paragraph 13 of these Directions to enable supervisory assessment."
+  },
+  {
+   "title": "Detect and respond to cyber intrusions promptly",
+   "plain": "Spot intrusions quickly and take detective and corrective steps against threats such as DDoS, ransomware, phishing and password fraud.",
+   "paras": [
+    "16"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "16. The UCB shall promptly detect any cyber intrusions (unauthorised entries) so as to respond / recover / contain impact of cyber-attacks."
+  },
+  {
+   "title": "Board owns cybersecurity, management delivers it",
+   "plain": "The Board is ultimately responsible for cybersecurity, while senior management carries out the policy and provides the processes and resources.",
+   "paras": [
+    "17"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "17. The Board shall be ultimately responsible for the information / cybersecurity of the UCB and shall play a proactive role in ensuring an effective IT and Information Security governance."
+  },
+  {
+   "title": "Route security concerns to the right officials",
+   "plain": "Review internal arrangements so security concerns reach the right officials for quick action.",
+   "paras": [
+    "18"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "18. The UCB shall review the organisational arrangements so that the security concerns are brought to the notice of suitable / concerned officials to enable quick action."
+  },
+  {
+   "title": "Classify data and keep an asset register",
+   "plain": "Classify data by sensitivity and keep an up-to-date register of information assets, systems holding customer data, linked applications and their criticality.",
+   "paras": [
+    "19",
+    "21"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "21. The UCB shall maintain an up-to-date information asset inventory register containing the following fields, as a minimum"
+  },
+  {
+   "title": "Protect customer data wherever it sits",
+   "plain": "Preserve confidentiality, integrity and availability of customer data inside and outside the network, including at vendors, and educate customers on cyber risks.",
+   "paras": [
+    "22"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "the confidentiality of such custodial information shall not be compromised in any situation"
+  },
+  {
+   "title": "Encrypt sensitive data in transit and guard the keys",
+   "plain": "Use standard encryption and integrity checks for sensitive data over the network and store encryption keys securely.",
+   "paras": [
+    "23",
+    "24"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "23. The UCB shall ensure that the standard encryption and integrity checks are put in place where sensitive data is transmitted over the network."
+  },
+  {
+   "title": "Use only current encryption algorithms",
+   "plain": "Adopt internationally accepted encryption algorithms that are not deprecated or shown to be insecure.",
+   "paras": [
+    "25"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "25. The UCB shall adopt internationally accepted encryption algorithms that are not deprecated / demonstrated to be insecure / vulnerable, and the configurations involved in implementing such controls shall be compliant with extant laws and regulatory instructions."
+  },
+  {
+   "title": "Block unauthorised software and keep an approved list",
+   "plain": "Control software installation on all devices, block unauthorised software, and keep an inventory of approved applications and libraries.",
+   "paras": [
+    "26",
+    "27"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The UCB shall also, put in place a mechanism to block / prevent and identify installation and running of unauthorised software / applications on such devices / systems."
+  },
+  {
+   "title": "Lock down browsers and isolate internet use",
+   "plain": "Set browsers to auto-update with scripts off when unused, and limit internet use to standalone computers kept apart from business systems.",
+   "paras": [
+    "28",
+    "29"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "29. The UCB shall restrict the Internet usage, if any, to identified standalone computer(s) in its branch(es) which are strictly separate from the systems identified for running day to day business."
+  },
+  {
+   "title": "Secure and monitor the physical site",
+   "plain": "Protect critical assets physically and monitor environmental controls such as temperature, water, smoke, alarms, power and access logs.",
+   "paras": [
+    "30",
+    "31",
+    "32"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "31. The UCB shall put in place mechanisms for monitoring of breaches / compromises of environmental controls including temperature, water, smoke, access alarms, service availability alerts (power supply, telecommunication, servers), and access logs."
+  },
+  {
+   "title": "Configure network devices securely and change default passwords",
+   "plain": "Configure and periodically assess network devices, change default passwords after installation, secure wireless networks and segregate critical infrastructure.",
+   "paras": [
+    "33",
+    "34",
+    "35",
+    "36"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "34. The UCB shall ensure that the default passwords of all the network devices / systems are changed after installation."
+  },
+  {
+   "title": "Keep remote desktop off unless approved",
+   "plain": "Disable Remote Desktop Protocol unless an authorised officer approves it, and log and monitor any remote access.",
+   "paras": [
+    "37"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "37. Remote Desktop Protocol (RDP) shall be disabled and enabled only with the approval of the authorised officer of the UCB."
+  },
+  {
+   "title": "Harden firewalls and use systems only for their purpose",
+   "plain": "Set firewalls to the highest security level, review critical device settings periodically and keep each system to its intended use.",
+   "paras": [
+    "38",
+    "39"
+   ],
+   "due": "Periodically",
+   "priority": "High",
+   "quote": "38. The UCB shall ensure that the firewall configurations are set to the highest security level and conduct evaluation of configurations of critical devices (such as firewall, network switches, and security devices) periodically."
+  },
+  {
+   "title": "Run updated antivirus on servers and endpoints",
+   "plain": "Install and update antivirus protection on servers and end points, preferably managed centrally.",
+   "paras": [
+    "40"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "40. The UCB shall implement and update antivirus protection for servers and end points."
+  },
+  {
+   "title": "Track patches and test changes",
+   "plain": "Identify, track and monitor patches for servers, operating systems and applications, and test every change before a controlled rollout.",
+   "paras": [
+    "41",
+    "42"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "42. The UCB shall test all the changes sufficiently to ensure that they function as intended and changes are implemented in a controlled manner."
+  },
+  {
+   "title": "Give users no admin rights and only what they need",
+   "plain": "Remove administrative rights on user machines and grant access on a need-to-know and need-to-do basis.",
+   "paras": [
+    "43"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "43. The UCB shall disallow administrative rights on end-user workstations / PCs / laptops and provide access rights on a ‘need to know’ and ‘need to do’ basis."
+  },
+  {
+   "title": "Enforce strong, unique passwords",
+   "plain": "Have a robust password policy, ban trivial and reused passwords, and require complex, lengthy ones.",
+   "paras": [
+    "44",
+    "45"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "45. The UCB shall set complex and lengthy passwords and ensure that users shall not use same passwords for all the applications / systems / devices."
+  },
+  {
+   "title": "Control and monitor privileged access",
+   "plain": "Use suitable, ideally central, systems to allow, log and monitor administrator access to servers, databases, applications and network devices.",
+   "paras": [
+    "46"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "46. The UCB shall implement appropriate (e.g., centralised) systems and controls to allow, manage, log, and monitor privileged / super user / administrative access to critical systems (such as servers, operating systems, databases, applications, middleware, and network devices)."
+  },
+  {
+   "title": "Use two-factor login for core banking",
+   "plain": "Require two-factor authentication with a dynamic second factor for the core banking system and apps that connect to it.",
+   "paras": [
+    "47"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "47. The UCB shall put in place two factor authentication for accessing its Core Banking Solution (CBS) and applications connecting to the CBS, with the 2nd factor being dynamic in nature."
+  },
+  {
+   "title": "Apply maker-checker and segregate duties",
+   "plain": "Run sensitive or high-value transactions through maker-checker, restrict sensitive IT facilities, and keep programming, admin and operating roles separate.",
+   "paras": [
+    "48",
+    "49",
+    "50",
+    "51"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "48. The UCB shall ensure that sensitive or high value transactions are put through maker checker controls."
+  },
+  {
+   "title": "Secure email with bank domains and DMARC",
+   "plain": "Run secure mail systems against spoofing and malicious links, document mail server controls, and use bank-specific domains with DMARC enforced.",
+   "paras": [
+    "52",
+    "53",
+    "54"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "52. The UCB shall implement secure mail and messaging systems, including those used by the UCB’s partners and vendors, that include measures to prevent email spoofing, identical mail domains, protection of attachments, and malicious links."
+  },
+  {
+   "title": "Ban removable media unless authorised",
+   "plain": "By default do not allow removable devices; when allowed, scan them, erase data after use, and destroy or wipe sensitive media before disposal.",
+   "paras": [
+    "55",
+    "56",
+    "57",
+    "58"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "55. The UCB, as a default rule, shall not permit the use of removable devices and media in the banking environment unless specifically authorised for defined use and duration of use."
+  },
+  {
+   "title": "Train staff, Board and vendors on cyber risk",
+   "plain": "Build awareness at every level, brief the Board yearly on cyber risk, share security policies with vendors and train staff on basics and incident reporting.",
+   "paras": [
+    "59",
+    "60",
+    "61",
+    "62",
+    "63"
+   ],
+   "due": "At least yearly for the Board",
+   "priority": "Medium",
+   "quote": "63. The UCB shall conduct awareness and training programmes for its staff on basic information security controls, including applicable Do’s and Don’ts and incident reporting procedures."
+  },
+  {
+   "title": "Educate customers on protecting their credentials",
+   "plain": "Keep customers aware of cyber risks and teach them to keep account, card and login details secret.",
+   "paras": [
+    "66",
+    "67",
+    "68"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "67. The UCB shall educate the customers on securing their account and card details, credentials, and other sensitive authentication information, and on not sharing such information with any third party."
+  },
+  {
+   "title": "Back up important data offline",
+   "plain": "Take periodic backups, keep a copy offline on a detachable device, and set backup and retention procedures.",
+   "paras": [
+    "69",
+    "70"
+   ],
+   "due": "Periodically",
+   "priority": "High",
+   "quote": "69. The UCB shall take periodic back up of the important data and securely store this data ‘offline’ (i.e., transferring important files to a storage device that can be detached from a computer / system after copying all the files)."
+  },
+  {
+   "title": "Do due diligence on IT service providers",
+   "plain": "Before outsourcing or renewing IT services, assess the provider's security governance, legal issues, concentration risk, compliance, data handling, continuity and virtualisation.",
+   "paras": [
+    "71",
+    "72"
+   ],
+   "due": "Before outsourcing and renewal",
+   "priority": "High",
+   "quote": "The UCB shall regularly conduct effective due diligence, oversight and management of third-party vendors / service providers and partners."
+  },
+  {
+   "title": "Give RBI inspection rights in vendor contracts",
+   "plain": "Vendor agreements must give the bank audit rights and let RBI inspect the provider and access records it holds.",
+   "paras": [
+    "73"
+   ],
+   "due": "At contract",
+   "priority": "High",
+   "quote": "The agreement shall, inter alia, provide for right to audit by the UCB."
+  },
+  {
+   "title": "Vet vendor staff and set clear SLAs",
+   "plain": "Check credentials of vendor staff with access to critical assets, require non-disclosure, and spell out failure responsibilities, grievance handling and escalation in SLAs.",
+   "paras": [
+    "74",
+    "75",
+    "76",
+    "77"
+   ],
+   "due": "At contract and periodically",
+   "priority": "High",
+   "quote": "74. The UCB shall thoroughly satisfy itself about the credentials of vendor / third-party personnel accessing and managing the UCB’s critical assets."
+  },
+  {
+   "title": "Map data flows and check vendor security",
+   "plain": "Map data flows with providers, check their application security, encryption and key management, and user access processes.",
+   "paras": [
+    "78",
+    "79",
+    "80",
+    "81",
+    "82"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "79. The UCB shall map the end-to-end data flow between the UCB, service providers, customers, and other interconnected nodes to clearly identify the data movement in / out of shared third-party infrastructure for each of the available models."
+  },
+  {
+   "title": "Bind ATM switch providers to baseline controls",
+   "plain": "Where an outside ATM switch provider is used, write the listed cybersecurity controls into the contract and share RBI instructions with them.",
+   "paras": [
+    "83",
+    "84",
+    "85",
+    "86"
+   ],
+   "due": "At contract and ongoing",
+   "priority": "High",
+   "quote": "84. Controls at paragraph 83 of these Directions shall be suitably factored in the contract agreement signed with the third-party ATM Switch ASPs."
+  },
+  {
+   "title": "Report cyber incidents to RBI within six hours",
+   "plain": "Report every cyber incident on RBI's DAKSH portal within six hours of detection and also notify CERT-In.",
+   "paras": [
+    "87",
+    "88"
+   ],
+   "due": "Within 6 hours of detection",
+   "priority": "High",
+   "quote": "88. The UCB shall report cyber incidents within six hours of detection on DAKSH platform"
+  },
+  {
+   "title": "Share threat intelligence and consider cyber insurance",
+   "plain": "Optionally share incident threat intelligence with IB-CART and hold insurance against cyber incidents.",
+   "paras": [
+    "89",
+    "90"
+   ],
+   "due": "Optional",
+   "priority": "Low",
+   "quote": "90. The UCB may hold adequate insurance to cover against cyber incidents."
+  },
+  {
+   "title": "Have IS audit review new systems and mask test data",
+   "plain": "New systems are tested and reviewed by an IS auditor before launch, test data is masked, and data conversions are reconciled.",
+   "paras": [
+    "91",
+    "92",
+    "93"
+   ],
+   "due": "Before launch",
+   "priority": "High",
+   "quote": "92. The UCB shall ensure that the sensitive data used for application development and testing, whether by the UCB or by third-party shall be appropriately masked."
+  },
+  {
+   "title": "Set up an IS audit cell and policy",
+   "plain": "Create an IS audit cell or dedicated team, build its skills, adopt an IS audit policy and keep an auditors' manual up to date.",
+   "paras": [
+    "94",
+    "95",
+    "97",
+    "102"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "94. The UCB shall constitute an IS Audit Cell as part of its Inspection and Audit Department."
+  },
+  {
+   "title": "Have an IS auditor review internet banking terminals and core servers",
+   "plain": "A qualified IS auditor reviews the security of terminals used for partner banks' corporate internet banking, core banking servers and the network perimeter.",
+   "paras": [
+    "96"
+   ],
+   "due": "Periodically",
+   "priority": "High",
+   "quote": "96. The UCB shall conduct security review of PCs / terminals used for accessing corporate Internet Banking applications of Scheduled Commercial Banks (SCBs), CBS servers and network perimeter through a qualified IS auditor."
+  },
+  {
+   "title": "Put IS audit reports before the Audit Committee",
+   "plain": "Place IS audit reports before the Audit Committee and close findings within the policy's time frame; audit key branches yearly, ideally before statutory audit.",
+   "paras": [
+    "98",
+    "99",
+    "100",
+    "101"
+   ],
+   "due": "Within policy timelines",
+   "priority": "High",
+   "quote": "100. IS audit reports shall be placed before the Audit Committee of the Board (ACB) and compliance shall be ensured within the time frame as outlined in the IS audit policy."
+  },
+  {
+   "title": "Level II: adopt IT operational plans and budgets",
+   "plain": "Formally adopt IT plans and budgets, monitor IT performance, review architecture against business needs and plan capacity.",
+   "paras": [
+    "103"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "103. The UCB shall prepare and formally adopt IT operational plans and budgets with clearly identified IT components, put in place mechanisms to monitor IT performance, review IT architecture against business needs, ensure user requirements for system changes are identified and prioritised, implement appropriate project management and quality assurance practices, and maintain effective capacity planning processes."
+  },
+  {
+   "title": "Level II: name an official responsible for cybersecurity",
+   "plain": "Identify an official, not necessarily titled CISO, who enforces security policies and ensures compliance with RBI's cyber instructions.",
+   "paras": [
+    "104"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The official shall be primarily responsible for ensuring compliance to various instructions issued on information security / cybersecurity by RBI."
+  },
+  {
+   "title": "Level II: keep an inventory of devices on the network",
+   "plain": "Maintain an up-to-date, central list of authorised devices connected to the bank's network.",
+   "paras": [
+    "105"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "105. The UCB shall maintain an up-to-date / centralised inventory of authorised devices connected to its network (within / outside the UCB’s premises) and related network devices in the UCB’s network."
+  },
+  {
+   "title": "Level II: build layered boundary defences",
+   "plain": "Use multi-layer defences with firewalls, proxies, DMZ, IPS and IDS, filter traffic both ways, and keep ATM and core banking LANs separate.",
+   "paras": [
+    "106",
+    "107"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "106. The UCB shall ensure that the boundary defences are multi-layered with properly configured firewalls, proxies, De-Militarised Zone (DMZ) perimeter networks, and network-based Intrusion Prevention System (IPS) and Intrusion Detection System (IDS)."
+  },
+  {
+   "title": "Level II: make public-facing systems IPv6-ready",
+   "plain": "Enable public-facing IT infrastructure to handle IPv6 traffic.",
+   "paras": [
+    "108"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "108. The UCB shall enable its public facing IT infrastructure to handle Internet Protocol version 6 (IPv6) traffic."
+  },
+  {
+   "title": "Level II: apply baseline secure configurations",
+   "plain": "Document and apply baseline security settings for every type of device and system through its lifecycle, and review them periodically.",
+   "paras": [
+    "109"
+   ],
+   "due": "Periodically",
+   "priority": "High",
+   "quote": "109. The UCB shall document and apply baseline security requirements / configurations to all categories of devices including end-points / workstations, mobile devices, operating systems, databases, applications, middleware, network devices, and security solutions, throughout the lifecycle (from conception to deployment) and carry out reviews periodically."
+  },
+  {
+   "title": "Level II: separate environments and code securely",
+   "plain": "Keep development, test and production apart, follow secure coding and testing, and set development and documentation standards checked by IS auditors.",
+   "paras": [
+    "110",
+    "111",
+    "112"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "110. The UCB shall ensure that the development / test and production environments are properly segregated."
+  },
+  {
+   "title": "Level II: control changes into production",
+   "plain": "Record and monitor every change moved into production and use configuration management to keep changes intact.",
+   "paras": [
+    "113",
+    "114"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "113. The UCB shall have a robust change management process in place to record / monitor all the changes that are moved / pushed into production environment."
+  },
+  {
+   "title": "Level II: security-test apps before launch and after major changes",
+   "plain": "Run application security tests on web and mobile apps before go-live and after every major change.",
+   "paras": [
+    "115"
+   ],
+   "due": "Before launch and after major changes",
+   "priority": "High",
+   "quote": "115. The UCB shall ensure that the application security testing of web / mobile applications is conducted before going live and after every major change in the applications."
+  },
+  {
+   "title": "Level II: vulnerability scans every six months, penetration tests yearly",
+   "plain": "Scan critical and DMZ applications at least every six months and penetration-test at least once a year, including through a shared core banking provider.",
+   "paras": [
+    "116",
+    "117"
+   ],
+   "due": "VA six-monthly, PT yearly",
+   "priority": "High",
+   "quote": "VA of critical applications and those on DMZ shall be conducted at least once in every six months. PT shall be conducted at least once in a year."
+  },
+  {
+   "title": "Level II: fix vulnerabilities promptly and use qualified testers",
+   "plain": "Remediate findings promptly under the risk framework; qualified teams run penetration tests and management tracks follow-up.",
+   "paras": [
+    "118",
+    "119"
+   ],
+   "due": "Promptly",
+   "priority": "High",
+   "quote": "118. The UCB shall ensure that the vulnerabilities detected are remediated promptly in terms of the UCB’s risk management / treatment framework so as to avoid exploitation of such vulnerabilities."
+  },
+  {
+   "title": "Level II: secure remote access with encryption and VPN",
+   "plain": "Protect data at rest and in transit, using encryption and VPN or other secure protocols for access inside and outside the network.",
+   "paras": [
+    "120"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "120. The UCB shall provide secure access to its assets / services from within / outside its network by protecting data / information at rest (e.g., using encryption, if supported by the device) and in-transit (e.g., using technologies such as Virtual Private Network (VPN) or other standard secure protocols)."
+  },
+  {
+   "title": "Level II: use robust, central customer authentication",
+   "plain": "Ensure transactions run only through genuine apps with strong central authentication, and let customers verify the bank's apps.",
+   "paras": [
+    "121",
+    "122"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "122. The UCB shall implement an authentication framework to securely verify and identify the applications of UCB to customers."
+  },
+  {
+   "title": "Level II: subscribe to anti-phishing takedown services",
+   "plain": "Use an outside service to find and take down phishing websites and rogue apps.",
+   "paras": [
+    "123"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "123. The UCB shall subscribe to anti-phishing / anti-rogue application services from external service providers for identifying and taking down phishing websites / rogue applications."
+  },
+  {
+   "title": "Level II: run a data leak prevention strategy",
+   "plain": "Build and implement a data loss prevention strategy for sensitive business and customer data, including at vendor sites.",
+   "paras": [
+    "124"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "124. The UCB shall develop and implement a comprehensive data loss / leakage prevention strategy to safeguard sensitive (including confidential) business and customer data / information."
+  },
+  {
+   "title": "Level II: check database integrity",
+   "plain": "Run integrity checks to stop corruption or unauthorised changes to databases.",
+   "paras": [
+    "125"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "125. The UCB shall implement database integrity checks to prevent the corruption or unauthorised modifications of databases."
+  },
+  {
+   "title": "Level II: capture audit logs and alert on log changes",
+   "plain": "Log user actions for forensic use, alert on any change to log settings, and keep logs as long as rules require.",
+   "paras": [
+    "126",
+    "127",
+    "128"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "127. The UCB shall set an alert mechanism to monitor any change in the log settings."
+  },
+  {
+   "title": "Level II: keep a written incident response plan",
+   "plain": "Have an incident response plan with written procedures and roles, and stay responsible for incident and continuity requirements even when vendors run the systems.",
+   "paras": [
+    "129",
+    "130"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "129. The UCB shall put in place an effective Incident Response plan."
+  },
+  {
+   "title": "Level II: avoid single points of failure and test BCP and DR",
+   "plain": "Keep contingent resources, have senior management watch uptime and service levels, and test continuity and recovery plans periodically.",
+   "paras": [
+    "131",
+    "132",
+    "133"
+   ],
+   "due": "Periodically",
+   "priority": "High",
+   "quote": "133. The UCB shall test its BCP / DR plans at periodic intervals."
+  },
+  {
+   "title": "Level III: detect unusual activity and block backdoor connections",
+   "plain": "Detect and fix unusual activity on systems and endpoints, and set firewall rules to block unknown outbound and reverse shell connections.",
+   "paras": [
+    "134",
+    "135"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "135. The UCB shall define firewall rules to block unidentified outbound connections, reverse Transmission Control Protocol (TCP) shells and other potential backdoor connections."
+  },
+  {
+   "title": "Level III: lock down payment infrastructure",
+   "plain": "Block outside remote connections to RTGS, NEFT, ATM switch and SWIFT networks, disable RDP on critical systems, and restrict access to authorised machines.",
+   "paras": [
+    "136",
+    "137",
+    "138"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "136. The UCB shall disable remote connections from outside machines to the network hosting critical payment infrastructure (e.g., RTGS, NEFT, ATM Switch, SWIFT Interface) and disable RDP on all critical systems."
+  },
+  {
+   "title": "Level III: disable PowerShell and default shares",
+   "plain": "Turn off PowerShell on desktops and servers that don't need it, and restrict default shares such as IPC$.",
+   "paras": [
+    "139",
+    "140"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "139. The UCB shall disable PowerShell in servers where not required and disable PowerShell in Desktop systems."
+  },
+  {
+   "title": "Level III: build security into applications",
+   "plain": "Specify security requirements from the start of development or purchase, use layered defences, and vet new technology before using it for critical systems.",
+   "paras": [
+    "141",
+    "142",
+    "143",
+    "144"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "143. The UCB shall ensure that software / application development practices adopt the principle of defence-in-depth to provide a layered security mechanism."
+  },
+  {
+   "title": "Level III: use central identity and access management",
+   "plain": "Run central authentication through an IAM solution with strong passwords, multi-factor login, least privilege and separation of duties, and control removable media centrally.",
+   "paras": [
+    "145",
+    "146"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "145. The UCB shall implement a centralised authentication and authorisation system through an IAM solution for accessing and administering critical applications, operating systems, databases, network, and security devices / systems, point of connectivity (local / remote) including enforcement of strong password policy, two-factor / multi-factor authentication, securing privileged accesses following the principle of least privileges and separation of duties."
+  },
+  {
+   "title": "Level III: defend against malware and whitelist websites",
+   "plain": "Build layered defences against malicious code and allow only whitelisted websites.",
+   "paras": [
+    "147",
+    "148"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "148. The UCB shall implement whitelisting of internet websites / systems."
+  },
+  {
+   "title": "Level III: manage and validate audit logs",
+   "plain": "Agree log scope with stakeholders, analyse logs systematically to handle attacks, and periodically check that logs capture enough detail.",
+   "paras": [
+    "149",
+    "150",
+    "151"
+   ],
+   "due": "Periodically",
+   "priority": "High",
+   "quote": "150. The UCB shall manage and analyse audit logs in a systematic manner so as to detect, respond, understand, or recover from an attack."
+  },
+  {
+   "title": "Level III: design BCP and DR for cyber recovery",
+   "plain": "Make continuity and recovery plans able to recover quickly from cyber-attacks within recovery time objectives, with vendor arrangements and lessons learnt built in.",
+   "paras": [
+    "152",
+    "153",
+    "154"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "154. The UCB shall have a mechanism to dynamically incorporate lessons learnt to continually improve the response strategies."
+  },
+  {
+   "title": "Level III: train new staff and managers every year",
+   "plain": "Run mandatory cyber awareness for new recruits and yearly quizzes and training for all management levels, and brief the Board periodically.",
+   "paras": [
+    "155",
+    "156",
+    "157"
+   ],
+   "due": "Yearly",
+   "priority": "Medium",
+   "quote": "156. The UCB shall conduct mandatory cybersecurity awareness programs for new recruits and web-based quiz and training for lower, middle, and upper management every year."
+  },
+  {
+   "title": "Level III: monitor transactions by risk",
+   "plain": "Banks that are direct payment system members with their own ATM switch or SWIFT link run risk-based transaction monitoring across all channels.",
+   "paras": [
+    "158"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "158. The UCB, which is a direct member of CPS as well as having its own ATM Switch interface or SWIFT interface, shall implement risk-based transaction monitoring or surveillance process as part of fraud risk management system across all delivery channels."
+  },
+  {
+   "title": "Level IV: set up a 24x7 Cyber Security Operations Centre",
+   "plain": "Put in place a CSOC that watches continuously, analyses and escalates incidents, does forensics and has analytics, malware tools and enough staff.",
+   "paras": [
+    "159",
+    "160",
+    "161",
+    "162",
+    "163",
+    "164",
+    "165"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "159. The UCB shall put in place a CSOC."
+  },
+  {
+   "title": "Level IV: take part in national cyber drills",
+   "plain": "Join cyber drills run by bodies such as CERT-In and IDRBT.",
+   "paras": [
+    "166"
+   ],
+   "due": "As conducted",
+   "priority": "Medium",
+   "quote": "166. The UCB shall participate in cyber drills conducted under the aegis of institutions / agencies such as CERT-IN and IDRBT."
+  },
+  {
+   "title": "Level IV: test incident response with vendors and partners",
+   "plain": "Show incident response readiness across connected systems through joint resilience tests, and align the CSOC, incident response and forensics.",
+   "paras": [
+    "167",
+    "168"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "168. The UCB shall implement a framework for aligning CSOC, Incident Response and Digital forensics to reduce the business downtime / to bounce back to normalcy."
+  },
+  {
+   "title": "Level IV: track security metrics",
+   "plain": "Build key performance and risk indicators such as antivirus coverage, patch delay, open vulnerabilities and audit findings.",
+   "paras": [
+    "169"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "169. The UCB shall develop a comprehensive set of metrics that provide for prospective and retrospective measures, like key performance indicators and key risk indicators."
+  },
+  {
+   "title": "Level IV: keep forensic and DDoS help on standby",
+   "plain": "Have network forensics, investigation and DDoS mitigation support ready.",
+   "paras": [
+    "170"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "170. The UCB shall have support / arrangement for network forensics / forensic investigation / DDoS mitigation services on standby."
+  },
+  {
+   "title": "Level IV: adopt a Board-approved IT strategy",
+   "plain": "Have a Board-approved IT strategy covering architecture, standards, sourcing, IT structure, skills, upgrades and independent risk review.",
+   "paras": [
+    "171"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "171. The UCB shall have a Board approved IT-related strategy and policy"
+  },
+  {
+   "title": "Level IV: form a dedicated cybersecurity function",
+   "plain": "Create a separate, well-resourced cybersecurity group focused only on cybersecurity.",
+   "paras": [
+    "172"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "172. The UCB shall form a separate cybersecurity function / group to focus exclusively on cybersecurity management."
+  },
+  {
+   "title": "Level IV: consider a Board IT Strategy Committee",
+   "plain": "Optionally set up an IT Strategy Committee of at least two directors with technical skills to approve IT strategy and review IT performance.",
+   "paras": [
+    "8",
+    "173"
+   ],
+   "due": "Optional",
+   "priority": "Medium",
+   "quote": "173. The UCB may consider setting up a Board level IT Strategy Committee (ITSC) with a minimum of two directors as members, one of whom shall be a professional director."
+  },
+  {
+   "title": "Level IV: form an IT Steering Committee",
+   "plain": "Set up a committee from IT, HR, legal and business to prioritise projects, track delivery and report to the Board periodically.",
+   "paras": [
+    "174"
+   ],
+   "due": "Periodically",
+   "priority": "High",
+   "quote": "174. The UCB shall form an IT Steering Committee with representatives from the IT, HR, legal, and business verticals."
+  },
+  {
+   "title": "Level IV: appoint an independent CISO",
+   "plain": "Appoint a senior CISO who reports to the risk head or MD and CEO, not to the CIO or CTO, has no business targets, and runs the CSOC.",
+   "paras": [
+    "175"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The CISO shall not have any direct reporting relationship with the Chief Information Officer (CIO) / Chief Technology Officer (CTO) and shall not be given any business targets."
+  },
+  {
+   "title": "Level IV: CISO reviews cyber readiness with the Board quarterly",
+   "plain": "The CISO places a separate cybersecurity review before the IT Strategy Committee or Board every quarter, and the Board assesses the CISO office.",
+   "paras": [
+    "175",
+    "176"
+   ],
+   "due": "Quarterly",
+   "priority": "High",
+   "quote": "The CISO shall place a separate review of cybersecurity arrangements / preparedness of the UCB before the ITSC / Board on a quarterly basis."
+  },
+  {
+   "title": "Level IV: run an Information Security Committee quarterly",
+   "plain": "Form an executive committee with the CISO as secretary that meets at least quarterly, keeps minutes and escalates to the Board every quarter.",
+   "paras": [
+    "177",
+    "178"
+   ],
+   "due": "Quarterly",
+   "priority": "High",
+   "quote": "ISC shall meet at least on a quarterly basis."
+  },
+  {
+   "title": "Level IV: Audit Committee tracks IS and VA-PT findings",
+   "plain": "The Audit Committee reviews IS audit findings, guides management and makes sure security review and VA-PT issues close on time.",
+   "paras": [
+    "9",
+    "179"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "monitoring the compliance in respect of the information security reviews / VA-PT audits under various scopes conducted by internal as well as external auditors / consultants to ensure that open issues are closed on a timely basis and sustenance of the compliance is adhered to."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "RBI issued these Directions under Sections 27 and 35A read with Section 56 of the Banking Regulation Act, 1949, so a breach can attract penalties under that Act.",
+   "paras": [
+    "Preamble"
+   ]
+  },
+  {
+   "text": "Penalties for breaches of the repealed cybersecurity framework instructions can still be imposed.",
+   "paras": [
+    "181"
+   ]
+  }
+ ]
+}

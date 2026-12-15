@@ -1,0 +1,196 @@
+{
+ "code": "md-13034",
+ "summary": [
+  "This direction sets the rules for urban co-operative banks offering internet banking, mobile banking and other digital channels, from January 01, 2026.",
+  "A bank with core banking and IPv6-ready systems can offer view-only services by informing RBI within 30 days, but transactional services need RBI's prior approval.",
+  "For transactional banking a bank needs at least ₹50 crore of capital or net worth, minimum capital adequacy, a cost and skills report and a gap assessment certified by a CERT-In auditor.",
+  "It also sets customer rules: explicit consent, clear terms, no forced bundling, transaction limits and no third-party ads after login."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Adopt policies for all digital banking channels",
+   "plain": "Put in place policies covering every digital banking channel, including liquidity and operational risk management.",
+   "paras": [
+    "5"
+   ],
+   "due": "From January 01, 2026",
+   "priority": "High",
+   "quote": "Banks shall put in place comprehensive policy(ies) for all digital banking channels keeping in account all statutory and regulatory requirements (including on management of liquidity and operational risks in digital banking scenario)."
+  },
+  {
+   "title": "Have CBS and IPv6 before view-only digital banking",
+   "plain": "Offer view-only internet or mobile banking only after implementing core banking and enabling public-facing IT to handle IPv6 traffic.",
+   "paras": [
+    "6.1"
+   ],
+   "due": "Before launch",
+   "priority": "High",
+   "quote": "6.1 All banks which have implemented Core Banking Solution (CBS) and have enabled their public facing Information technology (IT) infrastructure to handle Internet Protocol Version 6 (IPv6) traffic are eligible to provide view only banking facility for internet banking, mobile banking, and other digital banking channels-based services."
+  },
+  {
+   "title": "Inform RBI within 30 days of deciding to launch view-only banking",
+   "plain": "Tell the Department of Regulation through PRAVAAH, with the gap assessment (GAICA) report, within thirty days of the Board's decision to launch a view-only channel.",
+   "paras": [
+    "6.2"
+   ],
+   "due": "Within 30 days of the decision",
+   "priority": "High",
+   "quote": "6.2 The banks commencing view only digital banking channel(s), from date of applicability of these Directions, shall intimate the Department of Regulation, Reserve Bank of India"
+  },
+  {
+   "title": "Get prior approval for transactional digital banking",
+   "plain": "Apply through PRAVAAH with Board approval before launching transactional internet or mobile banking.",
+   "paras": [
+    "7.1"
+   ],
+   "due": "Before launch",
+   "priority": "High",
+   "quote": "7.1 Banks shall require prior approval of the Reserve Bank for launching transactional banking facility."
+  },
+  {
+   "title": "Meet net worth and capital criteria for transactional banking",
+   "plain": "Have CBS with IPv6, meet minimum CRAR, and have paid-up capital or net worth of at least ₹50 crore (or the licensing requirement, if higher) as on March 31 of the previous year.",
+   "paras": [
+    "7.1(a)-(c)"
+   ],
+   "due": "Before applying",
+   "priority": "High",
+   "quote": "c) Minimum paid up capital/Net worth as per the applicable licensing requirement (as amended from time to time) or ₹50 crores, whichever is higher, as on March 31st of the immediately preceding financial year."
+  },
+  {
+   "title": "Submit a cost and capability report with the application",
+   "plain": "Show the expected set-up and running costs, funding, cost-benefit analysis, technology partners and skilled staff for the facility.",
+   "paras": [
+    "7.1(d)"
+   ],
+   "due": "When applying",
+   "priority": "Medium",
+   "quote": "The applicant bank shall submit detailed report indicating the expected expenditure (on set up, maintenance, and upgradation) along with availability of funds for offering the proposed facility on an ongoing basis."
+  },
+  {
+   "title": "Get the GAICA report certified by a CERT-In auditor",
+   "plain": "Show a sound compliance record through a GAICA report certified by a CERT-In empanelled auditor and no major adverse IS audit findings in the last two years.",
+   "paras": [
+    "7.1(e)"
+   ],
+   "due": "When applying",
+   "priority": "High",
+   "quote": "i. GAICA Report with respect to the technological controls prescribed in para 8 of these Directions. The report shall be certified by (third party) CERT-In empaneled auditor(s)."
+  },
+  {
+   "title": "Meet the criteria before adding a new digital channel",
+   "plain": "A bank already approved for one channel before these Directions must meet the criteria before launching another, and send a CERT-In certified GAICA report within thirty days of the decision.",
+   "paras": [
+    "7.2"
+   ],
+   "due": "Within 30 days of the decision",
+   "priority": "High",
+   "quote": "If a bank had received approval for a particular digital banking channel (like mobile banking) before the date of applicability of these Directions, it shall ensure compliance to the eligibility criteria as detailed in para 7.1(a) to (d) above before launching any other digital banking channel."
+  },
+  {
+   "title": "Follow RBI's IT, cyber security and fraud instructions",
+   "plain": "Apply RBI's instructions on IT outsourcing, digital payment security controls, IT risk, the cyber security frameworks for co-operative banks and fraud risk management.",
+   "paras": [
+    "8"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "(4) UBD.No.Admn.46b/17:36:00/97-98 dated March 30, 1998 – Risks and Control in Computer and Telecommunication Systems, as amended from time to time."
+  },
+  {
+   "title": "Comply with IT, data protection, FEMA, payment and KYC laws",
+   "plain": "Keep digital banking compliant with the IT Act, the Digital Personal Data Protection Act, money transfer rules, accessibility standards, FEMA, payment system rules and KYC/AML instructions.",
+   "paras": [
+    "9"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "I. The provisions (as amended from time to time) of the Information Technology Act, 2000, Digital Personal Data Protection Act, 2023, and other legal requirements."
+  },
+  {
+   "title": "Take explicit consent for digital banking registration",
+   "plain": "Record the customer's explicit consent to register or deregister, and make clear that alerts go to the registered mobile and email.",
+   "paras": [
+    "10.1"
+   ],
+   "due": "At registration",
+   "priority": "High",
+   "quote": "10.1 Banks shall obtain explicit consent from the customer for registering/de-registering (in case of existing customers) for digital banking services and the consent shall be duly recorded/documented."
+  },
+  {
+   "title": "Give clear terms and conditions in simple language",
+   "plain": "Provide terms in clear language, preferably English, Hindi and the local language, covering charges, stop-payment, helpdesk, grievances and customer liabilities.",
+   "paras": [
+    "10.3"
+   ],
+   "due": "At registration",
+   "priority": "Medium",
+   "quote": "10.3 For registration, banks shall provide the terms and conditions in clear and simple language (preferably in English, Hindi, and the local language) which is easily comprehensible to the customer."
+  },
+  {
+   "title": "Apply customer protection on unauthorised transactions",
+   "plain": "Follow the rules limiting customer liability in unauthorised electronic transactions and on sending alerts.",
+   "paras": [
+    "10.4"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "(as amended from time to time), sending of alerts (through SMS, email, etc.), and ensure that the terms and conditions provided to customers are compliant with the instructions."
+  },
+  {
+   "title": "Do not force or bundle digital banking",
+   "plain": "Never make a digital channel compulsory for other services like debit cards, and do not bundle services.",
+   "paras": [
+    "10.5"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "10.5 Banks shall not make it mandatory for the customer to opt for any digital banking channel to avail any other banking facility like debit cards."
+  },
+  {
+   "title": "Keep USSD and SMS banking network independent",
+   "plain": "Mobile banking offered other than through apps must work across all mobile networks.",
+   "paras": [
+    "10.6"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "10.6 Banks offering mobile banking service (other than through mobile applications) must ensure that customers across mobile network operators can avail of the service, i.e., the service shall be network independent."
+  },
+  {
+   "title": "Set transaction limits and fraud checks",
+   "plain": "Apply transaction and velocity limits and fraud checks, following the stricter of RBI's or the payment network's rules.",
+   "paras": [
+    "10.7"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "10.7 Banks shall put in place appropriate risk mitigation measures in accordance with their policies like transaction limit (per transaction, daily, weekly, monthly), transaction velocity limit, fraud checks, etc. depending on their risk perception."
+  },
+  {
+   "title": "Show no third-party products after login",
+   "plain": "Do not display third-party products or services after a customer logs in, unless RBI specifically permits it.",
+   "paras": [
+    "10.8"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "10.8 Post customer login, third-party products and services, shall not be displayed on banks’ digital banking channels except as specifically permitted by the Reserve Bank from time to time"
+  }
+ ],
+ "penalties": [
+  {
+   "text": "RBI issued these Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949, so a breach can attract penalties under that Act.",
+   "paras": [
+    "Preamble"
+   ]
+  },
+  {
+   "text": "Penalties for breaches of the repealed digital banking instructions can still be imposed.",
+   "paras": [
+    "12.2"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,350 @@
+{
+ "code": "md-13012",
+ "summary": [
+  "These directions set out how urban co-operative banks must manage the risks when they hand work to outside service providers, both for financial services and for IT services.",
+  "They apply to all urban co-operative banks and have been in force since November 28, 2025. The IT outsourcing chapter, and the Board's IT outsourcing duties, apply only to Tier 3 and Tier 4 banks.",
+  "Existing IT outsourcing agreements must comply at renewal or by April 10, 2026, whichever is earlier, and new ones from the day they are signed.",
+  "Core functions such as policy making, internal audit, compliance, KYC, credit sanction and investment management cannot be outsourced, and the bank stays fully responsible for its providers.",
+  "Each outsourcing needs a Board-approved policy, due diligence, a written agreement giving the bank and RBI access and audit rights, yearly reviews, business continuity testing and an exit plan.",
+  "Security breaches must be reported to RBI at once, cyber incidents within six hours, and customer complaints about outsourced services stay the bank's responsibility."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Bring existing IT outsourcing agreements into line",
+   "plain": "Make existing IT outsourcing agreements comply at renewal or by April 10, 2026, whichever comes first. New IT agreements must comply from the day they are signed.",
+   "paras": [
+    "2"
+   ],
+   "due": "By April 10, 2026",
+   "priority": "High",
+   "quote": "their existing Information Technology(IT) outsourcing agreements regardless of whether they are due for renewal on or after the effective date of these Directions shall comply with the provisions of these Directions either at the time of renewal or by April 10, 2026, whichever is earlier."
+  },
+  {
+   "title": "Put in place Board-approved outsourcing policies",
+   "plain": "Have a Board-approved policy before outsourcing financial or IT services, covering how activities and providers are chosen, what counts as material, who approves and how activities are monitored.",
+   "paras": [
+    "10",
+    "20",
+    "52"
+   ],
+   "due": "Before outsourcing",
+   "priority": "High",
+   "quote": "A bank intending to outsource any of its financial or IT activities shall put in place corresponding comprehensive Board-approved outsourcing policy, the coverage of which is indicated in paragraph 20 and paragraph 52, respectively."
+  },
+  {
+   "title": "Set up a Board framework for outsourcing risk",
+   "plain": "Have the Board set up a framework to judge the risk and materiality of every outsourcing, decide who approves what, and review it regularly.",
+   "paras": [
+    "11",
+    "12",
+    "13"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "The Board shall be responsible for putting in place a framework to evaluate the risks and materiality of all existing and prospective outsourcing arrangements, laying down appropriate approval authorities depending on risks and materiality, and undertaking regular review."
+  },
+  {
+   "title": "Send RBI an annual outsourcing compliance certificate",
+   "plain": "Make sure the Board sends the RBI Regional Office an Annual Compliance Certificate listing outsourcing contracts for financial services, audit frequency, major audit findings and action taken.",
+   "paras": [
+    "12(ix)"
+   ],
+   "due": "Every year",
+   "priority": "Medium",
+   "quote": "ensuring submission of an Annual Compliance Certificate giving the particulars of contracts for outsourcing of financial services, the prescribed periodicity of audit by internal or external auditor, major findings of the audit and action taken to the Regional Offices of RBI."
+  },
+  {
+   "title": "Do not outsource core management functions",
+   "plain": "Keep policy making, internal audit, compliance, KYC compliance, credit sanction and investment portfolio management in-house. Outside experts may be hired on contract only under the conditions set out.",
+   "paras": [
+    "15"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "A bank which chooses to outsource financial services shall however not outsource core management functions including policy formulation, Internal Audit and compliance, compliance with KYC norms, credit sanction and management of investment portfolio."
+  },
+  {
+   "title": "Stay responsible for providers and agents",
+   "plain": "Remain answerable for the actions of service providers, Business Correspondents and their sub-agents, and for customer information they hold, and keep ultimate control of the outsourced work.",
+   "paras": [
+    "9",
+    "17"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The bank shall, therefore, be responsible for the actions of its service provider including Business Correspondents and their retail outlets / sub-agents and the confidentiality of information pertaining to the customers that is available with the service provider."
+  },
+  {
+   "title": "Avoid providers owned by insiders",
+   "plain": "Do not use a service provider owned or controlled by a director, officer or employee of the bank or their relatives. For IT services an exception needs Board or Board committee approval and disclosure.",
+   "paras": [
+    "18(vi)",
+    "49"
+   ],
+   "due": "Before each arrangement",
+   "priority": "High",
+   "quote": "the service provider shall not be owned or controlled by any director or officer / employee of the bank or their relatives having the same meaning as assigned under Companies Act, 2013 and the Rules framed thereunder, as amended from time to time."
+  },
+  {
+   "title": "File CTRs and STRs for outsourced customer activity",
+   "plain": "Report cash transactions and suspicious transactions to FIU for customer activities carried out by service providers.",
+   "paras": [
+    "19"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "A bank shall be responsible for making Currency Transactions Reports (CTRs) and Suspicious Transactions Reports (STRs) to FIU or any other competent authority in respect of its customer related activities carried out by the service providers."
+  },
+  {
+   "title": "Protect customer data held by providers",
+   "plain": "Give providers access to customer information only on a need to know basis, keep each bank's data separate, and review providers' security practices regularly.",
+   "paras": [
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "63",
+    "64"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "Access to customer information by a service provider or its staff shall be on a ‘need to know’ basis, i.e., limited to those areas where the information is required in order to perform the outsourced function."
+  },
+  {
+   "title": "Tell RBI at once about a data breach",
+   "plain": "Notify RBI immediately if security is breached or confidential customer information leaks.",
+   "paras": [
+    "28",
+    "63(iii)"
+   ],
+   "due": "Immediately",
+   "priority": "High",
+   "quote": "A bank shall immediately notify RBI in the event of breach of security and leakage of confidential customer related information."
+  },
+  {
+   "title": "Report cyber incidents to RBI within six hours",
+   "plain": "Make providers report cyber incidents without delay so that the bank can report them to RBI within six hours of the provider detecting them.",
+   "paras": [
+    "51"
+   ],
+   "due": "Within six hours",
+   "priority": "High",
+   "quote": "A bank shall ensure that cyber incidents are reported to it by the service provider without undue delay, so that an incident is reported by the bank to the RBI within six hours of detection by the service provider."
+  },
+  {
+   "title": "Sign a written agreement with the required clauses",
+   "plain": "Put every outsourcing in a written agreement vetted by legal counsel, with service levels, access and audit rights for the bank and RBI, consent before subcontracting, confidentiality, contingency plans and termination terms. IT agreements need the extra clauses listed.",
+   "paras": [
+    "29",
+    "30",
+    "67",
+    "68"
+   ],
+   "due": "Before each arrangement",
+   "priority": "High",
+   "quote": "A bank shall ensure that the terms and conditions governing the outsourcing arrangement are carefully defined in written agreements and vetted by the bank’s legal counsel on their legal effect and enforceability."
+  },
+  {
+   "title": "Keep a central record of material outsourcing",
+   "plain": "Keep an up-to-date central record of all material outsourcing of financial services and place half-yearly reviews before the Board.",
+   "paras": [
+    "12(vii)",
+    "32"
+   ],
+   "due": "Every half year",
+   "priority": "Medium",
+   "quote": "The records shall be updated promptly, and half-yearly reviews shall be placed before the Board."
+  },
+  {
+   "title": "Audit outsourcing arrangements at least yearly",
+   "plain": "Have internal or external auditors check, at least once a year, how the bank oversees its outsourcing and whether it follows these directions.",
+   "paras": [
+    "33"
+   ],
+   "due": "Every year",
+   "priority": "Medium",
+   "quote": "Regular audits, at least annually, by either the internal auditors or external auditors of a bank shall assess the adequacy of the risk management practices adopted in overseeing and managing the outsourcing arrangement, the bank’s compliance with its risk management framework, and the requirements of these Directions."
+  },
+  {
+   "title": "Review each provider's condition at least yearly",
+   "plain": "Check each provider's financial and operational condition at least once a year, flagging any fall in performance, confidentiality, security or continuity readiness.",
+   "paras": [
+    "34",
+    "74"
+   ],
+   "due": "Every year",
+   "priority": "Medium",
+   "quote": "A bank shall, at least on an annual basis, review the financial and operational condition of the service provider to assess its ability to continue to meet its outsourcing obligations."
+  },
+  {
+   "title": "Make sure providers test business continuity plans",
+   "plain": "Require providers to keep and test business continuity and recovery plans, consider joint testing at least yearly, and make sure the bank can take back its records and continue if the provider fails.",
+   "paras": [
+    "36",
+    "37",
+    "38",
+    "39",
+    "77"
+   ],
+   "due": "Every year",
+   "priority": "Medium",
+   "quote": "The bank shall ensure that the service provider periodically tests the Business Continuity and Recovery Plan, and may also consider joint testing and recovery exercises with its service provider at mutually agreed frequency but at least annually."
+  },
+  {
+   "title": "Publicise a terminated provider and tell IBA",
+   "plain": "When a provider is dropped, display the fact in branches and on the website, and tell the Indian Banks' Association why.",
+   "paras": [
+    "40",
+    "83"
+   ],
+   "due": "On termination",
+   "priority": "Medium",
+   "quote": "publicise the same by displaying at a prominent place in the branches and posting it on the website so as to ensure that its customers do not continue to deal with the service provider"
+  },
+  {
+   "title": "Meet the conditions for offshore outsourcing",
+   "plain": "Use foreign providers only in jurisdictions that uphold confidentiality, state the governing law, keep records available to the bank and RBI, and keep all original records in India.",
+   "paras": [
+    "41",
+    "42",
+    "84",
+    "85"
+   ],
+   "due": "Before each arrangement",
+   "priority": "Medium",
+   "quote": "ensure that all original records continue to be maintained in India."
+  },
+  {
+   "title": "Keep customer complaints with the bank",
+   "plain": "Stay responsible for redressing complaints about outsourced services, publicise the grievance officer and the 30-day response time, and mention providers' role in product literature.",
+   "paras": [
+    "44",
+    "45",
+    "46",
+    "47",
+    "89",
+    "90"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "A bank shall have a robust grievance redressal mechanism that shall not be compromised in any manner on account of outsourcing, i.e., responsibility for redressal of customers’ grievances related to outsourced services shall rest with the bank."
+  },
+  {
+   "title": "Evaluate the need for IT outsourcing first",
+   "plain": "Before outsourcing IT services, assess the benefits, risks, success factors, costs and the outsourcing model.",
+   "paras": [
+    "50"
+   ],
+   "due": "Before outsourcing",
+   "priority": "Medium",
+   "quote": "A bank shall evaluate the need for outsourcing of IT services based on a comprehensive assessment of attendant benefits, risks and availability of commensurate processes to manage those risks."
+  },
+  {
+   "title": "Do due diligence on providers",
+   "plain": "Carry out due diligence before signing or renewing, covering finances, reputation, security, concentration and the provider's own staff and subcontractor checks, with extra IT points such as data backup and cyber risk.",
+   "paras": [
+    "53",
+    "54",
+    "55",
+    "56",
+    "65",
+    "66"
+   ],
+   "due": "Before signing or renewal",
+   "priority": "High",
+   "quote": "A bank shall perform appropriate due diligence while considering or renewing an outsourcing arrangement, to assess the capability of the service provider to comply with obligations in the outsourcing agreement on an ongoing basis."
+  },
+  {
+   "title": "Keep a central database and inventory of IT outsourcing",
+   "plain": "Have the IT function keep a central database of all IT outsourcing arrangements, and keep an inventory of outsourced IT services and the main parties in their supply chains.",
+   "paras": [
+    "58(2)",
+    "76"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "A bank shall create an inventory of IT services outsourced to service providers (including key entities involved in their supply chains)."
+  },
+  {
+   "title": "Run an IT outsourcing risk framework",
+   "plain": "Put in place a framework to identify, measure, manage and report IT outsourcing risks, document risk assessments and assess concentration on a few providers.",
+   "paras": [
+    "59",
+    "60",
+    "61"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "A bank shall put in place a risk management framework that comprehensively deals with the processes and responsibilities for identification, measurement, mitigation, management, and reporting of risks associated with such IT outsourcing arrangements."
+  },
+  {
+   "title": "Monitor and audit IT service providers",
+   "plain": "Monitor providers' performance, uptime and service levels, audit providers and subcontractors regularly by risk, and report adverse developments to the Board.",
+   "paras": [
+    "69",
+    "70",
+    "72",
+    "75"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "A bank shall conduct regular audits (as applicable to the scope of Directions in this Chapter), of service providers (including subcontractors) with regard to the service outsourced by it."
+  },
+  {
+   "title": "Have a clear exit strategy for IT outsourcing",
+   "plain": "Include in the IT outsourcing policy an exit strategy with alternatives and minimum periods, and make agreements provide for safe removal of data and full cooperation in the transition.",
+   "paras": [
+    "78",
+    "79",
+    "80",
+    "81",
+    "82"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "The IT outsourcing policy shall contain a clear exit strategy, for ensuring business continuity during and after exit."
+  },
+  {
+   "title": "Apply extra controls to outsourced security operations",
+   "plain": "If the Security Operations Centre is outsourced, identify asset owners, keep control of rules and logs, assess its facilities, and link it to the bank's incident response.",
+   "paras": [
+    "86"
+   ],
+   "due": "If SOC is outsourced",
+   "priority": "Medium",
+   "quote": "integrate the outsourced SOC reporting and escalation process with the bank’s incident response process"
+  },
+  {
+   "title": "Meet the cloud services requirements",
+   "plain": "When using cloud services, assess the business case, cover the full data lifecycle in policy, choose providers carefully, enforce access controls and multi-factor authentication, feed logs to the SOC and keep an exit strategy.",
+   "paras": [
+    "88"
+   ],
+   "due": "Before using cloud services",
+   "priority": "Medium",
+   "quote": "implement multi-factor authentication for access to cloud applications"
+  }
+ ],
+ "penalties": [
+  {
+   "text": "This direction does not set out its own penalties. It is issued under Section 35A read with Section 56 of the Banking Regulation Act, 1949, so failing to follow it can lead to action by RBI under that Act.",
+   "paras": [
+    "Preamble"
+   ]
+  },
+  {
+   "text": "If customer information leaks or security is breached, the bank is liable to its customers for any damage.",
+   "paras": [
+    "28"
+   ]
+  },
+  {
+   "text": "Penalties already incurred under the repealed instructions still stand and can be imposed as if they had not been repealed.",
+   "paras": [
+    "92"
+   ]
+  }
+ ]
+}

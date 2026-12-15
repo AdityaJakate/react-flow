@@ -1,0 +1,339 @@
+{
+ "code": "md-13020",
+ "summary": [
+  "These Directions require urban co-operative banks to manage liquidity, interest rate and currency risk through an asset liability management (ALM) framework.",
+  "The Board sets risk limits and oversees the system, and banks above the smallest Level I tier must form an ALCO headed by the CEO or Secretary.",
+  "Banks prepare a Structural Liquidity Statement and keep short-term negative gaps within set limits: 20 per cent for non-scheduled banks and 5 to 20 per cent by bucket for scheduled banks.",
+  "Banks above Level I measure interest rate risk through gap analysis and an Interest Rate Sensitivity statement, and those with a forex licence use gap limits and Value at Risk.",
+  "Statements are reviewed internally from daily to quarterly, and ALM returns are filed with RBI through named reporting officials."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Have the Board own liquidity, interest rate and forex risk",
+   "plain": "The Board sets risk policy, prudential limits and audit and review mechanisms, oversees the ALM system and can delegate this to the Board of Management.",
+   "paras": [
+    "6",
+    "7"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The Board shall also oversee the implementation of the ALM system, and periodically review its functioning."
+  },
+  {
+   "title": "Approve limits for cumulative liquidity mismatches",
+   "plain": "The Board approves internal limits on cumulative mismatches across all time buckets of the Structural Liquidity Statement.",
+   "paras": [
+    "8",
+    "30"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The Board shall approve the internal prudential limits for cumulative mismatches (running total) across all time buckets of Structural Liquidity Statement (SLS) for monitoring by a UCB."
+  },
+  {
+   "title": "Approve the trading book's limits",
+   "plain": "The Board, or ALCO where it exists, approves the trading book's volume, composition, holding or defeasance period and cut-loss limits.",
+   "paras": [
+    "9",
+    "36"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "The Board shall approve the volume, composition, holding / defeasance period, cut loss, etc., in respect of the Trading Book of a UCB."
+  },
+  {
+   "title": "Place ALM statements before the Board",
+   "plain": "Put the Chapter VII statements before the Board, and for banks above Level I also the IRS statement with gap and earnings at risk analysis.",
+   "paras": [
+    "10",
+    "12"
+   ],
+   "due": "As per Chapter VII",
+   "priority": "High",
+   "quote": "The Board shall ensure that various statements as provided in Chapter VII are placed by the UCB before it."
+  },
+  {
+   "title": "Approve limits on interest rate sensitivity gaps",
+   "plain": "For banks above Level I, the Board approves limits on individual IRS gaps based on total assets, earning assets or equity.",
+   "paras": [
+    "11"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The Board shall approve prudential limits on individual gaps of Interest Rate Sensitivity (IRS) statement, which shall be based on Total Assets, Earning Assets or Equity (not applicable to a Level 1 UCB)."
+  },
+  {
+   "title": "Run an ALM system for liquidity, interest rate and currency risk",
+   "plain": "Banks above Level I must run an ALM system on three pillars: information systems, organisation and process, and improve their MIS.",
+   "paras": [
+    "13",
+    "14",
+    "16",
+    "17"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "A UCB shall introduce an effective Asset Liability Management (ALM) system to address liquidity risk, IRR, and currency risk."
+  },
+  {
+   "title": "Build a reliable ALM information system",
+   "plain": "Top management must make sure timely, adequate and accurate ALM information is available.",
+   "paras": [
+    "18"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "Top Management of the UCB shall put in place a robust information system to ensure availability of timely, adequate, and accurate information."
+  },
+  {
+   "title": "Set up an Asset Liability Management Committee",
+   "plain": "Form an ALCO headed by the CEO or Secretary with top management to keep to Board limits and decide balance sheet strategy, and fix how often it meets.",
+   "paras": [
+    "19",
+    "20",
+    "21",
+    "22"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "A UCB shall constitute an Asset Liability Management Committee (ALCO), headed by the Chief Executive Officer (CEO) or the Secretary and consisting of the Top Management."
+  },
+  {
+   "title": "Have an ALM support group report risks to ALCO",
+   "plain": "Operating staff analyse, monitor and report risk profiles to ALCO and prepare simulations of market changes.",
+   "paras": [
+    "23"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "The ALM Support Groups, consisting of operating staff, shall be responsible for analysing, monitoring, and reporting the risk profiles to the ALCO."
+  },
+  {
+   "title": "Measure liquidity on an ongoing basis",
+   "plain": "All banks, including Level I, measure liquidity continuously using ratios and a maturity ladder, and test different scenarios.",
+   "paras": [
+    "25"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "A UCB shall measure liquidity positions on an ongoing basis as also examine how liquidity requirements are likely to evolve under different assumptions / scenarios."
+  },
+  {
+   "title": "Prepare the Structural Liquidity Statement",
+   "plain": "Prepare the SLS on a static basis in the Annex I or II format and slot all inflows and outflows into the set time buckets by expected timing.",
+   "paras": [
+    "26",
+    "27",
+    "28",
+    "29"
+   ],
+   "due": "As per Chapter VII",
+   "priority": "High",
+   "quote": "A UCB shall classify all cash inflows and outflows in the maturity ladder according to the expected timing of cash flows."
+  },
+  {
+   "title": "Keep short-term liquidity gaps within 20 per cent",
+   "plain": "For non-scheduled banks, negative gaps in the 1 to 14 day and 15 to 28 day buckets must normally stay within 20 per cent of outflows.",
+   "paras": [
+    "31",
+    "32"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "For a non-Scheduled UCB (including Level I UCB), the negative mismatches (negative gap) in the 1-14 days, and 15-28 days time buckets shall, under normal circumstances, not exceed 20 per cent of the cash outflows in the respective time bucket."
+  },
+  {
+   "title": "Keep finer liquidity gap limits if scheduled",
+   "plain": "Scheduled banks split the first bucket into next day, 2 to 7 and 8 to 14 days, with cumulative negative gaps within 5, 10, 15 and 20 per cent.",
+   "paras": [
+    "33"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "A Scheduled UCB shall ensure that the net cumulative negative mismatches during the next day, 2-7 days, 8-14 days, and 15-28 days buckets shall not exceed 5 per cent, 10 per cent, 15 per cent and 20 per cent of the cumulative cash outflows in the respective time buckets."
+  },
+  {
+   "title": "Slot investments by maturity or defeasance period",
+   "plain": "Place investments by remaining maturity. Trading book securities can go in short buckets only if the book meets six conditions, including weekly mark to market.",
+   "paras": [
+    "34",
+    "35"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "Investments in SLR securities and other investments shall be placed under the residual maturity buckets, corresponding to their remaining maturities."
+  },
+  {
+   "title": "Include rupee flows from forex business",
+   "plain": "Banks with an AD licence include rupee inflows and outflows from forex operations in liquidity statements.",
+   "paras": [
+    "37"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "A UCB with Authorised Dealer (AD) licence shall take into account the ₹ inflows and outflows on account of its forex operations while preparing the prescribed liquidity statements."
+  },
+  {
+   "title": "Use behavioural data only with ALCO approval",
+   "plain": "Banks that can estimate behavioural patterns from past data may slot items differently, with ALCO approval.",
+   "paras": [
+    "38"
+   ],
+   "due": "Ongoing",
+   "priority": "Low",
+   "quote": "a UCB which is better equipped to reasonably estimate the behavioural pattern of various components of assets and liabilities on the basis of past data / empirical studies shall classify them in the appropriate time buckets, subject to approval from the ALCO."
+  },
+  {
+   "title": "Estimate short-term dynamic liquidity",
+   "plain": "Estimate the liquidity profile for the next 1 to 90 days from business projections, using the Annex III format.",
+   "paras": [
+    "39"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "A UCB shall estimate its short-term liquidity profile on the basis of business projections and other commitments for planning purposes"
+  },
+  {
+   "title": "Meet the conditions to use LAF and MSF",
+   "plain": "Scheduled banks on CBS with CRAR of at least 9 per cent that meet LAF norms can use LAF and MSF on RBI's terms.",
+   "paras": [
+    "40",
+    "41",
+    "42",
+    "43"
+   ],
+   "due": "Ongoing",
+   "priority": "Low",
+   "quote": "Liquidity Adjustment Facility (LAF) and Marginal Standing Facility (MSF) is extended to a Scheduled UCB which is Core Banking Solutions (CBS) enabled, have Capital to Risk-weighted Assets Ratio (CRAR) of at least 9 per cent, and is fully compliant with the eligibility criteria prescribed for LAF."
+  },
+  {
+   "title": "Set gap limits and VaR for forex exposure",
+   "plain": "Banks with an AD licence set gap limits and use Value at Risk to measure forex risk, alongside open position limits.",
+   "paras": [
+    "44",
+    "45"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "A UCB with AD license shall set Gap limits and adopt Value at Risk (VaR) approach to measure the risk associated with forex exposures."
+  },
+  {
+   "title": "Measure and manage interest rate risk",
+   "plain": "Banks above Level I need systems to measure and manage interest rate risk from deregulated rates and flexible pricing.",
+   "paras": [
+    "46",
+    "47",
+    "48"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "A UCB shall implement appropriate systems to measure and manage IRR, arising on account of deregulation of interest rates, and operational flexibility in pricing of assets and liabilities."
+  },
+  {
+   "title": "Start with traditional gap analysis for interest rate risk",
+   "plain": "Measure gaps between rate sensitive assets and liabilities by time bucket, counting items that mature, pay or reprice in that window.",
+   "paras": [
+    "49",
+    "50",
+    "51",
+    "52",
+    "53",
+    "54"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The UCB shall initially use the Traditional Gap Analysis (TGA) for measuring IRR."
+  },
+  {
+   "title": "Prepare the Interest Rate Sensitivity statement",
+   "plain": "Prepare the IRS statement in the Annex IV or V format with rupee items only, grouped into seven buckets by residual maturity or next repricing.",
+   "paras": [
+    "55",
+    "56",
+    "57",
+    "58"
+   ],
+   "due": "As per Chapter VII",
+   "priority": "High",
+   "quote": "A UCB shall report only ₹ assets, liabilities, and off-balance sheet positions in the IRS statement."
+  },
+  {
+   "title": "Set gap limits and work out earnings at risk",
+   "plain": "Set Board approved limits on individual gaps and work out earnings at risk on last year's net interest income or margin.",
+   "paras": [
+    "59",
+    "60"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "A UCB shall also work out Earnings at Risk (EaR) in terms of last year’s NII, or Net Interest Margin (NIM) aligned with its views on interest rate movements."
+  },
+  {
+   "title": "Take the IRS statement to the next Board meeting",
+   "plain": "Place the IRS statement with gap and earnings at risk analysis before the Board at its next meeting and agree corrective steps.",
+   "paras": [
+    "61"
+   ],
+   "due": "Next Board meeting",
+   "priority": "High",
+   "quote": "The IRS statement, along with the analysis of Gaps and EaR, shall be placed before the Board in its next meeting."
+  },
+  {
+   "title": "Use behavioural data for rate buckets only with ALCO approval",
+   "plain": "Banks able to estimate behavioural patterns may slot rate sensitive items accordingly, with ALCO approval.",
+   "paras": [
+    "62"
+   ],
+   "due": "Ongoing",
+   "priority": "Low",
+   "quote": "a UCB which is better equipped to reasonably estimate the behavioural pattern of various components of assets and liabilities on the basis of past data / empirical studies shall classify them in the appropriate time buckets based on the behavioural patterns, subject to approval from the ALCO."
+  },
+  {
+   "title": "Review ALM statements internally on schedule",
+   "plain": "Scheduled banks review the SLS and dynamic statement daily and IRS monthly. Others review quarterly, with the dynamic statement weekly above Level I.",
+   "paras": [
+    "10",
+    "Chapter VII A"
+   ],
+   "due": "Daily to quarterly",
+   "priority": "High",
+   "quote": "The Board shall ensure that various statements as provided in Chapter VII are placed by the UCB before it."
+  },
+  {
+   "title": "File ALM returns to RBI on time",
+   "plain": "File ALM1, ALM2 and ALM3 as the supervisory returns directions require: fortnightly or monthly for scheduled banks, quarterly for others.",
+   "paras": [
+    "63",
+    "64"
+   ],
+   "due": "Fortnightly to quarterly",
+   "priority": "High",
+   "quote": "A UCB shall submit the ALM returns correctly and within the prescribed time."
+  },
+  {
+   "title": "Name officials responsible for ALM returns",
+   "plain": "Designate one or two senior officials to compile and submit ALM returns and tell the RBI Regional Office their names.",
+   "paras": [
+    "64"
+   ],
+   "due": "With each return",
+   "priority": "Medium",
+   "quote": "The names and designations of the ARO/s shall be indicated to the concerned Regional Office of DoS, RBI while forwarding these returns."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "RBI issued these Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949, so a breach can attract penalties under that Act.",
+   "paras": [
+    "Preamble"
+   ]
+  },
+  {
+   "text": "Penalties for breaches of the repealed ALM instructions can still be imposed.",
+   "paras": [
+    "66"
+   ]
+  }
+ ]
+}

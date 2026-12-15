@@ -1,0 +1,551 @@
+{
+ "code": "md-13025",
+ "summary": [
+  "These Directions set how an urban co-operative bank manages credit risk, from Board policy and sanctions to monitoring and end use of loans.",
+  "Loans to directors and their concerns are barred except in listed cases, and related party lending needs Board limits, recusal and quarterly audit checks.",
+  "Banks must check statutory dues, get no objection certificates, follow delegated powers and keep watch on how loan money is used.",
+  "Large non-individual borrowers need an LEI, properties need independent valuation, and security interests must be filed with CERSAI.",
+  "From April 2026, current and overdraft accounts for borrowers with ₹10 crore or more banking exposure follow strict eligibility rules."
+ ],
+ "whatChanged": "The Amendment Directions of January 5, 2026, effective April 1, 2026, added related party definitions and a new section on lending to related parties, explained the bar on loans to directors, rewrote the Board policy paragraph and deleted paragraphs 11 to 14. The Amendment Directions of December 11, 2025, effective April 1, 2026, deleted paragraphs 19 to 21 and added Chapter VIIIA on cash credit, current and overdraft accounts. The Second Amendment Directions of April 29, 2026, effective July 1, 2026, added paragraph 6A on factoring calamities into credit assessment.",
+ "obligations": [
+  {
+   "title": "Adopt a Board policy on credit risk",
+   "plain": "Have a Board approved credit risk policy that covers related party lending, property valuation and review or renewal of credit facilities.",
+   "paras": [
+    "5"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "A UCB shall put in place a comprehensive Board approved policy on Credit Risk Management."
+  },
+  {
+   "title": "Review the loan policy every year",
+   "plain": "Set Board approved lending policies for each broad sector and have the Board review the loan policy at least once a financial year.",
+   "paras": [
+    "6"
+   ],
+   "due": "Annually",
+   "priority": "High",
+   "quote": "In order to ensure that the loan policy of the bank reflects approved internal risk appetite and remains in alignment with the extant regulations, it shall be reviewed by the Board at least once in a financial year."
+  },
+  {
+   "title": "Factor calamity risk into credit assessment",
+   "plain": "Credit assessments must consider how natural calamities could affect borrowers.",
+   "paras": [
+    "6A"
+   ],
+   "due": "From July 1, 2026",
+   "priority": "Medium",
+   "quote": "Credit assessments carried out by a bank shall suitably factor in the possible impact of calamities on borrowers who may be impacted by such events."
+  },
+  {
+   "title": "Make no loans to directors or their concerns",
+   "plain": "Do not lend to directors, or to firms, companies or individuals they are linked to, except in the listed cases. Facilities sanctioned before a director joined may not be renewed or enhanced.",
+   "paras": [
+    "7",
+    "7A",
+    "7B"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "Provided that, till the director relinquishes the directorship of either the bank or the company, the bank shall not further renew such a facility on or after its contracted maturity or renewal date; enhance the limit; or change any of the terms of the facility before its maturity."
+  },
+  {
+   "title": "Keep allowed director loans on staff terms",
+   "plain": "Staff, personal and member loans allowed to directors follow the normal ceilings, may not fund financial investments and may not be cheaper than staff loans. Non-fund facilities need full cash cover.",
+   "paras": [
+    "7B"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "Provided further that, purpose of loans mentioned at sub-paras (iv), (v), and (vi) above shall not be for investment in financial assets and the interest rate charged on all such loans shall not be lower than the rate charged to the employees."
+  },
+  {
+   "title": "Do not lend against the bank's own shares",
+   "plain": "Loans may not be secured by the bank's own shares.",
+   "paras": [
+    "8"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "In terms of Section 20(1)(a) read with Section 56 of the BR Act, 1949, a UCB cannot grant loans and advances on the security of its own shares."
+  },
+  {
+   "title": "Get RBI approval before waiving director-linked debts",
+   "plain": "Do not waive any debt owed by present or past directors or their concerns without prior RBI approval. A waiver without it is void.",
+   "paras": [
+    "9",
+    "10"
+   ],
+   "due": "Before any waiver",
+   "priority": "High",
+   "quote": "In terms of Section 20A(2) read with Section 56 of the BR Act, 1949, any remission made in contravention of the provisions of sub-section (1) above shall be void and of no effect."
+  },
+  {
+   "title": "Set limits for lending to related parties",
+   "plain": "The credit policy must cover related party lending, including specified employees and their relatives, with aggregate, single and group limits inside the exposure norms.",
+   "paras": [
+    "14A",
+    "14B",
+    "14C",
+    "14D",
+    "14F"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The policy shall specify aggregate limits for loans towards related parties."
+  },
+  {
+   "title": "Let staff raise related party loan concerns safely",
+   "plain": "The whistleblowing mechanism must let staff confidentially report questionable loans to related parties.",
+   "paras": [
+    "14E"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "Further, the policy shall, as a part of the whistleblowing mechanism, encourage employees to communicate confidentially and without the risk of reprisal, legitimate concerns, if any, about irregular, unethical, or questionable loans to related parties; and eliminate quid pro quo arrangements, if any."
+  },
+  {
+   "title": "Do not lend to directors' relatives in Tiers I to III",
+   "plain": "Tier I, II and III banks may lend to directors' relatives only against government securities, insurance policies or fixed deposits in the relative's own name.",
+   "paras": [
+    "14G"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "UCBs categorised under Tier I, Tier II, and Tier III shall not undertake any lending transaction with the relatives of directors except credit facility fully secured by government securities, life insurance policies or fixed deposit standing in their own name."
+  },
+  {
+   "title": "Do not lend to concerns linked to directors' relatives",
+   "plain": "Tier I, II and III banks may not lend to firms or companies where directors' relatives have an interest, stand guarantee or have control.",
+   "paras": [
+    "14H"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "UCBs categorised under Tier I, Tier II and Tier III shall not undertake any lending transaction with the firms / companies / concerns, as well as subsidiaries / holding companies thereof, in which the relatives of directors are interested, or have given surety / guarantee or hold substantial interest, or is in control of the company / firm."
+  },
+  {
+   "title": "Send related party loans above the threshold to the Board",
+   "plain": "Set a materiality threshold no higher than ₹10 lakh, ₹25 lakh, ₹75 lakh or ₹1 crore by tier. Loans above it need Board sanction.",
+   "paras": [
+    "14I",
+    "14J",
+    "14K"
+   ],
+   "due": "Each sanction",
+   "priority": "High",
+   "quote": "All loans above the prescribed materiality threshold shall be sanctioned by Board of the UCB."
+  },
+  {
+   "title": "Make interested persons step out of decisions",
+   "plain": "Directors, key staff and specified employees must stay out of decisions on loans to themselves or their related parties, including later settlements and write-offs.",
+   "paras": [
+    "14L"
+   ],
+   "due": "Each decision",
+   "priority": "High",
+   "quote": "Directors, KMP, or 'specified employees’ shall recuse themselves from deliberations and decision on loan proposals, or contracts and arrangements, involving themselves or their related parties."
+  },
+  {
+   "title": "Keep an up to date related party list",
+   "plain": "Maintain and update a list of related persons, their related parties and the loans given to them.",
+   "paras": [
+    "14M"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "UCB shall put in place a suitable mechanism for maintaining and periodically updating the list of all the related persons, and the related parties thereof, as well as the loan sanctioned by the bank to such related persons and related parties."
+  },
+  {
+   "title": "Have internal audit check related party loans quarterly",
+   "plain": "Internal auditors must review compliance on related party loans at least every quarter, and deviations go to the Audit Committee.",
+   "paras": [
+    "14N",
+    "14O",
+    "14P"
+   ],
+   "due": "Quarterly",
+   "priority": "High",
+   "quote": "Periodic reviews shall be conducted at quarterly or shorter intervals by internal auditors to check, inter alia, whether guidelines and procedures in relation to loans to related parties are being adhered to or not."
+  },
+  {
+   "title": "Check borrowers have paid statutory dues",
+   "plain": "Take a declaration from borrowers that Provident Fund and other statutory dues are paid, and ask for proof only where in doubt.",
+   "paras": [
+    "15",
+    "16"
+   ],
+   "due": "At sanction",
+   "priority": "Medium",
+   "quote": "Therefore, a UCB shall satisfy themselves that there are no arrears of Provident Fund and other statutory dues of the borrowers by obtaining a declaration from them that all such dues have been duly paid."
+  },
+  {
+   "title": "Ask for statutory dues in loan application forms",
+   "plain": "Application forms for grant, renewal or enhancement must disclose the position on statutory dues, and a plan to clear arrears should be sought.",
+   "paras": [
+    "17"
+   ],
+   "due": "At sanction and renewal",
+   "priority": "Medium",
+   "quote": "A UCB shall incorporate an appropriate declaration in their application forms for grant / renewal / enhancement of credit facilities so as to ensure that the position regarding the statutory dues is disclosed therein."
+  },
+  {
+   "title": "Get a no objection certificate before lending",
+   "plain": "Do not lend to a borrower of another bank without that bank's no objection certificate.",
+   "paras": [
+    "18"
+   ],
+   "due": "Before sanction",
+   "priority": "High",
+   "quote": "A UCB shall not finance a borrower already availing credit facility from another bank without obtaining a 'No Objection Certificate' from the existing financing bank."
+  },
+  {
+   "title": "Insist on audited accounts from large borrowers",
+   "plain": "Non-corporate borrowers with large limits must give audited financial statements.",
+   "paras": [
+    "22"
+   ],
+   "due": "At sanction and review",
+   "priority": "Medium",
+   "quote": "Therefore, a UCB shall insist on the audited financial statements from the borrowers enjoying large limits; since such borrowers would, in any case, be submitting audit certificate to the income-tax authorities, based on audit of their books of accounts by a Chartered Accountant."
+  },
+  {
+   "title": "Sanction loans only within delegated powers",
+   "plain": "Avoid sanctions beyond powers or without appraisal. The Board delegates sanction powers, and any breach is reported to Head Office and the Board.",
+   "paras": [
+    "23",
+    "24"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "A system shall also be introduced to ensure that powers are exercised within the limits prescribed and any transgressions are immediately reported to Head Office."
+  },
+  {
+   "title": "Avoid oral sanctions and record any exceptions",
+   "plain": "Do not convey sanctions orally or by phone. Where unavoidable, record it and get written confirmation within a week or fortnight.",
+   "paras": [
+    "25",
+    "26"
+   ],
+   "due": "Within a week or fortnight",
+   "priority": "High",
+   "quote": "Written confirmation of the competent sanctioning authority shall be obtained by the disbursing authority / official within a week / fortnight."
+  },
+  {
+   "title": "Follow up loans after sanction",
+   "plain": "Make sure drawals match the sanctioned purpose and that securities stay intact and adequate.",
+   "paras": [
+    "27"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "Post sanction follow-up of loans and advances shall be effective so as to ensure that the security obtained from borrowers by way of hypothecation, pledge, etc. are not tampered with in any manner and are adequate."
+  },
+  {
+   "title": "Tighten checks on accounts turning bad",
+   "plain": "For accounts showing signs of becoming NPAs, inspect godowns more often, route sales through the bank and seek pledge in place of hypothecation.",
+   "paras": [
+    "27"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "A UCB shall put in place more stringent safeguards, especially where accounts show sign of turning into NPAs."
+  },
+  {
+   "title": "Limit drawals against clearing cheques",
+   "plain": "Allow such drawals only for first class customers, mainly against drafts and government cheques, and watch for kite-flying.",
+   "paras": [
+    "27"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "Drawals against clearing instruments shall be normally confined to bank drafts and Government cheques and only to a limited extent against third party cheques."
+  },
+  {
+   "title": "Tighten controls against misuse of funds",
+   "plain": "Management must tighten internal controls against diversion and malpractice and deal firmly with erring staff.",
+   "paras": [
+    "28"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "A UCB shall, therefore, take appropriate steps to review and tighten their internal administration and control measures so as to eliminate the scope for misuse / diversion of funds and malpractices."
+  },
+  {
+   "title": "Review advances regularly",
+   "plain": "Review advances regularly, including whether working capital limits are still need based.",
+   "paras": [
+    "29",
+    "60"
+   ],
+   "due": "Regularly",
+   "priority": "Medium",
+   "quote": "For an effective monitoring of the advances, it is imperative for a UCB to undertake an exercise for review of the advances on a regular basis."
+  },
+  {
+   "title": "Monitor end use and act on diversion",
+   "plain": "Watch how loan money is used, and recall loans, cut limits or levy penal charges where funds are diverted or siphoned.",
+   "paras": [
+    "30",
+    "31",
+    "32"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "A UCB shall have a mechanism for proper monitoring of the end use of funds."
+  },
+  {
+   "title": "Treat unremitted sale of hypothecated stock as fraud",
+   "plain": "Where hypothecated stock is sold but proceeds are not credited to the loan, treat it as fraud and secure the remaining stock.",
+   "paras": [
+    "30"
+   ],
+   "due": "On detection",
+   "priority": "High",
+   "quote": "Whenever stocks under hypothecation to cash credit and other loan accounts are found to have been sold but the proceeds thereof not credited to the loan account, such action shall normally be treated as a fraud."
+  },
+  {
+   "title": "Verify end use beyond auditor certificates",
+   "plain": "Use Chartered Accountant certificates for project loans, but also do your own checks such as inspections, stock audits and review of reports.",
+   "paras": [
+    "33",
+    "34"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "A UCB, therefore, shall not depend entirely on the certificates issued by the Chartered Accountants but strengthen their internal controls and the credit risk management system to enhance the quality of their loan portfolio."
+  },
+  {
+   "title": "Require LEI from larger non-individual borrowers",
+   "plain": "Non-individual borrowers with ₹5 crore or more total bank exposure need an LEI, or get no new, renewed or enhanced credit. Encourage LEIs for their group too.",
+   "paras": [
+    "37",
+    "38",
+    "39"
+   ],
+   "due": "Before sanction or renewal",
+   "priority": "High",
+   "quote": "Borrowers who fail to obtain LEI codes from an authorised Local Operating Unit (LOU) shall not be sanctioned any new exposure nor shall they be granted renewal / enhancement of any existing exposure."
+  },
+  {
+   "title": "Make sure borrowers renew their LEI",
+   "plain": "Borrowers must keep their LEI codes renewed.",
+   "paras": [
+    "42"
+   ],
+   "due": "Ongoing",
+   "priority": "Low",
+   "quote": "After obtaining LEI code, a UCB shall also ensure that borrowers renew the codes as per GLEIF guidelines."
+  },
+  {
+   "title": "Adopt a Board policy on property valuation",
+   "plain": "Have a Board approved policy for valuing properties, including collateral.",
+   "paras": [
+    "43",
+    "44"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "A UCB shall have a Board approved policy in place for valuation of properties including collaterals accepted for their exposures."
+  },
+  {
+   "title": "Use independent valuers",
+   "plain": "Valuations must be done by qualified valuers with no direct or indirect interest.",
+   "paras": [
+    "44"
+   ],
+   "due": "Each valuation",
+   "priority": "Medium",
+   "quote": "The valuation shall be done by professionally qualified independent valuers i.e. the valuer shall not have a direct or indirect interest."
+  },
+  {
+   "title": "Get two valuations for properties of ₹50 crore or more",
+   "plain": "Properties valued at ₹50 crore or more need at least two independent valuation reports.",
+   "paras": [
+    "44"
+   ],
+   "due": "Each valuation",
+   "priority": "High",
+   "quote": "A UCB shall obtain minimum two Independent Valuation Reports for properties valued at ₹50 crore or above."
+  },
+  {
+   "title": "Follow a clear policy for revaluing own property",
+   "plain": "Revaluation of the bank's own fixed assets must follow a set policy, and changes in frequency or depreciation method must be disclosed.",
+   "paras": [
+    "45"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "A UCB shall adhere to these principles meticulously while changing the frequency of revaluation / method of depreciation for a particular class of asset and shall make proper disclosures in this regard."
+  },
+  {
+   "title": "Keep a register of approved valuers",
+   "plain": "Have a procedure to empanel valuers, with set qualifications, and keep an approved list.",
+   "paras": [
+    "46",
+    "47"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "A UCB shall have a procedure for empanelment of professional valuers and maintain a register / record of 'approved list of valuers'."
+  },
+  {
+   "title": "File security interests with CERSAI",
+   "plain": "File charges on mortgages, hypothecation, intangibles and under-construction property with CERSAI on an ongoing basis.",
+   "paras": [
+    "48",
+    "49",
+    "50",
+    "51"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "A UCB is advised to file the charges relating to all current transactions with CERSAI on an ongoing basis."
+  },
+  {
+   "title": "Open current or OD accounts for big borrowers only if eligible",
+   "plain": "Where banking system exposure is ₹10 crore or more, keep current or OD accounts only with at least a 10 per cent share or under the listed exceptions. Otherwise keep only collection accounts.",
+   "paras": [
+    "51C",
+    "51D",
+    "51E",
+    "51G"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "A bank, not meeting the eligibility criteria at paragraph (1) above, may maintain only collection accounts."
+  },
+  {
+   "title": "Pass on collection account funds within two working days",
+   "plain": "Remit money in a collection account to the borrower's designated account within two working days.",
+   "paras": [
+    "51F"
+   ],
+   "due": "Within two working days",
+   "priority": "High",
+   "quote": "Funds credited into a collection account shall be remitted within two working days of receipt of such funds to a CC account, current account, or OD account maintained with any bank in the banking system and designated by the borrower for this purpose (hereinafter referred to as ‘designated account’ in this Chapter)."
+  },
+  {
+   "title": "Check account eligibility every half-year",
+   "plain": "Monitor current, OD and collection accounts at least every half-year.",
+   "paras": [
+    "51H"
+   ],
+   "due": "Half-yearly",
+   "priority": "Medium",
+   "quote": "For the purpose of ensuring ongoing compliance with this Chapter, all banks shall monitor accounts maintained with them on a regular basis, and in any case at least once every half-year."
+  },
+  {
+   "title": "Convert or close ineligible accounts on time",
+   "plain": "Tell the customer within one month and convert the account to a collection account or close it within three months.",
+   "paras": [
+    "51I"
+   ],
+   "due": "One month to notify, three to complete",
+   "priority": "High",
+   "quote": "The conversion or closure process, as the case may be, shall be completed within three months of observing such ineligibility."
+  },
+  {
+   "title": "Flag these accounts in core banking",
+   "plain": "Flag the accounts in the core banking system and monitor them at borrower and account level.",
+   "paras": [
+    "51J"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "Accounts opened in terms of these Directions shall be appropriately flagged in the bank’s core banking solution (CBS) to ensure clear identification and to facilitate effective monitoring."
+  },
+  {
+   "title": "Stop accounts being used as pass-through channels",
+   "plain": "Accounts may be used only for the holder's own business, not for third party flows, deposit taking or payment services without a licence.",
+   "paras": [
+    "51K",
+    "51L",
+    "51M"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "These accounts shall not, under any circumstances, be used as pass-through channels for facilitating third-party transactions."
+  },
+  {
+   "title": "Pay term loans straight to the beneficiary",
+   "plain": "Where the beneficiary is known, send term loan money directly to them rather than through the borrower's account.",
+   "paras": [
+    "51N"
+   ],
+   "due": "Each disbursement",
+   "priority": "Medium",
+   "quote": "Term loans sanctioned by the bank shall preferably be remitted directly to the intended beneficiary’s account(s) or for the specified end-use, where such beneficiary is identifiable, rather than routing the funds through the borrower’s account."
+  },
+  {
+   "title": "Use the loan system for large working capital limits",
+   "plain": "For working capital limits of ₹10 crore or more, keep about 80 per cent as a loan and price both components. Encourage smaller borrowers to use it too.",
+   "paras": [
+    "52",
+    "53",
+    "55",
+    "56",
+    "57",
+    "58"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "A UCB shall appropriately price each of the two components of working capital finance, taking into account the impact of such decisions on their cash and liquidity management."
+  },
+  {
+   "title": "Give ad hoc limits only after full use",
+   "plain": "Release ad hoc credit only once existing limits are used up, avoid frequent short renewals, and keep review data for audit.",
+   "paras": [
+    "54"
+   ],
+   "due": "Each request",
+   "priority": "High",
+   "quote": "The release of ad hoc / additional credit for meeting temporary requirements shall be considered by the financing UCB only after the borrower has fully utilised / exhausted the existing limit."
+  },
+  {
+   "title": "Make sure bills limits are not misused",
+   "plain": "Carve bills limits out of the loan component and check they are not misused.",
+   "paras": [
+    "59"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "A UCB shall satisfy themselves that the bills limit is not mis-utilised."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "RBI issued these Directions under Sections 20, 21 and 35A read with Section 56 of the Banking Regulation Act, 1949, so a breach can attract penalties under that Act.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "Breaking or getting round the related party lending rules can lead to monetary penalties, full provisioning, staff accountability exercises, forensic audits and other restrictions.",
+   "paras": [
+    "14Q"
+   ]
+  },
+  {
+   "text": "Waiving a director-linked debt without RBI approval is void.",
+   "paras": [
+    "10"
+   ]
+  },
+  {
+   "text": "Staff who exceed their sanction powers or misuse funds face punishment.",
+   "paras": [
+    "26",
+    "28"
+   ]
+  },
+  {
+   "text": "Penalties for breaches of the repealed instructions can still be imposed.",
+   "paras": [
+    "62"
+   ]
+  }
+ ]
+}

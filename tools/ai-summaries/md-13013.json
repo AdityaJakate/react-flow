@@ -1,0 +1,1378 @@
+{
+ "code": "md-13013",
+ "summary": [
+  "This direction sets out how urban co-operative banks must treat customers, from branch service and charges to deposits, lockers, nomination, claims of deceased customers and fair lending.",
+  "It applies to urban co-operative banks and brings together the earlier customer service and fair practice instructions, which were repealed on November 28, 2025.",
+  "Branches must serve customers fairly, show charges openly, give 30 days' notice of changes, and offer a free basic savings account with no minimum balance.",
+  "Customers are protected in unauthorised electronic transactions, with limited or zero liability and a shadow credit within 10 working days.",
+  "Inoperative accounts must be reviewed every year, cannot be charged for low balances or reactivation, and must be reactivated within three working days.",
+  "Locker rules cover allotment, agreements, security, same-day alerts, breaking open, and compensation of up to 100 times the annual rent.",
+  "Claims of deceased customers must be settled within 15 days using standard forms, with compensation for delay, and from April 1, 2026 new rules apply to loans against gold and silver.",
+  "Lending must be transparent, with a Key Facts Statement, penal charges instead of penal interest, no pre-payment charges on many floating rate loans, and property documents returned within 30 days."
+ ],
+ "whatChanged": "Updated as on July 1, 2026. From April 1, 2026 a provision was inserted, the Basic Savings Bank Deposit account rules (paragraphs 66 to 73) were replaced, and parts of paragraphs 183 and 211 were deleted, under the Urban Co-operative Banks Responsible Business Conduct Amendment Directions of December 4, 2025. From July 1, 2026 a new section on banking services in calamity-hit areas (paragraphs 88A to 88D) was added by the Amendment Directions of April 29, 2026.",
+ "obligations": [
+  {
+   "title": "Have Board-approved customer service policies",
+   "plain": "Put in place the Board-approved policies listed, such as customer compensation, cheque collection, BSBD accounts, service charges, penal charges, claim settlement, lockers, customer protection and the microfinance fair practices code, and review them regularly.",
+   "paras": [
+    "5",
+    "6"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "A UCB shall put in place approved policies and establish periodic review mechanisms to ensure sound business conduct and enhanced customer service."
+  },
+  {
+   "title": "Run the Board's customer service reviews",
+   "plain": "Have the Board or its Customer Service Committee review ramps and talking ATMs, unclaimed gold and silver collateral every half year, customer service every six months and electronic banking liability cases.",
+   "paras": [
+    "7",
+    "75"
+   ],
+   "due": "Every six months",
+   "priority": "Medium",
+   "quote": "Review of customer service / customer care aspects every six months."
+  },
+  {
+   "title": "Serve every customer who arrives before closing",
+   "plain": "Have staff at their seats when business hours start, serve everyone in the banking hall before closing, display time norms, and keep every counter staffed during business hours.",
+   "paras": [
+    "8",
+    "9",
+    "10",
+    "15"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "A UCB shall issue instructions that all customers who enter the banking hall before the close of business hours may be attended to before closing the counters."
+  },
+  {
+   "title": "Give notice before changing hours or closing a branch",
+   "plain": "Fix business hours only after notice to customers, and give the public enough notice before closing a branch on a day that is not a public holiday.",
+   "paras": [
+    "11",
+    "12"
+   ],
+   "due": "Before any change",
+   "priority": "Low",
+   "quote": "A UCB shall give sufficient notice to the public / its customers of its intention of closing any of its branches / offices on a day other than a public holiday."
+  },
+  {
+   "title": "Equip branches with UV lamps and note counting machines",
+   "plain": "Give branches ultraviolet lamps to spot fake notes and dual display note counting machines at payment counters for customers to use.",
+   "paras": [
+    "16",
+    "17"
+   ],
+   "due": "Ongoing",
+   "priority": "Low",
+   "quote": "A UCB shall install dual display note counting machines at the payment counters of its branches for the use of its customers towards building confidence in the minds of the public to accept note packets secured with paper bands."
+  },
+  {
+   "title": "Make staff wear photo identity badges",
+   "plain": "Every employee must wear an identity badge with photograph and name clearly shown.",
+   "paras": [
+    "18"
+   ],
+   "due": "Ongoing",
+   "priority": "Low",
+   "quote": "Each employee of a UCB shall wear on his person, identity badge with photograph and name prominently displayed on it."
+  },
+  {
+   "title": "Rotate jobs and train staff in customer service",
+   "plain": "Rotate duties periodically, give new recruits induction training right after joining, rate staff on customer service, and note deliberate poor service in service records.",
+   "paras": [
+    "19",
+    "20",
+    "21",
+    "22",
+    "23"
+   ],
+   "due": "Ongoing",
+   "priority": "Low",
+   "quote": "A UCB shall ensure periodic change of duties and job rotation among its employees."
+  },
+  {
+   "title": "Audit customer service and review branch security",
+   "plain": "Audit customer service at branch and policy levels, keep premises comfortable, educate customers, and review branch security with regular drills for security staff.",
+   "paras": [
+    "25",
+    "27",
+    "28",
+    "29"
+   ],
+   "due": "Ongoing",
+   "priority": "Low",
+   "quote": "In view of the incidents involving terrorists / dacoits, a UCB shall review and improve upon the existing security system in its branches so as to instil confidence amongst the employees and the public."
+  },
+  {
+   "title": "Keep an enquiry counter in branches",
+   "plain": "All but very small branches must have an Enquiry or May I Help You counter, near the entrance where possible.",
+   "paras": [
+    "30"
+   ],
+   "due": "Ongoing",
+   "priority": "Low",
+   "quote": "All branches of a UCB, except very small ones, shall have \"Enquiry\" or \"May I help you\" counters."
+  },
+  {
+   "title": "Display the comprehensive notice board",
+   "plain": "Keep a comprehensive notice board in the Annex I format, at least 2 feet by 2 feet, dated, in two or three languages as the state requires, showing recent changes, and show the branch name, working days and hours outside.",
+   "paras": [
+    "32",
+    "33",
+    "34"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "A UCB shall have a comprehensive notice board to display information at its branches as per the format given in Annex I."
+  },
+  {
+   "title": "Provide booklets and put the same information on the website",
+   "plain": "Make the detailed information available in booklets in the customer lobby, in at least Arial 10, with copies on request, and on the website reachable from the home page.",
+   "paras": [
+    "35",
+    "36"
+   ],
+   "due": "Ongoing",
+   "priority": "Low",
+   "quote": "It shall be ensured that the customers are able to easily access the relevant information from the Home Page of the UCB’s website."
+  },
+  {
+   "title": "Keep service charges reasonable and Board-approved",
+   "plain": "Set service charges with Board approval, in line with the cost of the service, without penalising low-activity customers, and charge SMS alerts on actual usage.",
+   "paras": [
+    "39",
+    "40"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "However, while fixing service charges, for various types of services like charges for cheque collection, etc., the UCB shall ensure that they are reasonable and are not out of line with the average cost of providing these services."
+  },
+  {
+   "title": "Offer basic banking services outside bundles at fair prices",
+   "plain": "Identify basic banking services, offer them outside bundled products, charge individuals less than non-individuals and special categories even less, and charge only what has been notified.",
+   "paras": [
+    "42",
+    "43",
+    "44"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "A UCB shall make available the basic banking services at reasonable prices / charges and towards this, basic services shall be delivered outside the scope of bundled products."
+  },
+  {
+   "title": "Warn customers before a bank debit breaks the minimum balance",
+   "plain": "Tell customers every time a transaction started by the bank causes or may cause a shortfall in the required minimum balance.",
+   "paras": [
+    "44(9)"
+   ],
+   "due": "Each time",
+   "priority": "Medium",
+   "quote": "A UCB shall without fail inform its customers in all cases when a transaction initiated by the UCB itself results in or is likely to lead to a shortfall in the minimum balance required to be maintained."
+  },
+  {
+   "title": "Give 30 days' notice of service charge changes",
+   "plain": "Tell new customers the charges at the start, give at least 30 days' notice of any change with a free exit option, and display all changes made in the last 30 days.",
+   "paras": [
+    "45"
+   ],
+   "due": "30 days before any change",
+   "priority": "High",
+   "quote": "An UCB shall take steps to ensure that any change in the service charges is effected only with prior notification to customers of at least 30 days."
+  },
+  {
+   "title": "Show service charges on the website and in branches",
+   "plain": "A scheduled bank must put service charges and fees on its home page under Service Charges and Fees. Every bank must display interest rates and charges in branches and online, including the local-language list of key charges.",
+   "paras": [
+    "47",
+    "48",
+    "49",
+    "50"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "A scheduled UCB shall place the details of service charges and fees on the homepage of its website at a prominent place under the title of 'Service Charges and Fees' so as to facilitate easy access to its customers."
+  },
+  {
+   "title": "Compensate customers for fraudulent encashment",
+   "plain": "Stay alert to accounts opened in look-alike names to encash stolen instruments, and compensate customers without argument when the bank is at fault, and up to a limit when the fault lies elsewhere in the system.",
+   "paras": [
+    "51",
+    "52"
+   ],
+   "due": "On each case",
+   "priority": "High",
+   "quote": "in cases where a UCB is at fault, it shall compensate the customers without demur"
+  },
+  {
+   "title": "Build safe systems for electronic banking",
+   "plain": "Put in place security, fraud detection and risk measures for electronic transactions, and keep advising customers on how to protect themselves from fraud.",
+   "paras": [
+    "54"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The systems and procedures in UCBs shall be designed to make customers feel safe about carrying out electronic banking transactions."
+  },
+  {
+   "title": "Send alerts and offer 24x7 fraud reporting",
+   "plain": "Make customers register for SMS alerts, let them reply to alerts to report fraud, give 24x7 reporting through several channels with instant acknowledgement, and block further misuse once told. No electronic transactions except ATM cash withdrawals without a mobile number.",
+   "paras": [
+    "55"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "A UCB shall not offer facility of electronic transactions, other than ATM cash withdrawals, to customers who do not provide mobile numbers to it."
+  },
+  {
+   "title": "Apply the customer liability limits for unauthorised transactions",
+   "plain": "Give zero liability where the bank is at fault, or a third-party breach is reported within three working days, and cap liability for reports in four to seven working days. Beyond seven days, follow the Board policy and tell customers about it.",
+   "paras": [
+    "56",
+    "57",
+    "58",
+    "59",
+    "60"
+   ],
+   "due": "On each case",
+   "priority": "High",
+   "quote": "the customer notifies the UCB within three working days of receiving the communication from the UCB regarding the unauthorised transaction."
+  },
+  {
+   "title": "Credit disputed amounts within 10 working days",
+   "plain": "Shadow-credit the disputed amount within 10 working days of the customer's report, value dated to the transaction date, and settle the complaint within 90 days or pay the compensation anyway.",
+   "paras": [
+    "61",
+    "62"
+   ],
+   "due": "Within 10 working days",
+   "priority": "High",
+   "quote": "On being notified by the customer, the UCB shall credit (shadow reversal) the amount involved in the unauthorised electronic transaction to the customer’s account within 10 working days from the date of such notification by the customer (without waiting for settlement of insurance claim, if any)."
+  },
+  {
+   "title": "Adopt and display a customer protection policy",
+   "plain": "Have a Board-approved customer relations policy setting out rights and duties in unauthorised transactions, reporting, escalation and compensation, and display it in branches.",
+   "paras": [
+    "63"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The instructions contained in this section shall be incorporated in the policy, and the policy shall be prominently displayed at branches."
+  },
+  {
+   "title": "Report electronic fraud liability cases to the Board",
+   "plain": "Report customer liability cases to the Board or a committee by number, value and channel, have the Board review them, and have internal auditors review all such transactions.",
+   "paras": [
+    "64",
+    "65"
+   ],
+   "due": "Periodically",
+   "priority": "Medium",
+   "quote": "All such transactions shall be reviewed by the UCB’s internal auditors."
+  },
+  {
+   "title": "Offer a free BSBD account with no minimum balance",
+   "plain": "Offer every customer a Basic Savings Bank Deposit account with free deposits, an ATM-cum-debit card with no annual fee, 25 cheque leaves a year, internet and mobile banking, passbook or statements and at least four free withdrawals a month, with no minimum balance or initial deposit.",
+   "paras": [
+    "66",
+    "66A",
+    "70"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "Every UCB shall offer a BSBD account which shall be considered a normal banking service available to all."
+  },
+  {
+   "title": "Extend new BSBD facilities and convert accounts within seven days",
+   "plain": "Give existing BSBD holders the newer free facilities on request, convert a savings account to BSBD within seven days of a written request, and take a declaration that the customer has no other BSBD account.",
+   "paras": [
+    "67",
+    "71",
+    "72"
+   ],
+   "due": "Within seven days of request",
+   "priority": "Medium",
+   "quote": "The UCB shall convert the existing savings bank account to a BSBD account within seven days of receipt of request in writing from the customer for such conversion."
+  },
+  {
+   "title": "Publicise the BSBD account",
+   "plain": "Tell customers that the BSBD account exists and how it differs from other savings accounts when they come to open one.",
+   "paras": [
+    "73"
+   ],
+   "due": "Ongoing",
+   "priority": "Low",
+   "quote": "A UCB shall publicise the availability of a BSBD account and its features to customers."
+  },
+  {
+   "title": "Make branches and ATMs accessible",
+   "plain": "Provide ramps at ATMs and, where feasible, at branch entrances, make all ATMs talking ATMs with Braille keypads, keep magnifying glasses in all branches, and offer every facility to visually impaired customers.",
+   "paras": [
+    "74",
+    "75",
+    "76",
+    "77",
+    "78"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "A UCB shall ensure all ATMs as talking ATMs with Braille keypads."
+  },
+  {
+   "title": "Help old, sick or incapacitated customers operate accounts",
+   "plain": "Accept thumb or toe impressions or a mark, identified by two independent witnesses including a bank official, and let the customer name who will withdraw the money.",
+   "paras": [
+    "79",
+    "80",
+    "81"
+   ],
+   "due": "On request",
+   "priority": "Medium",
+   "quote": "Wherever thumb or toe impression of the sick / old / incapacitated account holder is obtained, it shall be identified by two independent witnesses known to the UCB, one of whom shall be a responsible UCB official."
+  },
+  {
+   "title": "Comply with the Supreme Court order on accessibility",
+   "plain": "Take steps to comply with the Supreme Court order of April 30, 2025 in the Pragya Prasun and Amar Jain cases.",
+   "paras": [
+    "83"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "A UCB shall undertake appropriate measures to ensure compliance with the above Supreme Court Order, as applicable."
+  },
+  {
+   "title": "Guide guardians of persons with disabilities",
+   "plain": "Rely on guardianship orders issued under the National Trust Act and similar laws, do not demand a guardianship certificate routinely, and guide guardians at branches.",
+   "paras": [
+    "84",
+    "85"
+   ],
+   "due": "Ongoing",
+   "priority": "Low",
+   "quote": "A UCB shall not insist on a guardianship certificate from all mentally ill persons and seek appointment of a guardian only in such cases where it is convinced on its own or based on documentary evidence available, that the concerned person is mentally ill and is not able to enter into a valid and legally binding contract."
+  },
+  {
+   "title": "Include third gender in all forms",
+   "plain": "Add a third gender option in every form or application that asks for gender.",
+   "paras": [
+    "86"
+   ],
+   "due": "Ongoing",
+   "priority": "Low",
+   "quote": "A UCB shall include ‘third gender’ in all forms / applications etc. prescribed by the Reserve Bank or the UCB itself, wherein any gender classification is envisaged."
+  },
+  {
+   "title": "Give scheme brochures in three languages and guide depositors",
+   "plain": "Provide brochures in the regional language, Hindi and English on schemes and their terms, and help customers choose deposit schemes that suit them.",
+   "paras": [
+    "87",
+    "88"
+   ],
+   "due": "Ongoing",
+   "priority": "Low",
+   "quote": "A UCB shall provide assistance / guidance to customers in the area of investment of funds in the various deposit schemes vis-à-vis the requirement of the customers."
+  },
+  {
+   "title": "Keep banking going in calamity-hit areas",
+   "plain": "Run affected branches from temporary premises under advice to the RBI Regional Office, with approval beyond 30 days, restore ATMs quickly with cash alternatives meanwhile, and open small accounts for people who lost their documents.",
+   "paras": [
+    "88A",
+    "88B",
+    "88C"
+   ],
+   "due": "After a declared calamity",
+   "priority": "Medium",
+   "quote": "A UCB shall take immediate action for restoration of ATM services at the earliest."
+  },
+  {
+   "title": "Issue duplicate demand drafts within a fortnight",
+   "plain": "Issue a duplicate draft within 14 days of the purchaser's or beneficiary's request, or pay interest at the term deposit rate for the delay. Drafts up to ₹5,000 can be issued on an indemnity without a non-payment advice.",
+   "paras": [
+    "89",
+    "90"
+   ],
+   "due": "Within a fortnight",
+   "priority": "Medium",
+   "quote": "A UCB shall ensure that a duplicate demand draft is issued within a fortnight from the receipt of such requests."
+  },
+  {
+   "title": "Have a Board-approved cheque collection policy",
+   "plain": "Make the cheque collection policy part of the deposit policy, state the interest the bank pays for its own delays, pay it without being asked, and get the Board's specific approval.",
+   "paras": [
+    "91",
+    "92",
+    "93",
+    "95"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "Compensation by way of interest payment, where necessary, shall be made without any claim from the customer."
+  },
+  {
+   "title": "Accept Saka calendar cheques and fractional amounts",
+   "plain": "Accept cheques dated in the National Saka calendar after checking the Gregorian date, and never reject cheques or drafts because they include paise.",
+   "paras": [
+    "96",
+    "100"
+   ],
+   "due": "Ongoing",
+   "priority": "Low",
+   "quote": "A UCB shall ensure that cheques / drafts issued by clients containing fractions of a Rupee are not rejected or dishonoured by it."
+  },
+  {
+   "title": "Control the issue of cheque books",
+   "plain": "Issue cheque books only against a signed requisition slip, or in person or by registered post, and look into unusually large requests for cheque books.",
+   "paras": [
+    "97",
+    "98"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "Fresh cheque books shall be issued only against production of duly signed requisition slips from previous cheque book issued to the party."
+  },
+  {
+   "title": "Always acknowledge cheques at the counter",
+   "plain": "Never refuse to acknowledge cheques handed in at the counter, and display on the drop box in English, Hindi and the regional language that customers can get an acknowledgement at the counter.",
+   "paras": [
+    "99"
+   ],
+   "due": "Ongoing",
+   "priority": "Low",
+   "quote": "No branch shall refuse to give an acknowledgement on cheques being tendered by customers at its counters."
+  },
+  {
+   "title": "Give a month's notice before minimum balance charges",
+   "plain": "Notify the customer of a minimum balance shortfall and allow at least a month to restore it, keep charges Board-approved, proportionate to the shortfall and reasonable, and never let them push the account into a negative balance.",
+   "paras": [
+    "102"
+   ],
+   "due": "At least one month's notice",
+   "priority": "High",
+   "quote": "It shall be ensured that the balance in the savings account does not turn into negative balance solely on account of levy of charges for non-maintenance of minimum balance."
+  },
+  {
+   "title": "Give free passbooks with clear entries",
+   "plain": "Offer individual savings customers a free passbook showing the branch's address, phone, MICR and IFSC, update it on the spot, and record clear particulars for every entry along with the deposit insurance cover.",
+   "paras": [
+    "103",
+    "104",
+    "105",
+    "107",
+    "108",
+    "109",
+    "110"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "A UCB shall invariably offer passbook facility to all its savings bank account holders (individuals)."
+  },
+  {
+   "title": "Publicise term deposits and send maturity reminders",
+   "plain": "Publicise term deposit schemes, monthly interest and safe custody of receipts, and remind customers well before maturity when they gave no instructions.",
+   "paras": [
+    "111",
+    "112"
+   ],
+   "due": "Before maturity",
+   "priority": "Low",
+   "quote": "In those cases where the customer does not indicate the course of action by a UCB on maturity of deposits, it shall as a rule send intimation of impending due date of the deposit well in advance."
+  },
+  {
+   "title": "Follow the joint term deposit repayment rules",
+   "plain": "Pay joint term deposits at maturity according to the mandate, but get both signatures or the legal heirs' consent for premature payment unless a specific joint mandate allows it.",
+   "paras": [
+    "113"
+   ],
+   "due": "On each repayment",
+   "priority": "Medium",
+   "quote": "However, the signatures of both the depositors shall be obtained, in case the deposit is to be paid before maturity."
+  },
+  {
+   "title": "Renew frozen term deposits on the depositor's request",
+   "plain": "When a term deposit frozen by law enforcement matures, renew it on the depositor's request for the term they choose, or the original term.",
+   "paras": [
+    "114"
+   ],
+   "due": "On maturity",
+   "priority": "Low",
+   "quote": "In case the depositor does not exercise the option of choosing the term for renewal, the UCB shall renew the deposit for a term equal to the original term."
+  },
+  {
+   "title": "Acknowledge Form 15G and 15H and issue TDS certificates on time",
+   "plain": "Acknowledge Form 15G or 15H declarations when received, and give Form 16A TDS certificates within the Income-tax Rules timeline.",
+   "paras": [
+    "115",
+    "116"
+   ],
+   "due": "As per Income-tax Rules",
+   "priority": "Medium",
+   "quote": "A UCB shall put in place a system that to provide a TDS Certificate in Form 16A to its customers from whose deposit accounts income tax has been deducted at source, within the timeframe prescribed under the Income-tax Rules."
+  },
+  {
+   "title": "Follow the rules for minors' accounts",
+   "plain": "Let minors open savings and term deposit accounts through a guardian, including the mother, and independently from age 10 or more on the bank's terms, never let them go overdrawn, and take fresh instructions and signature at majority.",
+   "paras": [
+    "117",
+    "118",
+    "119",
+    "121",
+    "122"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "A UCB shall ensure that accounts of minors, whether operated independently or through a guardian, are not allowed to be overdrawn and that they always remain in credit balance."
+  },
+  {
+   "title": "Review dormant accounts every year and warn holders",
+   "plain": "Review accounts with no customer transactions for over a year, write to holders that the account will become inoperative after another year, and trace holders or heirs if letters come back.",
+   "paras": [
+    "123",
+    "124",
+    "125"
+   ],
+   "due": "Every year",
+   "priority": "High",
+   "quote": "A UCB shall undertake at least an annual review in respect of accounts, where there is no customer-induced transactions for more than a year."
+  },
+  {
+   "title": "Classify inoperative accounts correctly",
+   "plain": "Count only customer-induced transactions, including standing instructions, judge each account separately, and keep scholarship and benefit transfer accounts out of the inoperative rule.",
+   "paras": [
+    "126",
+    "127",
+    "129"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "For the purpose of classifying an account as ‘inoperative’, only customer-induced transactions and not UCB induced transactions shall be considered."
+  },
+  {
+   "title": "Monitor reactivated accounts and audit unclaimed balances",
+   "plain": "Watch reactivated inoperative accounts at a higher level for at least six months and put inoperative and unclaimed balances under concurrent audit.",
+   "paras": [
+    "130",
+    "131"
+   ],
+   "due": "At least six months after reactivation",
+   "priority": "Medium",
+   "quote": "A UCB shall ensure that amounts lying in inoperative accounts/unclaimed deposits and reactivated inoperative accounts/ unclaimed deposits, are subjected to concurrent audit."
+  },
+  {
+   "title": "Trace holders of inoperative accounts and unclaimed deposits",
+   "plain": "Contact holders by letter, email or SMS every quarter, approach the introducer and nominee, and run special drives to find holders or heirs.",
+   "paras": [
+    "132",
+    "133",
+    "134"
+   ],
+   "due": "Every quarter",
+   "priority": "Medium",
+   "quote": "The email/ SMS shall be sent on a quarterly basis."
+  },
+  {
+   "title": "Reactivate inoperative accounts within three working days",
+   "plain": "Allow KYC updation for reactivation at any branch and, where possible, by video KYC, use maker-checker, alert the customer once reactivated, and finish within three working days of a complete request.",
+   "paras": [
+    "135",
+    "136",
+    "137",
+    "138"
+   ],
+   "due": "Within three working days",
+   "priority": "High",
+   "quote": "A UCB shall process requests for activation of inoperative account / unclaimed deposits within three working days from the receipt of the complete application."
+  },
+  {
+   "title": "No penal or activation charges on inoperative accounts",
+   "plain": "Keep crediting savings interest on inoperative accounts, and charge neither minimum balance penalties nor activation fees.",
+   "paras": [
+    "139",
+    "140",
+    "141"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "A UCB shall not levy penal charges for non-maintenance of minimum balances in any account that is classified as an inoperative account."
+  },
+  {
+   "title": "List unclaimed deposits online with a search facility",
+   "plain": "Put the names, addresses without PIN and UDRN of deposits moved to the DEA Fund on the website, update it at least monthly with a search option, or keep the list in branches if there is no website.",
+   "paras": [
+    "142"
+   ],
+   "due": "At least monthly",
+   "priority": "Medium",
+   "quote": "A UCB shall host the details of unclaimed deposits {only name, address (without PIN code) and Unclaimed Deposit Reference Number (UDRN)}, which have been transferred to DEA Fund of Reserve Bank on its respective websites, which shall be updated regularly, at least on a monthly basis."
+  },
+  {
+   "title": "Block debits in inoperative accounts until reactivated",
+   "plain": "Allow no debit in an inoperative account until the customer reactivates it, consider a cooling-off period afterwards, and protect inoperative account data from misuse.",
+   "paras": [
+    "143",
+    "144"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "A UCB shall not allow any debit transaction in an inoperative account unless there is a customer-induced activation as per the procedure mentioned in paragraphs 135 to 138 above."
+  },
+  {
+   "title": "Explain how to reactivate and claim deposits",
+   "plain": "Show the reactivation and claim process on the website and in branches, and run regular public awareness campaigns about it.",
+   "paras": [
+    "145",
+    "146"
+   ],
+   "due": "Regularly",
+   "priority": "Low",
+   "quote": "A UCB shall conduct public awareness and financial literacy campaigns regularly to educate the members of public about the activation of inoperative accounts/unclaimed deposits and the prescribed procedure to claim amounts lying therein by a depositor or her / his nominee / legal heir in case of deceased depositor."
+  },
+  {
+   "title": "Have a Board-approved locker policy and SOP",
+   "plain": "Put in place a Board-approved policy and procedures for safe deposit lockers and safe custody of articles.",
+   "paras": [
+    "147"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "A UCB shall put in place a comprehensive revised Board approved policy and SOPs on safe deposit locker facility / safe custody of articles as per the instructions mentioned herein."
+  },
+  {
+   "title": "Do due diligence on locker hirers",
+   "plain": "Give lockers only to customers who meet KYC due diligence, keep their photographs and those of people authorised to operate the locker, and bar illegal or hazardous items in the agreement.",
+   "paras": [
+    "148",
+    "149",
+    "150",
+    "151"
+   ],
+   "due": "Before allotment",
+   "priority": "Medium",
+   "quote": "A UCB shall obtain recent passport size photographs of locker-hirer(s) and individual(s) authorised by locker hirer(s) to operate the locker and preserve them in the records pertaining to locker-hirer being maintained in the branch."
+  },
+  {
+   "title": "Keep a vacant locker list and waitlist",
+   "plain": "Keep a branch-wise list of vacant lockers and a waitlist in CBS, acknowledge every application and give a waitlist number when none is free.",
+   "paras": [
+    "152"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "A UCB shall acknowledge the receipt of all applications for allotment of locker and provide a waitlist number to the customers, if the lockers are not available for allotment."
+  },
+  {
+   "title": "Sign a fair, stamped locker agreement",
+   "plain": "Keep locker agreements free of unfair terms, sign a stamped agreement at allotment and give the hirer a signed copy, keeping the original at the branch.",
+   "paras": [
+    "153",
+    "154",
+    "155",
+    "156"
+   ],
+   "due": "At allotment",
+   "priority": "Medium",
+   "quote": "A copy of the locker agreement in duplicate signed by both the parties shall be furnished to the locker-hirer to know her / his rights and responsibilities."
+  },
+  {
+   "title": "Limit locker term deposits and refund advance rent",
+   "plain": "Ask new hirers at most for a term deposit covering three years' rent and break-open charges, never from existing hirers with satisfactory accounts, and refund unused advance rent on surrender.",
+   "paras": [
+    "157",
+    "158"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "If locker rent is collected in advance, in the event of surrender of a locker by a customer, the proportionate amount of advance rent collected shall be refunded to the customer."
+  },
+  {
+   "title": "Give two months' notice before moving lockers",
+   "plain": "Publish a notice in two newspapers and tell hirers at least two months ahead, with the option to change or close, when a merger, closure or shift moves the lockers.",
+   "paras": [
+    "159"
+   ],
+   "due": "At least two months before",
+   "priority": "Medium",
+   "quote": "In case of unplanned shifting due to natural calamities or any other such emergency situation, a UCB shall make efforts to intimate its customers suitably at the earliest."
+  },
+  {
+   "title": "Secure the strong room and keep CCTV footage",
+   "plain": "Protect the locker area against break-ins, water and fire with a single entry point, guard it at all times, keep CCTV recordings for at least 180 days, and have internal audit check the documented procedures.",
+   "paras": [
+    "160",
+    "161",
+    "162"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The area housing the lockers shall remain adequately guarded at all times."
+  },
+  {
+   "title": "Meet locker standards and protect electronic lockers",
+   "plain": "Install new lockers meeting BIS standards, protect electronic lockers against hacking with an unalterable log, share no biometric data without consent, and emboss the bank code on keys.",
+   "paras": [
+    "163",
+    "164",
+    "165"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "All new mechanical lockers to be installed by a UCB shall conform to basic standards / benchmarks for safety and security as prescribed by Bureau of Indian Standards (BIS) or any other enhanced industry standards applicable in this regard."
+  },
+  {
+   "title": "Record locker visits and alert the hirer the same day",
+   "plain": "Verify and log everyone who opens a locker with check-in and check-out times, give privacy while they use it, and send an email and SMS before the day ends confirming the visit.",
+   "paras": [
+    "166",
+    "167",
+    "168"
+   ],
+   "due": "Same day",
+   "priority": "High",
+   "quote": "A UCB shall send an email and SMS alert to the registered email ID and mobile number of the customer before the end of the day as a positive confirmation intimating the date and time of the locker operation and the redressal mechanism available in case of unauthorized locker access."
+  },
+  {
+   "title": "Keep locker keys and registers under control",
+   "plain": "Change locks on surrender, seal spare keys, hold duplicate master keys at another branch, run surprise checks, keep the registers in CBS with audit trails, and check every locker is closed at day end.",
+   "paras": [
+    "169",
+    "170",
+    "171"
+   ],
+   "due": "Daily and periodically",
+   "priority": "Medium",
+   "quote": "A UCB shall ensure that the locker register and the rocker key register are maintained in CBS or any other computerized system compliant with the cyber security framework issued by the Reserve Bank."
+  },
+  {
+   "title": "Have a Board-approved policy for breaking open lockers",
+   "plain": "Set a Board-approved policy and SOP for breaking open lockers, and open one for a lost key only after identifying the hirer, with their written consent and in their presence.",
+   "paras": [
+    "172",
+    "173",
+    "174",
+    "175",
+    "176"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "A UCB shall have a clear Board approved policy together with a SOP for breaking open the lockers for all possible situations keeping in view the relevant legal and contractual provisions."
+  },
+  {
+   "title": "Handle seizure of locker contents by authorities properly",
+   "plain": "Verify court or authority orders, inform the hirer by letter, email or SMS, prepare an inventory signed by the officials, two witnesses and a bank officer, and video the process where allowed.",
+   "paras": [
+    "177",
+    "178",
+    "179"
+   ],
+   "due": "On each seizure",
+   "priority": "Medium",
+   "quote": "A UCB shall verify and satisfy itself about the orders and the connected documents received for attachment and recovery of the contents in a locker or articles in the safe custody of the bank."
+  },
+  {
+   "title": "Follow due process before opening lockers for unpaid rent or long inactivity",
+   "plain": "Break open a locker only after three years of unpaid rent, or seven years inactive with the hirer untraceable, after notice by letter, email, SMS and newspapers, with witnesses, a video and records in CBS.",
+   "paras": [
+    "180",
+    "181",
+    "184",
+    "185"
+   ],
+   "due": "Before breaking open",
+   "priority": "High",
+   "quote": "Before breaking open the locker, a UCB shall give due notice to the locker-hirer through a letter and through email and SMS alert to the registered email address and mobile phone number."
+  },
+  {
+   "title": "Keep opened locker contents sealed and inventoried",
+   "plain": "Keep contents in a sealed envelope with an inventory in a fireproof safe, log access, get the customer's acknowledgement when returning them, and do not open sealed packets unless the law requires it.",
+   "paras": [
+    "182",
+    "183"
+   ],
+   "due": "Until claimed",
+   "priority": "Medium",
+   "quote": "After breaking open of locker, the contents shall be kept in sealed envelope with detailed inventory inside fireproof safe in a tamper-proof way until the customer claims it."
+  },
+  {
+   "title": "Have a Board-approved locker compensation policy",
+   "plain": "Set out the bank's liability for loss from its own negligence, and pay up to 100 times the annual locker rent for loss from fire, theft, burglary, robbery, building collapse or staff fraud.",
+   "paras": [
+    "186",
+    "187",
+    "188"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "As a UCB cannot claim that they bear no liability towards their customers for loss of contents of the locker, in instances where loss of contents of locker is due to incidents mentioned above or attributable to fraud committed by its employee(s), the UCB’s liability shall be for an amount equivalent to one hundred times the prevailing annual rent of the safe deposit locker."
+  },
+  {
+   "title": "Insure the branch but never sell locker content insurance",
+   "plain": "Hold a Board-approved branch insurance policy, and never offer hirers insurance for locker contents, directly or indirectly.",
+   "paras": [
+    "189",
+    "190"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "A UCB shall under no circumstances offer, directly or indirectly, any insurance product to its locker hirers for insurance of locker contents."
+  },
+  {
+   "title": "Publish locker terms, charges and nominee procedures",
+   "plain": "Show the model locker agreement, SOPs and all locker charges on the website or in branches, and publish and hand over the procedure for nominees and heirs to access lockers.",
+   "paras": [
+    "191",
+    "192",
+    "193"
+   ],
+   "due": "Ongoing",
+   "priority": "Low",
+   "quote": "A UCB shall display updated information on all kinds of charges for safe deposit lockers and safe custody articles on its website."
+  },
+  {
+   "title": "Offer nomination in deposits, lockers and safe custody",
+   "plain": "Offer nomination in deposit accounts, including proprietorship accounts, and in lockers and safe custody under the amended Banking Regulation Act and the 2025 Nomination Rules from November 1, 2025.",
+   "paras": [
+    "194",
+    "195",
+    "196"
+   ],
+   "due": "From November 1, 2025",
+   "priority": "High",
+   "quote": "A UCB shall offer nomination facility in deposit accounts in accordance with the provisions of sections 45ZA, 45ZB and 45ZG of the Act (read with section 56 of the Act) and the Rules."
+  },
+  {
+   "title": "Explain nomination but never refuse an account without it",
+   "plain": "Explain the benefits of nomination at account opening, take a written declaration if the customer declines, and never deny or delay the account for that reason.",
+   "paras": [
+    "197",
+    "198",
+    "199"
+   ],
+   "due": "At account opening",
+   "priority": "High",
+   "quote": "Under no circumstances shall a prospective customer be denied or delayed in opening an account solely on the ground of refusal to make a nomination, provided all other requirements for account opening are satisfactorily met."
+  },
+  {
+   "title": "Acknowledge or reject nomination requests in three working days",
+   "plain": "Register, cancel and vary nominations, check them against the Act and Rules, and give an acknowledgement, or written reasons for rejection, within three working days.",
+   "paras": [
+    "202",
+    "203",
+    "204",
+    "205",
+    "206"
+   ],
+   "due": "Within three working days",
+   "priority": "High",
+   "quote": "Such acknowledgement shall be given to the customers within three working days of receiving the forms of registration, cancellation and/ or variation of nomination, irrespective of whether the same is asked for by the customers."
+  },
+  {
+   "title": "Show nomination status and nominee names on passbooks",
+   "plain": "Print 'Nomination Registered' and the nominee's name on the passbook, statement and term deposit receipt, and promote nomination in forms and awareness drives.",
+   "paras": [
+    "207",
+    "208",
+    "209",
+    "210"
+   ],
+   "due": "Ongoing",
+   "priority": "Low",
+   "quote": "A UCB shall record the status regarding registration of nomination on the face of the passbook / statement of account and TDR, with the legend \"Nomination Registered\"."
+  },
+  {
+   "title": "Settle nominee and survivor claims without legal documents",
+   "plain": "From April 1, 2026, pay nominees or survivors on a claim form, death certificate and their OVD, without asking for succession certificates, indemnity or surety, after checking identity and court orders.",
+   "paras": [
+    "212",
+    "214",
+    "215",
+    "216"
+   ],
+   "due": "From April 1, 2026",
+   "priority": "High",
+   "quote": "Therefore, in such cases, while making payment to the nominee(s) / survivor(s) of the deceased depositor(s), a UCB shall not insist on production of legal documents such as Succession Certificate, Letter of Administration, Probate of Will, etc., or seek any bond of indemnity / surety from the nominee(s) / survivor(s) / third-party, irrespective of the amount standing to the credit of the deceased account holder(s)."
+  },
+  {
+   "title": "Use the simplified procedure for claims without a nominee",
+   "plain": "Where there is no nominee, will or dispute, settle claims below the threshold of ₹5 lakh or higher on the listed documents without third-party surety, and above it on a succession certificate, legal heir certificate or affidavit.",
+   "paras": [
+    "213",
+    "217",
+    "218",
+    "219",
+    "220"
+   ],
+   "due": "On each claim",
+   "priority": "High",
+   "quote": "No bond of surety from a third-party shall be obtained in case of claims up to the threshold limit."
+  },
+  {
+   "title": "Settle will-based and disputed claims on the proper documents",
+   "plain": "Settle claims involving a will on probate or letters of administration, or at the bank's discretion on the will itself if undisputed, and disputed claims on court documents, without third-party surety.",
+   "paras": [
+    "221",
+    "222",
+    "223",
+    "224"
+   ],
+   "due": "On each claim",
+   "priority": "Medium",
+   "quote": "No bond of surety shall be insisted from a third party in cases falling under either F.1.2.2.1 or F.1.2.2.2 above."
+  },
+  {
+   "title": "Return credits to a deceased depositor's settled account",
+   "plain": "After settling a deceased depositor's account, return any later credit to the sender marked 'Account holder deceased' and inform the nominee, survivor or heirs.",
+   "paras": [
+    "225"
+   ],
+   "due": "On each credit",
+   "priority": "Low",
+   "quote": "Post settlement of the deposit account(s), in case any credit is received in the name of a deceased depositor, a UCB shall return the same to the remitter with the remark 'Account holder deceased' and intimate the nominee(s) / survivor(s) / legal heir(s)."
+  },
+  {
+   "title": "Allow penalty-free premature closure on death",
+   "plain": "Put a clause in the account opening form allowing term deposits to be closed early without penalty, even in the lock-in, when the depositor dies.",
+   "paras": [
+    "226"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "A UCB shall incorporate a clause in the account opening form itself to the effect that in the event of death of the depositor, premature termination of term deposits would be allowed without any penal charge, even if the deposit is within the lock-in-period."
+  },
+  {
+   "title": "Follow joint holder rules for premature closure on death",
+   "plain": "Get the survivors' and heirs' consent to close a joint term deposit early after a death, unless all holders gave a joint mandate letting the survivor do so.",
+   "paras": [
+    "227"
+   ],
+   "due": "On each request",
+   "priority": "Medium",
+   "quote": "Premature termination of term deposits opened jointly, with or without survivorship clause, shall require the consent of the surviving depositor(s) and the legal heir(s) of the deceased joint holder, in case of death of one of the depositors."
+  },
+  {
+   "title": "Settle claims for missing persons",
+   "plain": "Settle a missing person's claim on a court order of civil death, or below ₹1 lakh or a higher bank limit, on the FIR and the police non-traceable report.",
+   "paras": [
+    "228"
+   ],
+   "due": "On each claim",
+   "priority": "Medium",
+   "quote": "The claim in respect of such missing person shall be settled as per the procedure applicable for settlement of claims in respect of a deceased customer."
+  },
+  {
+   "title": "Give nominees and survivors access to a deceased hirer's locker",
+   "plain": "Give access to nominees or survivors per the mandate, hand a minor nominee's share to the guardian, take only the claim form, death certificate and OVD, and make an inventory with two independent witnesses.",
+   "paras": [
+    "229",
+    "230",
+    "231",
+    "232",
+    "233",
+    "234",
+    "235",
+    "236",
+    "237"
+   ],
+   "due": "On each claim",
+   "priority": "High",
+   "quote": "Production of legal documents, viz., Succession Certificate, Letter of Administration, Probate of Will, etc., or Bond of indemnity from the nominee(s) / survivor(s) shall not be required unless there is any discrepancy in nomination."
+  },
+  {
+   "title": "Settle locker claims without a nominee",
+   "plain": "Use the simplified procedure without succession documents where there is no nominee, survivorship mandate or will, settle will and disputed cases on the proper legal documents, and value contents independently.",
+   "paras": [
+    "238",
+    "239",
+    "240",
+    "241",
+    "242",
+    "243",
+    "244"
+   ],
+   "due": "On each claim",
+   "priority": "Medium",
+   "quote": "In cases falling under the simplified procedure, a UCB shall obtain the following documents to settle the claim without obtaining any legal documents such as Succession Certificate, Letter of Administration, Court order, etc."
+  },
+  {
+   "title": "Use standard claim forms and accept claims at any branch",
+   "plain": "Use the standard forms, put them and the document list on the website and in branches, accept claims at any branch with an acknowledgement listing missing documents, and confirm once all are in.",
+   "paras": [
+    "245",
+    "246",
+    "247",
+    "248"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "A claimant shall be allowed to lodge the claim at any of the branches against acknowledgment."
+  },
+  {
+   "title": "Settle deceased customer claims within 15 days",
+   "plain": "Settle deposit claims, and fix the inventory date for locker or safe custody claims, within 15 calendar days of getting all documents.",
+   "paras": [
+    "249",
+    "250"
+   ],
+   "due": "Within 15 calendar days",
+   "priority": "High",
+   "quote": "A UCB shall settle a claim in respect of deposit accounts of a deceased customer within a period not exceeding 15 calendar days from the date of receipt of all the required documents associated with the claim."
+  },
+  {
+   "title": "Pay compensation for delayed claim settlement",
+   "plain": "Give reasons for a delay and, if the bank caused it, pay interest of at least Bank Rate plus 4 percent on deposit claims, or ₹5,000 a day on locker and safe custody claims.",
+   "paras": [
+    "251",
+    "252"
+   ],
+   "due": "For each day of delay",
+   "priority": "High",
+   "quote": "For claims related to safe deposit locker / articles in safe custody, a UCB shall be required to pay compensation to the claimant(s) at the rate of ₹5,000 for each day of delay, in cases where it doesn’t adhere to the timeline prescribed in paragraph 250 above."
+  },
+  {
+   "title": "Accept foreign proof of death certified in approved ways",
+   "plain": "Settle sole proprietary concern accounts the same way, accept a foreign proof of death certified by one of the listed modes such as an apostille, and keep publicising nomination.",
+   "paras": [
+    "253",
+    "254",
+    "255"
+   ],
+   "due": "Ongoing",
+   "priority": "Low",
+   "quote": "A UCB shall continue to spread awareness among its customers about the benefits of the nomination facility / survivorship clause and give wide publicity to these facilities along with the procedure for settlement of claims."
+  },
+  {
+   "title": "Give a Key Facts Statement for retail and MSME loans",
+   "plain": "Give every retail and MSME term loan applicant a KFS in their language with a proposal number, at least three working days' validity, an APR sheet and repayment schedule, and add it to the loan agreement.",
+   "paras": [
+    "256"
+   ],
+   "due": "Before the loan contract",
+   "priority": "High",
+   "quote": "A UCB shall provide a KFS to all prospective borrowers to help them take an informed view before executing the loan contract, as per the standardised format given in the Annex XIII."
+  },
+  {
+   "title": "Charge nothing not shown in the KFS",
+   "plain": "Include third-party charges in the APR with receipts, and charge no fee missing from the KFS without the borrower's explicit consent.",
+   "paras": [
+    "256(4)",
+    "256(5)"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "Any fees, charges, etc. which are not mentioned in the KFS, cannot be charged by a UCB to the borrower at any stage during the term of the loan, without explicit consent of the borrower."
+  },
+  {
+   "title": "Levy penal charges, not penal interest",
+   "plain": "Charge breaches of material loan terms only as reasonable penal charges under a Board policy, never as penal interest, never capitalised, and disclose them upfront and in reminders.",
+   "paras": [
+    "257"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "A UCB shall formulate a Board approved policy on penal charges or similar charges on loans, by whatever name called."
+  },
+  {
+   "title": "Give options when floating rates on personal loans reset",
+   "plain": "Explain rate-reset impact at sanction, offer higher EMI, longer tenor, a fixed-rate switch where available or prepayment, avoid negative amortisation, and send a quarterly loan statement.",
+   "paras": [
+    "258",
+    "259"
+   ],
+   "due": "At each reset and quarterly",
+   "priority": "High",
+   "quote": "A UCB shall ensure that the elongation of tenor in case of floating rate loan does not result in negative amortisation."
+  },
+  {
+   "title": "Do not charge pre-payment on floating rate loans to individuals",
+   "plain": "Charge no pre-payment on floating rate non-business loans to individuals, or on MSE business loans for Tier 4 banks and Tier 3 banks up to ₹50 lakh, and disclose pre-payment terms upfront.",
+   "paras": [
+    "260",
+    "261"
+   ],
+   "due": "For loans from January 1, 2026",
+   "priority": "High",
+   "quote": "For all floating rate loans granted for purposes other than business to individuals, with or without co-obligant(s), a UCB shall not levy pre-payment charges."
+  },
+  {
+   "title": "Return property documents within 30 days of repayment",
+   "plain": "Release original property documents and remove registered charges within 30 days of closure, at the branch the borrower chooses, as stated in the sanction letter.",
+   "paras": [
+    "262",
+    "263",
+    "264"
+   ],
+   "due": "Within 30 days",
+   "priority": "High",
+   "quote": "A UCB shall release all the original movable / immovable property documents and remove charges registered with any registry within a period of 30 days after full repayment/ settlement of the loan account."
+  },
+  {
+   "title": "Pay ₹5,000 a day for late return of property documents",
+   "plain": "Give reasons for any delay beyond 30 days in returning documents or filing charge satisfaction, pay ₹5,000 a day when the bank is at fault, and get duplicates at its own cost if documents are lost.",
+   "paras": [
+    "265",
+    "266",
+    "267",
+    "268"
+   ],
+   "due": "Beyond 30 days after repayment",
+   "priority": "High",
+   "quote": "In case where the delay is attributable to a UCB, it shall compensate the borrower at the rate of ₹5,000 for each day of delay."
+  },
+  {
+   "title": "Release a deceased borrower's other assets without legal representation",
+   "plain": "Do not insist on legal representation to release a deceased borrower's other assets, asking for a succession certificate only in disputes or real doubt.",
+   "paras": [
+    "269"
+   ],
+   "due": "On each claim",
+   "priority": "Medium",
+   "quote": "A UCB shall not insist upon legal representation for release of other assets of a deceased borrower irrespective of the amount involved."
+  },
+  {
+   "title": "Cover conduct rules in the gold and silver loan policy",
+   "plain": "From April 1, 2026, cover assaying, valuers, auction triggers and notice, auctioneers, and compensation for lost or damaged collateral in the policy and SOPs.",
+   "paras": [
+    "270",
+    "271"
+   ],
+   "due": "From April 1, 2026",
+   "priority": "High",
+   "quote": "The Directions contained under this section shall be applicable from April 1, 2026."
+  },
+  {
+   "title": "Assay gold and silver the same way at every branch",
+   "plain": "Use one assaying procedure everywhere, publish the net weight and price method on the website, assay in the borrower's presence and explain deductions.",
+   "paras": [
+    "272",
+    "273",
+    "274"
+   ],
+   "due": "At sanction",
+   "priority": "High",
+   "quote": "A UCB shall ensure presence of the borrower(s) while assaying the collateral at the time of sanctioning the loan."
+  },
+  {
+   "title": "Give an assay certificate and a clear loan agreement",
+   "plain": "Give the borrower a duplicate assay certificate with purity, weights, deductions, defects, an image and value, and state auction terms and all charges in the agreement and KFS in the borrower's language.",
+   "paras": [
+    "276",
+    "277",
+    "278",
+    "279"
+   ],
+   "due": "At sanction",
+   "priority": "High",
+   "quote": "All applicable charges payable by the borrower, including those related to assaying, auction, etc., shall be clearly included in the loan agreement and KFS."
+  },
+  {
+   "title": "Store pledged gold and silver safely and check it by surprise",
+   "plain": "Handle and store collateral only in staffed branches with proper vaults, move it only when allowed, audit procedures, run surprise checks, and tell borrowers promptly of any loss or shortfall.",
+   "paras": [
+    "275",
+    "280",
+    "281",
+    "282",
+    "283",
+    "284"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "As part of internal audit, a UCB shall carry out periodic surprise verification of the gold and silver collateral pledged with it and shall maintain a record thereof."
+  },
+  {
+   "title": "Return pledged gold and silver within seven working days",
+   "plain": "Return collateral the same day or within seven working days of full repayment, checked against the certificate, or pay ₹5,000 for each day of delay the bank causes.",
+   "paras": [
+    "285",
+    "286",
+    "296"
+   ],
+   "due": "Within seven working days",
+   "priority": "High",
+   "quote": "A UCB shall release or return the pledged eligible collateral held as security to the borrower(s) / legal heir(s) on the same day but in any case, not exceeding a maximum period of seven working days upon full repayment or settlement of the loan."
+  },
+  {
+   "title": "Run gold and silver auctions transparently",
+   "plain": "Give notice before auction, advertise in two newspapers, use trained staff or empanelled auctioneers, set a reserve of at least 90 percent of value, hold the first auction in the same district, and never bid itself.",
+   "paras": [
+    "287",
+    "288",
+    "289",
+    "290",
+    "291",
+    "292"
+   ],
+   "due": "Before each auction",
+   "priority": "High",
+   "quote": "A UCB shall declare a reserve price for the gold and silver collateral at the time of auction, which shall not be less than 90 per cent of its current value."
+  },
+  {
+   "title": "Refund auction surplus within seven working days",
+   "plain": "Give the borrower full auction details and refund any surplus within seven working days of receiving the proceeds.",
+   "paras": [
+    "293"
+   ],
+   "due": "Within seven working days",
+   "priority": "High",
+   "quote": "The surplus, if any, from the auction of the gold or silver collateral, shall be refunded to the borrower(s) / legal heir(s) within a maximum period of seven working days from the date of receipt of the full auction proceeds."
+  },
+  {
+   "title": "Compensate for damaged or lost gold and silver",
+   "plain": "Pay for repairs if the bank damages collateral, and compensate fairly for loss or any shortfall in quantity or purity.",
+   "paras": [
+    "294",
+    "295",
+    "297"
+   ],
+   "due": "On each case",
+   "priority": "High",
+   "quote": "In case of any damage to the pledged eligible collateral by a UCB during the tenor of loan, the cost of repair shall be borne by the UCB."
+  },
+  {
+   "title": "Trace owners of unclaimed gold and silver",
+   "plain": "Treat collateral not collected two years after repayment as unclaimed, run drives to trace owners, and report to the Customer Service Committee or Board every half year.",
+   "paras": [
+    "298",
+    "299"
+   ],
+   "due": "Half-yearly",
+   "priority": "Medium",
+   "quote": "A report on unclaimed gold / or silver collateral shall be put up to the Customer Service Committee or the Board, as the case may be, at half-yearly intervals for a review."
+  },
+  {
+   "title": "Avoid misleading gold loan advertising",
+   "plain": "Make no unrealistic claims in gold or silver loan advertisements, and follow the outsourcing and recovery rules for sourcing and recovery.",
+   "paras": [
+    "300",
+    "301"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "A UCB shall refrain from issuance of misleading advertisements containing unrealistic claims to promote loans against gold or silver collateral."
+  },
+  {
+   "title": "Adopt a microfinance Fair Practices Code and loan card",
+   "plain": "Put a Board-approved FPC in branches and on the website, use a standard agreement, and give a loan card in the borrower's language with pricing, terms, repayments and the nodal officer.",
+   "paras": [
+    "303",
+    "304",
+    "305",
+    "306",
+    "307"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "A Fair Practices Code (FPC) for microfinance loans based on these directions shall be put in place by a UCB with the approval of its Board."
+  },
+  {
+   "title": "Price microfinance loans fairly and openly",
+   "plain": "Charge no pre-payment fee, apply late charges only to the overdue amount, display minimum, maximum and average rates, and give advance notice of changes, applied only going forward.",
+   "paras": [
+    "308",
+    "309",
+    "310"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "There shall be no pre-payment charge levied on microfinance loans."
+  },
+  {
+   "title": "Train microfinance staff and help struggling borrowers",
+   "plain": "Have a Board policy on staff conduct and training, train field staff to check household income and debt, offer free borrower training, and identify and guide borrowers in difficulty.",
+   "paras": [
+    "313",
+    "314",
+    "315",
+    "316"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "Field staff shall be trained to make necessary enquiries regarding the income and existing debt of the household."
+  },
+  {
+   "title": "Recover microfinance loans without harsh methods",
+   "plain": "Collect at an agreed place, never threaten, harass, call before 9 a.m. or after 6 p.m., or publish names, and give borrowers a recovery grievance channel.",
+   "paras": [
+    "317",
+    "318",
+    "319"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "A UCB or its agent shall not engage in any harsh methods towards recovery."
+  },
+  {
+   "title": "Vet and disclose microfinance recovery agents",
+   "plain": "Do due diligence with police verification of agents, tell borrowers who the agent is, make agents carry a notice, authorisation and ID, and list current agencies on the website.",
+   "paras": [
+    "320",
+    "321",
+    "322",
+    "323",
+    "324"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The up-to-date details of the recovery agencies engaged by the UCB shall also be hosted on the UCB’s website."
+  },
+  {
+   "title": "Stop recovery agents from harassing borrowers",
+   "plain": "Ensure the bank and its agents never intimidate, humiliate or call borrowers before 8 a.m. or after 7 p.m. for other loans.",
+   "paras": [
+    "325"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "A UCB shall strictly ensure that it or its agents do not resort to intimidation or harassment of any kind, either verbal or physical, against any person in their debt collection efforts, including acts intended to humiliate publicly or intrude upon the privacy of the debtors' family members, referees and friends, sending inappropriate messages either on mobile or through social media, making threatening and/ or anonymous calls, persistently calling the borrower and/ or calling the borrower before 8:00 a.m. and after 7:00 p.m. for recovery of overdue loans, making false and misleading representations, etc."
+  },
+  {
+   "title": "Cooperate with income tax officials",
+   "plain": "Help tax officials when needed, and take departmental action against staff who assist tax offences.",
+   "paras": [
+    "326"
+   ],
+   "due": "Ongoing",
+   "priority": "Low",
+   "quote": "As such, a UCB shall ensure that it extends necessary help / coordination to tax officials whenever required."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "This direction does not set out its own penalties. It is issued under Sections 21, 35A, 45ZC(3), 45ZE(4) and 56 of the Banking Regulation Act, 1949, so failing to follow it can lead to action by RBI under that Act.",
+   "paras": [
+    "Preamble"
+   ]
+  },
+  {
+   "text": "If the bank causes a delay in settling a deceased customer's deposit claim, it must pay interest of at least the Bank Rate plus 4 percent a year, and for locker or safe custody claims ₹5,000 for each day of delay.",
+   "paras": [
+    "251",
+    "252"
+   ]
+  },
+  {
+   "text": "If the bank causes a delay beyond 30 days in returning property documents after full repayment, it must pay the borrower ₹5,000 for each day of delay.",
+   "paras": [
+    "266"
+   ]
+  },
+  {
+   "text": "If the bank causes a delay in returning pledged gold or silver beyond seven working days after repayment, it must pay ₹5,000 for each day of delay.",
+   "paras": [
+    "296"
+   ]
+  },
+  {
+   "text": "For losses from fire, theft, burglary, robbery, building collapse or staff fraud, the bank's liability to a locker hirer is 100 times the annual locker rent.",
+   "paras": [
+    "188"
+   ]
+  },
+  {
+   "text": "Penalties already incurred under the repealed instructions still stand and can be imposed as if they had not been repealed.",
+   "paras": [
+    "328"
+   ]
+  }
+ ]
+}

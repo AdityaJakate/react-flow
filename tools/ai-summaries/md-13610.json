@@ -1,0 +1,455 @@
+{
+ "code": "md-13610",
+ "summary": [
+  "These supervisory directions, issued on July 31, 2026, bring together RBI's supervisory instructions for urban co-operative banks on core banking, Prompt Corrective Action, fair interest charging, nomination, fraud prevention and vigilance.",
+  "Tier 2, 3 and 4 banks not under All Inclusive Directions can be put under Prompt Corrective Action if capital falls below the minimum, net NPAs reach 6% or they lose money two years running, with steps such as raising capital, stopping dividends and limits on branches and deposits.",
+  "Banks must stop unfair interest practices, get nominations for all eligible accounts and lockers, and report nomination coverage to RBI every quarter through DAKSH.",
+  "The fraud prevention and vigilance chapters set out controls on staff rotation, cash handling, reconciliation, computer systems and premises deals, and require every fraud to be reported to investigating agencies at once."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Implement Core Banking Solution in all branches",
+   "plain": "Run core banking in every branch and keep RBI's Senior Supervisory Manager informed of progress, using the IDRBT requirements document as a guide.",
+   "paras": [
+    "5",
+    "6"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "5. The UCB shall implement Core Banking Solution (CBS) in all its branches, progress of which may be informed to the Senior Supervisory Manager (SSM), RBI."
+  },
+  {
+   "title": "Watch the PCA triggers for capital, NPAs and profit",
+   "plain": "Tier 2 to 4 banks not under All Inclusive Directions can be placed under Prompt Corrective Action if CRAR falls below the minimum, net NPAs reach 6% or more, or they make losses two years running.",
+   "paras": [
+    "3",
+    "8"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "8. Capital, Asset Quality and Profitability will be the key areas for monitoring in the PCA Framework."
+  },
+  {
+   "title": "Expect PCA at any time if RBI sees stress",
+   "plain": "PCA is usually based on annual results or supervisory assessment, but RBI can impose it mid-year or act on other stress or governance problems.",
+   "paras": [
+    "9"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "However, RBI may impose PCA on any UCB during the course of a year (including migration from one threshold to another) in case the circumstances so warrant."
+  },
+  {
+   "title": "Show four clean quarters to exit PCA",
+   "plain": "RBI considers lifting PCA only after four straight quarterly statements with no breach, one of them audited, and lasting improvement.",
+   "paras": [
+    "10"
+   ],
+   "due": "To exit PCA",
+   "priority": "High",
+   "quote": "(1) if no breaches in risk thresholds in any of the parameters are observed as per four continuous quarterly financial statements, one of which should be Audited Annual Financial Statement (subject to assessment by RBI)"
+  },
+  {
+   "title": "Raise capital and stop dividends under PCA",
+   "plain": "Under PCA the bank must raise capital, stop dividends and donations and limit capital spending; deeper breaches add limits on branch expansion and deposit growth.",
+   "paras": [
+    "11"
+   ],
+   "due": "While under PCA",
+   "priority": "High",
+   "quote": "Restriction on declaration / payment of dividend / donation"
+  },
+  {
+   "title": "Submit a 12-month plan to restore CRAR if asked",
+   "plain": "RBI may require a Board-approved plan to bring CRAR back to the minimum within 12 months.",
+   "paras": [
+    "12"
+   ],
+   "due": "Within 12 months",
+   "priority": "High",
+   "quote": "(i) Detailed Board level review of capital planning - UCB to submit a Board-approved Action Plan for increasing CRAR to minimum regulatory requirement or above within 12 months."
+  },
+  {
+   "title": "Submit a plan to cut net NPAs if asked",
+   "plain": "RBI may require a Board-approved plan to bring net NPAs below Risk Threshold 1, alongside other discretionary credit, liquidity, staffing and operations limits.",
+   "paras": [
+    "12"
+   ],
+   "due": "When required under PCA",
+   "priority": "High",
+   "quote": "(i) Preparation of time-bound plan and commitment for reduction of stock of NPAs - UCB to submit a Board-approved Action Plan for reducing its Net NPAs below the Risk Threshold 1."
+  },
+  {
+   "title": "Review and fix unfair interest practices",
+   "plain": "Review loan disbursal, interest, charges and EMI practices and correct unfair ones, such as charging interest before the money is disbursed or for a full month.",
+   "paras": [
+    "13"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "13. The UCB, in the interest of fairness and transparency, shall review its practices regarding mode of disbursal of loans, application of interest and other charges, charging of Equated Monthly Instalments (EMIs), and take corrective action, including system level changes, as may be necessary, to address unfair practices"
+  },
+  {
+   "title": "Get nominations for all eligible accounts and lockers",
+   "plain": "Obtain nominations from all existing and new eligible customers with deposits, safe custody articles and lockers.",
+   "paras": [
+    "16"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "16. The UCB shall obtain nomination in case of all existing and new eligible customers having deposit accounts, safe custody articles, and safety lockers, as the case may be, to avoid inconvenience and undue hardship to survivors / family members of deceased depositors"
+  },
+  {
+   "title": "Review and report nomination coverage quarterly",
+   "plain": "The Board or its Customer Service Committee reviews nomination coverage, and progress goes to RBI's SSM through the DAKSH portal every quarter.",
+   "paras": [
+    "17",
+    "18"
+   ],
+   "due": "Quarterly",
+   "priority": "High",
+   "quote": "18. The UCB shall also report the progress on nomination coverage to the SSM, RBI through DAKSH portal on a quarterly basis."
+  },
+  {
+   "title": "Train staff and update account forms for nomination",
+   "plain": "Sensitise frontline staff on nominations and deceased claims, add an opt-in or opt-out for nomination to account forms, and publicise its benefits.",
+   "paras": [
+    "19",
+    "20"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "The UCB shall modify the Account Opening Forms suitably (if not already done) with provision for the customers to avail or opt out of nomination facility."
+  },
+  {
+   "title": "Coordinate audit, personnel and discipline functions",
+   "plain": "Internal audit, personnel and the discipline cell must work together, and departmental enquiries run alongside any CBI investigation.",
+   "paras": [
+    "21",
+    "22"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "21. The UCB shall closely coordinate among its internal inspection / audit set up, Personnel Department and Discipline Cell for effective discharge of their responsibilities."
+  },
+  {
+   "title": "Verify the background of every new hire",
+   "plain": "Check antecedents of all recruits, and for those from other organisations, why they left and their record there.",
+   "paras": [
+    "24"
+   ],
+   "due": "Before appointment",
+   "priority": "High",
+   "quote": "24. The antecedents of all persons selected for appointment in the UCB should be carefully verified irrespective of the cadre in which they are appointed."
+  },
+  {
+   "title": "Rotate staff and certify it every half year",
+   "plain": "Rotate duties regularly, transfer staff every three to five years, make sure they take leave, and have Vigilance get a half-yearly rotation certificate from Personnel.",
+   "paras": [
+    "25"
+   ],
+   "due": "Every half-year",
+   "priority": "High",
+   "quote": "The Vigilance Department of the UCB shall obtain a certificate from the Personnel Department every half-year, that the officer and non-officer staff in the operational areas have been rotated at the prescribed intervals."
+  },
+  {
+   "title": "Issue desk cards that staff certify",
+   "plain": "Prepare desk cards setting out each desk's duties and safeguards, and have employees certify they have read them.",
+   "paras": [
+    "26"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "The employees should certify that they had gone through the instructions contained in the desk card."
+  },
+  {
+   "title": "Appoint a Board-approved Compliance Officer",
+   "plain": "Designate a senior officer, with Board approval, to make sure systems, procedures and RBI and Board instructions are followed.",
+   "paras": [
+    "27"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "27. The UCB should designate one of its senior officers as a Compliance Officer, with the approval of its Board, who shall ensure that various items of work in different Departments are carried out strictly in accordance with systems and procedures laid down by the UCB."
+  },
+  {
+   "title": "Require joint sanctions in an official's last six months",
+   "plain": "Lay down officials' powers, define abuse of power, and have officials in their last six months before retirement sanction jointly with the next higher authority.",
+   "paras": [
+    "28"
+   ],
+   "due": "Six months before retirement",
+   "priority": "High",
+   "quote": "The sanctioning power, six months prior to the retirement of any official, should be exercised by them jointly with the next higher authority."
+  },
+  {
+   "title": "Keep dual custody and surprise checks on cash",
+   "plain": "Restrict the cash cabin, keep cash and valuables under dual custody with surprise checks, and log every cash movement in signed transit registers.",
+   "paras": [
+    "29",
+    "31"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The dual custody of cash / valuables and their surprise verification at irregular intervals by other than the joint custodians should be meticulously followed."
+  },
+  {
+   "title": "Handle cash only at cash counters with second signatures",
+   "plain": "Cash is paid or received only in the Cash Department, cashiers can't issue counterfoils without a second officer's signature or write passbooks, and tokens and signatures are taken before payment.",
+   "paras": [
+    "30",
+    "32"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "Cashiers should not be allowed to make entries in pass books."
+  },
+  {
+   "title": "Avoid large cash balances and insure all cash",
+   "plain": "Stop branches holding too much cash, fully insure cash in safes, at counters and in transit, and keep remittance records sent to the controlling office.",
+   "paras": [
+    "33"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "Cash in safe, at counters and remittance should be fully insured."
+  },
+  {
+   "title": "Secure cash at high-risk branches",
+   "plain": "Keep strong security at larger branches and in areas prone to dacoity or attacks, and keep close contact with local police.",
+   "paras": [
+    "34"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "The branch managers and other officials shall have proper and effective liaison with the police authorities in their areas."
+  },
+  {
+   "title": "Issue drafts above 50,000 rupees only through accounts",
+   "plain": "Drafts, pay orders and travellers' cheques above 50,000 rupees must be issued or paid only through the customer's account, not cash.",
+   "paras": [
+    "35"
+   ],
+   "due": "Each transaction",
+   "priority": "High",
+   "quote": "35. Issue and payment of drafts, pay orders, and travellers’ cheques, in excess of ₹50,000 should be only by debit to /credit of the constituent's account and not by cash."
+  },
+  {
+   "title": "Control access to vouchers and train on signatures",
+   "plain": "Release vouchers only on the Manager's written request with a record kept, and train staff in verifying signatures.",
+   "paras": [
+    "36",
+    "37"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "36. Access to vouchers should be allowed only on written requisition of the Manager and proper record should be maintained of the time and date of release and returns, besides the name of the concerned official who has requisitioned them."
+  },
+  {
+   "title": "Never clear old inter-branch entries by block adjustment",
+   "plain": "Don't wipe old unreconciled inter-branch entries in bulk; standardise suspense items, balance them regularly and have the Manager sign debit vouchers.",
+   "paras": [
+    "38"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "38. The UCB should not resort to any block adjustment of old unreconciled entries in inter-branch accounts in order to clear off arrears."
+  },
+  {
+   "title": "Clear large outstanding entries within a month",
+   "plain": "Balance books and reconcile inter-branch accounts promptly; large entries above a cut-off (such as 2 lakh rupees) must not stay open more than a month, and senior management must fix accountability.",
+   "paras": [
+    "39"
+   ],
+   "due": "Within one month",
+   "priority": "High",
+   "quote": "It should be stipulated that all branches of the UCB have to clear the outstanding entries above a cut-off point (of say ₹2 lakh) expeditiously and should not be allowed to remain outstanding for more than a month."
+  },
+  {
+   "title": "Approve all premises deals at Board level",
+   "plain": "Premises transactions need approval of the Board or its Management Committee, and large deals need separate records reviewed by inspection and Vigilance.",
+   "paras": [
+    "40",
+    "41"
+   ],
+   "due": "Before each deal",
+   "priority": "High",
+   "quote": "40. All premises transactions should be undertaken only with the approval of the Board / Management Committee of the Board of the UCB."
+  },
+  {
+   "title": "Buy furniture and stationery through quotations",
+   "plain": "Get quotations from vendors, use proper delegated powers, rotate officials every two to three years and keep inventory subject to surprise checks.",
+   "paras": [
+    "42"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "(3) the officials handling these portfolios should be normally rotated after two to three years"
+  },
+  {
+   "title": "Assign at least two system administrators per installation",
+   "plain": "Every computer installation needs at least two people for system and database administration, with trained backups.",
+   "paras": [
+    "43"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "Their duties should be spelt out clearly and necessary backup officers should be trained and kept ready."
+  },
+  {
+   "title": "Keep developers away from their own programs",
+   "plain": "Rotate computer staff so that people can't access applications whose programs they wrote.",
+   "paras": [
+    "44"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "44. Rotation of duties across computerised offices / branches should be ensured in such a way that while the acquired skills are not wasted, access to those applications whose programmes have been developed by concerned persons, is denied to them."
+  },
+  {
+   "title": "Keep software manuals and source code at Head Office",
+   "plain": "Maintain an authenticated library of system and application manuals with source code and hardware manuals.",
+   "paras": [
+    "45"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "45. The UCB at its Head Office, shall maintain a library containing authenticated manuals and documentations for system software and application software programmes with their source codes and hardware manuals."
+  },
+  {
+   "title": "Back up data, ensure power and balance systems with the ledger",
+   "plain": "Take periodic file backups kept at a nearby office, ensure uninterrupted power, computerise suspense and reconciliation areas, and balance them with the General Ledger.",
+   "paras": [
+    "47",
+    "48",
+    "49"
+   ],
+   "due": "Periodically",
+   "priority": "High",
+   "quote": "48. Backup of files should be taken up at periodical intervals and kept at a nearby office."
+  },
+  {
+   "title": "Treat insurance as no substitute for controls",
+   "plain": "The bank may insure computer and data risks, but must stress controls, especially for losses insurance doesn't cover.",
+   "paras": [
+    "50"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "However, insurance should not be regarded as a substitute for a good control mechanism."
+  },
+  {
+   "title": "Run quarterly snap inspections of branches",
+   "plain": "Senior officers or regional staff must check branches every quarter, especially drawing power, limits and interest rates entered.",
+   "paras": [
+    "51"
+   ],
+   "due": "Quarterly",
+   "priority": "High",
+   "quote": "51. Quarterly snap inspections of the branches should be made by the branch level senior officers and / or by Zonal Office / Regional Office officers, to especially verify whether drawing power / limit and interest rates are correctly entered."
+  },
+  {
+   "title": "Inform employers when bank staff open accounts",
+   "plain": "Tell another bank when its employee opens an account, and require own staff to report in writing accounts opened by them and their dependents.",
+   "paras": [
+    "52",
+    "53"
+   ],
+   "due": "When an account is opened",
+   "priority": "Medium",
+   "quote": "53. The UCB shall make it incumbent on the part of its staff members to intimate in writing about opening of account by them and their dependents."
+  },
+  {
+   "title": "Send copies of large drafts to the drawee branch",
+   "plain": "For drafts above a cut-off set by the bank, send a copy to the drawee branch or bank instead of a separate advice where feasible.",
+   "paras": [
+    "54"
+   ],
+   "due": "Each large draft",
+   "priority": "Medium",
+   "quote": "54. The UCB shall have a system of sending facsimile / copy of the draft issued to the drawee branch / bank / UCB for values beyond a cut-off point (which may be decided by the UCB itself), in lieu of sending separate draft advices, wherever feasible."
+  },
+  {
+   "title": "Report every fraud to investigating agencies at once",
+   "plain": "Report all frauds, by outsiders or staff, to investigating agencies or file criminal cases as soon as the bank concludes a fraud took place.",
+   "paras": [
+    "55"
+   ],
+   "due": "Immediately",
+   "priority": "High",
+   "quote": "55. The UCB shall invariably report all cases of frauds on itself, whether committed by outsiders on their own or with the connivance of UCB’s officials and the cases of frauds committed by UCB’s officials themselves, to the investigating agencies, or file criminal cases with Courts wherever appropriate, immediately after it concludes that a fraud has been perpetrated."
+  },
+  {
+   "title": "Run preventive vigilance checks",
+   "plain": "Review procedures for corruption risk, run surprise inspections of sensitive posts, watch officers of doubtful integrity and enforce conduct rules on assets, gifts and benami deals.",
+   "paras": [
+    "56"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "(4) maintaining proper surveillance on officers of doubtful integrity and officers who are on the 'Agreed' list"
+  },
+  {
+   "title": "Report delayed disciplinary cases to the Board quarterly",
+   "plain": "Settle disciplinary cases quickly and report delayed ones to the Board every quarter with reasons.",
+   "paras": [
+    "56"
+   ],
+   "due": "Quarterly",
+   "priority": "High",
+   "quote": "There should be a system by which delayed cases are reported to the Board on a quarterly basis giving full details and the reasons for the delay."
+  },
+  {
+   "title": "Have the CVO review sticky large advances",
+   "plain": "Advances above a cut-off showing signs of stress go to the Chief Vigilance Officer, whose advice reaches the Audit Committee through the Chairman or MD.",
+   "paras": [
+    "56"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "All cases of advances showing sticky tendencies above a cut-off point should invariably be scrutinised by the Chief Vigilance Officer and his advice on the course of action should be put up to the Chairman / Managing Director who should place it before the Audit Committee of the Board."
+  },
+  {
+   "title": "Consider a dedicated credit inspection section",
+   "plain": "Look at setting up a separate inspection section for the credit portfolio, staffed by competent people and reporting to the Chairman or MD.",
+   "paras": [
+    "56"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "The UCB shall staff this section with competent and experienced personnel who will make an in-depth examination of the credit portfolio."
+  },
+  {
+   "title": "Have a committee scrutinise premises and purchase approvals",
+   "plain": "A Board committee or top executives outside the department must review approved premises, contract and stationery deals.",
+   "paras": [
+    "56"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "(9) A Committee of the Board of Directors or top executives (excluding the executives in charge of that Department) should scrutinise the approved proposals for acquisition of premises, award of contracts for purchase and printing of the stationery and such similar areas where malpractices can occur."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "RBI issued these Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949, so a breach can attract penalties under that Act.",
+   "paras": [
+    "Preamble"
+   ]
+  },
+  {
+   "text": "Under Prompt Corrective Action RBI can remove managers, supersede the Board, impose All Inclusive Directions or cancel the banking licence.",
+   "paras": [
+    "11",
+    "12"
+   ]
+  },
+  {
+   "text": "Penalties for breaches of the repealed supervisory instructions can still be imposed.",
+   "paras": [
+    "58"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,709 @@
+{
+ "code": "md-13014",
+ "summary": [
+  "These Directions set the Know Your Customer and anti-money laundering rules for urban co-operative banks under the PML Act and Rules.",
+  "The bank needs a Board-approved KYC policy, a yearly money laundering and terror financing risk assessment, a Designated Director and a separate Principal Officer.",
+  "Customers must be identified with Aadhaar, an officially valid document, CKYCR or V-CIP, sorted into risk categories that are reviewed every six months, and never accepted anonymously.",
+  "Accounts opened by Aadhaar OTP e-KYC, small accounts and non-face-to-face accounts carry limits and extra checks.",
+  "KYC must be updated at least every two, eight or ten years by risk, with three notices before and three reminders after it falls due.",
+  "Records are kept for five years, CTRs and STRs go to FIU-IND on time, sanctions lists are checked daily and KYC records go to CKYCR within 10 days.",
+  "A new procedure lets the bank place a debit hold on highly suspicious transactions, with notice to the customer, a decision within seven days and complaints resolved within 30 days.",
+  "Wire transfers, drafts of ₹50,000 or more, third-party product sales, correspondent banking and staff training are also covered."
+ ],
+ "whatChanged": "Updated as on November 27, 2026. From December 29, 2025 an explanation on relying on CKYCR records was added to paragraph 64. From September 18, 2026 a definition was inserted by the Amendment Directions of that date. From November 27, 2026 the Second Amendment Directions added debit hold related definitions, a five-year record rule for debit holds (paragraph 49(1A)) and a standard operating procedure for highly suspicious transactions and accounts (paragraph 67).",
+ "obligations": [
+  {
+   "title": "Have a Board-approved KYC policy",
+   "plain": "Have a KYC policy approved by the Board or a delegated committee, covering customer acceptance, risk management, identification, monitoring, periodic updation and KYC updation at any branch.",
+   "paras": [
+    "5"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The bank shall have a KYC policy."
+  },
+  {
+   "title": "Apply group-wide AML and CFT programmes",
+   "plain": "Where the bank is part of a group, run group-wide programmes against money laundering and terror financing, with safeguards on sharing information and against tipping-off.",
+   "paras": [
+    "7",
+    "8"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "Accordingly, every bank which is part of a group, shall implement group-wide programmes against money laundering and terror financing, including group-wide policies for sharing information required for the purposes of client due diligence, money laundering, and terrorist finance risk management, and such programmes shall include adequate safeguards on the confidentiality and use of information exchanged, including safeguards to prevent tipping-off."
+  },
+  {
+   "title": "Assess money laundering and terrorist financing risk at least yearly",
+   "plain": "Carry out and document an ML and TF risk assessment proportionate to the bank, review it at least annually, and present the outcome to the Board or its committee.",
+   "paras": [
+    "9"
+   ],
+   "due": "At least annually",
+   "priority": "High",
+   "quote": "However, the bank shall review it at least annually."
+  },
+  {
+   "title": "Use a risk-based approach with Board-approved controls",
+   "plain": "Apply a risk-based approach with Board-approved policies, controls and procedures, run a CDD programme matched to the risks, and strengthen controls where needed.",
+   "paras": [
+    "10"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "Further, the bank shall monitor the implementation of the controls and enhance them if necessary."
+  },
+  {
+   "title": "Audit KYC compliance and report quarterly to the Audit Committee",
+   "plain": "Define senior management for KYC, assign responsibility, get independent evaluation and concurrent or internal audit of KYC compliance, and send quarterly audit notes to the Audit Committee.",
+   "paras": [
+    "11"
+   ],
+   "due": "Every quarter",
+   "priority": "High",
+   "quote": "submission of quarterly audit notes and compliance to the Audit Committee."
+  },
+  {
+   "title": "Never outsource KYC compliance decisions",
+   "plain": "Keep the decision on whether KYC norms are met inside the bank.",
+   "paras": [
+    "12"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "The bank shall ensure that it does not outsource the decision-making functions of determining compliance with KYC norms."
+  },
+  {
+   "title": "Name a Designated Director and a Principal Officer",
+   "plain": "Nominate a Designated Director and a Principal Officer, tell FIU-IND and RBI their details, and never make the Principal Officer the Designated Director.",
+   "paras": [
+    "13",
+    "14"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The bank shall not nominate the Principal Officer as the 'Designated Director'."
+  },
+  {
+   "title": "Frame a Customer Acceptance Policy with no anonymous accounts",
+   "plain": "Have a Customer Acceptance Policy, open no anonymous or benami accounts, open none where CDD cannot be done, apply CDD at UCIC level and to all joint holders, and verify PAN, GST and digital signatures.",
+   "paras": [
+    "15",
+    "16"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "not open any account in an anonymous or fictitious / benami name."
+  },
+  {
+   "title": "Do not reject customers without recording reasons",
+   "plain": "Make sure the policy does not deny services to the public, especially the disadvantaged and persons with disabilities, and record the reason for every rejection.",
+   "paras": [
+    "17"
+   ],
+   "due": "On each rejection",
+   "priority": "Medium",
+   "quote": "The bank shall not reject an application for onboarding or periodic updation of KYC without application of mind."
+  },
+  {
+   "title": "File an STR instead of tipping off a suspect",
+   "plain": "If carrying out CDD would tip off a customer suspected of money laundering or terrorist financing, stop the CDD and file an STR with FIU-IND.",
+   "paras": [
+    "18"
+   ],
+   "due": "On suspicion",
+   "priority": "High",
+   "quote": "Where the bank forms a suspicion of money laundering or terrorist financing, and it reasonably believes that performing the CDD process will tip off the customer, it shall not pursue the CDD process and instead file an STR with FIU-IND."
+  },
+  {
+   "title": "Sort customers into risk categories and keep them confidential",
+   "plain": "Classify customers as low, medium or high risk using set parameters, and never reveal the category or reasons to the customer.",
+   "paras": [
+    "19"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The bank shall categorise customers into low, medium, and high-risk categories, based on its assessment and risk perception."
+  },
+  {
+   "title": "Identify customers when required, including walk-ins at ₹50,000",
+   "plain": "Identify customers when opening accounts, for transfers for non-customers, for walk-in or product transactions of ₹50,000 or more or split to avoid it, and do not ask for introductions.",
+   "paras": [
+    "20"
+   ],
+   "due": "On each case",
+   "priority": "High",
+   "quote": "Carrying out transactions for a non-account-based customer, i.e., a walk-in customer, where the amount involved is equal to or exceeds ₹50,000, whether conducted as a single transaction or several transactions that appear to be connected."
+  },
+  {
+   "title": "Rely on third-party CDD only under conditions",
+   "plain": "Use CDD done by a regulated third party only if records are obtained at once, copies are available on request, and the third party is not in a high-risk country. The bank stays responsible.",
+   "paras": [
+    "21"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "The bank will have the ultimate responsibility for customer due diligence and undertaking enhanced due diligence measures, as applicable."
+  },
+  {
+   "title": "Collect the required KYC documents from individuals",
+   "plain": "Obtain Aadhaar or proof of possession, an OVD or e-document, or the CKYC identifier, plus PAN or Form 60, verify each as required, record exceptions centrally, and have Aadhaar numbers redacted when not needed.",
+   "paras": [
+    "22"
+   ],
+   "due": "At onboarding",
+   "priority": "High",
+   "quote": "The bank shall ensure to duly record the cases of exception handling in a centralised exception database."
+  },
+  {
+   "title": "Run digital KYC only through a secure application",
+   "plain": "Use a bank-controlled app with a live watermarked photo of the customer and OVD, OTP signature from the customer's own mobile and never the officer's, and officer verification before activation.",
+   "paras": [
+    "23"
+   ],
+   "due": "On each digital KYC",
+   "priority": "Medium",
+   "quote": "The bank shall check that the mobile number used in customer signature is not the mobile number of the authorised officer."
+  },
+  {
+   "title": "Limit accounts opened by Aadhaar OTP e-KYC",
+   "plain": "Keep such accounts under ₹1 lakh balance and ₹2 lakh credits a year, term loans under ₹50,000 a year, send alerts only to the Aadhaar mobile, and close or freeze them if full CDD is not done within a year.",
+   "paras": [
+    "24"
+   ],
+   "due": "Within one year",
+   "priority": "High",
+   "quote": "The bank shall not allow accounts, both deposit and borrowal, opened using OTP based e-KYC to operate for more than one year unless it carries out identification as per paragraph 22 or as per paragraphs 25 and 26 (V-CIP)."
+  },
+  {
+   "title": "Meet the V-CIP infrastructure and procedure standards",
+   "plain": "Run video KYC on the bank's own secure, encrypted network with Indian IPs only, liveness and geo-tagging, CERT-In tested, operated by trained staff who reject the process if the customer is prompted.",
+   "paras": [
+    "25",
+    "26"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The bank shall reject the account opening process if it observes any prompting at the customer end."
+  },
+  {
+   "title": "Audit V-CIP accounts before activation and keep records in India",
+   "plain": "Make V-CIP accounts operational only after concurrent audit, store all V-CIP data and recordings in India with date and time stamps, and keep the activity log.",
+   "paras": [
+    "26"
+   ],
+   "due": "Before activation",
+   "priority": "High",
+   "quote": "The bank shall make all accounts opened through V-CIP operational only after subjecting them to concurrent audit to ensure the integrity of process and its acceptability of its outcome."
+  },
+  {
+   "title": "Keep small accounts within their limits",
+   "plain": "Small accounts allow up to ₹1 lakh credits a year, ₹10,000 withdrawals a month and a ₹50,000 balance, open only at CBS-linked branches, check limits before each transaction, and take no foreign remittances until identity is fully established.",
+   "paras": [
+    "27"
+   ],
+   "due": "Before each transaction",
+   "priority": "Medium",
+   "quote": "The bank shall ensure that the stipulated monthly and annual limits on aggregate of transactions and balance requirements in such accounts are not breached, before it allows a transaction to take place."
+  },
+  {
+   "title": "Get two proofs of business for sole proprietary firms",
+   "plain": "Do CDD of the proprietor and obtain any two business documents, or one with contact point verification of the business address.",
+   "paras": [
+    "29",
+    "30",
+    "31"
+   ],
+   "due": "At onboarding",
+   "priority": "Medium",
+   "quote": "For opening an account in the name of a sole proprietary firm, the bank shall carry out the CDD of the individual (proprietor)."
+  },
+  {
+   "title": "Collect certified documents for companies, firms, trusts and associations",
+   "plain": "Obtain the listed certified documents for companies, partnerships, trusts, unincorporated associations and other juridical persons, including PAN and the KYC of those authorised to transact.",
+   "paras": [
+    "32",
+    "33",
+    "34",
+    "35",
+    "36"
+   ],
+   "due": "At onboarding",
+   "priority": "High",
+   "quote": "For opening an account of a company, the bank shall obtain certified copies of each of the following documents or the equivalent e-documents thereof"
+  },
+  {
+   "title": "Identify and verify beneficial owners of legal persons",
+   "plain": "Identify the beneficial owners of non-individual customers and verify them under Rule 9(3), except listed entities and their subsidiaries, and look through trust, nominee and fiduciary accounts.",
+   "paras": [
+    "37"
+   ],
+   "due": "At onboarding",
+   "priority": "High",
+   "quote": "For opening an account of a Legal Person who is not a natural person, the bank shall identify the beneficial owner(s) and shall undertake all reasonable steps in terms of sub- rule (3) of Rule 9 of the Rules to verify their identity"
+  },
+  {
+   "title": "Monitor transactions on an ongoing basis",
+   "plain": "Check that transactions fit the customer profile and watch large or complex transactions, threshold breaches, high turnover and third-party cheques followed by large cash withdrawals.",
+   "paras": [
+    "38",
+    "39"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The bank shall undertake ongoing due diligence of customers to ensure that their transactions are consistent with their knowledge about the customers, customers’ business and risk profile, the source of funds / wealth."
+  },
+  {
+   "title": "Review risk categorisation every six months",
+   "plain": "Match monitoring to risk, review customer risk categories at least every six months, watch multi-level marketing accounts closely and report suspicious cheque or deposit patterns to RBI and FIU-IND.",
+   "paras": [
+    "40"
+   ],
+   "due": "At least every six months",
+   "priority": "High",
+   "quote": "The bank shall put in place a system of periodic review of risk categorisation of accounts, with such periodicity being at least once in every six months, and shall establish the need for applying enhanced due diligence measures."
+  },
+  {
+   "title": "Update KYC every 2, 8 or 10 years by risk",
+   "plain": "Carry out periodic KYC updation at least every two years for high-risk, eight years for medium-risk and ten years for low-risk customers, under a Board-approved policy.",
+   "paras": [
+    "41(1)"
+   ],
+   "due": "Every 2, 8 or 10 years",
+   "priority": "High",
+   "quote": "However, the bank shall carry out periodic updation at least once in every two years for high-risk customers, once in every eight years for medium risk customers and once in every 10 years for low-risk customers from the date of opening of the account / last KYC updation."
+  },
+  {
+   "title": "Allow low-risk customers time to update KYC",
+   "plain": "Let low-risk individuals keep transacting and update KYC within one year of it falling due or by June 30, 2026, whichever is later, with regular monitoring.",
+   "paras": [
+    "41(2)"
+   ],
+   "due": "Within one year of due date",
+   "priority": "Medium",
+   "quote": "Notwithstanding the provisions given above, in respect of an individual customer who is categorised as low-risk, the bank shall allow all transactions and ensure the updation of KYC within one year of its falling due for KYC or up to June 30, 2026, whichever is later."
+  },
+  {
+   "title": "Accept self-declarations and confirm changed addresses within two months",
+   "plain": "Take a self-declaration where KYC is unchanged, verify a new address by positive confirmation within two months, and redo full KYC for legal entities whose KYC information changed.",
+   "paras": [
+    "41(3)",
+    "41(4)"
+   ],
+   "due": "Within two months",
+   "priority": "Medium",
+   "quote": "In case of change in KYC information, the bank shall undertake the KYC process equivalent to that applicable for onboarding a new LE customer."
+  },
+  {
+   "title": "Acknowledge and confirm every KYC update",
+   "plain": "Give a dated acknowledgment for documents received, update records promptly, tell the customer the date of updation, and verify PAN at periodic updation.",
+   "paras": [
+    "41(5)"
+   ],
+   "due": "On each updation",
+   "priority": "Medium",
+   "quote": "The bank verifies the Customer’s PAN details, if available, from the database of the issuing authority at the time of periodic updation of KYC."
+  },
+  {
+   "title": "Send three notices before and three reminders after KYC falls due",
+   "plain": "Give at least three advance intimations and three reminders after the due date, each with at least one letter, and record them for audit trail, from January 1, 2026 at the latest.",
+   "paras": [
+    "41(7)"
+   ],
+   "due": "From January 1, 2026",
+   "priority": "High",
+   "quote": "Prior to the due date of periodic updation of KYC, the bank shall give at least three advance intimations, including at least one intimation by letter, at appropriate intervals to its customers through available communication options / channels for complying with the requirement of periodic updation of KYC."
+  },
+  {
+   "title": "Cease operations where existing customers do not give PAN",
+   "plain": "Obtain PAN or Form 60 from existing customers by the notified date, else temporarily cease operations after notice and a hearing, with relaxations for the ill or elderly.",
+   "paras": [
+    "42"
+   ],
+   "due": "By the notified date",
+   "priority": "Medium",
+   "quote": "Provided that before temporarily ceasing operations for an account, the bank shall give the customer an accessible notice and a reasonable opportunity to be heard."
+  },
+  {
+   "title": "Apply enhanced due diligence to non-face-to-face onboarding",
+   "plain": "Offer V-CIP first, allow transactions only from the account-opening mobile number, confirm the address before operations, verify PAN, require the first credit from the customer's KYC-complied account, and treat them as high risk.",
+   "paras": [
+    "43"
+   ],
+   "due": "At onboarding",
+   "priority": "High",
+   "quote": "The bank shall categorise such customers as high-risk customers and shall subject accounts opened in non-face-to-face mode to enhanced monitoring until the identity of the customer is verified in face-to-face manner or through V-CIP."
+  },
+  {
+   "title": "Get senior management approval for PEP accounts",
+   "plain": "Have systems to detect PEPs, establish source of funds, get senior management approval to open or continue the relationship, and monitor closely, including family and close associates.",
+   "paras": [
+    "44"
+   ],
+   "due": "At onboarding and on change",
+   "priority": "High",
+   "quote": "the bank shall obtain approval to open an account for a PEP from the senior management"
+  },
+  {
+   "title": "Do not open accounts for intermediaries bound by client confidentiality",
+   "plain": "Identify clients behind professional intermediary accounts and their beneficial owners, and refuse intermediaries who cannot disclose client details.",
+   "paras": [
+    "45"
+   ],
+   "due": "At onboarding",
+   "priority": "Medium",
+   "quote": "The bank shall not open accounts of such professional intermediaries who are bound by any client confidentiality which prohibits disclosure of the client details to the bank."
+  },
+  {
+   "title": "Follow simplified norms for SHGs and foreign students",
+   "plain": "For SHGs, CDD of office bearers is enough. For foreign students, verify the local address within 30 days and cap remittances and withdrawals until then.",
+   "paras": [
+    "46",
+    "47"
+   ],
+   "due": "Within 30 days",
+   "priority": "Low",
+   "quote": "Provided that the bank shall obtain a declaration about the local address within a period of 30 days of opening the account and shall verify the said local address."
+  },
+  {
+   "title": "Keep transaction and identity records for five years",
+   "plain": "Keep transaction records for at least five years from the transaction, identity records for five years after the relationship ends, and give them swiftly to authorities when asked.",
+   "paras": [
+    "49"
+   ],
+   "due": "At least five years",
+   "priority": "High",
+   "quote": "maintain all necessary records of transactions between the bank and the customer, both domestic and international, for at least five years from the date of transaction"
+  },
+  {
+   "title": "Keep debit hold records for five years",
+   "plain": "Record the amounts and accounts put on debit hold, the dates of hold and release, the reasons and the correspondence with the customer and police, for five years from the hold.",
+   "paras": [
+    "49(1A)"
+   ],
+   "due": "Five years",
+   "priority": "High",
+   "quote": "maintain all necessary information with respect to the amounts and accounts put on debit hold, including the date of placing debit hold (on own accord or on directions of an authority competent by law to do so) and its release, reasons for the same, details of correspondence with account holder and the jurisdictional police authority for a period of five years from the date of placing the debit hold"
+  },
+  {
+   "title": "Register non-profit customers on the DARPAN portal",
+   "plain": "Make sure non-profit customers are registered on NITI Aayog's DARPAN portal, register them if not, and keep the records for five years after the relationship ends.",
+   "paras": [
+    "50"
+   ],
+   "due": "At onboarding",
+   "priority": "Medium",
+   "quote": "If they are not registered, the bank shall register the details on the DARPAN Portal."
+  },
+  {
+   "title": "Report CTRs and STRs to FIU-IND on time",
+   "plain": "Furnish Rule 3 information to FIU-IND as Rule 7 requires, using FIU-IND formats and utilities. Each day of delay is a separate violation, and no account may be restricted merely because an STR was filed.",
+   "paras": [
+    "51",
+    "52",
+    "53"
+   ],
+   "due": "Within the time limits in the Rules",
+   "priority": "High",
+   "quote": "The bank shall not put any restriction on operations in the accounts merely on the basis of the STR filed."
+  },
+  {
+   "title": "Keep FIU-IND reporting confidential",
+   "plain": "Directors, officers and staff must keep record-keeping and reporting to FIU-IND confidential.",
+   "paras": [
+    "53"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The bank, its directors, officers, and all employees shall ensure that the fact of maintenance of records referred to in rule 3 of the PML (Maintenance of Records) Rules, 2005, and furnishing of the information to the Director is confidential."
+  },
+  {
+   "title": "Use software alerts to detect suspicious transactions",
+   "plain": "Run robust software that raises alerts when transactions do not fit a customer's risk category and profile.",
+   "paras": [
+    "54"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "To identify and report suspicious transactions effectively, the bank shall implement robust software that generates alerts when transactions are inconsistent with a customer's risk categorisation and updated profile."
+  },
+  {
+   "title": "Screen UNSC and UAPA lists daily and report matches",
+   "plain": "Hold no accounts for listed terrorists, check the UNSC and UAPA order lists every day, report matches to FIU-IND and MHA, and follow the UAPA freezing procedure.",
+   "paras": [
+    "55"
+   ],
+   "due": "Daily",
+   "priority": "High",
+   "quote": "The bank shall verify the aforementioned lists, i.e., UNSC Sanctions Lists and lists as available in the Schedules to the Prevention and Suppression of Terrorism (Implementation of Security Council Resolutions) Order, 2007, as amended from time to time, on a daily basis, and any modifications to the lists in terms of additions, deletions or other changes shall be taken into account by the bank for meticulous compliance."
+  },
+  {
+   "title": "Comply with WMD Act section 12A freezing orders",
+   "plain": "Do not transact for designated persons, check customers at onboarding and periodically, report matches to the CNO, State Nodal Officer and RBI, freeze when ordered, and forward unfreezing requests within two working days.",
+   "paras": [
+    "56"
+   ],
+   "due": "Within two working days for unfreezing requests",
+   "priority": "High",
+   "quote": "Accordingly, the bank shall forward a copy of application received from an individual / entity regarding unfreezing, along with full details of the asset frozen, as given by the applicant, to the CNO by email, FAX and by post, within two working days."
+  },
+  {
+   "title": "Check the UNSCR 1718 list every day",
+   "plain": "Verify the DPRK sanctions list daily and consider other UNSCRs, UAPA schedules and countermeasures India accepts.",
+   "paras": [
+    "57",
+    "58",
+    "59"
+   ],
+   "due": "Daily",
+   "priority": "High",
+   "quote": "The bank shall verify every day, the ‘UNSCR 1718 Sanctions List of Designated Individuals and Entities‘"
+  },
+  {
+   "title": "Apply enhanced due diligence to FATF-listed jurisdictions",
+   "plain": "Use FATF statements to find high-risk countries, apply proportionate EDD, examine the purpose of such transactions and keep written findings for RBI.",
+   "paras": [
+    "60"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The bank shall examine the background and purpose of transactions with persons (including legal persons and other financial institutions) from jurisdictions included in FATF Statements and countries that do not or insufficiently apply the FATF Recommendations, retain written findings together with all documents, and make them available to the RBI / other relevant authorities, on request."
+  },
+  {
+   "title": "Keep customer information secret",
+   "plain": "Keep customer data confidential, never use account-opening data for cross-selling without express permission, and disclose only under the four recognised exceptions.",
+   "paras": [
+    "62"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The bank shall treat information collected from customers for the purpose of opening of account as confidential and shall not divulge details thereof for the purpose of cross-selling, or for any other purpose without the express permission of the customer."
+  },
+  {
+   "title": "Comply with the Foreign Contribution (Regulation) Act",
+   "plain": "Follow FCRA 2010, its Rules and RBI instructions issued on MHA advice.",
+   "paras": [
+    "63"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "The bank shall ensure adherence to the provisions of Foreign Contribution (Regulation) Act, 2010, and Rules made thereunder."
+  },
+  {
+   "title": "Upload KYC records to CKYCR within 10 days",
+   "plain": "Upload KYC records to CKYCR within 10 days of starting a relationship, share updates within seven days, tell customers their KYC Identifier, and use CKYCR records instead of asking for the same documents again.",
+   "paras": [
+    "64"
+   ],
+   "due": "Within 10 days",
+   "priority": "High",
+   "quote": "In terms of provision of Rule 9(1A) of the PML Rules, the bank shall capture customer’s KYC records and upload onto CKYCR within 10 days of commencement of an account-based relationship with the customer."
+  },
+  {
+   "title": "Meet FATCA and CRS reporting duties",
+   "plain": "Register as a Reporting Financial Institution if applicable, file Form 61B or nil reports with the Designated Director's signature, build and audit the IT framework, and set up a High-Level Monitoring Committee.",
+   "paras": [
+    "65"
+   ],
+   "due": "Annually",
+   "priority": "Medium",
+   "quote": "Constitute a ‘High-Level Monitoring Committee’ under the Designated Director or any other equivalent functionary to ensure compliance."
+  },
+  {
+   "title": "Do not pay instruments older than three months",
+   "plain": "Refuse payment of cheques, drafts and pay orders presented more than three months after their date.",
+   "paras": [
+    "66"
+   ],
+   "due": "On presentation",
+   "priority": "Medium",
+   "quote": "The bank shall not make payment of cheques / drafts / pay orders/ banker’s cheques, if the customer presents them beyond the period of three months from the date of such instruments."
+  },
+  {
+   "title": "Detect highly suspicious transactions and apply debit holds carefully",
+   "plain": "Use objective tools to find highly suspicious transactions or accounts, and place a debit hold only on a high degree of suspicion, with higher-level approval and never mechanically at account level.",
+   "paras": [
+    "67(1)",
+    "67(2)"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "A bank shall put in place suitable technological and/or other solutions to identify highly suspicious transactions and accounts, based on objective parameters, while mitigating the risk of erroneously identifying genuine transactions / accounts as highly suspicious transaction / account."
+  },
+  {
+   "title": "Notify the customer of a debit hold and decide within seven days",
+   "plain": "Tell the account holder promptly, or by end of the next working day, with reasons and how to respond within seven days, then decide within seven days of the reply to lift the hold or report to the police.",
+   "paras": [
+    "67(3)",
+    "67(4)",
+    "67(5)"
+   ],
+   "due": "Within seven calendar days",
+   "priority": "High",
+   "quote": "The bank shall examine the explanation and documentation, if any, received from the account holder, and take a decision promptly and, in any case, not later than seven calendar days from the date of receipt of such explanation"
+  },
+  {
+   "title": "Lift or continue police-referred debit holds after 30 days",
+   "plain": "After reporting to the police, do EDD, follow any lawful direction, and remove the hold on the 31st day if no direction to continue arrives and the EDD is satisfactory.",
+   "paras": [
+    "67(6)",
+    "67(7)",
+    "67(8)"
+   ],
+   "due": "On the 31st day",
+   "priority": "High",
+   "quote": "On reporting to the Jurisdictional Police Authority, the bank shall conduct an enhanced due diligence (EDD) of the account."
+  },
+  {
+   "title": "Resolve debit hold complaints within 30 days",
+   "plain": "Designate nodal officers, display their details on the website and in branches, resolve complaints within 30 calendar days and keep an MIS of them.",
+   "paras": [
+    "67(9)"
+   ],
+   "due": "Within 30 calendar days",
+   "priority": "High",
+   "quote": "Complaints shall be acknowledged on receipt and resolved within 30 calendar days."
+  },
+  {
+   "title": "Collect account payee cheques only for the payee",
+   "plain": "Collect account payee cheques only for the payee, except up to ₹50,000 for members of customer co-operative credit societies.",
+   "paras": [
+    "68"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "The bank shall not collect account payee cheques for any person other than the payee constituent."
+  },
+  {
+   "title": "Allot a UCIC to every individual customer",
+   "plain": "Give every new and existing individual customer a Unique Customer Identification Code, and to frequent walk-in customers.",
+   "paras": [
+    "69",
+    "70"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "The bank shall allot Unique Customer Identification Code (UCIC) while entering into new relationships with individual customers as also the existing individual customers."
+  },
+  {
+   "title": "Assess ML and TF risk before launching new products or technology",
+   "plain": "Assess the risks of new products, practices and technologies before launch and manage them with EDD and monitoring.",
+   "paras": [
+    "71"
+   ],
+   "due": "Before launch",
+   "priority": "Medium",
+   "quote": "to undertake the ML / TF risk assessments prior to the launch or use of such products, practices, services, technologies"
+  },
+  {
+   "title": "Follow a Board policy for correspondent banking and avoid shell banks",
+   "plain": "Approve cross-border correspondent relationships under a Board policy with senior management approval, assess respondents' AML controls, and never deal with shell banks.",
+   "paras": [
+    "72"
+   ],
+   "due": "Before each relationship",
+   "priority": "High",
+   "quote": "The bank shall not enter into or continue a correspondent relationship with a shell bank."
+  },
+  {
+   "title": "Send full originator and beneficiary details with wire transfers",
+   "plain": "Include complete originator and beneficiary information with cross-border and qualifying domestic wire transfers, do not execute transfers that cannot comply, and keep the information as paragraph 49 requires.",
+   "paras": [
+    "73"
+   ],
+   "due": "On each transfer",
+   "priority": "High",
+   "quote": "Ordering bank shall not execute the wire transfer if it is not able to comply with the requirements stipulated in this paragraph."
+  },
+  {
+   "title": "Identify structured transfers and handle incomplete wire data",
+   "plain": "Identify non-customers splitting transfers below ₹50,000, detect transfers missing required information, and have risk-based rules to execute, reject or suspend them and report suspicious ones.",
+   "paras": [
+    "73(2)"
+   ],
+   "due": "On each transfer",
+   "priority": "Medium",
+   "quote": "Customer Identification shall be made if a customer, who is not an account holder of the ordering bank, is intentionally structuring domestic wire transfers below ₹50,000 to avoid reporting or monitoring."
+  },
+  {
+   "title": "Control unregulated entities in wire transfers and screen names",
+   "plain": "Take full responsibility when unregulated entities are involved, put obligations and a termination clause in agreements, review existing ones within three months, and never process cross-border transfers of designated persons.",
+   "paras": [
+    "73(3)"
+   ],
+   "due": "Within three months for existing agreements",
+   "priority": "High",
+   "quote": "Existing agreements / arrangements, if any, with such entities shall be reviewed within three months to ensure aforementioned requirements."
+  },
+  {
+   "title": "Issue remittances of ₹50,000 or more only against the account",
+   "plain": "Issue drafts, transfers and travellers' cheques of ₹50,000 or more only by debit to the account or against cheques, and print the purchaser's name on drafts and pay orders.",
+   "paras": [
+    "74"
+   ],
+   "due": "On each issue",
+   "priority": "High",
+   "quote": "Any remittance of funds by way of demand draft, mail / telegraphic transfer / NEFT / IMPS or any other mode and issue of travellers’ cheques for value of ₹50,000 and above shall be effected by debit to the customer’s account or against cheques and not against cash payment."
+  },
+  {
+   "title": "Obtain and verify PAN as Rule 114B requires",
+   "plain": "Take and verify PAN or Form 60 for transactions covered by Income Tax Rule 114B, including account opening.",
+   "paras": [
+    "75"
+   ],
+   "due": "On each such transaction",
+   "priority": "Medium",
+   "quote": "Form 60 shall be obtained from persons who do not have PAN or equivalent e-document thereof."
+  },
+  {
+   "title": "Apply KYC to third-party product sales of ₹50,000 or more",
+   "plain": "Verify walk-in customers above ₹50,000, keep records, run AML software, and take ₹50,000 or more only by account debit or cheque with verified PAN, also for own products and card dues.",
+   "paras": [
+    "76"
+   ],
+   "due": "On each sale",
+   "priority": "Medium",
+   "quote": "AML software capable of capturing, generating and analysing alerts for the purpose of filing CTR / STR in respect of transactions relating to third party products with customers including walk-in customers shall be available."
+  },
+  {
+   "title": "Use at-par cheque facilities only within the limits",
+   "plain": "Use at-par cheques only for own use, KYC-compliant customers with ₹50,000 and above by debit, and walk-in cash under ₹50,000, keep issuance records and balances, and cross them account payee.",
+   "paras": [
+    "77"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "ensure that ‘At par’ cheques issued are crossed ‘account payee’ irrespective of the amount involved."
+  },
+  {
+   "title": "Screen employees and train staff on KYC and AML",
+   "plain": "Screen recruits under a Know Your Employee policy and run ongoing KYC, AML and CFT training tailored for frontline, compliance and audit staff.",
+   "paras": [
+    "78"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "The bank shall put in place an on-going employee training programme so that the members of staff are adequately trained in KYC / AML / CFT policy."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These Directions are issued under section 35A of the Banking Regulation Act read with section 56, section 10(2) read with section 18 of the Payment and Settlement Systems Act 2007, section 11(1) of FEMA 1999 and Rule 9(14) of the PML Rules 2005, so a breach can attract penalties under those laws.",
+   "paras": [
+    "Preamble"
+   ]
+  },
+  {
+   "text": "Each day of delay in reporting a transaction to FIU-IND, or in correcting a misreported one, counts as a separate violation.",
+   "paras": [
+    "53"
+   ]
+  },
+  {
+   "text": "Penalties and proceedings for breaches of the repealed KYC instructions continue as if they had not been repealed.",
+   "paras": [
+    "80"
+   ]
+  }
+ ]
+}

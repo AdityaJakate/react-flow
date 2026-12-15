@@ -1,0 +1,579 @@
+{
+ "code": "md-13018",
+ "summary": [
+  "These Directions give urban co-operative banks one framework for spotting and resolving stressed loans.",
+  "Banks must flag overdue accounts as SMA-0, SMA-1 or SMA-2 from the first day of default, report large borrowers to CRILC, and restructure only viable accounts with Board approved policies.",
+  "Restructured standard accounts are normally downgraded and need provisions for loss in fair value, though special treatment is possible if strict conditions are met.",
+  "Compromise settlements and technical write-offs need Board policies, upward reporting and a cooling period of at least 12 months, and fraud or wilful defaulters cannot be restructured.",
+  "The Directions also cover project DCCO deferments, calamity relief, government debt relief schemes and the acquisition and sale of non-financial assets taken over from borrowers."
+ ],
+ "whatChanged": "Updated as on October 1, 2026. From July 1, 2026 the Second Amendment Directions of April 29, 2026 added definitions, Board policy rules and a new Chapter IV-A on resolving accounts hit by natural calamities (paragraphs 99A to 99R), and deleted paragraphs 66 to 68 and Annex I. From October 1, 2026 the Third Amendment Directions of July 16, 2026 added a definition, a policy rule (paragraph 9B) and Chapter V-A on non-financial assets acquired from borrowers (paragraphs 115A to 115O).",
+ "obligations": [
+  {
+   "title": "Follow stricter state co-operative law where it applies",
+   "plain": "Where State Co-operative Societies Acts or rules are stricter than these Directions, follow them.",
+   "paras": [
+    "4"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "A UCB shall follow the requirements of the State Co-operative Societies Acts and / or rules made thereunder, or other statutory enactments, if they are more stringent than those prescribed hereby."
+  },
+  {
+   "title": "Have a Board policy on restructuring stressed assets",
+   "plain": "Put in place a Board approved policy for restructuring and rehabilitating stressed assets.",
+   "paras": [
+    "8"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "A bank shall put in place a Board-approved policy for restructuring / rehabilitation of stressed assets."
+  },
+  {
+   "title": "Have Board policies on compromise settlements and technical write-offs",
+   "plain": "Cover process, staff accountability, permissible sacrifice, security valuation and delegation, with approval one level above the sanctioning authority and no role for anyone who sanctioned the loan.",
+   "paras": [
+    "9"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "Provided that any official who was part of sanctioning the loan (as individual or part of a committee) shall not be part of the approving the proposal for compromise settlement of the same loan account, in any capacity."
+  },
+  {
+   "title": "Get Board approval for settlements with fraud or wilful defaulters",
+   "plain": "Every compromise settlement with a borrower classified as fraud or wilful defaulter needs Board approval.",
+   "paras": [
+    "9(5)(ii)"
+   ],
+   "due": "Before settlement",
+   "priority": "High",
+   "quote": "proposals for compromise settlements in respect of borrowers classified as fraud or wilful defaulter, as permitted in terms of paragraphs 51 to 65, shall require approval of the Board in all cases."
+  },
+  {
+   "title": "Include calamity relief in the Board policy",
+   "plain": "The policy must set objective relief terms, relief measures with verifiable parameters and a delegation matrix for calamity cases.",
+   "paras": [
+    "9A"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The board approved policy of the bank shall incorporate provisions for resolution as provided for under Chapter IV-A of these Directions"
+  },
+  {
+   "title": "Set rules for acquiring and disposing of SNFAs",
+   "plain": "The policy must cover acquiring and disposing of specified non-financial assets, with a limit as a share of assets and disposal within seven years.",
+   "paras": [
+    "9B"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "Such provisions shall specify inter-alia the limit on SNFAs as a share of total assets, eligibility criteria, delegation matrix, recovery efforts to be explored before acquisition and maximum period for disposal not exceeding seven years."
+  },
+  {
+   "title": "Classify stressed loans as SMA from the day of default",
+   "plain": "Mark accounts SMA-0, SMA-1 or SMA-2 at up to 30, 60 and 90 days overdue, for all loans except crop-season farm loans.",
+   "paras": [
+    "10",
+    "11"
+   ],
+   "due": "Immediately on default",
+   "priority": "High",
+   "quote": "A bank shall recognise incipient stress in loan accounts, immediately on default, by classifying such assets as special mention accounts (SMA) as per the following categories"
+  },
+  {
+   "title": "Report large borrowers to CRILC quarterly",
+   "plain": "A bank with assets of ₹500 crore or more reports borrowers with exposure of ₹5 crore or more, including SMA status, to CRILC every quarter.",
+   "paras": [
+    "12"
+   ],
+   "due": "Quarterly",
+   "priority": "High",
+   "quote": "A bank having total assets of ₹500 crore and above shall report credit information, including classification of an account as SMA, to Central Repository of Information on Large Credits (CRILC), on all borrowers having aggregate exposure of ₹5 crore and above with them, on a quarterly basis."
+  },
+  {
+   "title": "Submit financial information to information utilities",
+   "plain": "Follow the IBC rules on submitting financial information to information utilities and keep systems to comply.",
+   "paras": [
+    "13"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "A bank shall adhere to the relevant provisions on submission of financial information to information utilities of Insolvency and Bankruptcy Code, 2016 and Insolvency and Bankruptcy Board of India (Information Utilities) Regulations, 2017 and put in place appropriate systems and procedures to ensure compliance to the provisions of the Code and Regulations."
+  },
+  {
+   "title": "Disclose restructuring in the Notes to Accounts",
+   "plain": "Make the disclosures set out in the Financial Statements Directions.",
+   "paras": [
+    "14"
+   ],
+   "due": "Every year",
+   "priority": "Medium",
+   "quote": "A bank shall make suitable disclosures in its financial statements in the ‘Notes to Accounts’, as specified in the Reserve Bank of India (Urban Co-operative Banks – Financial Statements: Presentation and Disclosures) Directions, 2025."
+  },
+  {
+   "title": "Never restructure with retrospective effect",
+   "plain": "Do not reschedule, restructure or renegotiate accounts retrospectively.",
+   "paras": [
+    "17"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "A bank shall not reschedule / restructure / renegotiate borrower accounts with retrospective effect."
+  },
+  {
+   "title": "Restructure only viable accounts with the borrower's consent",
+   "plain": "Restructure only with the borrower's consent and where viability is shown against the bank's benchmarks.",
+   "paras": [
+    "18",
+    "19",
+    "21",
+    "22"
+   ],
+   "due": "Before restructuring",
+   "priority": "High",
+   "quote": "A bank shall not take up an account for restructuring unless the financial viability is established and there is a reasonable certainty of repayment from the borrower, as per the terms of restructuring package."
+  },
+  {
+   "title": "Keep applying asset classification during restructuring talks",
+   "plain": "Normal classification norms continue while a proposal is pending. Status on approval date decides classification after.",
+   "paras": [
+    "23",
+    "24"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The usual asset classification norms would continue to apply while a restructuring proposal is under consideration and the process of re-classification of an asset shall not stop merely because restructuring proposal is under consideration."
+  },
+  {
+   "title": "Do not restructure accounts that are not viable",
+   "plain": "Accounts that are not viable must not be restructured. Speed up recovery instead. Restructuring without a cash flow review counts as evergreening.",
+   "paras": [
+    "26",
+    "27"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The accounts not considered viable shall not be restructured and the bank shall accelerate the recovery measures in respect of such accounts."
+  },
+  {
+   "title": "Downgrade standard accounts on restructuring",
+   "plain": "A standard account becomes sub-standard on restructuring. An NPA slips further as per the original schedule. FITL follows the account.",
+   "paras": [
+    "28",
+    "29",
+    "33"
+   ],
+   "due": "On restructuring",
+   "priority": "High",
+   "quote": "The accounts classified as 'standard assets' shall be immediately re-classified as 'sub-standard assets' upon restructuring."
+  },
+  {
+   "title": "Use special treatment only when every condition is met",
+   "plain": "Keep the pre-restructuring classification only if dues are fully secured (with exceptions), the unit becomes viable in time, tenor limits are met, promoters bring 15 per cent of the bank's sacrifice and it is not a repeat restructuring. Not for consumer, personal or trader loans.",
+   "paras": [
+    "34",
+    "35",
+    "38"
+   ],
+   "due": "At restructuring",
+   "priority": "High",
+   "quote": "Promoters' sacrifice and additional funds brought by them should be a minimum of 15 per cent of bank’s sacrifice."
+  },
+  {
+   "title": "Restore classification if implemented within 90 days",
+   "plain": "If the package is implemented within 90 days of the application, classification may revert to what it was on the application date.",
+   "paras": [
+    "37"
+   ],
+   "due": "Within 90 days",
+   "priority": "Medium",
+   "quote": "As an incentive for quick implementation of restructuring package, if the approved package is implemented by the bank within 90 days from the date of receipt of application by the bank, the asset classification status may be restored to the position which existed when the restructuring application was received by the bank."
+  },
+  {
+   "title": "Set a Board cap on restructured loan tenor",
+   "plain": "The Board sets the maximum tenor for restructured advances, not more than fifteen years.",
+   "paras": [
+    "38(4)"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "The Board of Directors of the bank shall prescribe the maximum period not exceeding fifteen years for restructured advances keeping in view the safety and soundness of advances."
+  },
+  {
+   "title": "Classify additional finance with the restructured debt after a year",
+   "plain": "Additional finance may be standard for up to one year. If the account does not qualify for upgrade then, classify it with the restructured debt.",
+   "paras": [
+    "39",
+    "40"
+   ],
+   "due": "One year after first payment due",
+   "priority": "Medium",
+   "quote": "If the restructured asset does not qualify for upgradation at the end of the one-year period specified in paragraph 39, a bank shall place the additional finance in the same asset classification category as the restructured debt."
+  },
+  {
+   "title": "Upgrade only after satisfactory performance",
+   "plain": "A restructured NPA can be upgraded only after satisfactory performance through the specified period.",
+   "paras": [
+    "41",
+    "42"
+   ],
+   "due": "After the specified period",
+   "priority": "High",
+   "quote": "A restructured account which has been classified as non-performing asset upon restructuring by a bank, would be eligible for upgradation to the 'standard' category after observation of 'satisfactory performance' during the 'specified period'."
+  },
+  {
+   "title": "Provide for loss in fair value of restructured loans",
+   "plain": "Provide for the drop in present value of cash flows due to restructuring, recompute it each balance sheet date, and cap total provisions at 100 per cent. Small accounts under ₹1 crore may use 5 per cent.",
+   "paras": [
+    "44"
+   ],
+   "due": "Each balance sheet date",
+   "priority": "High",
+   "quote": "The total provisions required against an account (normal provisions plus provisions in lieu of diminution in the fair value of the advance) shall be capped at 100 per cent of the outstanding debt amount."
+  },
+  {
+   "title": "Provide for unsecured working capital term loans",
+   "plain": "Under special treatment, provide 20 per cent on the unsecured part, rising 20 per cent a year if sub-standard, and 100 per cent if not upgraded.",
+   "paras": [
+    "45"
+   ],
+   "due": "Every year",
+   "priority": "High",
+   "quote": "If the account is not eligible for upgradation after the specified period, the unsecured portion shall attract provision of 100 per cent."
+  },
+  {
+   "title": "Recognise income on restructured NPAs only in cash",
+   "plain": "Accrue interest only on standard restructured accounts. Book NPA interest, additional finance on bad accounts and FITL income on cash basis, holding FITL against a Sundry Liabilities account.",
+   "paras": [
+    "46",
+    "47",
+    "48"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "A bank shall recognize interest income on the additional finance only on cash basis in the case of accounts where the pre-restructuring facilities were classified as 'sub-standard' and 'doubtful'."
+  },
+  {
+   "title": "Never restructure fraud or wilful defaulters",
+   "plain": "Borrowers who committed fraud, malfeasance or wilful default and their associated entities cannot be restructured until removed from the list.",
+   "paras": [
+    "49",
+    "50"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "Borrowers who have committed frauds/ malfeasance/ wilful default as well as any entity with which a wilful defaulter is associated shall remain ineligible for restructuring."
+  },
+  {
+   "title": "Treat long or partial settlements as restructuring",
+   "plain": "A settlement paid over more than three months, a part settlement, or one with future claims on the balance sheet counts as restructuring.",
+   "paras": [
+    "53",
+    "54",
+    "55"
+   ],
+   "due": "On settlement",
+   "priority": "High",
+   "quote": "Notwithstanding paragraph 53, compromise settlements where the time for payment of the agreed settlement amount exceeds three months shall be treated as restructuring."
+  },
+  {
+   "title": "Keep provisions on the gross value after partial write-offs",
+   "plain": "After a partial technical write-off, provisions and classification follow the original exposure.",
+   "paras": [
+    "57"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "In case of partial technical write-offs, the prudential requirements in respect of residual exposure, including provisioning and asset classification, shall be with reference to the original exposure."
+  },
+  {
+   "title": "Report settlements and write-offs to the next higher authority quarterly",
+   "plain": "Report each authority's settlements and write-offs upward at least quarterly, and those of the MD and CEO or Board committee to the Board, in a Board-set format.",
+   "paras": [
+    "58",
+    "59"
+   ],
+   "due": "Quarterly",
+   "priority": "High",
+   "quote": "There shall be a reporting mechanism to the next higher authority, at least on a quarterly basis, with respect to compromise settlements and technical write offs approved by a particular authority."
+  },
+  {
+   "title": "Apply a cooling period of at least 12 months after settlement",
+   "plain": "Take no fresh exposure to a settled borrower until the cooling period ends, at least 12 months for non-farm credit.",
+   "paras": [
+    "60",
+    "61"
+   ],
+   "due": "At least 12 months",
+   "priority": "High",
+   "quote": "Provided that the cooling period in respect of exposures other than farm credit exposures shall be subject to a floor of 12 months with a bank being free to stipulate higher cooling periods in terms of their Board approved policies."
+  },
+  {
+   "title": "Get a consent decree where recovery cases are pending",
+   "plain": "Where a recovery case is pending in court, any settlement needs a consent decree.",
+   "paras": [
+    "65"
+   ],
+   "due": "Before settlement",
+   "priority": "High",
+   "quote": "Wherever a bank had commenced recovery proceedings under a judicial forum and the same is pending before such judicial forum, any settlement arrived at with the borrower shall be subject to obtaining a consent decree from the concerned judicial authorities."
+  },
+  {
+   "title": "Monitor projects and report credit events",
+   "plain": "Monitor project stress, report credit events to CRILC and to all consortium members, and review the account within the 30 day Review Period.",
+   "paras": [
+    "71",
+    "72",
+    "73",
+    "74",
+    "76"
+   ],
+   "due": "Within the Review Period",
+   "priority": "High",
+   "quote": "A bank, which is part of a consortium / multiple lending arrangement shall also report occurrence of such credit event to all other members of the consortium / multiple lending arrangement."
+  },
+  {
+   "title": "Sign an inter-creditor agreement for DCCO extensions",
+   "plain": "Where a plan extends DCCO, all lenders sign an inter-creditor agreement in the Review Period, with decisions binding at 75 per cent by value and 60 per cent by number.",
+   "paras": [
+    "79",
+    "80",
+    "81",
+    "82"
+   ],
+   "due": "Within the Review Period",
+   "priority": "High",
+   "quote": "In cases where resolution plan involving extension of original / extended DCCO, as the case maybe is to be implemented, all lenders, including the bank, shall enter into an inter-creditor agreement, during the Review Period, to provide for ground rules for finalisation and implementation of the resolution plan in respect of borrowers with credit facilities from more than one lender."
+  },
+  {
+   "title": "Keep DCCO deferments within the limits",
+   "plain": "A project stays standard only if DCCO is deferred up to 3 years for infrastructure or 2 for others, cost overrun is within 10 per cent, and any scope change meets the conditions.",
+   "paras": [
+    "83",
+    "84"
+   ],
+   "due": "At resolution",
+   "priority": "High",
+   "quote": "The standard asset classification benefit on account of ‘change in scope’ shall be allowed only once during the lifetime of the project."
+  },
+  {
+   "title": "Implement the project resolution plan within 180 days",
+   "plain": "Complete documentation and book changes within 180 days of the Review Period, or downgrade the account to NPA immediately.",
+   "paras": [
+    "85",
+    "86"
+   ],
+   "due": "Within 180 days",
+   "priority": "High",
+   "quote": "If a resolution plan involving change in DCCO is not successfully implemented in terms of paragraph 83 and / or 85, then the account shall be downgraded to NPA immediately."
+  },
+  {
+   "title": "Hold extra provisions for each quarter of DCCO deferment",
+   "plain": "Keep 0.375 per cent for infrastructure and 0.5625 per cent for other projects for each quarter of deferment, reversed on commencement.",
+   "paras": [
+    "90",
+    "91"
+   ],
+   "due": "Each quarter of deferment",
+   "priority": "High",
+   "quote": "The additional specific provisions required as per paragraph 90 shall be reversed upon commencement of commercial operation."
+  },
+  {
+   "title": "Upgrade renegotiated advances only after a year",
+   "plain": "Do not upgrade an advance with renegotiated terms until the package has worked for a year.",
+   "paras": [
+    "95",
+    "96",
+    "97"
+   ],
+   "due": "After one year",
+   "priority": "Medium",
+   "quote": "A bank shall not upgrade the classification of any advance in respect of which the terms have been re-negotiated unless the package of re-negotiated terms has worked satisfactorily for a period of one year."
+  },
+  {
+   "title": "Publicise calamity relief decisions",
+   "plain": "Publicise decisions of the special SLBC, UTLBC or DCC meetings for affected borrowers through brochures, banners, newspapers and field visits.",
+   "paras": [
+    "99C",
+    "99D"
+   ],
+   "due": "After the meeting",
+   "priority": "Medium",
+   "quote": "The decisions taken in the special SLBC / UTLBC / DCC meeting(s) shall be given adequate publicity by banks through various methods such as brochures, banners, advertisement in newspapers, visits by field staff, and other suitable modes, for the benefit of affected borrowers."
+  },
+  {
+   "title": "Invoke calamity resolution within 45 days and implement within 135",
+   "plain": "For standard borrowers not over 30 days in default on the calamity date, invoke within 45 days and implement within 135 days of declaration.",
+   "paras": [
+    "99F",
+    "99I"
+   ],
+   "due": "45 and 135 days from declaration",
+   "priority": "High",
+   "quote": "Resolution under this Chapter shall be invoked no later than 45 days from the date of the declaration of calamity and shall be implemented within 135 days from the date of the declaration."
+  },
+  {
+   "title": "Let borrowers opt out of a deemed resolution",
+   "plain": "Where the bank invokes resolution on its own, tell the borrower and allow them to opt out until day 135.",
+   "paras": [
+    "99J"
+   ],
+   "due": "Until 135 days from declaration",
+   "priority": "High",
+   "quote": "Provided that, in such cases of deemed invocation, a bank shall communicate the same to the borrower, and shall also make available the option for the borrower to opt out of the resolution plan at any point till the end of 135 days from the date of declaration of calamity."
+  },
+  {
+   "title": "Pass on government interest subvention and relief",
+   "plain": "Give eligible borrowers interest subvention and prompt repayment benefits without exception, and factor in government relief.",
+   "paras": [
+    "99N",
+    "99O"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "Interest Subvention / Prompt Repayment Incentive benefits as notified by the Government from time to time shall be made available to the eligible categories of borrowers without any exception."
+  },
+  {
+   "title": "Accept revenue certificates when title papers are lost",
+   "plain": "For farm loans, accept a Revenue Department or community certificate where farmers have lost their title documents.",
+   "paras": [
+    "99P"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "For agricultural loans, where land is taken as security, certificate issued by the Revenue Department officials, in the absence of original title record, shall be accepted for financing to farmers who have lost proof of their title such as title deed or registration certificate issued to registered share-croppers."
+  },
+  {
+   "title": "Upload calamity relief data half-yearly on CIMS",
+   "plain": "Upload relief data within 30 days of each half-year end, or a NIL statement.",
+   "paras": [
+    "99Q",
+    "99R"
+   ],
+   "due": "Within 30 days of half-year end",
+   "priority": "High",
+   "quote": "Banks shall upload the data on relief measures on a half-yearly basis within 30 days from the end of the half-year (September 30th and March 31st of every year) on the CIMS portal."
+  },
+  {
+   "title": "Join debt relief schemes only under a Board policy",
+   "plain": "Decide on joining a government debt relief scheme under a Board policy and work out the dues that will crystallise.",
+   "paras": [
+    "100",
+    "102"
+   ],
+   "due": "Before joining",
+   "priority": "Medium",
+   "quote": "A bank may decide on participating in a particular DRS notified by a Government, based on its Board approved policy, subject to the extant regulatory norms."
+  },
+  {
+   "title": "Select scheme borrowers strictly and explain the terms",
+   "plain": "Pick borrowers strictly by the scheme terms and explain the terms, cooling period and credit score impact when taking consent.",
+   "paras": [
+    "103",
+    "104"
+   ],
+   "due": "At consent",
+   "priority": "High",
+   "quote": "The terms and conditions of the scheme as well as the prudential aspects, including cooling period for extending fresh credit, impact on credit score etc., shall be clearly communicated to the borrowers at the time of obtaining explicit consent from the borrower for availing benefits under a proposed DRS."
+  },
+  {
+   "title": "Book no receivable from the Government under a debt relief scheme",
+   "plain": "Treat waivers as compromise settlements, keep the exposure on the borrower and apply normal norms until funds arrive.",
+   "paras": [
+    "105",
+    "110",
+    "111"
+   ],
+   "due": "Until funds are received",
+   "priority": "High",
+   "quote": "There shall not be creation of any receivable against the Government on account of the DRS and the exposure shall continue to be on the borrower till receipt of funds by the bank."
+  },
+  {
+   "title": "Provide fully for old government relief dues over 90 days",
+   "plain": "For relief announced before December 31, 2024, provide 100 per cent for government dues pending over 90 days and follow up.",
+   "paras": [
+    "114",
+    "115"
+   ],
+   "due": "After 90 days",
+   "priority": "High",
+   "quote": "In respect of relief measures announced prior to December 31, 2024, any dues pending receipt from Government, for more than 90 days shall attract specific provision of 100 per cent."
+  },
+  {
+   "title": "Bring legacy SNFAs into compliance by September 30, 2027",
+   "plain": "Specified non-financial assets held on September 30, 2026 must comply by September 30, 2027.",
+   "paras": [
+    "115B"
+   ],
+   "due": "September 30, 2027",
+   "priority": "High",
+   "quote": "In respect of any SNFA outstanding in the books of a bank as on September 30, 2026 ('Legacy SNFAs'), compliance with these Directions shall be achieved latest by September 30, 2027."
+  },
+  {
+   "title": "Acquire SNFAs only against NPAs and value them conservatively",
+   "plain": "Acquire SNFAs only for NPA exposures, record them at the lower of net book value and the distress value from two independent valuers.",
+   "paras": [
+    "115D",
+    "115G"
+   ],
+   "due": "On acquisition",
+   "priority": "High",
+   "quote": "Upon acquisition, SNFA shall be recorded in the balance sheet at the lower of the net book value (NBV) of the extinguished exposure or the distress sale value of the SNFA arrived by at least two independent external valuers."
+  },
+  {
+   "title": "Dispose of SNFAs within seven years by public auction",
+   "plain": "Sell SNFAs within the policy period, at most seven years, by public auction, and never back to the borrower or its related parties.",
+   "paras": [
+    "115J",
+    "115K",
+    "115L"
+   ],
+   "due": "Within seven years",
+   "priority": "High",
+   "quote": "A SNFA shall not be sold back to the borrower or its related parties."
+  },
+  {
+   "title": "Report SNFAs on CIMS and keep them out of NPA figures",
+   "plain": "Show SNFAs as non-banking assets, outside NPA ratios, and report them on CIMS in the Annex III formats.",
+   "paras": [
+    "115N",
+    "115O"
+   ],
+   "due": "Periodic",
+   "priority": "Medium",
+   "quote": "SNFAs shall not be included in the total stock of residual exposure / Gross NPA / Net NPA / Stressed exposures / Provisioning Coverage Ratio."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "This direction is issued under sections 21 and 35A read with section 56 of the Banking Regulation Act, 1949, so a failure to follow it can lead to action by RBI under that Act.",
+   "paras": [
+    "Preamble"
+   ]
+  },
+  {
+   "text": "Undue delay in sanctioning a restructuring package while the account deteriorates is a matter of supervisory concern.",
+   "paras": [
+    "25"
+   ]
+  },
+  {
+   "text": "Restructuring done without looking at the borrower's cash flows and viability is treated as evergreening and invites supervisory concern or action.",
+   "paras": [
+    "27"
+   ]
+  },
+  {
+   "text": "A project resolution plan not implemented as required leads to the account being downgraded to NPA immediately.",
+   "paras": [
+    "86"
+   ]
+  },
+  {
+   "text": "Penalties and proceedings for breaches of the repealed instructions continue as if they had not been repealed.",
+   "paras": [
+    "118"
+   ]
+  }
+ ]
+}

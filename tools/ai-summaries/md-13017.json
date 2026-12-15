@@ -1,0 +1,381 @@
+{
+ "code": "md-13017",
+ "summary": [
+  "These Directions set a fair, transparent process for urban co-operative banks to classify borrowers, guarantors, promoters and directors as wilful defaulters, and to share credit information on wilful and large defaulters.",
+  "Classification rules apply to Scheduled banks and to non-Scheduled banks in Tier 3 and 4, while the bar on lending to wilful defaulters and the large defaulter rules apply to every bank.",
+  "Every NPA of ₹25 lakh or more must be checked for wilful default, through an Identification Committee, a show-cause notice, a Review Committee and a reasoned order.",
+  "Wilful defaulters get no further credit and no finance for new ventures for set periods, and banks report wilful and large defaulters to all credit information companies every month.",
+  "The Directions also cover compromise settlements, loan transfers, IBC resolutions, end-use monitoring and action against negligent auditors and third parties."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Frame a Board policy on wilful defaulters",
+   "plain": "Have a Board approved policy covering who signs notices and orders, how often accounts are re-examined, criteria for publishing photographs, end-use checks and the forensic audit threshold.",
+   "paras": [
+    "4(1)"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "A UCB shall frame a Board approved policy for the implementation of these Directions"
+  },
+  {
+   "title": "Classify wilful defaulters only by the set procedure",
+   "plain": "Identify wilful default from the borrower's track record, not isolated incidents, and only where it is intentional and deliberate.",
+   "paras": [
+    "5(1)",
+    "5(2)"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The identification of the wilful default should be made keeping in view the track record of the borrowers and should not be decided on the basis of isolated transactions / incidents."
+  },
+  {
+   "title": "Set up an Identification Committee",
+   "plain": "Have the evidence examined by an Identification Committee led by an officer at most one rank below the MD or CEO, with two senior officials.",
+   "paras": [
+    "3(1)(ix)",
+    "5(3)"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The evidence of wilful default shall be examined by an Identification Committee."
+  },
+  {
+   "title": "Issue a show-cause notice with 21 days to respond",
+   "plain": "Where the committee finds wilful default, send a show-cause notice, share all material it relies on, and allow 21 days for submissions.",
+   "paras": [
+    "5(4)"
+   ],
+   "due": "21 days from notice",
+   "priority": "High",
+   "quote": "The UCB shall disclose to them all materials and information on which show cause notice is based."
+  },
+  {
+   "title": "Give 15 days to represent to the Review Committee",
+   "plain": "Tell the person of the proposal with reasons and allow a written representation to the Review Committee within 15 days.",
+   "paras": [
+    "5(6)",
+    "5(7)"
+   ],
+   "due": "15 days from proposal",
+   "priority": "High",
+   "quote": "An opportunity shall be provided to borrower / guarantor / promoter / director / persons who are in charge and responsible for the management of the affairs of the entity for making a written representation to Review Committee within 15 days of such a proposal from the Identification Committee."
+  },
+  {
+   "title": "Offer a personal hearing and pass a reasoned order",
+   "plain": "The Review Committee, chaired by the MD or CEO with two professional directors and none from the Identification Committee, offers a personal hearing and passes a reasoned order.",
+   "paras": [
+    "3(1)(xvi)",
+    "5(9)",
+    "5(11)"
+   ],
+   "due": "Before classification",
+   "priority": "High",
+   "quote": "The Review Committee shall pass a reasoned order and the same shall be communicated to the wilful defaulter."
+  },
+  {
+   "title": "State committee approval on notices and orders",
+   "plain": "Notices and orders served by the designated official must say they have the committee's approval and name its members.",
+   "paras": [
+    "5(12)",
+    "5(13)"
+   ],
+   "due": "On each notice or order",
+   "priority": "Medium",
+   "quote": "The show-cause notice and the order served by the designated official shall clearly state that this has the approval of the competent authority, i.e., Identification/ Review Committee and must identify its members."
+  },
+  {
+   "title": "Protect non-whole-time and independent directors",
+   "plain": "Do not classify a non-whole-time, independent or nominee director unless their consent, connivance or unrecorded knowledge is clearly established, and flag them in Annex II.",
+   "paras": [
+    "5(14)",
+    "5(15)"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "A director other than whole-time director, including an independent director / nominee director, shall not be considered as wilful defaulter unless it is conclusively established"
+  },
+  {
+   "title": "Examine all NPAs of ₹25 lakh and above for wilful default",
+   "plain": "Check every NPA of ₹25 lakh or more and finish classification within six months of NPA where screening shows wilful default. Re-examine others as the Board sets.",
+   "paras": [
+    "6(1)",
+    "6(2)",
+    "6(3)"
+   ],
+   "due": "Within 6 months of NPA",
+   "priority": "High",
+   "quote": "A UCB shall examine the 'wilful default' aspect in all Non-Performing Assets (NPA) accounts with outstanding amount of ₹25 lakh and above or as may be notified by Reserve Bank of India from time to time."
+  },
+  {
+   "title": "Deny additional credit to wilful defaulters",
+   "plain": "Grant no additional credit to a wilful defaulter or its associated entities, until one year after removal from the list.",
+   "paras": [
+    "7(3)(i)",
+    "7(3)(ii)"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "No additional credit facility shall be granted by the UCB to the wilful defaulter or any entity with which the wilful defaulter is associated."
+  },
+  {
+   "title": "Bar finance for new ventures for five years",
+   "plain": "Grant no credit for new ventures to a wilful defaulter or its associates for five years after removal from the list.",
+   "paras": [
+    "7(3)(iii)"
+   ],
+   "due": "5 years after removal",
+   "priority": "High",
+   "quote": "No credit facility shall be granted by the UCB for floating of new ventures to the wilful defaulter or any entity with which the wilful defaulter is associated for a period of five years after the name of wilful defaulter has been removed from the List of Wilful Defaulters by the lenders."
+  },
+  {
+   "title": "Add a covenant against wilful defaulters on borrower boards",
+   "plain": "Loan agreements must bar the borrower from inducting anyone on the wilful defaulter list. While such a person stays, do not renew, enhance or restructure.",
+   "paras": [
+    "7(4)"
+   ],
+   "due": "At sanction",
+   "priority": "High",
+   "quote": "A UCB shall incorporate a covenant in the agreement while extending credit facility to a borrower that it shall not induct a person whose name appears in the LWD on its board or as a person in charge and responsible for the management of the affairs of the entity."
+  },
+  {
+   "title": "Have a Board policy on publishing photographs",
+   "plain": "Set non-discriminatory Board approved criteria for publishing photographs of declared wilful defaulters.",
+   "paras": [
+    "7(2)"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "A UCB shall formulate a non-discriminatory board-approved policy that clearly sets out the criteria based on which the photographs of persons classified and declared as wilful defaulter shall be published."
+  },
+  {
+   "title": "Start legal action for recovery",
+   "plain": "Begin legal action for foreclosure or recovery against borrowers and guarantors wherever warranted.",
+   "paras": [
+    "7(5)"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "A UCB shall, wherever warranted, initiate legal action against the borrowers / guarantors for foreclosure / recovery of dues expeditiously."
+  },
+  {
+   "title": "Keep the process transparent",
+   "plain": "Run the whole identification process transparently so penalties are applied fairly with little discretion.",
+   "paras": [
+    "8"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "A UCB shall put in place a transparent mechanism for the entire process of identification of wilful defaulters so that the penal provisions are applied in a fair manner and the scope for discretion is obviated."
+  },
+  {
+   "title": "Have internal audit and the Audit Committee review cases",
+   "plain": "Internal auditors check adherence, and the Audit Committee periodically reviews cases for root causes and process gaps.",
+   "paras": [
+    "9(1)",
+    "9(2)"
+   ],
+   "due": "Periodic",
+   "priority": "Medium",
+   "quote": "A UCB shall require their internal auditors to specifically look into adherence to instructions for classifying a borrower as a wilful defaulter."
+  },
+  {
+   "title": "Consider guarantors who refuse to pay as wilful defaulters",
+   "plain": "When a guarantor refuses a demand, consider classifying the guarantor too, including group companies whose guarantees are not honoured.",
+   "paras": [
+    "10(4)",
+    "10(5)"
+   ],
+   "due": "On refusal",
+   "priority": "High",
+   "quote": "In case the said guarantor refuses to comply with the demand made by the UCB, such guarantor shall also be considered for classification as a wilful defaulter by following the mechanism as set out in Paragraphs 5 and 6."
+  },
+  {
+   "title": "Report large defaulters to all CICs monthly",
+   "plain": "Send all credit information companies monthly lists of suit filed and doubtful or loss large defaulters of ₹1 crore and above, in Annex I.",
+   "paras": [
+    "11(1)",
+    "11(2)"
+   ],
+   "due": "Monthly",
+   "priority": "High",
+   "quote": "A UCB shall submit information in Annex I to all credit information companies (CICs) in respect of the large defaulters at monthly intervals"
+  },
+  {
+   "title": "Report wilful defaulters to all CICs monthly",
+   "plain": "Send all credit information companies monthly lists of suit filed and non-suit filed wilful defaulters in Annex II.",
+   "paras": [
+    "12(1)"
+   ],
+   "due": "Monthly",
+   "priority": "High",
+   "quote": "A UCB shall submit at monthly intervals, information in Annex II to all credit information companies in respect of the wilful defaulters"
+  },
+  {
+   "title": "Inform CICs of removals within 30 days",
+   "plain": "Tell all CICs within 30 days once the outstanding falls below ₹25 lakh, unless a compromise is only part paid.",
+   "paras": [
+    "12(2)"
+   ],
+   "due": "Within 30 days",
+   "priority": "High",
+   "quote": "The UCB shall inform all credit information companies the removal of the name of the wilful defaulter from the LWD, promptly and not later than thirty days, from the date when the outstanding amount falls below the threshold of ₹25 lakh or as notified by Reserve Bank of India from time to time, subject to Paragraph 13(2)."
+  },
+  {
+   "title": "Keep updating historical data after moving to Tier 1 or 2",
+   "plain": "A bank reclassified from Tier 3 or 4 to Tier 1 or 2 can no longer classify wilful defaulters but must keep updating data it reported.",
+   "paras": [
+    "12(3)"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "However, such UCB shall continue to furnish updates pertaining to historical data submitted by them to the CICs."
+  },
+  {
+   "title": "Remove compromised accounts only after full payment",
+   "plain": "Remove an account settled by compromise from the list only once the full compromise amount is paid.",
+   "paras": [
+    "13(1)",
+    "13(2)"
+   ],
+   "due": "On full payment",
+   "priority": "High",
+   "quote": "Any account included in LWD, where the UCB has entered into a compromise settlement with the borrower, shall be removed from the LWD only when the borrower has fully paid the compromise amount."
+  },
+  {
+   "title": "Investigate defaulted loans before transferring them",
+   "plain": "Before transferring a defaulted loan of ₹25 lakh or more, investigate wilful default, classify and report it first, and tell the transferee.",
+   "paras": [
+    "14(1)",
+    "14(2)",
+    "14(3)"
+   ],
+   "due": "Before transfer",
+   "priority": "High",
+   "quote": "Before transferring a defaulted loan with outstanding of ₹25 lakh and above, irrespective of its classification as NPA, to other transferees, a UCB shall internally conduct a comprehensive investigation from a wilful default perspective."
+  },
+  {
+   "title": "Keep reporting a transferred wilful default as transferee",
+   "plain": "As transferee, keep reporting until the balance plus the transferor's write-off falls below ₹25 lakh. A transfer is not a recovery.",
+   "paras": [
+    "14(4)",
+    "14(5)"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "Transfer of the defaulted loan shall not be treated as recovery for the purpose of calculating the threshold limit for classification as wilful defaulter and reporting to credit information companies, as the loan amount is not yet fully recovered."
+  },
+  {
+   "title": "Remove names after an IBC resolution changes control",
+   "plain": "Remove names from the list after an IBC plan with change of control or liquidation. Some bars still apply to the old promoters and directors.",
+   "paras": [
+    "15(1)",
+    "15(2)",
+    "15(3)"
+   ],
+   "due": "After the resolution plan",
+   "priority": "Medium",
+   "quote": "The penal measures detailed in Paragraph 7 (3) (ii) and (iii) shall continue to apply to the erstwhile promoter(s) / director(s) / guarantor(s) / persons who were in charge and responsible for the management of the affairs of the entity / business enterprise, and to the entities they are associated as a promoter or director or as one in charge and responsible for its management."
+  },
+  {
+   "title": "Report accurately, including director details and DIN",
+   "plain": "The bank is responsible for accurate reporting, cross-checking directors with the Registrar of Companies, giving full names and including DIN.",
+   "paras": [
+    "16",
+    "18"
+   ],
+   "due": "On each report",
+   "priority": "High",
+   "quote": "The responsibility for reporting correct information and also ensuring the accuracy of facts and figures rests with the reporting UCB."
+  },
+  {
+   "title": "Report guarantors who fail to honour guarantees",
+   "plain": "Report guarantors who do not pay when invoked as large or wilful defaulters in Annex I and II.",
+   "paras": [
+    "17"
+   ],
+   "due": "Monthly",
+   "priority": "Medium",
+   "quote": "A UCB shall report to credit information companies the details of guarantors who have failed to honour the commitments thereunder when invoked, as large defaulters / wilful defaulters, as the case may be."
+  },
+  {
+   "title": "Check the defaulter lists during credit appraisal",
+   "plain": "Check directors, guarantors and managers against the defaulter lists using DIN or PAN, and confirm identity from independent sources.",
+   "paras": [
+    "19(1)"
+   ],
+   "due": "At appraisal",
+   "priority": "High",
+   "quote": "While carrying out the credit appraisal, a UCB shall verify as to whether the name of any of the directors of a company / guarantors / persons in charge of the management of affairs of the entity appears in the list of large defaulters / LWD by way of reference to DIN / PAN, etc."
+  },
+  {
+   "title": "Monitor end use of funds",
+   "plain": "Monitor end use closely, take borrower certificates, put end-use measures in the loan policy, and do due diligence beyond CA certificates.",
+   "paras": [
+    "19(2)"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "A UCB shall closely monitor the end-use of funds and obtain certificates from borrowers certifying that the funds have been utilised for the purpose for which they were obtained."
+  },
+  {
+   "title": "Act against negligent auditors of borrowers",
+   "plain": "Consider complaints to NFRA or ICAI against negligent borrower auditors and forward them to RBI and IBA after a hearing.",
+   "paras": [
+    "20(1)",
+    "20(2)"
+   ],
+   "due": "As needed",
+   "priority": "Medium",
+   "quote": "Before reporting to the Reserve Bank and IBA, lenders shall satisfy themselves of the involvement of concerned auditors and also provide them with an opportunity of being heard."
+  },
+  {
+   "title": "Consider a forensic audit above the Board threshold",
+   "plain": "Consider commissioning a forensic audit for accounts above the threshold set in the Board policy.",
+   "paras": [
+    "20(6)"
+   ],
+   "due": "As needed",
+   "priority": "Medium",
+   "quote": "Depending upon the nature of the borrowers' acts underlying the wilful default and the quality of evidence available with the lenders in the normal course, the lender shall consider commissioning a forensic audit of the affairs of the borrowers and their books of accounts, in respect of accounts with an outstanding above a threshold fixed by the board approved policy of the lender."
+  },
+  {
+   "title": "Report negligent third parties to IBA",
+   "plain": "Forward details of third parties who were negligent or helped the wilful default to IBA, after a hearing.",
+   "paras": [
+    "21(2)",
+    "21(3)"
+   ],
+   "due": "As needed",
+   "priority": "Medium",
+   "quote": "The lender shall forward the details of these third parties to the Indian Banks' Association (IBA) for records, regardless of the membership status of the lender with the IBA."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "This direction is issued under sections 21 and 35A read with section 56 of the Banking Regulation Act, 1949 and section 11 of the Credit Information Companies (Regulation) Act, 2005, so a failure to follow it can lead to action by RBI under those Acts.",
+   "paras": [
+    "Preamble"
+   ]
+  },
+  {
+   "text": "A wilful defaulter and its associated entities get no additional credit until one year after removal from the list, and no finance for new ventures for five years.",
+   "paras": [
+    "7(3)"
+   ]
+  },
+  {
+   "text": "Where borrowers falsely certify end use of funds, the bank should consider legal proceedings, including criminal proceedings.",
+   "paras": [
+    "19(2)(i)"
+   ]
+  },
+  {
+   "text": "Penalties and proceedings for breaches of the repealed instructions continue as if they had not been repealed.",
+   "paras": [
+    "22(2)"
+   ]
+  }
+ ]
+}

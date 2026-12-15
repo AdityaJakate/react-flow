@@ -1,0 +1,488 @@
+{
+ "code": "md-13030",
+ "summary": [
+  "This direction sets how much capital urban co-operative banks must hold and how they measure it.",
+  "Banks need a minimum net worth of ₹2 crore or ₹5 crore by tier, reached in steps by March 31, 2028, and a capital ratio of 9 per cent for Tier 1 banks and 12 per cent for Tiers 2 to 4.",
+  "It defines Tier 1 and Tier 2 capital, the rules for issuing perpetual preference shares, perpetual debt, Tier 2 preference shares and subordinated bonds, and the risk weights for credit and market risk.",
+  "It also covers share linking to loans, refunds of share capital, investor protection for capital instruments and the annual capital return."
+ ],
+ "whatChanged": "Updated as on June 16, 2026. From June 16, 2026, exposures guaranteed under the Emergency Credit Line Guarantee Scheme (ECLGS) 5.0 carry a zero risk weight on 75 per cent of the guaranteed portion, the part expected to be settled within thirty days of invocation. The rest follows the usual risk weights.",
+ "obligations": [
+  {
+   "title": "Hold the minimum net worth",
+   "plain": "Tier 1 banks in a single district need ₹2 crore of net worth and all others ₹5 crore, with half reached by March 31, 2026 and all by March 31, 2028.",
+   "paras": [
+    "6"
+   ],
+   "due": "By March 31, 2028",
+   "priority": "High",
+   "quote": "Such a UCB shall achieve at least 50 per cent of the applicable minimum net worth on or before March 31, 2026 and the entire stipulated minimum net worth on or before March 31, 2028."
+  },
+  {
+   "title": "Exclude provisions and debt instruments from net worth",
+   "plain": "Net worth leaves out perpetual debt, Tier 2 debt and preference shares, and all general or specific provisions.",
+   "paras": [
+    "7"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "(3) No general or specific provisions shall be included in computation of net worth."
+  },
+  {
+   "title": "Keep paid-up capital and reserves of at least ₹1 lakh",
+   "plain": "No co-operative bank may carry on banking unless paid-up capital and reserves total at least one lakh rupees.",
+   "paras": [
+    "8"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "In terms of the provisions contained in section 11 read with section 56 of the BR Act, 1949, no co-operative bank shall commence or carry on banking business unless the aggregate value of its paid-up capital and reserves is not less than one lakh of rupees."
+  },
+  {
+   "title": "Maintain the minimum CRAR",
+   "plain": "Tier 1 banks keep a capital ratio of at least 9 per cent and Tier 2 to 4 banks at least 12 per cent, on an ongoing basis.",
+   "paras": [
+    "9"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "(2) A UCB in Tiers 2 to 4 shall maintain a minimum CRAR of 12 per cent on an ongoing basis."
+  },
+  {
+   "title": "Cap Tier 2 capital at Tier 1",
+   "plain": "Tier 2 capital counts only up to 100 per cent of Tier 1 capital.",
+   "paras": [
+    "10"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The total of Tier 2 capital shall be limited upto a maximum of 100 per cent of total Tier 1 capital for the purpose of compliance with CRAR norms."
+  },
+  {
+   "title": "Count revaluation reserves only under strict conditions",
+   "plain": "Revaluation reserves count at a 55 per cent discount, only if the property is saleable, valued by two independent valuers at least every three years, and not qualified by auditors.",
+   "paras": [
+    "11(x)"
+   ],
+   "due": "At least every three years",
+   "priority": "Medium",
+   "quote": "Revaluation reserves which do not qualify as Tier 1 capital shall also not qualify as Tier 2 capital."
+  },
+  {
+   "title": "Charge loan loss provisions to profit and loss",
+   "plain": "From 2024-25, charge all asset quality provisions as an expense, not as an appropriation to the bad debt reserve.",
+   "paras": [
+    "11 Note (2)"
+   ],
+   "due": "Each accounting period",
+   "priority": "High",
+   "quote": "(i) With effect from the FY 2024-25, all provisions as per Income Recognition, Asset Classification and Provisioning (IRACP) norms, whether accounted for under the head ‘BDDR’ or any other head of account, shall be charged as an expense to the Profit and Loss Account in the accounting period in which they are recognised."
+  },
+  {
+   "title": "Deduct intangibles and losses from Tier 1",
+   "plain": "Deduct intangible assets, losses, provision shortfalls, wrongly booked NPA income, subordinated AIF units and any outstanding default loss guarantee.",
+   "paras": [
+    "11 Note (6)"
+   ],
+   "due": "Each reporting date",
+   "priority": "High",
+   "quote": "(i) Amount of intangible assets, losses in current year and those brought forward from previous periods, deficit in NPA provisions, income wrongly recognised on NPAs, provision required for liability devolved on a bank, etc., shall be deducted from Tier 1 Capital."
+  },
+  {
+   "title": "Get RBI approval before issuing PNCPS",
+   "plain": "Perpetual preference shares need prior RBI approval through Pravaah with a Chartered Accountant's certificate.",
+   "paras": [
+    "12"
+   ],
+   "due": "Before issue",
+   "priority": "High",
+   "quote": "A certificate from a Chartered Accountant to the effect that the terms of the offer document are in compliance with these instructions shall also be submitted along with the application."
+  },
+  {
+   "title": "Cap PNCPS and perpetual debt at 35 per cent of Tier 1",
+   "plain": "PNCPS, PDI and IPDI together may not exceed 35 per cent of Tier 1 capital.",
+   "paras": [
+    "12"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The outstanding amount of PNCPS and PDI along with outstanding IPDI shall not exceed 35 per cent of total Tier 1 Capital at any point of time."
+  },
+  {
+   "title": "Call PNCPS only after ten years and with RBI approval",
+   "plain": "No put or step-up options; a call option only after ten years with RBI's prior approval.",
+   "paras": [
+    "12"
+   ],
+   "due": "At call",
+   "priority": "Medium",
+   "quote": "(i) PNCPS shall not be issued with a 'put option' or 'step up option'."
+  },
+  {
+   "title": "Pay PNCPS dividends only when capital allows",
+   "plain": "Pay dividends only from current profits, when CRAR stays above the minimum and there is no accumulated loss. Missed dividends are not carried forward.",
+   "paras": [
+    "12"
+   ],
+   "due": "Each dividend",
+   "priority": "High",
+   "quote": "(ii) The dividend shall not be cumulative, i.e., dividend missed in a year shall not be paid in subsequent years even if adequate profit is available and the level of CRAR conforms to the regulatory minimum."
+  },
+  {
+   "title": "Report any missed or reduced PNCPS dividend",
+   "plain": "Report every non-payment or reduced payment of dividend to RBI's supervision and regulation departments.",
+   "paras": [
+    "12"
+   ],
+   "due": "On each instance",
+   "priority": "Medium",
+   "quote": "(iii) All instances of non-payment of dividend / payment of dividend at a rate less than that specified shall be reported by the issuing UCB"
+  },
+  {
+   "title": "Report capital raised after a PNCPS issue",
+   "plain": "Send RBI details and the offer document soon after the issue completes.",
+   "paras": [
+    "12"
+   ],
+   "due": "Soon after issue",
+   "priority": "Medium",
+   "quote": "giving details of the capital raised, including the terms and conditions of the issue together with a copy of the Prospectus / Offer Document, soon after the issue is completed."
+  },
+  {
+   "title": "Do not finance or hold bank PNCPS",
+   "plain": "No loans to buy own or other banks' PNCPS, no investment in other banks' PNCPS and no advances against them.",
+   "paras": [
+    "12"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "A UCB shall not grant any loan or advance to any person for purchasing its own PNCPS or the PNCPS of other banks."
+  },
+  {
+   "title": "Cap perpetual debt at 15 per cent of Tier 1",
+   "plain": "PDI counts in Tier 1 only up to 15 per cent of Tier 1 capital, unless RBI allows more under a revival plan.",
+   "paras": [
+    "13"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "(i) The amount of PDI reckoned for Tier 1 Capital shall not exceed 15 per cent of total Tier 1 capital"
+  },
+  {
+   "title": "Stop PDI interest when capital is short",
+   "plain": "PDI carries a lock-in clause: no interest is payable while the capital ratio is below the minimum or would fall below it. Interest is not cumulative.",
+   "paras": [
+    "13"
+   ],
+   "due": "Each interest date",
+   "priority": "High",
+   "quote": "(iii) The interest shall not be cumulative."
+  },
+  {
+   "title": "Report every use of the PDI lock-in clause",
+   "plain": "Report each time the lock-in clause is invoked to RBI's supervision and regulation departments.",
+   "paras": [
+    "13"
+   ],
+   "due": "On each instance",
+   "priority": "Medium",
+   "quote": "(iv) All instances of invocation of the lock-in-clause shall be reported by the issuing UCB"
+  },
+  {
+   "title": "Do not finance or hold bank PDI",
+   "plain": "No loans to buy own or other banks' PDI, no investment in other banks' PDI except under a revival plan, and no advances against PDI.",
+   "paras": [
+    "13"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "A UCB shall not grant any loan or advance to any person for purchasing its PDI or PDI of other banks."
+  },
+  {
+   "title": "Count general provisions in Tier 2 only up to 1.25 per cent",
+   "plain": "General provisions and loss reserves count as Tier 2 only after all known losses are provided for, and only up to 1.25 per cent of risk weighted assets.",
+   "paras": [
+    "14"
+   ],
+   "due": "Each reporting date",
+   "priority": "High",
+   "quote": "Such provisions, which are considered for inclusion in Tier 2 Capital, shall be admitted up to 1.25 per cent of total RWAs."
+  },
+  {
+   "title": "Use floating provisions for one purpose only",
+   "plain": "Floating provisions may net off gross NPAs or count in Tier 2, but not both.",
+   "paras": [
+    "14"
+   ],
+   "due": "Each reporting date",
+   "priority": "Medium",
+   "quote": "Additional general provisions (floating provisions) for bad debts, i.e., provisions not earmarked for any specific loan impairments (NPAs) may be used either for netting off of gross NPAs or for inclusion in Tier 2 Capital within the overall ceiling of 1.25 per cent of total RWAs but shall not be used on both counts."
+  },
+  {
+   "title": "Get RBI approval before issuing Tier 2 preference shares",
+   "plain": "PCPS, RNCPS and RCPS need prior RBI approval through Pravaah with a Chartered Accountant's certificate, a minimum maturity of ten years and no put or step-up option.",
+   "paras": [
+    "15"
+   ],
+   "due": "Before issue",
+   "priority": "High",
+   "quote": "(i) These instruments shall not be issued with a 'put option' or 'step up option'."
+  },
+  {
+   "title": "Pay Tier 2 preference coupons only when capital allows",
+   "plain": "Coupons are payable only if the capital ratio stays above the minimum and the bank has no net loss.",
+   "paras": [
+    "15"
+   ],
+   "due": "Each coupon date",
+   "priority": "High",
+   "quote": "(b) the impact of such payment does not result in a UCB’s CRAR falling below or remaining below the minimum regulatory requirement."
+  },
+  {
+   "title": "Report missed or reduced Tier 2 preference coupons",
+   "plain": "Report every non-payment or reduced payment of interest on these instruments to RBI.",
+   "paras": [
+    "15"
+   ],
+   "due": "On each instance",
+   "priority": "Medium",
+   "quote": "(iv) All instances of non-payment of interest or payment of interest at a rate lesser than the specified rate shall be reported by the issuing UCB"
+  },
+  {
+   "title": "Redeem Tier 2 preference shares only with RBI approval",
+   "plain": "RNCPS and RCPS cannot be redeemed at the holder's initiative, and redemption at maturity needs RBI approval and adequate capital.",
+   "paras": [
+    "15"
+   ],
+   "due": "At maturity",
+   "priority": "High",
+   "quote": "RNCPS and RCPS shall not be redeemable at the initiative of the holder."
+  },
+  {
+   "title": "Apply the progressive discount to redeemable instruments",
+   "plain": "Redeemable preference shares and subordinated bonds count at a growing discount over their last five years, reaching 100 per cent in the final year.",
+   "paras": [
+    "15",
+    "16"
+   ],
+   "due": "Each reporting date",
+   "priority": "Medium",
+   "quote": "The Redeemable Preference Shares (both cumulative and non-cumulative) shall be subjected to progressive discount for capital adequacy purposes over the last five years of their tenor"
+  },
+  {
+   "title": "Do not finance or hold bank Tier 2 preference shares",
+   "plain": "No loans to buy them, no investment in other banks' issues, and no advances against them.",
+   "paras": [
+    "15"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "A UCB shall not invest in Tier 2 preference shares issued by other banks and shall not grant advances against the security of Tier 2 preference shares issued by them or other banks."
+  },
+  {
+   "title": "Issue subordinated bonds only if eligible or with approval",
+   "plain": "A bank may issue long term subordinated bonds without permission only if it meets the capital, NPA, profit, CRR/SLR, board and core banking tests; otherwise it needs RBI approval.",
+   "paras": [
+    "16"
+   ],
+   "due": "Before issue",
+   "priority": "High",
+   "quote": "(ii) Prior permission of the Reserve Bank is required for a UCB which does not comply with the above criteria."
+  },
+  {
+   "title": "Cap subordinated bonds at 50 per cent of Tier 1",
+   "plain": "Subordinated bonds and outstanding long term deposits count in Tier 2 only up to 50 per cent of Tier 1, with a minimum maturity of ten years.",
+   "paras": [
+    "16"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The amount of LTSB eligible to be reckoned as Tier 2 Capital shall be limited to 50 per cent of total Tier 1 Capital."
+  },
+  {
+   "title": "Redeem subordinated bonds only with RBI approval",
+   "plain": "Repayment at maturity needs prior approval of RBI's Department of Regulation.",
+   "paras": [
+    "16"
+   ],
+   "due": "At maturity",
+   "priority": "High",
+   "quote": "Redemption / repayment at maturity shall be made only with the prior approval of the Department of Regulation, Reserve Bank."
+  },
+  {
+   "title": "Do not finance or hold bank subordinated bonds",
+   "plain": "No loans to buy them, no investment in other banks' bonds and no advances against them.",
+   "paras": [
+    "16"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "A UCB shall not grant any loan or advance to any person for purchasing its LTSB or LTSB of other banks."
+  },
+  {
+   "title": "Apply the prescribed risk weights",
+   "plain": "Compute risk weighted assets by applying RBI's risk weights to on-balance sheet exposures and credit conversion factors to off-balance sheet items.",
+   "paras": [
+    "17"
+   ],
+   "due": "Each reporting date",
+   "priority": "High",
+   "quote": "RWAs is calculated by multiplying assigned risk-weights to (a) on balance sheet exposure and (b) credit equivalent of off-balance sheet exposure."
+  },
+  {
+   "title": "Hold capital against repo lending in corporate bonds",
+   "plain": "A bank lending funds in a corporate bond repo provides for counterparty risk at the loan or investment risk weight.",
+   "paras": [
+    "17"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "A UCB which is a lender of funds in the repo transaction is required to provide counter-party credit risk corresponding to the risk weight for such exposure as applicable to the loan / investment exposure."
+  },
+  {
+   "title": "Net only under valid bilateral netting contracts",
+   "plain": "Netting of forex and similar contracts needs a single legal obligation and reasoned legal opinions, and contracts with walkaway clauses do not qualify.",
+   "paras": [
+    "17"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "(iv) Contracts containing walkaway clauses shall not be eligible for netting for the purpose of calculating capital requirements under these guidelines."
+  },
+  {
+   "title": "Apply zero risk weight to credit guarantee schemes only within their limits",
+   "plain": "Exposures guaranteed under CGTMSE, CRGFTLIH and NCGTC schemes get zero risk weight only up to the maximum permissible claim; first-loss portions are deducted from capital.",
+   "paras": [
+    "17"
+   ],
+   "due": "Each reporting date",
+   "priority": "Medium",
+   "quote": "In case of a portfolio-level guarantee, effective from April 1, 2023, the extent of exposure subjected to first loss absorption by the MLI, if any, shall be subjected to full capital deduction and the residual exposure shall be subjected to risk weight as applicable to the counterparty in terms of extant regulations, on a pro rata basis."
+  },
+  {
+   "title": "Add the market risk weight on investments",
+   "plain": "Banks without an AD Category I licence add a 2.5 per cent risk weight on investments, a 100 per cent risk weight on forex and gold open positions, and build up the investment fluctuation reserve.",
+   "paras": [
+    "19"
+   ],
+   "due": "Each reporting date",
+   "priority": "High",
+   "quote": "To account for capital requirement for market risk, a UCB shall assign an additional risk weight of 2.5 per cent on investments."
+  },
+  {
+   "title": "Maintain market risk capital daily if an AD Category I bank",
+   "plain": "Authorised dealers must hold market risk capital continuously, at the close of each business day, and control intra-day exposures.",
+   "paras": [
+    "20"
+   ],
+   "due": "Daily",
+   "priority": "High",
+   "quote": "A UCB shall maintain strict risk management systems to monitor and control intra-day exposures to market risk."
+  },
+  {
+   "title": "Mark trading positions to market daily",
+   "plain": "Authorised dealers mark their trading book to market every day for the market risk charge.",
+   "paras": [
+    "20"
+   ],
+   "due": "Daily",
+   "priority": "Medium",
+   "quote": "Since a UCB shall maintain capital for market risk on an ongoing basis, it shall mark to market its trading positions on a daily basis."
+  },
+  {
+   "title": "Use the standardised duration method",
+   "plain": "Authorised dealers compute the general market risk charge using the standardised duration method.",
+   "paras": [
+    "20"
+   ],
+   "due": "Each reporting date",
+   "priority": "Medium",
+   "quote": "A UCB shall adopt the standardised duration method to arrive at the capital charge."
+  },
+  {
+   "title": "Report market risk capital each quarter",
+   "plain": "Authorised dealers send market risk data as on the last day of each calendar quarter to RBI's Regional Office, using the prescribed format.",
+   "paras": [
+    "20"
+   ],
+   "due": "Quarterly",
+   "priority": "Medium",
+   "quote": "A UCB shall furnish data in the above format as on the last day of each calendar quarter to the Regional Office of the Reserve Bank."
+  },
+  {
+   "title": "Link borrowers' shareholdings to their loans",
+   "plain": "Borrowing members hold shares of 5 per cent of unsecured loans and 2.5 per cent of secured loans, with a phased option for small enterprises, capped at 5 per cent of the bank's paid-up capital.",
+   "paras": [
+    "23",
+    "24"
+   ],
+   "due": "At disbursement",
+   "priority": "Medium",
+   "quote": "(ii) 2.5 per cent of the borrowings, in case of secured borrowings."
+  },
+  {
+   "title": "Keep a Board policy if share linking is made discretionary",
+   "plain": "Banks meeting the minimum capital ratio and a Tier 1 ratio of 5.5 per cent may relax share linking, but only under a Board-approved, transparent and non-discriminatory policy.",
+   "paras": [
+    "25"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "Such a UCB shall have a Board-approved policy on share-linking to borrowing norms which shall be implemented in a transparent, consistent, and non-discriminatory manner."
+  },
+  {
+   "title": "Refund share capital only when capital allows",
+   "plain": "Refunds to members or heirs are allowed only if the bank meets the minimum capital ratio and the refund does not push it below.",
+   "paras": [
+    "27"
+   ],
+   "due": "On each refund",
+   "priority": "High",
+   "quote": "(ii) Such refund does not result in the CRAR of the bank falling below the minimum regulatory CRAR applicable to a bank"
+  },
+  {
+   "title": "Do not benchmark capital instruments to the bank's deposit rate",
+   "plain": "Floating rate capital instruments may not use the bank's own fixed deposit rate as their benchmark.",
+   "paras": [
+    "28"
+   ],
+   "due": "At issue",
+   "priority": "Medium",
+   "quote": "(i) For floating rate instruments, a bank shall not use its fixed deposit rate as benchmark."
+  },
+  {
+   "title": "Tell investors capital instruments are not deposits",
+   "plain": "State in bold that these instruments differ from fixed deposits and are not covered by deposit insurance, and take the investor's sign-off on the application form.",
+   "paras": [
+    "28"
+   ],
+   "due": "At issue",
+   "priority": "High",
+   "quote": "(iii) A UCB shall ensure that all the publicity material / offer document, application form and other communication with the investor shall clearly state in bold letters (Arial font, size 14, equivalent size in English / Vernacular version) how a PNCPS / PCPS / RNCPS / RCPS / PDI / LTSB, as the case may be, is different from a fixed deposit, and that these instruments are not covered by deposit insurance."
+  },
+  {
+   "title": "File the annual capital adequacy return",
+   "plain": "Send RBI's Regional Office the annual return on capital funds, risk weighted assets and the capital ratio, signed by two authorised officials.",
+   "paras": [
+    "29"
+   ],
+   "due": "Annually",
+   "priority": "High",
+   "quote": "The returns shall be signed by two officials who are authorized to sign the statutory returns submitted to the Reserve Bank."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "RBI issued this direction under Section 35A read with Section 56 of the Banking Regulation Act, 1949, so a breach can lead to supervisory action and penalties under that Act.",
+   "paras": [
+    "Preamble"
+   ]
+  },
+  {
+   "text": "Penalties and liabilities incurred under the repealed earlier instructions continue and can still be enforced.",
+   "paras": [
+    "31"
+   ]
+  }
+ ]
+}

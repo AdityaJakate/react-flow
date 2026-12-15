@@ -1,0 +1,378 @@
+{
+ "code": "md-13011",
+ "summary": [
+  "This direction gathers many smaller rules for urban co-operative banks in one place, from unclaimed deposits and donations to the bank's name, staff leave and leaving the Banking Regulation Act.",
+  "It applies to urban co-operative banks, meaning primary co-operative banks, and has been in force since November 28, 2025.",
+  "Deposits and balances left unclaimed or inoperative for ten years or more must be moved, with interest, to RBI's Depositor Education and Awareness (DEA) Fund through e-Kuber, and repaid to customers who later claim them.",
+  "Monthly, half-yearly and annual DEA Fund returns, audited and signed, must reach RBI on fixed timelines, and records of transferred accounts must be kept permanently.",
+  "Donations are capped at one per cent of the previous year's published profit, or two per cent counting national and government funds, and a bank carrying accumulated losses cannot donate at all.",
+  "A change of name needs RBI's no objection before the Registrar approves it, and the full licensed name, with the words co-operative bank, must appear wherever an abbreviation or logo is used.",
+  "A bank with negative net worth can propose a financial restructuring, and a bank that wants to stop being a bank must stop non-member deposits and apply to RBI to be notified as a non-banking institution."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Have a Board-approved mandatory leave policy",
+   "plain": "Keep a Board-approved mandatory leave policy, use it to list sensitive positions, and review both from time to time.",
+   "paras": [
+    "6",
+    "49"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "A bank shall have a Board-approved policy for ‘Mandatory Leave’ as specified in paragraph 49 of these Directions and the same shall be periodically reviewed and updated."
+  },
+  {
+   "title": "Transfer unclaimed amounts to the DEA Fund with interest",
+   "plain": "Move balances not operated or claimed for ten years or more, including interest accrued to the transfer date, to the DEA Fund.",
+   "paras": [
+    "8",
+    "9"
+   ],
+   "due": "Each month",
+   "priority": "High",
+   "quote": "A bank shall transfer to the Fund the entire amount as specified in the above paragraph, including the accrued interest that the bank would have been required to pay to the customer / depositor as on the date of transfer to the Fund."
+  },
+  {
+   "title": "Use the monthly transfer window",
+   "plain": "Transfer the amounts falling due each month through e-Kuber during the last five working days of the next month, with only one transfer a month. A non-member bank sends the money to its sponsor bank in good time.",
+   "paras": [
+    "17",
+    "18(1)"
+   ],
+   "due": "Last five working days of each month",
+   "priority": "High",
+   "quote": "A bank shall ensure correctness of the amount and transfer unclaimed amounts / deposits to the Fund through e-Kuber during the last five working days of every month."
+  },
+  {
+   "title": "Repay claimants first, then claim from the Fund",
+   "plain": "When a customer or legal heir asks for money already moved to the Fund, pay them with interest and then claim refund from the Fund, after doing KYC checks.",
+   "paras": [
+    "11",
+    "19(1)",
+    "19(6)"
+   ],
+   "due": "On each claim",
+   "priority": "High",
+   "quote": "a bank shall repay the customer / depositor, along with interest if applicable, and lodge a claim for refund from the Fund for an equivalent amount paid to the customer / depositor."
+  },
+  {
+   "title": "Pay DEA interest at the rate RBI sets",
+   "plain": "Pay claimants simple interest on transferred interest-bearing deposits at 3 per cent a year from May 11, 2021, after 4 per cent up to June 30, 2018 and 3.5 per cent up to May 10, 2021.",
+   "paras": [
+    "12",
+    "13"
+   ],
+   "due": "On each claim",
+   "priority": "Medium",
+   "quote": "A bank shall calculate the interest payable (by a bank to its depositors / claimants) on principal amount of unclaimed interest bearing deposits transferred to the Fund at the rate of 4 percent per annum up to June 30, 2018, 3.5 percent w.e.f. July 1, 2018 up to May 10, 2021 and at 3 percent with effect from May 11, 2021 till the time of payment to the depositor / claimant."
+  },
+  {
+   "title": "Register on e-Kuber and name authorised signatories",
+   "plain": "Register under the DEA Fund module of e-Kuber, directly or through a sponsor bank, and name up to 10 officers to operate the Fund account jointly, sending RBI the full updated list with specimen signatures whenever it changes.",
+   "paras": [
+    "15",
+    "16"
+   ],
+   "due": "If not already registered",
+   "priority": "Medium",
+   "quote": "A bank shall designate up to a maximum of 10 officers as authorised signatories to operate the bank’s DEA Fund account jointly, who shall be responsible for authorising the applicable returns under the DEA Fund Scheme."
+  },
+  {
+   "title": "Submit one consolidated claim in the claim window",
+   "plain": "Lodge refund claims from the Fund in e-Kuber during the first 10 working days of the month, one claim a month, and send the signed and audited Form II within three working days.",
+   "paras": [
+    "18(2)",
+    "19(2)"
+   ],
+   "due": "First 10 working days of each month",
+   "priority": "Medium",
+   "quote": "A bank shall ensure correctness of the amount and submit claim from the Fund in e-Kuber system during the first 10 working days of every month."
+  },
+  {
+   "title": "Run maker-checker and report errors at once",
+   "plain": "Have an internal procedure with maker-checker on all Fund entries, and report any error to RBI immediately with its cause, the new controls and an assurance it will not recur.",
+   "paras": [
+    "20",
+    "21"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "Accordingly, the bank shall implement a Maker-Checker process to verify all deposit and claim entries for processing the entries."
+  },
+  {
+   "title": "Confirm the monthly Form I and report mismatches in two weeks",
+   "plain": "Check the Form I that e-Kuber generates each month and confirm it online. If the balances do not match, send a signed and audited rectification form within two weeks of finding the difference.",
+   "paras": [
+    "22(1)",
+    "22(2)"
+   ],
+   "due": "Each month",
+   "priority": "Medium",
+   "quote": "then it shall bring the same to the notice of RBI by submitting the relevant rectification form duly signed by the two authorised officials and certified by the bank’s auditors (internal / concurrent), by post and/or email, within two weeks from identification of such discrepancy"
+  },
+  {
+   "title": "Prepare the half-yearly reconciliation certificate",
+   "plain": "At the end of March and September, prepare Form III showing the general ledger tallies with the Fund account, signed by two senior officers and the auditors, within one month.",
+   "paras": [
+    "22(3)"
+   ],
+   "due": "By April 30 and October 31",
+   "priority": "Medium",
+   "quote": "This certificate shall be prepared and completed with auditor(s) certification within a period of one month from the end of every half-year, i.e., April 30 and October 31 respectively."
+  },
+  {
+   "title": "File the statutory auditor's annual certificate",
+   "plain": "Send the annual certificate on amounts due, with the auditor's UDIN and even if nil, within one month of the statutory audit and no later than September 30.",
+   "paras": [
+    "22(4)"
+   ],
+   "due": "By September 30 each year",
+   "priority": "Medium",
+   "quote": "A bank shall furnish the AC, even if it is a ‘NIL’ return, to the RBI within the above stipulated period."
+  },
+  {
+   "title": "Disclose unclaimed amounts in the accounts",
+   "plain": "Show unclaimed liabilities and the amounts transferred to the Fund in the financial statements or the notes to accounts.",
+   "paras": [
+    "23"
+   ],
+   "due": "Each financial year",
+   "priority": "Medium",
+   "quote": "A bank shall disclose all unclaimed liabilities (where amount due has been transferred to Fund as also the amounts transferred to Fund in its financial statements and / or under the Notes to Accounts"
+  },
+  {
+   "title": "Get all Fund entries audited",
+   "plain": "Have every Fund entry audited before and after submission, and keep customer-wise details checked by the concurrent auditors on the day of each transfer.",
+   "paras": [
+    "24",
+    "25"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "A bank shall ensure all entries related to Fund are audited pre and post submission, signed by both authorised signatories and the bank’s auditors (internal / concurrent)."
+  },
+  {
+   "title": "Keep DEA Fund records permanently",
+   "plain": "Keep records of accounts transferred to the Fund permanently, and records of refunded accounts for at least five years after the refund.",
+   "paras": [
+    "26"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "a bank shall preserve records or documents containing details of all accounts and transactions, including deposit accounts in respect of which amounts are required to be credited to the Fund permanently"
+  },
+  {
+   "title": "Use currency futures only to hedge",
+   "plain": "A bank that is an Authorised Dealer Category I or II may trade currency futures on SEBI-recognised exchanges only as a client and only to hedge its own exposures.",
+   "paras": [
+    "30"
+   ],
+   "due": "Ongoing",
+   "priority": "Low",
+   "quote": "only for the purpose of hedging its underlying exposures."
+  },
+  {
+   "title": "Hold camps for periodic KYC updation",
+   "plain": "Run camps and campaigns for periodic KYC updation, especially in rural and semi-urban branches and branches with many pending updates, and help reactivate such accounts.",
+   "paras": [
+    "31"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "The banks are advised to organize camps and launch intensive campaigns, including special camps, focusing on periodic updation of KYC, especially in rural and semi-urban branches and branches having large pendency in periodic updation of KYC."
+  },
+  {
+   "title": "Get RBI's no objection before changing the bank's name",
+   "plain": "Ask the RBI Regional Office for a no objection certificate with valid reasons and the General Body's approval, then get the Registrar's approval and send RBI the documents listed, even when a government notification causes the change.",
+   "paras": [
+    "32",
+    "33",
+    "34",
+    "35"
+   ],
+   "due": "Before any change of name",
+   "priority": "Medium",
+   "quote": "A bank desirous of change in its name shall approach the concerned Regional Office (DoR, Central Office in case of banks coming under the purview of Mumbai Office) of RBI for grant of no objection certificate (NOC), clearly stating the reason(s) for such change"
+  },
+  {
+   "title": "Use only the name in the banking licence",
+   "plain": "Do not display or operate under a new name until the banking licence is changed, and always display the name exactly as in the licence.",
+   "paras": [
+    "36"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "Further, the displayed name of the bank shall be strictly as per the name in its banking licence."
+  },
+  {
+   "title": "Show the full name with any abbreviation or logo",
+   "plain": "Wherever an abbreviation or logo is used, also show the full licensed name in a font at least as large, with the words co-operative bank displayed prominently.",
+   "paras": [
+    "37"
+   ],
+   "due": "Ongoing",
+   "priority": "Low",
+   "quote": "A bank may use abbreviations / abridged name / logo etc., so long as the full name as appearing in the banking licence is also shown along with such abbreviated / abridged names in all publicity material / stationery."
+  },
+  {
+   "title": "Block dealings with the Patna High Court defaulted companies",
+   "plain": "Allow no money transactions for the 918 companies declared defaulted by the Patna High Court, listed in Annex XI.",
+   "paras": [
+    "38"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "A bank shall ensure that no money transaction of the company(ies), declared as 'defaulted companies' by the Hon'ble Patna High Court vide its order dated April 10, 2007, be permitted."
+  },
+  {
+   "title": "Do not cite the April 2018 circular set aside by the Supreme Court",
+   "plain": "Do not cite or quote RBI's circular of April 6, 2018, which the Supreme Court set aside on March 4, 2020, but keep doing customer due diligence under the KYC, AML and FEMA rules.",
+   "paras": [
+    "39"
+   ],
+   "due": "Ongoing",
+   "priority": "Low",
+   "quote": "A bank shall not cite or quote from the RBI circular dated April 06, 2018 as it was set aside by the Hon'ble Supreme Court on March 04, 2020 in the matter of Writ Petition (Civil) No.528 of 2018 (Internet and Mobile Association of India v. Reserve Bank of India) and is, therefore, not valid from the date of the Supreme Court judgement."
+  },
+  {
+   "title": "Mahila banks: keep membership mainly women",
+   "plain": "A Mahila bank enrols men only as nominal members standing surety for borrowers, and firms or companies only if women hold most of the shares. If it meets the general entry point capital norms, men can be up to 25 per cent of regular members.",
+   "paras": [
+    "40",
+    "41"
+   ],
+   "due": "Ongoing",
+   "priority": "Low",
+   "quote": "A Mahila bank shall not enrol male members as ‘A’ category or nominal members except as nominal members for the purpose of standing as sureties for the borrowers from the bank."
+  },
+  {
+   "title": "Get RBI permission to hold shares in societies outside your area",
+   "plain": "Do not contribute to the share capital of a co-operative society outside your area of operation without RBI's permission, apart from the exceptions in Section 19.",
+   "paras": [
+    "42"
+   ],
+   "due": "Before investing",
+   "priority": "Low",
+   "quote": "Subject to the exceptions provided under Section 19 of the Act (AACS), a bank shall not, except with the permission of RBI, contribute to the share capital of a society if it is situated outside its area of operation."
+  },
+  {
+   "title": "Keep donations within one per cent of profit",
+   "plain": "Keep normal donations in a year within one per cent of the previous year's published profit, and within two per cent including national and government funds. A bank with accumulated losses makes no donations, whatever its charity fund holds.",
+   "paras": [
+    "43"
+   ],
+   "due": "Each financial year",
+   "priority": "Medium",
+   "quote": "Normal donations made during a year by a bank, in aggregate, shall be restricted to a ceiling of one per cent of the published profits of the bank for the previous year."
+  },
+  {
+   "title": "No donations to trusts linked to directors",
+   "plain": "Give no donations to trusts or institutions where directors or their relatives hold positions or have an interest, even within the ceiling.",
+   "paras": [
+    "44"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "A bank is prohibited from giving donations to trusts and institutions, where directors, and / or their relatives hold positions or are interested, even within the permissible ceiling specified in paragraph 43 above."
+  },
+  {
+   "title": "Do not take deposits for private financiers",
+   "plain": "Refuse arrangements where deposit receipts are issued in favour of a private financier's clients or where those clients are authorised to collect the deposits.",
+   "paras": [
+    "46"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "A bank shall not accept deposits at the instance of private financiers / unincorporated bodies under any arrangement which provides for either the issue of deposit receipts favouring the clients of private financiers or the giving of authority by power of attorney, nomination or otherwise for such clients to receive such deposits at maturity."
+  },
+  {
+   "title": "Stay away from prize chits and lotteries",
+   "plain": "Do not take part in prize chit schemes or associate in any way with lottery schemes.",
+   "paras": [
+    "47",
+    "48"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "A bank shall not associate itself directly or indirectly with lottery schemes of organisations of any description."
+  },
+  {
+   "title": "Send sensitive staff on surprise mandatory leave",
+   "plain": "Send staff in sensitive positions on unannounced leave of at least 10 working days in one spell every year.",
+   "paras": [
+    "49",
+    "50"
+   ],
+   "due": "Every year",
+   "priority": "High",
+   "quote": "As per the mandatory leave policy, the employees posted in sensitive positions or areas of operation shall be compulsorily sent on leave for a few days (not less than 10 working days) in a single spell every year, without giving any prior intimation to these employees, thereby maintaining an element of surprise."
+  },
+  {
+   "title": "Cut off work access during mandatory leave",
+   "plain": "Staff on mandatory leave must have no access to physical or system resources for their work, apart from general email.",
+   "paras": [
+    "51"
+   ],
+   "due": "During each leave",
+   "priority": "Medium",
+   "quote": "A bank shall ensure that employees, while on mandatory leave, do not have access to any physical or virtual resources related to their work responsibilities, except internal / corporate email which is usually available to all employees for general purposes."
+  },
+  {
+   "title": "Follow RBI norms for restructuring a bank with negative net worth",
+   "plain": "A bank with negative net worth may send its Regional Office a Board-approved restructuring plan. Deposits up to the DICGC cover cannot be converted, any conversion needs the depositor's consent, no shares are redeemed until the required CRAR is met, and CRR and SLR apply to the restructured liabilities.",
+   "paras": [
+    "52",
+    "53"
+   ],
+   "due": "If net worth turns negative",
+   "priority": "Medium",
+   "quote": "No conversion of deposits into equity shall be permitted in respect of depositors holding deposits in the bank up to the insurance coverage limit specified by the Deposit Insurance and Credit Guarantee Corporation (DICGC) from time to time"
+  },
+  {
+   "title": "Follow the set steps to opt out of the Banking Regulation Act",
+   "plain": "To become a non-banking institution, amend the bye-laws to bar non-member deposits, refund or provide for those deposits after notice, drop the word bank from the name and apply to the RBI Regional Office with the listed documents.",
+   "paras": [
+    "54",
+    "55",
+    "56",
+    "57",
+    "58"
+   ],
+   "due": "Before applying",
+   "priority": "Low",
+   "quote": "amend its by-laws so as to prohibit acceptance of deposits from non-members"
+  },
+  {
+   "title": "Take deposits only from full members after opting out",
+   "plain": "Once notified as a non-banking institution, accept deposits only from full-fledged members, not nominal or associate members.",
+   "paras": [
+    "59"
+   ],
+   "due": "After opting out",
+   "priority": "Low",
+   "quote": "After being declared as a non-banking institution the entity may accept deposits from only its ‘members’ where 'members' shall mean only full-fledged members of the society and will not include nominal / associate members."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "This direction does not set out its own penalties. It is issued under Sections 26A and 35A read with Section 56 of the Banking Regulation Act, 1949, so failing to follow it can lead to action by RBI under that Act.",
+   "paras": [
+    "Preamble"
+   ]
+  },
+  {
+   "text": "A DEA Fund refund claim sent without the latest Form III and annual certificate will not be considered, and the bank alone answers for the accuracy of its claims.",
+   "paras": [
+    "19(2)",
+    "19(4)"
+   ]
+  },
+  {
+   "text": "Penalties already incurred under the repealed instructions still stand and can be imposed as if they had not been repealed.",
+   "paras": [
+    "61"
+   ]
+  }
+ ]
+}
