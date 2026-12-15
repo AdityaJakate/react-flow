@@ -1,0 +1,347 @@
+{
+ "code": "md-13048",
+ "summary": [
+  "These directions set the rules for the banks they cover when they transfer stressed loans, including sales to asset reconstruction companies (ARCs), and when they issue inter-bank participations or take over accounts from other banks.",
+  "They came into effect on the day they were placed on RBI's website. The bank may transfer only stressed loans, meaning NPA or SMA accounts, and may not buy loans or take part in any other kind of loan transfer.",
+  "A transfer must move legal ownership and the risks and rewards at once. The seller cannot give credit enhancement or liquidity support, has no duty to buy the loan back, and the loan terms cannot change.",
+  "Stressed loans move only by assignment or novation, to permitted transferees and ARCs, under a Board policy with set valuation rules. Exposures of ₹100 crore or more need two external valuations, and bilateral deals at that size must go through a Swiss Challenge auction.",
+  "Sales to buyers other than ARCs are for cash only, and any price below net book value is a loss in that year. The bank can lend to the borrower again only after a cooling period of at least 12 months.",
+  "Security receipts from ARCs are valued at the NAV the ARC declares, and those still unredeemed at the end of the resolution period are treated as a loss.",
+  "The bank may issue 180-day risk sharing participation certificates to other scheduled banks against surplus priority sector loans, and needs a Board policy and the old lender's credit information before taking over an account."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Transfer only stressed loans",
+   "plain": "The bank may only sell stressed loans, meaning NPA or SMA accounts. It may not buy loans or take part in any other kind of loan transfer.",
+   "paras": [
+    "8",
+    "12(4)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "RRBs are permitted as only transferor(s) of stressed loans under Chapter III of Part A of these directions and are not permitted as transferors(s) or transferee(s) in any other type of loan transfers."
+  },
+  {
+   "title": "Transfer loans only as these directions allow",
+   "plain": "Do not transfer or acquire loans in any way other than what Part A permits, and follow its method.",
+   "paras": [
+    "9",
+    "10"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "No bank shall undertake any loan transfers or acquisitions other than those permitted under Part A of this direction and in the manner prescribed therein."
+  },
+  {
+   "title": "Check the buyer is not disqualified",
+   "plain": "Before transferring, verify that the buyer is not barred under Section 29A of the IBC and, in fraud cases, is not from the promoter group.",
+   "paras": [
+    "12(12)"
+   ],
+   "due": "Before each transfer",
+   "priority": "High",
+   "quote": "Provided that a transferee shall not be a person disqualified in terms of Section 29A of the Insolvency and Bankruptcy Code, 2016"
+  },
+  {
+   "title": "Have a Board policy on loan transfers",
+   "plain": "Put in place a full Board approved policy for transferring and acquiring loan exposures.",
+   "paras": [
+    "13"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The bank shall put in place a comprehensive Board approved policy for transfer and acquisition of loan exposures under these guidelines."
+  },
+  {
+   "title": "Give no credit enhancement or liquidity support",
+   "plain": "Do not offer credit enhancement or liquidity facilities in any form on a loan transfer, whether you are the seller or not.",
+   "paras": [
+    "15"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "Lenders referred to in Paragraph 12(4), regardless of whether they are transferors or otherwise, should not offer credit enhancements or liquidity facilities in any form in the case of loan transfers."
+  },
+  {
+   "title": "Separate fully from the loans sold",
+   "plain": "Make sure a transfer immediately separates you from the risks and rewards of the loans, to the extent of the interest transferred, with no duty to buy them back except for a breach of warranties.",
+   "paras": [
+    "16",
+    "18"
+   ],
+   "due": "At each transfer",
+   "priority": "High",
+   "quote": "A loan transfer should result in immediate separation of the transferor from the risks and rewards associated with loans to the extent that the economic interest has been transferred."
+  },
+  {
+   "title": "Report replacements and damages to RBI",
+   "plain": "Tell RBI's Department of Supervision every time you replace transferred loans or pay damages under a representation or warranty.",
+   "paras": [
+    "21"
+   ],
+   "due": "Each instance",
+   "priority": "Medium",
+   "quote": "A transferor should notify RBI (Department of Supervision) of all instances where it has replaced loans transferred to a transferee or paid damages arising out of any representation or warranty."
+  },
+  {
+   "title": "Hold servicing cash in trust",
+   "plain": "When you service loans you sold, hold their cash flows in trust for the buyer and keep them apart from your own money.",
+   "paras": [
+    "26"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "shall hold in trust, on behalf of the transferee(s), the cash flows arising from the underlying loans and shall avoid co-mingling of these cash flows with its own cash flows."
+  },
+  {
+   "title": "Transfer stressed loans only by assignment or novation",
+   "plain": "Move stressed loans only by assignment or novation. Loan participation is not allowed for them.",
+   "paras": [
+    "28"
+   ],
+   "due": "Each transfer",
+   "priority": "High",
+   "quote": "The transfer of stressed loans must be done through assignment or novation only; loan participation is not permitted in the case of stressed loans."
+  },
+  {
+   "title": "Have a Board policy on stressed loans",
+   "plain": "Cover the norms and procedure, the valuation method and the delegation of powers in the Board policy on transferring stressed loans, with head office identifying larger stressed loans for transfer.",
+   "paras": [
+    "29",
+    "30"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The Board approved policies of banks on transfer of stressed loans"
+  },
+  {
+   "title": "Review NPAs for transfer periodically",
+   "plain": "The Board or a Board committee reviews NPAs above a threshold it sets at regular intervals, and records why it decides to transfer them or not.",
+   "paras": [
+    "30"
+   ],
+   "due": "Periodic",
+   "priority": "Medium",
+   "quote": "At a minimum, all loans classified as NPA above a threshold amount decided by the Board/Board Committee shall be reviewed by the Board/Board Committee at periodic intervals and a view, with documented rationale, be taken on transfer or otherwise."
+  },
+  {
+   "title": "Get two external valuations at ₹100 crore",
+   "plain": "For a stressed exposure of ₹100 crore or more, get two external valuation reports. The seller pays for valuation.",
+   "paras": [
+    "31"
+   ],
+   "due": "Before each transfer",
+   "priority": "High",
+   "quote": "However, in case the credit exposure being transferred (without netting for provisions), singly, jointly, or severally, is ₹100 crore or more, the transferor shall obtain two external valuation reports."
+  },
+  {
+   "title": "Sell stressed loans only to permitted buyers",
+   "plain": "Transfer stressed loans, including bilateral sales, only to permitted transferees and ARCs, in the manner the Board policy sets. E-auction platforms may be used.",
+   "paras": [
+    "32",
+    "33"
+   ],
+   "due": "Each transfer",
+   "priority": "High",
+   "quote": "In general, bank shall transfer stressed loans, including through bilateral sales, only to permitted transferees and ARCs."
+  },
+  {
+   "title": "Run a Swiss Challenge for large bilateral deals",
+   "plain": "When a stressed loan sale is negotiated bilaterally and total lender exposure is ₹100 crore or more, follow it with a Swiss Challenge auction.",
+   "paras": [
+    "34",
+    "53"
+   ],
+   "due": "Each transfer",
+   "priority": "High",
+   "quote": "However, when negotiated on a bilateral basis, such negotiations must necessarily be followed by an auction through Swiss Challenge method if the aggregate exposure (including investment exposure) of lenders to the borrower/s whose loan is being transferred is ₹100 crore or more."
+  },
+  {
+   "title": "Have a Board policy on the Swiss Challenge method",
+   "plain": "Set out in a Board policy when the Swiss Challenge method is used and the minimum mark-up a challenger bid must beat, which must be between 5% and 15%.",
+   "paras": [
+    "51",
+    "52"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Subject to the requirements under Paragraph 34, the bank shall put in place a board approved policy on adoption of Swiss Challenge Method for transfer of their stressed loans."
+  },
+  {
+   "title": "Keep a cooling period after selling stressed loans",
+   "plain": "Take on no risk on a stressed loan after selling it, and lend to that borrower again only after the policy's cooling period of at least 12 months.",
+   "paras": [
+    "35"
+   ],
+   "due": "After each transfer",
+   "priority": "Medium",
+   "quote": "which in any case, shall not be less than 12 months from the date of such transfer."
+  },
+  {
+   "title": "Sell stressed loans at no contingent price",
+   "plain": "Do not sell a stressed loan at a price that makes you bear part of any shortfall in what the buyer recovers.",
+   "paras": [
+    "37"
+   ],
+   "due": "Each transfer",
+   "priority": "High",
+   "quote": "The transferor(s) shall ensure that no transfer of a stressed loan is made at a contingent price whereby in the event of shortfall in the realization of the agreed price, the transferor(s) would have to bear a part of the shortfall."
+  },
+  {
+   "title": "Sell stressed loans for cash",
+   "plain": "Sell stressed loans to buyers other than ARCs only for cash, received in full no later than the transfer. Debit any shortfall below net book value to that year's profit and loss.",
+   "paras": [
+    "38"
+   ],
+   "due": "At each transfer",
+   "priority": "High",
+   "quote": "The transferor shall transfer the stressed loans to transferee(s) other than ARCs only on cash basis."
+  },
+  {
+   "title": "Book ARC sale losses in the same year",
+   "plain": "When a stressed loan goes to an ARC below net book value, debit the shortfall to that year's profit and loss (countercyclical or floating provisions may be used). Reverse excess provisions only as cash above net book value comes in.",
+   "paras": [
+    "43",
+    "44"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "When the stressed loan is transferred to ARC at a price below the NBV at the time of transfer, bank shall debit the shortfall to the profit and loss account for the year in which the transfer has taken place."
+  },
+  {
+   "title": "Value security receipts at the ARC's NAV",
+   "plain": "Value security receipts and other ARC securities at the NAV the ARC declares. For receipts on your own sold loans, carry them at the lower of that value and the net book value at transfer, with a further test when you hold more than 10%.",
+   "paras": [
+    "45",
+    "46",
+    "47"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Investments by lenders in SRs / PTCs / other securities issued by ARCs shall be valued periodically by reckoning the Net Asset Value (NAV) declared by the ARC based on the recovery ratings received for such instruments."
+  },
+  {
+   "title": "Provide for old security receipts under a Board plan",
+   "plain": "For security receipts held on September 24, 2021, the valuation gap could be spread over five years to March 2026 under a Board approved plan setting at least one fifth a year. New holdings follow these rules strictly.",
+   "paras": [
+    "46"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "RRBs concerned shall put in place a board approved plan to ensure that the provisioning made in each of the financial years in compliance of sub-clause (a) above is not less than one fifth of the required provisioning on this count."
+  },
+  {
+   "title": "Write off unredeemed security receipts",
+   "plain": "Treat security receipts not redeemed by the end of the resolution period of five or eight years as a loss asset and provide for them in full.",
+   "paras": [
+    "48"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "SRs/PTCs which are not redeemed as at the end of the resolution period (i.e., five years or eight years as the case may be) shall be treated as loss asset in books of the lender and fully provided for."
+  },
+  {
+   "title": "Keep fixing staff accountability on NPAs sold",
+   "plain": "Continue to pursue staff accountability for NPAs you transferred, including loans sold to ARCs.",
+   "paras": [
+    "40",
+    "41"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "The transferor shall continue to pursue the staff accountability aspects as per the existing instructions in respect of the NPAs transferred to other lenders."
+  },
+  {
+   "title": "Report each loan transfer and keep a database",
+   "plain": "Report every loan transfer to the trade reporting platform RBI notifies, and until then keep a database of transfers with MIS.",
+   "paras": [
+    "55"
+   ],
+   "due": "Each transfer",
+   "priority": "Medium",
+   "quote": "Banks shall report each loan transfer transaction undertaken under these directions to a trade reporting platform as notified by the Reserve Bank."
+  },
+  {
+   "title": "Issue risk sharing participations within limits",
+   "plain": "Participation certificates of 180 days can go to other scheduled banks against priority sector loans above 60% of advances, only on loans not in default, and up to 40% of each account.",
+   "paras": [
+    "56",
+    "57",
+    "58"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The aggregate amount of such Participations in any account should not exceed 40 per cent of the outstanding in the account at the time of issue."
+  },
+  {
+   "title": "Keep a full record of participations issued",
+   "plain": "Follow the IBA uniform code, net participations out of total advances in reporting, and keep full particulars of every participation issued.",
+   "paras": [
+    "61",
+    "64"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The issuing bank will maintain a record of full particulars of such Participations."
+  },
+  {
+   "title": "Have a Board policy on taking over accounts",
+   "plain": "Set a Board approved policy for taking over a borrower's account from another bank, covering approvals, monitoring, credit audit and staff accountability.",
+   "paras": [
+    "65"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The banks shall put in place a Board approved policy with regard to take-over of accounts from another bank at the request/instance of the borrower."
+  },
+  {
+   "title": "Get credit information before a takeover",
+   "plain": "Before taking over an account, get the old lender's credit information in the Annex I format, and share it promptly when another bank asks you.",
+   "paras": [
+    "66"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Before taking over an account, the transferee bank should obtain necessary credit information from the transferor bank as per the format prescribed in Annex I"
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under Sections 21 and 35A of the Banking Regulation Act, 1949, so failing to follow them can lead to action by RBI under that Act.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "If a loan transfer does not meet these directions, the buyer must hold capital equal to the full exposure it acquired, and the seller keeps the loan on its books and treats the price received as an advance.",
+   "paras": [
+    "23"
+   ]
+  },
+  {
+   "text": "If the servicing conditions are not met, the seller must keep capital as if it still held the loans it sold.",
+   "paras": [
+    "26"
+   ]
+  },
+  {
+   "text": "When excess provision is reversed on a sale to an ARC for cash and government guaranteed security receipts, the non-cash part is deducted from Tier 1 capital and cannot be paid out as dividends.",
+   "paras": [
+    "44"
+   ]
+  },
+  {
+   "text": "If a bank decides not to sell a stressed loan to the winning Swiss Challenge bidder, it must make an immediate provision of the higher of the challenger bid's discount and the normal provisioning requirement.",
+   "paras": [
+    "53"
+   ]
+  },
+  {
+   "text": "Repealing earlier instructions does not wipe out any penalty, forfeiture or punishment already incurred under them, and action on them can still be taken.",
+   "paras": [
+    "68"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,362 @@
+{
+ "code": "md-13044",
+ "summary": [
+  "These directions set how the banks they cover classify loans as standard or non-performing (NPA), how much they must set aside as provisions, and when they can book interest as income.",
+  "Restructured accounts and accounts resolved after a calamity also follow the stressed assets directions.",
+  "A loan becomes an NPA when a term loan or bill is overdue for more than 90 days, a cash credit or overdraft stays out of order, limits are not reviewed within 180 days, or a crop loan is overdue for two short or one long crop season.",
+  "Classification is borrower-wise, is done in the day-end process, and must run through an automated system with few, logged manual overrides.",
+  "NPAs are substandard for up to 12 months, then doubtful, or loss when recovery is unlikely. Provisions are 0.25% to 1% on standard assets, 10% on substandard, the full unsecured part plus 20% to 100% of the secured part on doubtful, and 100% on loss assets.",
+  "Income on NPAs is recognised only when cash is received, and unpaid interest already booked must be reversed."
+ ],
+ "whatChanged": "Updated as on October 1, 2026. From July 1, 2026, the Amendment Directions of April 29, 2026 deleted paragraph 29, let accounts resolved under the calamity chapter of the stressed assets directions stay or become standard, added an extra 5% provision for each calamity restructuring, and set how interest is booked on those accounts. From October 1, 2026, the Second Amendment Directions of July 16, 2026 added rules on booking income from non-financial assets taken over from borrowers (SNFAs).",
+ "obligations": [
+  {
+   "title": "Spell out due dates in loan agreements",
+   "plain": "For loans sanctioned on or after December 31, 2021, the loan agreement must state the exact due dates, repayment frequency, the split between principal and interest and examples of SMA and NPA dates. Older loans follow this at renewal or review.",
+   "paras": [
+    "8",
+    "9"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The exact due dates for repayment of a loan, frequency of repayment, breakup between principal and interest, examples of dates of classification as special mention account (SMA) / non-performing asset (NPA), etc. shall be clearly specified in the loan agreement"
+  },
+  {
+   "title": "Use stock statements under three months old",
+   "plain": "Drawings in working capital accounts must be backed by current assets. Drawing power cannot rest on stock statements older than three months, and any outstanding based on older statements is irregular.",
+   "paras": [
+    "10"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Stock statements relied upon by the bank for determining drawing power should not be older than three months"
+  },
+  {
+   "title": "Review credit limits on time",
+   "plain": "Review regular and ad hoc limits within three months of the due date. An account whose limits are not reviewed within 180 days is treated as NPA.",
+   "paras": [
+    "11",
+    "13"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Regular and ad hoc credit limits shall be reviewed / regularised not later than three months from the due date / date of ad hoc sanction."
+  },
+  {
+   "title": "Flag overdue, SMA and NPA in the day-end run",
+   "plain": "Mark accounts as overdue, SMA or NPA in the day-end process for the relevant date, whatever time that process runs, so the classification date is that calendar date.",
+   "paras": [
+    "15",
+    "16"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall flag a borrower account as overdue, if so, as part of their day-end processes for the due date, irrespective of the time of running such processes."
+  },
+  {
+   "title": "Set up systems to spot NPAs on time",
+   "plain": "Have internal systems that stop delays in identifying NPAs, fix a cut-off for high value accounts for the whole year, settle doubts on classification within one month, and fix who validates classification.",
+   "paras": [
+    "17",
+    "18",
+    "19"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank shall establish appropriate internal systems to eliminate the tendency to delay or postpone the identification of NPAs, especially in respect of high value accounts."
+  },
+  {
+   "title": "Educate borrowers on overdue, SMA and NPA",
+   "plain": "Put examples of overdue, SMA and NPA dates on the website, consider posters in branches, and have front-line staff explain these at sanction, disbursal and renewal.",
+   "paras": [
+    "20"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "place consumer education literature on its websites, explaining with examples, the concepts of date of overdue, special mention account and non-performing asset classification and upgradation, with specific reference to day-end process"
+  },
+  {
+   "title": "Classify NPAs by the 90 day and crop season rules",
+   "plain": "A loan is an NPA when a term loan is overdue for more than 90 days, a cash credit or overdraft is out of order, irregular drawings continue for 180 days, a bill is overdue for more than 90 days, or a crop loan is overdue for two short or one long crop season.",
+   "paras": [
+    "24"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall classify a loan or an advance as NPA"
+  },
+  {
+   "title": "Apply crop season rules only to listed farm loans",
+   "plain": "Crop season rules apply only to loans to farmers and farmer groups, farmer companies up to ₹4 crore, and PACS, FSS and LAMPS for on-lending. Other farm loans follow the 90 day rule.",
+   "paras": [
+    "25",
+    "28"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In respect of agricultural loans, other than those specified in paragraph 25 and term loans given to non-agriculturists, identification of NPAs would be done on the same basis as non-agricultural advances which is the 90 days delinquency norm."
+  },
+  {
+   "title": "Classify borrower-wise",
+   "plain": "If one facility of a borrower becomes an NPA, all facilities and investments in that borrower's securities become NPA. Security or net worth does not change this.",
+   "paras": [
+    "30",
+    "31"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Asset classification shall be borrower-wise and not facility-wise."
+  },
+  {
+   "title": "Prove regularisation near the balance sheet date",
+   "plain": "Treat a weak account with only one or a few credits just before the balance sheet date as NPA. In genuine cases, show auditors how the account was regularised.",
+   "paras": [
+    "32"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Where the account indicates inherent weakness on the basis of the data available, the account should be deemed as a NPA."
+  },
+  {
+   "title": "Get your share of consortium recoveries",
+   "plain": "In consortium loans, have your share of recoveries sent from the lead bank, or get its consent, or the account is treated as not serviced in your books.",
+   "paras": [
+    "36"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank participating in the consortium shall, therefore, arrange to get its share of recovery transferred from the lead bank or get an express consent from the lead bank for the transfer of its share of recovery, to ensure proper asset classification in its books."
+  },
+  {
+   "title": "Keep calamity-resolved accounts standard",
+   "plain": "Accounts resolved under the calamity chapter of the stressed assets directions can stay standard, and those that slipped to NPA after the calamity are upgraded once the plan is implemented.",
+   "paras": [
+    "36A",
+    "36B"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Borrower accounts which may have slipped into NPA between the date of occurrence of the calamity and implementation of the resolution plan, shall be upgraded as 'Standard', upon implementation of the resolution plan."
+  },
+  {
+   "title": "Value collateral for NPAs of ₹15 lakh and above",
+   "plain": "For NPAs of ₹15 lakh and above, have immovable collateral valued once every three years by Board-approved valuers, and consider annual external stock audits for larger advances.",
+   "paras": [
+    "38"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Collaterals such as immovable properties charged in favour of the bank should be valued once in three years by valuers appointed as per the guidelines approved by the Board of Directors."
+  },
+  {
+   "title": "Keep rescheduled loans substandard for two years",
+   "plain": "A loan whose terms are renegotiated or rescheduled after production starts stays substandard until it shows two years of satisfactory performance.",
+   "paras": [
+    "40"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An asset where the terms of the loan agreement regarding interest and principal have been renegotiated or rescheduled after commencement of production, should be classified as sub-standard and should remain in such category for at least two years of satisfactory performance under the renegotiated or rescheduled terms."
+  },
+  {
+   "title": "Downgrade straight to doubtful or loss when security erodes",
+   "plain": "If security falls below 50% of its earlier assessed value, classify the NPA as doubtful at once. If it falls below 10% of the outstanding, classify it as loss and write it off or fully provide for it.",
+   "paras": [
+    "43"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Erosion in the value of security shall be reckoned as significant when the realisable value of security is less than 50 per cent of the value assessed by the bank or accepted by NABARD at the time of last inspection, as the case may be."
+  },
+  {
+   "title": "Upgrade only on full repayment of arrears",
+   "plain": "An NPA can become standard only when all arrears of interest and principal are paid, across all facilities of the borrower.",
+   "paras": [
+    "44",
+    "45"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The loan accounts classified as NPAs may be upgraded as ‘standard’ asset only if entire arrears of interest and principal are paid by the borrower."
+  },
+  {
+   "title": "Automate classification, provisioning and income reversal",
+   "plain": "All loan accounts and investments must run through an IT system that classifies, upgrades, provides and reverses income without manual steps, updated in the day-end process.",
+   "paras": [
+    "47",
+    "48"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "All borrowal accounts, including temporary overdrafts, irrespective of size, sector or types of limits, shall be covered in the automated Information Technology (IT) based system (‘System’) for asset classification, upgradation, and provisioning processes."
+  },
+  {
+   "title": "Keep manual overrides rare, approved and logged",
+   "plain": "Manual overrides need two levels of approval under Board policy, audit trails, regular reports to the Audit Committee, and system-generated logs kept for at least three years.",
+   "paras": [
+    "49"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "In any exceptional circumstance where manual intervention is required to override the System classification, it must have at least two level authorisation."
+  },
+  {
+   "title": "Audit the NPA system at least yearly",
+   "plain": "Keep the system's logic updated with the rules, and have internal or external auditors audit it at least once a year.",
+   "paras": [
+    "50"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "There should be periodic system audit, at least once in a year, by Internal / External Auditors who are well versed with the system audit both on system parameters as also from the perspective of compliance to Income Recognition, Asset Classification and Provisioning norms as per these Directions."
+  },
+  {
+   "title": "Meet baseline controls for the NPA system",
+   "plain": "The system must capture inputs in full with checks, give unique user IDs with two-factor login and least access, use maker-checker, avoid back-end changes, keep encrypted logs, and offer supervisors a test environment.",
+   "paras": [
+    "51"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Provide for two-factor or higher level of authentication for the users of the System."
+  },
+  {
+   "title": "Write an SOP for system-based NPA classification",
+   "plain": "Give operating staff a standard operating procedure for the system-based NPA process.",
+   "paras": [
+    "52"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "A bank shall draw up their standard operating procedure (SOP) for System based NPA classification for usage by the operating staff."
+  },
+  {
+   "title": "Hold standard asset provisions",
+   "plain": "Provide 0.25% on direct farm and SME standard advances, 1% on commercial real estate, and 0.40% on all other standard advances.",
+   "paras": [
+    "54",
+    "55"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "In respect of all other loans and advances in the standard category, provisions of 0.40 per cent of the funded outstanding on a portfolio basis shall be made."
+  },
+  {
+   "title": "Provide 10% on substandard assets",
+   "plain": "Provide 10% of the total outstanding on substandard assets without deducting any security.",
+   "paras": [
+    "56"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A general provision of 10 per cent of total outstanding shall be made in respect of all other loans and advances in the sub-standard category."
+  },
+  {
+   "title": "Provide for doubtful assets",
+   "plain": "Provide fully for the unsecured part, plus 20% of the secured part in the first year as doubtful, 30% for one to three years and 100% after three years.",
+   "paras": [
+    "57"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "100 per cent of the extent to which the advance is not covered by the realisable value of the tangible security to which the bank has a valid recourse and the realisable value is estimated on a realistic basis."
+  },
+  {
+   "title": "Write off or fully provide loss assets",
+   "plain": "Write off loss assets, or provide 100% if they stay on the books.",
+   "paras": [
+    "58"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "In the case of loss assets, the entire assets should be written off."
+  },
+  {
+   "title": "Do not count interest suspense as provisions",
+   "plain": "Amounts in the interest suspense account do not count as provisions. Deduct them from the advance and provide on the balance.",
+   "paras": [
+    "60"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Where provisions are required to be made as per this paragraphs 54 to 59, the amounts held in Interest Suspense Account shall not be reckoned as part of provisions."
+  },
+  {
+   "title": "Add 5% for calamity restructuring",
+   "plain": "Add 5% of the outstanding for each calamity restructuring, up to 100% in total. It can be written back once the borrower repays 20% without slipping or being restructured again.",
+   "paras": [
+    "60A",
+    "60B",
+    "60C",
+    "60D"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank shall make an additional specific provision of five percent of the outstanding debt in respect of borrowers, for whom a resolution plan has been implemented"
+  },
+  {
+   "title": "Book NPA income only on cash",
+   "plain": "Recognise income on NPAs, even government guaranteed ones, only when cash is received, and reverse any unrealised interest booked earlier.",
+   "paras": [
+    "62",
+    "63",
+    "64"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "For credit facilities which are not classified as ‘standard’, including those guaranteed by Government, income shall be recognized on actual receipt basis i.e. cash basis."
+  },
+  {
+   "title": "Appropriate recoveries consistently",
+   "plain": "Without a clear agreement with the borrower, apply one accounting rule for appropriating recoveries, uniformly and consistently.",
+   "paras": [
+    "67"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "In the absence of a clear agreement between the bank and the borrower for the purpose, the bank should adopt an accounting principle and exercise the right of appropriation of recoveries in a uniform and consistent manner."
+  },
+  {
+   "title": "Book calamity-resolved interest correctly",
+   "plain": "Book interest on accrual on accounts resolved under the calamity chapter, but on cash where an already restructured account needs another calamity restructuring.",
+   "paras": [
+    "68A",
+    "68B"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "For accounts specified at paragraph 36B of these Directions, interest income shall be recognized on cash basis."
+  },
+  {
+   "title": "Do not book past interest on SNFAs",
+   "plain": "When a non-financial asset is taken over from a borrower, do not book its unpaid past interest as income, reverse such income on legacy assets by September 30, 2027, and show SNFA income as other income when realised.",
+   "paras": [
+    "68C",
+    "68D"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Any accrued but unrealised interest and / or charges from the extinguished exposure pertaining to periods prior to acquisition of a Specified Non-Financial Asset (SNFA), shall not be recognised as income upon acquisition of the SNFA."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under Sections 21 and 35A of the Banking Regulation Act, 1949, so failing to follow them can lead to action by RBI under that Act.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "If a bank does not follow the automation instructions, RBI will take suitable enforcement action against it as part of its supervisory assessment.",
+   "paras": [
+    "53"
+   ]
+  },
+  {
+   "text": "Repealing earlier instructions does not wipe out any penalty, forfeiture or punishment already incurred under them, and action on them can still be taken.",
+   "paras": [
+    "70"
+   ]
+  }
+ ]
+}

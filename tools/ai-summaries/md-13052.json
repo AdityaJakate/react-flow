@@ -1,0 +1,564 @@
+{
+ "code": "md-13052",
+ "summary": [
+  "These directions set the rules for how the bank issues and runs credit cards, debit cards and co-branded cards. They came into force on issue, November 28, 2025.",
+  "The bank may issue credit cards only together with its sponsor bank or other banks, under a published credit card policy approved by its Board.",
+  "Unsolicited cards, upgrades and credit facilities are banned, and an unused card must be closed if the customer does not consent to activate it.",
+  "Card closure must happen within seven working days or the bank pays ₹500 a day, and late fees or past due reporting start only after three days past due.",
+  "Billing must be clear, with at least 15 days to pay, no negative amortisation, a warning about paying only the minimum and fair treatment in recovery.",
+  "Co-branding partners may only market the card and must not see transaction data, and every card needs clear terms, a grievance officer and data confidentiality."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Issue credit cards only with a partner bank",
+   "plain": "The bank may issue credit cards only in collaboration with its sponsor bank or other banks.",
+   "paras": [
+    "7"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Banks are permitted to issue credit cards in collaboration with their sponsor bank or other banks."
+  },
+  {
+   "title": "Have a published credit card policy",
+   "plain": "Have a documented credit card policy approved by the Board, in line with RBI instructions, and put it on the website.",
+   "paras": [
+    "8, 9"
+   ],
+   "due": "2026-10-01",
+   "priority": "High",
+   "quote": "The Board approved policy shall be available on the website of the card-issuer."
+  },
+  {
+   "title": "Have the Audit Committee review card operations",
+   "plain": "Have the Audit Committee of the Board review credit card operations every half-year, including frauds, complaints and unused cards.",
+   "paras": [
+    "10"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Card-issuers shall put in place a mechanism for review of their credit card operations on half-yearly basis by the Audit Committee of the Board of Directors."
+  },
+  {
+   "title": "Give a Key Fact Statement and reasons for rejection",
+   "plain": "Give a one-page Key Fact Statement with each application and tell rejected applicants the specific reasons in writing.",
+   "paras": [
+    "11(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "In case of rejection of a credit card application, the card-issuer shall convey in writing the specific reason/s which led to the rejection of the application."
+  },
+  {
+   "title": "Send the MITC and agreement",
+   "plain": "Give the Most Important Terms and Conditions at onboarding and on each change, and send them with the signed agreement by email or post.",
+   "paras": [
+    "11(2)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The MITC and copy of the agreement signed/digitally signed between the card-issuer and cardholder shall be sent to the registered email address of the cardholder or postal address as per the choice of the customer."
+  },
+  {
+   "title": "Never issue unsolicited cards or upgrades",
+   "plain": "Do not issue or upgrade cards without consent. If billed, reverse the charges and pay twice their value.",
+   "paras": [
+    "11(4)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The issue of unsolicited cards / upgradation is strictly prohibited."
+  },
+  {
+   "title": "Close cards not activated within 30 days",
+   "plain": "If a card is not activated for over 30 days, seek OTP consent and close it free within seven working days if there is none.",
+   "paras": [
+    "11(6)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "If no consent is received for activating the card, card-issuers shall close the credit card account without any cost to the customer within seven working days from date of seeking confirmation from the customer."
+  },
+  {
+   "title": "Do not report inactive cards to CICs",
+   "plain": "Do not report a new card account to credit bureaus before activation, and withdraw any such report.",
+   "paras": [
+    "11(7)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A card-issuer shall not report any credit information relating to a new credit card account to Credit Information Companies prior to activation of the card."
+  },
+  {
+   "title": "Get explicit consent for every card",
+   "plain": "Get written or multifactor digital consent before issuing a card or other products with it.",
+   "paras": [
+    "11(8)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The consent for the cards issued or the other products / services offered along with the card shall be explicit and shall not be implied."
+  },
+  {
+   "title": "Call customers only between 10 am and 7 pm",
+   "plain": "Make sure telemarketers follow TRAI rules and contact customers only between 10:00 and 19:00.",
+   "paras": [
+    "11(9)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The card-issuer's representatives shall contact the customers only between 10:00 hrs and 19:00 hrs."
+  },
+  {
+   "title": "Keep the card decision with the bank",
+   "plain": "Only the bank decides whether to issue a card. Agents may only solicit and service.",
+   "paras": [
+    "11(10)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The decision-making power for issue of credit card to a customer shall remain only with the card-issuer"
+  },
+  {
+   "title": "Assess credit limits across all cards",
+   "plain": "Assess the credit limit considering limits the customer has elsewhere, as per the approved policy.",
+   "paras": [
+    "12(1), 12(2)"
+   ],
+   "due": "2026-10-01",
+   "priority": "High",
+   "quote": "Card-issuers shall ensure prudence while issuing credit cards and independently assess the credit risk while issuing cards to persons, taking into account independent financial means of applicants."
+  },
+  {
+   "title": "Be transparent on EMI conversion",
+   "plain": "Show principal, interest and discount before converting to EMI. Never call an EMI with interest no-cost.",
+   "paras": [
+    "12(3)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "EMI conversion with interest component shall not be camouflaged as zero-interest / no-cost EMI."
+  },
+  {
+   "title": "Do not breach the credit limit without consent",
+   "plain": "Do not let the card go over limit or charge overlimit fees without the cardholder's explicit consent.",
+   "paras": [
+    "12(5)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Card-issuers shall ensure that the credit limit as sanctioned and advised to the cardholder is not breached at any point in time without seeking explicit consent from the cardholder."
+  },
+  {
+   "title": "Issue add-on cards only to named people",
+   "plain": "Issue add-on cards only to people the principal cardholder names, with liability on the principal cardholder.",
+   "paras": [
+    "18"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The add-on cards shall be issued only to the persons specifically identified by the principal cardholder under both personal and business credit card categories."
+  },
+  {
+   "title": "Close cards within seven working days",
+   "plain": "Close a card within seven working days of a request once dues are paid, accept requests through many channels, or pay Rs 500 a day.",
+   "paras": [
+    "19"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Any request for closure of a credit card shall be honoured within seven working days by the credit card-issuer, subject to payment of all dues by the cardholder."
+  },
+  {
+   "title": "Close cards unused for a year",
+   "plain": "Start closing a card unused for over a year after telling the cardholder, close it if no reply in 30 days, and update CICs within 30 days.",
+   "paras": [
+    "20"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "If a credit card has not been used for a period of more than one year, the process to close the card shall be initiated after intimating the cardholder."
+  },
+  {
+   "title": "Return credit balances on closure",
+   "plain": "Transfer any credit balance to the cardholder's bank account after closure.",
+   "paras": [
+    "21"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Subsequent to closure of credit card account, any credit balance available in credit card accounts shall be transferred to the cardholder's bank account."
+  },
+  {
+   "title": "Set a justified interest rate ceiling",
+   "plain": "Set an interest rate ceiling in the approved policy, publish rates on the website and explain how finance charges are calculated.",
+   "paras": [
+    "22"
+   ],
+   "due": "2026-10-01",
+   "priority": "High",
+   "quote": "Interest charged on credit cards shall be justifiable having regard to the cost incurred and the extent of return that could be reasonably expected by the card-issuer."
+  },
+  {
+   "title": "Quote APRs and late fees clearly",
+   "plain": "Quote APRs for each situation, show them with equal prominence to the annual fee, and show late fee rules in the welcome kit and bills.",
+   "paras": [
+    "23(1)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The APR charged, and the annual fee shall be shown with equal prominence."
+  },
+  {
+   "title": "Avoid negative amortisation",
+   "plain": "Set the minimum amount due so no negative amortisation happens, and do not charge interest on unpaid taxes or charges.",
+   "paras": [
+    "23(2)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "shall not capitalize i.e., levy interest or any other charges, on the unpaid taxes/levies/charges."
+  },
+  {
+   "title": "Warn about paying only the minimum",
+   "plain": "Show the required warning about paying only the minimum amount due on every bill.",
+   "paras": [
+    "23(3)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A legend / warning to the effect that \"Making only the minimum payment every month would result in the repayment stretching over months / years with consequential compounded interest payment on your outstanding balance\" shall be prominently displayed in all the billing statements to caution the cardholders about the pitfalls in paying only the minimum amount due."
+  },
+  {
+   "title": "Wait three days before late fees or past due reporting",
+   "plain": "Report past due or levy late fees only when the account is past due for over three days, and only on the outstanding amount.",
+   "paras": [
+    "23(5)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Late payment charges and other related charges shall be levied, only on the outstanding amount after the due date, and not on the total amount due."
+  },
+  {
+   "title": "Give a month's notice of charge changes",
+   "plain": "Change charges only for the future with at least one month's notice, and let cardholders close free if they object.",
+   "paras": [
+    "23(7)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Changes in charges shall be made only with prospective effect giving prior notice of at least one month."
+  },
+  {
+   "title": "Give at least 15 days to pay",
+   "plain": "Send bills on time and give at least a fortnight to pay before interest starts.",
+   "paras": [
+    "24"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Card-issuers shall ensure that there is no delay in sending / dispatching / emailing bills / statements and the customer has sufficient number of days (at least one fortnight) for making payment before the interest starts getting charged."
+  },
+  {
+   "title": "Answer bill disputes within 30 days",
+   "plain": "Explain disputed bills with documents within 30 days of the complaint.",
+   "paras": [
+    "25"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In case, a cardholder protests any bill, the card-issuer shall provide explanation and, wherever applicable, documentary evidence shall be provided to the cardholder within a maximum period of 30 days from the date of complaint."
+  },
+  {
+   "title": "Do not charge on disputed fraud transactions",
+   "plain": "Levy no charges on transactions disputed as fraud until the dispute is resolved.",
+   "paras": [
+    "27"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "No charges shall be levied on transactions disputed as 'fraud' by the cardholder until the dispute is resolved."
+  },
+  {
+   "title": "Let cardholders change the billing cycle",
+   "plain": "Allow cardholders to change the billing cycle at least once.",
+   "paras": [
+    "29"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "cardholders shall be provided option to modify the billing cycle of the credit card at least once, as per cardholders' convenience."
+  },
+  {
+   "title": "Handle refunds and credits correctly",
+   "plain": "Adjust refunds against unpaid dues at once. For paid dues, get consent above the cut-off or return the money, and refund to the bank account within three working days on request.",
+   "paras": [
+    "30, 31"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Notwithstanding the cut-off, if a cardholder makes a request to the card-issuer for reversal of the credit amount outstanding in the card account into his / her bank account, the card-issuer shall do it within three working days from the receipt of such request."
+  },
+  {
+   "title": "No unsolicited credit or unilateral upgrades",
+   "plain": "Offer no loans or credit to cardholders without consent, and do not upgrade cards or raise limits on your own.",
+   "paras": [
+    "33, 34"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Card-issuers shall not unilaterally upgrade credit cards and enhance credit limits."
+  },
+  {
+   "title": "Tell cardholders before reporting default",
+   "plain": "Follow the approved policy, tell the cardholder before reporting default, update CICs within 30 days of settlement, and do not report while a dispute is pending.",
+   "paras": [
+    "36"
+   ],
+   "due": "2026-10-01",
+   "priority": "High",
+   "quote": "In the event the cardholder settles his / her dues after having been reported as defaulter, the card-issuer shall update the status with CIC within 30 days from the date of settlement."
+  },
+  {
+   "title": "Recover dues fairly",
+   "plain": "Make sure you and your recovery agents follow the Fair Practices Code and never harass or intimidate anyone.",
+   "paras": [
+    "37, 39"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Card-issuers / their agents shall not resort to intimidation or harassment of any kind, either verbal or physical, against any person in their debt collection efforts"
+  },
+  {
+   "title": "Share recovery agent details",
+   "plain": "Give the cardholder the recovery agent's name and contact as soon as one is assigned, and put a senior officer's contact on all agent communications.",
+   "paras": [
+    "38"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "card-issuers shall provide the name and contact details of the recovery agent to the cardholder immediately upon assigning the agent to the cardholder."
+  },
+  {
+   "title": "Stop mis-selling",
+   "plain": "Make sure staff and agents do not mis-sell, act on repeated complaints, and run a dedicated helpline and email for mis-selling complaints.",
+   "paras": [
+    "44"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A dedicated helpline and email-id shall be available for the cardholders to raise complaints against any act of mis-selling or harassment by the representative of the card-issuer."
+  },
+  {
+   "title": "Have a debit card policy",
+   "plain": "Issue debit cards under a policy approved by the Board, only to savings or current account holders, and not on cash credit or loan accounts.",
+   "paras": [
+    "45, 46"
+   ],
+   "due": "2026-10-01",
+   "priority": "Medium",
+   "quote": "Debit cards shall only be issued to customers having Savings Bank / Current Accounts."
+  },
+  {
+   "title": "Do not force debit cards on customers",
+   "plain": "Do not force a debit card or tie it to another facility.",
+   "paras": [
+    "48"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Banks shall not force a customer to avail debit card facility and shall not link issuance of debit card to availment of any other facility from the bank."
+  },
+  {
+   "title": "Review debit card operations half-yearly",
+   "plain": "Review debit card operations every half-year, including unused cards.",
+   "paras": [
+    "49"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The banks shall undertake review of their operations / issue of debit cards on half-yearly basis."
+  },
+  {
+   "title": "Keep co-branded cards clearly the bank's",
+   "plain": "Show that the card is co-branded and carry the bank's name prominently. The partner must not sell it as its own.",
+   "paras": [
+    "55, 56"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The co-branding partner shall not advertise / market the cobranded card as its own product."
+  },
+  {
+   "title": "Have a co-branding policy and disclose revenue sharing",
+   "plain": "Run co-branding under the approved policy and show revenue sharing to cardholders and on the website.",
+   "paras": [
+    "58"
+   ],
+   "due": "2026-10-01",
+   "priority": "Medium",
+   "quote": "Further, the information relating to revenue sharing between the card-issuer and the co-branding partner entity shall be indicated to the cardholder and also displayed on the website of the card-issuer."
+  },
+  {
+   "title": "Do due diligence on co-branding partners",
+   "plain": "Check co-branding partners and make sure financial partners have regulator approval.",
+   "paras": [
+    "59"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Card-issuers shall carry out due diligence in respect of the co-branding partner entity with which they intend to enter into tie-up for issue of such cards to protect themselves against the reputation risk they are exposed to in such an arrangement."
+  },
+  {
+   "title": "Keep transaction data from co-branding partners",
+   "plain": "Do not let the co-branding partner access or store card transaction data.",
+   "paras": [
+    "62"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The co-branding partner (CBP) shall not have access to information relating to transactions undertaken through the co-branded card irrespective of any other service offered by them to the card-issuer."
+  },
+  {
+   "title": "Tell cardholders when you block a card",
+   "plain": "Follow the approved procedure to block a card and tell the cardholder at once with reasons.",
+   "paras": [
+    "67"
+   ],
+   "due": "2026-10-01",
+   "priority": "High",
+   "quote": "it shall also be ensured that blocking / deactivating / suspending a card or withdrawal of benefits available on any card is immediately intimated to the cardholder along with reasons thereof through electronic means (SMS, email, etc.) and other available modes."
+  },
+  {
+   "title": "Block lost cards at once and offer 24x7 reporting",
+   "plain": "Block a lost card immediately, offer 24x7 channels to report misuse and confirm the block.",
+   "paras": [
+    "68, 69, 70"
+   ],
+   "due": "2026-10-01",
+   "priority": "High",
+   "quote": "Card-issuers shall block a lost card immediately on being informed by the cardholder"
+  },
+  {
+   "title": "Be transparent about rewards",
+   "plain": "Show the source and terms of rewards and cashbacks on the website and give a copy to the cardholder.",
+   "paras": [
+    "72"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Any discounts, cashbacks, reward points, loyalty points or any other benefits offered by the card-issuer shall be provided in a transparent manner including source of such benefits."
+  },
+  {
+   "title": "No undisclosed charges",
+   "plain": "Charge nothing that was not disclosed at issue and agreed. Show all charges on the website.",
+   "paras": [
+    "76"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Card-issuers shall not levy any charge that was not explicitly indicated to the cardholder at the time of issue of the card and without getting his / her explicit consent."
+  },
+  {
+   "title": "Give 30 days' notice of term changes",
+   "plain": "Give 30 days' notice of any change in terms through all channels.",
+   "paras": [
+    "79"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The terms may be altered by the card-issuer, but 30 days' notice of the change shall be given to the cardholder to enable him / her to withdraw if he / she so chooses."
+  },
+  {
+   "title": "Run a grievance redressal mechanism",
+   "plain": "Publicise a grievance mechanism, print the grievance officer's details on bills, and show the procedure and policy on the website homepage.",
+   "paras": [
+    "83, 84"
+   ],
+   "due": "2026-10-01",
+   "priority": "High",
+   "quote": "The name, direct contact number, email-id and postal address of the designated grievance redressal officer of the card-issuer shall be mentioned on the credit card bills and account statements."
+  },
+  {
+   "title": "Keep customer information confidential",
+   "plain": "Share customer information only with explicit consent and follow data protection law.",
+   "paras": [
+    "86"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Card-issuers shall not reveal any information relating to customers obtained at the time of opening the account or issuing the card to any other person or organization without obtaining their explicit consent"
+  },
+  {
+   "title": "Limit card data shared with outsourcers",
+   "plain": "Share card data with outsourcing partners only when essential and with consent, and keep ownership and storage with the bank.",
+   "paras": [
+    "89"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "It shall also be ensured that the storage and the ownership of card data remains with the card-issuer."
+  },
+  {
+   "title": "Disclose the MITC at each stage",
+   "plain": "Disclose the MITC at marketing, application, welcome kit, billing and on changes, in at least Arial 12.",
+   "paras": [
+    "91, 92"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The font size of MITC shall be minimum Arial-12"
+  }
+ ],
+ "penalties": [
+  {
+   "text": "This direction is issued under Section 35A of the Banking Regulation Act, 1949, so failing to follow it can lead to action by RBI under that Act.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "If an unsolicited card or upgrade is billed, the bank must reverse the charges and pay the customer twice their value, and the customer can also seek compensation from the RBI Ombudsman.",
+   "paras": [
+    "11(4)"
+   ]
+  },
+  {
+   "text": "Any loss from misuse of an unsolicited card before it reaches the customer is the bank's alone.",
+   "paras": [
+    "11(5)"
+   ]
+  },
+  {
+   "text": "If a card is not closed within seven working days of a request, the bank pays the cardholder Rs 500 for each day of delay.",
+   "paras": [
+    "19"
+   ]
+  },
+  {
+   "text": "If an unsolicited credit facility is given and the cardholder objects, the bank must withdraw it and can be made to pay a penalty set by the RBI Ombudsman.",
+   "paras": [
+    "33"
+   ]
+  },
+  {
+   "text": "The bank is liable for the acts of its agents and co-branding partners, including any delay in delivering advertised cashbacks and offers.",
+   "paras": [
+    "44, 60"
+   ]
+  },
+  {
+   "text": "The bank must compensate complainants for lost time, expenses, financial loss and harassment where it is at fault or slow to redress a grievance.",
+   "paras": [
+    "85"
+   ]
+  },
+  {
+   "text": "Penalties already incurred under the repealed instructions still stand and can be imposed as if they had not been repealed.",
+   "paras": [
+    "94"
+   ]
+  }
+ ]
+}

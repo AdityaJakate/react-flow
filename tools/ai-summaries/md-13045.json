@@ -1,0 +1,225 @@
+{
+ "code": "md-13045",
+ "summary": [
+  "These directions set how the banks they cover manage assets and liabilities, so they can meet cash needs on time and understand how interest rate changes affect earnings and net worth.",
+  "They took effect on the date of issue, November 28, 2025.",
+  "The Board approves the ALM policy and limits. An ALCO headed by the CEO or the Secretary runs the system and decides business strategy within those limits.",
+  "Liquidity is tracked in a structural liquidity statement, and negative mismatches in the 1 to 14 day and 15 to 28 day buckets should normally stay within 20% of outflows.",
+  "Interest rate risk is measured with traditional gap analysis in an interest rate sensitivity statement, within Board approved gap limits.",
+  "Both statements are prepared quarterly and filed with NABARD. Access to RBI's LAF and MSF windows needs core banking and capital of at least 9%."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Board approves the ALM policy",
+   "plain": "The Board owns risk management for liquidity, interest rate and forex risk, approves the ALM policy, oversees its implementation and reviews it periodically.",
+   "paras": [
+    "6",
+    "7"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Board shall approve the ALM Policy, exercise the requisite oversight on the implementation of the ALM system and review its functioning periodically."
+  },
+  {
+   "title": "Board approves liquidity and gap limits",
+   "plain": "The Board approves limits on cumulative mismatches in the structural liquidity statement and on individual gaps in the interest rate sensitivity statement.",
+   "paras": [
+    "8",
+    "9"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Board shall approve the internal prudential limits for cumulative mismatches (running total) across all time buckets for Structural Liquidity Statement."
+  },
+  {
+   "title": "Set up an ALCO headed by the CEO or Secretary",
+   "plain": "Form an ALCO led by the CEO or the Secretary to keep to Board limits and set asset and liability strategy, supported by staff who monitor and forecast risk. The bank decides how often it meets.",
+   "paras": [
+    "13",
+    "15",
+    "16",
+    "18"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall constitute an Asset-Liability Management Committee (ALCO), headed by the CEO or the Secretary, which shall be responsible for ensuring adherence to the policies and limits set by the Board as well as for deciding the business strategy (on both assets and liabilities) in line with the bank's business and risk management objectives."
+  },
+  {
+   "title": "Keep the Board informed on ALM",
+   "plain": "Report to the Board periodically on how ALM is being implemented, including how the ALCO works, computerisation and training needs.",
+   "paras": [
+    "19"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank shall periodically review and keep the Board informed of the status of implementation of ALM, including ALM system, functioning of ALCO, status of computerization, training requirements of officers / staff."
+  },
+  {
+   "title": "Measure liquidity continuously",
+   "plain": "Track liquidity all the time and test how needs could change under different scenarios, using ratios or cash flow mismatches.",
+   "paras": [
+    "22"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank shall measure liquidity positions on an ongoing basis and also examine how liquidity requirements are likely to evolve under different assumptions / scenarios."
+  },
+  {
+   "title": "Use the structural liquidity statement",
+   "plain": "Use the structural liquidity statement with eight time buckets and place cash flows by their expected timing. Banks with a dealer licence include rupee flows from forex business.",
+   "paras": [
+    "23",
+    "24",
+    "25"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "All cash inflows and outflows in the maturity ladder shall be placed according to the expected timing of cash flows."
+  },
+  {
+   "title": "Keep short-term mismatches within 20%",
+   "plain": "Top management sets tolerance levels for each maturity. Negative mismatches in the 1 to 14 day and 15 to 28 day buckets should normally stay within 20% of outflows in each bucket.",
+   "paras": [
+    "26",
+    "27"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The mismatches (negative gap between cash inflows and outflows) during the 1-14 days, and 15-28 days time buckets in normal course should not exceed 20 per cent of the cash outflows in each time bucket."
+  },
+  {
+   "title": "Place investments by residual maturity",
+   "plain": "Show SLR and other investments by residual maturity. Trading securities can go in the 1 to 90 day buckets only if the trading book meets set conditions, such as a holding period of up to 90 days and weekly marking to market, with its parameters approved by the ALCO.",
+   "paras": [
+    "28",
+    "29",
+    "30"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The investment in SLR securities and other investment shall be shown under respective residual maturity buckets, corresponding to the residual maturity."
+  },
+  {
+   "title": "Get ALCO approval for behavioural bucketing",
+   "plain": "A bank that can estimate behaviour from past data may place items in other buckets than the annex suggests, with ALCO approval.",
+   "paras": [
+    "31",
+    "48"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "a bank which is better equipped to reasonably estimate the behavioural pattern of various components of assets and liabilities on the basis of past data / empirical studies shall classify them in the appropriate time buckets, subject to approval from the ALCO."
+  },
+  {
+   "title": "Prepare the short-term dynamic liquidity statement",
+   "plain": "Estimate liquidity for the next 1 to 90 days from business plans each reporting Friday, and put it to the ALCO within 2 or 3 days.",
+   "paras": [
+    "32",
+    "50"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The statement of Short-term Dynamic Liquidity as on each reporting Friday shall be prepared and put up to the ALCO / Top Management within 2 / 3 days from the close of the reporting Friday."
+  },
+  {
+   "title": "Meet the conditions to use LAF and MSF",
+   "plain": "A scheduled bank of this type can use RBI's LAF and MSF windows only if it runs core banking, keeps capital of at least 9% of risk-weighted assets and follows RBI's terms for these windows.",
+   "paras": [
+    "33",
+    "34"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A Scheduled RRB shall be eligible to access the Liquidity Adjustment Facility (LAF) and the Marginal Standing Facility (MSF) subject to compliance with the following conditions"
+  },
+  {
+   "title": "Manage currency mismatches",
+   "plain": "A bank with a dealer licence sets gap limits and uses Value at Risk to measure forex risk.",
+   "paras": [
+    "36"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "A bank with AD authorisation shall set gap limits and also adopt Value at Risk (VaR) approach to measure the risk associated with forex exposures."
+  },
+  {
+   "title": "Measure interest rate risk with gap analysis",
+   "plain": "Start with traditional gap analysis, comparing rate sensitive assets and liabilities in the interest rate sensitivity statement.",
+   "paras": [
+    "38",
+    "40"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An RRB shall initially use the Traditional Gap Analysis (TGA) for measuring the Interest Rate Risk."
+  },
+  {
+   "title": "Group rate sensitive items into time buckets",
+   "plain": "Put rate sensitive assets, liabilities and off-balance sheet items into seven buckets by residual maturity or next repricing, whichever comes first.",
+   "paras": [
+    "43",
+    "44",
+    "45"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The rate sensitive liabilities, assets, and off-balance sheet positions shall be grouped into time buckets according to residual maturity or next repricing period, whichever is earlier."
+  },
+  {
+   "title": "Set gap limits and earnings at risk",
+   "plain": "Set Board approved limits on individual gaps based on total assets, earning assets or equity, and work out earnings at risk on last year's net interest income or margin.",
+   "paras": [
+    "47"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall set prudential limits on individual Gaps with the approval of the Board."
+  },
+  {
+   "title": "Prepare quarterly liquidity and rate statements",
+   "plain": "Prepare the structural liquidity and interest rate sensitivity statements as on the last reporting Friday of each quarter, and put them to the ALCO within a month.",
+   "paras": [
+    "49",
+    "51"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall prepare the SLS for capturing the maturity structure of the cash flows, as on the last reporting Friday of March / June / September / December and put up to ALCO / Top Management within a month from the close of the last reporting Friday."
+  },
+  {
+   "title": "File the statements with NABARD",
+   "plain": "Send both statements to NABARD by May 31 for March, August 15 for June, November 15 for September and February 15 for December.",
+   "paras": [
+    "52"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Bank shall submit the SLS and IRS to NABARD as per following schedule"
+  },
+  {
+   "title": "Prepare to adopt advanced rate risk methods",
+   "plain": "Once the ALM system settles, prepare to move to duration gap, simulation and Value at Risk methods.",
+   "paras": [
+    "42"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "After stabilisation of ALM System and as a bank gains experience, it should prepare to switch over to more sophisticated techniques like Duration Gap Analysis, Simulation, and Value at Risk for interest rate risk management."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under Section 35A of the Banking Regulation Act, 1949, so failing to follow them can lead to action by RBI under that Act.",
+   "paras": [
+    "Preamble"
+   ]
+  },
+  {
+   "text": "Repealing earlier instructions does not wipe out any penalty, forfeiture or punishment already incurred under them, and action on them can still be taken.",
+   "paras": [
+    "54"
+   ]
+  }
+ ]
+}

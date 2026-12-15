@@ -1,0 +1,393 @@
+{
+ "code": "md-13055",
+ "summary": [
+  "These directions set how much capital the bank must hold against the risk in its assets. They are issued under Section 35A of the Banking Regulation Act, 1949 and came into effect on issue, November 28, 2025.",
+  "The bank must keep total capital of at least 9% of risk weighted assets at all times, with Tier 1 capital of at least 7% and Tier 2 counted only up to 100% of Tier 1.",
+  "Tier 1 is mainly paid-up capital, reserves, revaluation reserves at a 55% discount and perpetual debt within set limits. Tier 2 is general provisions up to 1.25% of risk weighted assets and the investment fluctuation reserve.",
+  "Perpetual debt must be in rupees, unsecured, with no put or step-up, called only after five years with RBI approval, and with a lock-in that stops interest when capital is short.",
+  "Intangibles, losses, loss-related deferred tax assets, shortfalls found in inspection, subordinated AIF units and any default loss guarantee come off capital.",
+  "Assets and off-balance sheet items carry fixed risk weights and conversion factors, guaranteed loans get 0% only on the claimable part, and the capital return goes to NABARD every year."
+ ],
+ "whatChanged": "Updated as on June 16, 2026. From June 16, 2026, new paragraph 15(5)A gives a zero risk weight to 75% of the guaranteed portion of loans under the Emergency Credit Line Guarantee Scheme 5.0.",
+ "obligations": [
+  {
+   "title": "Keep capital at 9% of risk weighted assets",
+   "plain": "Keep total capital of at least 9% of risk weighted assets at all times, worked out as set in the directions.",
+   "paras": [
+    "6",
+    "7"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "An RRB is required to maintain a minimum Capital to Risk Weighted Assets Ratio (CRAR) of 9 per cent on an ongoing basis."
+  },
+  {
+   "title": "Keep Tier 1 capital at 7% at least",
+   "plain": "Keep Tier 1 capital, after deductions, at no less than 7% of risk weighted assets. Perpetual debt counts within 1.5%, and above that only once the 7% is met without it.",
+   "paras": [
+    "9(3)",
+    "10"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The total Tier 1 Capital shall not be less than 7 per cent of RWAs after the regulatory adjustment / deduction as per paragraph 11 below"
+  },
+  {
+   "title": "Count revaluation reserves only at a 55% discount",
+   "plain": "Revaluation reserves on property count in Tier 1 only at a 55% discount, and only if the property can be sold freely, the reserve sits in Reserves and Surplus and auditors have not qualified it.",
+   "paras": [
+    "8(vi)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Revaluation Reserves, arising out of change in the carrying amount of an RRB's property consequent upon its revaluation, may be reckoned as Tier 1 Capital at a discount of 55 per cent"
+  },
+  {
+   "title": "Get property valued by two valuers every three years",
+   "plain": "To count revaluation reserves, have the property valued by two independent valuers at least once every three years, and revalue at once if an event impairs it.",
+   "paras": [
+    "8(vi)"
+   ],
+   "due": "At least every three years",
+   "priority": "Medium",
+   "quote": "valuations are obtained, from two independent valuers, at least once in every three years"
+  },
+  {
+   "title": "Issue perpetual debt only in rupees",
+   "plain": "Issue perpetual debt instruments only in Indian rupees, with the amount decided by the Board.",
+   "paras": [
+    "9(1)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An RRB shall issue PDI in Indian currency only."
+  },
+  {
+   "title": "Issue perpetual debt directly and fully paid",
+   "plain": "Issue perpetual debt yourself, not through a special purpose vehicle, and have it fully paid in.",
+   "paras": [
+    "9(2)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The instruments shall be issued by the RRB [i.e., not by any Special Purpose Vehicle (SPV) etc., set up by the RRB for this purpose] and fully paid in."
+  },
+  {
+   "title": "Issue perpetual debt with no put or step-up",
+   "plain": "Perpetual debt has no maturity date and may not carry a put option, a step-up or any other reward for early redemption.",
+   "paras": [
+    "9(4)",
+    "9(6)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "PDI shall not be issued with a 'put option' or a 'step-up option'."
+  },
+  {
+   "title": "Call perpetual debt only after five years with RBI approval",
+   "plain": "Exercise a call option on perpetual debt only after five years and only with prior approval from RBI's Department of Regulation.",
+   "paras": [
+    "9(6)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Call Option shall be exercised only with the prior approval of the Reserve Bank (Department of Regulation)."
+  },
+  {
+   "title": "Use no credit sensitive coupon",
+   "plain": "Pay perpetual debt interest at a fixed rate or a floating rate tied to a market rupee benchmark, never one that resets on the bank's own credit standing.",
+   "paras": [
+    "9(5)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The instrument cannot have a credit sensitive coupon feature"
+  },
+  {
+   "title": "Pay no perpetual debt interest while capital is short",
+   "plain": "Do not pay interest on perpetual debt if capital is below the minimum or the payment would push it below. Interest that is skipped does not build up.",
+   "paras": [
+    "9(7)(i)",
+    "9(7)(iii)"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "PDIs shall be subjected to a Lock-in Clause in terms of which the issuing RRB shall not be liable to pay interest"
+  },
+  {
+   "title": "Get RBI approval to pay interest that adds to a loss",
+   "plain": "Interest on perpetual debt that would cause or increase a net loss may be paid only with RBI's prior approval and only if capital stays above the minimum.",
+   "paras": [
+    "9(7)(ii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "However, a RRB may pay interest with the prior approval of the Reserve Bank, when the impact of such payment may result in net loss or increase the net loss, provided the CRAR remains above the regulatory norm."
+  },
+  {
+   "title": "Report each use of the lock-in clause",
+   "plain": "Tell RBI's Department of Regulation, its Department of Supervision and NABARD each time the lock-in clause is used.",
+   "paras": [
+    "9(7)(iv)"
+   ],
+   "due": "Each time it is used",
+   "priority": "Medium",
+   "quote": "All instances of invocation of the Lock-in Clause shall be notified by the issuing RRB to the Chief General Manager-in-Charge, Department of Regulation, Reserve Bank of India, the Department of Supervision and, National Bank for Agriculture and Rural Development (NABARD), Head Office, Mumbai."
+  },
+  {
+   "title": "Keep perpetual debt unsecured and junior",
+   "plain": "Perpetual debt must be fully paid, unsecured, free of restrictive clauses and junior to all creditors and depositors, and must meet SEBI's issue terms.",
+   "paras": [
+    "9(8)",
+    "9(10)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "PDI shall be fully paid-up, unsecured, and free of any restrictive clauses."
+  },
+  {
+   "title": "Leave perpetual debt out of CRR and SLR",
+   "plain": "Money raised through perpetual debt is not counted in net demand and time liabilities, so it carries no CRR or SLR.",
+   "paras": [
+    "9(11)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The total amount raised by an RRB through PDI shall not be reckoned as liability for calculation of net demand and time liabilities"
+  },
+  {
+   "title": "Report each perpetual debt issue",
+   "plain": "Soon after an issue, send NABARD and RBI's Department of Regulation the details of the debt raised, its terms and the offer document.",
+   "paras": [
+    "9(12)"
+   ],
+   "due": "Soon after each issue",
+   "priority": "Medium",
+   "quote": "A RRB issuing PDIs shall submit a report to Chief General Manager, Department of Supervision; NABARD, Head Office, Mumbai, and Chief General Manager, Department of Regulation, Reserve Bank of India"
+  },
+  {
+   "title": "Do not buy other banks' perpetual debt or sell to retail",
+   "plain": "Do not invest in perpetual debt of any other bank, and do not sell your own to retail investors, foreign portfolio investors or NRIs.",
+   "paras": [
+    "9(13)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A RRB shall not invest in PDI issued by another bank including an RRB. Further, a RRB shall not issue PDI to retail investors / Foreign Portfolio Investors (FPI) / Non-Resident Indians (NRIs)."
+  },
+  {
+   "title": "Lend nothing against own perpetual debt",
+   "plain": "Do not give loans against the security of the bank's own perpetual debt.",
+   "paras": [
+    "9(14)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A RRB shall not grant advances against the security of the PDI issued by them."
+  },
+  {
+   "title": "Show perpetual debt under Borrowings",
+   "plain": "Show money raised through perpetual debt in the balance sheet under Schedule 4, Borrowings.",
+   "paras": [
+    "9(15)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "An RRB shall indicate the amount raised by issue of PDI in the Balance Sheet under 'Schedule 4 – Borrowings'."
+  },
+  {
+   "title": "Deduct intangibles, losses and pension assets from Tier 1",
+   "plain": "Fully deduct goodwill and other intangibles, current and past losses and any defined benefit pension fund asset from Tier 1 capital.",
+   "paras": [
+    "11(i)",
+    "11(ii)",
+    "11(iii)"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The following items shall be fully deducted from Tier 1 Capital"
+  },
+  {
+   "title": "Deduct shortfalls found in inspection",
+   "plain": "Deduct from Tier 1 any shortfall in NPA provisions, income wrongly booked on NPAs and provisions needed for liabilities that have fallen on the bank, when found in inspection or otherwise.",
+   "paras": [
+    "11(iv)"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The following items, if identified in the course of supervisory inspection, or otherwise, shall also be deducted from Tier 1 Capital"
+  },
+  {
+   "title": "Keep pension amortisation out of Tier 1 deductions",
+   "plain": "A bank amortising its pension revision cost over up to five years from FY 2024-25 does not deduct the unamortised amount from Tier 1.",
+   "paras": [
+    "11(iv)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "shall not reduce pension related unamortised expenditure from Tier 1 Capital."
+  },
+  {
+   "title": "Deduct loss-related deferred tax assets",
+   "plain": "Deduct deferred tax assets linked to accumulated losses in full. Those from timing differences may count up to 10% of Tier 1, and may be netted against matching deferred tax liabilities.",
+   "paras": [
+    "11(v)"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "DTAs associated with accumulated losses and other such assets shall be deducted in full from Tier 1 Capital"
+  },
+  {
+   "title": "Deduct subordinated AIF units from capital",
+   "plain": "If the bank holds subordinated units of an AIF scheme, deduct the whole investment from capital, spread across Tier 1 and Tier 2.",
+   "paras": [
+    "11(vi)"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "If a RRB's contribution is in the form of subordinated units of any AIF scheme, then it shall deduct the entire investment from its capital funds – proportionately from both Tier 1 and Tier 2 capital (wherever applicable)."
+  },
+  {
+   "title": "Deduct any default loss guarantee given",
+   "plain": "If the bank gives a default loss guarantee in digital lending, deduct the full outstanding amount from capital.",
+   "paras": [
+    "11(viii)"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "if a bank is the Default Loss Guarantee (DLG) provider, it shall deduct full amount of the DLG, which is outstanding, from its capital."
+  },
+  {
+   "title": "Count general provisions only up to 1.25%",
+   "plain": "General provisions and loss reserves count in Tier 2 only up to 1.25% of risk weighted assets, and only once all known losses are provided for.",
+   "paras": [
+    "12(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "General provisions and loss reserves shall be admitted as Tier 2 Capital up to a maximum of 1.25 per cent of the total RWAs."
+  },
+  {
+   "title": "Count the investment fluctuation reserve in Tier 2",
+   "plain": "The whole balance in the investment fluctuation reserve may be counted in Tier 2.",
+   "paras": [
+    "12(2)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "A RRB may include the entire amount of balance in IFR in Tier 2 Capital."
+  },
+  {
+   "title": "Keep Tier 2 within 100% of Tier 1",
+   "plain": "Count Tier 2 capital only up to the amount of Tier 1 capital.",
+   "paras": [
+    "13"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The total Tier 2 Capital shall be limited to a maximum of 100 percent of total Tier 1 Capital for the purpose of compliance with the capital adequacy framework."
+  },
+  {
+   "title": "Apply the set risk weights to every asset",
+   "plain": "Multiply each balance sheet asset, and the credit equivalent of each off-balance sheet item, by its set risk weight, and use the total to work out the capital ratio.",
+   "paras": [
+    "14",
+    "15(1)",
+    "15(2)"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "Value of all on-balance sheet items and credit equivalent of all off-balance sheet items [calculated by multiplying the face value of an item with credit conversion factors (CCF)] shall be multiplied with respective risk weights"
+  },
+  {
+   "title": "Hold capital equal to any securitisation exposure",
+   "plain": "For any investment in securitisation exposures, hold capital equal to the full exposure.",
+   "paras": [
+    "15(1)"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "in case of investment in securitisation exposures, an RRB shall keep capital charge equal to the actual exposure and will be subjected to supervisory scrutiny and suitable action."
+  },
+  {
+   "title": "Use the two step method for forex and rate contracts",
+   "plain": "For foreign exchange and interest rate contracts, convert the notional amount with the set factors, then apply the counterparty's risk weight.",
+   "paras": [
+    "15(3)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The adjusted value thus obtained shall be multiplied by the risk weights allotted to the relevant counterparty as given in paragraph 15(1)."
+  },
+  {
+   "title": "Net contracts only under valid netting agreements",
+   "plain": "Net contracts only under a netting agreement that creates one legal obligation, backed by reasoned legal opinions and kept under review. Contracts with walkaway clauses cannot be netted.",
+   "paras": [
+    "15(4)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Contracts containing walkaway clauses shall not be eligible for netting for the purpose of calculating capital requirements under these guidelines."
+  },
+  {
+   "title": "Give 0% only to the claimable part of guarantees",
+   "plain": "For loans under CGTMSE, CRGFTLIH and NCGTC schemes, apply 0% risk weight only up to the maximum claim the scheme allows. The rest takes the counterparty's weight.",
+   "paras": [
+    "15(5)"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "the zero per cent risk weight shall be restricted to the maximum permissible claim"
+  },
+  {
+   "title": "Deduct first loss on portfolio guarantees",
+   "plain": "Under a portfolio-level guarantee, deduct the first loss borne by the bank from capital in full, with the charge capped at what it would be with no guarantee.",
+   "paras": [
+    "15(5)"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "In case of a portfolio-level guarantee, effective from April 1, 2023, the extent of exposure subjected to first loss absorption by the MLI, if any, shall be subjected to full capital deduction"
+  },
+  {
+   "title": "Give 0% to 75% of the ECLGS 5.0 guarantee",
+   "plain": "Loans under the Emergency Credit Line Guarantee Scheme 5.0 carry 0% risk weight on 75% of the guaranteed portion, and normal weights on the rest.",
+   "paras": [
+    "15(5)A"
+   ],
+   "due": "From June 16, 2026",
+   "priority": "Medium",
+   "quote": "Exposures guaranteed under the Emergency Credit Line Guarantee Scheme (ECLGS) 5.0 shall attract risk weight of zero percent to the extent of 75% of the guaranteed portion"
+  },
+  {
+   "title": "Send the yearly capital return to NABARD",
+   "plain": "Send the yearly return on capital funds and risk assets to NABARD's regional office in the Annex I format, signed by two authorised officials, once the annual accounts are final.",
+   "paras": [
+    "16"
+   ],
+   "due": "With annual accounts",
+   "priority": "High",
+   "quote": "The return shall be signed by two officials who are authorised to sign the statutory returns submitted to the Reserve Bank. The statement shall be furnished as soon as the annual accounts are finalised."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under Section 35A of the Banking Regulation Act, 1949, so failing to follow them can lead to action by RBI under that Act.",
+   "paras": [
+    "Preamble"
+   ]
+  },
+  {
+   "text": "A bank holding securitisation exposures must keep capital equal to the exposure and is subject to supervisory scrutiny and suitable action.",
+   "paras": [
+    "15(1)"
+   ]
+  },
+  {
+   "text": "Repealing earlier instructions does not wipe out any penalty, forfeiture or punishment already incurred under them, and action on them can still be taken.",
+   "paras": [
+    "18"
+   ]
+  }
+ ]
+}

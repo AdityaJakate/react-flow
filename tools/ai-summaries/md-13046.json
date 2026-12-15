@@ -1,0 +1,475 @@
+{
+ "code": "md-13046",
+ "summary": [
+  "These directions set how the banks they cover classify, value, hold, account for and report their investments in government and other securities.",
+  "The Board approves a full investment policy and takes every investment decision. The sponsor bank may advise and reviews the portfolio each quarter, but the decisions stay with the Board.",
+  "Every investment sits in one of three categories: held to maturity (HTM, at most 25% of investments), available for sale (AFS) or held for trading (HFT, sold within 90 days).",
+  "HTM is carried at cost, AFS is marked to market at least quarterly and HFT at least monthly, and net depreciation in any class must be provided for.",
+  "Non-SLR investments must be rated, listed and of investment grade, within Board limits and a 5% cap on yearly growth in corporate shares, bonds and fund units.",
+  "Strong internal controls, broker limits, concurrent audit, a half-yearly review to the Board and NABARD, an Investment Fluctuation Reserve of at least 2% and rules on non-performing investments complete the framework."
+ ],
+ "whatChanged": "An amendment dated May 18, 2026 replaced paragraph 104 on the Investment Fluctuation Reserve. It now asks the bank to build the reserve from realised gains on sale of investments, subject to net profit, until it reaches at least 2% of the HFT and AFS portfolio, checked each year on book value at the balance sheet date.",
+ "obligations": [
+  {
+   "title": "Adopt a Board approved investment policy",
+   "plain": "Have a full investment policy approved by the Board, covering the points the directions list for it.",
+   "paras": [
+    "6",
+    "15"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An RRB shall adopt a comprehensive Investment Policy duly approved by the Board."
+  },
+  {
+   "title": "Keep investment decisions with the Board",
+   "plain": "The sponsor bank can advise on where and what to invest, but the Board takes the decisions and is responsible for the whole portfolio.",
+   "paras": [
+    "7",
+    "22"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The investment decisions shall, however, be taken by the Board of RRB who shall be responsible for the overall management of the investment portfolio."
+  },
+  {
+   "title": "Invest only on your own account",
+   "plain": "Deal in securities only for your own investment account, never for portfolio management scheme clients.",
+   "paras": [
+    "16"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An RRB shall undertake all transactions in securities only on its own investment account."
+  },
+  {
+   "title": "Analyse investments like loans",
+   "plain": "Give every investment proposal the same credit analysis as a loan, even when the security is rated, and track issuers regularly.",
+   "paras": [
+    "17",
+    "18",
+    "19"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Investment proposals shall be subjected to same degree of credit analysis as any loan proposal, irrespective of the fact that the proposed investments may be in rated securities."
+  },
+  {
+   "title": "Hold securities in demat form",
+   "plain": "Keep all investments in dematerialised form.",
+   "paras": [
+    "21"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An RRB shall hold its investments in securities only in dematerialised form."
+  },
+  {
+   "title": "Appoint a nodal officer for the sponsor bank",
+   "plain": "Name a nodal officer to work with the sponsor bank on managing the portfolio.",
+   "paras": [
+    "23"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "An RRB shall appoint a nodal officer to liaise with sponsor bank regarding various matters pertaining to the management of its investment portfolio."
+  },
+  {
+   "title": "Get a quarterly review by the sponsor bank",
+   "plain": "Have the sponsor bank review the portfolio every quarter for compliance, and review returns each year.",
+   "paras": [
+    "24",
+    "25"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An RRB shall get its investment portfolio reviewed on a quarterly basis by the sponsor bank to ensure compliance with various rules, regulations and guidelines stipulated in this regard."
+  },
+  {
+   "title": "Classify all investments as HTM, AFS or HFT",
+   "plain": "Put every investment, SLR and non-SLR, into one of three categories and decide the category when you buy it.",
+   "paras": [
+    "26",
+    "27"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An RRB shall classify its entire investment portfolio (including SLR securities and non-SLR securities) under three categories, viz., 'Held to Maturity' (HTM), 'Available for Sale' (AFS), and 'Held for Trading' (HFT)."
+  },
+  {
+   "title": "Keep HTM within 25% and only SLR",
+   "plain": "HTM may not exceed 25% of total investments, unless the excess is SLR securities and SLR held in HTM stays within 19.5% of NDTL. Non-SLR securities cannot go into HTM.",
+   "paras": [
+    "29",
+    "30",
+    "31"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Investments under HTM category shall not exceed 25 per cent of an RRB's total investments."
+  },
+  {
+   "title": "Sell HFT securities within 90 days",
+   "plain": "Securities held for trading must be sold within 90 days.",
+   "paras": [
+    "33"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The investments classified under HFT shall be sold within 90 days."
+  },
+  {
+   "title": "Limit shifts between categories",
+   "plain": "Move investments to or from HTM only once a year with Board approval. AFS can move to HFT with approval, but HFT cannot move to AFS.",
+   "paras": [
+    "36",
+    "40",
+    "41"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An RRB shall have the option to shift investments to / from HTM category with the approval of the Board once a year."
+  },
+  {
+   "title": "Mark AFS and HFT to market",
+   "plain": "Value HTM at cost and amortise any premium. Mark HFT securities to market at least monthly and AFS securities at least quarterly.",
+   "paras": [
+    "43",
+    "44",
+    "46",
+    "47"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The individual securities in the HFT category shall be marked to market at monthly or at more frequent intervals."
+  },
+  {
+   "title": "Provide for net depreciation by class",
+   "plain": "Value AFS and HFT securities one by one, provide for net depreciation in each class, ignore net appreciation, and do not offset one class against another.",
+   "paras": [
+    "49",
+    "50"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Net depreciation required to be provided for in any one classification shall not be reduced on account of net appreciation in any other classification."
+  },
+  {
+   "title": "Value unquoted securities as prescribed",
+   "plain": "Value Treasury Bills at cost, unquoted government securities at FBIL rates, and unquoted bonds at a mark-up of at least 50 basis points over government yields.",
+   "paras": [
+    "53",
+    "54",
+    "55",
+    "56"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The mark-up shall be at least 50 basis points above the rate applicable to a Central Government Security of equivalent maturity for rated debentures / bonds."
+  },
+  {
+   "title": "Discount preference shares in arrears",
+   "plain": "Take no credit for unpaid dividends and cut the value by at least 15% for one year of arrears, rising by 10% for each further year.",
+   "paras": [
+    "58"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Where preference dividends / coupons are in arrears, no credit shall be taken for accrued dividends / coupons and the value determined as above on YTM shall be discounted further by at least 15 per cent if arrears are for one year, 25 per cent if arrears are for two years, so on and so forth (i.e., with 10 per cent increments)."
+  },
+  {
+   "title": "Mark equity shares to market weekly",
+   "plain": "Mark equity shares at least weekly. Shares without a current quote go at break-up value, or at ₹1 per company if the balance sheet is over 18 months old.",
+   "paras": [
+    "59"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The equity shares in an RRB's portfolio shall be marked to market preferably on a daily basis, but at least on a weekly basis."
+  },
+  {
+   "title": "Deal in government securities through SGL or gilt accounts",
+   "plain": "Hold and trade government securities through an SGL account or one gilt account with an eligible custodian, with a designated funds account at the same bank.",
+   "paras": [
+    "63",
+    "66",
+    "67",
+    "68"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An RRB shall not maintain more than one gilt account."
+  },
+  {
+   "title": "Settle trades on NDS-OM through CCIL",
+   "plain": "Report or conclude trades in SGL and gilt accounts on NDS-OM and settle them through CCIL.",
+   "paras": [
+    "65",
+    "70"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "For transactions through SGL / gilt accounts, an RRB shall report / conclude transactions on NDS-OM and clear / settle them through Clearing Corporation of India Limited (CCIL) as central counterparty."
+  },
+  {
+   "title": "Report SGL delivery defaults to RBI at once",
+   "plain": "Report any failure to deliver securities or funds in an SGL trade to RBI's Public Debt Office immediately.",
+   "paras": [
+    "72"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Any default in delivery of security / funds in an SGL sale / purchase transaction, even if completed through the securities / funds shortage handling procedure of CCIL, shall be reported to Public Debt Office (PDO), RBI immediately."
+  },
+  {
+   "title": "Buy only rated, listed non-SLR securities",
+   "plain": "Do not buy unrated or unlisted non-SLR securities, apart from listed exceptions such as some fund units, commercial paper and certificates of deposit.",
+   "paras": [
+    "76"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An RRB shall not invest in unrated and / or unlisted non-SLR securities."
+  },
+  {
+   "title": "Stay at investment grade and over one year",
+   "plain": "Buy only listed debt of SEBI compliant companies, rated investment grade or better, with an original maturity of at least one year, except commercial paper and certificates of deposit.",
+   "paras": [
+    "76"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An RRB shall not invest in non-SLR debt securities carrying a credit rating less than investment grade."
+  },
+  {
+   "title": "Do not fund barred activities through bonds",
+   "plain": "Do not use non-SLR investments to finance anything RBI bars you from lending to, such as non-banking financial companies.",
+   "paras": [
+    "76"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An RRB shall ensure that credit facilities for activities / purposes precluded by RBI regulations are not financed through investment in non-SLR securities."
+  },
+  {
+   "title": "Keep sponsor bank PCs within 15%",
+   "plain": "Surplus non-SLR funds can go into participation certificates of the sponsor bank, within 15% of fresh lending in the year and counterparty limits.",
+   "paras": [
+    "76"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Provided that the investments through PCs shall be within the ceiling of 15 per cent of fresh lending by the RRB during a year and adherence to the prescribed single / group counterparty exposure norms."
+  },
+  {
+   "title": "Cap yearly growth in shares, bonds and fund units",
+   "plain": "New investment in corporate shares, debentures and fund units in a year is capped at 5% of the growth in deposits at the end of the previous year, with some bonds excluded.",
+   "paras": [
+    "77"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An RRB’s incremental investment in shares and debentures of corporates and units of mutual funds (including units of UTI) in any financial year shall be limited to 5 per cent of the incremental deposits at the end of the preceding financial year."
+  },
+  {
+   "title": "Board sets non-SLR limits",
+   "plain": "The Board sets an overall limit for non-SLR investment and sub-limits by type, all within counterparty exposure limits.",
+   "paras": [
+    "9",
+    "78",
+    "79"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Board of an RRB shall fix a limit for the RRB’s total investment in non-SLR securities subject to existing prudential limits prescribed by RBI."
+  },
+  {
+   "title": "Board reviews non-SLR twice a year",
+   "plain": "The Board makes sure risk systems for non-SLR investment are in place and reviews business, limits, rating changes and bad investments at least twice a year.",
+   "paras": [
+    "11",
+    "86",
+    "87"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Board shall ensure that appropriate risk management systems are in place for capturing and analysing risks in respect of non-SLR investments and take remedial measures in time."
+  },
+  {
+   "title": "File privately placed debt with credit bureaus",
+   "plain": "File offer documents of privately placed debt with a credit information company and report any default on it to all of them.",
+   "paras": [
+    "84"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In case of private placement of debt, an investing RRB shall file a copy of all offer documents with an RBI registered Credit Information Company (CIC)."
+  },
+  {
+   "title": "Disclose non-SLR holdings in the accounts",
+   "plain": "Show the issuer mix of non-SLR investments and the non-performing ones in the notes to the balance sheet.",
+   "paras": [
+    "85"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An RRB shall disclose the details of the issuer composition of non-SLR investments and the non-performing non-SLR investments in the ‘Notes on Accounts’ of the balance sheet"
+  },
+  {
+   "title": "Separate trading, settlement and accounts",
+   "plain": "Keep trading, settlement, monitoring and accounting apart, use numbered deal slips for every trade, and report trades to top management weekly.",
+   "paras": [
+    "88"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "There shall be a clear functional separation of (a) trading, (b) settlement, (c) monitoring and control, and (d) accounting."
+  },
+  {
+   "title": "Reconcile government securities quarterly",
+   "plain": "Reconcile government security balances with RBI's Public Debt Office at least each quarter, and have internal audit check it.",
+   "paras": [
+    "88",
+    "97"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Balances of Government Securities as per the RRB's books shall be reconciled at least at quarterly intervals with the balances in the books of the Public Debt Office (PDO), RBI."
+  },
+  {
+   "title": "Keep brokers out of settlement",
+   "plain": "Brokers only bring the two sides together. Settle directly with the counterparty, keep broker records, and do not use brokers for physical securities or inter-bank deals.",
+   "paras": [
+    "89"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The brokers shall not have any role in the process of settlement of deals."
+  },
+  {
+   "title": "Use a Board approved broker panel",
+   "plain": "Keep a panel of approved brokers, approved by the Board and reviewed at least each year, chosen on set criteria such as SEBI registration.",
+   "paras": [
+    "12",
+    "90",
+    "91"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An RRB shall, subject to approval of the Board, prepare a panel of approved brokers which shall be reviewed annually, or more often if so warranted."
+  },
+  {
+   "title": "Limit each broker to 5% of deals",
+   "plain": "Deals through one broker should not exceed 5% of all broker deals in the year. Record the reasons for any breach and tell the Board afterwards.",
+   "paras": [
+    "13",
+    "92"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "If for any reason it becomes necessary to exceed the aggregate limit for any broker, the RRB shall record in writing the specific reasons for such breach and the Board shall be informed post facto."
+  },
+  {
+   "title": "Run monthly concurrent audit of treasury",
+   "plain": "Treasury and broker deals get a separate concurrent audit, reported to the chief executive every month.",
+   "paras": [
+    "93",
+    "94",
+    "95"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Treasury transactions shall be separately subjected to concurrent audit and the results of the audit shall be placed before the Chief Executive of the RRB once every month."
+  },
+  {
+   "title": "Send an audited reconciliation to NABARD",
+   "plain": "Send an auditor certified reconciliation of investments to the NABARD regional office within one month of the year end.",
+   "paras": [
+    "98"
+   ],
+   "due": "Within one month of the financial year end",
+   "priority": "High",
+   "quote": "The statement shall be submitted to the Regional Office of NABARD under whose jurisdiction the RRB’s Head Office is located within one month from the close of the financial year."
+  },
+  {
+   "title": "Review the portfolio half-yearly",
+   "plain": "Review the portfolio as of March 31 and September 30, put it to the Board by end-May and end-November, and send a copy to NABARD by June 15 and December 15.",
+   "paras": [
+    "14",
+    "99",
+    "100"
+   ],
+   "due": "By end-May and end-November",
+   "priority": "High",
+   "quote": "An RRB shall undertake a half-yearly review (as of March 31st and September 30th) of its investment portfolio which shall be placed before the Board within two months, i.e., by end-May and end-November."
+  },
+  {
+   "title": "Expense broken period interest",
+   "plain": "Recognise interest on an accrual basis where it is regular, fund income on receipt, and treat broken period interest paid as an expense.",
+   "paras": [
+    "101",
+    "102",
+    "103"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "An RRB shall not capitalise the broken period interest paid to the seller as part of cost and shall treat it as an item of expenditure under Profit & Loss Account in respect of investments in securities."
+  },
+  {
+   "title": "Build an Investment Fluctuation Reserve",
+   "plain": "Build the reserve from realised gains, subject to net profit, until it is at least 2% of the HFT and AFS portfolio. Draw on it only as the directions allow.",
+   "paras": [
+    "104",
+    "105",
+    "106",
+    "107"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An RRB shall create Investment Fluctuation Reserve (IFR) out of the realised gains on sale of investments, subject to the availability of net profit, until the amount of IFR is at least 2 per cent of the HFT and AFS portfolio."
+  },
+  {
+   "title": "Treat unpaid investments as non-performing",
+   "plain": "Treat debt unpaid for over 90 days as non-performing, keep it apart from the rest, accrue no income on it and provide for loss in value.",
+   "paras": [
+    "108",
+    "109",
+    "110",
+    "111"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An RRB shall not accrue any income on NPIs."
+  },
+  {
+   "title": "Treat state guaranteed securities like loans",
+   "plain": "Central and state government securities are never non-performing, but state guaranteed securities become so when dues stay unpaid over 90 days.",
+   "paras": [
+    "112"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An RRB shall not classify its investment in Central Government Securities and State Government Securities as NPI."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under Section 35A of the Banking Regulation Act, 1949, so failing to follow them can lead to action by RBI under that Act.",
+   "paras": [
+    "Preamble"
+   ]
+  },
+  {
+   "text": "If an SGL transfer bounces, the bank has to pay penalties under RBI's separate circular on SGL bouncing.",
+   "paras": [
+    "72"
+   ]
+  },
+  {
+   "text": "Repealing earlier instructions does not wipe out any penalty, forfeiture or punishment already incurred under them, and action on them can still be taken.",
+   "paras": [
+    "114"
+   ]
+  }
+ ]
+}
