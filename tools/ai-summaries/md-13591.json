@@ -1,0 +1,182 @@
+{
+  "code": "md-13591",
+  "summary": [
+    "This direction applies only to NBFCs that issue credit cards, and covers every digital payment product or service they offer, from payments to PIN changes and OTPs.",
+    "The Board approves and reviews digital payment policies every year, and each product must be risk assessed, built secure by design, tested, and protected with encryption, a web application firewall and DDoS protection.",
+    "Payments need multi-factor authentication with at least one dynamic factor, transactions are monitored for fraud, and all digital payments are reconciled within 24 hours.",
+    "Customers get safe use guidance in their language, a clear way to raise grievances and report fraud in the app, and there are extra controls for web apps, mobile apps and cards."
+  ],
+  "whatChanged": null,
+  "obligations": [
+    {
+      "title": "Board approves digital payment policies and reviews them yearly",
+      "plain": "The Board approves the policy for digital payment products, covering functionality, security and performance, data protection, capacity, uptime, grievances and corrective action. The Board and senior management implement it, and it is reviewed at least once a year.",
+      "paras": ["7", "8", "9"],
+      "due": "Review at least once a year",
+      "priority": "High",
+      "quote": "The Board of Directors shall approve the policies related to digital payment products and services. Such policies shall be reviewed at least annually by the Board."
+    },
+    {
+      "title": "Define each product's payment flow and test it before launch",
+      "plain": "For every product, document the payment flow from start to settlement, security checks, exception handling, multi-stage user acceptance tests and sign offs, and decide whether an external assessment is needed.",
+      "paras": ["10", "11", "36"],
+      "due": "Before launch",
+      "priority": "Medium",
+      "quote": "The NBFC shall verify and thoroughly test the functionality (to validate whether the system meets the functional requirements / specifications) and security controls of payment products and services before their launch / moving to the production environment."
+    },
+    {
+      "title": "Set security limits and performance indicators for each product",
+      "plain": "Senior management sets acceptable security risk limits, security objectives and measurable benchmarks per product, compares results with targets, and changes the plan when security performance is poor.",
+      "paras": ["12", "13"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "As part of this process, the NBFC shall define product-level limits on the level of acceptable security risk, document specific security objectives, and performance criteria including quantitative benchmarks for:"
+    },
+    {
+      "title": "Risk assess digital payment products before launch and regularly",
+      "plain": "Assess safety, security and suitability before launch and regularly after, covering technology, vulnerabilities, vendors, integrations, data privacy, fraud risk and business continuity. Keep a list of all systems holding customer data and their PCI compliance.",
+      "paras": ["15", "16", "17"],
+      "due": "Before launch and regularly after",
+      "priority": "High",
+      "quote": "The NBFC shall conduct risk assessments with regard to the safety and security of digital payment products / services and associated processes as well as suitability and appropriateness of the same vis-à-vis the target users, both prior to establishing the service(s) and regularly thereafter."
+    },
+    {
+      "title": "Keep trained staff and oversee third-party providers",
+      "plain": "Have staff with the skills to run the digital payment infrastructure, and monitor any third-party personnel you depend on.",
+      "paras": ["14"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "The NBFC shall have trained resources with necessary expertise to manage the digital payment infrastructure."
+    },
+    {
+      "title": "Build scalable systems and test backups every half year",
+      "plain": "Keep the payment architecture robust and scalable with a capacity plan, review the IT security architecture periodically, and test backed-up data and applications at least every six months.",
+      "paras": ["18", "19", "20"],
+      "due": "Backup tests at least half-yearly",
+      "priority": "High",
+      "quote": "These facilities shall be tested at least on a half-yearly basis."
+    },
+    {
+      "title": "Use strong encryption, a web firewall and DDoS protection",
+      "plain": "Use secure protocols and strong, current encryption standards, keep sensitive data out of browser storage, run a web application firewall and DDoS mitigation, renew certificates on time, and log user and security activity.",
+      "paras": ["21", "22", "23", "24", "25", "26"],
+      "due": null,
+      "priority": "High",
+      "quote": "The NBFC shall implement Web Application Firewall (WAF) solution and Distributed Denial of Service (DDoS) mitigation techniques to secure the digital payment products and services offered over internet."
+    },
+    {
+      "title": "Build applications secure by design with threat modelling",
+      "plain": "Use a multi-tier architecture, embed security goals in every phase from requirements to decommissioning, use threat modelling, and keep a source code escrow for vendor licensed apps.",
+      "paras": ["27", "28", "29", "30", "31"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "The NBFC shall follow a ‘secure by design’ approach in the development of digital payment products and services."
+    },
+    {
+      "title": "Run vulnerability tests every six months and penetration tests yearly",
+      "plain": "Review source code and test against OWASP. Run vulnerability assessments at least half-yearly and penetration tests at least annually, and also after new systems or major changes. Fix findings on time and scan in authenticated mode.",
+      "paras": ["32", "34", "35", "39"],
+      "due": "VA half-yearly; PT annually",
+      "priority": "High",
+      "quote": "The VA shall be conducted at least on a half-yearly basis; PT shall be conducted at least annually."
+    },
+    {
+      "title": "Take down fake apps and mask customer data in messages",
+      "plain": "Watch app stores and the web for fake apps using your name and get them removed, block transactions from unauthorised apps, and mask account and card numbers sent by SMS or email.",
+      "paras": ["37", "38", "40"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "The NBFC shall institute a mechanism to actively monitor for non-genuine / unauthorised / malicious applications (with similar name / features) on popular app-stores and the web and respond appropriately to bring them down."
+    },
+    {
+      "title": "Use multi-factor authentication with a dynamic factor",
+      "plain": "Payments and fund transfers need multi-factor authentication, with at least one dynamic or non-replicable factor such as an OTP, device binding, biometrics or a chip card, chosen based on risk.",
+      "paras": ["41", "42", "44"],
+      "due": null,
+      "priority": "High",
+      "quote": "At least one of the authentication methodologies shall be dynamic or non-replicable."
+    },
+    {
+      "title": "Send alerts for every transaction and protect sessions",
+      "plain": "Send alerts for all payments and for changes to account details or limits, show the merchant name in alerts and OTPs, guard against man-in-the-middle attacks, end broken sessions, and block access after a set number of failed logins.",
+      "paras": ["46", "47", "48", "49", "50", "51"],
+      "due": null,
+      "priority": "High",
+      "quote": "The NBFC shall implement multi factor authentication and alerts (through channels such as SMS and email) for all payment transactions (including debits and credits), change in account details or revision to fund transfer limits."
+    },
+    {
+      "title": "Monitor for suspicious transactions and train fraud staff",
+      "plain": "Document fraud detection rules, set alerts on parameters like transaction velocity, location and risky merchants, analyse why frauds happen, train fraud control staff, and keep incident response SOPs and contacts current.",
+      "paras": ["52", "53", "54", "55", "56"],
+      "due": null,
+      "priority": "High",
+      "quote": "The NBFC shall parameterise and monitor system alerts in terms of various applicable parameters."
+    },
+    {
+      "title": "Reconcile all digital payments within 24 hours",
+      "plain": "Reconcile every digital payment with operators, card networks, aggregators, gateways and other parties in real time or within 24 hours of receiving the settlement file.",
+      "paras": ["57"],
+      "due": "Within 24 hours of the settlement file",
+      "priority": "High",
+      "quote": "A real-time / near-real-time [not later than 24 hours from the time of receipt of settlement file(s)] reconciliation framework for all digital payment transactions between the NBFC and all other stakeholders such as payment system operators, business correspondents, card networks, payment system processors, payment aggregators, payment gateways, third-party technology service providers, and other participants, shall be put in place for better detection and prevention of suspicious transactions."
+    },
+    {
+      "title": "Make customers read safe use guidance in the app",
+      "plain": "Customers must go through secure usage guidelines in their preferred language at onboarding and after each update, with no way to skip them.",
+      "paras": ["58"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "The NBFC shall make it mandatory (i.e., not providing any option to circumvent / avoid the material) for the customer to go through secure usage guidelines (in the customer’s preferred language) while obtaining and recording confirmation during the on-boarding procedure in the first instance and first use after each update of the digital payment application or after major updates to secure and safe usage guidelines."
+    },
+    {
+      "title": "Offer grievance and fraud reporting inside the app",
+      "plain": "Show how to raise grievances in the app with timelines, follow RBI's online dispute resolution rules, and let customers mark a transaction as fraudulent for immediate notice to the NBFC.",
+      "paras": ["59", "60", "66"],
+      "due": null,
+      "priority": "High",
+      "quote": "The NBFC shall provide a mechanism on its mobile and web application for its customers, with necessary authentication, to identify / mark a transaction as fraudulent for seamless and immediate notification to the NBFC."
+    },
+    {
+      "title": "Inform customers of risks and offer digital channels only on request",
+      "plain": "Explain risks, benefits, rights and liabilities before customers sign up, keep terms inside the product, warn about phishing and vishing, and provide digital channels only on the customer's written or electronic request.",
+      "paras": ["61", "62", "63", "64", "65"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "The NBFC shall provide digital payment products and services to a customer only at their option based on a specific written or authenticated electronic requisition along with a positive acknowledgement of the terms and conditions."
+    },
+    {
+      "title": "Apply the extra web application controls",
+      "plain": "Add adaptive authentication or strong CAPTCHA against brute force, prevent DNS cache poisoning, offer a virtual keyboard, end idle sessions, and force a change of any password the NBFC issues at first login.",
+      "paras": ["67"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "An online session shall be automatically terminated after a fixed period of inactivity."
+    },
+    {
+      "title": "Apply the extra mobile app controls, including device binding",
+      "plain": "Bind the app to the device, retire old app versions within six months, block remote access apps where possible, publish the app checksum or an official link, re-authenticate on launch, and never store credentials on the device.",
+      "paras": ["68"],
+      "due": "Retire old app versions within six months",
+      "priority": "High",
+      "quote": "The NBFC shall ensure device binding of the mobile application."
+    },
+    {
+      "title": "Follow PCI standards and secure card data and HSMs",
+      "plain": "Follow PCI standards such as PCI-PIN, PTS, HSM and P2PE and report status to the IT Strategy Committee, secure HSMs, set card transaction limits at the network switch, monitor breaches 24x7, and never store card details in plain text.",
+      "paras": ["69"],
+      "due": null,
+      "priority": "High",
+      "quote": "ensure that card details of the customers are not stored in plain text at the NBFC and its vendor(s) locations, systems, and applications"
+    }
+  ],
+  "penalties": [
+    {
+      "text": "Contracts with application providers must include penalties for any failure to meet the security requirements.",
+      "paras": ["32(4)"]
+    },
+    {
+      "text": "Penalties and proceedings under the older repealed rules still apply as if those rules had not been repealed.",
+      "paras": ["71"]
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "code": "md-12933",
+  "summary": [
+    "This direction sets the rules for NBFC-Microfinance Institutions (NBFC-MFIs), which are non-deposit taking NBFCs with at least 60 percent of their total assets in microfinance loans.",
+    "It applies on top of the general NBFC directions listed in paragraph 4, which also apply to an NBFC-MFI based on its layer.",
+    "An NBFC-MFI must keep capital adequacy of at least 15 percent of risk weighted assets, with Tier 2 capital never more than Tier 1.",
+    "Microfinance loans become non-performing after 90 days overdue, and loan provisions must be at least the higher of 1 percent of the portfolio or the overdue-based amounts.",
+    "Every NBFC-MFI must join at least one RBI-recognised Self-Regulatory Organisation and follow its Code of Conduct.",
+    "An NBFC that is not an NBFC-MFI may give microfinance loans only up to 25 percent of its total assets."
+  ],
+  "whatChanged": null,
+  "obligations": [
+    {
+      "title": "Board-approved geographical exposure limits",
+      "plain": "Put in place Board-approved policies with periodic review, including internal limits that avoid too much lending in one area.",
+      "paras": ["10"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "(1) Geographical Diversification: An NBFC-MFI shall put in place Board-approved internal exposure limits to avoid any undesirable concentration in specific geographical locations."
+    },
+    {
+      "title": "Keep 60 percent of assets as qualifying microfinance loans",
+      "plain": "Keep microfinance loans at 60 percent or more of total assets at all times. If this is missed for four quarters in a row, take a remediation plan to RBI.",
+      "paras": ["12"],
+      "due": "After four consecutive quarters below 60 percent",
+      "priority": "High",
+      "quote": "Qualifying assets of NBFC-MFIs shall constitute a minimum of 60 percent of the total assets (netted off by intangible assets), on an ongoing basis. If an NBFC-MFI fails to maintain the qualifying assets as aforesaid for four consecutive quarters, it shall approach the Reserve Bank with a remediation plan for taking a view in the matter."
+    },
+    {
+      "title": "Keep government scheme loans as a separate segment",
+      "plain": "When acting as a channelizing agent for a government scheme, keep those loans in separate books, show them as a separate segment and report them to credit bureaus.",
+      "paras": ["13"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "(iii) all such loans shall be reported to Credit Information Companies to prevent multiple borrowings and present complete picture of indebtedness of a borrower."
+    },
+    {
+      "title": "Not for profit microfinance companies must register",
+      "plain": "A not for profit microfinance company with assets of 100 crore rupees or more must apply to RBI to register as an NBFC-MFI, with a Board-approved plan if it does not yet comply.",
+      "paras": ["14", "15"],
+      "due": null,
+      "priority": "High",
+      "quote": "‘Not for profit’ companies that are not eligible for the exemptions mentioned above are required to register as NBFC-MFIs and adhere to the regulations applicable to NBFC-MFIs. Such companies shall submit the application for registration as an NBFC-MFI to the Reserve Bank."
+    },
+    {
+      "title": "Capital adequacy of at least 15 percent",
+      "plain": "Maintain Tier 1 plus Tier 2 capital of at least 15 percent of risk weighted assets.",
+      "paras": ["16"],
+      "due": null,
+      "priority": "High",
+      "quote": "An NBFC-MFI shall maintain a capital adequacy ratio consisting of Tier 1 and Tier 2 capital which shall not be less than 15 per cent of its aggregate risk weighted assets of on-balance sheet and of risk adjusted value of off-balance sheet items."
+    },
+    {
+      "title": "Tier 2 capital capped at Tier 1",
+      "plain": "Never let Tier 2 capital go above 100 percent of Tier 1 capital.",
+      "paras": ["17"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "The total of Tier 2 capital at any point of time, shall not exceed 100 percent of Tier 1 capital."
+    },
+    {
+      "title": "Treat microfinance loans as NPA after 90 days",
+      "plain": "Classify a microfinance loan as non-performing once interest or principal is overdue for more than 90 days.",
+      "paras": ["24"],
+      "due": null,
+      "priority": "High",
+      "quote": "Non-performing asset means an asset for which, interest / principal payment has remained overdue for a period of more than 90 days."
+    },
+    {
+      "title": "Minimum loan loss provision",
+      "plain": "Keep total loan provisions at least equal to the higher of 1 percent of the portfolio, or 50 percent of instalments overdue 90 to 180 days plus 100 percent of those overdue 180 days or more.",
+      "paras": ["25"],
+      "due": null,
+      "priority": "High",
+      "quote": "(1) The aggregate loan provision to be maintained by NBFC-MFIs at any point of time shall not be less than the higher of (i) 1 percent of the outstanding loan portfolio or (ii) 50 percent of the aggregate loan instalments which are overdue for more than 90 days and less than 180 days and 100 percent of the aggregate loan instalments which are overdue for 180 days or more."
+    },
+    {
+      "title": "Join a recognised SRO",
+      "plain": "Become a member of at least one RBI-recognised Self-Regulatory Organisation for NBFC-MFIs and follow its Code of Conduct.",
+      "paras": ["46"],
+      "due": null,
+      "priority": "High",
+      "quote": "An NBFC-MFI shall become member of at least one Self-Regulatory Organization (SRO) for NBFC-MFIs which is recognized by the Reserve Bank and shall also comply with the Code of Conduct prescribed by the SRO."
+    },
+    {
+      "title": "Other NBFCs: microfinance loans up to 25 percent",
+      "plain": "An NBFC that is not an NBFC-MFI must keep its microfinance loans at or below 25 percent of total assets.",
+      "paras": ["49"],
+      "due": null,
+      "priority": "High",
+      "quote": "An NBFC, which does not qualify as an NBFC-MFI shall extend microfinance loans, which in aggregate does not exceed 25 per cent of its total assets."
+    }
+  ],
+  "penalties": []
+}

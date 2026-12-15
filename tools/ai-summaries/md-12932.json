@@ -1,0 +1,34 @@
+{
+ "code": "md-12932",
+ "summary": [
+  "This direction covers the Non-Operative Financial Holding Company (NOFHC), the non-deposit-taking NBFC that a promoter group must use to hold its bank and all its other regulated financial businesses. It applies from the date of issue.",
+  "An NOFHC can register only after RBI gives in-principle approval for the bank. It always stays in the Base Layer, and promoters must own at least 51 per cent of its voting shares.",
+  "The NOFHC fences the bank and the group's other regulated financial entities off from the group's commercial businesses. It may not lend to or invest in promoter group entities outside its own structure, or in anyone outside the group.",
+  "Half its directors must be independent of the promoters. It must run fit and proper checks on directors and have Nomination and Remuneration Committees.",
+  "It must put at least 25 per cent of each year's profit into a reserve fund, borrow no more than 1.25 times its equity and free reserves, and meet capital, liquidity and exposure rules both on its own and for the whole group."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {"title": "Register as an NBFC only after in-principle approval for the bank", "plain": "Apply on PRAVAAH to the Department of Regulation for registration as an NOFHC, and only after RBI has given in-principle approval to set up the bank.", "paras": ["5", "6"], "due": null, "priority": "High",
+   "quote": "6. A company seeking registration as an NOFHC shall first have received an in-principle approval for setting up a bank from the Reserve Bank. The application for registration of NOFHC shall be made with the requisite information and documents through PRAVAAH portal to Department of Regulation, Reserve Bank of India."},
+  {"title": "Keep promoter shareholding at 51 per cent or more", "plain": "Promoters and promoter group companies must hold at least 51 per cent of the NOFHC's voting shares, only through individuals, non-financial companies or CICs, within the individual limits of 15 per cent for promoters and 10 per cent for others.", "paras": ["8", "12"], "due": null, "priority": "High",
+   "quote": "8. Not less than 51 per cent of the total paid-up equity capital of the NOFHC shall be owned by the Promoter / Promoter Group."},
+  {"title": "Report share transfers of five per cent or more", "plain": "Tell RBI about any transfer or acquisition of five per cent or more of the NOFHC's equity after in-principle approval.", "paras": ["13"], "due": null, "priority": "High",
+   "quote": "13. Any change in shareholding within the NOFHC, as a result of which a shareholder transfers / acquires five per cent or more of its total equity capital, from the date of grant of in-principle approval, shall be reported to RBI."},
+  {"title": "Meet the board and governance rules", "plain": "Keep at least half the directors independent of the promoter group, check every director against fit and proper criteria, collect deeds of covenant and yearly declarations, and run Nomination and Remuneration Committees.", "paras": ["17"], "due": "Director declarations every year", "priority": "High",
+   "quote": "(4) At least 50 per cent of the Directors of NOFHC shall be totally independent of the Promoter or Promoter Group entities and their major customers and major suppliers."},
+  {"title": "Transfer 25 per cent of profit to the reserve fund", "plain": "Each year, before declaring any dividend, move at least 25 per cent of the year's profit into a reserve fund.", "paras": ["22"], "due": "Every year, before declaring a dividend", "priority": "Medium",
+   "quote": "22. The NOFHC shall create a reserve fund and shall, out of the balance of profit each year as disclosed in the profit and loss account and before any dividend is declared, transfer to the reserve fund a sum equivalent to not less than 25 per cent of such profit."},
+  {"title": "Pay dividends only when the conditions are met", "plain": "Pay dividends only out of profit, and only when all prudential norms are met, no regulator has serious observations, and the auditors have no qualifications that affect the year's profit.", "paras": ["23"], "due": null, "priority": "Medium",
+   "quote": "23. Any dividend proposed to be paid by the NOFHC to its shareholders shall be payable only out of the profits and further subject to meeting the following conditions:"},
+  {"title": "Keep leverage within 1.25 times", "plain": "Keep borrowings within 1.25 times paid-up equity and free reserves, and only borrow what dividend income can service.", "paras": ["25"], "due": null, "priority": "Medium",
+   "quote": "25. The NOFHC may have a leverage up to 1.25 times of its paid-up equity capital and free reserves. The actual leverage assumed within this limit should be based on the ability of the NOFHC to service its borrowings from its dividend income."},
+  {"title": "Prepare liquidity and interest rate statements, alone and consolidated", "plain": "Prepare the structural liquidity statement and interest rate sensitivity statement for the NOFHC alone and for the consolidated group, and maintain consolidated capital adequacy.", "paras": ["24", "26", "29"], "due": null, "priority": "Medium",
+   "quote": "24. The NOFHC shall closely monitor its liquidity position and interest rate risk. For this purpose, the NOFHC shall prepare a structural liquidity statement (SLS) and interest rate sensitivity statement (IRS)"},
+  {"title": "No exposure to promoter group or outside entities", "plain": "Don't lend to or invest in promoter group entities other than those held under the NOFHC, or in any entity outside the group, beyond liquidity investments.", "paras": ["30", "31"], "due": null, "priority": "High",
+   "quote": "30. NOFHC shall not have any credit and investment (including investment in equity / debt capital instrument) exposure to any entity belonging to the Promoter Group except those held under it."},
+  {"title": "Tell RBI within 15 days before group entities start specialised businesses", "plain": "Specialised businesses such as mutual funds, insurance, broking and portfolio management must run through subsidiaries, joint ventures or associates. Tell RBI within 15 days of the board resolution, and get prior approval for any other new business.", "paras": ["45", "46", "47"], "due": "Within 15 days of the board resolution", "priority": "High",
+   "quote": "46. An NOFHC shall not require prior approval of the Reserve Bank for the entities held by it to undertake activities mentioned under paragraph 45 above, unless advised otherwise. However, the NOFHC shall intimate the Reserve Bank within 15 days from the date of resolution of the Board for undertaking such businesses."}
+ ],
+ "penalties": []
+}

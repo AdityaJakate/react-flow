@@ -1,0 +1,158 @@
+{
+  "code": "md-12955",
+  "summary": [
+    "This direction sets how NBFCs report borrowers' credit information to the four credit bureaus and how they handle customer complaints about that data.",
+    "It applies to deposit taking NBFCs, investment and credit companies, factors, MFIs, infrastructure finance companies, IDF-NBFCs, HFCs, P2P platforms and core investment companies at all layers. Mortgage guarantee companies, account aggregators, standalone primary dealers, NOFHCs and NBFCs with no customer interface are left out.",
+    "Every NBFC must be a member of all four credit bureaus, report in the uniform formats four times a month, fix rejected data and review data quality every half year.",
+    "Customers get ₹100 a day in compensation if a complaint about their credit report is not resolved in 30 days, and the NBFC has 21 days of that time to send corrected data."
+  ],
+  "whatChanged": "From July 1, 2026 NBFCs report credit information as on the 9th, 16th, 23rd and last day of each month, with the full file by the 5th of the next month and incremental files within 4 days. They must also report borrowers' Central KYC numbers and correct rejected data before or with the next submission.",
+  "obligations": [
+    {
+      "title": "Become a member of all four credit bureaus",
+      "plain": "Join CRIF, Equifax, Experian and TransUnion CIBIL. Their joining fee is capped at ₹10,000 each and the annual fee at ₹5,000 each.",
+      "paras": ["6", "7", "8"],
+      "due": null,
+      "priority": "High",
+      "quote": "A CI shall become member of all the CICs registered with the RBI."
+    },
+    {
+      "title": "Report in the Uniform Credit Reporting Format",
+      "plain": "Send borrower data, including history, to all bureaus in the consumer, commercial or microfinance format as the segment requires.",
+      "paras": ["9", "10(1)"],
+      "due": null,
+      "priority": "High",
+      "quote": "A CI shall submit data on credit information of its borrowers (including historical data) to all CICs."
+    },
+    {
+      "title": "Submit data four times a month on the reference dates",
+      "plain": "Report as on the 9th, 16th, 23rd and last day of the month. Send the full file for month end by the 5th of the next month, and the other three as incremental files within 4 calendar days.",
+      "paras": ["10(2)"],
+      "due": "Full file by 5th of next month; incremental within 4 days",
+      "priority": "High",
+      "quote": "A CI shall submit the full file containing credit information records as on the last day of the month to the CICs, by 5th day of the next month."
+    },
+    {
+      "title": "Report every repayment, including the last instalment",
+      "plain": "Keep records with the bureaus up to date so that no repayment, including the final one, goes unreported.",
+      "paras": ["10(3)"],
+      "due": null,
+      "priority": "High",
+      "quote": "A CI shall ensure that the records submitted to CICs are updated regularly and that no instances of repayment, including that of the last instalment, are left unreported."
+    },
+    {
+      "title": "Follow the reporting rules for specific cases",
+      "plain": "Report company CIN and director history, settlements with reasons, use 'settled' only for real waivers due to inability to pay and 'disputed' for contested charges, report IBC cases as suit filed, relationship data for accounts from July 2018, and CKYC numbers where available.",
+      "paras": ["12"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "Cases of wrong debits or contested charges shall not be reported as 'settled' but as 'disputed'."
+    },
+    {
+      "title": "Report SHG member level data",
+      "plain": "NBFCs lending to self help groups must collect and report member level data for groups with loans over ₹1 lakh, and collect more detail when the SHG segment's gross NPA is high.",
+      "paras": ["13"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "A CI financing SHGs shall report the SHG member level data to CICs in the Uniform Credit Reporting Format (MFI) as mentioned in Annex I."
+    },
+    {
+      "title": "Keep reporting after your registration is cancelled",
+      "plain": "If RBI cancels the NBFC's registration, it must keep reporting its existing borrowers to all four bureaus until their loans end or the company is wound up.",
+      "paras": ["14(2)"],
+      "due": null,
+      "priority": "Low",
+      "quote": "Such a CI shall continue to report credit information of the borrowers on-boarded and reported to CICs prior to cancellation of their CoR to all the four CICs till the loan lifecycle is completed or the credit institution is wound up, whichever is earlier."
+    },
+    {
+      "title": "Fix rejected data and review data quality every half year",
+      "plain": "Correct data the bureaus reject before or with the next submission. Review the Data Quality Index each half year and place a report with fixes before top management within two months.",
+      "paras": ["15", "17"],
+      "due": "Within 2 months of each half-year end",
+      "priority": "High",
+      "quote": "A report consisting of issues identified and corrective steps taken shall be placed before its top management by each CI for review within two months from the end of that half-year."
+    },
+    {
+      "title": "Correct credit data at source and within the legal time limits",
+      "plain": "Take customer requests to correct credit reports, fix errors at source, keep to the CICRA time limits, and report any delays to the Board or its customer service committee.",
+      "paras": ["18", "19"],
+      "due": null,
+      "priority": "High",
+      "quote": "In order to maintain high data quality, all erroneous data shall be corrected at the source by the CI that originally submitted the data."
+    },
+    {
+      "title": "Use credit reports when appraising loans",
+      "plain": "Loan policies must require credit reports from one or more bureaus so credit decisions use the information in the system.",
+      "paras": ["20"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "A CI shall include in their loan policies / credit appraisal processes, suitable provisions for obtaining CIRs from one or more CICs so that the credit decisions are based on credit information available in the system."
+    },
+    {
+      "title": "Show SARFAESI possessions on your website monthly",
+      "plain": "If you are a secured creditor, list on your website the borrowers whose assets you took into possession under SARFAESI from September 25, 2023, update it monthly and remove entries once sold or settled.",
+      "paras": ["21"],
+      "due": "Monthly",
+      "priority": "Medium",
+      "quote": "The list consisting of this information shall be updated on monthly basis."
+    },
+    {
+      "title": "Alert customers before reporting a default",
+      "plain": "Send an SMS or email to the customer when reporting a default or days past due to the bureaus, where you have their contact details.",
+      "paras": ["34(1)"],
+      "due": null,
+      "priority": "High",
+      "quote": "A CI shall send alerts through SMS / email to customers while submitting information to CICs regarding default / days past due (DPD) in existing credit facilities, wherever the mobile number/email ID details are available."
+    },
+    {
+      "title": "Keep a nodal officer and give reasons for rejected corrections",
+      "plain": "Name a nodal contact for the bureaus and tell them of any change within five calendar days. Tell customers why a correction request was rejected, using the bureaus' list of reasons.",
+      "paras": ["34(2)", "34(3)"],
+      "due": "Within 5 calendar days of a change",
+      "priority": "Medium",
+      "quote": "A CI shall inform CICs of any changes in the nodal points / official within five calendar days of such a change."
+    },
+    {
+      "title": "Do root cause analysis of complaints",
+      "plain": "Analyse the causes of credit information complaints at least every half year, and have top management review it at least once a year.",
+      "paras": ["34(4)"],
+      "due": "Half yearly; annual top management review",
+      "priority": "Medium",
+      "quote": "A CI shall undertake Root Cause Analysis (RCA) of the customer grievances at least on a half yearly basis."
+    },
+    {
+      "title": "Pay ₹100 a day for late credit report corrections",
+      "plain": "If a complaint is not resolved within 30 days, pay the complainant ₹100 for each extra day, shared with the bureau by share of delay. The NBFC must send corrected data within 21 days, collect bank or UPI details in the complaint form, and pay within five working days of resolution.",
+      "paras": ["35"],
+      "due": "Correct within 21 days; pay within 5 working days",
+      "priority": "High",
+      "quote": "Complainants shall be entitled to a compensation of ₹100 per calendar day in case their complaint is not resolved within a period of thirty calendar days from the date of the initial filing of the complaint by the complainant with a CI / CIC."
+    },
+    {
+      "title": "Follow the ombudsman schemes where covered",
+      "plain": "Comply with the Integrated Ombudsman Scheme and the Internal Ombudsman directions where they apply to you.",
+      "paras": ["36", "37"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "A CI covered under the Reserve Bank – Integrated Ombudsman Scheme, (RB-IOS) as amended from time to time, shall comply with the directions provided under the said Scheme."
+    }
+  ],
+  "penalties": [
+    {
+      "text": "An NBFC that sends corrected data late can face penal action by RBI under CICRA even when the complaint was resolved within 30 days and no compensation is due.",
+      "paras": ["35"]
+    },
+    {
+      "text": "SHG loan accounts that do not meet the member data reporting rules are excluded from the portfolio counted for priority sector lending targets.",
+      "paras": ["13(4)"]
+    },
+    {
+      "text": "Credit bureaus report NBFCs that miss data submission timelines to RBI's Department of Supervision every half year.",
+      "paras": ["10(2)"]
+    },
+    {
+      "text": "Penalties and proceedings for breaches of the older repealed rules still apply as if those rules had not been repealed.",
+      "paras": ["40"]
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "code": "md-12937",
+  "summary": [
+    "This direction covers Core Investment Companies (CICs): NBFCs that mainly hold shares, bonds and loans in their own group companies.",
+    "A CIC must keep at least 90 percent of net assets in group companies, at least 60 percent in group equity, and may not trade those holdings except by block sale.",
+    "A CIC with assets of 100 crore rupees or more that uses public funds must register with RBI; smaller ones, or ones without public funds, are Unregistered CICs.",
+    "A group may have at most two layers of CICs, and a CIC sits in the Middle or Upper Layer, never the Base Layer.",
+    "Adjusted net worth must stay at least 30 percent of risk weighted assets, and outside liabilities may not exceed 2.5 times adjusted net worth.",
+    "Most other rules come from the general NBFC directions it lists in paragraph 7, plus CIC specific governance such as a Group Risk Management Committee."
+  ],
+  "whatChanged": "The March 10, 2026 amendment rewrote the definition of owned funds in paragraph 11(21). It now lets a CIC count quarterly profits that its statutory auditors have reviewed, after deducting average dividends, and says a right-of-use asset for a leased tangible asset need not be deducted.",
+  "obligations": [
+    {
+      "title": "Apply for registration within three months",
+      "plain": "Apply to RBI through the PRAVAAH portal for a certificate of registration within three months of becoming a CIC.",
+      "paras": ["14", "15"],
+      "due": "Within three months of becoming a CIC",
+      "priority": "High",
+      "quote": "A CIC shall apply to the Reserve Bank, through PRAVAAH Portal, for grant of Certificate of Registration within a period of three months from the date of becoming a CIC."
+    },
+    {
+      "title": "Unregistered CICs must register before using public funds",
+      "plain": "An unregistered CIC with assets above 100 crore rupees must get RBI registration before it raises or holds public funds, and must be able to honour group guarantees without public funds.",
+      "paras": ["16", "17"],
+      "due": null,
+      "priority": "High",
+      "quote": "If an unregistered CIC with asset size above ₹100 crore accesses public funds without obtaining a Certificate of Registration (CoR) from the Reserve Bank, it shall be violating regulations contained in these Directions."
+    },
+    {
+      "title": "Keep the investment mix of a CIC",
+      "plain": "Hold at least 90 percent of net assets in group companies and at least 60 percent in group equity, and do not trade these holdings except by block sale.",
+      "paras": ["3"],
+      "due": null,
+      "priority": "High",
+      "quote": "(1) it holds not less than 90 percent of its net assets in the form of investment in equity shares, preference shares, bonds, debentures, debt or loans in group companies;"
+    },
+    {
+      "title": "No more than two layers of CICs in a group",
+      "plain": "Keep the number of CIC layers in the group, including the parent, to two. Any investment by one CIC in another counts as a layer.",
+      "paras": ["19"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "The number of layers of a CIC within a Group (including the parent CIC) shall be restricted to two, irrespective of the extent of direct or indirect holding/ control exercised by a CIC in the other CIC."
+    },
+    {
+      "title": "Adjusted net worth at least 30 percent of risk weighted assets",
+      "plain": "Keep adjusted net worth at all times at no less than 30 percent of risk weighted on and off balance sheet assets.",
+      "paras": ["20", "21", "22"],
+      "due": null,
+      "priority": "High",
+      "quote": "Adjusted Net Worth of a CIC shall at no point of time be less than 30 percent of its aggregate risk weighted assets on balance sheet and risk adjusted value of off-balance sheet items as on the date of the last audited balance sheet as at the end of the financial year."
+    },
+    {
+      "title": "Outside liabilities no more than 2.5 times adjusted net worth",
+      "plain": "Keep outside liabilities, including guarantees, at or below 2.5 times adjusted net worth.",
+      "paras": ["23"],
+      "due": null,
+      "priority": "High",
+      "quote": "The outside liabilities of a CIC shall at no point of time exceed 2.5 times its Adjusted Net Worth as on the date of the last audited balance sheet as at the end of the financial year."
+    },
+    {
+      "title": "Board approved policies including ICAAP",
+      "plain": "Put in place Board approved policies on internal capital assessment, investments and resource planning, with periodic review.",
+      "paras": ["13", "24"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "A CIC shall put in place Board approved policies and establish periodic review mechanisms to ensure sound processes and systems."
+    },
+    {
+      "title": "Policy on demand and call loans",
+      "plain": "If the CIC gives or plans to give demand or call loans, its Board must frame and implement a policy for them.",
+      "paras": ["32", "33"],
+      "due": null,
+      "priority": "Low",
+      "quote": "The Board of Directors of a CIC granting / intending to grant demand / call loans shall frame a policy for the company and implement the same."
+    },
+    {
+      "title": "Fit and proper policy and quarterly statement",
+      "plain": "Have a Board approved fit and proper policy for directors and send RBI the quarterly statement required by the NBFC Governance Directions.",
+      "paras": ["57", "58"],
+      "due": "Quarterly",
+      "priority": "Medium",
+      "quote": "(1) ensure that a policy is put in place with the approval of the Board of Directors for ascertaining the fit and proper criteria of the directors at the time of appointment, and on a continuing basis."
+    },
+    {
+      "title": "Chief Risk Officer and Risk Management Committee",
+      "plain": "Appoint a Chief Risk Officer and form a Risk Management Committee as the NBFC Governance Directions require.",
+      "paras": ["67", "68"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "A CIC shall appoint a Chief Risk Officer in accordance with paragraphs 19 to 24 of Reserve Bank of India (Non-Banking Financial Companies - Governance) Directions, 2025."
+    },
+    {
+      "title": "Group Risk Management Committee",
+      "plain": "The parent CIC, or the largest CIC in the group, must form a Group Risk Management Committee of at least five members, two of them independent directors, that meets at least once a quarter.",
+      "paras": ["69", "70", "71"],
+      "due": "Meets at least once a quarter",
+      "priority": "Medium",
+      "quote": "The GRMC shall report to the Board of the CIC that constitutes it and shall meet at least once in a quarter."
+    },
+    {
+      "title": "Quarterly statement of deviation in use of funds",
+      "plain": "Give the Board every quarter a CEO or CFO certified statement of any use of borrowed or invested funds that differs from the stated purpose.",
+      "paras": ["72"],
+      "due": "Quarterly",
+      "priority": "Medium",
+      "quote": "A CIC shall submit to the Board, a quarterly statement of deviation certified by the Chief Executive Officer/ Chief Financial Officer, indicating deviations in the use of proceeds of any funding obtained by the CIC from creditors and investors from the objects/ purpose stated in the application, sanction letter or offer document for such funding."
+    },
+    {
+      "title": "Additional disclosures in financial statements",
+      "plain": "Make the additional disclosures in Annex I alongside the general NBFC disclosure rules, with comparative figures where relevant.",
+      "paras": ["50", "51", "56"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "Additional disclosure requirements will be applicable to a CIC as per the guidelines contained at Annex I of these Directions."
+    },
+    {
+      "title": "Prepare consolidated financial statements",
+      "plain": "Prepare consolidated financial statements under the Companies Act, and disclose group entities left out of consolidation in the Annex I format.",
+      "paras": ["90"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "CICs shall prepare CFS as per provisions of Companies Act, 2013, so as to provide a clear view of the financials of the group as a whole."
+    }
+  ],
+  "penalties": [
+    {
+      "text": "An unregistered CIC with assets above 100 crore rupees that uses public funds without a certificate of registration is in violation of these Directions.",
+      "paras": ["17"]
+    }
+  ]
+}

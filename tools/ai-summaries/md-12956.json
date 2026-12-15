@@ -1,0 +1,222 @@
+{
+  "code": "md-12956",
+  "summary": [
+    "This direction sets the rules for NBFCs that issue credit cards, charge cards and co-branded cards, from approval and onboarding through billing, closure, recovery and complaints.",
+    "It applies to investment and credit companies, factors, MFIs and HFCs at all layers. An NBFC needs RBI's prior approval and at least ₹100 crore of net owned funds to run a credit card business.",
+    "Customers must get a one-page Key Fact Statement and the Most Important Terms and Conditions, give explicit consent for any card, upgrade, limit increase or loan, and be able to close a card within seven working days.",
+    "The direction caps how interest and late fees are charged, bans unsolicited cards and harassment in recovery, and makes the issuer liable for its agents and co-branding partners."
+  ],
+  "whatChanged": null,
+  "obligations": [
+    {
+      "title": "Get RBI approval before any credit card business",
+      "plain": "Do not issue credit cards, charge cards or similar products, physical or virtual, without RBI's prior approval. The NBFC needs a certificate of registration and at least ₹100 crore of net owned funds.",
+      "paras": ["7"],
+      "due": null,
+      "priority": "High",
+      "quote": "Without obtaining prior approval from the Reserve Bank, NBFCs shall not issue, credit cards, charge cards, or similar products virtually or physically."
+    },
+    {
+      "title": "Keep a Board approved credit card policy on the website",
+      "plain": "The policy must cover the interest rate ceiling and charges, reporting defaults to credit bureaus, co-branding, blocking cards, lost card formalities, and grievances and compensation.",
+      "paras": ["8", "9"],
+      "due": null,
+      "priority": "High",
+      "quote": "Each card-issuer shall have a well-documented Board approved policy for the issuance and conduct of credit cards."
+    },
+    {
+      "title": "Have the Audit Committee review card operations half yearly",
+      "plain": "The review covers customer service, frauds, complaints, card usage and cards left unused for long periods.",
+      "paras": ["11"],
+      "due": "Half yearly",
+      "priority": "Medium",
+      "quote": "Card-issuers shall put in place a mechanism for review of their credit card operations on half-yearly basis by the Audit Committee of the Board of Directors."
+    },
+    {
+      "title": "Give a Key Fact Statement and the MITC at onboarding",
+      "plain": "Give a one-page Key Fact Statement with the application, state reasons in writing for any rejection, and send the MITC and the signed agreement by email or post.",
+      "paras": ["12(1)", "12(2)", "85", "86"],
+      "due": null,
+      "priority": "High",
+      "quote": "Card-issuers shall provide a one-page Key Fact Statement along with the credit card application containing the important aspects of the card such as rate of interest, quantum of charges, among others."
+    },
+    {
+      "title": "Never issue or upgrade cards without explicit consent",
+      "plain": "Unsolicited cards and upgrades are banned. Get written or multifactor digital consent before issuing a card, and close a card not activated within 30 days at no cost if OTP consent is not given.",
+      "paras": ["12(4)", "12(6)", "12(8)", "34"],
+      "due": "Close within 7 working days if no activation consent",
+      "priority": "High",
+      "quote": "The issue of unsolicited cards / upgradation is strictly prohibited."
+    },
+    {
+      "title": "Do not report inactive cards to credit bureaus",
+      "plain": "Report nothing about a new card account before it is activated, and withdraw anything already reported for such cards.",
+      "paras": ["12(7)"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "A card-issuer shall not report any credit information relating to a new credit card account to Credit Information Companies prior to activation of the card."
+    },
+    {
+      "title": "Limit telemarketing calls and agent powers",
+      "plain": "Telemarketers must follow TRAI rules and call only between 10 am and 7 pm. Only the NBFC decides who gets a card, not sales agents.",
+      "paras": ["12(9)", "12(10)"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "The card-issuer’s representatives shall contact the customers only between 10:00 hrs and 19:00 hrs."
+    },
+    {
+      "title": "Assess credit limits independently",
+      "plain": "Check the applicant's own means and all their limits with other lenders, show EMI conversions honestly, and never let usage exceed the sanctioned limit without explicit consent.",
+      "paras": ["13"],
+      "due": null,
+      "priority": "High",
+      "quote": "Card-issuers shall ensure that the credit limit as sanctioned and advised to the cardholder is not breached at any point in time without seeking explicit consent from the cardholder."
+    },
+    {
+      "title": "Close cards within seven working days of a request",
+      "plain": "Accept closure requests through many channels, close within seven working days once dues are paid, confirm by email or SMS, and update the credit bureaus. Refund any credit balance to the customer's bank account.",
+      "paras": ["19", "21"],
+      "due": "Within 7 working days",
+      "priority": "High",
+      "quote": "Any request for closure of a credit card shall be honoured within seven working days by the credit card-issuer, subject to payment of all dues by the cardholder."
+    },
+    {
+      "title": "Close cards unused for over a year",
+      "plain": "Tell the cardholder first. If no reply comes in 30 days and dues are paid, close the card and update the credit bureaus within 30 days.",
+      "paras": ["20"],
+      "due": "Within 30 days",
+      "priority": "Medium",
+      "quote": "If a credit card has not been used for a period of more than one year, the process to close the card shall be initiated after intimating the cardholder."
+    },
+    {
+      "title": "Set and publish fair interest rates and charges",
+      "plain": "Set an interest rate ceiling in the Board policy, publish rates on the website, quote APRs, show how finance charges are worked out, and change charges only with a month's notice.",
+      "paras": ["22", "23(1)", "23(7)"],
+      "due": "One month's notice for changes",
+      "priority": "High",
+      "quote": "Changes in charges shall be made only with prospective effect giving prior notice of at least one month."
+    },
+    {
+      "title": "Charge late fees and report past due fairly",
+      "plain": "Report an account as past due or levy late fees only after it is more than three days past due, charge only on the outstanding amount, and set minimum dues so the balance never grows.",
+      "paras": ["23(2)", "23(5)", "23(6)"],
+      "due": null,
+      "priority": "High",
+      "quote": "Card-issuers shall report a credit card account as 'past due' to credit information companies (CICs) or levy penal charges, viz. late payment charges and other related charges, if any, only when a credit card account remains 'past due' for more than three days."
+    },
+    {
+      "title": "Warn about paying only the minimum amount due",
+      "plain": "Print RBI's set warning about minimum payments on every billing statement.",
+      "paras": ["23(3)", "23(4)"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "A legend / warning to the effect that “Making only the minimum payment every month would result in the repayment stretching over months / years with consequential compounded interest payment on your outstanding balance\" shall be prominently displayed in all the billing statements to caution the cardholders about the pitfalls in paying only the minimum amount due."
+    },
+    {
+      "title": "Send bills on time and answer billing disputes in 30 days",
+      "plain": "Give at least a fortnight to pay before interest starts, explain any disputed bill with evidence within 30 days, charge nothing on transactions disputed as fraud until resolved, and let customers change their billing cycle at least once.",
+      "paras": ["24", "25", "27", "29"],
+      "due": "Within 30 days of a dispute",
+      "priority": "High",
+      "quote": "In case, a cardholder protests any bill, the card-issuer shall provide explanation and, wherever applicable, documentary evidence shall be provided to the cardholder within a maximum period of 30 days from the date of complaint."
+    },
+    {
+      "title": "Adjust or refund credits from reversed transactions",
+      "plain": "Adjust refunds against dues not yet paid. For dues already paid, seek consent within seven days to adjust amounts above the cut-off or refund them to the bank account, and refund on request within three working days.",
+      "paras": ["30", "31"],
+      "due": "Within 3 working days of a refund request",
+      "priority": "Medium",
+      "quote": "Notwithstanding the cut-off, if a cardholder makes a request to the card-issuer for reversal of the credit amount outstanding in the card account into his / her bank account, the card-issuer shall do it within three working days from the receipt of such request."
+    },
+    {
+      "title": "Tell cardholders before reporting a default",
+      "plain": "Follow the Board approved procedure and tell the cardholder before reporting them as a defaulter. Update the bureau within 30 days of settlement, and hold off while a dispute is pending.",
+      "paras": ["35", "36"],
+      "due": "Update within 30 days of settlement",
+      "priority": "High",
+      "quote": "In the event the cardholder settles his / her dues after having been reported as defaulter, the card-issuer shall update the status with CIC within 30 days from the date of settlement."
+    },
+    {
+      "title": "Recover dues without harassment",
+      "plain": "Follow the Fair Practices Code and recovery agent rules, share agent details with the cardholder, never intimidate or shame anyone, and run random checks and mystery shopping on agents.",
+      "paras": ["37", "38", "39", "40", "43"],
+      "due": null,
+      "priority": "High",
+      "quote": "Card-issuers / their agents shall not resort to intimidation or harassment of any kind, either verbal or physical, against any person in their debt collection efforts, including acts intended to humiliate publicly or intrude upon the privacy of the credit cardholders’ family members, referees and friends, making threatening and anonymous calls or making false and misleading representations."
+    },
+    {
+      "title": "Stop mis-selling and keep a complaints helpline",
+      "plain": "Act on repeated complaints against staff or agents, including blacklisting, and run a dedicated helpline and email for mis-selling or harassment complaints.",
+      "paras": ["44"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "A dedicated helpline and email-id shall be available for the cardholders to raise complaints against any act of mis-selling or harassment by the representative of the card-issuer."
+    },
+    {
+      "title": "Run co-branding within the set limits",
+      "plain": "Show the NBFC's name on the card and in marketing, do due diligence on partners, disclose revenue sharing, keep partners away from transaction data, and deliver the partner's offers on time.",
+      "paras": ["49", "52", "53", "54", "56"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "The co-branding partner (CBP) shall not have access to information relating to transactions undertaken through the co-branded card irrespective of any other service offered by them to the card-issuer."
+    },
+    {
+      "title": "Block lost cards at once, any time of day",
+      "plain": "Offer 24 by 7 channels to report loss or misuse, block the card immediately, send a confirmation, and tell customers with reasons if you block a card yourself.",
+      "paras": ["61", "62", "63", "64"],
+      "due": "Immediately",
+      "priority": "High",
+      "quote": "Card-issuers shall block a lost card immediately on being informed by the cardholder and formalities, if any, can follow within a reasonable period clearly defined in the Board approved policy."
+    },
+    {
+      "title": "Charge only disclosed fees and give 30 days' notice of term changes",
+      "plain": "Levy no charge that was not shown at issue, show convenience fees before a transaction, and give 30 days' notice of changes so customers can leave.",
+      "paras": ["70", "71", "73"],
+      "due": "30 days' notice",
+      "priority": "High",
+      "quote": "Card-issuers shall not levy any charge that was not explicitly indicated to the cardholder at the time of issue of the card and without getting his / her explicit consent."
+    },
+    {
+      "title": "Keep a grievance officer and compensate for delays",
+      "plain": "Name the grievance officer on bills, escalate unresolved complaints automatically, and compensate customers for loss and harassment caused by the NBFC's faults or late redressal.",
+      "paras": ["77", "78", "79"],
+      "due": null,
+      "priority": "High",
+      "quote": "The name, direct contact number, email-id and postal address of the designated grievance redressal officer of the card-issuer shall be mentioned on the credit card bills and account statements."
+    },
+    {
+      "title": "Protect cardholder data",
+      "plain": "Share customer data only with explicit consent, share card data with outsourcing partners only when essential, and keep storage and ownership of card data with the NBFC. Follow KYC and AML rules for all cards.",
+      "paras": ["80", "83", "84"],
+      "due": null,
+      "priority": "High",
+      "quote": "It shall also be ensured that the storage and the ownership of card data remains with the card-issuer."
+    }
+  ],
+  "penalties": [
+    {
+      "text": "If an unsolicited card or upgrade is activated and billed without consent, the NBFC must reverse the charges and pay the customer twice their value. The customer can also seek more compensation from the RBI Ombudsman.",
+      "paras": ["12(4)"]
+    },
+    {
+      "text": "Any loss from misuse of an unsolicited card before it reaches the customer falls on the NBFC alone.",
+      "paras": ["12(5)"]
+    },
+    {
+      "text": "An NBFC that does not close a card within seven working days pays the cardholder ₹500 for each day of delay, as long as nothing is owed.",
+      "paras": ["19"]
+    },
+    {
+      "text": "If an unsolicited loan or credit facility is given and the cardholder objects, the NBFC must withdraw it and can be made to pay a penalty set by the RBI Ombudsman.",
+      "paras": ["33"]
+    },
+    {
+      "text": "The NBFC is liable for the acts of its agents and co-branding partners, including any delay in delivering advertised offers.",
+      "paras": ["44", "54"]
+    },
+    {
+      "text": "Penalties and proceedings for breaches of the older repealed rules still apply as if those rules had not been repealed.",
+      "paras": ["88"]
+    }
+  ]
+}

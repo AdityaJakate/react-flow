@@ -1,0 +1,167 @@
+{
+  "code": "md-12946",
+  "summary": [
+    "This direction sets a fair, step by step process for Middle Layer and Upper Layer NBFCs to declare a borrower or guarantor a wilful defaulter, and to report wilful and large defaulters to credit information companies.",
+    "A wilful defaulter is someone who defaults on ₹25 lakh or more while able to pay, or who diverts or siphons the loan money, sells pledged security without approval, or breaks a promise to bring in equity. A large defaulter owes ₹1 crore or more and has a suit filed or a doubtful or loss account.",
+    "An Identification Committee examines the evidence and issues a show cause notice, and a separate Review Committee headed by the MD or CEO hears the person and passes a reasoned order. The process must finish within six months of the account becoming an NPA.",
+    "Once declared, the wilful defaulter and linked entities get no new credit, a one year bar continues after the name is removed, and no loans for new ventures for five years. Lists of wilful and large defaulters go to all credit information companies every month.",
+    "NBFCs must also check defaulter lists during credit appraisal, watch how loan money is used, and report negligent auditors and third parties."
+  ],
+  "whatChanged": "From July 1, 2026, the April 29, 2026 Scale Based Regulation amendment changed the exclusion list so that NBFCs holding a Certificate of Registration as a Type I NBFC are left out of these directions.",
+  "obligations": [
+    {
+      "title": "Adopt a Board approved policy on wilful defaulters",
+      "plain": "Have a Board approved policy covering who signs notices and orders for the committees, how often to recheck accounts, fair rules for publishing defaulters' photographs, end use checks, and the threshold for ordering forensic audits.",
+      "paras": ["4"],
+      "due": null,
+      "priority": "High",
+      "quote": "A NBFC shall frame a Board approved policy for the implementation of these Directions"
+    },
+    {
+      "title": "Set up the Identification and Review Committees",
+      "plain": "The Identification Committee is chaired by an officer not more than one rank below the MD or CEO with two senior officials. The Review Committee is chaired by the MD or CEO with two independent or non-executive directors, and no one may sit on both.",
+      "paras": ["3(1)(ix)", "3(1)(xv)"],
+      "due": null,
+      "priority": "High",
+      "quote": "The Review Committee shall not be comprised of members who are part of the Identification Committee."
+    },
+    {
+      "title": "Follow the show cause and hearing steps",
+      "plain": "Issue a show cause notice with all supporting material and allow 21 days for a reply. If the proposal goes ahead, allow 15 days for a written representation to the Review Committee and offer a personal hearing. The Review Committee passes a reasoned order and the notice and order must name the committee members.",
+      "paras": ["5(4)", "5(7)", "5(9)", "5(11)", "5(13)"],
+      "due": "21 days for reply, 15 days for representation",
+      "priority": "High",
+      "quote": "The Review Committee shall pass a reasoned order and the same shall be communicated to the wilful defaulter."
+    },
+    {
+      "title": "Protect non whole time and independent directors",
+      "plain": "Do not treat an independent, nominee or other non whole time director as a wilful defaulter unless it is clearly shown they agreed to the default or knew of it from Board minutes and did not object.",
+      "paras": ["5(14)", "5(15)"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "A director other than whole-time director, including an independent director / nominee director, shall not be considered as wilful defaulter unless it is conclusively established that"
+    },
+    {
+      "title": "Check every NPA of ₹25 lakh and above for wilful default",
+      "plain": "Examine all NPA accounts of ₹25 lakh or more for wilful default. If found, finish the classification within six months of the account becoming an NPA. Recheck other accounts at the interval the Board sets.",
+      "paras": ["6"],
+      "due": "Within six months of the account becoming an NPA",
+      "priority": "High",
+      "quote": "A NBFC shall examine the 'wilful default' aspect in all Non-Performing Assets (NPA) accounts with outstanding amount of ₹25 lakh and above"
+    },
+    {
+      "title": "Apply the credit bars on wilful defaulters",
+      "plain": "Give no further credit to a wilful defaulter, or to entities linked to them, while listed and for one year after removal. Give no credit for new ventures for five years after removal.",
+      "paras": ["7(3)"],
+      "due": null,
+      "priority": "High",
+      "quote": "No additional credit facility shall be granted by the NBFC to the wilful defaulter or any entity with which the wilful defaulter is associated."
+    },
+    {
+      "title": "Add the no wilful defaulter covenant to loan agreements",
+      "plain": "Put a covenant in loan agreements that the borrower will not have anyone on the list of wilful defaulters on its board or in management, and will remove such a person quickly. Do not renew, enhance, give fresh credit or restructure while such a person stays listed.",
+      "paras": ["7(4)"],
+      "due": null,
+      "priority": "High",
+      "quote": "A NBFC shall incorporate a covenant in the agreement while extending credit facility to a borrower that it shall not induct a person whose name appears in the LWD on its board"
+    },
+    {
+      "title": "Have internal audit and the Audit Committee review cases",
+      "plain": "Internal auditors check that classification rules are followed, and the Audit Committee periodically reviews wilful default cases to find root causes and fix gaps.",
+      "paras": ["8", "9"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "A NBFC shall require their internal auditors to specifically look into adherence to instructions for classifying a borrower as a wilful defaulter."
+    },
+    {
+      "title": "Treat guarantors who refuse to pay as possible wilful defaulters",
+      "plain": "A guarantor's liability is immediate once invoked. If a guarantor refuses, including group companies that gave guarantees, consider them for wilful defaulter classification and report them to credit information companies.",
+      "paras": ["10", "17"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "In case the said guarantor refuses to comply with the demand made by the NBFC, such guarantor shall also be considered for classification as a wilful defaulter"
+    },
+    {
+      "title": "Report large defaulters to all credit information companies monthly",
+      "plain": "Every month, send all credit information companies the lists of large defaulters in suit filed accounts and in non suit filed doubtful or loss accounts, in the Annex I format. Include unapplied interest when checking the ₹1 crore threshold.",
+      "paras": ["11"],
+      "due": "Monthly",
+      "priority": "High",
+      "quote": "A NBFC shall submit information in Annex I to all credit information companies (CICs) in respect of the large defaulters at monthly intervals"
+    },
+    {
+      "title": "Report wilful defaulters monthly and removals within 30 days",
+      "plain": "Every month, send all credit information companies the list of wilful defaulters in the Annex II format. Tell them of a removal within 30 days of the outstanding falling below ₹25 lakh, except where a compromise is only part paid.",
+      "paras": ["12"],
+      "due": "Monthly, and removals within 30 days",
+      "priority": "High",
+      "quote": "A NBFC shall submit at monthly intervals, information in Annex II to all credit information companies in respect of the wilful defaulters"
+    },
+    {
+      "title": "Remove names after a compromise only when fully paid",
+      "plain": "A listed account under a compromise settlement stays on the list until the full compromise amount is paid, even if the outstanding drops below ₹25 lakh.",
+      "paras": ["13"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "Any account included in LWD, where the NBFC has entered into a compromise settlement with the borrower, shall be removed from the LWD only when the borrower has fully paid the compromise amount."
+    },
+    {
+      "title": "Check for wilful default before transferring a defaulted loan",
+      "plain": "Before transferring any defaulted loan of ₹25 lakh or more, investigate wilful default. If found, classify and report it first, and pass the reporting details to the buyer.",
+      "paras": ["14"],
+      "due": "Before the loan is transferred",
+      "priority": "High",
+      "quote": "Before transferring a defaulted loan with outstanding of ₹25 lakh and above, irrespective of its classification as NPA, to other transferees, a NBFC shall internally conduct a comprehensive investigation from a wilful default perspective."
+    },
+    {
+      "title": "Report accurately with full director names and DIN",
+      "plain": "The reporting NBFC is responsible for accuracy. Give full director names and the Director Identification Number, cross checked with the Registrar of Companies where possible, so people with similar names are not wrongly refused credit.",
+      "paras": ["16", "18"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "The responsibility for reporting correct information and also ensuring the accuracy of facts and figures rests with the reporting NBFC."
+    },
+    {
+      "title": "Check defaulter lists during credit appraisal",
+      "plain": "When appraising credit, check whether any director, guarantor or manager is on the large defaulter or wilful defaulter lists using DIN or PAN, and confirm doubtful identities from independent sources.",
+      "paras": ["19(1)"],
+      "due": null,
+      "priority": "High",
+      "quote": "While carrying out the credit appraisal, a NBFC shall verify as to whether the name of any of the directors of a company / guarantors / persons in charge of the management of affairs of the entity appears in the list of large defaulters / LWD by way of reference to DIN / PAN, etc."
+    },
+    {
+      "title": "Monitor end use of loan funds",
+      "plain": "Watch how borrowers use loan money, get end use certificates, include end use measures in the loan policy, and for project finance get Chartered Accountant certificates backed by your own checks.",
+      "paras": ["19(2)"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "A NBFC shall closely monitor the end-use of funds and obtain certificates from borrowers certifying that the funds have been utilised for the purpose for which they were obtained."
+    },
+    {
+      "title": "Report negligent auditors and third parties",
+      "plain": "Where borrower accounts were falsified and their auditors were negligent, consider complaints to NFRA or ICAI and send them to RBI and IBA after giving the auditor a hearing. Send details of negligent third parties to IBA, also after a hearing. Consider a forensic audit above the Board set threshold.",
+      "paras": ["20", "21"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "The lender shall forward the details of these third parties to the Indian Banks' Association (IBA) for records, regardless of the membership status of the lender with the IBA."
+    }
+  ],
+  "penalties": [
+    {
+      "text": "A wilful defaulter and its linked entities get no further credit, the bar continues for one year after removal from the list, and no credit for new ventures for five years after removal.",
+      "paras": ["7(3)"]
+    },
+    {
+      "text": "The NBFC may start criminal proceedings against wilful defaulters, may publish their photographs under its Board policy, and should start legal recovery action where needed.",
+      "paras": ["7(1)", "7(2)", "7(5)"]
+    },
+    {
+      "text": "A borrower who gives a wrong end use certificate may face legal proceedings, including criminal proceedings.",
+      "paras": ["19(2)"]
+    },
+    {
+      "text": "Penalties and proceedings for breaches of the older repealed rules still apply as if those rules had not been repealed.",
+      "paras": ["22"]
+    }
+  ]
+}

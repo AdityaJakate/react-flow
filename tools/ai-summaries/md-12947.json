@@ -1,0 +1,199 @@
+{
+  "code": "md-12947",
+  "summary": [
+    "This direction sets how NBFCs spot stress in loans early, report it, and resolve it on time through restructuring, change of ownership, compromise settlement or recovery. It also covers technical write-offs, delayed projects, calamity relief, Government debt relief schemes, and assets taken over from borrowers.",
+    "Part A applies to deposit taking NBFCs and non-deposit NBFCs with assets of ₹500 crore or more. Part B applies to smaller non-deposit NBFCs and carries a simpler set of restructuring rules. HFCs and mortgage guarantee companies follow only some parts.",
+    "Loans are tagged as special mention accounts at 1 to 30, 31 to 60 and 61 to 90 days overdue. Larger borrowers are reported to RBI's CRILC database every month and defaults every Friday.",
+    "Restructuring a standard loan makes it an NPA, and it can be upgraded only after satisfactory repayment. Hiding stress or evergreening loans brings faster provisioning, other supervisory action and monetary penalties.",
+    "Compromise settlements and technical write-offs need a Board policy, approval one level above the sanctioning authority and a cooling period of at least 12 months before fresh lending to a settled borrower."
+  ],
+  "whatChanged": "The April 29, 2026 amendment, from July 1, 2026, added a new chapter on resolving loans hit by natural calamities or riots, with half yearly reporting, added related Board policy points, and deleted an older section. The April 29, 2026 Scale Based Regulation amendment, from July 1, 2026, left out NBFCs holding a Type I NBFC registration. The July 16, 2026 second amendment, from October 1, 2026, added rules on immovable assets taken over from borrowers, including valuation, a seven year disposal limit and reporting, and applied more chapters to HFCs and smaller NBFCs.",
+  "obligations": [
+    {
+      "title": "Adopt Board policies on stressed assets",
+      "plain": "Have Board approved policies for resolving stressed assets, with timelines and clear signs of financial difficulty using numbers and judgement. Include calamity relief terms, the relief options and who can approve them.",
+      "paras": ["13", "13A", "14", "15"],
+      "due": null,
+      "priority": "High",
+      "quote": "A NBFC shall put in place Board-approved policies for resolution of stressed assets, including the timelines for resolution as well as detailed policies on various signs of financial difficulty"
+    },
+    {
+      "title": "Adopt a Board policy on compromise settlements and technical write-offs",
+      "plain": "The policy should set the process, staff accountability checks, permitted sacrifice, how to value security, and approval powers at least one level above the authority that sanctioned the loan. Anyone who sanctioned the loan cannot approve its settlement, and settlements with fraud or wilful defaulter accounts need Board approval.",
+      "paras": ["16"],
+      "due": null,
+      "priority": "High",
+      "quote": "Provided that any official who was part of sanctioning the loan (as individual or part of a committee) shall not be part of the approving the proposal for compromise settlement of the same loan account, in any capacity."
+    },
+    {
+      "title": "Classify overdue loans as special mention accounts",
+      "plain": "On any default, tag the loan SMA-0 (up to 30 days), SMA-1 (31 to 60 days) or SMA-2 (61 to 90 days). This applies to all loans, including retail, whatever the size.",
+      "paras": ["18", "19"],
+      "due": null,
+      "priority": "High",
+      "quote": "A NBFC shall recognise incipient stress in loan accounts, immediately on default, by classifying such assets as special mention accounts (SMA)"
+    },
+    {
+      "title": "Report to CRILC monthly and defaults every Friday",
+      "plain": "Report credit information, including SMA status, for every borrower with ₹5 crore or more of exposure to CRILC every month. Send a weekly report of defaults by such borrowers by close of business every Friday.",
+      "paras": ["20", "21"],
+      "due": "Monthly, and every Friday",
+      "priority": "High",
+      "quote": "A NBFC shall submit a weekly report of instances of default by all borrowers (with aggregate exposure of ₹5 crore and above) by close of business on every Friday, or the preceding working day if Friday happens to be a holiday."
+    },
+    {
+      "title": "Share financial information with information utilities",
+      "plain": "Submit financial information to information utilities as required under the Insolvency and Bankruptcy Code and its regulations, and keep systems to do so.",
+      "paras": ["24"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "A NBFC shall adhere to the relevant provisions on submission of financial information to information utilities of Insolvency and Bankruptcy Code, 2016"
+    },
+    {
+      "title": "Review defaulted accounts within 30 days and sign an inter creditor agreement",
+      "plain": "When a borrower defaults with another specified lender, lenders jointly review the account within 30 days and decide the resolution strategy. Where a plan will be implemented, sign an inter creditor agreement in that period, binding on decisions backed by 75 percent by value and 60 percent by number.",
+      "paras": ["27", "28", "31", "32"],
+      "due": "Within 30 days of default",
+      "priority": "High",
+      "quote": "any decision agreed by signatories representing 75 per cent by value of total outstanding credit facilities (fund based as well non-fund based) and 60 per cent of signatories by number shall be binding upon all the signatories"
+    },
+    {
+      "title": "Document every resolution plan and get independent credit evaluation",
+      "plain": "Document each resolution plan. Where it involves restructuring or change in ownership and exposure is ₹100 crore or more, get an independent credit evaluation of the residual debt, two for ₹500 crore or more, and implement only plans rated RP4 or better.",
+      "paras": ["35", "36", "38", "39"],
+      "due": null,
+      "priority": "High",
+      "quote": "Only such resolution plans which receive a credit opinion of RP4 or better for the residual debt from one or two credit rating agencies, as the case may be, shall be considered for implementation."
+    },
+    {
+      "title": "Implement large account plans within 180 days or provide more",
+      "plain": "For large accounts, implement the plan within 180 days of the end of the review period. If not, add a 20 percent provision, and another 15 percent if still not done within 365 days of the start of the review period.",
+      "paras": ["45", "48"],
+      "due": "180 days after the review period ends",
+      "priority": "High",
+      "quote": "resolution plan shall be implemented within 180 days from the end of Review Period"
+    },
+    {
+      "title": "Downgrade restructured standard loans to NPA",
+      "plain": "A standard loan becomes sub-standard as soon as it is restructured, and an NPA keeps its category. Upgrade only after satisfactory performance in the monitoring period and not before one year, with an investment grade rating for ₹100 crore and above.",
+      "paras": ["53", "54", "59", "60"],
+      "due": null,
+      "priority": "High",
+      "quote": "An account classified as 'standard' shall be immediately downgraded as non-performing assets, i.e., ‘sub-standard’ to begin with, following a restructuring by a NBFC."
+    },
+    {
+      "title": "Check new promoters before treating a change in ownership as standard",
+      "plain": "Before keeping an account standard after a change in ownership under these directions, confirm the new promoter is not disqualified under section 29A of the IBC, is not linked to the old promoters, holds at least 26 percent and is the largest shareholder, and is in control.",
+      "paras": ["77"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "The new promoter shall have acquired at least 26 per cent of the paid-up equity capital as well as voting rights of the borrower entity and shall be the single largest shareholder of the borrower entity."
+    },
+    {
+      "title": "Do not restructure fraud or wilful defaulter accounts",
+      "plain": "Borrowers who committed fraud, malfeasance or wilful default, and entities linked to a wilful defaulter, cannot be restructured, unless the promoters are fully replaced by eligible new ones.",
+      "paras": ["83", "84", "85"],
+      "due": null,
+      "priority": "High",
+      "quote": "Borrowers who have committed frauds/ malfeasance/ wilful default as well as any entity with which a wilful defaulter is associated shall remain ineligible for restructuring."
+    },
+    {
+      "title": "Report settlements and write-offs up the chain every quarter",
+      "plain": "Report compromise settlements and technical write-offs to the next higher authority at least every quarter, and those approved by the MD and CEO or a Board committee to the Board, in a format the Board sets.",
+      "paras": ["93", "94"],
+      "due": "At least quarterly",
+      "priority": "Medium",
+      "quote": "There shall be a reporting mechanism to the next higher authority, at least on a quarterly basis, with respect to compromise settlements and technical write offs approved by a particular authority."
+    },
+    {
+      "title": "Keep a cooling period of at least 12 months after a settlement",
+      "plain": "After a compromise settlement, wait for the Board set cooling period, at least 12 months, before lending again to that borrower. Get a consent decree where recovery proceedings are pending in court.",
+      "paras": ["95", "100"],
+      "due": null,
+      "priority": "High",
+      "quote": "Provided that the cooling period in respect of exposures shall be subject to a floor of 12 months"
+    },
+    {
+      "title": "Report project credit events and keep extra provisions on deferred projects",
+      "plain": "Report credit events in projects under construction to CRILC and other consortium lenders. A project with a permitted delay stays standard only within limits (up to 3 years for infrastructure, 2 years for others) and needs an extra provision of 0.375 or 0.5625 percent for each quarter of delay.",
+      "paras": ["106", "107", "111", "118"],
+      "due": null,
+      "priority": "High",
+      "quote": "a NBFC shall maintain additional specific provisions of 0.375% for infrastructure project loans and 0.5625% for non-infrastructure project loans (including CRE and CRE-RH), for each quarter of deferment"
+    },
+    {
+      "title": "Apply calamity relief within the set timelines",
+      "plain": "Where relief is recommended after a declared calamity, invoke resolution within 45 days and implement within 135 days of the declaration, for standard accounts not more than 30 days overdue. Publicise the decisions and let borrowers opt out of automatic relief.",
+      "paras": ["122D", "122F", "122I", "122J"],
+      "due": "Invoke within 45 days, implement within 135 days of declaration",
+      "priority": "Medium",
+      "quote": "Resolution under this Chapter shall be invoked no later than 45 days from the date of the declaration of calamity and shall be implemented within 135 days from the date of the declaration."
+    },
+    {
+      "title": "Upload calamity relief data every half year",
+      "plain": "Upload relief data on the CIMS portal within 30 days after September 30 and March 31 each year, or a nil statement if no relief was given.",
+      "paras": ["122Q", "122R"],
+      "due": "Within 30 days of September 30 and March 31",
+      "priority": "Medium",
+      "quote": "NBFC shall upload the data on relief measures on a half-yearly basis within 30 days from the end of the half-year (September 30th and March 31st of every year) on the CIMS portal."
+    },
+    {
+      "title": "Follow the rules for Government debt relief schemes",
+      "plain": "Decide on joining a debt relief scheme under a Board policy, select borrowers strictly by the scheme, explain its effects on future credit and credit score before getting consent, and book no receivable against the Government until money arrives.",
+      "paras": ["123", "126", "127", "133"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "There shall not be creation of any receivable against the Government on account of the DRS and the exposure shall continue to be on the borrower till receipt of funds by the NBFC."
+    },
+    {
+      "title": "Handle assets taken over from borrowers correctly",
+      "plain": "Take over an immovable asset only from an NPA borrower, value it at the lower of net book value or the distress value from two independent valuers, sell it by public auction within seven years, never sell it back to the borrower or related parties, and report it on CIMS. Bring legacy assets into line by September 30, 2027.",
+      "paras": ["138B", "138D", "138G", "138J", "138L", "138O"],
+      "due": "Legacy assets by September 30, 2027",
+      "priority": "High",
+      "quote": "A SNFA shall not be sold back to the borrower or its related parties."
+    },
+    {
+      "title": "Smaller NBFCs: restructure only viable accounts within 120 days",
+      "plain": "Non-deposit NBFCs under ₹500 crore must restructure only where viability is shown, get promoters' personal guarantees and upfront promoter money of at least 20 percent of the sacrifice or 2 percent of the debt, include a right to recompense clause, and implement within 120 days of the application.",
+      "paras": ["168", "176", "177", "178", "179"],
+      "due": "Within 120 days of the application",
+      "priority": "High",
+      "quote": "A restructuring package shall be implemented within 120 days from the date of receipt of application by the NBFC."
+    },
+    {
+      "title": "Smaller NBFCs: provide for loss in fair value on restructuring",
+      "plain": "Measure the drop in fair value of a restructured loan, provide for it in a separate account in addition to normal provisions, and recompute it on each balance sheet date. Loans under ₹1 crore may use a flat 5 percent.",
+      "paras": ["199", "209", "210"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "A NBFC shall measure such diminution in the fair value of the advance and make provisions for it by debit to Profit and Loss Account."
+    }
+  ],
+  "penalties": [
+    {
+      "text": "An NBFC that fails to report SMA status to CRILC, or hides the real status or evergreens accounts, faces faster provisioning on those accounts and other supervisory action.",
+      "paras": ["22", "23"]
+    },
+    {
+      "text": "Any attempt to hide the real status of accounts or evergreen stressed accounts brings strict supervisory or enforcement action, including higher provisioning and monetary penalties.",
+      "paras": ["26"]
+    },
+    {
+      "text": "Not implementing a viable plan on time needs extra provisions of 20 percent after 180 days and a further 15 percent after 365 days.",
+      "paras": ["48"]
+    },
+    {
+      "text": "Restructuring without checking cash flows and viability is treated as evergreening and brings supervisory action.",
+      "paras": ["169"]
+    },
+    {
+      "text": "Dues pending from Government for relief measures announced before December 31, 2024 need a 100 percent provision after 90 days.",
+      "paras": ["137"]
+    },
+    {
+      "text": "Penalties and proceedings for breaches of the older repealed rules still apply as if those rules had not been repealed.",
+      "paras": ["230"]
+    }
+  ]
+}

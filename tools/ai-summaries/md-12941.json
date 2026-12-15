@@ -1,0 +1,188 @@
+{
+  "code": "md-12941",
+  "summary": [
+    "This direction sets the rules for NBFCs that hand work to outside firms, both financial services and IT services. Outsourcing never reduces the NBFC's own responsibility; its Board and senior management stay accountable.",
+    "Base layer NBFCs follow the financial services rules only. Middle layer and higher NBFCs must also follow the IT outsourcing chapter.",
+    "Core management work such as internal audit, compliance, strategy, KYC decisions, loan sanction and investment management cannot be outsourced, except within the group under set conditions.",
+    "Every outsourcing needs a Board policy, due diligence on the provider, a written agreement with set clauses (including RBI's right to inspect), ongoing monitoring, a business continuity plan and an exit plan.",
+    "Customer data must stay confidential and separate, breaches must be reported to RBI at once, and cyber incidents must reach RBI within six hours. Customer complaints about outsourced work remain the NBFC's job to resolve.",
+    "Existing IT outsourcing agreements must comply at renewal or by April 10, 2026, whichever comes first. New IT agreements must comply from day one."
+  ],
+  "whatChanged": null,
+  "obligations": [
+    {
+      "title": "Bring IT outsourcing agreements in line",
+      "plain": "Update existing IT outsourcing agreements to meet these rules at renewal or by April 10, 2026, whichever is earlier. New IT agreements must comply from the date they are signed.",
+      "paras": ["2"],
+      "due": "At renewal or by April 10, 2026, whichever is earlier",
+      "priority": "High",
+      "quote": "their existing Information Technology (IT) outsourcing agreements regardless of whether they are due for renewal on or after the effective date of these Directions shall comply with the provisions of these Directions either at the time of renewal or by April 10, 2026, whichever is earlier."
+    },
+    {
+      "title": "Adopt Board approved outsourcing policies",
+      "plain": "Before outsourcing financial or IT work, put in place a Board approved outsourcing policy covering how activities and providers are chosen, who can approve, and how they are monitored.",
+      "paras": ["10", "20", "62"],
+      "due": null,
+      "priority": "High",
+      "quote": "An NBFC intending to outsource any of its financial or IT activities shall put in place corresponding comprehensive Board approved outsourcing policy"
+    },
+    {
+      "title": "Board reviews material outsourcing every half year",
+      "plain": "The Board, or only its Risk Management Committee if delegated, must review the records of all material outsourcing every six months. The Audit Committee must monitor internal audit of outsourced work and old unreconciled entries with vendors.",
+      "paras": ["12", "36"],
+      "due": "Every six months",
+      "priority": "Medium",
+      "quote": "reviewing records of all material outsourcing on half yearly basis, in which case the delegation should be to Risk Management Committee only."
+    },
+    {
+      "title": "Do not outsource core management functions",
+      "plain": "Keep internal audit, compliance, strategy and decisions such as KYC checks for deposit accounts, loan sanction and investment management in house. Internal auditors can be on contract, and group entities may do these under the group rules.",
+      "paras": ["15"],
+      "due": null,
+      "priority": "High",
+      "quote": "An NBFC which chooses to outsource financial services shall however not outsource core management functions including Internal Audit, strategic and compliance functions, and decision-making functions such as determining compliance with KYC norms for opening deposit accounts, giving sanction for loans (including retail loans) and management of investment portfolio."
+    },
+    {
+      "title": "Stay responsible for providers and agents",
+      "plain": "You are answerable for the acts of your service providers, including sales agents, marketing agents and recovery agents, and for the confidentiality of customer data they hold. You also remain responsible for CTR and STR reporting on activities they carry out.",
+      "paras": ["17", "19"],
+      "due": null,
+      "priority": "High",
+      "quote": "The NBFC shall, therefore, be responsible for the actions of its service provider including Direct Sales Agents (DSAs) / Direct Marketing Agents (DMAs) and recovery agents and the confidentiality of information pertaining to the customers that is available with the service provider."
+    },
+    {
+      "title": "Avoid providers owned by insiders",
+      "plain": "A non group provider must not be owned or controlled by your directors or their relatives. For IT outsourcing this also covers key managerial staff and the person approving the deal, unless the Board approves an exception with disclosure and monitoring.",
+      "paras": ["18", "59"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "the service provider, if not a group company of the NBFC, shall not be owned or controlled by any director of the NBFC, or their relatives"
+    },
+    {
+      "title": "Do due diligence before signing or renewing",
+      "plain": "Check each provider's financial strength, track record, reputation, controls, business continuity and concentration risk before you sign or renew. For IT, also check data segregation, cyber security and conflicts of interest.",
+      "paras": ["29", "30", "71"],
+      "due": "Before signing or renewing",
+      "priority": "High",
+      "quote": "An NBFC shall perform appropriate due diligence while considering or renewing an outsourcing arrangement, to assess the capability of the service provider to comply with obligations in the outsourcing agreement on an ongoing basis."
+    },
+    {
+      "title": "Use a written agreement with the required clauses",
+      "plain": "Have legal counsel vet a written agreement that includes service standards, your access to records, your right to audit, your consent for subcontractors, confidentiality, business continuity, termination, and RBI's right to access records and inspect the provider. IT agreements need further clauses, such as data stored only in India where required.",
+      "paras": ["33", "34", "73", "74"],
+      "due": null,
+      "priority": "High",
+      "quote": "right of RBI to cause an inspection to be made of the service provider of the NBFC and its books and account by one or more of its officers, employees or other authorised persons;"
+    },
+    {
+      "title": "Protect and separate customer data",
+      "plain": "Give providers access to customer data only on a need to know basis, check their security regularly, and make sure your data is kept separate from other clients' data.",
+      "paras": ["23", "24", "25", "26", "27", "69", "70"],
+      "due": null,
+      "priority": "High",
+      "quote": "Access to customer information by a service provider or its staff shall be on a ‘need to know’ basis, i.e., limited to those areas where the information is required in order to perform the outsourced function."
+    },
+    {
+      "title": "Tell RBI at once about a data breach",
+      "plain": "Notify RBI immediately if there is a security breach or leak of confidential customer information. You are liable to customers for any damage.",
+      "paras": ["28", "69"],
+      "due": "Immediately",
+      "priority": "High",
+      "quote": "An NBFC shall immediately notify RBI in the event of breach of security and leakage of confidential customer related information."
+    },
+    {
+      "title": "Report cyber incidents to RBI within six hours",
+      "plain": "Make providers report cyber incidents to you quickly, so you can report them to RBI within six hours of the provider detecting them.",
+      "paras": ["61"],
+      "due": "Within six hours of detection",
+      "priority": "High",
+      "quote": "An NBFC shall ensure that cyber incidents are reported to it by the service provider without undue delay, so that an incident is reported by the NBFC to the RBI within six hours of detection by the service provider."
+    },
+    {
+      "title": "Keep a central record and review providers yearly",
+      "plain": "Maintain a central record of all material financial outsourcing, keep it updated, and review each provider's financial and operational condition at least once a year. Audits must check how outsourcing risk is managed.",
+      "paras": ["36", "37", "38"],
+      "due": "At least once a year",
+      "priority": "Medium",
+      "quote": "An NBFC shall, at least on an annual basis, review the financial and operational condition of the service provider to assess its ability to continue to meet its outsourcing obligations."
+    },
+    {
+      "title": "Keep an inventory of outsourced IT services",
+      "plain": "The IT function must keep a central database of all IT outsourcing, including key parties in the supply chain, and map your dependency on third parties.",
+      "paras": ["64", "82"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "An NBFC shall create an inventory of IT services outsourced to service providers (including key entities involved in their supply chains)."
+    },
+    {
+      "title": "Audit IT providers regularly",
+      "plain": "Audit IT providers and their subcontractors regularly, at a frequency based on risk. Pooled audits with other regulated entities and recognised third party certificates can be used, but you keep responsibility.",
+      "paras": ["76", "77", "78", "79"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "An NBFC shall conduct regular audits (as applicable to the scope of Directions in this Chapter), of service providers (including sub-contractors) with regard to the service outsourced by it."
+    },
+    {
+      "title": "Test business continuity and plan for exit",
+      "plain": "Make providers keep and test business continuity and recovery plans, plan how to switch provider or bring work back in house, and keep a clear IT exit strategy with clauses on safe return or deletion of data.",
+      "paras": ["40", "41", "42", "43", "84", "85", "86", "87"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "The IT outsourcing policy shall contain a clear exit strategy for ensuring business continuity during and after exit."
+    },
+    {
+      "title": "Tell customers when an outsourcing ends",
+      "plain": "When an outsourcing agreement ends, display a notice in branches, post it on the website and inform customers so they stop dealing with that provider.",
+      "paras": ["44", "89"],
+      "due": "When an agreement is terminated",
+      "priority": "Medium",
+      "quote": "In the event of termination of an outsourcing agreement for any reason, this shall be publicised by the NBFC by displaying at a prominent place in the branch, posting it on the website, and informing the customers"
+    },
+    {
+      "title": "Follow the rules for group outsourcing",
+      "plain": "Before outsourcing to a group entity, have a Board policy and service level agreements, tell customers which company is offering the product, keep arm's length, and never suggest you are responsible for group entities' obligations.",
+      "paras": ["45", "46", "47", "50", "51", "90", "92"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "Before entering into such arrangements with group entities, an NBFC shall have a policy approved by the Board or a Committee of the Board and also Service Level Agreements (SLAs) with its group entities"
+    },
+    {
+      "title": "Keep original records in India for offshore outsourcing",
+      "plain": "When using a provider abroad, monitor country risk, specify the governing law, keep RBI's access and audit rights, and keep all original records in India.",
+      "paras": ["52", "53", "93", "94"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "ensure that all original records continue to be maintained in India."
+    },
+    {
+      "title": "Apply extra controls to outsourced SOC and cloud",
+      "plain": "For an outsourced security operations centre, keep ownership of rules, logs and data and link it to your incident response. For cloud, cover the full data lifecycle, use role based access with multi factor authentication, keep encryption keys under your control, and have a cloud exit plan.",
+      "paras": ["95", "97"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "implement multi-factor authentication for access to cloud applications;"
+    },
+    {
+      "title": "Handle complaints about outsourced services yourself",
+      "plain": "You remain responsible for resolving complaints about outsourced services. Display the Grievance Redressal Officer's contact details at branches, give customers 30 days to complain, publish the process online, and tell customers they can go to the RBI Ombudsman or CEPC if not satisfied within 30 days.",
+      "paras": ["54", "55", "56", "57", "98"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "responsibility for redressal of customers’ grievances related to outsourced services shall rest with the NBFC."
+    }
+  ],
+  "penalties": [
+    {
+      "text": "If customer information leaks through a provider, the NBFC is liable to its customers for any damage.",
+      "paras": ["28"]
+    },
+    {
+      "text": "Outsourcing needs no prior RBI approval, but every arrangement is open to RBI's on-site and off-site monitoring and inspection.",
+      "paras": ["16"]
+    },
+    {
+      "text": "RBI lists legal risk from provider failures, including fines, penalties or punitive damages from supervisory action, as a risk the NBFC must guard against.",
+      "paras": ["22"]
+    }
+  ]
+}

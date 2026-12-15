@@ -1,0 +1,134 @@
+{
+  "code": "md-12954",
+  "summary": [
+    "This direction sets basic credit risk rules for NBFCs: how they appraise borrowers, how they lend to their own related parties, and what they may not lend against.",
+    "It applies to deposit taking NBFCs, investment and credit companies, factors, MFIs, infrastructure finance companies, IDF-NBFCs and HFCs. Mortgage guarantee companies, P2P, account aggregators, CICs, standalone primary dealers, NOFHCs, Type I NBFCs and base layer NBFCs with customer interface and no public funds are left out.",
+    "Loans to directors, promoters, key staff and their related parties must follow the credit policy, with Board sanction above a threshold of ₹1 crore, ₹5 crore or ₹10 crore depending on the NBFC's layer, and interested people must step out of the decision.",
+    "NBFCs may not lend against their own shares or their own debentures, may use credit default swaps only to buy protection on bonds they hold, must make large non-individual borrowers obtain a Legal Entity Identifier and must file security interests with CERSAI."
+  ],
+  "whatChanged": "From April 1, 2026 the old related party lending rules were replaced by new general principles with Board materiality thresholds, recusal, monitoring and enforcement, and the appraisal rules in paragraphs 6 to 8 were limited to notified NBFCs. From July 1, 2026 credit assessments must take the effect of calamities on borrowers into account, and Type I NBFCs are out of scope.",
+  "obligations": [
+    {
+      "title": "Adopt Board policies for each credit risk area",
+      "plain": "Have Board approved policies covering each activity in these directions that the NBFC carries out.",
+      "paras": ["5"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "An NBFC shall put in place Board approved policies covering, inter alia, the areas specified in subsequent chapters of these Directions, to the extent such activities are undertaken by it."
+    },
+    {
+      "title": "Do your own credit appraisal (notified NBFCs)",
+      "plain": "Factors, deposit taking NBFCs and others with assets of ₹500 crore or more must appraise every loan themselves, run stress tests on infrastructure projects, check the source of promoter equity and make sure parent debt is not put in as the subsidiary's equity.",
+      "paras": ["6"],
+      "due": null,
+      "priority": "High",
+      "quote": "Notified NBFCs shall carry out their independent and objective credit appraisal in all cases of lending and must not depend on credit appraisal reports prepared by outside consultants, especially the in-house consultants of the borrowing entity."
+    },
+    {
+      "title": "Check borrower directors against defaulter lists",
+      "plain": "Notified NBFCs must check by DIN or PAN whether a borrowing company's directors are on defaulter lists, using independent sources where names match, and should guard against diversion of funds.",
+      "paras": ["7", "8"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "While carrying out the credit appraisal, notified NBFCs shall verify as to whether the names of any of the directors of the companies appear in the list of defaulters by way of reference to DIN / PAN etc."
+    },
+    {
+      "title": "Factor calamity risk into credit assessments",
+      "plain": "When assessing borrowers, consider how calamities could affect them.",
+      "paras": ["8A"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "Credit assessments carried out by a NBFC shall suitably factor in the possible impact of calamities on borrowers who may be impacted by such events."
+    },
+    {
+      "title": "Cover related party lending in the credit policy",
+      "plain": "The credit policy must have rules and safeguards for loans to related parties and to specified employees and their relatives, aggregate and single party limits, and a whistleblowing route for concerns about such loans.",
+      "paras": ["13B", "13C", "13D", "13E", "13F"],
+      "due": null,
+      "priority": "High",
+      "quote": "The policy shall specify aggregate limits for loans towards related parties. Within this aggregate limit, there shall be sub-limits for loans to a single related party and a group of related parties."
+    },
+    {
+      "title": "Get Board sanction for related party loans above the threshold",
+      "plain": "Set a materiality threshold no higher than ₹10 crore for upper layer, ₹5 crore for middle layer and ₹1 crore for base layer. Loans above it need sanction by the Board or a Board committee other than the Audit Committee.",
+      "paras": ["13G", "13H", "13I"],
+      "due": null,
+      "priority": "High",
+      "quote": "All loans above the prescribed materiality threshold shall be sanctioned by the Board of the NBFC."
+    },
+    {
+      "title": "Make interested people step out of loan decisions",
+      "plain": "Directors, key managerial staff and specified employees must not take part in decisions on loans or later changes such as settlements, write-offs or waivers that involve them or their related parties.",
+      "paras": ["13J"],
+      "due": null,
+      "priority": "High",
+      "quote": "Directors, KMP, or Specified employees shall recuse themselves from deliberations and decision on loan proposals, or contracts and arrangements, involving themselves or their related parties."
+    },
+    {
+      "title": "Monitor and review related party loans",
+      "plain": "Keep an updated list of related persons, parties and their loans, report loans to specified employees to the Board yearly, have internal auditors review compliance at least quarterly, and report deviations to the Audit Committee.",
+      "paras": ["13K", "13L", "13M", "13N"],
+      "due": "Quarterly internal audit review; annual Board report",
+      "priority": "High",
+      "quote": "Periodic reviews shall be conducted at quarterly or shorter intervals by internal auditors to check, inter alia, whether guidelines and procedures in relation to loans to related parties are being adhered to or not."
+    },
+    {
+      "title": "Do not lend against your own shares or debentures",
+      "plain": "An NBFC may not lend against its own shares, or against its own debentures except tax exempt bonds.",
+      "paras": ["14", "15"],
+      "due": null,
+      "priority": "High",
+      "quote": "An NBFC shall not lend against its own shares."
+    },
+    {
+      "title": "Use credit default swaps only as a buyer to hedge bonds",
+      "plain": "Buy protection only on corporate bonds you hold, never sell protection, and meet the operational, capital and provisioning rules for each contract.",
+      "paras": ["16", "17(1)", "17(6)"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "An NBFC shall only participate in CDS market as a user."
+    },
+    {
+      "title": "Report exposures above limits due to credit protection",
+      "plain": "Each quarter, report to RBI's regional supervision office the total exposure to borrowers that exceeds normal limits because of CDS, guarantees or other protection, and disclose details in the notes to accounts.",
+      "paras": ["17(7)", "17(8)"],
+      "due": "Quarterly",
+      "priority": "Medium",
+      "quote": "On a quarterly basis, an NBFC shall report ‘total exposure’ in all cases where it has assumed exposures against borrowers in excess of the normal single / group exposure limits due to the credit protections obtained by them through CDS, guarantees or any other permitted instruments of credit risk transfer, to the Regional Office of Department of Supervision where they are registered."
+    },
+    {
+      "title": "Make large non-individual borrowers get an LEI",
+      "plain": "Non-individual borrowers with total exposure of ₹5 crore or more from banks and financial institutions must have a Legal Entity Identifier and keep it renewed. Without one, give no new, renewed or enhanced exposure, except to Government departments.",
+      "paras": ["19", "20", "24"],
+      "due": null,
+      "priority": "High",
+      "quote": "Borrowers who fail to obtain LEI codes from an authorised Local Operating Unit (LOU) shall not be sanctioned any new exposure nor shall they be granted renewal / enhancement of any existing exposure."
+    },
+    {
+      "title": "File security interests with CERSAI",
+      "plain": "File charges on property, hypothecated assets, intangible assets and under construction property with CERSAI on an ongoing basis.",
+      "paras": ["27", "28"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "An NBFC is advised to file the charges relating to all current transactions with CERSAI on an ongoing basis."
+    }
+  ],
+  "penalties": [
+    {
+      "text": "Breaching or getting around the related party lending rules can bring supervisory and enforcement action, including monetary penalties, full provisioning, staff accountability exercises, forensic audits and restrictions.",
+      "paras": ["13Q"]
+    },
+    {
+      "text": "Any product, entity or structure set up to get around these rules, such as reciprocal lending, is always treated as lending to a related party.",
+      "paras": ["13O"]
+    },
+    {
+      "text": "If a single or group borrower limit is breached on exposure covered by a CDS, the whole excess carries a 667 percent risk weight.",
+      "paras": ["17(5)(iv)"]
+    },
+    {
+      "text": "Penalties and proceedings for breaches of the older repealed rules still apply as if those rules had not been repealed.",
+      "paras": ["30"]
+    }
+  ]
+}

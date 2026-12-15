@@ -1,0 +1,147 @@
+{
+  "code": "md-12938",
+  "summary": [
+    "This direction covers Standalone Primary Dealers (SPDs): NBFCs authorised to deal in and underwrite government securities.",
+    "An SPD always sits in the Middle Layer and must keep a capital to risk weighted assets ratio (CRAR) of at least 15 percent, covering both credit risk and market risk.",
+    "Core business is government securities, bonds, money market and interest rate derivatives; non-core business such as equity, currency futures and forex market making needs a larger net owned fund and its market risk charge is capped at 20 percent of net owned fund.",
+    "It sets limits on borrowing in call money, inter-corporate deposits and FCNR(B) loans, and requires at least half of financial investments to be in government securities.",
+    "It also covers exposure limits, investment rules for non-government securities, broker limits, disclosures and governance, much of it by pointing to the general NBFC directions."
+  ],
+  "whatChanged": "The March 10, 2026 amendment rewrote the Tier 1 capital definition in paragraph 9(6) so that reviewed quarterly profits, after deducting average dividends, can count. It also added paragraphs 159(7) and 159(8), which say exposure limits are measured against Tier 1 capital from the latest audited or reviewed financial statements.",
+  "obligations": [
+    {
+      "title": "Keep CRAR of at least 15 percent",
+      "plain": "Maintain a minimum capital to risk weighted assets ratio of 15 percent at all times, with at least half of the credit risk charge met by Tier 1 capital.",
+      "paras": ["16", "95", "96"],
+      "due": null,
+      "priority": "High",
+      "quote": "SPDs are required to maintain a minimum Capital to Risk-Weighted Assets Ratio (CRAR) of 15 per cent on an ongoing basis."
+    },
+    {
+      "title": "Limit Tier 2 and subordinated debt",
+      "plain": "Keep subordinated debt counted as Tier 2 at or below 50 percent of Tier 1 capital, and total Tier 2 at or below 100 percent of Tier 1.",
+      "paras": ["97", "98"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "Subordinated debt as Tier 2 capital shall not exceed 50 per cent of Tier 1 capital."
+    },
+    {
+      "title": "Daily VaR for market risk",
+      "plain": "Compute market risk capital with an internal VaR model daily at 99 percent confidence and a 15 day holding period, using at least one year of history.",
+      "paras": ["94"],
+      "due": "Daily",
+      "priority": "Medium",
+      "quote": "(1) VaR must be computed on a daily basis at a 99th percentile, one-tailed confidence interval."
+    },
+    {
+      "title": "Net owned fund for core and non-core business",
+      "plain": "Keep net owned fund of at least 150 crore rupees for core business only, or 250 crore rupees if you also do non-core business.",
+      "paras": ["115"],
+      "due": null,
+      "priority": "High",
+      "quote": "SPDs which undertake only the core activities shall maintain a minimum NOF of ₹150 crore. SPDs which also undertake non-core activities shall maintain a minimum NOF of ₹250 crore."
+    },
+    {
+      "title": "Cap market risk from non-core activities",
+      "plain": "Keep the market risk capital charge for equity, equity funds, equity underwriting, currency futures and forex market making at or below 20 percent of net owned fund.",
+      "paras": ["104"],
+      "due": null,
+      "priority": "High",
+      "quote": "The capital charge for market risk (calculated as per provisions of these Directions) for the activities defined below shall not be more than 20 per cent of the Net Owned Fund (NOF) of the SPD as per the last audited balance sheet:"
+    },
+    {
+      "title": "At least 50 percent of investments in government securities",
+      "plain": "Keep at least half of total financial investments in government securities at all times, and keep G-Sec and eligible bond holdings at least equal to net borrowings plus minimum net owned fund daily.",
+      "paras": ["116", "117"],
+      "due": null,
+      "priority": "High",
+      "quote": "SPDs shall ensure predominance by maintaining at least 50 per cent of their total financial investments (both long term and short term) in G-Sec at any point of time."
+    },
+    {
+      "title": "Call money borrowing and lending limits",
+      "plain": "Borrow in call and notice money up to 225 percent of net owned fund and lend up to 25 percent, both on a fortnightly average.",
+      "paras": ["107"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "SPDs are allowed to borrow from call / notice market, on an average in a ‘reporting fortnight’, up to 225 per cent of their NOF as at the end March of the preceding financial year."
+    },
+    {
+      "title": "Inter-corporate deposit policy and limits",
+      "plain": "Have a Board approved ICD policy, keep ICD borrowing at or below 150 percent of net owned fund with a minimum one week term, and do not place funds in the ICD market.",
+      "paras": ["108", "109"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "(1) The ICD borrowings shall in no case exceed 150 per cent of the NOF as at the end of March of the preceding financial year."
+    },
+    {
+      "title": "FCNR(B) loans limited and half hedged",
+      "plain": "Keep FCNR(B) loans at or below 25 percent of net owned fund with at least half the currency risk hedged, and do not raise external commercial borrowings.",
+      "paras": ["110", "112"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "SPDs may avail of FCNR(B) loans up to a maximum of 25 per cent of the NOF as at the end of March of the preceding financial year and subject to the foreign exchange risk of such loans being hedged at all times at least to the extent of 50 per cent of the exposure."
+    },
+    {
+      "title": "Rules for non-government securities",
+      "plain": "Do not invest in unrated non-G-Sec, invest mainly in listed debt, keep unlisted holdings at or below 10 percent of the non-G-Sec portfolio, and have the Board review these investments every quarter.",
+      "paras": ["132", "133", "134", "137"],
+      "due": "Board review at least quarterly",
+      "priority": "Medium",
+      "quote": "SPDs shall not invest in unrated non-G-Sec."
+    },
+    {
+      "title": "Report trades on time",
+      "plain": "Report IRS and FRA trades, other than with clients, on CCIL's platform within 30 minutes, and OTC corporate bond trades on a stock exchange within 15 minutes.",
+      "paras": ["124", "135"],
+      "due": "Within 30 minutes (IRS/FRA) or 15 minutes (corporate bonds)",
+      "priority": "Medium",
+      "quote": "SPDs shall report all their IRS / FRA trades, except with clients, on the CCIL reporting platform within 30 minutes from the deal time."
+    },
+    {
+      "title": "Single and group exposure limits",
+      "plain": "Keep exposure to one counterparty at or below 25 percent of Tier 1 capital and to a group at or below 40 percent, or 50 and 65 percent for AAA rated corporate bonds.",
+      "paras": ["159"],
+      "due": null,
+      "priority": "High",
+      "quote": "(1) The exposure shall not exceed 25 per cent of Tier 1 capital as per last audited accounts in case of a single borrower / counterparty and 40 per cent of Tier 1 capital in case of a group borrower / counterparty"
+    },
+    {
+      "title": "Publish audited annual results",
+      "plain": "Publish audited annual results in leading financial newspapers and on the website in the Annex III format, with notes on call borrowing, valuation, leverage, quarterly CRAR and non-G-Sec issuers.",
+      "paras": ["173"],
+      "due": "Annually",
+      "priority": "Medium",
+      "quote": "SPDs shall publish their audited annual results in leading financial dailies and on their website in the format prescribed (Annex III)."
+    },
+    {
+      "title": "Broker panel and limits",
+      "plain": "Keep a panel of approved brokers reviewed at least yearly, and cap each broker at 5 percent of total broker transactions in a year, telling the Board if it is exceeded.",
+      "paras": ["177", "178"],
+      "due": "Panel review annually",
+      "priority": "Low",
+      "quote": "A limit of five per cent of total broker transactions (both purchase and sales) entered into by SPD during a year shall be treated as the aggregate upper limit for each of the approved brokers."
+    },
+    {
+      "title": "Board approved policies",
+      "plain": "Have Board approved policies on capital assessment, ICDs, investments, fit and proper directors, compensation, forex business, mutual fund distribution and outsourcing.",
+      "paras": ["11", "150"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "The SPD shall put in place Board approved policies and establish periodic review mechanisms to ensure sound corporate governance."
+    }
+  ],
+  "penalties": [
+    {
+      "text": "If an SPD fails its primary dealer obligations in the government securities market or breaks other rules, RBI may restrict it or withdraw permission to deal in currency futures or do foreign exchange business.",
+      "paras": ["145", "151"]
+    },
+    {
+      "text": "A settlement failure on stock exchange G-Sec trades is treated as SGL bouncing and attracts the existing SGL penalties.",
+      "paras": ["144"]
+    },
+    {
+      "text": "When RBI levies a penalty on an SPD, it issues a press release explaining why.",
+      "paras": ["174"]
+    }
+  ]
+}

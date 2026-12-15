@@ -1,0 +1,95 @@
+{
+  "code": "md-12944",
+  "summary": [
+    "This direction sets when an NBFC may declare a dividend and how much it may pay. It applies to NBFCs of every layer and type, including HFCs, CICs, SPDs, P2P platforms and account aggregators, but not to NOFHCs.",
+    "To be eligible, an NBFC must have met its capital requirements for each of the last three financial years and kept its net NPA ratio below 6 per cent in each of those years. It must also follow section 45IC of the RBI Act, or section 29C of the NHB Act for HFCs, and be under no RBI or NHB restriction on dividends.",
+    "The dividend payout ratio is capped at 50 per cent for most NBFCs and 60 per cent for CICs and SPDs. Type I NBFCs, and Base Layer NBFCs with customer interface that take no public funds, have no ceiling.",
+    "An NBFC that misses the three year test can still pay up to 10 per cent of profit if it meets capital needs at the year end and has net NPA below 4 per cent.",
+    "Exceptional profits and auditor qualifications that overstate profit must be taken out before working out the payout. Every dividend must be reported to RBI, NHB for HFCs, within a fortnight."
+  ],
+  "whatChanged": "From July 1, 2026, the April 29, 2026 Scale Based Regulation amendment changed the no ceiling row of the payout table so that it now covers NBFCs holding a Certificate of Registration as a Type I NBFC.",
+  "obligations": [
+    {
+      "title": "Board checks key points before proposing a dividend",
+      "plain": "Before proposing a dividend, the Board must consider RBI or NHB findings on NPA divergence, any qualifications in the auditors' report and long term growth plans, and make sure the dividend stays within the ceilings.",
+      "paras": ["6", "7"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "The Board shall ensure that the total dividend proposed for the financial year does not exceed the ceilings specified in this Master Direction."
+    },
+    {
+      "title": "Meet capital requirements for three years",
+      "plain": "Pay a dividend only if you met the applicable capital requirement for each of the last three financial years, including the year of the dividend, or since registration if you are newer. An SPD needs CRAR of at least 20 per cent in each quarter of the year.",
+      "paras": ["8"],
+      "due": null,
+      "priority": "High",
+      "quote": "An NBFC (other than SPD) should have met the applicable regulatory capital requirement (including CRAR, Tier I capital, Tier II capital, leverage ratio, and ANW, as applicable) for each of the last three financial years including the financial year for which the dividend is proposed."
+    },
+    {
+      "title": "Keep net NPA below 6 per cent",
+      "plain": "Your net NPA ratio must be below 6 per cent in each of the last three years, including at the close of the dividend year.",
+      "paras": ["8"],
+      "due": null,
+      "priority": "High",
+      "quote": "The NNPA ratio shall be less than six per cent in each of the last three years, including as at the close of the financial year for which dividend is proposed to be declared."
+    },
+    {
+      "title": "Follow the reserve fund law and any RBI or NHB restriction",
+      "plain": "Comply with section 45IC of the RBI Act, or section 29C of the NHB Act for HFCs, follow current RBI or NHB rules, and do not declare a dividend if RBI or NHB has restricted it.",
+      "paras": ["8"],
+      "due": null,
+      "priority": "High",
+      "quote": "The Reserve Bank or NHB (for HFCs) should not have placed any explicit restrictions on declaration of dividend."
+    },
+    {
+      "title": "Adjust net profit before working out the payout",
+      "plain": "Remove exceptional or extraordinary profits, and any overstatement shown by the auditor's qualification or emphasis of matter, from net profit before calculating the payout ratio. Count dividends on equity and eligible compulsorily convertible preference shares.",
+      "paras": ["9"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "the same shall be reduced from net profit while determining the dividend payout ratio."
+    },
+    {
+      "title": "Stay within the payout ceiling",
+      "plain": "Keep the dividend payout ratio within 50 per cent for most NBFCs and 60 per cent for CICs and SPDs. Type I NBFCs and Base Layer NBFCs with customer interface that take no public funds have no ceiling. RBI and NHB will not give one off exemptions.",
+      "paras": ["9"],
+      "due": null,
+      "priority": "High",
+      "quote": "The Reserve Bank or NHB will not entertain any request for ad-hoc dispensation on declaration of dividend."
+    },
+    {
+      "title": "Cap the dividend at 10 per cent if the three year test is missed",
+      "plain": "If you did not meet the capital or net NPA test for all three years, you may pay up to 10 per cent of profit only if you meet capital requirements at the year end and net NPA is below 4 per cent.",
+      "paras": ["11"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "may be eligible to declare dividend, subject to a cap of ten per cent on the dividend payout ratio"
+    },
+    {
+      "title": "SPD dividend limits by CRAR",
+      "plain": "An SPD with CRAR below 15 per cent in any quarter cannot pay a dividend. If CRAR stayed at or above 15 per cent but fell below 20 per cent in any quarter, the payout cannot exceed 33.3 per cent.",
+      "paras": ["12"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "In case of SPDs, which have CRAR below the regulatory minimum of 15 per cent in any of the four quarters of the financial year for which dividend is proposed, they shall not declare any dividend."
+    },
+    {
+      "title": "Report the dividend within a fortnight",
+      "plain": "Report the dividend in the Annex I format to the RBI supervision Regional Office within a fortnight of declaring it. HFCs report to NHB. SPDs use Annex II with the Board resolution and report to RBI's Internal Debt Management Department.",
+      "paras": ["13", "14", "15"],
+      "due": "Within a fortnight after declaring the dividend",
+      "priority": "High",
+      "quote": "within a fortnight after declaration of dividend to the Regional Office of the Department of Supervision of the Reserve Bank, under whose jurisdiction it is registered."
+    }
+  ],
+  "penalties": [
+    {
+      "text": "An NBFC that does not meet the eligibility criteria cannot declare a dividend, except the capped 10 per cent route, and RBI or NHB will not grant one off exemptions.",
+      "paras": ["8", "9", "11"]
+    },
+    {
+      "text": "Penalties and proceedings for breaches of the older repealed dividend rules still apply as if those rules had not been repealed.",
+      "paras": ["17"]
+    }
+  ]
+}

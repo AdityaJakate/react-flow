@@ -1,0 +1,86 @@
+{
+  "code": "md-13586",
+  "summary": [
+    "This supervisory direction collects four topics: a core IT system for larger NBFCs, fair ways of charging interest, nominations for deposit accounts, and RBI's Prompt Corrective Action framework.",
+    "Middle and upper layer NBFCs with 10 or more customer facing offices must run a Core Financial Services Solution and report progress to RBI every quarter.",
+    "All NBFCs, including HFCs and MFIs, must stop unfair interest practices such as charging interest before the money is actually paid out, and deposit taking NBFCs must get nominations on all eligible deposit accounts.",
+    "Under Prompt Corrective Action, RBI can restrict dividends, branch expansion, spending and much more when CRAR, Tier 1 or net NPA crosses set thresholds, and it lifts the restrictions only after four clean quarters."
+  ],
+  "whatChanged": null,
+  "obligations": [
+    {
+      "title": "Implement a Core Financial Services Solution if you have 10+ outlets",
+      "plain": "Middle and upper layer NBFCs with 10 or more fixed point service delivery units must run a CFSS like a bank's core banking system, with central records, digital customer access and MIS for regulatory reporting.",
+      "paras": ["5"],
+      "due": null,
+      "priority": "High",
+      "quote": "NBFCs in Upper and Middle Layers with 10 and more ‘fixed point service delivery units’ shall implement ‘Core Financial Services Solution (CFSS)’, akin to the Core Banking Solution (CBS) adopted by banks."
+    },
+    {
+      "title": "Report CFSS progress to RBI every quarter",
+      "plain": "Send a quarterly progress report on CFSS implementation to your Senior Supervisory Manager at RBI.",
+      "paras": ["6"],
+      "due": "Quarterly",
+      "priority": "Medium",
+      "quote": "The NBFC shall furnish a quarterly progress report on implementation of CFSS, to the Senior Supervisory Manager (SSM) of RBI."
+    },
+    {
+      "title": "Review and fix unfair ways of charging interest",
+      "plain": "Review how you disburse loans and charge interest and EMIs, and correct practices such as charging interest from sanction or cheque date, EMIs on undisbursed amounts, unshared schedule changes, full month interest, or interest on instalments collected in advance.",
+      "paras": ["7", "8", "9"],
+      "due": null,
+      "priority": "High",
+      "quote": "The NBFC, in the interest of fairness and transparency, shall review its practices regarding mode of disbursal of loans, application of interest and other charges, charging of Equated Monthly Instalments (EMIs), and take corrective action, including system level changes, as may be necessary, to address unfair practices"
+    },
+    {
+      "title": "Deposit taking NBFCs: get nominations on all deposit accounts",
+      "plain": "Obtain nominations from all existing and new eligible depositors, add a nominate or opt out choice to account opening forms, train frontline staff, and run drives to publicise nomination.",
+      "paras": ["10", "13", "14"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "The NBFC-D shall obtain nomination in case of all existing and new eligible customers having deposit accounts, to avoid inconvenience and undue hardship to survivors / family members of deceased depositors"
+    },
+    {
+      "title": "Deposit taking NBFCs: review and report nomination coverage",
+      "plain": "The Board or its Customer Service Committee reviews nomination coverage periodically, and progress is reported to RBI on the DAKSH portal every quarter.",
+      "paras": ["11", "12"],
+      "due": "Quarterly",
+      "priority": "Medium",
+      "quote": "The NBFC-D shall also report the progress on nomination coverage to SSM, RBI through DAKSH portal on a quarterly basis."
+    },
+    {
+      "title": "Track the PCA indicators against RBI's thresholds",
+      "plain": "Deposit taking NBFCs and non-deposit NBFCs in middle layer and above with public funds should watch CRAR, Tier 1 ratio and net NPA. CICs should watch adjusted net worth to risk weighted assets, leverage and net NPA. Crossing a threshold can bring Prompt Corrective Action.",
+      "paras": ["3", "16", "17"],
+      "due": null,
+      "priority": "High",
+      "quote": "For NBFCs-D and NBFCs-ND (excluding CICs), indicators to be tracked shall be Capital to Risk Weighted Assets Ratio (CRAR), Tier 1 Capital Ratio and Net Non-Performing Assets (NNPA) Ratio."
+    }
+  ],
+  "penalties": [
+    {
+      "text": "Under PCA threshold 1 RBI restricts dividends and requires promoters to add equity and cut leverage, and CICs may not issue guarantees for group companies.",
+      "paras": ["19"]
+    },
+    {
+      "text": "Under PCA threshold 2 branch expansion is also restricted, and under threshold 3 capital spending and variable operating costs are restricted too.",
+      "paras": ["19"]
+    },
+    {
+      "text": "RBI may also take discretionary actions, including special inspections, removal of directors or managers, superseding the Board, insolvency filing, and a show cause notice to cancel the registration.",
+      "paras": ["20"]
+    },
+    {
+      "text": "RBI may announce by press release when an NBFC is placed under PCA or taken out of it.",
+      "paras": ["21"]
+    },
+    {
+      "text": "RBI treats unfair interest charging practices as matters of serious concern.",
+      "paras": ["8"]
+    },
+    {
+      "text": "Penalties and proceedings under the older repealed rules still apply as if those rules had not been repealed.",
+      "paras": ["23"]
+    }
+  ]
+}

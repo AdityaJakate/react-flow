@@ -1,0 +1,135 @@
+{
+  "code": "md-12950",
+  "summary": [
+    "This direction sets how NBFCs classify, value and account for their investments, and which market products they may use.",
+    "It applies to deposit taking NBFCs, investment and credit companies, factors, MFIs, infrastructure finance companies, IDF-NBFCs, HFCs and CICs. Base layer NBFCs follow Chapter II, and middle and upper layer NBFCs follow Chapters II and III.",
+    "The Board must frame an investment policy. Non-Ind AS NBFCs value quoted current investments at the lower of cost or market value by category, and may shift investments between current and long term only on April 1 or October 1 with Board approval.",
+    "NBFCs must not invest in an AIF scheme that invests in their own borrowers, must exit within 30 days if that happens or provide fully, and must deduct subordinated AIF units from capital.",
+    "Corporate bond trades must be reported within 15 minutes, currency and interest rate futures may be used only to hedge, and middle and upper layer non-deposit NBFCs may also do repos in corporate debt and use currency options."
+  ],
+  "whatChanged": "The April 29, 2026 Scale Based Regulation amendment, from July 1, 2026, left NBFCs holding a Type I NBFC registration outside these directions, except for the rules on Government securities, corporate bond reporting and futures, which still apply to them.",
+  "obligations": [
+    {
+      "title": "Frame and implement a Board investment policy",
+      "plain": "The Board must frame the investment policy, set out in it how investments are classified under the applicable accounting standards, and see that it is followed.",
+      "paras": ["7", "8"],
+      "due": null,
+      "priority": "High",
+      "quote": "The Board of Directors (Board) of an NBFC shall frame investment policy for the company and shall implement the same."
+    },
+    {
+      "title": "Classify each investment when it is made",
+      "plain": "Classify every investment in securities under the applicable accounting standards at the time it is made.",
+      "paras": ["9"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "Investments in securities shall be classified as per the applicable accounting standards, at the time of making each investment."
+    },
+    {
+      "title": "Shift investments between classes only on April 1 or October 1",
+      "plain": "A non-Ind AS NBFC may not move investments between current and long term on an ad hoc basis. Transfers happen only at the start of a half year with Board approval, scrip by scrip, at the lower of book or market value, providing fully for any loss.",
+      "paras": ["10"],
+      "due": "April 1 or October 1 only",
+      "priority": "Medium",
+      "quote": "Such transfer, if warranted, shall be affected only at the beginning of each half year, on April 1 or October 1, with the approval of the Board."
+    },
+    {
+      "title": "Hold Government securities only in permitted accounts",
+      "plain": "Deal in Government securities only through a gilt account, a demat account or another account the RBI permits, and follow the listed RBI circulars on such deals.",
+      "paras": ["11", "12"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "An NBFC shall undertake transactions in Government Securities through its gilt account or its demat account or any other account, as permitted by the Reserve Bank."
+    },
+    {
+      "title": "Report OTC corporate bond trades within 15 minutes",
+      "plain": "Report every secondary market over the counter trade in corporate bonds on a stock exchange (NSE, BSE or MCX-SX) within 15 minutes of the trade.",
+      "paras": ["13"],
+      "due": "Within 15 minutes of each trade",
+      "priority": "High",
+      "quote": "An NBFC shall report its secondary market OTC trades in corporate bonds within 15 minutes of the trade on any of the stock exchanges (NSE, BSE, and MCX-SX)."
+    },
+    {
+      "title": "Value quoted current investments at lower of cost or market",
+      "plain": "A non-Ind AS NBFC groups quoted current investments into six categories and values each category at the lower of total cost or total market value. Net loss is charged, net gain is ignored, and categories cannot be offset.",
+      "paras": ["14", "15"],
+      "due": null,
+      "priority": "High",
+      "quote": "Quoted current investments for each category shall be valued at cost or market value whichever is lower."
+    },
+    {
+      "title": "Value unquoted investments by the set rules",
+      "plain": "Unquoted equity in current investments is valued at the lower of cost or break up value, or at ₹1 if the investee's balance sheet is not available for two years. Unquoted preference shares, Government securities, mutual fund units and commercial paper each follow their own rule.",
+      "paras": ["16", "17", "18", "19", "20"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "Where the Balance Sheet of the investee company is not available for two years, such shares shall be valued at ₹1 only."
+    },
+    {
+      "title": "Recognise investment income on the right basis",
+      "plain": "Book dividends on cash basis, or on accrual once declared at the AGM and the right to receive is established. Book interest on bonds, debentures and Government securities on accrual only where the rate is fixed and interest is paid regularly.",
+      "paras": ["22", "23", "24"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "Income from dividend on shares of corporate bodies and units of mutual funds shall be taken into account on cash basis."
+    },
+    {
+      "title": "Do not invest in AIF schemes that fund your borrowers",
+      "plain": "Do not invest in an AIF scheme that invests, other than in equity, in a company the NBFC lent to or invested in during the past 12 months. If an existing scheme does so, exit within 30 days and tell the AIF, or provide 100 percent on that part.",
+      "paras": ["25"],
+      "due": "Exit within 30 days of the AIF's investment",
+      "priority": "High",
+      "quote": "An NBFC shall not invest in any scheme of an AIF which has downstream investments, either directly or indirectly, in its debtor company."
+    },
+    {
+      "title": "Deduct subordinated AIF units from capital",
+      "plain": "Investment in subordinated units, including sponsor units, of an AIF scheme with a priority distribution model must be fully deducted from capital, equally from Tier 1 and Tier 2.",
+      "paras": ["26"],
+      "due": null,
+      "priority": "High",
+      "quote": "Investment by an NBFC in the subordinated units of any AIF scheme with a ‘priority distribution model’ shall be subject to full deduction from capital funds of the NBFC."
+    },
+    {
+      "title": "Use currency futures only to hedge and disclose them",
+      "plain": "Trade on SEBI recognised currency futures exchanges only as a client and only to hedge forex exposure, and disclose these trades in the balance sheet as SEBI requires.",
+      "paras": ["28"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "An NBFC shall participate in the designated currency futures exchanges recognized by SEBI as clients, subject to RBI’s (Financial Market Regulation Department) guidelines in the matter, only for the purpose of hedging its underlying forex exposures."
+    },
+    {
+      "title": "Report interest rate futures data every half year",
+      "plain": "Use interest rate futures only to hedge, and send the data to the RBI Department of Supervision regional office within one month after each half year ends.",
+      "paras": ["29"],
+      "due": "Within one month after each half year",
+      "priority": "Medium",
+      "quote": "An NBFC participating in IRF exchanges shall submit the data in this regard half yearly, in the prescribed format, to the Regional Office of the Department of Supervision of the Reserve Bank in whose jurisdiction its company is registered, within a period of one month from the close of the half year."
+    },
+    {
+      "title": "Follow the repo rules for corporate debt (middle and upper layer)",
+      "plain": "Non-deposit middle and upper layer NBFCs doing repos in corporate debt must follow the RBI repo directions, apply the capital adequacy risk weights, and show repo balances in the accounts as banks do.",
+      "paras": ["31", "32"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "A Non-deposit taking NBFC shall be eligible to participate in repo transactions in corporate debt securities, subject to compliance with the Repurchase Transactions (Repo) (Reserve Bank) Directions, 2018"
+    },
+    {
+      "title": "Use currency options only to hedge (middle and upper layer)",
+      "plain": "Non-deposit middle and upper layer NBFCs may use SEBI recognised currency options only as clients and only to hedge forex exposure, with balance sheet disclosure.",
+      "paras": ["33"],
+      "due": null,
+      "priority": "Low",
+      "quote": "A Non-deposit taking NBFC shall be eligible to participate in the designated currency options exchanges recognized by SEBI, as client, subject to the guidelines of FMRD, RBI, only for the purpose of hedging its underlying forex exposures."
+    }
+  ],
+  "penalties": [
+    {
+      "text": "If an NBFC cannot exit an AIF scheme within 30 days after the scheme invests in its borrower, it must provide 100 percent on that part of its investment.",
+      "paras": ["25(3)"]
+    },
+    {
+      "text": "Penalties and proceedings for breaches of the older repealed investment rules still apply as if those rules had not been repealed.",
+      "paras": ["36"]
+    }
+  ]
+}

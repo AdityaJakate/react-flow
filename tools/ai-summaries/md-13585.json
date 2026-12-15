@@ -1,0 +1,106 @@
+{
+  "code": "md-13585",
+  "summary": [
+    "This direction tells the statutory auditor of every NBFC, other than HFCs, what to cover in a separate report to the NBFC's Board on top of the normal audit report.",
+    "For every NBFC the auditor checks that it holds a valid certificate of registration, still meets the principal business criteria and meets the net owned fund requirement, and the NBFC must let the auditor file the yearly DNBS10 certificate on CIMS.",
+    "Further checks depend on whether the NBFC takes public deposits, covering deposit limits, rating, repayment, capital adequacy, prudential norms, liquid assets and returns, or board resolutions and prudential norms for those that do not.",
+    "If any finding is unfavourable, or the NBFC breaks the RBI Act or RBI's directions, the auditor must send an exception report to RBI."
+  ],
+  "whatChanged": null,
+  "obligations": [
+    {
+      "title": "Auditor: give the Board a separate report each year",
+      "plain": "On top of the Companies Act audit report, the auditor makes a separate report to the Board on the matters listed in these directions for every financial year.",
+      "paras": ["5"],
+      "due": "Every financial year",
+      "priority": "High",
+      "quote": "the auditor shall also make a separate report to the Board of Directors of the Company on the matters specified in the sections below."
+    },
+    {
+      "title": "Auditor: confirm registration, business test and net owned fund",
+      "plain": "The report must say whether the NBFC holds a certificate of registration, whether it still meets the principal business criteria as on March 31, and whether it meets the net owned fund requirement.",
+      "paras": ["6(1)", "6(2)", "6(3)"],
+      "due": null,
+      "priority": "High",
+      "quote": "Whether the NBFC is meeting the required net owned fund requirement as laid down in Reserve Bank of India (Non-Banking Financial Companies – Registration, Exemptions and Framework for Scale Based Regulation) Directions, 2025."
+    },
+    {
+      "title": "Let the auditor file the DNBS10 certificate on CIMS",
+      "plain": "The NBFC must enable its statutory auditor to submit the DNBS10 Statutory Auditor's Certificate every year within five working days of signing the audit report, and by December 31 at the latest.",
+      "paras": ["6"],
+      "due": "Within 5 working days of signing, by December 31",
+      "priority": "High",
+      "quote": "The NBFC shall enable its Statutory Auditors to submit ‘DNBS10 – Statutory Auditor’s Certificate (SAC) Return’ every year within five working days from the date of signing of the Auditor’s report in terms of Section 134 of the Companies Act, 2013, but not later than December 31st of same year."
+    },
+    {
+      "title": "Deposit taking NBFCs: auditor checks deposit rules",
+      "plain": "The auditor reports on deposit limits and their regularisation, credit rating of each scheme, any restriction breached, and any default in paying depositors.",
+      "paras": ["7(1)", "7(2)", "7(3)", "7(4)", "7(5)", "7(6)"],
+      "due": null,
+      "priority": "High",
+      "quote": "Whether the company has defaulted in paying to its depositors the interest and / or principal amount of the deposits after such interest and / or principal became due;"
+    },
+    {
+      "title": "Deposit taking NBFCs: auditor checks capital, norms and returns",
+      "plain": "The auditor reports whether CRAR is correctly worked out and meets the minimum, whether prudential and concentration norms and liquid asset rules are met, whether DNBS01 and DNBS03 were filed on time, and whether branch and agent rules were followed.",
+      "paras": ["7(7)", "7(8)", "7(9)", "7(10)", "7(11)", "7(12)"],
+      "due": null,
+      "priority": "High",
+      "quote": "Whether the capital adequacy ratio as disclosed in the return submitted to the RBI in terms of the Reserve Bank of India (Non-Banking Financial Companies - Supervisory Returns) Directions, 2026 has been correctly determined and whether such ratio is in compliance with the minimum Capital to Risk-weighted Asset Ratio (CRAR) prescribed in Reserve Bank of India (Non-Banking Financial Companies – Prudential Norms on Capital Adequacy) Directions, 2025;"
+    },
+    {
+      "title": "Non-deposit NBFCs: auditor checks resolution, deposits and norms",
+      "plain": "The auditor reports whether the Board resolved not to accept public deposits, whether any were accepted, and whether prudential norms and accounting standards were followed.",
+      "paras": ["8(1)", "8(2)", "8(3)"],
+      "due": null,
+      "priority": "High",
+      "quote": "Whether the Board of Directors has passed a resolution for non- acceptance of any public deposits;"
+    },
+    {
+      "title": "Middle layer and MFIs: auditor checks CRAR, DNBS03 and MFI status",
+      "plain": "For middle layer and above, the auditor checks that CRAR in DNBS03 is right and meets the minimum and that DNBS03 was filed on time. The auditor also checks that an NBFC-MFI is correctly classified.",
+      "paras": ["8(4)", "8(5)"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "Whether the NBFC has been correctly classified as NBFC (MFI) in terms of Reserve Bank of India (Non-Banking Financial Companies – Microfinance Institution) Directions, 2025."
+    },
+    {
+      "title": "Exempt companies: auditor confirms RBI's conditions are met",
+      "plain": "Where RBI has advised that a company need not hold a registration, the auditor states whether it is meeting RBI's conditions.",
+      "paras": ["9"],
+      "due": null,
+      "priority": "Low",
+      "quote": "where a company has obtained a specific advice from RBI that it is not required to hold a CoR from RBI, the auditor shall include a statement that the company is complying with the conditions as stipulated by RBI."
+    },
+    {
+      "title": "Auditor: give reasons for any unfavourable or qualified finding",
+      "plain": "Any unfavourable or qualified statement, or inability to give an opinion, must come with reasons.",
+      "paras": ["10"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "Where, in the auditor’s report, the statement regarding any of the items referred to in Paragraph 6 above is unfavourable or qualified, the auditor’s report shall also state the reasons for such unfavourable or qualified statement, as the case may be."
+    },
+    {
+      "title": "Auditor: send RBI an exception report on any breach",
+      "plain": "If a finding is unfavourable or the NBFC has broken Chapter IIIB of the RBI Act or RBI's directions, the auditor reports the details to the Senior Supervisory Manager or the RBI Regional Office. The report covers only breaches.",
+      "paras": ["11", "12"],
+      "due": null,
+      "priority": "High",
+      "quote": "It shall be the obligation of the auditor to make a report containing the details of such unfavourable or qualified statements and / or about the non-compliance, as the case may be, in respect of the company to the concerned Senior Supervisory Manager (SSM) of RBI / concerned Regional Office of the Department of Supervision, RBI under whose jurisdiction the registered office of the company is located"
+    }
+  ],
+  "penalties": [
+    {
+      "text": "Carrying on non-banking financial business without a valid certificate of registration is an offence under Chapter V of the RBI Act.",
+      "paras": ["6(1)"]
+    },
+    {
+      "text": "Unfavourable findings or breaches of the RBI Act or RBI's directions are reported by the auditor straight to RBI's supervisors.",
+      "paras": ["11"]
+    },
+    {
+      "text": "Penalties and proceedings under the older repealed rules still apply as if those rules had not been repealed.",
+      "paras": ["14"]
+    }
+  ]
+}

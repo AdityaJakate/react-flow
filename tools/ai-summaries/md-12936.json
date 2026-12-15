@@ -1,0 +1,132 @@
+{
+  "code": "md-12936",
+  "summary": [
+    "This direction covers NBFC Account Aggregators (NBFC-AAs), which fetch a customer's financial information from banks, funds, insurers and others and pass it on only with the customer's consent.",
+    "An Account Aggregator needs RBI registration and at least 2 crore rupees of net owned fund, and it always stays in the Base Layer.",
+    "It cannot do any other business, cannot keep the customer's financial data, cannot see or store customer passwords or PINs, and cannot use a third party to do the aggregation.",
+    "Every data request must rest on a standard consent artefact that the customer can see, track and revoke.",
+    "RBI regulated entities that join as data users must also join as data providers if they hold such data, and all participants must follow ReBIT's technical standards.",
+    "It must settle complaints within one month, get an IS audit every two years, and get RBI's prior approval for changes in control or directors."
+  ],
+  "whatChanged": null,
+  "obligations": [
+    {
+      "title": "Get RBI registration and 2 crore rupees net owned fund",
+      "plain": "Do not run an account aggregator business without RBI's certificate of registration, and have net owned fund of at least 2 crore rupees.",
+      "paras": ["11"],
+      "due": null,
+      "priority": "High",
+      "quote": "(2) No company shall commence or carry on the business of an Account Aggregator without obtaining a certificate of registration from the Reserve Bank."
+    },
+    {
+      "title": "Act only on explicit customer consent",
+      "plain": "Do not retrieve, share or transfer any customer financial information without the customer's explicit consent.",
+      "paras": ["14", "15"],
+      "due": null,
+      "priority": "High",
+      "quote": "No financial information of the customer shall be retrieved, shared or transferred by the NBFC-AA without the explicit consent of the customer."
+    },
+    {
+      "title": "Do no other business and keep no customer data",
+      "plain": "Run only the account aggregator business, do not support customer transactions, do not let customer financial data stay on your systems, and do not outsource the aggregation.",
+      "paras": ["14"],
+      "due": null,
+      "priority": "High",
+      "quote": "(7) No financial information of the customer accessed by the NBFC-AA from the financial information providers shall reside with the NBFC-AA."
+    },
+    {
+      "title": "Use the standard consent artefact",
+      "plain": "Capture consent in the standard artefact with the customer's identity, data requested, purpose, recipients, notification address, dates and the AA's signature, and tell the customer about their right to complain.",
+      "paras": ["17", "19"],
+      "due": null,
+      "priority": "High",
+      "quote": "The consent of the customer obtained by the NBFC-AA shall be a standardised consent artefact which shall contain the following details"
+    },
+    {
+      "title": "Let customers revoke consent and see their consent history",
+      "plain": "Give customers a way to revoke consent fully or partly, and let them see a record of consents given and who received their information.",
+      "paras": ["20", "35"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "NBFC-AA shall also provide its customers a functionality to revoke consent to obtain information that is rendered accessible by a consent artefact, including the ability to revoke consent to obtain parts of such information."
+    },
+    {
+      "title": "Never ask for or store customer credentials",
+      "plain": "Do not request or store passwords, PINs or private keys that customers use with their banks or other providers.",
+      "paras": ["30"],
+      "due": null,
+      "priority": "High",
+      "quote": "(2) NBFC-AA shall not request or store customer credentials (like passwords, PINs, private keys) which may be used for authenticating customers to the Financial Information providers."
+    },
+    {
+      "title": "Data users must also be data providers",
+      "plain": "An RBI regulated entity that joins the AA ecosystem as a data user must also join as a data provider if it holds the listed financial information.",
+      "paras": ["29"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "regulated entities of the Reserve Bank joining the Account Aggregator ecosystem as Financial Information User shall necessarily join as Financial Information Provider also, if they hold the specified financial information and fall under the definition of Financial Information Provider."
+    },
+    {
+      "title": "Follow ReBIT technical specifications",
+      "plain": "Adopt the API specifications published by ReBIT, whether acting as an AA, a data provider or a data user.",
+      "paras": ["33"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "All regulated entities of the Reserve Bank, acting either as NBFC-AA or Financial Information Providers or Financial Information Users are expected to adopt the technical specifications published by ReBIT, as updated from time to time."
+    },
+    {
+      "title": "IS audit every two years",
+      "plain": "Get an external CISA-certified Information System audit at least once in two years and send the report to the RBI Regional Office within one month.",
+      "paras": ["30"],
+      "due": "Report within one month of the auditor's report",
+      "priority": "Medium",
+      "quote": "(6) Information System Audit of the internal systems and processes shall be in place and shall be conducted at least once in two years by CISA certified external auditors."
+    },
+    {
+      "title": "Resolve complaints within one month",
+      "plain": "Have a Board-approved grievance policy and a dedicated setup, settle complaints within one month, and show the Grievance Redressal Officer's details on the website and at offices.",
+      "paras": ["37", "38", "39"],
+      "due": "Within one month of receiving the complaint",
+      "priority": "Medium",
+      "quote": "Customer complaints shall be handled/ disposed of by the NBFC-AA within such time and in such manner as provided for in its Board approved policy, but in any case not beyond a period of one month from its receipt."
+    },
+    {
+      "title": "Public, Board-approved pricing",
+      "plain": "Have a Board-approved pricing policy and keep the pricing guidelines transparent and public.",
+      "paras": ["41"],
+      "due": null,
+      "priority": "Low",
+      "quote": "An NBFC-AA would require to have a Board approved policy for pricing of services."
+    },
+    {
+      "title": "Nomination and Risk Management Committees",
+      "plain": "Form a Nomination Committee and a Risk Management Committee, each with at least three Board members, and keep a documented technology risk framework.",
+      "paras": ["45", "46", "47"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "NBFC-AA shall form a Nomination Committee consisting of not less than three members of its Board of Directors to ensure 'fit and proper' status of proposed/ existing directors."
+    },
+    {
+      "title": "Annual fit and proper statement",
+      "plain": "Send RBI an annual auditor-certified statement on changes of directors, MD or CEO within 15 days of the close of the year.",
+      "paras": ["48"],
+      "due": "Within 15 days of the close of the year",
+      "priority": "Medium",
+      "quote": "(2) furnish to the Reserve Bank an annual statement on change of directors / managing director / CEO duly certified by the Statutory Auditors that fit and proper criteria in selection of the directors has been followed."
+    },
+    {
+      "title": "Prior RBI approval for control or director changes",
+      "plain": "Get RBI's prior written permission for a takeover, a shareholding change that gives the right to nominate a director, or a change in directors or management.",
+      "paras": ["50"],
+      "due": null,
+      "priority": "High",
+      "quote": "The prior written permission of the Reserve Bank shall be required for an NBFC-AA for -"
+    }
+  ],
+  "penalties": [
+    {
+      "text": "RBI may cancel the certificate of registration if the Account Aggregator stops the business, breaks a registration condition, is no longer eligible, fails to follow RBI directions, or does not keep accounts or produce its books when asked.",
+      "paras": ["12"]
+    }
+  ]
+}

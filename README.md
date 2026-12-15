@@ -133,6 +133,12 @@ Every obligation and penalty must cite the numbered RBI paragraph it comes from.
 
 Cost: each document is one Claude API call, billed to the key's Claude Console account. Long Master Directions cost more than short notifications. `AI_MAX_DOCS` limits how many are done per night, so the first full pass is spread over several nights. Token counts for the last run are on the admin page. Get a key at platform.claude.com. Progress is in the `ai_status` column (`Done`, `Declined`, `Skipped`, `Too long`, `Failed`); failed documents are tried again on the next run.
 
+### Summaries written in advance (no API key needed)
+
+`V7__ai_summaries_nbfc.sql` adds plain-language summaries, obligations and penalties for the 37 NBFC Master Directions that have no editor write-up. Claude wrote them in advance from each direction's text on rbi.org.in, and every obligation and penalty cites RBI's paragraph numbers and quotes RBI's own words. They are stored exactly like the AI step's output (`summary_kind = 'ai'`, `ai_status = 'Done'`, `obligation.source = 'ai'`), so the reader marks them as AI text and the nightly AI step skips them. Directions an editor wrote up are left alone.
+
+The source files are `tools/ai-summaries/md-<RBI id>.json`, one per document. To change one or add a batch, edit or add files there and build a new migration with `python3 tools/ai-summaries/build_ai_migration.py <new migration file>`. Other entity types, master circulars and notifications come in later batches.
+
 ## Building on it
 
 The project is set up to grow into a compliance tool. See [docs/EXTENDING.md](docs/EXTENDING.md) for adding entity types, regulators and data packs, swapping the applicability engine, and hooking compliance tasks onto new documents.

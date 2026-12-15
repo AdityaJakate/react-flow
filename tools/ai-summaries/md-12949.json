@@ -1,0 +1,154 @@
+{
+  "code": "md-12949",
+  "summary": [
+    "This direction sets how NBFCs manage liquidity and interest rate risk through an asset liability management (ALM) system run by the Board and an ALM committee.",
+    "It applies to deposit taking NBFCs, investment and credit companies, factors, MFIs, infrastructure finance companies, IDF-NBFCs and HFCs at all layers, and to CICs except the liquidity coverage chapter. Mortgage guarantee companies, P2P, account aggregators, standalone primary dealers, NOFHCs, Type I NBFCs and base layer NBFCs with customer interface and no public funds are left out.",
+    "NBFCs with assets of ₹100 crore or more must build the full liquidity risk framework: maturity buckets, mismatch limits, stress tests, a contingency funding plan, interest rate gap reports, quarterly website disclosure and two regular returns to RBI.",
+    "Deposit taking NBFCs, and non-deposit NBFCs with assets of ₹5000 crore or more, must also keep a liquidity coverage ratio of at least 100 percent, meaning enough high quality liquid assets to cover 30 days of stressed net cash outflows."
+  ],
+  "whatChanged": "The April 29, 2026 Scale Based Regulation amendment, from July 1, 2026, replaced one exclusion so that NBFCs holding a Type I NBFC registration are now outside these directions.",
+  "obligations": [
+    {
+      "title": "Set up an ALM committee under the Board",
+      "plain": "The Board is responsible for the ALM system and must set up an Asset Liability Management Committee headed by the CEO, MD or an Executive Director. The committee enforces Board limits and runs the liquidity strategy.",
+      "paras": ["8", "16", "17"],
+      "due": null,
+      "priority": "High",
+      "quote": "It shall also be the duty of the Board to set up an Asset Liability Management Committee (ALCO) headed by the CEO / MD or the Executive Director (ED)."
+    },
+    {
+      "title": "Frame a Board approved liquidity risk management framework",
+      "plain": "The framework should set risk tolerance, funding strategy, prudential limits, measurement and reporting, stress testing, a contingency funding plan and regular review of assumptions, with a cushion of unencumbered liquid assets.",
+      "paras": ["9", "21", "22"],
+      "due": null,
+      "priority": "High",
+      "quote": "The Board shall frame a liquidity risk management framework that ensures the maintenance of adequate liquidity, including a cushion of unencumbered, high quality liquid assets to withstand a range of stress events"
+    },
+    {
+      "title": "Approve limits on critical ratios and individual gaps",
+      "plain": "The Board approves internal limits for key liquidity ratios, and the Board or Management Committee approves limits on individual gaps in each maturity bucket for liquidity and interest rate risk.",
+      "paras": ["10", "11", "43", "52"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "The Board shall approve the internally defined limits for certain critical ratios used for liquidity risk management."
+    },
+    {
+      "title": "Build an MIS for timely liquidity information",
+      "plain": "Put in place a management information system that gives the Board and ALCO timely, forward looking liquidity information for the NBFC and its group, in normal and stress conditions.",
+      "paras": ["14"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "An NBFC shall put in place a Management Information System (MIS) that provides timely and forward-looking information on the liquidity position of the NBFC and the Group to the Board and ALCO"
+    },
+    {
+      "title": "Disclose liquidity risk on the website every quarter",
+      "plain": "Publish the liquidity risk information in Annex I on the website every quarter and include it in the notes to the annual accounts.",
+      "paras": ["15"],
+      "due": "Every quarter",
+      "priority": "High",
+      "quote": "An NBFC shall disclose, on a quarterly basis, the information specified in Annex-I, on its official website."
+    },
+    {
+      "title": "Keep internal controls and independent review of liquidity risk",
+      "plain": "Have internal controls, systems and procedures to follow the liquidity policies, and have an independent party review the liquidity risk process regularly.",
+      "paras": ["19"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "Management should ensure that an independent party regularly reviews and evaluates the various components of the NBFC’s liquidity risk management process."
+    },
+    {
+      "title": "Send the investment portfolio ALM policy note to RBI",
+      "plain": "Forward the Board or ALCO approved policy note on how the investment portfolio is treated for ALM, and any approved note on behavioural bucketing, to the RBI Department of Supervision regional office for the registered office.",
+      "paras": ["20", "54"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "The policy note recorded by the NBFCs on treatment of the investment portfolio for the purpose of ALM and approved by their Board / ALCO shall be forwarded to the Regional Office of the Department of Supervision (DoS) of the Reserve Bank"
+    },
+    {
+      "title": "Run regular liquidity stress tests",
+      "plain": "Stress test regularly for short and long, NBFC specific and market wide scenarios, alone and combined, designed around the NBFC's own business and funding risks.",
+      "paras": ["28"],
+      "due": null,
+      "priority": "High",
+      "quote": "An NBFC shall conduct stress tests on regular basis for a variety of short-term and protracted NBFC-specific and market-wide stress scenarios (individually and in combination)."
+    },
+    {
+      "title": "Keep a contingency funding plan",
+      "plain": "Prepare a plan for severe funding disruption that lists backup funding sources and amounts, when and how each step is triggered, and the lead time to draw each source.",
+      "paras": ["29"],
+      "due": null,
+      "priority": "High",
+      "quote": "An NBFC shall formulate a contingency funding plan (CFP) for responding to severe disruptions which may affect the NBFC’s ability to fund its activities in a timely manner and at a reasonable cost."
+    },
+    {
+      "title": "Diversify funding and manage collateral",
+      "plain": "Keep a funding strategy with varied sources and tenors, test the ability to raise funds quickly, and track which assets are free or pledged and where collateral sits.",
+      "paras": ["26", "27"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "An NBFC shall establish a funding strategy that provides effective diversification in the sources and tenor of funding."
+    },
+    {
+      "title": "Prepare a maturity profile in the set time buckets",
+      "plain": "Use the maturity ladder to place future cash flows in ten buckets from 1 to 7 days up to over 5 years, as in Annex II, and work out the surplus or gap in each.",
+      "paras": ["31", "32"],
+      "due": null,
+      "priority": "High",
+      "quote": "An NBFC shall adopt the maturity ladder approach as the standard tool for measuring and managing net funding requirements."
+    },
+    {
+      "title": "Keep short term mismatches within limits",
+      "plain": "Net cumulative negative mismatches in the Structural Liquidity Statement must not exceed 10 percent in the 1 to 7 day and 8 to 14 day buckets and 20 percent in the 15 to 30 day bucket, measured against cumulative outflows.",
+      "paras": ["39", "40"],
+      "due": null,
+      "priority": "High",
+      "quote": "The net cumulative negative mismatches in the Structural Liquidity Statement (SLS) (refer Annex IV) in the maturity buckets shall not exceed 10 per cent in the 1-7 days bucket, 10 per cent in 8-14 days bucket, and 20 per cent in 15-30 days bucket"
+    },
+    {
+      "title": "Measure interest rate risk with gap reports",
+      "plain": "Group rate sensitive assets, liabilities and off balance sheet items into the time buckets by residual maturity or next repricing, prepare the interest rate sensitivity statement, and set gap limits linked to assets or equity.",
+      "paras": ["47", "48", "49", "50", "52"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "An NBFC shall prepare the Gap Report by grouping rate sensitive liabilities, assets, and off-balance sheet positions into time buckets according to residual maturity or next repricing period, whichever is earlier."
+    },
+    {
+      "title": "File the ALM returns with RBI",
+      "plain": "Submit the Short Term Dynamic Liquidity return (DNBS04A) every quarter and the Structural Liquidity and Interest Rate Sensitivity return (DNBS04B) every month, on the timelines in the supervisory returns directions.",
+      "paras": ["57", "58"],
+      "due": "DNBS04A quarterly, DNBS04B monthly",
+      "priority": "High",
+      "quote": "(2) Structural Liquidity and Interest Rate Sensitivity return (DNBS04B) at monthly interval."
+    },
+    {
+      "title": "Keep a liquidity coverage ratio of at least 100 percent",
+      "plain": "Deposit taking NBFCs and non-deposit NBFCs of ₹5000 crore or more must hold enough unencumbered high quality liquid assets to cover 30 days of stressed net outflows. Using the buffer in stress must be reported to RBI at once with reasons and fixes.",
+      "paras": ["60", "62"],
+      "due": null,
+      "priority": "High",
+      "quote": "An NBFC shall maintain LCR of minimum 100 per cent (i.e., the stock of HQLA shall at least equal total net cash outflows) on an ongoing basis."
+    },
+    {
+      "title": "Manage liquid assets as a tested common pool",
+      "plain": "Keep high quality liquid assets free, under the liquidity function, not used as hedges or collateral, and sell or repo some of them now and then to test they can be sold.",
+      "paras": ["72", "73"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "An NBFC shall periodically monetize a proportion of assets through repo or outright sale to test the saleability of these assets and to minimize the risk of negative signalling during period of stress."
+    },
+    {
+      "title": "Disclose the liquidity coverage ratio every quarter",
+      "plain": "NBFCs covered by the LCR chapter must disclose their LCR every quarter, in line with the financial statements directions.",
+      "paras": ["78"],
+      "due": "Every quarter",
+      "priority": "Medium",
+      "quote": "An NBFC is required to disclose information on its LCR every quarter."
+    }
+  ],
+  "penalties": [
+    {
+      "text": "Penalties and proceedings for breaches of the older repealed ALM rules still apply as if those rules had not been repealed.",
+      "paras": ["80"]
+    }
+  ]
+}

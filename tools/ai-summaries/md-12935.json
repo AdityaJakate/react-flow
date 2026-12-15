@@ -1,0 +1,132 @@
+{
+  "code": "md-12935",
+  "summary": [
+    "This direction covers Mortgage Guarantee Companies (MGCs), which guarantee repayment of housing loans given by banks and housing finance companies.",
+    "An MGC needs RBI registration, at least 100 crore rupees of net owned fund, and at least 90 percent of its business or income from mortgage guarantees. It cannot take public deposits, raise external commercial borrowings or do insurance business.",
+    "It must keep capital adequacy of at least 10 percent, with Tier 1 at least 6 percent, and no single guarantee above 10 percent of its capital.",
+    "Each year it must put at least 40 percent of premium or 25 percent of profit, whichever is higher, into a Contingency Reserve, building it to at least 5 percent of guarantees outstanding.",
+    "It must pay invoked guarantees without demur, check the mortgage and property before guaranteeing a loan, and may not guarantee loans of its promoters or related parties.",
+    "Investments are limited to safe instruments, with at least 25 percent in Central and State Government securities."
+  ],
+  "whatChanged": "The March 10, 2026 amendment added a definition of owned fund that allows quarterly profits under conditions (paragraph 8(25)), and said the Tier 1 capital for the single borrower and group limits is taken from the latest audited or reviewed financial statements (paragraph 41).",
+  "obligations": [
+    {
+      "title": "Register and hold 100 crore rupees net owned fund",
+      "plain": "Start mortgage guarantee business only after getting RBI's certificate of registration and having net owned fund of at least 100 crore rupees.",
+      "paras": ["11", "23"],
+      "due": null,
+      "priority": "High",
+      "quote": "A MGC shall commence the business of providing mortgage guarantee after - obtaining a certificate of registration from the Reserve Bank; and having a net owned fund of ₹100 crore or such other higher amount, as the Reserve Bank may, by notification, specify."
+    },
+    {
+      "title": "No deposits, ECBs or insurance business",
+      "plain": "Do not accept public deposits, take external commercial borrowings or carry out insurance business. Other activities are limited to 10 percent of total assets.",
+      "paras": ["17", "19", "21", "22"],
+      "due": null,
+      "priority": "High",
+      "quote": "Acceptance of public deposits – A MGC shall not accept public deposits."
+    },
+    {
+      "title": "Capital adequacy of 10 percent, Tier 1 of 6 percent",
+      "plain": "Keep total capital at least 10 percent and Tier 1 capital at least 6 percent of risk weighted assets, with Tier 2 never above Tier 1.",
+      "paras": ["24", "25", "26"],
+      "due": null,
+      "priority": "High",
+      "quote": "A MGC shall maintain a capital adequacy ratio consisting of Tier 1 and Tier 2 capital which shall not be less than 10 per cent of its aggregate risk weighted assets of on balance sheet and of risk adjusted value of off-balance sheet items"
+    },
+    {
+      "title": "Single guarantee limit",
+      "plain": "Do not give any single guarantee larger than 10 percent of Tier 1 plus Tier 2 capital.",
+      "paras": ["29"],
+      "due": null,
+      "priority": "High",
+      "quote": "A single guarantee shall not exceed 10 per cent of the company's Tier 1 and Tier 2 capital."
+    },
+    {
+      "title": "Single borrower and group lending limits",
+      "plain": "Do not lend more than 15 percent of Tier 1 capital to one borrower or 25 percent to one group, and have a Board policy on these exposures.",
+      "paras": ["41", "42"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "(1) any single borrower exceeding 15 per cent of its Tier 1 capital; and (2) any single group of borrowers exceeding 25 per cent of its Tier 1 capital."
+    },
+    {
+      "title": "Build the Contingency Reserve every year",
+      "plain": "Each year move at least 40 percent of premium or 25 percent of profit, whichever is higher, to the Contingency Reserve, build it to 5 percent of outstanding guarantees, and keep each year's amount for seven years.",
+      "paras": ["44", "47", "48"],
+      "due": "Every accounting year",
+      "priority": "High",
+      "quote": "A MGC shall appropriate each year at least 40 per cent of the premium or fee earned during that accounting year or 25 per cent of the profit (after provisions and tax), whichever is higher, to the Contingency Reserve."
+    },
+    {
+      "title": "Use the Contingency Reserve only for guarantee losses",
+      "plain": "Use the reserve without RBI approval only to make good guarantee losses after other options are exhausted. Any other use needs RBI's prior approval.",
+      "paras": ["49"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "in all other cases of utilization, prior approval of Reserve Bank shall be obtained."
+    },
+    {
+      "title": "Provide for invoked guarantees and IBNR losses",
+      "plain": "Hold provisions for invoked guarantees net of recoverable value, and actuarial provisions for defaulted loans where the guarantee is not yet invoked.",
+      "paras": ["52", "53"],
+      "due": null,
+      "priority": "High",
+      "quote": "(2) A MGC shall hold provisions for losses in respect of such invoked guarantees pending recovery of assets."
+    },
+    {
+      "title": "Invest in permitted instruments only",
+      "plain": "Invest only in the listed safe instruments, keep at least 25 percent in Central and State Government securities, and buy only bonds and debt funds with at least minimum investment grade rating.",
+      "paras": ["59", "62", "65"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "A MGC shall hold not less than 25 per cent of its total investment portfolio in Central and State Government securities."
+    },
+    {
+      "title": "Pay invoked guarantees without demur",
+      "plain": "When a bank or housing finance company sends a demand after a trigger event, pay the guarantee amount without dispute.",
+      "paras": ["86", "87"],
+      "due": "On receiving the notice of demand",
+      "priority": "High",
+      "quote": "The MGC shall make good the guarantee liability without demur as and when a notice of demand for the payment of the guarantee liability in respect of the mortgage guarantee provided by it in favour of a bank or a housing finance company is received by it."
+    },
+    {
+      "title": "Check the loan and LTV before guaranteeing",
+      "plain": "Before guaranteeing, check the loan has a valid mortgage, title and permissions were verified, and the loan to value limit is kept: 80 percent above 20 lakh rupees, 90 percent up to 20 lakh rupees.",
+      "paras": ["89", "90"],
+      "due": null,
+      "priority": "High",
+      "quote": "However, for small value housing loans i.e housing loans up to ₹20 lakh (which get categorized as priority sector advances), LTV ratio should not exceed 90 per cent."
+    },
+    {
+      "title": "No referral commissions or related party guarantees",
+      "plain": "Do not pay commissions for referral business, and do not guarantee mortgages originated by promoters, related parties or companies where the MGC holds 5 percent or more.",
+      "paras": ["93", "94"],
+      "due": null,
+      "priority": "High",
+      "quote": "No commissions, rebates or inducements: A MGC shall not pay commissions, rebates, or other inducements for referral of mortgage guarantee business to any person."
+    },
+    {
+      "title": "Board policy and scheme for guarantees",
+      "plain": "Have the Board approve a guarantee policy covering fees and delegations, and a detailed scheme covering loan quality, cover limits, LTV, fees and recovery.",
+      "paras": ["97", "98"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "The Board of Directors of a MGC shall frame a policy for the company for providing mortgage guarantee to creditor institutions."
+    },
+    {
+      "title": "Keep a register of guarantees",
+      "plain": "Maintain a register with borrower, loan, property, security, instalment and guarantee details for every guarantee given.",
+      "paras": ["84"],
+      "due": null,
+      "priority": "Low",
+      "quote": "A MGC shall keep one or more registers in which shall be entered the particulars of guarantee provided by the company"
+    }
+  ],
+  "penalties": [
+    {
+      "text": "RBI may cancel the certificate of registration if the MGC stops the business, breaks a registration condition, fails to honour guarantee claims on time, does not follow RBI directions, or does not keep accounts or produce its books when asked.",
+      "paras": ["16"]
+    }
+  ]
+}

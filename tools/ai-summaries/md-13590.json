@@ -1,0 +1,162 @@
+{
+  "code": "md-13590",
+  "summary": [
+    "This direction sets how NBFCs and HFCs in the Upper and Middle Layers, and Base Layer NBFCs with assets of ₹500 crore and above, prevent, detect and report fraud.",
+    "Each NBFC needs a Board approved fraud risk policy, a special Board committee to monitor frauds, and a fair process before calling anyone a fraud: a show cause notice, at least 21 days to reply, and a reasoned order.",
+    "Upper and Middle Layer NBFCs must also run an early warning system that flags possible fraud in loans and other transactions.",
+    "Frauds go to the police immediately and to RBI in a Fraud Monitoring Return within 14 days of classification, while theft, burglary, dacoity and robbery go to RBI within seven days. HFCs report to the National Housing Bank instead."
+  ],
+  "whatChanged": null,
+  "obligations": [
+    {
+      "title": "Adopt a Board approved fraud risk management policy",
+      "plain": "The policy sets the roles of the Board, its committees and senior management and covers prevention, early detection, investigation, staff accountability, monitoring, recovery and reporting. Review it at least once every three years.",
+      "paras": ["5", "7"],
+      "due": "Review at least once in three years",
+      "priority": "High",
+      "quote": "The Applicable NBFC shall put in place a Board approved policy on Fraud Risk Management delineating roles and responsibilities of Board / Board Committees and Senior Management of the Applicable NBFC."
+    },
+    {
+      "title": "Follow natural justice before classifying anyone as fraud",
+      "plain": "Issue a detailed show cause notice, give at least 21 days to respond, examine the reply, and serve a reasoned order with the facts and reasons for the decision.",
+      "paras": ["6", "27", "28"],
+      "due": "At least 21 days to reply to the notice",
+      "priority": "High",
+      "quote": "The Applicable NBFC shall provide a reasonable time of not less than 21 days to the Persons / Entities on whom the SCN was served to respond to the said SCN."
+    },
+    {
+      "title": "Set up a special Board committee to monitor frauds",
+      "plain": "Form a committee of at least three Board members, including the CEO and two independent directors, headed by an independent director, to review frauds and root causes. Middle and Base Layer NBFCs may use a committee of executives instead.",
+      "paras": ["8"],
+      "due": null,
+      "priority": "High",
+      "quote": "The Applicable NBFC shall constitute a Committee of the Board to be known as ‘Special Committee of the Board for Monitoring and Follow-up of cases of Frauds’ (SCBMF) with a minimum of three members of the Board, consisting of the Chief Executive Officer (Managing Director where the Chief Executive Officer is not a whole-time director) and two Independent Directors."
+    },
+    {
+      "title": "Have a fraud risk structure, whistle blower process and senior owner",
+      "plain": "Senior management implements the policy and reviews frauds with the Board, whistle blower complaints on fraud are examined and closed, and a sufficiently senior official monitors and reports frauds.",
+      "paras": ["9", "10", "11"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "A sufficiently senior official shall be responsible for monitoring and reporting of frauds."
+    },
+    {
+      "title": "Disclose the year's fraud amount in the accounts",
+      "plain": "Show the amount of fraud reported during the year in the Notes to Accounts of the financial statements.",
+      "paras": ["12"],
+      "due": "Every annual financial statement",
+      "priority": "Medium",
+      "quote": "The Applicable NBFC shall disclose the amount related to fraud reported in the company for the year in its Financial Statements – Notes to Accounts."
+    },
+    {
+      "title": "Run an early warning system for fraud (Upper and Middle Layer)",
+      "plain": "Upper and Middle Layer NBFCs keep an early warning framework overseen by a Board committee, linked to core systems, covering loans and other transactions, validated and upgraded on an ongoing basis, and acting on alerts in time.",
+      "paras": ["13", "14", "15", "16", "17", "18", "21", "22"],
+      "due": null,
+      "priority": "High",
+      "quote": "NBFCs in the Upper Layer and Middle Layer (NBFCs - UL and ML) shall have a framework for Early Warning Signals (EWS) under the overall Fraud Risk Management Policy approved by the Board."
+    },
+    {
+      "title": "Investigate suspected fraud through an audit and check group accounts",
+      "plain": "Monitor accounts for signs of fraud, use an internal or external audit to investigate suspicion, have a policy on hiring external auditors, add audit clauses to loan agreements, and examine group company accounts with common promoters or directors.",
+      "paras": ["24", "25", "26", "27", "29"],
+      "due": null,
+      "priority": "High",
+      "quote": "In case where there is a suspicion / indication of wrongdoing or fraudulent activity, the Applicable NBFC shall use an external audit or an internal audit as per its Board approved Policy for further investigation in such accounts."
+    },
+    {
+      "title": "Examine staff accountability in every fraud case on time",
+      "plain": "Complete the staff accountability examination in all fraud cases within a set time. For top executives the Audit Committee leads it. Public sector NBFCs follow CVC guidelines and refer cases of ₹3 crore and above to the ABBFF.",
+      "paras": ["32", "33", "34"],
+      "due": null,
+      "priority": "High",
+      "quote": "The Applicable NBFC shall initiate and complete the examination of staff accountability in all fraud cases in a time-bound manner in accordance with its internal policy."
+    },
+    {
+      "title": "Report frauds to the police immediately",
+      "plain": "Report frauds to the State Police or other law enforcement agency immediately, and name nodal officers to coordinate. RBI advises reporting every fraud of ₹1 lakh or more.",
+      "paras": ["40", "41"],
+      "due": "Immediately",
+      "priority": "High",
+      "quote": "The Applicable NBFC shall immediately report the incidents of fraud to appropriate Law Enforcement Agencies (LEAs), viz. State Police Authorities, subject to applicable laws."
+    },
+    {
+      "title": "File the Fraud Monitoring Return within 14 days",
+      "plain": "File an FMR for each fraud of any amount within 14 days of classifying it, choose the right fraud category, send updates through FUA, and report frauds in unregulated group entities by email.",
+      "paras": ["42", "43", "45"],
+      "due": "Within 14 days of classification",
+      "priority": "High",
+      "quote": "The Applicable NBFC shall furnish FMR in individual fraud cases, irrespective of the amount involved, immediately but not later than 14 days from the date of classification of an incident / account as fraud."
+    },
+    {
+      "title": "Fix accountability for late reporting and report only those involved",
+      "plain": "Keep to the reporting timelines, fix staff accountability for delays, do not name uninvolved people in an FMR, and withdraw an FMR only with director level approval or on a court direction.",
+      "paras": ["46", "47", "48", "49"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "The Applicable NBFC must examine and fix staff accountability for delays in identification of fraud cases and in reporting to RBI."
+    },
+    {
+      "title": "Close fraud cases only when the conditions are met",
+      "plain": "Close a fraud case in the Closure Module once court or police cases are disposed of and staff accountability is done. Cases up to ₹25 lakh can be closed for reporting after three years in certain conditions. Keep details for auditors.",
+      "paras": ["50", "51", "52"],
+      "due": null,
+      "priority": "Low",
+      "quote": "In all closure cases of reported frauds, the Applicable NBFC shall maintain details of such cases for examination by auditors."
+    },
+    {
+      "title": "Legal audit of title deeds for loans of ₹1 crore and above",
+      "plain": "Periodically audit and re-verify the title deeds for every credit facility of ₹1 crore and above until the loan is fully repaid.",
+      "paras": ["53"],
+      "due": "Periodically until the loan is repaid",
+      "priority": "Medium",
+      "quote": "The Applicable NBFC shall subject the title deeds and other related title documents in respect of all credit facilities of ₹1 crore and above to periodic legal audit and re-verification, till the loan is fully repaid."
+    },
+    {
+      "title": "Finish the fraud check before selling a loan",
+      "plain": "Complete the fraud investigation before transferring a loan to another lender or an ARC, report any fraud to RBI before the sale, and keep reporting developments for accounts sold to ARCs.",
+      "paras": ["54"],
+      "due": "Before the sale",
+      "priority": "Medium",
+      "quote": "The Applicable NBFC shall complete the investigation from fraud angle before transferring the loan account / credit facility to other lenders / Asset Reconstruction Companies (ARCs)."
+    },
+    {
+      "title": "Cover fraud processes in internal audit",
+      "plain": "Internal audit covers how frauds are prevented, detected, classified, reported, closed and withdrawn, including delays, non-reporting, staff accountability and provisioning.",
+      "paras": ["56"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "Internal Audit in the Applicable NBFC shall cover controls and processes involved in prevention, detection, classification, monitoring, reporting, closure and withdrawal of fraud cases, as well as weaknesses observed in the critical processes in the fraud risk management framework of the Applicable NBFC, including delay in reporting, non-reporting, conduct of staff accountability examination and prudential provisioning."
+    },
+    {
+      "title": "Report theft, burglary, dacoity and robbery within seven days",
+      "plain": "Report each case, including attempts, to RBI's Fraud Monitoring Group in the RBR format within seven days, and file a quarterly RBR return within 15 days of quarter end.",
+      "paras": ["57", "58"],
+      "due": "Within 7 days; quarterly return within 15 days",
+      "priority": "High",
+      "quote": "The Applicable NBFC shall also submit a quarterly Return (RBR) on Robberies, Dacoities, Thefts and Burglaries to RBI using online portal, covering all such cases during the quarter. This shall be submitted within 15 days from the end of the quarter to which it relates."
+    }
+  ],
+  "penalties": [
+    {
+      "text": "Persons and entities classified and reported as fraud, and those associated with them, are barred from raising funds or getting new credit from RBI regulated entities for five years after full repayment or settlement.",
+      "paras": ["35"]
+    },
+    {
+      "text": "After the five year bar ends, a lender still decides for itself whether to lend to them.",
+      "paras": ["36"]
+    },
+    {
+      "text": "Former promoters and directors stay under the bar even after a resolution plan under IBC or RBI's framework, though the resolved entity itself does not.",
+      "paras": ["38", "39"]
+    },
+    {
+      "text": "Staff accountability must be fixed for delays in identifying and reporting frauds.",
+      "paras": ["46"]
+    },
+    {
+      "text": "Penalties and proceedings under the older repealed rules still apply as if those rules had not been repealed.",
+      "paras": ["60"]
+    }
+  ]
+}

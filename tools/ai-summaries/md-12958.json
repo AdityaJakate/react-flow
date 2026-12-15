@@ -1,0 +1,202 @@
+{
+  "code": "md-12958",
+  "summary": [
+    "This direction sets the rules for NBFCs that take public deposits: who may take them, for how long, how much, at what interest rate, and how they must be repaid and protected.",
+    "It applies to deposit taking NBFCs, deposit taking housing finance companies and government NBFCs. NBFCs and HFCs that take no public deposits are left out, but their Board must pass a resolution saying so within 30 days of each financial year.",
+    "Deposits need an investment grade rating, must run 12 to 60 months, may not exceed one and a half times net owned funds, and may not pay more than 12.5 per cent a year. At least 15 per cent of deposits must be kept in safe liquid assets under a floating charge for depositors.",
+    "Deposits cannot be repaid or lent against in the first three months except on death or emergencies, and an NBFC that fails to repay a deposit may not lend or invest until the default is cleared."
+  ],
+  "whatChanged": "From April 15, 2026 the rules on opening branches, appointing deposit agents and closing branches were moved to the Branch Authorisation Directions. Paragraphs 46 and 48 now point there, and paragraphs 47 and 49 were deleted.",
+  "obligations": [
+    {
+      "title": "Pass a yearly Board resolution if you take no public deposits",
+      "plain": "NBFCs and HFCs that neither take nor hold public deposits stay outside these rules only if the Board passes a resolution saying so within 30 days of the start of each financial year.",
+      "paras": ["3(2)"],
+      "due": "Within 30 days of each financial year start",
+      "priority": "Medium",
+      "quote": "Provided that the company shall pass in the meeting of its board of directors within thirty days of the commencement of the next financial year and each subsequent financial year, a resolution to the effect that the company has neither accepted public deposit nor would accept any public deposit during the year."
+    },
+    {
+      "title": "Keep at least 15 per cent of deposits in liquid assets",
+      "plain": "Hold unencumbered approved securities, with at least 10 per cent in securities and the rest in bank, SIDBI or NABARD deposits or bonds, worth at least 15 per cent of public deposits.",
+      "paras": ["10", "11"],
+      "due": null,
+      "priority": "High",
+      "quote": "Provided further that, the aggregate of the amount invested in unencumbered approved securities, term deposits and the bonds as aforesaid shall not be less than 15 per cent of public deposits."
+    },
+    {
+      "title": "Hold an investment grade rating and report changes",
+      "plain": "Get a fixed deposit rating of at least BBB minus every year, send it to RBI with the prudential norms return, and tell RBI in writing within 15 working days of any upgrade or downgrade.",
+      "paras": ["12", "13", "14"],
+      "due": "Within 15 working days of a rating change",
+      "priority": "High",
+      "quote": "No NBFC shall accept public deposit unless it has obtained minimum investment grade for fixed deposits from any one of the approved credit rating agencies at least once a year and a copy of the rating is sent to the Reserve Bank along with return on prudential norms."
+    },
+    {
+      "title": "Stop taking deposits if the rating falls below investment grade",
+      "plain": "Stop new deposits and renewals at once, let existing deposits run to maturity, and report to the RBI Regional Office within 15 working days.",
+      "paras": ["18"],
+      "due": "Report within 15 working days",
+      "priority": "High",
+      "quote": "with immediate effect, stop accepting fresh public deposits and renewing existing deposits;"
+    },
+    {
+      "title": "Take deposits only for 12 to 60 months and never on demand",
+      "plain": "Do not accept deposits repayable on demand, and accept or renew deposits only for more than 12 months and up to 60 months.",
+      "paras": ["15", "16"],
+      "due": null,
+      "priority": "High",
+      "quote": "No NBFC shall accept or renew any public deposit, unless such deposit is repayable after a period of twelve months but not later than sixty months from the date of acceptance or renewal thereof."
+    },
+    {
+      "title": "Keep deposits within one and a half times net owned funds",
+      "plain": "Only NBFCs meeting minimum NOF and all prudential norms may take deposits, up to 1.5 times NOF. Above the limit, take no new deposits until back within it, and never renew a matured deposit without the depositor's consent.",
+      "paras": ["17"],
+      "due": null,
+      "priority": "High",
+      "quote": "shall accept or renew public deposit, together with the amounts remaining outstanding in the books of the company as on the date of acceptance or renewal of such deposit, not exceeding one and one-half times of its NOF."
+    },
+    {
+      "title": "Pay no more than 12.5 per cent interest a year",
+      "plain": "Interest may be compounded no more often than monthly. NRI deposits must follow FEMA rules and the bank rate cap, for one to three years.",
+      "paras": ["19", "20"],
+      "due": null,
+      "priority": "High",
+      "quote": "No NBFC shall invite or accept or renew public deposit at a rate of interest exceeding twelve and half per cent per annum."
+    },
+    {
+      "title": "Cap broker payments on deposits",
+      "plain": "Pay brokers at most 2 per cent of the deposit collected as commission and 0.5 per cent as expense reimbursement against bills.",
+      "paras": ["21"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "brokerage, commission, incentive or any other benefit by whatever name called, in excess of two per cent of the deposit so collected; and"
+    },
+    {
+      "title": "Tell depositors about maturity 14 days ahead",
+      "plain": "Send each depositor the maturity details at least 14 days before the deposit matures.",
+      "paras": ["22"],
+      "due": "At least 14 days before maturity",
+      "priority": "Medium",
+      "quote": "It shall be the obligation of the NBFC to intimate the details of maturity of the deposit to the depositor at least 14 days before the date of maturity of the deposit."
+    },
+    {
+      "title": "Follow the rules for early renewal, overdue and frozen deposits",
+      "plain": "Early renewal for a higher rate cuts interest on the expired period by one point. Pay interest from the claim date if you fail to repay on maturity, and follow the set steps for deposits frozen by authorities.",
+      "paras": ["23", "24", "25", "26"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "Provided that where an NBFC fails to repay the deposit along with interest on maturity on the claim made by the depositor, the NBFC shall be liable to pay interest from the date of claim till the date of repayment at the rate as applicable to the deposit."
+    },
+    {
+      "title": "Use a full application form and verify new depositors",
+      "plain": "Take deposits only on a written form showing the rating, where to complain (NCLT and consumer forums), RBI's disclaimer, the depositor's own risk declaration and group exposures, and keep proof of how each new depositor was introduced.",
+      "paras": ["28", "29", "30"],
+      "due": null,
+      "priority": "High",
+      "quote": "Every NBFC shall obtain proper introduction of the new depositors before opening their accounts and accepting the deposits and keep on its record the evidence which it has relied upon for the purpose of such introduction."
+    },
+    {
+      "title": "Put the required details in every deposit advertisement",
+      "plain": "State the actual return, repayment mode, maturity, premature withdrawal rate, renewal terms, group exposures and that deposits are not insured. TV ads need RBI's disclaimer band, and without ads file a statement in lieu of advertisement each year.",
+      "paras": ["31", "32", "33", "34"],
+      "due": "Before taking deposits each financial year",
+      "priority": "Medium",
+      "quote": "that the deposits solicited by it are not insured."
+    },
+    {
+      "title": "Respect the three month lock-in on deposits",
+      "plain": "No loan against a deposit and no early repayment in the first three months, except on the depositor's death, tiny deposits in emergencies, or up to half the deposit or ₹5 lakh in emergencies (all of it for critical illness), without interest.",
+      "paras": ["35", "37"],
+      "due": null,
+      "priority": "High",
+      "quote": "No NBFC shall grant any loan against a public deposit or make premature repayment of a public deposit within a period of three months (lock-in period) from the date of its acceptance:"
+    },
+    {
+      "title": "Apply the set rates on early repayment and deposit loans",
+      "plain": "No interest if repaid between 3 and 6 months. After 6 months pay 2 per cent below the applicable rate. Loans against deposits are up to 75 per cent at 2 points above the deposit rate. Problem NBFCs are limited to ₹10,000.",
+      "paras": ["36", "38", "39", "40"],
+      "due": null,
+      "priority": "Medium",
+      "quote": "grant a loan up to 75 per cent of the amount of public deposit to a depositor after the expiry of three months from the date of deposit at a rate of interest two percentage points above the interest rate payable on the deposit."
+    },
+    {
+      "title": "Issue signed receipts and keep a deposit register for eight years",
+      "plain": "Give a signed receipt for every deposit. Keep registers at each branch and a consolidated one at the registered office, preserved for at least eight years. A central database needs quarterly updates sent to branches by the 10th day of the next quarter.",
+      "paras": ["41", "42", "43", "44", "45"],
+      "due": "Branch updates by the 10th day after each quarter",
+      "priority": "Medium",
+      "quote": "Every NBFC shall furnish to every depositor or his agent or group of joint depositors, a receipt for every amount received by the company by way of deposit."
+    },
+    {
+      "title": "Accept and acknowledge depositor nominations",
+      "plain": "Accept nominations in the Banking Companies (Nomination) Rules form, acknowledge each one in writing, and mark Nomination Registered on the receipt or passbook.",
+      "paras": ["50", "51", "52"],
+      "due": null,
+      "priority": "Low",
+      "quote": "Such acknowledgement shall be given to all the customers irrespective of whether the same is demanded by the customers."
+    },
+    {
+      "title": "Keep liquid assets in safe custody for depositors",
+      "plain": "Hold the securities in an SGL, gilt or demat account, lodge term deposits with a designated bank, tell the RBI Regional Office where, and withdraw them only to repay depositors with RBI approval.",
+      "paras": ["53", "54", "55", "56"],
+      "due": null,
+      "priority": "High",
+      "quote": "The securities mentioned in paragraph 53 above shall continue to be kept as specified therein for the benefit of the depositors and shall not be withdrawn or encashed or otherwise dealt with by the NBFC except for repayment to depositors with the prior approval of Reserve Bank:"
+    },
+    {
+      "title": "Keep full asset cover and a floating charge for depositors",
+      "plain": "Make sure assets always fully cover public deposits, tell RBI if they fall short, and register a floating charge on the liquid assets in favour of depositors through a trust deed.",
+      "paras": ["61"],
+      "due": null,
+      "priority": "High",
+      "quote": "In order to ensure protection of depositors’ interest, NBFC shall ensure that at all times there is full cover available for public deposits accepted by it."
+    },
+    {
+      "title": "Report unclaimed deposits and send audited accounts to RBI",
+      "plain": "The Board's report must show unclaimed or unpaid deposits, with repayment steps above ₹5 lakh. Send the audited balance sheet, profit and loss account and reports to RBI within 15 days of the general meeting.",
+      "paras": ["58", "59", "60"],
+      "due": "Within 15 days of the general meeting",
+      "priority": "Medium",
+      "quote": "Every NBFC accepting / holding public deposit shall deliver to the Reserve Bank an audited balance sheet as on the last date of each financial year and an audited profit and loss account in respect of that year as passed by the company in general meeting together with a copy of the report of the Board of Directors laid before the company in such meeting in terms of section 217(1) of the Companies Act, 1956 or the corresponding provision of Companies Act, 2013 within fifteen days of such meeting as also a copy of the report and the notes on accounts furnished by its Auditor."
+    },
+    {
+      "title": "Keep land and unquoted share investments within limits",
+      "plain": "Deposit taking ICCs may put at most 10 per cent of owned fund in land or buildings not for own use and 20 per cent in unquoted shares of outside companies, and must sell assets taken over for debts within three years if above the limits.",
+      "paras": ["63"],
+      "due": "Dispose of excess within 3 years",
+      "priority": "Medium",
+      "quote": "land or building, except for its own use, an amount exceeding ten per cent of its owned fund;"
+    },
+    {
+      "title": "Keep employee security deposits in a joint account",
+      "plain": "Hold security deposits from employees in a bank or post office account in joint names, and withdraw only with the employee's written consent.",
+      "paras": ["57"],
+      "due": null,
+      "priority": "Low",
+      "quote": "it shall not withdraw the amount without the consent in writing of the employee; and"
+    }
+  ],
+  "penalties": [
+    {
+      "text": "An NBFC that fails to repay any public deposit may not lend, invest or create any other asset while the default lasts.",
+      "paras": ["62"]
+    },
+    {
+      "text": "An NBFC that fails to repay matured deposits within five working days, or asks RBI for relief to avoid default, is treated as a problem NBFC with tighter repayment limits.",
+      "paras": ["7(13)", "38", "39"]
+    },
+    {
+      "text": "If the rating falls below investment grade, the NBFC must stop all new deposits and renewals at once.",
+      "paras": ["18"]
+    },
+    {
+      "text": "Non-compliance with these Directions invites penal action under the RBI Act, 1934.",
+      "paras": ["68"]
+    },
+    {
+      "text": "Penalties and proceedings under the older repealed rules still apply as if those rules had not been repealed.",
+      "paras": ["66"]
+    }
+  ]
+}
