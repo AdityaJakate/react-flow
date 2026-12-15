@@ -10,10 +10,12 @@ describe('request', () => {
   it('shows a clear message instead of a JSON error when a proxy sends an HTML error page', async () => {
     vi.useFakeTimers();
     vi.spyOn(globalThis, 'fetch').mockImplementation(async () => reply(NGINX_502, 502));
-    const p = request('/api/meta').catch((e) => e);
+    let err: unknown;
+    const p = request('/api/meta').catch((e: unknown) => { err = e; });
     await vi.runAllTimersAsync();
-    const err = await p;
+    await p;
     expect(err).toBeInstanceOf(ApiError);
+    if (!(err instanceof ApiError)) return;
     expect(err.message).toBe(SERVER_STARTING);
     expect(fetch).toHaveBeenCalledTimes(4);
   });
