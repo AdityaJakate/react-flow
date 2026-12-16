@@ -1,0 +1,45 @@
+{
+ "code": "nt-13244",
+ "summary": [
+  "This amends the risk weights for loans to high-quality infrastructure projects in the NBFC Capital Adequacy Directions, 2025 (Sr. no. 2(e) of the table in paragraph 18(1)).",
+  "A loan to a high-quality infrastructure project, as defined in the NBFC Concentration Risk Management amendment of 2026, gets a 75 per cent risk weight once the borrower has repaid at least 2 per cent of the sanctioned project debt.",
+  "It gets a 50 per cent risk weight once the borrower has repaid at least 5 per cent of the sanctioned project debt.",
+  "If a project later stops meeting the conditions, it goes back to the risk weights under Sr. no. 3(e) or (g). The repayment threshold is measured on sanctioned project debt, with any later or takeover debt on the same project added in.",
+  "It applies from April 1, 2026, or earlier if an NBFC adopts it in full. Exposures that would get a higher risk weight can keep the old one until the next review or renewal, or March 31, 2027, whichever is earlier."
+ ],
+ "whatChanged": "Loans to high-quality infrastructure projects get lower risk weights of 75 or 50 per cent once 2 or 5 per cent of the sanctioned project debt is repaid.",
+ "obligations": [
+  {
+   "title": "Apply the new infrastructure risk weights",
+   "plain": "Risk-weight loans to high-quality infrastructure projects at 75 per cent after 2 per cent repayment, and 50 per cent after 5 per cent repayment, of the sanctioned project debt.",
+   "paras": [
+    "3",
+    "18(1)"
+   ],
+   "due": "April 1, 2026",
+   "priority": "High",
+   "quote": "Sr. no. 2 (e) of the Table under paragraph 18(1) shall stand modified"
+  },
+  {
+   "title": "Start from April 1, 2026 or on full adoption",
+   "plain": "Apply the amendment from April 1, 2026, or from an earlier date if you adopt the Directions in full.",
+   "paras": [
+    "4"
+   ],
+   "due": "April 1, 2026",
+   "priority": "High",
+   "quote": "The Amendment Directions shall be applicable from April 1, 2026, or from an earlier date when these Directions are adopted by a NBFC in entirety."
+  },
+  {
+   "title": "Keep old lower risk weights only until the deadline",
+   "plain": "Where an exposure would now attract a higher risk weight, you can keep the old weight only until its next review or renewal, or March 31, 2027, whichever is earlier.",
+   "paras": [
+    "4"
+   ],
+   "due": "March 31, 2027",
+   "priority": "Medium",
+   "quote": "NBFCs can continue to maintain the extant risk weights till the next review / renewal or March 31, 2027, whichever is earlier."
+  }
+ ],
+ "penalties": []
+}

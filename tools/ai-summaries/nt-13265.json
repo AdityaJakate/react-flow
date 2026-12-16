@@ -1,0 +1,91 @@
+{
+ "code": "nt-13265",
+ "summary": [
+  "This amends the Prudential Norms on Capital Adequacy Directions, 2025 for scheduled banks, with immediate effect from January 9, 2026.",
+  "Paragraph 49 on claims on non-resident corporates is replaced. Risk weights still follow international ratings: 20% for AAA to AA, 50% for A, 100% for BBB to BB, 150% below BB and 100% for unrated claims.",
+  "A new mapping is added for claims on non-resident corporates that originate at an International Financial Services Centre (IFSC) and are rated by CareEdge Global IFSC Limited: 20% for AAA, 30% for AA, 50% for A, 100% for BBB and 150% for BB and below.",
+  "Unrated claims with banking system exposure above ₹200 crore get a 150% risk weight, as do claims above ₹100 crore that were rated earlier and are now unrated.",
+  "No unrated corporate claim may get a risk weight better than that of its sovereign of incorporation.",
+  "Paragraph 132 is replaced so that CareEdge Global IFSC Limited joins Fitch, Moody's and Standard & Poor's as an international agency whose ratings banks may use, for non-resident corporate exposures originating at an IFSC."
+ ],
+ "whatChanged": "CareEdge Global IFSC Limited is added as an accepted rating agency for IFSC-originated non-resident corporate claims, with its own risk weight table in paragraph 49.",
+ "obligations": [
+  {
+   "title": "Risk weight non-resident corporate claims by rating",
+   "plain": "Risk weight claims on non-resident corporates using the ratings of international rating agencies, as set out in Table 10.1.",
+   "paras": [
+    "3(1)",
+    "49"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The claims on non-resident corporates shall be risk weighted as under as per the ratings assigned by international rating agencies."
+  },
+  {
+   "title": "Use the CareEdge table for IFSC claims",
+   "plain": "For claims on non-resident corporates originating at an IFSC and rated by CareEdge Global IFSC Limited, use the risk weights in Table 10.2.",
+   "paras": [
+    "3(1)",
+    "49"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "claims on all non-resident corporates originating at International Financial Services Centre (IFSC) for which ratings are assigned by M/s CareEdge Global IFSC Limited"
+  },
+  {
+   "title": "Apply 150% to large unrated claims",
+   "plain": "Give a 150% risk weight to unrated claims where the banking system's aggregate exposure is above ₹200 crore.",
+   "paras": [
+    "3(1)",
+    "49"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Unrated claims having aggregate exposure from banking system of more than ₹200 crore shall attract a risk weight of 150 per cent."
+  },
+  {
+   "title": "Apply 150% to claims that lost their rating",
+   "plain": "Give a 150% risk weight to claims above ₹100 crore of banking system exposure that were rated earlier and are now unrated.",
+   "paras": [
+    "3(1)",
+    "49"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Claims with aggregate exposure from banking system of more than ₹100 crore which were rated earlier and subsequently have become unrated shall attract a risk weight of 150 per cent."
+  },
+  {
+   "title": "Keep unrated claims at or above the sovereign weight",
+   "plain": "Never give an unrated corporate claim a risk weight better than the one for its sovereign of incorporation.",
+   "paras": [
+    "3(1)",
+    "49"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "No claim on an unrated corporate shall be given a risk weight preferential to that assigned to its sovereign of incorporation."
+  },
+  {
+   "title": "Use ratings only from the listed agencies",
+   "plain": "Use international ratings only from CareEdge Global IFSC Limited (for IFSC-originated non-resident corporate exposures), Fitch, Moody's and Standard & Poor's.",
+   "paras": [
+    "3(2)",
+    "132"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "may also use the ratings of the following international credit rating agencies (arranged in alphabetical order) for the purposes of risk weighting its claims for capital adequacy purposes where specified"
+  },
+  {
+   "title": "Apply the changes now",
+   "plain": "The changes took effect immediately on January 9, 2026.",
+   "paras": [
+    "4"
+   ],
+   "due": "January 9, 2026",
+   "priority": "Medium",
+   "quote": "The above amendment shall come into force with immediate effect."
+  }
+ ],
+ "penalties": []
+}

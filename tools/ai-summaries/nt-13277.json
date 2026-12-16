@@ -1,0 +1,209 @@
+{
+ "code": "nt-13277",
+ "summary": [
+  "These are the Foreign Exchange Management (Export and Import of Goods and Services) Regulations, 2026, as amended up to November 2, 2026. They take effect from October 1, 2026 and replace the 2015 export regulations.",
+  "Exporters declare the full export value in the Export Declaration Form (EDF). Services exporters do so within 30 days of the month end, with deemed filing for resident individuals and for smaller receipts.",
+  "Export proceeds must be realised within nine months, or twelve months when invoiced or settled in rupees. AD banks may extend this, reduce the export value, and allow set-off and third party payments.",
+  "Entries up to ₹10 lakh in EDPMS and IDPMS can be closed on the exporter's or importer's own declaration.",
+  "No advance remittance is allowed for importing gold or silver. If an advance for imports is not repatriated, future advances need a standby LC or guarantee.",
+  "Exporters with proceeds unrealised for over a year after the due date can export only against full advance or an irrevocable LC.",
+  "AD banks must report in EDPMS, IDPMS and FETERS, keep an internal policy and SOP with fair charges and a grievance process, and publish it on their website."
+ ],
+ "whatChanged": "A single new framework for export, import and merchanting trade from October 1, 2026, with more powers for AD banks and simpler handling of small transactions.",
+ "obligations": [
+  {
+   "title": "Declare the full export value of goods",
+   "plain": "Give the specified authority an EDF with the full export value of goods at the time of export.",
+   "paras": [
+    "3(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An exporter of goods shall furnish to the specified authority, a declaration in the Export Declaration Form (EDF) specifying the amount representing the full export value of goods, at the time of export"
+  },
+  {
+   "title": "Declare services exports within 30 days",
+   "plain": "Submit the EDF for services within 30 days from the end of the month the invoice was raised.",
+   "paras": [
+    "3(2)"
+   ],
+   "due": "Within 30 days of the invoice month end",
+   "priority": "High",
+   "quote": "An exporter of services shall furnish to the specified authority, a declaration in EDF specifying the amount representing the full export value of services, within 30 days from the end of month in which invoice for services has been raised"
+  },
+  {
+   "title": "Check genuineness before crediting or debiting",
+   "plain": "Credit or debit an exporter's or importer's account only after checking the transaction is genuine.",
+   "paras": [
+    "4(2)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An Authorised Dealer shall make a credit or debit to the account of an exporter or an importer, for receipt of export or payment for import, only after having satisfied itself of the genuineness of the transaction"
+  },
+  {
+   "title": "Realise export proceeds on time",
+   "plain": "Realise and repatriate the full export value within the period set, nine months for most goods and services.",
+   "paras": [
+    "5(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The amount representing the full export value (or reduced export value in terms of Regulation 6 of these Regulations) of goods and services shall be realised (including by way of set off in terms of Regulation 7 of these Regulations) and repatriated by the exporter within the period specified below"
+  },
+  {
+   "title": "Monitor export realisation",
+   "plain": "AD banks keep systems to monitor and follow up with exporters so proceeds are realised on time.",
+   "paras": [
+    "5(2)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An Authorised Dealer shall put in place systems and processes to monitor and follow up with an exporter to realise export proceeds within the period specified above."
+  },
+  {
+   "title": "Follow up import payments",
+   "plain": "AD banks monitor IDPMS entries and follow up with importers to pay within the contract period.",
+   "paras": [
+    "9"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An Authorised Dealer shall monitor its IDPMS entries and follow up with the respective importer for making payment for its imports within the period specified in the underlying contract"
+  },
+  {
+   "title": "Route advances through the same AD bank",
+   "plain": "Route export advances and their realisation, and import advances and later payments, through the same AD bank unless both are told of a change.",
+   "paras": [
+    "10(1)",
+    "10(2)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An exporter shall, in case of advance receipt for export, route the advance amount, and realisation of export proceeds, if any, through the same Authorised Dealer."
+  },
+  {
+   "title": "Keep interest within the trade credit ceiling",
+   "plain": "Interest on export advances or delayed import payments must not exceed the trade credit all-in-cost ceiling.",
+   "paras": [
+    "10(4)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An exporter, or an importer, as the case may be, shall ensure that interest payable, if any, on advance payment received for export, or on delayed payment for imports, shall not exceed the all-in-cost ceiling of trade credit"
+  },
+  {
+   "title": "Allow no advance for gold or silver imports",
+   "plain": "Do not permit advance remittance for importing gold or silver.",
+   "paras": [
+    "11"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "no advance remittance shall be permitted by an Authorised Dealer for the import of gold or silver."
+  },
+  {
+   "title": "Repatriate advances when imports fail",
+   "plain": "If goods are not imported within the contract period, repatriate the advance paid.",
+   "paras": [
+    "12(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Where an importer is unable to import within the contract period, or the extended period, the importer shall repatriate the advance payment made, if any."
+  },
+  {
+   "title": "Export only against advance after long delays",
+   "plain": "An exporter with proceeds unrealised over a year past the due date may export only against full advance or an irrevocable LC.",
+   "paras": [
+    "13"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "the exporter shall undertake further exports only against receipt of full advance or an irrevocable Letter of Credit."
+  },
+  {
+   "title": "Keep merchanting trade legs within six months",
+   "plain": "Keep the gap between outward and inward remittance in a merchanting trade within six months, unless extended.",
+   "paras": [
+    "16(1)(a)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "the period between the outward remittance and inward remittance or vice versa does not exceed six months"
+  },
+  {
+   "title": "Enter EDF details in EDPMS within five days",
+   "plain": "Enter EDF details from non-EDI ports and for services in EDPMS within five working days of receipt.",
+   "paras": [
+    "18(1)(a)",
+    "18(1)(b)"
+   ],
+   "due": "Within 5 working days of receipt",
+   "priority": "High",
+   "quote": "shall enter details of EDF (of its customers) as received from non-EDI (Electronic Data Interchange) port in EDPMS within five working days of receipt of EDF."
+  },
+  {
+   "title": "Mark off entries once settled",
+   "plain": "Mark off export entries after realisation and import entries after payment.",
+   "paras": [
+    "18(1)(g)",
+    "18(1)(h)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "shall in the case of an export, mark-off the entry in EDPMS after ensuring that the export value has been realised."
+  },
+  {
+   "title": "Report trade transactions in FETERS",
+   "plain": "Report all foreign trade transactions in FETERS as RBI guidelines require.",
+   "paras": [
+    "18(2)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An Authorised Dealer shall report all foreign trade transactions in Foreign Exchange Transaction Electronic Reporting System (FETERS) in terms of extant guidelines issued by the Reserve Bank from time to time."
+  },
+  {
+   "title": "Set an internal policy and SOP",
+   "plain": "Put in place a documented internal policy and SOP for export, import and merchanting trade transactions and their reporting.",
+   "paras": [
+    "19(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An Authorised Dealer shall put in place a separate, comprehensive, well-documented internal policy and SOP, for handling transactions (including the reporting thereof) related to export and import of goods and services as well as MTT, in accordance with the Act, and Rules, Regulations and Directions issued thereunder."
+  },
+  {
+   "title": "Provide a grievance and appeal route",
+   "plain": "The policy must include an escalation process for complaints and an appeal handled at a higher level.",
+   "paras": [
+    "19(2)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The policy and SOP shall also have an escalation process for handling customer grievances and an appeal mechanism wherein the appeal is handled at a higher internal level."
+  },
+  {
+   "title": "Keep charges fair and charge no penalty",
+   "plain": "Keep charges reasonable, and do not charge customers any penalty for their regulatory delay or violation.",
+   "paras": [
+    "19(3)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An Authorised Dealer shall not levy any charges or penalty on its constituent (exporter or importer or merchant trader) for any regulatory delay/violation by the constituent."
+  },
+  {
+   "title": "Publish the policy on your website",
+   "plain": "Disclose the policy and the main features of the SOP on the website.",
+   "paras": [
+    "19(4)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An Authorised Dealer shall disclose policy and the main features of the SOP on its website."
+  }
+ ],
+ "penalties": []
+}

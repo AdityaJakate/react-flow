@@ -1,0 +1,94 @@
+{
+ "code": "nt-13269",
+ "summary": [
+  "These are the Foreign Exchange Management (Guarantees) Regulations, 2026, dated January 6, 2026. They replace the earlier guarantee regulations of May 3, 2000.",
+  "A person resident in India may be a party to a guarantee where another party is a person resident outside India only in line with these regulations.",
+  "Guarantees by an AD bank's branch abroad or in an IFSC (unless a party is resident in India), Irrevocable Payment Commitments for registered FPIs, and guarantees under the Overseas Investment Regulations are exempt.",
+  "A resident may act as surety or principal debtor if the underlying deal is allowed and the two parties could lend to and borrow from each other, with some exceptions.",
+  "Guarantees must be reported each quarter to an AD bank within fifteen days of the quarter end, covering issue, changes and invocation. AD banks pass the returns to RBI within thirty days.",
+  "Late reporting carries a Late Submission Fee of ₹7500 plus 0.025% of the amount for each year of delay."
+ ],
+ "whatChanged": "New regulations for guarantees involving persons resident outside India, with quarterly reporting through AD banks and a fee for late reporting.",
+ "obligations": [
+  {
+   "title": "Be a party only as the regulations allow",
+   "plain": "Do not be a principal debtor, surety or creditor in a guarantee with a person resident outside India except as these regulations allow.",
+   "paras": [
+    "3"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "no person resident in India shall, except in accordance with these regulations, be a party (principal debtor, surety or a creditor) to a guarantee where any of the other parties to the guarantee is a person resident outside India."
+  },
+  {
+   "title": "Check the underlying deal is allowed",
+   "plain": "Before acting as surety or principal debtor, confirm the underlying transaction is not prohibited under FEMA.",
+   "paras": [
+    "5(a)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "the underlying transaction for which the guarantee is being given or arranged is not prohibited under the Act or rules or regulations or directions issued under the Act"
+  },
+  {
+   "title": "Check the creditor's underlying deal",
+   "plain": "As a creditor where both principal debtor and surety are abroad, make sure the underlying transaction is allowed.",
+   "paras": [
+    "6"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "where the principal debtor and surety both are persons resident outside India, the creditor shall ensure that the underlying transaction is not prohibited under the Act, or rules or regulations or directions issued under the Act."
+  },
+  {
+   "title": "Report the issue, changes and invocation",
+   "plain": "Report the issue of a guarantee, any later change in amount, period or pre-closure, and any invocation.",
+   "paras": [
+    "7(1)",
+    "7(2)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The person having the obligation to report the guarantee shall report, (a) issuance of guarantee, (b) any subsequent change in guarantee terms, namely - guarantee amount, extension of period or pre-closure, and (c) invocation of guarantee, if any"
+  },
+  {
+   "title": "Report to an AD bank each quarter",
+   "plain": "Send the report to an AD bank within fifteen calendar days after each quarter ends.",
+   "paras": [
+    "7(3)"
+   ],
+   "due": "Within 15 calendar days of each quarter end",
+   "priority": "High",
+   "quote": "Reporting, as provided in sub-regulations (1) and (2), shall be made to an authorised dealer bank on a quarterly basis within fifteen calendar days from the end of the respective quarter for onward submission to the Reserve Bank of India."
+  },
+  {
+   "title": "AD banks: submit the returns to RBI",
+   "plain": "AD banks send the returns they receive to RBI in the advised format within thirty calendar days after each quarter ends.",
+   "paras": [
+    "7(4)"
+   ],
+   "due": "Within 30 calendar days of each quarter end",
+   "priority": "High",
+   "quote": "An authorised dealer bank shall submit the returns received under this regulation to the Reserve Bank of India in the manner and format advised for this purpose within thirty calendar days from the end of the respective quarter."
+  },
+  {
+   "title": "Pay the fee for late reporting",
+   "plain": "If reporting is late, report with the Late Submission Fee, or pay the fee where the report was already filed late.",
+   "paras": [
+    "8(1)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A person resident in India who does not meet its reporting obligations, as specified under sub-regulation (3) of regulation 7, may do such reporting along with Late Submission Fee or make payment of Late Submission Fee where such reporting has been done with a delay."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "A person resident in India who misses the quarterly reporting deadline pays a Late Submission Fee of ₹7500 plus 0.025% of the amount involved for each year of delay, rounded up to the nearest hundred.",
+   "paras": [
+    "8(1)",
+    "8(2)"
+   ]
+  }
+ ]
+}

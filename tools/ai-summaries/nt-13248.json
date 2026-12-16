@@ -1,0 +1,62 @@
+{
+ "code": "nt-13248",
+ "summary": [
+  "Prepaid Payment Instrument (PPI) issuers must now file two returns on RBI's CIMS portal.",
+  "The monthly PPI Statistics return (R100) moves to CIMS from the December 2025 reporting period.",
+  "The quarterly PPI Customer Grievances return (R360) moves to CIMS from the December 2025 quarter.",
+  "Monthly returns are due by the 7th of the next month, and quarterly returns by the 10th of the month after the quarter.",
+  "Each entity's Admin User must create logins for the staff who file. Not following the instruction can lead to penal action."
+ ],
+ "whatChanged": "The PPI Statistics (R100) and PPI Customer Grievances (R360) returns move to CIMS from December 2025.",
+ "obligations": [
+  {
+   "title": "File PPI returns on CIMS",
+   "plain": "File the monthly PPI Statistics return from December 2025 and the quarterly PPI Customer Grievances return from the December 2025 quarter on CIMS.",
+   "paras": [
+    "1",
+    "2"
+   ],
+   "due": "January 7, 2026",
+   "priority": "High",
+   "quote": "Accordingly, you are advised to submit the PPI Statistics return for the reporting period December 2025 onwards and the PPI Customer Grievances return for the reporting quarter December 2025 onwards, on the CIMS portal"
+  },
+  {
+   "title": "Create user logins through the Admin User",
+   "plain": "Have your entity's Admin User create CIMS logins for the users who will submit these two returns.",
+   "paras": [
+    "3"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The login credentials for the users who will be submitting these two returns need to be created by the Admin Users of the respective entity."
+  },
+  {
+   "title": "File monthly returns by the 7th",
+   "plain": "Submit each monthly return by the 7th of the following month.",
+   "paras": [
+    "4"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "As per the extant practice, the returns for every month should be submitted by the 7th of the succeeding month (i.e. return for December 2025 should be submitted by January 07, 2026)."
+  },
+  {
+   "title": "File quarterly returns by the 10th",
+   "plain": "Submit each quarterly return by the 10th of the month after the quarter ends.",
+   "paras": [
+    "4"
+   ],
+   "due": "January 10, 2026",
+   "priority": "High",
+   "quote": "Further, the returns for every quarter should be submitted by the 10th of the succeeding month (i.e. return for December 2025 quarter should be submitted by January 10, 2026)."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "Not complying with this instruction makes the entity liable to penal action.",
+   "paras": [
+    "4"
+   ]
+  }
+ ]
+}

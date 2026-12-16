@@ -1,0 +1,52 @@
+{
+ "code": "nt-13246",
+ "summary": [
+  "MTSS Overseas Principals must now file the monthly MTSS Business return (code R103) on RBI's CIMS portal.",
+  "Filing on CIMS starts with the reporting period of December 2025.",
+  "Each entity's Admin User, already created in CIMS, must set up logins for the staff who will file the return.",
+  "Each month's return is due by the 7th of the next month, so the December 2025 return was due by January 7, 2026.",
+  "Not following the instruction can lead to penal action under the Payment and Settlement Systems Act, 2007."
+ ],
+ "whatChanged": "The monthly MTSS Business return (R103) moves to CIMS from the December 2025 reporting period.",
+ "obligations": [
+  {
+   "title": "File the MTSS Business return on CIMS",
+   "plain": "File the monthly MTSS Business return (R103) on the CIMS portal from the December 2025 reporting period, following the reporting guidelines.",
+   "paras": [
+    "1",
+    "2"
+   ],
+   "due": "January 7, 2026",
+   "priority": "High",
+   "quote": "for the reporting period December 2025 onwards as per the reporting guidelines."
+  },
+  {
+   "title": "Create user logins through the Admin User",
+   "plain": "Have your entity's Admin User create CIMS login credentials for the users who will submit the return.",
+   "paras": [
+    "3"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The login credentials for the users who will be submitting this return need to be created by the Admin Users of the respective entity."
+  },
+  {
+   "title": "File each month's return by the 7th",
+   "plain": "Submit each month's return by the 7th of the following month.",
+   "paras": [
+    "4"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "As per the extant practice, the returns for every month should be submitted by the 7th of the succeeding month (i.e. return for December 2025 should be submitted by January 07, 2026)."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "Not complying with this instruction makes the entity liable to penal action.",
+   "paras": [
+    "4"
+   ]
+  }
+ ]
+}

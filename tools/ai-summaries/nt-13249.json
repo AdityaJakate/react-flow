@@ -1,0 +1,287 @@
+{
+ "code": "nt-13249",
+ "summary": [
+  "This rewrites the rules on lending to related parties in the Credit Risk Management Directions, 2025, from April 1, 2026, or earlier if a bank adopts them in full.",
+  "It adds definitions of related person, related party, reciprocally related person, specified employees, promoter, KMP and the Committee on lending to related parties.",
+  "The Board-approved credit risk policy must cover related party lending, with aggregate limits, sub-limits, safeguards, provisions for specified employees and a whistleblowing route.",
+  "Loans to promoters, their relatives and shareholders holding 10 per cent or more, and entities they control, are barred. Director loan restrictions now also cover spouses and dependent children.",
+  "Related party loans above a materiality threshold of at most ₹25 crore, ₹10 crore or ₹5 crore, depending on asset size, need Board or committee sanction. Interested people must recuse themselves.",
+  "Banks must keep a list of related persons and their loans, report specified employee loans to the Board yearly, have internal auditors review quarterly, and report deviations to the Audit Committee.",
+  "New paragraph 15A sets out cases where the Section 20 ban on loans to directors does not apply, such as loans made before a director joined, loans against deposits and fully cash-secured non-fund facilities.",
+  "Non-conforming existing loans can run off until maturity but cannot be renewed or enhanced. Breaches can lead to penalties and other enforcement action."
+ ],
+ "whatChanged": "Related party lending rules are replaced with a new Section B.1 (paragraphs 42A to 42T), new definitions and a new paragraph 15A on exceptions to the Section 20 ban on director loans.",
+ "obligations": [
+  {
+   "title": "Adopt a Board-approved credit risk policy covering related party lending",
+   "plain": "Put in place a Board-approved Credit Risk Management policy that covers lending to related parties along with the other listed areas.",
+   "paras": [
+    "3(2)",
+    "5"
+   ],
+   "due": "April 1, 2026",
+   "priority": "High",
+   "quote": "A bank shall put in place a comprehensive Board approved policy on Credit Risk Management."
+  },
+  {
+   "title": "Make the Board responsible for related party lending controls",
+   "plain": "The Board must ensure mechanisms exist to implement the related party lending policy.",
+   "paras": [
+    "3(4)",
+    "42B"
+   ],
+   "due": "April 1, 2026",
+   "priority": "High",
+   "quote": "42B. The Board shall have the overall responsibility of ensuring that suitable mechanisms are put in place for implementation of the policy on lending to related parties by the bank."
+  },
+  {
+   "title": "Add safeguards for related party lending to the credit policy",
+   "plain": "Include specific provisions on lending to related parties, with extra safeguards against its risks.",
+   "paras": [
+    "3(4)",
+    "42C"
+   ],
+   "due": "April 1, 2026",
+   "priority": "High",
+   "quote": "The policy shall prescribe, inter alia, additional safeguards to address the risks emanating from lending to related parties."
+  },
+  {
+   "title": "Cover lending to specified employees in the policy",
+   "plain": "Add specific provisions for lending to specified employees and their relatives.",
+   "paras": [
+    "3(4)",
+    "42D"
+   ],
+   "due": "April 1, 2026",
+   "priority": "Medium",
+   "quote": "The policy shall also have specific provisions for lending to ’specified employees’ of the bank and their relatives."
+  },
+  {
+   "title": "Let staff raise concerns about related party loans",
+   "plain": "Use the whistleblowing mechanism so employees can raise concerns about questionable related party loans confidentially and without reprisal.",
+   "paras": [
+    "3(4)",
+    "42E"
+   ],
+   "due": "April 1, 2026",
+   "priority": "Medium",
+   "quote": "Further, the policy shall, as a part of the whistleblowing mechanism, encourage employees to communicate confidentially and without the risk of reprisal, legitimate concerns, if any, about irregular, unethical, or questionable loans to related parties"
+  },
+  {
+   "title": "Set limits for related party loans",
+   "plain": "Set aggregate limits for related party loans, with sub-limits for a single related party and a group, within RBI's exposure limits.",
+   "paras": [
+    "3(4)",
+    "42F"
+   ],
+   "due": "April 1, 2026",
+   "priority": "High",
+   "quote": "The policy shall specify aggregate limits for loans towards related parties."
+  },
+  {
+   "title": "Apply director loan restrictions to spouses and dependent children",
+   "plain": "Apply the director loan restrictions to the spouse and minor or dependent children of directors.",
+   "paras": [
+    "3(4)",
+    "42G"
+   ],
+   "due": "April 1, 2026",
+   "priority": "High",
+   "quote": "Provisions of paragraph 14 in Chapter IV shall also apply to grant of loans and advances to spouse and minor/ dependent children of the directors of banks."
+  },
+  {
+   "title": "Lend to directors' spouses only on commercial terms",
+   "plain": "A loan to a director's spouse with independent income must follow standard credit norms, on commercial, arm's-length terms.",
+   "paras": [
+    "3(4)",
+    "42G"
+   ],
+   "due": "April 1, 2026",
+   "priority": "Medium",
+   "quote": "Such facility should be extended on commercial terms, conforming to arms-length principle."
+  },
+  {
+   "title": "Do not lend to promoters or large shareholders",
+   "plain": "Have no exposure, including equity or debt investments, to promoters, their relatives, 10 per cent shareholders, or entities they control or significantly influence.",
+   "paras": [
+    "3(4)",
+    "42H"
+   ],
+   "due": "April 1, 2026",
+   "priority": "High",
+   "quote": "a bank shall not have any exposure (including investments in the equity / debt capital instruments) to its promoters and their relatives"
+  },
+  {
+   "title": "Set a materiality threshold for related party loans",
+   "plain": "Set a materiality threshold in the credit policy for related party loans, no higher than the ceiling for your asset size.",
+   "paras": [
+    "3(4)",
+    "42I"
+   ],
+   "due": "April 1, 2026",
+   "priority": "High",
+   "quote": "shall be subject to a materiality threshold as per the credit policy"
+  },
+  {
+   "title": "Get Board or committee sanction above the threshold",
+   "plain": "Have the Board or the Committee on Lending to Related Parties sanction every related party loan above the materiality threshold.",
+   "paras": [
+    "3(4)",
+    "42K"
+   ],
+   "due": "April 1, 2026",
+   "priority": "High",
+   "quote": "All loans above the prescribed materiality threshold shall be sanctioned either by the Board or by the ‘Committee on Lending to Related Parties’ of the bank."
+  },
+  {
+   "title": "Make interested people step out of decisions",
+   "plain": "Directors, KMP and specified employees must recuse themselves from decisions on loans or arrangements involving themselves or their related parties.",
+   "paras": [
+    "3(4)",
+    "42L"
+   ],
+   "due": "April 1, 2026",
+   "priority": "High",
+   "quote": "Directors, KMP, or ‘specified employees’ shall recuse themselves from deliberations and decision on loan proposals, or contracts and arrangements, involving themselves or their related parties."
+  },
+  {
+   "title": "Keep an updated list of related persons and their loans",
+   "plain": "Maintain and periodically update the list of related persons, their related parties and loans sanctioned to them.",
+   "paras": [
+    "3(4)",
+    "42M"
+   ],
+   "due": "April 1, 2026",
+   "priority": "High",
+   "quote": "A bank shall put in place a suitable mechanism for maintaining and periodically updating the list of all the related persons, and the related parties thereof, as well as the loans sanctioned by the bank to such related persons and related parties."
+  },
+  {
+   "title": "Report specified employee loans to the Board every year",
+   "plain": "Report credit facilities to specified employees and their relatives to the Board annually.",
+   "paras": [
+    "3(4)",
+    "42N"
+   ],
+   "due": "April 1, 2026",
+   "priority": "Medium",
+   "quote": "Credit facilities sanctioned to 'specified employees’ and their relatives shall be reported to the Board on an annual basis."
+  },
+  {
+   "title": "Have internal auditors review related party lending every quarter",
+   "plain": "Internal auditors must review compliance with related party lending rules at least quarterly.",
+   "paras": [
+    "3(4)",
+    "42O"
+   ],
+   "due": "April 1, 2026",
+   "priority": "Medium",
+   "quote": "Periodic reviews shall be conducted at quarterly or shorter intervals by internal auditors"
+  },
+  {
+   "title": "Report policy deviations to the Audit Committee",
+   "plain": "Report every deviation from the related party lending policy, with reasons, to the Audit Committee of the Board.",
+   "paras": [
+    "3(4)",
+    "42P"
+   ],
+   "due": "April 1, 2026",
+   "priority": "Medium",
+   "quote": "Any deviation from the policy relating to lending to related parties and reasons therefor shall be reported to the Audit Committee of the Board."
+  },
+  {
+   "title": "Treat workarounds as related party lending",
+   "plain": "Any structure, reciprocal lending or quid pro quo arrangement built to get around these rules is treated as lending to a related party.",
+   "paras": [
+    "3(4)",
+    "42Q"
+   ],
+   "due": "April 1, 2026",
+   "priority": "High",
+   "quote": "Any product, entity or structure formed with the objective of circumventing these Directions through various means, such as reciprocal lending or quid pro quo arrangements, and identified as such by the auditors of the bank or by the supervisory authority and investigating agencies shall always be treated as lending to related party."
+  },
+  {
+   "title": "Keep following SEBI listing rules if listed",
+   "plain": "Listed entities must keep complying with SEBI's Listing Obligations and Disclosure Requirements Regulations as well.",
+   "paras": [
+    "3(4)",
+    "42R"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "listed banks shall continue to comply with the applicable provisions of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended from time to time."
+  },
+  {
+   "title": "Do not lend where a parent board director has an interest",
+   "plain": "Indian branches of banks headquartered abroad must not lend to an Indian firm or company in which a director on the parent bank's board has an interest.",
+   "paras": [
+    "3(3)",
+    "15A"
+   ],
+   "due": "April 1, 2026",
+   "priority": "High",
+   "quote": "Accordingly, a foreign bank branch in India shall not lend to a firm / company in India, if a director in the foreign bank’s Board abroad has an interest in the firm / company"
+  },
+  {
+   "title": "Do not renew or enhance loans made before a director joined",
+   "plain": "For a loan to a company made before its interested director joined the Board, do not renew, enhance or change it until the director leaves either board.",
+   "paras": [
+    "3(3)",
+    "15A"
+   ],
+   "due": "April 1, 2026",
+   "priority": "High",
+   "quote": "Provided that, till the director relinquishes the directorship of either the bank or the company, the bank shall not further renew such a facility on or after its contracted maturity or renewal date; enhance the limit; or change any of the terms of the facility before its maturity."
+  },
+  {
+   "title": "Charge directors at least the employee rate",
+   "plain": "Interest on permitted personal loans to directors must be no lower than the rate charged to employees.",
+   "paras": [
+    "3(3)",
+    "15A"
+   ],
+   "due": "April 1, 2026",
+   "priority": "Medium",
+   "quote": "The interest rate charged on all such loans shall not be lower than the rate charged to the employees."
+  },
+  {
+   "title": "Fully cash-collateralise non-fund facilities for directors",
+   "plain": "Non-fund based facilities for a director or their related party must be fully secured by cash collateral, except for derivative exposures.",
+   "paras": [
+    "3(3)",
+    "15A"
+   ],
+   "due": "April 1, 2026",
+   "priority": "High",
+   "quote": "provided that all such facilities shall be fully secured by cash collateral of equivalent or higher value."
+  },
+  {
+   "title": "Apply the related party rules from April 1, 2026",
+   "plain": "Apply the amendments from April 1, 2026, or earlier if you adopt them in full.",
+   "paras": [
+    "4"
+   ],
+   "due": "April 1, 2026",
+   "priority": "High",
+   "quote": "The above amendments shall come into force from April 1, 2026."
+  },
+  {
+   "title": "Let non-conforming loans run off without renewal",
+   "plain": "Existing related party loans that do not conform can run until maturity, but cannot be renewed, reviewed or enhanced unless they comply.",
+   "paras": [
+    "4"
+   ],
+   "due": "April 1, 2026",
+   "priority": "High",
+   "quote": "However, bank shall not renew/review such loans/ limits after their expiry on same or different terms, even if such renewal is provided in the contract, or enhance the limits sanctioned prior to the date of these Amendment Directions coming into force, unless they are in compliance with amendments issued vide these Amendment Directions."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "Breaking or getting around the related party lending rules can lead to supervisory and enforcement action, including monetary penalties, full provisioning, staff accountability exercises, forensic audits and restrictions.",
+   "paras": [
+    "3(4)",
+    "42T"
+   ]
+  }
+ ]
+}

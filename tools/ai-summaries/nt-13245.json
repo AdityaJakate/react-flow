@@ -1,0 +1,96 @@
+{
+ "code": "nt-13245",
+ "summary": [
+  "This adds a proviso to paragraph 4(4) of the NBFC Concentration Risk Management Directions, 2025, defining 'high-quality infrastructure projects'.",
+  "A project qualifies only if it meets all six criteria: at least one year of operations after the commercial operations date without breaching material covenants, and the exposure classed as standard.",
+  "The borrower's revenue must come from a concession or contract with a government, public sector entity or statutory or regulatory body, with those rights protected for the whole period.",
+  "Lenders must have strong protection: an escrow or Trust and Retention Account, a pari-passu charge on all assets, and protection on early termination such as step-in rights.",
+  "The borrower must have enough funding arrangements for working capital, and must be barred from taking on more debt or encumbering the project's cash flows and assets without the lenders' consent.",
+  "It applies when the NBFC implements the 2026 Capital Adequacy amendment, or from April 1, 2026, whichever is earlier. Such loans can then get lower risk weights."
+ ],
+ "whatChanged": "NBFC directions now define 'high-quality infrastructure projects' through six criteria, which feed the lower risk weights in the Capital Adequacy amendment.",
+ "obligations": [
+  {
+   "title": "Classify loans as high-quality infrastructure projects only when all criteria are met",
+   "plain": "Treat infrastructure lending as lending to high-quality infrastructure projects only if the project meets every criterion in the new proviso.",
+   "paras": [
+    "3(1)",
+    "4(4)"
+   ],
+   "due": "April 1, 2026",
+   "priority": "High",
+   "quote": "Provided that infrastructure lending to projects that meet all the following criteria shall be classified as lending to 'high-quality infrastructure projects'"
+  },
+  {
+   "title": "Check one year of clean operations",
+   "plain": "Confirm the project has run at least one year after its commercial operations date without breaching any material lender covenants.",
+   "paras": [
+    "3(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The infrastructure project has completed at least one year of operations post achievement of the date of completion of commercial operations, without breach of any material covenants stipulated by the lenders."
+  },
+  {
+   "title": "Check the exposure is standard",
+   "plain": "Confirm the exposure is classified as standard in your books.",
+   "paras": [
+    "3(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The exposure is classified as 'standard' in the books of the lender."
+  },
+  {
+   "title": "Check revenue comes from a protected government concession",
+   "plain": "Confirm the borrower's revenue depends on a concession or contract with a government, public sector entity or statutory or regulatory body, protected for its whole period.",
+   "paras": [
+    "3(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The borrower's revenue depends on rights granted under concession / contract by the Central Government, a State Government, a public sector entity, or a statutory or regulatory body, and the contractual provisions provide for protection of these rights for the entire period of concession/ contract as long as the borrower fulfils its obligations under the contract."
+  },
+  {
+   "title": "Check lender protections in the concession",
+   "plain": "Confirm an escrow or Trust and Retention Account, a pari-passu charge on all assets, and protection against early termination.",
+   "paras": [
+    "3(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(ii) pari-passu charge in favour of the lender over all movable and immovable assets"
+  },
+  {
+   "title": "Check the borrower's funding arrangements",
+   "plain": "Confirm, by your own assessment, the borrower has enough arrangements to fund current and future working capital and other needs.",
+   "paras": [
+    "3(1)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The borrower has sufficient internal or external financial arrangements to cover current and future working capital and other funding requirements of the project as per the assessment of the lender."
+  },
+  {
+   "title": "Check the borrower cannot add debt without consent",
+   "plain": "Confirm the borrower cannot act against the lender, for example by issuing more debt against the project's cash flows and assets without existing lenders' consent.",
+   "paras": [
+    "3(1)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The borrower is restricted from acting to the detriment of the lender"
+  },
+  {
+   "title": "Apply from the earlier of two dates",
+   "plain": "Apply these definitions when you implement the Capital Adequacy amendment, or from April 1, 2026, whichever is earlier.",
+   "paras": [
+    "4"
+   ],
+   "due": "April 1, 2026",
+   "priority": "Medium",
+   "quote": "or from April 1, 2026, whichever is earlier."
+  }
+ ],
+ "penalties": []
+}

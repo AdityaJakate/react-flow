@@ -1,0 +1,209 @@
+{
+ "code": "nt-13255",
+ "summary": [
+  "This rewrites the rules on lending to related parties in the NBFC Credit Risk Management Directions, 2025, from April 1, 2026, or earlier if an NBFC adopts them in full.",
+  "Paragraphs 6 to 8 now apply only to Notified NBFCs. New definitions cover related person, related party, specified employees, promoter, KMP, personal loans and the Committee on lending to related parties.",
+  "The Board must oversee related party lending, and the credit policy must include safeguards, provisions for specified employees, a whistleblowing route, aggregate limits and sub-limits.",
+  "Related party loans, including personal loans to directors or KMP, above a materiality threshold of at most ₹10 crore, ₹5 crore or ₹1 crore, depending on the NBFC's layer, need Board or Board committee sanction.",
+  "Directors, KMP and specified employees must recuse themselves from decisions on loans involving themselves or their related parties.",
+  "NBFCs must keep a list of related persons and their loans, report specified employee loans to the Board yearly, have internal auditors review quarterly, and report deviations to the Audit Committee or Board.",
+  "Listed NBFCs must still follow SEBI's listing rules. Non-conforming existing loans can run off until maturity but cannot be renewed or enhanced.",
+  "Breaches can lead to supervisory and enforcement action, including monetary penalties."
+ ],
+ "whatChanged": "Old Section B, sub-sections A.1 and A.2 and paragraphs 9 to 13 are replaced by new paragraphs 13A to 13Q on related party lending, with new definitions and a proviso limiting paragraphs 6 to 8 to Notified NBFCs.",
+ "obligations": [
+  {
+   "title": "Apply paragraphs 6 to 8 only if you are a Notified NBFC",
+   "plain": "Paragraphs 6 to 8 of the Directions now apply only to Notified NBFCs as defined in Chapter III.",
+   "paras": [
+    "3(1)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Provided that Paragraphs 6 through 8 of these Directions shall be applicable exclusively to ‘Notified NBFCs’ as defined in Chapter III ‘Credit Risk Evaluation’ of these Directions."
+  },
+  {
+   "title": "Make the Board responsible for related party lending controls",
+   "plain": "The Board must ensure mechanisms exist to implement the related party lending policy.",
+   "paras": [
+    "3(2)",
+    "13B"
+   ],
+   "due": "April 1, 2026",
+   "priority": "High",
+   "quote": "13B. The Board shall have the overall responsibility of ensuring that suitable mechanisms are put in place for implementation of the policy on lending to related parties by the NBFC."
+  },
+  {
+   "title": "Add safeguards for related party lending to the credit policy",
+   "plain": "Include specific provisions on lending to related parties, with extra safeguards against its risks.",
+   "paras": [
+    "3(2)",
+    "13C"
+   ],
+   "due": "April 1, 2026",
+   "priority": "High",
+   "quote": "The policy shall prescribe, inter alia, additional safeguards to address the risks emanating from lending to related parties."
+  },
+  {
+   "title": "Cover lending to specified employees in the policy",
+   "plain": "Add specific provisions for lending to specified employees and their relatives.",
+   "paras": [
+    "3(2)",
+    "13D"
+   ],
+   "due": "April 1, 2026",
+   "priority": "Medium",
+   "quote": "The policy shall also have specific provisions for lending to ‘Specified employees’ of the NBFC and their relatives."
+  },
+  {
+   "title": "Let staff raise concerns about related party loans",
+   "plain": "Use the whistleblowing mechanism so employees can raise concerns about questionable related party loans confidentially and without reprisal.",
+   "paras": [
+    "3(2)",
+    "13E"
+   ],
+   "due": "April 1, 2026",
+   "priority": "Medium",
+   "quote": "Further, the policy shall, as a part of the whistleblowing mechanism, encourage employees to communicate confidentially and without the risk of reprisal, legitimate concerns about irregular, unethical, or questionable loans to related parties"
+  },
+  {
+   "title": "Set limits for related party loans",
+   "plain": "Set aggregate limits for related party loans, with sub-limits for a single related party and a group, within RBI's exposure limits.",
+   "paras": [
+    "3(2)",
+    "13F"
+   ],
+   "due": "April 1, 2026",
+   "priority": "High",
+   "quote": "The policy shall specify aggregate limits for loans towards related parties."
+  },
+  {
+   "title": "Set a materiality threshold for related party loans",
+   "plain": "Set a materiality threshold in the credit policy for related party loans, including personal loans to directors or KMP, no higher than ₹10 crore for Upper and Top Layer, ₹5 crore for Middle Layer and ₹1 crore for Base Layer.",
+   "paras": [
+    "3(2)",
+    "13G"
+   ],
+   "due": "April 1, 2026",
+   "priority": "High",
+   "quote": "However, such loans, including personal loans to directors or a KMP, shall be subject to a materiality threshold as per the credit policy"
+  },
+  {
+   "title": "Get Board or committee sanction above the threshold",
+   "plain": "Have the Board, or a Board committee other than the Audit Committee if you delegate, sanction every related party loan above the materiality threshold.",
+   "paras": [
+    "3(2)",
+    "13I"
+   ],
+   "due": "April 1, 2026",
+   "priority": "High",
+   "quote": "All loans above the prescribed materiality threshold shall be sanctioned by the Board of the NBFC."
+  },
+  {
+   "title": "Make interested people step out of decisions",
+   "plain": "Directors, KMP and specified employees must recuse themselves from decisions on loans or arrangements involving themselves or their related parties.",
+   "paras": [
+    "3(2)",
+    "13J"
+   ],
+   "due": "April 1, 2026",
+   "priority": "High",
+   "quote": "Directors, KMP, or Specified employees shall recuse themselves from deliberations and decision on loan proposals, or contracts and arrangements, involving themselves or their related parties."
+  },
+  {
+   "title": "Keep an updated list of related persons and their loans",
+   "plain": "Maintain and periodically update the list of related persons, their related parties and loans sanctioned to them.",
+   "paras": [
+    "3(2)",
+    "13K"
+   ],
+   "due": "April 1, 2026",
+   "priority": "High",
+   "quote": "A NBFC shall put in place a suitable mechanism for maintaining and periodically updating the list of all the related persons, and the related parties thereof, as well as the loans sanctioned by the bank to such related persons and related parties."
+  },
+  {
+   "title": "Report specified employee loans to the Board every year",
+   "plain": "Report credit facilities to specified employees and their relatives to the Board annually.",
+   "paras": [
+    "3(2)",
+    "13L"
+   ],
+   "due": "April 1, 2026",
+   "priority": "Medium",
+   "quote": "Credit facilities sanctioned to 'specified employees’ and their relatives shall be reported to the Board on an annual basis."
+  },
+  {
+   "title": "Have internal auditors review related party lending every quarter",
+   "plain": "Internal auditors must review compliance with related party lending rules at least quarterly.",
+   "paras": [
+    "3(2)",
+    "13M"
+   ],
+   "due": "April 1, 2026",
+   "priority": "Medium",
+   "quote": "Periodic reviews shall be conducted at quarterly or shorter intervals by internal auditors"
+  },
+  {
+   "title": "Report policy deviations to the Audit Committee or Board",
+   "plain": "Report every deviation from the related party lending policy, with reasons, to the Audit Committee, or to the Board where there is no Audit Committee.",
+   "paras": [
+    "3(2)",
+    "13N"
+   ],
+   "due": "April 1, 2026",
+   "priority": "Medium",
+   "quote": "Any deviation from the policy relating to lending to related parties and reasons therefor shall be reported to the Audit Committee of the Board or to the Board, where Audit Committees are not formed."
+  },
+  {
+   "title": "Treat workarounds as related party lending",
+   "plain": "Any structure, reciprocal lending or quid pro quo arrangement built to get around these rules is treated as lending to a related party.",
+   "paras": [
+    "3(2)",
+    "13O"
+   ],
+   "due": "April 1, 2026",
+   "priority": "High",
+   "quote": "Any product, entity or structure formed with the objective of circumventing these Directions through various means, such as reciprocal lending or quid pro quo arrangements, and identified as such by the auditors of the NBFC or by the supervisory authority and investigating agencies shall always be treated as lending to related party"
+  },
+  {
+   "title": "Keep following SEBI listing rules if listed",
+   "plain": "Listed NBFCs must keep complying with SEBI's Listing Obligations and Disclosure Requirements Regulations as well.",
+   "paras": [
+    "3(2)",
+    "13P"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "listed NBFCs shall continue to comply with the applicable provisions of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015, as amended from time to time."
+  },
+  {
+   "title": "Apply the related party rules from April 1, 2026",
+   "plain": "Apply the amendments from April 1, 2026, or earlier if you adopt them in full.",
+   "paras": [
+    "4"
+   ],
+   "due": "April 1, 2026",
+   "priority": "High",
+   "quote": "The above amendments shall come into force from April 1, 2026."
+  },
+  {
+   "title": "Let non-conforming loans run off without renewal",
+   "plain": "Existing related party loans that do not conform can run until maturity, but cannot be renewed, reviewed or enhanced unless they comply.",
+   "paras": [
+    "4"
+   ],
+   "due": "April 1, 2026",
+   "priority": "High",
+   "quote": "However, NBFCs shall not renew/review such loans/ limits after their expiry on same or different terms, even if such renewal is provided in the contract, or enhance the limits sanctioned prior to the date of these Amendment Directions coming into force, unless they are in compliance with amendments issued vide these Amendment Directions"
+  }
+ ],
+ "penalties": [
+  {
+   "text": "Breaking or getting around the related party lending rules can lead to supervisory and enforcement action, including monetary penalties, full provisioning, staff accountability exercises, forensic audits and restrictions.",
+   "paras": [
+    "3(2)",
+    "13Q"
+   ]
+  }
+ ]
+}

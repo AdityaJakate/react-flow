@@ -1,0 +1,253 @@
+{
+ "code": "nt-13256",
+ "summary": [
+  "This replaces the connected lending chapter of the AIFI Credit Risk Management Directions, 2025, with a new Chapter IIIA on regulatory restrictions, from April 1, 2026, or earlier if an AIFI adopts it in full.",
+  "It adds definitions of related person, related party, reciprocally related person, specified employees, promoter, KMP and the Committee on lending to related parties, and replaces the definitions of relative and substantial interest.",
+  "An AIFI cannot lend against its own shares, and cannot lend to its directors or to firms, companies or individuals in which they are interested, with listed exceptions such as loans made before a director joined and fully cash-secured non-fund facilities.",
+  "The Board-approved credit risk policy must cover related party lending, LEI, filing of security interest and revolving credit restrictions, with limits, safeguards, provisions for specified employees and a whistleblowing route.",
+  "Related party loans above a materiality threshold of at most ₹25 crore, ₹10 crore or ₹5 crore, depending on asset size, need Board or committee sanction. Interested people must recuse themselves.",
+  "AIFIs must keep a list of related persons and their loans, report specified employee loans to the Board yearly, have internal auditors review quarterly, and report deviations to the Audit Committee.",
+  "Non-conforming existing loans can run off until maturity but cannot be renewed or enhanced. Breaches can lead to penalties and other enforcement action."
+ ],
+ "whatChanged": "Chapter III on connected lending is deleted and a new Chapter IIIA (paragraphs 17A to 17S) is inserted on loans against own shares, loans to directors and lending to related parties, with new definitions and a revised paragraph 5.",
+ "obligations": [
+  {
+   "title": "Adopt a Board-approved credit risk policy covering related party lending",
+   "plain": "Put in place a Board-approved Credit Risk Management policy that covers lending to related parties, LEI, filing of security interest and restrictions on revolving credit facilities.",
+   "paras": [
+    "3(2)",
+    "5"
+   ],
+   "due": "April 1, 2026",
+   "priority": "High",
+   "quote": "An AIFI shall put in place a comprehensive Board approved policy on Credit Risk Management."
+  },
+  {
+   "title": "Do not lend against your own shares",
+   "plain": "Grant no loans or advances on the security of the AIFI's own shares.",
+   "paras": [
+    "3(3)",
+    "17A"
+   ],
+   "due": "April 1, 2026",
+   "priority": "High",
+   "quote": "17A. An AIFI cannot grant any loans and advances on the security of its own shares."
+  },
+  {
+   "title": "Do not lend to directors or their firms and companies",
+   "plain": "Enter into no commitment to lend to or on behalf of directors, or to firms, companies or individuals in which directors are interested.",
+   "paras": [
+    "3(3)",
+    "17B"
+   ],
+   "due": "April 1, 2026",
+   "priority": "High",
+   "quote": "any individual in respect of whom any of its directors is a partner or a guarantor."
+  },
+  {
+   "title": "Do not renew or enhance loans made before a director joined",
+   "plain": "For a loan to a company made before its interested director joined the Board, do not renew, enhance or change it until the director leaves either board.",
+   "paras": [
+    "3(3)",
+    "17C"
+   ],
+   "due": "April 1, 2026",
+   "priority": "High",
+   "quote": "Provided that, till the director relinquishes the directorship of either the AIFI or the company, the AIFI shall not further renew such a facility on or after its contracted maturity or renewal date; enhance the limit; or change any of the terms of the facility before its maturity."
+  },
+  {
+   "title": "Charge directors at least the employee rate",
+   "plain": "Interest on permitted personal loans to directors must be no lower than the rate charged to employees.",
+   "paras": [
+    "3(3)",
+    "17C"
+   ],
+   "due": "April 1, 2026",
+   "priority": "Medium",
+   "quote": "The interest rate charged on all such loans shall not be lower than the rate charged to the employees."
+  },
+  {
+   "title": "Fully cash-collateralise non-fund facilities for directors",
+   "plain": "Non-fund based facilities for a director or their related party must be fully secured by cash collateral, except for derivative exposures.",
+   "paras": [
+    "3(3)",
+    "17C"
+   ],
+   "due": "April 1, 2026",
+   "priority": "High",
+   "quote": "provided that all such facilities shall be fully secured by cash collateral of equivalent or higher value."
+  },
+  {
+   "title": "Make the Board responsible for related party lending controls",
+   "plain": "The Board must ensure mechanisms exist to implement the related party lending policy.",
+   "paras": [
+    "3(3)",
+    "17E"
+   ],
+   "due": "April 1, 2026",
+   "priority": "High",
+   "quote": "17E. The Board shall have the overall responsibility of ensuring that suitable mechanisms are put in place for implementation of the policy on lending to related parties by the AIFI."
+  },
+  {
+   "title": "Add safeguards for related party lending to the credit policy",
+   "plain": "Include specific provisions on lending to related parties, with extra safeguards against its risks.",
+   "paras": [
+    "3(3)",
+    "17F"
+   ],
+   "due": "April 1, 2026",
+   "priority": "High",
+   "quote": "The policy shall prescribe, inter alia, additional safeguards to address the risks emanating from lending to related parties."
+  },
+  {
+   "title": "Cover lending to specified employees in the policy",
+   "plain": "Add specific provisions for lending to specified employees and their relatives.",
+   "paras": [
+    "3(3)",
+    "17G"
+   ],
+   "due": "April 1, 2026",
+   "priority": "Medium",
+   "quote": "The policy shall also have specific provisions for lending to ‘specified employees’ of the AIFI and their relatives."
+  },
+  {
+   "title": "Let staff raise concerns about related party loans",
+   "plain": "Use the whistleblowing mechanism so employees can raise concerns about questionable related party loans confidentially and without reprisal.",
+   "paras": [
+    "3(3)",
+    "17H"
+   ],
+   "due": "April 1, 2026",
+   "priority": "Medium",
+   "quote": "Further, the policy shall as a part of the whistleblowing mechanism, encourage employees to communicate confidentially and without the risk of reprisal, legitimate concerns about illegal, unethical, or questionable loans to related parties"
+  },
+  {
+   "title": "Set limits for related party loans",
+   "plain": "Set aggregate limits for related party loans, with sub-limits for a single related party and a group, within RBI's exposure limits.",
+   "paras": [
+    "3(3)",
+    "17I"
+   ],
+   "due": "April 1, 2026",
+   "priority": "High",
+   "quote": "The policy shall specify aggregate limits for loans towards related parties."
+  },
+  {
+   "title": "Set a materiality threshold for related party loans",
+   "plain": "Set a materiality threshold in the credit policy for related party loans, no higher than ₹25 crore, ₹10 crore or ₹5 crore depending on asset size.",
+   "paras": [
+    "3(3)",
+    "17J"
+   ],
+   "due": "April 1, 2026",
+   "priority": "High",
+   "quote": "shall be subject to a materiality threshold as per the credit policy"
+  },
+  {
+   "title": "Get Board or committee sanction above the threshold",
+   "plain": "Have the Board or the Committee on Lending to Related Parties sanction every related party loan above the materiality threshold.",
+   "paras": [
+    "3(3)",
+    "17L"
+   ],
+   "due": "April 1, 2026",
+   "priority": "High",
+   "quote": "All loans above the prescribed materiality threshold shall be sanctioned either by the Board or the ‘Committee on Lending to Related Parties’ of the AIFI."
+  },
+  {
+   "title": "Make interested people step out of decisions",
+   "plain": "Directors, KMP and specified employees must recuse themselves from decisions on loans or arrangements involving themselves or their related parties.",
+   "paras": [
+    "3(3)",
+    "17M"
+   ],
+   "due": "April 1, 2026",
+   "priority": "High",
+   "quote": "Directors, KMP, or ‘specified employees’ shall recuse themselves from deliberations and decision on loan proposals, or contracts and arrangements, involving themselves or their related parties."
+  },
+  {
+   "title": "Keep an updated list of related persons and their loans",
+   "plain": "Maintain and periodically update the list of related persons, their related parties and loans sanctioned to them.",
+   "paras": [
+    "3(3)",
+    "17N"
+   ],
+   "due": "April 1, 2026",
+   "priority": "High",
+   "quote": "An AIFI shall put in place a suitable mechanism for maintaining and periodically updating the list of all the related persons, and the related parties thereof, as well as the loans sanctioned by the AIFI to such related persons and related parties."
+  },
+  {
+   "title": "Report specified employee loans to the Board every year",
+   "plain": "Report credit facilities to specified employees and their relatives to the Board annually.",
+   "paras": [
+    "3(3)",
+    "17O"
+   ],
+   "due": "April 1, 2026",
+   "priority": "Medium",
+   "quote": "Credit facilities sanctioned to ‘specified employees’ and their relatives shall be reported to the Board on an annual basis."
+  },
+  {
+   "title": "Have internal auditors review related party lending every quarter",
+   "plain": "Internal auditors must review compliance with related party lending rules at least quarterly.",
+   "paras": [
+    "3(3)",
+    "17P"
+   ],
+   "due": "April 1, 2026",
+   "priority": "Medium",
+   "quote": "Periodic reviews shall be conducted at quarterly or shorter intervals by internal auditors"
+  },
+  {
+   "title": "Report policy deviations to the Audit Committee",
+   "plain": "Report every deviation from the related party lending policy, with reasons, to the Audit Committee of the Board.",
+   "paras": [
+    "3(3)",
+    "17Q"
+   ],
+   "due": "April 1, 2026",
+   "priority": "Medium",
+   "quote": "Any deviation from the policy relating to lending to related parties and reasons therefor shall be reported to the Audit Committee of the Board."
+  },
+  {
+   "title": "Treat workarounds as related party lending",
+   "plain": "Any structure, reciprocal lending or quid pro quo arrangement built to get around these rules is treated as lending to a related party.",
+   "paras": [
+    "3(3)",
+    "17R"
+   ],
+   "due": "April 1, 2026",
+   "priority": "High",
+   "quote": "Any product, entity or structure formed with the objective of circumventing these Directions through various means, such as reciprocal lending or quid pro quo arrangements, and identified as such by the auditors of the AIFI or by the supervisory authority and investigating agencies shall always be treated as lending to related party."
+  },
+  {
+   "title": "Apply the related party rules from April 1, 2026",
+   "plain": "Apply the amendments from April 1, 2026, or earlier if you adopt them in full.",
+   "paras": [
+    "4"
+   ],
+   "due": "April 1, 2026",
+   "priority": "High",
+   "quote": "The above amendments shall come into force from April 1, 2026."
+  },
+  {
+   "title": "Let non-conforming loans run off without renewal",
+   "plain": "Existing related party loans that do not conform can run until maturity, but cannot be renewed, reviewed or enhanced unless they comply.",
+   "paras": [
+    "4"
+   ],
+   "due": "April 1, 2026",
+   "priority": "High",
+   "quote": "However, an AIFI shall not review / renew such loans/ limits after their expiry on same or different terms, even if such renewal is provided in the contract, or enhance the limits sanctioned prior to the date of these Amendment Directions coming into force, unless they are in compliance with amendments issued vide these Amendment Directions."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "Breaking or getting around the related party lending rules can lead to supervisory and enforcement action, including monetary penalties, full provisioning, staff accountability exercises, forensic audits and restrictions.",
+   "paras": [
+    "3(3)",
+    "17S"
+   ]
+  }
+ ]
+}
