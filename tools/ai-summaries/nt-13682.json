@@ -1,0 +1,46 @@
+{
+ "code": "nt-13682",
+ "summary": [
+  "RBI has moved the end date of the CRR and SLR exemption for long-tenor non-resident deposits raised by banks of this class from September 30, 2026 to August 31, 2026.",
+  "The exemption for fresh FCNR(B) deposits of three to five years raised from June 8, 2026 now covers only deposits raised up to August 31, 2026.",
+  "The exemption for fresh NRE term deposits of three years or more raised from June 19, 2026 now covers only deposits raised up to August 31, 2026.",
+  "Deposits raised from September 1, 2026 do not get the exemption.",
+  "The change takes effect immediately, from August 25, 2026."
+ ],
+ "whatChanged": "In paragraph 20(5) and paragraph 20(6), the end date of the exemption window is changed from September 30, 2026 to August 31, 2026.",
+ "obligations": [
+  {
+   "title": "Stop the FCNR(B) exemption after August 31, 2026",
+   "plain": "Exempt from CRR and SLR only fresh FCNR(B) deposits of three to five years raised between June 8 and August 31, 2026.",
+   "paras": [
+    "20(5)",
+    "5(i)"
+   ],
+   "due": "August 31, 2026",
+   "priority": "High",
+   "quote": "In paragraph 20(5), the words “between June 8, 2026 and September 30, 2026” shall be substituted with “between June 8, 2026 and August 31, 2026”."
+  },
+  {
+   "title": "Stop the NRE deposit exemption after August 31, 2026",
+   "plain": "Exempt from CRR and SLR only fresh NRE term deposits of three years or more raised between June 19 and August 31, 2026.",
+   "paras": [
+    "20(6)",
+    "5(ii)"
+   ],
+   "due": "August 31, 2026",
+   "priority": "High",
+   "quote": "In paragraph 20(6), the words “between June 19, 2026 and September 30, 2026” shall be substituted with “between June 19, 2026 and August 31, 2026”."
+  },
+  {
+   "title": "Note that the change applies immediately",
+   "plain": "The shorter exemption window took effect on the day it was issued.",
+   "paras": [
+    "4"
+   ],
+   "due": "August 25, 2026",
+   "priority": "Medium",
+   "quote": "4. The provisions shall come into force with immediate effect."
+  }
+ ],
+ "penalties": []
+}
