@@ -1,0 +1,40 @@
+{
+ "code": "nt-13777",
+ "summary": [
+  "RBI has raised the Bank Rate by 50 basis points, from 5.75 per cent to 6.25 per cent, with immediate effect from December 4, 2026.",
+  "All penal interest rates on shortfalls in CRR and SLR that are linked to the Bank Rate change with it.",
+  "Depending on how long the shortfall lasts, penal interest is now the Bank Rate plus 3 percentage points (9.25 per cent) or plus 5 percentage points (11.25 per cent).",
+  "The earlier rates were 8.75 per cent and 10.75 per cent."
+ ],
+ "whatChanged": "Raises the Bank Rate to 6.25 per cent, which moves penal interest on CRR and SLR shortfalls to 9.25 per cent or 11.25 per cent, from December 4, 2026.",
+ "obligations": [
+  {
+   "title": "Use the new Bank Rate of 6.25 per cent",
+   "plain": "Update any rates, systems or contracts linked to the Bank Rate to 6.25 per cent from December 4, 2026.",
+   "paras": [
+    "2"
+   ],
+   "due": "December 4, 2026",
+   "priority": "High",
+   "quote": "the Bank Rate is revised upwards by 50 basis points from 5.75 per cent to 6.25 per cent with immediate effect."
+  },
+  {
+   "title": "Keep CRR and SLR fully met to avoid the higher penal rates",
+   "plain": "Monitor CRR and SLR closely, since any shortfall now attracts penal interest at 9.25 per cent or 11.25 per cent.",
+   "paras": [
+    "2"
+   ],
+   "due": "December 4, 2026",
+   "priority": "High",
+   "quote": "Accordingly, all penal interest rates on shortfall in CRR and SLR requirements, which are specifically linked to the Bank Rate, also stand revised"
+  }
+ ],
+ "penalties": [
+  {
+   "text": "A shortfall in CRR or SLR attracts penal interest at the Bank Rate plus 3 percentage points (9.25 per cent) or plus 5 percentage points (11.25 per cent), depending on how long the shortfall lasts.",
+   "paras": [
+    "2"
+   ]
+  }
+ ]
+}

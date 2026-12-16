@@ -1,0 +1,180 @@
+{
+ "code": "nt-13782",
+ "summary": [
+  "RBI has issued the Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026, an umbrella, principle-based framework for using AI in financial services.",
+  "It is a voluntary, non-prescriptive reference for regulated entities, FinTechs, technology service providers and AI model developers, and it does not replace existing laws, regulations or directions.",
+  "Entities are to be guided by the Seven Sutras, such as Trust is the Foundation, People First, Fairness and Equity, and Accountability.",
+  "It expects a Board-approved AI Strategy and Policy, an AI risk appetite, clear roles under three lines of responsibility, and risk tiers such as low, medium and high for AI use cases.",
+  "AI systems are to be assessed, tested before deployment, monitored after deployment, recorded in an AI inventory and suspended or withdrawn when they stop working as intended.",
+  "An entity using a third-party AI system stays fully accountable to its customers for the outcomes.",
+  "Customers should be told when they deal with an AI system, get an explanation of AI-influenced decisions, and be able to reach a human or a non-AI channel.",
+  "The Guidance also covers generative and agentic AI, AI security and red teaming, fallback arrangements, incident response, internal audit and public disclosures, with an illustration on loan underwriting in the Annex."
+ ],
+ "whatChanged": "Introduces a new, voluntary umbrella framework for responsible AI adoption across the financial sector. It complements, and does not substitute or modify, the existing legal and regulatory framework, and RBI will review it periodically.",
+ "obligations": [
+  {
+   "title": "Keep a Board-approved AI Strategy and Policy",
+   "plain": "Have an AI Strategy and Policy approved by the Board, sized to how much AI the entity uses.",
+   "paras": [
+    "18"
+   ],
+   "due": "December 10, 2026",
+   "priority": "High",
+   "quote": "Entities should maintain an AI Strategy and Policy approved by the Board"
+  },
+  {
+   "title": "Review the AI Strategy and Policy periodically",
+   "plain": "Update the AI Strategy and Policy as technology, use cases, incidents and risks change.",
+   "paras": [
+    "21"
+   ],
+   "due": "December 10, 2026",
+   "priority": "Medium",
+   "quote": "The AI Strategy and Policy should be reviewed periodically and updated, as appropriate, having regard to changes in technology, business priorities, AI use cases, experience from deployment, material incidents and emerging risks."
+  },
+  {
+   "title": "Set an AI risk appetite",
+   "plain": "Decide which AI risks, and how much of them, the entity is willing to accept.",
+   "paras": [
+    "26"
+   ],
+   "due": "December 10, 2026",
+   "priority": "High",
+   "quote": "Entities should establish an AI risk appetite, which reflects the types and extent of risks they are willing to accept in pursuing their business objectives through AI adoption and use."
+  },
+  {
+   "title": "Control how employees use AI tools",
+   "plain": "Set a policy and controls on the AI tools staff may use, for what purposes and with what safeguards.",
+   "paras": [
+    "31"
+   ],
+   "due": "December 10, 2026",
+   "priority": "High",
+   "quote": "Entities should establish appropriate policy and controls for employee use of AI tools, whether internal or external, including the purposes for which such tools can be used and where additional safeguards are appropriate."
+  },
+  {
+   "title": "Name a senior owner for AI",
+   "plain": "Give a senior functionary or management committee responsibility and authority for AI activities.",
+   "paras": [
+    "32"
+   ],
+   "due": "December 10, 2026",
+   "priority": "Medium",
+   "quote": "Entities should assign responsibility to a senior functionary or management committee, with commensurate ownership and authority."
+  },
+  {
+   "title": "Put each AI use case in a risk tier",
+   "plain": "Classify AI use cases into risk tiers, such as low, medium and high, and apply oversight in proportion.",
+   "paras": [
+    "37",
+    "39"
+   ],
+   "due": "December 10, 2026",
+   "priority": "High",
+   "quote": "Entities should, as part of their overall risk management frameworks, establish risk tiers for AI use cases, such as low, medium and high."
+  },
+  {
+   "title": "Test and approve AI before deployment",
+   "plain": "Do not deploy an AI system until assessment, testing, approval and controls are complete.",
+   "paras": [
+    "89"
+   ],
+   "due": "December 10, 2026",
+   "priority": "High",
+   "quote": "An AI system should not be deployed until the Entity is satisfied that the applicable assessment, testing, approval and control requirements are completed."
+  },
+  {
+   "title": "Monitor AI systems after deployment",
+   "plain": "Watch deployed AI systems for performance, drift, bias and other changes.",
+   "paras": [
+    "94"
+   ],
+   "due": "December 10, 2026",
+   "priority": "High",
+   "quote": "AI systems should be monitored after deployment to determine whether they continue to operate as intended."
+  },
+  {
+   "title": "Maintain an AI inventory",
+   "plain": "Keep an inventory of AI systems and material AI use cases at every stage, from experiments to retirement.",
+   "paras": [
+    "106",
+    "107"
+   ],
+   "due": "December 10, 2026",
+   "priority": "Medium",
+   "quote": "The Entity should maintain appropriate inventory of its AI systems and material AI-enabled use cases, including systems in experimentation, development, deployment, material modification and, where relevant, retirement."
+  },
+  {
+   "title": "Stay accountable for third-party AI",
+   "plain": "Remain fully accountable to customers for outcomes of an AI system bought from a third party.",
+   "paras": [
+    "117"
+   ],
+   "due": "December 10, 2026",
+   "priority": "High",
+   "quote": "Reliance on a third party does not transfer or diminish such accountability."
+  },
+  {
+   "title": "Tell customers when they deal with AI",
+   "plain": "Inform customers clearly when they are interacting with an AI-based system.",
+   "paras": [
+    "149"
+   ],
+   "due": "December 10, 2026",
+   "priority": "High",
+   "quote": "Where a customer directly interacts with an AI System, the Entity should provide clear and transparent information that the customer is interacting with an AI-based system."
+  },
+  {
+   "title": "Explain AI-influenced decisions",
+   "plain": "Give customers an understandable explanation of the main factors behind a decision that AI materially influenced.",
+   "paras": [
+    "150"
+   ],
+   "due": "December 10, 2026",
+   "priority": "High",
+   "quote": "Where AI materially influences a decision that affects a customer, the Entity should provide an understandable explanation of the principal factors underlying the outcome."
+  },
+  {
+   "title": "Offer a human and a non-AI channel",
+   "plain": "Let customers reach human help and choose conventional, non-AI channels.",
+   "paras": [
+    "151"
+   ],
+   "due": "December 10, 2026",
+   "priority": "High",
+   "quote": "Customers should be provided a choice to interact through conventional, non-AI channels."
+  },
+  {
+   "title": "Cover AI complaints in grievance redressal",
+   "plain": "Extend the existing grievance redressal process to complaints about AI-assisted processes and decisions.",
+   "paras": [
+    "153"
+   ],
+   "due": "December 10, 2026",
+   "priority": "Medium",
+   "quote": "Existing grievance redressal arrangements should extend to complaints arising from AI-assisted processes and decisions, ensuring that customers have recourse to the Entity’s established grievance redressal mechanisms."
+  },
+  {
+   "title": "Test fallback and suspension arrangements",
+   "plain": "Test periodically that critical services can carry on without AI for a reasonable period.",
+   "paras": [
+    "164"
+   ],
+   "due": "December 10, 2026",
+   "priority": "Medium",
+   "quote": "Entities should periodically test material fallback, suspension and recovery arrangements to ensure that critical business and customer services continue without reliance on AI, for a reasonable period."
+  },
+  {
+   "title": "Publish the entity's approach to AI",
+   "plain": "Make proportionate public disclosures on AI strategy, areas of use, governance and responsible innovation.",
+   "paras": [
+    "174",
+    "175"
+   ],
+   "due": "December 10, 2026",
+   "priority": "Low",
+   "quote": "Entities should make proportionate public disclosures regarding their approach to AI adoption, governance and responsible innovation."
+  }
+ ],
+ "penalties": []
+}

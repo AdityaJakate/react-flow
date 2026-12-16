@@ -1,0 +1,104 @@
+{
+ "code": "nt-13784",
+ "summary": [
+  "RBI has amended the Rural Co-operative Banks - Credit Facilities Directions, 2025, with effect from April 1, 2027.",
+  "Banks with deposits up to Rs 1,000 crore may lend for housing for at most 20 years including any moratorium, with a moratorium of up to 24 months from first disbursement only for houses under construction.",
+  "Other banks of this class set housing loan tenor and moratorium under their Board-approved policies, and no bank may give a moratorium on a completed house.",
+  "The rules on graduated instalments are deleted, and instalments are to be fixed realistically on the borrower's ability to repay.",
+  "A new paragraph 68A allows loans for repairs, additions and alterations, within the housing and unsecured limits of the new Concentration Risk Management Directions.",
+  "The housing finance cap of 5% of total assets is replaced by the real estate exposure limit in the new Concentration Risk Management Directions.",
+  "The requirement of prior authorisation from NABARD, paragraph 118 and Annex III are deleted."
+ ],
+ "whatChanged": "Replaces the 'Period of Loan' rules with a new section on tenor and moratorium of housing loans, deletes the graduated instalment paragraphs 65 to 68, adds paragraph 68A on repair and alteration loans, links housing limits in paragraphs 73 and 77 to the new Concentration Risk Management Directions, and deletes the NABARD prior authorisation section, paragraph 118 and Annex III.",
+ "obligations": [
+  {
+   "title": "Cap housing loan tenor at 20 years for smaller banks",
+   "plain": "Banks with deposits up to Rs 1,000 crore should keep housing loan tenor within 20 years, moratorium included.",
+   "paras": [
+    "64(1)",
+    "3(1)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "The tenor of housing loans extended by an RCB with deposits upto ₹1000 crore as on March 31 of the preceding financial year, shall not exceed 20 years, including any moratorium period."
+  },
+  {
+   "title": "Limit the moratorium to 24 months",
+   "plain": "Smaller banks may allow a moratorium only until construction ends, and for at most 24 months from first disbursement.",
+   "paras": [
+    "64(1)",
+    "3(1)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "Moratorium period in housing loans for these RCBs may be permitted upto the date of completion of construction, subject to a maximum of 24 months from the date of first disbursement of the loan."
+  },
+  {
+   "title": "Set tenor and moratorium by Board policy",
+   "plain": "Banks with deposits above Rs 1,000 crore should set housing loan tenor and moratorium in their Board-approved policies.",
+   "paras": [
+    "64(2)",
+    "3(1)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "Other RCBs are permitted to determine the tenor of housing loans, including moratorium periods, as per their Board-approved policies."
+  },
+  {
+   "title": "Give no moratorium on completed houses",
+   "plain": "Allow a moratorium only for houses under construction, never for buying a completed house.",
+   "paras": [
+    "64(3)",
+    "3(1)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "Consequently, moratorium shall not be allowed in loans for acquisition of completed houses."
+  },
+  {
+   "title": "Cover housing loan risk and pricing in credit policy",
+   "plain": "Set out risk management and pricing for housing loans in the credit policy, considering borrower life expectancy and long loan terms.",
+   "paras": [
+    "64(4)",
+    "3(1)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "The credit policy of a RCB should, at a minimum, specify risk management and pricing strategies for housing loans considering inter alia the life expectancy of the borrower and the relatively longer duration of these exposures."
+  },
+  {
+   "title": "Fix instalments on repaying capacity",
+   "plain": "Set housing loan instalments realistically, based on what the borrower can repay.",
+   "paras": [
+    "64(5)",
+    "3(1)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "The instalments should be fixed on a realistic basis taking into account the repaying capacity of the borrower."
+  },
+  {
+   "title": "Check costs before lending for repairs",
+   "plain": "Before lending for repairs or additions, verify the estimated cost with certificates from qualified engineers or architects.",
+   "paras": [
+    "68A(2)",
+    "3(1)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "It should satisfy themselves regarding the estimated cost of repairs, additions, etc. having regard to the extent of such repairs or additions, materials to be used, cost of labour and other charges and after obtaining certificate/s from qualified engineers / architects in respect thereof."
+  },
+  {
+   "title": "Keep unsecured repair loans within unsecured limits",
+   "plain": "Treat repair or alteration loans without a mortgage or other acceptable security under the unsecured advance limits.",
+   "paras": [
+    "68A(3)",
+    "3(1)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "If the loan is not secured by the mortgage of the house or any other acceptable security, it shall be subject to the limits for Unsecured advances as prescribed in paragraph 8(5)(ii)"
+  }
+ ],
+ "penalties": []
+}

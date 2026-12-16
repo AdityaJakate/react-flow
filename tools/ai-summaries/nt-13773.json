@@ -1,0 +1,65 @@
+{
+ "code": "nt-13773",
+ "summary": [
+  "RBI has changed how Authorised Dealers maintain the Foreign Exchange Risk Reserve (FERR) set by its October 10, 2026 circular, after dealers reported trouble tracking the USD 2 million threshold.",
+  "Authorised Dealers no longer need to keep FERR on INR foreign exchange derivative contracts with micro or small enterprises.",
+  "For all other users, FERR applies to every INR derivative contract that hedges a current account purchase of foreign currency, whatever its notional amount.",
+  "The new rules apply to contracts made after December 3, 2026; FERR on earlier contracts continues under the October circular.",
+  "A rollover of an earlier contract after December 3, 2026 counts as a fresh contract.",
+  "The Master Direction on Risk Management and Inter-Bank Dealings has been updated to include this and eight earlier circulars, listed in Annex-1."
+ ],
+ "whatChanged": "Removes the USD 2 million FERR threshold, exempts contracts with micro and small enterprises, and applies FERR to all other users' qualifying contracts regardless of size, for contracts made after December 3, 2026.",
+ "obligations": [
+  {
+   "title": "Stop keeping FERR on contracts with micro and small enterprises",
+   "plain": "Do not set aside FERR for new INR foreign exchange derivative contracts with micro or small enterprises as defined under the MSED Act, 2006.",
+   "paras": [
+    "3"
+   ],
+   "due": "December 3, 2026",
+   "priority": "High",
+   "quote": "it has been decided that an Authorised Dealer shall not be required to maintain FERR for foreign exchange derivative contracts involving INR, undertaken by the Authorised Dealer with a Micro or a Small Enterprise, as defined in the Micro, Small and Medium Enterprises Development (MSED) Act, 2006"
+  },
+  {
+   "title": "Keep FERR on all other users' hedges of foreign currency purchases",
+   "plain": "For every other user, keep FERR on each INR derivative contract that hedges a current account transaction where the user buys foreign currency, with no minimum amount.",
+   "paras": [
+    "3"
+   ],
+   "due": "December 3, 2026",
+   "priority": "High",
+   "quote": "For all other users, an Authorised Dealer shall maintain FERR against all foreign exchange derivative contracts involving INR, undertaken with the users to hedge current account transactions where the user is purchasing foreign currency against INR, irrespective of the notional amount of the contract."
+  },
+  {
+   "title": "Apply the new rules only to contracts made after December 3, 2026",
+   "plain": "Use the new rules for contracts made after December 3, 2026, and keep FERR on earlier contracts as the October 10, 2026 circular requires.",
+   "paras": [
+    "4"
+   ],
+   "due": "December 3, 2026",
+   "priority": "Medium",
+   "quote": "The above provisions shall apply to contracts undertaken after the date of this Circular."
+  },
+  {
+   "title": "Treat rollovers of earlier contracts as fresh contracts",
+   "plain": "When an earlier contract is rolled over after December 3, 2026, apply the new FERR rules to it as a fresh contract.",
+   "paras": [
+    "4"
+   ],
+   "due": "December 3, 2026",
+   "priority": "Medium",
+   "quote": "Any rollover of such contracts after the date of this Circular shall be treated as a fresh contract for the purposes of this Circular."
+  },
+  {
+   "title": "Report FERR daily through CIMS by 5 PM",
+   "plain": "Report the FERR maintained each business day through CIMS by 5 PM, with details of every derivative contract and its notional amount.",
+   "paras": [
+    "6"
+   ],
+   "due": "December 3, 2026",
+   "priority": "Medium",
+   "quote": "Authorised Dealers shall report the details of the FERR maintained on a daily basis through CIMS by 5 PM on each business day."
+  }
+ ],
+ "penalties": []
+}

@@ -1,0 +1,32 @@
+{
+ "code": "nt-13786",
+ "summary": [
+  "RBI has clarified its June 8, 2026 notification on the swap facility for FCNR (B) deposits, for Authorised Dealer Category-I banks.",
+  "If a depositor dies before the one-year lock-in period ends, the bank may settle the claim on the FCNR (B) deposit raised under the swap scheme.",
+  "The bank's swap with RBI against those deposits is not cancelled in such a case."
+ ],
+ "whatChanged": "Clarifies paragraph 3(j) of the June 8, 2026 notification: a deceased depositor's FCNR (B) deposit under the swap scheme may be settled before the one-year lock-in ends, while the swap with RBI stays in place.",
+ "obligations": [
+  {
+   "title": "Settle a deceased depositor's claim within the lock-in",
+   "plain": "A bank may settle the claim on a swap-scheme FCNR (B) deposit if the depositor dies before the one-year lock-in ends.",
+   "paras": [
+    "2"
+   ],
+   "due": "December 15, 2026",
+   "priority": "Medium",
+   "quote": "With reference to paragraph 3(j) of the aforesaid notification, it is clarified that in the event of the death of the depositor before completion of the one-year lock-in period, the bank may settle the claim in respect of the FCNR(B) deposit mobilized under the swap scheme and held in the deceased depositor’s name."
+  },
+  {
+   "title": "Keep the swap with RBI in place",
+   "plain": "Do not treat the swap with RBI against such deposits as cancelled after settling the claim.",
+   "paras": [
+    "2"
+   ],
+   "due": "December 15, 2026",
+   "priority": "Medium",
+   "quote": "The swap undertaken by the bank with the Reserve Bank against such mobilized FCNR (B) deposits would, however, not be cancelled."
+  }
+ ],
+ "penalties": []
+}
