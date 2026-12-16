@@ -1,0 +1,380 @@
+{
+ "code": "nt-13543",
+ "summary": [
+  "RBI has replaced the rules on limiting customer liability in unauthorised electronic transactions with a new framework protecting customers of scheduled banks in fraudulent electronic banking transactions, for transactions on or after January 1, 2027.",
+  "Instant SMS alerts are required for every electronic transaction above ₹500, and email alerts wherever the customer has given an email address.",
+  "Customers must get 24x7 channels to report fraud, a reply number in the alert SMS and a direct link on the website and app, and every report must be registered as a complaint and acknowledged at once.",
+  "The bank must prove any customer liability. Customers get zero liability where the bank is at fault, and for third-party breaches reported within five calendar days.",
+  "Complaints must be settled within 45 calendar days for domestic and 60 for cross-border transactions, with reversals value dated to the original date. Credit card frauds get a shadow reversal within five calendar days.",
+  "Bona fide individual victims who lose up to ₹50,000 through their own negligence get 85 per cent of the net loss or ₹25,000, whichever is less, once in a lifetime, shared between RBI, the customer's bank and the beneficiary bank, for frauds in the first year.",
+  "No charges may be levied for SMS sent to meet regulations or for promotion, marketing or awareness.",
+  "Complaints about fraudulent transactions must be reported to the Board or a Board committee for periodic review."
+ ],
+ "whatChanged": "New definitions, including electronic banking transaction, fraudulent and unauthorised transactions, negligence by a bank or customer, shadow reversal and third-party breach, are added to paragraph 4. Section D and paragraphs 64 to 76 are replaced by a new section DA, paragraphs 76A to 76V, on customer protection in fraudulent electronic banking transactions. The paragraph on SMS charges is replaced, and Annex II(1) and Annex II(2) forms are added.",
+ "obligations": [
+  {
+   "title": "Adopt a customer protection policy for electronic transactions",
+   "plain": "Adopt a policy covering alert and reporting channels, customer rights and obligations, complaint timelines and customer awareness for electronic banking transactions.",
+   "paras": [
+    "76A",
+    "4(8)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "High",
+   "quote": "A bank, keeping in view the instructions contained in these Directions, shall formulate a policy to cover aspects of customer protection in EBTs"
+  },
+  {
+   "title": "Publish the policy on your website",
+   "plain": "Make the policy transparent and non-discriminatory, and display it on your website with the grievance and escalation procedure.",
+   "paras": [
+    "76A",
+    "4(8)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "Medium",
+   "quote": "The policy must be transparent, non-discriminatory and shall be displayed on the bank’s website along with the details of grievance handling / escalation procedure."
+  },
+  {
+   "title": "Design systems so customers feel safe",
+   "plain": "Design your systems and procedures so customers feel safe carrying out electronic transactions.",
+   "paras": [
+    "76B",
+    "4(8)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "High",
+   "quote": "A bank shall design its systems and procedures to make customers feel safe about carrying out EBTs."
+  },
+  {
+   "title": "Run dynamic fraud detection",
+   "plain": "Put in place a robust and dynamic fraud detection and prevention mechanism.",
+   "paras": [
+    "76B(2)",
+    "4(8)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "High",
+   "quote": "robust and dynamic fraud detection and prevention mechanism"
+  },
+  {
+   "title": "Keep making customers aware of new frauds",
+   "plain": "Keep making customers aware, again and again, of evolving electronic payment frauds and how to protect themselves.",
+   "paras": [
+    "76B(5)",
+    "4(8)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "Medium",
+   "quote": "a system of continually and repeatedly making the customers aware about evolving electronic banking and payments related frauds and the ways to protect themselves from such frauds."
+  },
+  {
+   "title": "Collect mobile numbers for electronic banking",
+   "plain": "Ask every customer using electronic transactions, other than ATM cash withdrawals, for a mobile number and, where available, an email address.",
+   "paras": [
+    "76C",
+    "4(8)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "High",
+   "quote": "A bank shall ask its customer, availing the facility of EBTs (other than ATM cash withdrawals), to mandatorily provide her / his mobile number and wherever available, email address."
+  },
+  {
+   "title": "Verify mobile numbers and emails",
+   "plain": "Verify the customer's mobile number and email at onboarding and again at intervals set in your policy.",
+   "paras": [
+    "76C",
+    "4(8)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "Medium",
+   "quote": "The bank shall verify the mobile number and email address provided by the customer at the time of onboarding and subsequently at pre-defined intervals prescribed in its policy."
+  },
+  {
+   "title": "Send SMS alerts above ₹500",
+   "plain": "Send an instant SMS alert for every electronic transaction above ₹500.",
+   "paras": [
+    "76D",
+    "4(8)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "High",
+   "quote": "A bank shall mandatorily send instant SMS alerts to its customers for all EBTs of value more than ₹500."
+  },
+  {
+   "title": "Send email alerts",
+   "plain": "Send email alerts for all electronic transactions wherever the customer has given an email address.",
+   "paras": [
+    "76E",
+    "4(8)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "High",
+   "quote": "A bank shall send email alerts for all EBTs, wherever email address is provided by the customer."
+  },
+  {
+   "title": "Put full details in alerts",
+   "plain": "Include account or card number, amount, date, time, channel and beneficiary in each transaction alert.",
+   "paras": [
+    "76F",
+    "4(8)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "Medium",
+   "quote": "Further, such transaction alerts shall contain relevant details pertaining to the EBT such as account / card number, amount, date, time, transaction channel, beneficiary / point of transaction, etc."
+  },
+  {
+   "title": "Offer 24x7 fraud reporting channels",
+   "plain": "Give customers 24x7 channels, such as phone banking, SMS, IVR and a toll-free helpline, to report fraud or a lost card.",
+   "paras": [
+    "76G(1)",
+    "4(8)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "High",
+   "quote": "provide customers with 24x7 access through channels such as phone banking, SMS, instant messaging, dedicated email address, IVR, a dedicated toll-free helpline, reporting to home branch, etc., for reporting fraudulent EBTs that have taken place and / or loss or theft of debit / credit card, etc."
+  },
+  {
+   "title": "Add a reply number to alert SMS",
+   "plain": "Put a number in each transaction alert SMS that the customer can reply to with an objection.",
+   "paras": [
+    "76G(2)",
+    "4(8)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "Medium",
+   "quote": "provide a number in the transaction alert SMS itself, to which the customer can immediately send an SMS to notify her / his objection, if any"
+  },
+  {
+   "title": "Add a fraud reporting link to your website and app",
+   "plain": "Put a direct link for reporting fraud on the home page of your website and mobile app.",
+   "paras": [
+    "76G(3)",
+    "4(8)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "Medium",
+   "quote": "provide a direct link on the home page of its website and mobile application, if available, for reporting fraudulent EBTs."
+  },
+  {
+   "title": "Record alert delivery and response times",
+   "plain": "Make your alert systems record when each message was delivered and when the customer responded.",
+   "paras": [
+    "76H",
+    "4(8)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "Medium",
+   "quote": "The bank’s communication systems, deployed for sending alerts and receiving the responses thereto, shall record the date and time of delivery of the message and receipt of customer’s response, if any."
+  },
+  {
+   "title": "Register and acknowledge every fraud report",
+   "plain": "Register every fraud report as a complaint and send an instant acknowledgement with the complaint number, date and time.",
+   "paras": [
+    "76I",
+    "4(8)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "High",
+   "quote": "A bank shall ensure that its system registers the reporting of any fraudulent EBT as a complaint and sends an immediate acknowledgement to the customer, along with the complaint number and the date and time of receipt of the complaint, through any means such as message to the registered mobile number, email to the registered email address, in-app notification (if the complaint is registered through app), etc."
+  },
+  {
+   "title": "Block further fraud after a complaint",
+   "plain": "On a fraud complaint, act at once to stop further unauthorised transactions in the customer's accounts.",
+   "paras": [
+    "76J",
+    "4(8)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "High",
+   "quote": "On receipt of a complaint regarding any fraudulent EBT from a customer, a bank shall take prompt steps to prevent further unauthorised EBTs in the customer’s account(s) under advice to him / her."
+  },
+  {
+   "title": "Prove any customer liability yourself",
+   "plain": "Carry the burden of proving customer liability, and classify each complaint by the categories defined.",
+   "paras": [
+    "76K",
+    "4(8)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "High",
+   "quote": "The burden of proving customer liability in complaints involving fraudulent EBTs shall lie on the bank."
+  },
+  {
+   "title": "Give zero liability where the bank is at fault",
+   "plain": "Reverse the transaction and give zero liability where the fraud results from your negligence, reported or not.",
+   "paras": [
+    "76L",
+    "4(8)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "High",
+   "quote": "A customer shall be entitled to zero liability and reversal of the transaction in cases where the fraudulent EBT occurs due to negligence / deficiency on the part of the bank, irrespective of whether the transaction is reported by the customer or not."
+  },
+  {
+   "title": "Give zero liability for third-party breaches reported in five days",
+   "plain": "Reverse the transaction and give zero liability for a third-party breach reported within five calendar days.",
+   "paras": [
+    "76M",
+    "4(8)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "High",
+   "quote": "A customer shall be entitled to zero liability and reversal of the transaction in cases of third-party breach where the customer reports the unauthorised fraudulent EBT to the bank within five calendar days from the date of its occurrence."
+  },
+  {
+   "title": "Bear losses after the customer reports",
+   "plain": "Bear any loss from unauthorised transactions that happen after the customer reports the fraud.",
+   "paras": [
+    "76O",
+    "4(8)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "High",
+   "quote": "Loss arising from any unauthorised transaction occurring after the reporting of the fraudulent EBT by a customer to a bank shall be borne by the bank."
+  },
+  {
+   "title": "Settle fraud complaints within 45 or 60 days",
+   "plain": "Examine each fraud complaint and respond within your policy timeline, at most 45 calendar days for domestic and 60 for cross-border transactions.",
+   "paras": [
+    "76Q",
+    "4(8)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "High",
+   "quote": "However, this timeline shall not exceed 45 calendar days from the date of receipt of the complaint by the bank in case of a complaint arising out of domestic fraudulent EBT(s) and 60 calendar days from the date of receipt of the complaint by the bank in case of a complaint arising out of cross-border fraudulent EBT(s)."
+  },
+  {
+   "title": "Value date every reversal",
+   "plain": "Value date each reversal to the original transaction date, so the customer loses no interest and pays no extra charges.",
+   "paras": [
+    "76R",
+    "4(8)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "High",
+   "quote": "In cases where the bank is required to reverse a fraudulent EBT, it shall ensure that the reversal is value dated to its original date of occurrence and the customer does not suffer loss of interest or bear any additional burden of interest / charges, as applicable."
+  },
+  {
+   "title": "Give a credit card shadow reversal in five days",
+   "plain": "For a credit card fraud complaint, give a shadow reversal of the amount within five calendar days of the customer's notice.",
+   "paras": [
+    "76R",
+    "4(8)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "High",
+   "quote": "Further, in case of a complaint arising out of fraudulent EBT(s) in a credit card, a bank shall provide shadow reversal equivalent to the amount involved in the fraudulent EBT(s) within five calendar days from the date of receipt of notification from the customer."
+  },
+  {
+   "title": "Give reasons when you reject a complaint",
+   "plain": "When customer liability is established, tell the customer why the complaint was rejected, with supporting details.",
+   "paras": [
+    "76S",
+    "4(8)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "Medium",
+   "quote": "In case of rejected complaints, i.e., in cases where customer liability is established, a bank shall disclose the reason for such rejection and with the supporting details, if any, to the customer."
+  },
+  {
+   "title": "Compensate small value fraud victims",
+   "plain": "Pay bona fide individual victims with losses up to ₹50,000 caused by their own negligence 85 per cent of net loss or ₹25,000, whichever is less, once in their lifetime, if they reported within five days.",
+   "paras": [
+    "76T(1)",
+    "4(8)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "High",
+   "quote": "shall be compensated 85 per cent of the net loss amount (calculated after reducing recoveries made, whether before or after paying the compensation, from the gross loss amount), or ₹25,000, whichever is less, once during her / his lifetime"
+  },
+  {
+   "title": "Share compensation as a beneficiary bank",
+   "plain": "Bear your share of compensation as the customer's bank or the beneficiary bank, in the proportions set for domestic and cross-border frauds.",
+   "paras": [
+    "76T(2)(a)",
+    "4(8)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "Medium",
+   "quote": "65 per cent shall be borne by the Reserve Bank, 10 per cent by the customer’s bank and the remaining 10 per cent by the beneficiary bank in case of a complaint arising out of domestic fraudulent EBT(s)"
+  },
+  {
+   "title": "Recalculate compensation after a recovery",
+   "plain": "If money is recovered after compensation, recalculate on the net loss and pay any extra from the recovery.",
+   "paras": [
+    "76T(3)",
+    "4(8)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "Medium",
+   "quote": "In case any recovery is made in relation with a complaint involving fraudulent EBT(s) after the compensation is paid, the customer’s bank shall recalculate the compensation payable on the net loss amount and accordingly make additional payment from the recovered amount after factoring in the excess amount of compensation, if any, paid before the recovery."
+  },
+  {
+   "title": "Pay compensation within five days of the application",
+   "plain": "Pay the compensation within five calendar days of receiving the customer's application.",
+   "paras": [
+    "76T(5)",
+    "4(8)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "High",
+   "quote": "The customer’s bank shall, within five calendar days of receipt of the application from a customer, compensate the customer as given above."
+  },
+  {
+   "title": "Claim reimbursement from RBI every quarter",
+   "plain": "Claim reimbursement from RBI and beneficiary banks each quarter on the Annex II(2) form, within 30 calendar days of quarter end.",
+   "paras": [
+    "76T(6)",
+    "4(8)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "Medium",
+   "quote": "The customer’s bank shall seek reimbursement of the amount receivable from the Reserve Bank and the beneficiary bank(s) on a quarterly basis by submitting an application to the Reserve Bank"
+  },
+  {
+   "title": "Audit reimbursement claims",
+   "plain": "Put your reimbursement claims to RBI through internal audit or inspection.",
+   "paras": [
+    "76T(7)",
+    "4(8)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "Low",
+   "quote": "The claims made by a bank to the Reserve Bank shall be subjected to internal audit / inspection, as per the bank’s internal guidelines."
+  },
+  {
+   "title": "Keep compensation records for two years",
+   "plain": "Keep records of compensation paid and amounts claimed for two years after the compensation scheme closes.",
+   "paras": [
+    "76U",
+    "4(8)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "Low",
+   "quote": "A bank shall retain the records, related to the compensation paid and amount claimed by it for reimbursement under the mechanism for audit, supervision and review purposes, for two years from the date of closure of the compensation mechanism."
+  },
+  {
+   "title": "Report fraud complaints to the Board",
+   "plain": "Report fraud complaints periodically to the Board or a Board committee, which must review them and improve systems.",
+   "paras": [
+    "76V",
+    "4(8)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "Medium",
+   "quote": "A bank shall put in place a suitable mechanism and structure for periodic reporting of complaints involving fraudulent EBTs to the Board or one of its Committees identified for the purpose."
+  },
+  {
+   "title": "Charge nothing for regulatory or promotional SMS",
+   "plain": "Do not charge customers for SMS sent to meet regulations or for promotion, marketing or awareness.",
+   "paras": [
+    "85",
+    "4(9)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "Medium",
+   "quote": "A bank shall not levy any charges on its customers for SMS sent in compliance to extant regulations or those sent for promotional / marketing / customer awareness purposes."
+  }
+ ],
+ "penalties": []
+}

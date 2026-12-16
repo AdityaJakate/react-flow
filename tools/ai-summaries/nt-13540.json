@@ -1,0 +1,82 @@
+{
+ "code": "nt-13540",
+ "summary": [
+  "Government owned NBFCs now follow the concentration norms and limits of the layer they are classified in, and their earlier exemptions are withdrawn.",
+  "Existing breaches by a Government owned NBFC may run off till maturity, as long as no further exposure is taken on those borrowers.",
+  "A Government owned NBFC in the Middle or Upper Layer may go beyond the limits only where the extra exposure is fully covered by eligible credit risk transfer instruments.",
+  "For Upper Layer NBFCs, exposures offset by State Government guarantees count as exposure to that State, are exempt from the exposure limit and carry a 20 per cent risk weight.",
+  "An Infrastructure Finance Company may now exceed its limit by 20 per cent of Tier 1 capital for a group of connected counterparties, taking that limit to 45 per cent.",
+  "Paragraph 19 for Middle Layer NBFCs is deleted.",
+  "The changes apply from June 24, 2026."
+ ],
+ "whatChanged": "A proviso is added to paragraph 3(1) on Government owned NBFCs, paragraph 19 is deleted, a note on State Government guarantees is added after paragraph 29(1), the first proviso to paragraph 35 is amended, and the IFC group limit in the table under paragraph 39 becomes 45 per cent.",
+ "obligations": [
+  {
+   "title": "Follow your layer's concentration limits",
+   "plain": "If you are a Government owned NBFC, follow the concentration norms and limits of your layer, as your exemptions are withdrawn.",
+   "paras": [
+    "3(1)",
+    "5(1)"
+   ],
+   "due": "June 24, 2026",
+   "priority": "High",
+   "quote": "Provided that a Government owned NBFC shall be guided by the concentration norms and limits applicable to it based on the layer in which it is classified."
+  },
+  {
+   "title": "Take no new exposure on borrowers in breach",
+   "plain": "Let existing breaches run off till maturity, and take no further exposure on those borrowers.",
+   "paras": [
+    "3(1)",
+    "5(1)"
+   ],
+   "due": "June 24, 2026",
+   "priority": "High",
+   "quote": "The breaches (including draw down of existing sanctioned limits), if any, of a Government owned NBFC as on the date of issuance of these Amendment Directions shall be allowed to run-off till maturity, subject to the condition that no further exposure is taken on such obligors."
+  },
+  {
+   "title": "Cover any exposure above limits with risk transfer",
+   "plain": "In the Middle or Upper Layer, go beyond prudential limits only where the extra exposure is fully covered by eligible credit risk transfer instruments.",
+   "paras": [
+    "3(1)",
+    "5(1)"
+   ],
+   "due": "June 24, 2026",
+   "priority": "Medium",
+   "quote": "However, a Government owned NBFC in Middle Layer or Upper Layer can take exposure beyond the prudential limits, provided such additional exposures are fully covered by eligible credit risk transfer instruments resulting in zero net incremental exposures."
+  },
+  {
+   "title": "Treat State guaranteed exposure as exposure to the State",
+   "plain": "In the Upper Layer, record exposures offset by a State Government guarantee as exposure to that State.",
+   "paras": [
+    "29(1)",
+    "5(3)"
+   ],
+   "due": "June 24, 2026",
+   "priority": "Medium",
+   "quote": "The exposures offset by State Government guarantees shall be recognised as an exposure to the guaranteeing State Government."
+  },
+  {
+   "title": "Apply a 20 per cent risk weight to State guaranteed offsets",
+   "plain": "Apply a 20 per cent risk weight to exposures offset by State Government guarantees.",
+   "paras": [
+    "29(1)",
+    "5(3)"
+   ],
+   "due": "June 24, 2026",
+   "priority": "Medium",
+   "quote": "However, since the credit risk transfer instrument in this case would be a State Government guarantee, a risk weight of 20 per cent shall apply to such offset exposures."
+  },
+  {
+   "title": "Keep IFC group exposure within the new limit",
+   "plain": "If you are an Infrastructure Finance Company, keep exposure to a group of connected counterparties within the higher limit, which allows an extra 20 per cent of Tier 1 capital.",
+   "paras": [
+    "35",
+    "5(4)"
+   ],
+   "due": "June 24, 2026",
+   "priority": "Medium",
+   "quote": "Provided that an IFC may exceed the exposure limit by 20 per cent of its Tier 1 capital for exposure to a group of connected counterparties."
+  }
+ ],
+ "penalties": []
+}

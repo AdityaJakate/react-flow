@@ -1,0 +1,215 @@
+{
+ "code": "nt-13538",
+ "summary": [
+  "RBI has replaced the method All India Financial Institutions use to compute the Net Open Position and the capital charge for foreign exchange risk.",
+  "The Net Open Position and capital charge apply at both consolidated and standalone level, and must be met at the close of every business day.",
+  "Positions deducted from capital, and matured unpaid or non-performing securities, are left out.",
+  "Structural foreign currency investments, such as capital in overseas subsidiaries and branches, may be left out if five conditions are met, with the amount recalculated every quarter using the CET1 ratio.",
+  "Capital invested in overseas operations and their unremitted surplus go into the net spot position, based on the quarter end position.",
+  "The Net Open Position covers all foreign currency and gold positions and uses a shorthand method that treats all currencies equally.",
+  "The capital charge is 9 per cent of the overall Net Open Position, on top of capital for credit, interest rate and other risks.",
+  "The changes take effect from April 1, 2027."
+ ],
+ "whatChanged": "Paragraph 192 is replaced with a new method for the Net Open Position and the capital charge on foreign exchange risk, including an optional exclusion for structural foreign exchange positions.",
+ "obligations": [
+  {
+   "title": "Compute forex capital at group and solo level",
+   "plain": "Compute the Net Open Position and hold the forex risk capital charge at both consolidated and standalone level.",
+   "paras": [
+    "192(1)",
+    "4(i)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "An AIFI shall compute Net Open Position and maintain capital charge for foreign exchange risk at both group / consolidated level and solo / standalone level."
+  },
+  {
+   "title": "Meet forex risk capital at every day's close",
+   "plain": "Meet the forex risk capital requirement continuously, at the close of each business day.",
+   "paras": [
+    "192(2)",
+    "4(i)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "An AIFI shall meet the capital requirements for foreign exchange risk on a continuous basis, i.e., at the close of each business day."
+  },
+  {
+   "title": "Leave capital-deducted positions out",
+   "plain": "Do not apply the forex risk charge to positions deducted from regulatory capital, or to their hedges.",
+   "paras": [
+    "192(3)",
+    "4(i)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "An AIFI shall not apply foreign exchange risk capital requirement to any position that is deducted from the AIFI’s regulatory capital, including a position that is hedging such a position."
+  },
+  {
+   "title": "Give bad securities credit risk capital only",
+   "plain": "Treat matured unpaid or non-performing securities as attracting capital for credit risk only.",
+   "paras": [
+    "192(5)",
+    "4(i)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "Such securities shall attract capital only for credit risk."
+  },
+  {
+   "title": "Limit any structural exclusion to the capital ratio hedge",
+   "plain": "If you exclude structural forex positions, limit the exclusion to the amount that neutralises the capital ratio's sensitivity to exchange rates.",
+   "paras": [
+    "192(9)(i)",
+    "4(i)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "The exclusion is limited to the amount that neutralises the sensitivity of the capital ratio to movements in exchange rates."
+  },
+  {
+   "title": "Keep any structural exclusion for six months",
+   "plain": "Keep a structural exclusion in place for at least six months.",
+   "paras": [
+    "192(9)(ii)",
+    "4(i)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "The exclusion from the calculation is made for at least six months."
+  },
+  {
+   "title": "Follow your structural forex risk policy",
+   "plain": "Set up and change structural forex positions only under your risk management policy for them.",
+   "paras": [
+    "192(9)(iii)",
+    "4(i)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "The establishment of a structural foreign exchange position and any changes in its position shall follow the AIFI’s risk management policy for structural foreign exchange positions."
+  },
+  {
+   "title": "Document excluded positions for supervisors",
+   "plain": "Document the positions and amounts excluded and keep them available for supervisory review.",
+   "paras": [
+    "192(9)(v)",
+    "4(i)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "The AIFI shall document and have available for supervisory review the positions and amounts to be excluded from market risk capital requirements."
+  },
+  {
+   "title": "Use the quarter end CET1 ratio for exemptions",
+   "plain": "Use the quarter end CET1 ratio to calculate the maximum structural exemption.",
+   "paras": [
+    "192(12)(i)",
+    "4(i)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "An AIFI shall use the CET1 ratio on quarter end basis for calculating the maximum amount of exemption to structural positions."
+  },
+  {
+   "title": "Recalculate structural exemptions every quarter",
+   "plain": "Recalculate the amount of structural exemptions each quarter.",
+   "paras": [
+    "192(12)(iv)",
+    "4(i)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "An AIFI shall re-calculate the amount of structural exemptions on a quarterly basis."
+  },
+  {
+   "title": "Include all foreign currency and gold positions",
+   "plain": "Include all foreign currency and gold positions, in the trading or banking book, when measuring forex risk capital.",
+   "paras": [
+    "192(13)",
+    "4(i)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "For measuring the capital requirement for foreign exchange risk, an AIFI shall include all positions, within the ‘Scope of Application’ above, in foreign currencies, including gold, regardless of whether these are in the trading book or banking book."
+  },
+  {
+   "title": "Value derivatives at current spot rates",
+   "plain": "Measure derivative positions at current spot rates, with no present value adjustment.",
+   "paras": [
+    "192(22)",
+    "4(i)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "An AIFI shall use the current spot rates, without present value adjustment, for measuring derivative positions."
+  },
+  {
+   "title": "Include overseas capital in the net spot position",
+   "plain": "Include all capital invested in overseas operations in the net spot position.",
+   "paras": [
+    "192(23)",
+    "4(i)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "Subject to the ‘Scope of Application’ above, an AIFI shall include all capital investments in overseas operations under the net spot position for calculation of Net Open Position."
+  },
+  {
+   "title": "Include overseas surplus in the net spot position",
+   "plain": "Include all accumulated or unremitted surplus of overseas operations in the net spot position.",
+   "paras": [
+    "192(24)",
+    "4(i)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "Subject to the ‘Scope of Application’ above, an AIFI shall include all accumulated / unremitted surplus of overseas operations under the net spot position for calculation of Net Open Position."
+  },
+  {
+   "title": "Use the shorthand method",
+   "plain": "Measure portfolio forex risk with the shorthand method, which treats all currencies equally.",
+   "paras": [
+    "192(26)",
+    "4(i)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "an AIFI shall use a shorthand method which treats all currencies equally."
+  },
+  {
+   "title": "Use benchmark spot rates",
+   "plain": "Use spot rates from benchmark administrators authorised under FMRD's directions for the shorthand method.",
+   "paras": [
+    "192(28)",
+    "4(i)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "For calculating Net Open Position as per the shorthand method, an AIFI shall use the spot rates based on financial benchmarks administered by benchmark administrators authorised under the relevant directions issued by FMRD."
+  },
+  {
+   "title": "Set end of business day in an approved policy",
+   "plain": "Fix your end of business day timing in an approved internal policy and apply it consistently.",
+   "paras": [
+    "192(30)",
+    "4(i)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Low",
+   "quote": "For this purpose, an AIFI may define its own end of business day timings, but the same shall be determined as per a duly approved internal policy and followed on a consistent basis."
+  },
+  {
+   "title": "Hold 9 per cent capital on the Net Open Position",
+   "plain": "Hold capital of 9 per cent of the overall Net Open Position, including gold, on top of other risk capital.",
+   "paras": [
+    "192(31)",
+    "4(i)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "The capital requirement for foreign exchange positions, including gold, shall be 9 per cent of the overall Net Open Position computed using the shorthand method."
+  }
+ ],
+ "penalties": []
+}

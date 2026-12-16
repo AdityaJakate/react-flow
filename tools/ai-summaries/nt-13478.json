@@ -1,0 +1,191 @@
+{
+ "code": "nt-13478",
+ "summary": [
+  "RBI now lets banks lend to Real Estate Investment Trusts (REITs) registered with and regulated by SEBI, under a new Section F.",
+  "A REIT must be listed and have at least 80 per cent of its underlying assets earning positive cash flows for at least a year.",
+  "Each bank needs a Board approved policy on lending to REITs and InvITs, covering appraisal, underwriting, limits and monitoring.",
+  "All banks together may lend a REIT or an InvIT no more than 49 per cent of the value of its assets, or a lower limit set by the bank's Board.",
+  "Loans must be fully secured, with no bullet or balloon repayments, and the loan agreement must give lenders strong protection such as an escrow account.",
+  "The rules for lending to Infrastructure Investment Trusts (InvITs) are replaced with a matching set of conditions.",
+  "The changes apply from October 1, 2026, or earlier if a bank adopts them in full. Existing InvIT loans that do not meet them may run off but cannot be renewed or enhanced."
+ ],
+ "whatChanged": "Paragraph 5 now names REITs under real estate and InvITs under infrastructure. A new Section F after paragraph 133 sets out how banks may lend to REITs, and paragraph 137A on lending to InvITs is replaced.",
+ "obligations": [
+  {
+   "title": "Lend only to SEBI registered REITs",
+   "plain": "Lend only to REITs that SEBI registers and regulates.",
+   "paras": [
+    "3(2)",
+    "133A"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Banks shall be permitted to lend to REITs which are registered with and regulated by SEBI."
+  },
+  {
+   "title": "Set a Board approved policy on REIT lending",
+   "plain": "Put in place a Board approved policy on lending to REITs, covering appraisal, sanction conditions, underwriting norms such as DSCR, exposure limits and monitoring.",
+   "paras": [
+    "3(2)",
+    "133C"
+   ],
+   "due": "October 1, 2026",
+   "priority": "High",
+   "quote": "A bank shall put in place a Board approved policy on lending to REITs"
+  },
+  {
+   "title": "Check the REIT trust deed allows the borrowing",
+   "plain": "Where the REIT is a trust, confirm its trust deed allows borrowing in the way the bank is considering.",
+   "paras": [
+    "3(2)",
+    "133D"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "the banks shall establish that the trust deed of the borrowing REIT has relevant provisions for borrowings in the manner that is under consideration by the bank."
+  },
+  {
+   "title": "Monitor the end use of REIT loans",
+   "plain": "Watch closely how REIT loans are used, so that they do not finance activities the rules do not allow.",
+   "paras": [
+    "3(2)",
+    "133E"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall strictly monitor the end use of funds lent to REITs to ensure that this route is not being used to finance activities which are not directly permitted to be financed under the extant regulations."
+  },
+  {
+   "title": "Lend only to REITs with cash generating assets",
+   "plain": "Lend only to a listed REIT with at least 80 per cent of its underlying assets earning positive operating cash flows for at least a year.",
+   "paras": [
+    "3(2)",
+    "133F"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The REIT has at least 80 per cent of its underlying assets generating positive cashflows from operations for a period of not less than one year."
+  },
+  {
+   "title": "Do not fund stressed SPVs through a REIT",
+   "plain": "Make sure a REIT loan is not used to fund its SPVs that already owe regulated entities and are in financial difficulty.",
+   "paras": [
+    "3(2)",
+    "133G"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank shall ensure that lending to a REIT is not used to fund its SPVs having existing loans from REs and which are facing financial difficulty"
+  },
+  {
+   "title": "Refinance only completed REIT projects",
+   "plain": "Refinance an SPV's existing loans only for completed projects that have a completion or occupancy certificate.",
+   "paras": [
+    "3(2)",
+    "133H"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "such refinancing shall be undertaken only in respect of credit facilities towards completed projects that have received a Completion Certificate (CC), Occupancy Certificate (OC), or their equivalent."
+  },
+  {
+   "title": "Avoid bullet repayments on REIT loans",
+   "plain": "Do not use bullet or balloon repayment structures on REIT loans. Bonds, debentures and commercial paper are outside this rule.",
+   "paras": [
+    "3(2)",
+    "133I"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The credit facilities extended by a bank to a REIT shall not involve bullet or ballooning repayment structures"
+  },
+  {
+   "title": "Keep total bank lending to a REIT within 49 per cent",
+   "plain": "Make sure all banks together have lent a REIT and its SPVs no more than 49 per cent of the value of its assets, or a lower Board limit.",
+   "paras": [
+    "3(2)",
+    "133M"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The aggregate exposure of all banks to a borrowing REIT, together with its underlying SPVs/ holding companies, shall not exceed 49 per cent of the value of the REIT’s assets, or such lower limit as may be decided by the bank’s Board."
+  },
+  {
+   "title": "Take a first charge on REIT property",
+   "plain": "Where a REIT loan is secured on property, take an exclusive first charge, or a first pari passu charge under an inter-creditor agreement.",
+   "paras": [
+    "3(2)",
+    "133N"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Where a charge is created over immovable property, it shall invariably be in the nature of an exclusive first charge, or a first pari passu charge where multiple lenders are involved, governed by an inter-creditor agreement or any other arrangements amongst such lenders."
+  },
+  {
+   "title": "Protect the lender in REIT loan agreements",
+   "plain": "Build strong lender protection into REIT loan agreements, such as an escrow account for project cash flows and limits on new debt without lender consent.",
+   "paras": [
+    "3(2)",
+    "133O"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The contractual provisions of the loan agreement shall provide for a high degree of protection for a REIT lender"
+  },
+  {
+   "title": "Check InvIT valuations",
+   "plain": "Satisfy yourself about the valuation method and assumptions used for an InvIT, since its value rests on projected cash flows.",
+   "paras": [
+    "3(3)",
+    "137A(2)(i)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "a bank shall satisfy itself regarding the valuation methodology and the assumptions used for such valuations vis-à-vis bank’s own policy and relevant regulatory standards."
+  },
+  {
+   "title": "Lend only to listed InvITs",
+   "plain": "Lend only to an InvIT that is listed.",
+   "paras": [
+    "3(3)",
+    "137A(2)(iv)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank may lend only to an InvIT which is listed."
+  },
+  {
+   "title": "Keep total bank lending to an InvIT within 49 per cent",
+   "plain": "Make sure all banks together have lent an InvIT and its SPVs no more than 49 per cent of the value of its assets, or a lower Board limit.",
+   "paras": [
+    "3(3)",
+    "137A(3)(iii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The aggregate exposure of all banks to a borrowing InvIT, together with its underlying SPVs/ holding companies, shall not exceed 49 per cent of the value of the InvIT’s assets, or such lower limit as may be decided by the bank’s Board."
+  },
+  {
+   "title": "Cover early termination risk in InvIT loans",
+   "plain": "Include protection against early termination of the underlying project in InvIT loan agreements, such as step-in rights or minimum termination payments.",
+   "paras": [
+    "3(3)",
+    "137A(4)(ii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "mitigation of risk for InvIT lenders in case of early termination of the underlying project (e.g., step-in rights for the lenders, minimum termination payments, etc.)"
+  },
+  {
+   "title": "Do not renew InvIT loans that do not comply",
+   "plain": "Existing InvIT loans that do not meet the new rules may run off, but do not renew or enhance them unless they comply.",
+   "paras": [
+    "4"
+   ],
+   "due": "October 1, 2026",
+   "priority": "High",
+   "quote": "However, the bank shall not review / renew such loans / limits after their expiry on same or different terms, even if such renewal is provided in the contract, or enhance the limits sanctioned prior to the date of these Amendment Directions coming into force, unless they are in compliance with amendments issued vide these Amendment Directions."
+  }
+ ],
+ "penalties": []
+}

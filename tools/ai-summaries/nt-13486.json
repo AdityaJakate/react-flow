@@ -1,0 +1,379 @@
+{
+ "code": "nt-13486",
+ "summary": [
+  "From January 1, 2027, banks of this class must follow new rules on advertising, marketing and selling financial products, both their own and third-party ones.",
+  "The rules add definitions of mis-selling, dark patterns, compulsory bundling, explicit consent and direct selling or marketing agents.",
+  "Each bank needs a policy and a Code of Conduct for its sales staff and agents, and must keep a list of its agents on its website.",
+  "A product may be sold only with the customer's explicit consent, after its key features are disclosed, and the default choice on any consent screen must be No.",
+  "Before selling a product to an individual, the bank must check that it suits the customer, and must not tie a third-party product to its own.",
+  "User interfaces must not use dark patterns. A new annex lists examples such as false urgency, basket sneaking and drip pricing.",
+  "Where mis-selling is established, the bank must refund the full amount the customer paid and compensate them under its policy."
+ ],
+ "whatChanged": "New definitions are added to paragraph 4, a new section F with paragraphs 85A to 85ZA is added after paragraph 85, and Annex IIA on dark patterns is added.",
+ "obligations": [
+  {
+   "title": "Set a policy on advertising and sale of products",
+   "plain": "Put in place a full policy on advertising, marketing and selling your own and third-party products, covering suitability, feedback and compensation for mis-selling.",
+   "paras": [
+    "4(7)",
+    "85A"
+   ],
+   "due": "January 1, 2027",
+   "priority": "High",
+   "quote": "An SFB shall put in place a comprehensive policy for advertising, marketing and sale of its own as well as third-party financial products / services"
+  },
+  {
+   "title": "Cover agents in the sales policy",
+   "plain": "If you use direct selling or marketing agents, include their eligibility, due diligence, training, audit and penal action in the policy.",
+   "paras": [
+    "4(7)",
+    "85B"
+   ],
+   "due": "January 1, 2027",
+   "priority": "High",
+   "quote": "An SFB, availing the services of DSAs / DMAs, shall also include in its policy, aspects related to their eligibility criteria, due diligence at the pre and post-engagement level, training of DSA / DMA sub-agents, functions / activities that may be assigned, performance evaluation standards, inspection / audit, control mechanisms to ensure compliance with statutory requirements along with procedures to be followed and penal actions to be taken in case of non-compliant DSAs / DMAs."
+  },
+  {
+   "title": "Publish a list of your agents",
+   "plain": "Keep an up-to-date list of your direct selling and marketing agents on your website, with their type, address, period of engagement and products.",
+   "paras": [
+    "4(7)",
+    "85C"
+   ],
+   "due": "January 1, 2027",
+   "priority": "High",
+   "quote": "An SFB, availing the services of DSAs / DMAs for sale / marketing of its own or third-party financial products / services, shall maintain and display an up-to-date list of DSAs / DMAs empanelled / engaged with it on its website for reference by the members of public."
+  },
+  {
+   "title": "Update the agent list within 7 days",
+   "plain": "Update the agent list on your website within seven calendar days of any change.",
+   "paras": [
+    "4(7)",
+    "85C"
+   ],
+   "due": "January 1, 2027",
+   "priority": "Medium",
+   "quote": "An SFB shall update the list within seven calendar days of any modification to the list."
+  },
+  {
+   "title": "Use qualified sales staff",
+   "plain": "Make sure employees and agents' sub-agents who sell products hold any qualification or certification their regulators require.",
+   "paras": [
+    "4(7)",
+    "85D"
+   ],
+   "due": "January 1, 2027",
+   "priority": "High",
+   "quote": "An SFB shall ensure that its employees or DSA / DMA sub-agents engaged in the sale of own or third-party financial products / services possess the requisite qualification / certification, if any, prescribed by the respective financial sector regulators."
+  },
+  {
+   "title": "Identify agents in your premises",
+   "plain": "Agents and third-party representatives selling in your premises must be clearly told apart from your employees, with visible identification.",
+   "paras": [
+    "4(7)",
+    "85E"
+   ],
+   "due": "January 1, 2027",
+   "priority": "Medium",
+   "quote": "For the benefit of the customers, any DSA / DMA sub-agent or representative of a TPPS Provider, who is present within the SFB’s premises for sale / marketing of the SFB’s own or third-party financial product / service, shall be distinguishable from the employees of the SFB, including clear ‘on person’ identification."
+  },
+  {
+   "title": "Adopt a Code of Conduct for sales",
+   "plain": "Put in place a Code of Conduct for selling and marketing that covers your employees, agents and their sub-agents, and third-party representatives in your premises.",
+   "paras": [
+    "4(7)",
+    "85F"
+   ],
+   "due": "January 1, 2027",
+   "priority": "High",
+   "quote": "An SFB, based on the instructions mentioned in these Directions, shall put in place a Code of Conduct for sale and marketing of financial products / services, which shall be applicable to the SFB’s own employees, DSAs / DMAs and their sub-agents as well as representatives of any TPPS Provider deployed for the purpose in the SFB’s premises."
+  },
+  {
+   "title": "Get undertakings to follow the Code",
+   "plain": "Before agents start selling for you, get their undertaking that they and their sub-agents will follow the Code of Conduct.",
+   "paras": [
+    "4(7)",
+    "85F"
+   ],
+   "due": "January 1, 2027",
+   "priority": "High",
+   "quote": "Prior to assigning any sale / marketing related activities on its behalf, the SFB shall obtain an undertaking from DSAs / DMAs that they and their sub-agents agree to abide by the Code of Conduct."
+  },
+  {
+   "title": "Publish the Code of Conduct",
+   "plain": "Show the Code of Conduct on your website.",
+   "paras": [
+    "4(7)",
+    "85F"
+   ],
+   "due": "January 1, 2027",
+   "priority": "Medium",
+   "quote": "The SFB shall display the Code of Conduct on its website for reference by public."
+  },
+  {
+   "title": "Sell only with explicit consent",
+   "plain": "Offer or sell any product, your own or a third party's, only with the customer's explicit consent.",
+   "paras": [
+    "4(7)",
+    "85G"
+   ],
+   "due": "January 1, 2027",
+   "priority": "High",
+   "quote": "An SFB shall ensure that products / services, whether own or third-party, are offered / sold to a customer only with her / his explicit consent"
+  },
+  {
+   "title": "Keep consent records",
+   "plain": "Keep consent and related records until one year after the contract for the product ends.",
+   "paras": [
+    "4(7)",
+    "85G"
+   ],
+   "due": "January 1, 2027",
+   "priority": "Medium",
+   "quote": "The SFB shall store or preserve consent and related records of a product / service sold by it till one year from the date of cessation of the contractual agreement with respect to the product / service."
+  },
+  {
+   "title": "Use prescribed formats for key features",
+   "plain": "Where a regulator has set a format for key features, such as a KFS or MITC, use it.",
+   "paras": [
+    "4(7)",
+    "85H"
+   ],
+   "due": "January 1, 2027",
+   "priority": "Medium",
+   "quote": "Wherever the Reserve Bank or other financial sector regulator has prescribed any specific format for disclosure of such key features of any product / service such as Key Facts Statement (KFS), Most Important Terms and Conditions (MITC), etc., an SFB shall use the prescribed format for disclosure of such key features."
+  },
+  {
+   "title": "Set consent screens to No by default",
+   "plain": "On any consent screen, make No the default choice, and do not let consent be given without going through the terms.",
+   "paras": [
+    "4(7)",
+    "85I"
+   ],
+   "due": "January 1, 2027",
+   "priority": "High",
+   "quote": "Further, the default choice for the customer to give consent shall be ‘No’ / ‘I do not agree’."
+  },
+  {
+   "title": "Do not pass off third-party products as your own",
+   "plain": "Never advertise or market a third-party product as your own.",
+   "paras": [
+    "4(7)",
+    "85J"
+   ],
+   "due": "January 1, 2027",
+   "priority": "High",
+   "quote": "An SFB shall not advertise / market any TPPS as its own."
+  },
+  {
+   "title": "Show rates and charges in promotions",
+   "plain": "Disclose the interest rate and other fees and charges in all promotional material.",
+   "paras": [
+    "4(7)",
+    "85K"
+   ],
+   "due": "January 1, 2027",
+   "priority": "High",
+   "quote": "Such materials shall disclose the interest rate and other fees / charges associated with the financial product / service being promoted."
+  },
+  {
+   "title": "Send promotions only with consent",
+   "plain": "Send promotional messages only to customers who have given explicit consent to receive them.",
+   "paras": [
+    "4(7)",
+    "85L"
+   ],
+   "due": "January 1, 2027",
+   "priority": "High",
+   "quote": "An SFB shall send promotional communication / alerts about promotional offers in respect of its own or third-party financial products / services to a customer only if he / she has given explicit consent to receive such communication / alerts."
+  },
+  {
+   "title": "Make unsubscribing simple",
+   "plain": "Keep the process to unsubscribe from services or promotions easy and simple.",
+   "paras": [
+    "4(7)",
+    "85M"
+   ],
+   "due": "January 1, 2027",
+   "priority": "Medium",
+   "quote": "An SFB shall ensure that the process for unsubscribing from any kind of services or promotional communication is easy and simple."
+  },
+  {
+   "title": "Call or visit customers only from 9 to 7",
+   "plain": "Sales staff and agents should call or visit customers normally between 9:00 and 19:00 only, unless the customer asks otherwise.",
+   "paras": [
+    "4(7)",
+    "85N(4)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "Medium",
+   "quote": "make telephonic contacts and / or visits to customers normally between 09:00 hours and 19:00 hours"
+  },
+  {
+   "title": "Do not visit customers without consent",
+   "plain": "Sales staff and agents must not visit a customer's home, business or office without explicit consent.",
+   "paras": [
+    "4(7)",
+    "85N(8)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "Medium",
+   "quote": "do not visit a customer at her / his residence / business / office without her / his explicit consent"
+  },
+  {
+   "title": "Check suitability before selling",
+   "plain": "Before selling a product to an individual, check that it suits the customer's age, income, financial literacy and risk tolerance.",
+   "paras": [
+    "4(7)",
+    "85P"
+   ],
+   "due": "January 1, 2027",
+   "priority": "High",
+   "quote": "Before a financial product / service, other than those determined as suitable for all customers as per the SFB’s policy, is sold to an individual customer, its suitability and appropriateness for the customer shall be determined by the SFB based on an analysis of the features, risk-return attributes, time horizon, complexity, fee structure, etc. vis-à-vis the customer’s age, income, level of financial literacy, risk tolerance, etc."
+  },
+  {
+   "title": "Use a separate form for each product",
+   "plain": "Use a specific application form for each product, showing its nature and features. Digital forms with several products need a separate section and consent for each.",
+   "paras": [
+    "4(7)",
+    "85Q"
+   ],
+   "due": "January 1, 2027",
+   "priority": "Medium",
+   "quote": "In case of physical application, an SFB shall use a specific application form for the sale of a particular product / service"
+  },
+  {
+   "title": "Give documents in a language the customer understands",
+   "plain": "Make sale documents, including terms and conditions, available in the regional language or one the customer understands.",
+   "paras": [
+    "4(7)",
+    "85R"
+   ],
+   "due": "January 1, 2027",
+   "priority": "Medium",
+   "quote": "An SFB shall ensure that all documents related to sale of its own products / services, including the terms and conditions, are also available in the language of the region or in a language understood by the customer."
+  },
+  {
+   "title": "Acknowledge each application",
+   "plain": "Send the customer an acknowledgement of each product application, with a phone number for queries.",
+   "paras": [
+    "4(7)",
+    "85S"
+   ],
+   "due": "January 1, 2027",
+   "priority": "Medium",
+   "quote": "Subsequent to receipt of an application from the customer for purchase of a product / service, the SFB, through a message / email or any other secure medium, shall send an acknowledgement to the customer regarding receipt of her / his application for the specific product / service."
+  },
+  {
+   "title": "Give the customer a signed copy",
+   "plain": "After a sale, give the customer a copy of the signed terms or agreement, delivered securely.",
+   "paras": [
+    "4(7)",
+    "85T"
+   ],
+   "due": "January 1, 2027",
+   "priority": "Medium",
+   "quote": "On completion of a sale, copy of the terms and conditions / agreement signed by the customer and the employee of the SFB or the TPPS Provider, as applicable, shall be provided to the customer, either physically or digitally."
+  },
+  {
+   "title": "Remove incentives for mis-selling",
+   "plain": "Make sure your policies and practices give no incentive to mis-sell, and staff take no incentive from third-party providers.",
+   "paras": [
+    "4(7)",
+    "85U"
+   ],
+   "due": "January 1, 2027",
+   "priority": "High",
+   "quote": "An SFB shall ensure that its policies and practices do not create incentives for mis-selling of products / services, whether its own or offered on behalf of a third-party."
+  },
+  {
+   "title": "Do not force bundled products",
+   "plain": "Do not compulsorily bundle a third-party product with your own. Where one is needed as a risk cover, let the customer buy it from any provider.",
+   "paras": [
+    "4(7)",
+    "85V"
+   ],
+   "due": "January 1, 2027",
+   "priority": "High",
+   "quote": "An SFB shall not resort to compulsory bundling of any TPPS with any of its own product / service."
+  },
+  {
+   "title": "Do not fund purchases from a loan without consent",
+   "plain": "Do not pay for a product out of a customer's loan without their explicit consent.",
+   "paras": [
+    "4(7)",
+    "85W"
+   ],
+   "due": "January 1, 2027",
+   "priority": "High",
+   "quote": "An SFB shall not fund the purchase of a product / service by a customer, whether of its own or of a third-party, out of any loan facility sanctioned to the customer without her / his explicit consent."
+  },
+  {
+   "title": "Keep dark patterns out of your apps",
+   "plain": "Make sure your and your agents' user interfaces use no dark patterns, and follow the CCPA's 2023 guidelines on them.",
+   "paras": [
+    "4(7)",
+    "85X"
+   ],
+   "due": "January 1, 2027",
+   "priority": "High",
+   "quote": "An SFB and its DSA / DMA shall ensure that their user interfaces do not deploy any dark pattern."
+  },
+  {
+   "title": "Test and audit user interfaces",
+   "plain": "Put user interfaces through user testing and periodic internal audit to find unfair features such as dark patterns.",
+   "paras": [
+    "4(7)",
+    "85X"
+   ],
+   "due": "January 1, 2027",
+   "priority": "Medium",
+   "quote": "User interfaces deployed by the SFB and the DSA / DMA shall be subject to user testing and periodic internal audit for identification of any unfair features, including dark patterns."
+  },
+  {
+   "title": "Seek customer feedback within 30 days",
+   "plain": "Ask customers for feedback within 30 days of a sale, through a team not involved in selling, to check they understood the product and its risks.",
+   "paras": [
+    "4(7)",
+    "85Y"
+   ],
+   "due": "January 1, 2027",
+   "priority": "Medium",
+   "quote": "An SFB shall establish a mechanism to seek feedback from customers, within a period of 30 days from the sale of any financial product / service"
+  },
+  {
+   "title": "Prepare a half-yearly feedback report",
+   "plain": "Prepare a half-yearly report on the feedback and use it to review policies and products.",
+   "paras": [
+    "4(7)",
+    "85Y"
+   ],
+   "due": "January 1, 2027",
+   "priority": "Medium",
+   "quote": "A half-yearly report on the findings of the feedback shall be prepared and utilised for review of existing policies and features of financial products / services."
+  },
+  {
+   "title": "Refund the customer for mis-selling",
+   "plain": "Where mis-selling is established, refund the full amount the customer paid and tell them the sale is cancelled.",
+   "paras": [
+    "4(7)",
+    "85Z"
+   ],
+   "due": "January 1, 2027",
+   "priority": "High",
+   "quote": "In cases where mis-selling of a financial product / service is established, the SFB shall refund the entire amount paid by the customer for purchase of the financial product / service and also intimate the customer about cancellation of the sale, wherever applicable."
+  },
+  {
+   "title": "Compensate customers for mis-selling losses",
+   "plain": "Also compensate the customer for any loss caused by mis-selling, as your approved policy sets out.",
+   "paras": [
+    "4(7)",
+    "85Z"
+   ],
+   "due": "January 1, 2027",
+   "priority": "High",
+   "quote": "Further, the SFB shall also compensate the customer for any loss arising due to mis-selling, as per its approved policy."
+  }
+ ],
+ "penalties": []
+}

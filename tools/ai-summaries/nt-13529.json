@@ -1,0 +1,24 @@
+{
+ "code": "nt-13529",
+ "summary": [
+  "RBI has changed how AD Category-I banks count their open foreign exchange positions.",
+  "Banks must leave out positions from hedges on FCNR (B) deposits, external commercial borrowings and overseas foreign currency borrowings raised under RBI's June 8, 2026 swap facility circulars.",
+  "This applies both to the NOP-INR limit and to the net overnight open position under the Master Direction on risk management and inter-bank dealings.",
+  "Banks must still follow A.P. (DIR Series) Circular No. 24 of March 27, 2026 while doing so.",
+  "The circular partly modifies A.P. (DIR Series) Circular No. 13 of June 8, 2026."
+ ],
+ "whatChanged": "A.P. (DIR Series) Circular No. 13 of June 8, 2026 is partly modified so that hedged positions on swap-facility FCNR (B) deposits, ECBs and OFCBs are left out of open position computation.",
+ "obligations": [
+  {
+   "title": "Leave swap-facility hedges out of open positions",
+   "plain": "Exclude positions from hedges on FCNR (B) deposits, ECBs and overseas foreign currency borrowings raised under the swap facility circulars when you compute open positions.",
+   "paras": [
+    "2"
+   ],
+   "due": "June 23, 2026",
+   "priority": "High",
+   "quote": "it has been decided that AD Cat-I banks shall exclude the positions arising out of hedged transactions related to FCNR (B) deposits, External Commercial Borrowings and Overseas Foreign Currency Borrowings raised in terms of the aforesaid circulars"
+  }
+ ],
+ "penalties": []
+}

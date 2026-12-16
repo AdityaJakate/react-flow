@@ -1,0 +1,47 @@
+{
+ "code": "nt-13480",
+ "summary": [
+  "This change goes with the new rules that let banks lend to REITs.",
+  "Exposures to REITs count as commercial real estate and carry a risk weight of 100 per cent.",
+  "Where a REIT exposure is a capital market exposure, the risk weight is 125 per cent.",
+  "REIT loans made by an Indian bank's overseas branches carry a risk weight of 150 per cent.",
+  "The change applies from October 1, 2026, or earlier if a bank adopts the REIT lending rules in full."
+ ],
+ "whatChanged": "New paragraphs 61A and 61B set the risk weights for exposures to REITs.",
+ "obligations": [
+  {
+   "title": "Risk weight REIT exposures at 100 per cent",
+   "plain": "Treat REIT exposures as commercial real estate with a 100 per cent risk weight.",
+   "paras": [
+    "3",
+    "61A"
+   ],
+   "due": "October 1, 2026",
+   "priority": "High",
+   "quote": "Exposures to Real Estate Investment Trusts (REITs) shall be treated as Commercial Real Estate (CRE) exposures and shall attract a risk weight of 100 per cent."
+  },
+  {
+   "title": "Use 125 per cent for REIT capital market exposures",
+   "plain": "Where a REIT exposure is a capital market exposure, use a 125 per cent risk weight.",
+   "paras": [
+    "3",
+    "61A"
+   ],
+   "due": "October 1, 2026",
+   "priority": "High",
+   "quote": "the applicable risk weight shall be 125 per cent."
+  },
+  {
+   "title": "Use 150 per cent for overseas branch REIT loans",
+   "plain": "REIT loans made through overseas branches carry a 150 per cent risk weight.",
+   "paras": [
+    "3",
+    "61B"
+   ],
+   "due": "October 1, 2026",
+   "priority": "High",
+   "quote": "Lending to REITs undertaken by overseas branches of an Indian bank shall attract a risk weight of 150 per cent."
+  }
+ ],
+ "penalties": []
+}

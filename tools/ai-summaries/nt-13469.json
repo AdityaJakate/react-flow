@@ -1,0 +1,85 @@
+{
+ "code": "nt-13469",
+ "summary": [
+  "RBI has opened a US Dollar-Rupee swap facility for ECBs of PSUs with an average maturity of three years or more, drawn from June 8, 2026 to December 31, 2026.",
+  "It also covers overseas foreign currency borrowings that AD Category-I banks raise for at least three years.",
+  "It does not cover ECBs with embedded options or ECBs raised to refinance or repay existing ECBs.",
+  "The swap runs at a fixed 1.5 per cent a year, compounded semi-annually, for up to five years, in multiples of USD one million.",
+  "Each request needs a signed declaration, and the facility is open up to January 15, 2027 for flows up to December 31, 2026.",
+  "OFCBs under the facility must meet paragraph 5 of part C of the master direction on risk management and interbank dealings."
+ ],
+ "whatChanged": "A new US Dollar-Rupee swap facility with RBI is available for eligible PSU ECBs and bank overseas borrowings raised up to December 31, 2026.",
+ "obligations": [
+  {
+   "title": "Check ECB eligibility before offering the swap",
+   "plain": "Only PSU ECBs of three years or more average maturity qualify; ECBs with embedded options or raised to refinance or repay ECBs do not.",
+   "paras": [
+    "2(a)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The facility will also be available for the undrawn portion as on date for any existing ECB but will not be available for borrowings with embedded options, or ECBs raised for refinancing / repayment of existing ECBs"
+  },
+  {
+   "title": "Raise OFCBs for at least three years",
+   "plain": "Overseas foreign currency borrowings raised by the bank qualify only with a minimum maturity of three years.",
+   "paras": [
+    "2(b)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(b) Overseas Foreign Currency Borrowings (OFCBs) raised by Authorised Dealer Category I banks for a minimum maturity of 3 years."
+  },
+  {
+   "title": "Keep swap tenor within the borrowing schedule",
+   "plain": "The swap can run no longer than the repayment schedule or maturity of the ECB or OFCB, and no more than five years.",
+   "paras": [
+    "3(a)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The maximum tenor of swap will be coterminous with the repayment schedule / maturity of the ECB/ OFCB, subject to maximum period of five years."
+  },
+  {
+   "title": "Limit weekly swaps to earlier eligible inflows",
+   "plain": "In any week, swap no more than the eligible ECB and OFCB inflows of the preceding weeks.",
+   "paras": [
+    "3(b)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "During any week, the maximum amount of US Dollars that a bank would be eligible to swap with RBI would be equal to the eligible ECB/ OFCB inflows raised in equivalent US Dollar terms during the preceding week(s)."
+  },
+  {
+   "title": "Pay the fixed swap premium",
+   "plain": "The swap carries a fixed rate of 1.5 per cent a year compounded semi-annually, paid with the rupees returned in the reverse leg.",
+   "paras": [
+    "3(c)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The swap will be undertaken at a fixed rate of 1.5 per cent per annum compounded semi-annually."
+  },
+  {
+   "title": "Send a signed declaration with each request",
+   "plain": "Authorised signatories must declare that the bank hedged eligible ECB inflows or received eligible OFCB flows in the preceding weeks.",
+   "paras": [
+    "3(d)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(d) Banks desirous of availing the Swap Facility will have to furnish a declaration duly signed by their authorised signatories that they are availing the swap facility for having facilitated hedging of eligible ECB inflows and received eligible OFCB flows during the preceding week(s)."
+  },
+  {
+   "title": "Use the facility by January 15, 2027",
+   "plain": "The window stays open up to January 15, 2027 for ECB drawdowns and OFCB flows up to December 31, 2026.",
+   "paras": [
+    "3(f)"
+   ],
+   "due": "January 15, 2027",
+   "priority": "High",
+   "quote": "(f) The Swap Facility comes into effect from the date of this circular and will remain open up to January 15, 2027 for eligible ECB drawdowns made and OFCB flows received up to December 31, 2026."
+  }
+ ],
+ "penalties": []
+}

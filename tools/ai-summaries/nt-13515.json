@@ -1,0 +1,44 @@
+{
+ "code": "nt-13515",
+ "summary": [
+  "Authorised Dealer Category-I banks must report the FCNR (B) deposits, ECBs and OFCBs they raise under RBI's June 8, 2026 swap facilities.",
+  "The data goes to RBI every day by 6 p.m., in the formats in Annex I, II and III.",
+  "FCNR (B) data goes in Annex I, ECB data in Annex II and OFCB data in Annex III, each to its own RBI mailbox.",
+  "On a day with no transactions, banks send a NIL statement, except on Saturdays and holidays.",
+  "Data from June 8, 2026 up to this circular goes in with the first report, due on June 22, 2026."
+ ],
+ "whatChanged": "A new daily report is set up for deposits and borrowings raised under the two swap facility circulars of June 8, 2026.",
+ "obligations": [
+  {
+   "title": "Report swap facility data every day by 6 p.m.",
+   "plain": "Send RBI daily data on FCNR (B) deposits, ECBs and OFCBs raised under the June 8, 2026 swap facilities by 6 p.m., using the format in Annex I, II or III.",
+   "paras": [
+    "2"
+   ],
+   "due": "June 19, 2026",
+   "priority": "High",
+   "quote": "All AD Category-I banks are advised to submit daily data on FCNR (B) deposits, External Commercial Borrowings (ECBs) and Overseas Foreign Currency Borrowings (OFCBs), mobilized under the provisions of the above FMOD circulars, by 6 p.m. every day."
+  },
+  {
+   "title": "Send a NIL statement on days with no transactions",
+   "plain": "If nothing was raised on a day, send a NIL statement. Saturdays and holidays are exempt.",
+   "paras": [
+    "2"
+   ],
+   "due": "June 19, 2026",
+   "priority": "Medium",
+   "quote": "In case of no transactions during the day, a NIL statement should be submitted (except on Saturdays and holidays)."
+  },
+  {
+   "title": "Send the backlog with the first report",
+   "plain": "Include the data from June 8, 2026 up to this circular with the first report, due on June 22, 2026.",
+   "paras": [
+    "3"
+   ],
+   "due": "June 22, 2026",
+   "priority": "High",
+   "quote": "The data on FCNR (B) deposits, ECBs and OFCBs from June 08, 2026 till issuance of these directions, shall be submitted along with the first reporting due on June 22, 2026."
+  }
+ ],
+ "penalties": []
+}

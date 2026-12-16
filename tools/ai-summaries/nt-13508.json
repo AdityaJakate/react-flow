@@ -1,0 +1,35 @@
+{
+ "code": "nt-13508",
+ "summary": [
+  "This amends the Capital Adequacy Directions for banks of this class on loans guaranteed under the Government's Emergency Credit Line Guarantee Scheme (ECLGS) 5.0, with immediate effect from June 16, 2026.",
+  "75% of the guaranteed portion of such a loan gets a zero percent risk weight, because that part of the claim is expected to be settled within thirty days of invoking the guarantee.",
+  "The rest of the loan keeps the risk weight that the existing rules give it.",
+  "The change follows the National Credit Guarantee Trustee Company's circular of May 8, 2026 on ECLGS 5.0."
+ ],
+ "whatChanged": "A new paragraph 25A is inserted on the risk weight for exposures guaranteed under ECLGS 5.0.",
+ "obligations": [
+  {
+   "title": "Apply a zero risk weight to 75% of the ECLGS 5.0 guarantee",
+   "plain": "Give a zero percent risk weight to 75% of the guaranteed portion of loans covered by ECLGS 5.0.",
+   "paras": [
+    "4(1)",
+    "25A"
+   ],
+   "due": "June 16, 2026",
+   "priority": "High",
+   "quote": "Exposures guaranteed under the Emergency Credit Line Guarantee Scheme (ECLGS) 5.0 shall attract risk weight of zero percent to the extent of 75% of the guaranteed portion"
+  },
+  {
+   "title": "Risk-weight the rest of an ECLGS 5.0 loan as usual",
+   "plain": "Give the remaining part of an ECLGS 5.0 loan the risk weight set by the existing rules.",
+   "paras": [
+    "4(1)",
+    "25A"
+   ],
+   "due": "June 16, 2026",
+   "priority": "Medium",
+   "quote": "The remaining exposure shall attract risk weight as per the extant guidelines"
+  }
+ ],
+ "penalties": []
+}

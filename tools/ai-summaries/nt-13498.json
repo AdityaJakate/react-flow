@@ -1,0 +1,148 @@
+{
+ "code": "nt-13498",
+ "summary": [
+  "From January 1, 2027, RBI rewrites the rules for banks of this class on selling mutual funds and insurance as an agent.",
+  "Agency business now means acting as an agent of the product provider without taking any risk, and referral services means only passing on information about the provider's products.",
+  "Only regulated products may be sold or referred, meaning products under RBI, SEBI, IRDAI, PFRDA or an overseas regulator including IFSCA.",
+  "Mutual fund agency needs Board approval, must follow SEBI rules, is done for a fee only, and needs proper controls.",
+  "Insurance corporate agency must follow IRDAI rules for a composite corporate agent and is done for a fee only, told to customers upfront.",
+  "The bank must make sure the mutual fund or insurer has a good complaints process, and only products covered by an arrangement may appear on its digital channels.",
+  "The separate rule on telling customers about commission and fees, paragraph 25, is removed."
+ ],
+ "whatChanged": "In paragraph 4 the definitions of agency business and referral services are replaced and definitions of regulated products and of third-party products and providers are added, paragraphs 18 and 20 and paragraph 23(1) are replaced, paragraphs 23(2) and 23(6) are omitted, and paragraph 25 is omitted.",
+ "obligations": [
+  {
+   "title": "Get Board approval for mutual fund agreements",
+   "plain": "Before signing an agreement with a mutual fund to market its units, get approval from the Board.",
+   "paras": [
+    "4(ii)",
+    "18"
+   ],
+   "due": "January 1, 2027",
+   "priority": "High",
+   "quote": "RRB may, with the approval of their Board, enter into agreement with Mutual Funds for marketing their units"
+  },
+  {
+   "title": "Follow SEBI rules when selling mutual funds",
+   "plain": "Follow SEBI's guidelines and regulations, including its code of conduct, when distributing mutual fund products.",
+   "paras": [
+    "4(ii)",
+    "18(1)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "High",
+   "quote": "An RRB shall comply with the SEBI guidelines / regulations, including its code of conduct, for distribution of mutual fund products."
+  },
+  {
+   "title": "Sell mutual funds for a fee only, with no risk",
+   "plain": "Do mutual fund business only for a fee, without taking on any risk.",
+   "paras": [
+    "4(ii)",
+    "18(3)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "High",
+   "quote": "The business shall be undertaken on fee basis without any risk participation."
+  },
+  {
+   "title": "Tell customers upfront about the fee basis for mutual funds",
+   "plain": "Tell customers clearly and upfront that mutual fund business is done for a fee with no risk taken by the bank.",
+   "paras": [
+    "4(ii)",
+    "18(3)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "Medium",
+   "quote": "This shall be explicitly disclosed upfront to the customers."
+  },
+  {
+   "title": "Put controls in place for mutual fund business",
+   "plain": "Set up adequate and effective control mechanisms for the mutual fund agency business.",
+   "paras": [
+    "4(ii)",
+    "18(4)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "Medium",
+   "quote": "An RRB shall put in place adequate and effective control mechanisms."
+  },
+  {
+   "title": "Check the mutual fund's complaints process",
+   "plain": "Make sure each mutual fund whose products are sold has a strong process for handling customer complaints.",
+   "paras": [
+    "4(ii)",
+    "18(5)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "Medium",
+   "quote": "It shall be ensured that Mutual Funds whose products are being sold have robust customer grievance redressal arrangements in place."
+  },
+  {
+   "title": "Show only covered mutual fund products online",
+   "plain": "List or display on the website and digital channels only the mutual fund products covered by the arrangement.",
+   "paras": [
+    "4(ii)",
+    "18(6)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "Medium",
+   "quote": "Only such mutual fund products which are covered under the arrangement shall be listed or displayed on websites or any other digital banking channels offered by the RRBs"
+  },
+  {
+   "title": "Follow IRDAI rules for insurance corporate agency",
+   "plain": "When taking up corporate agency business for insurance, follow IRDAI's regulations for a composite corporate agent.",
+   "paras": [
+    "4(iii)",
+    "20(1)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "High",
+   "quote": "An RRB should comply with the Insurance Regulatory and Development Authority of India (IRDAI) regulations for acting as 'composite corporate agent'."
+  },
+  {
+   "title": "Sell insurance for a fee only, with no risk",
+   "plain": "Do insurance agency business only for a fee, without taking on any risk.",
+   "paras": [
+    "4(iii)",
+    "20(3)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "High",
+   "quote": "The business shall be undertaken on fee basis without any risk participation."
+  },
+  {
+   "title": "Tell customers upfront about the fee basis for insurance",
+   "plain": "Tell customers clearly and upfront that insurance business is done for a fee with no risk taken by the bank.",
+   "paras": [
+    "4(iii)",
+    "20(3)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "Medium",
+   "quote": "This shall be explicitly disclosed upfront to the customers."
+  },
+  {
+   "title": "Check the insurer's complaints process",
+   "plain": "Make sure each insurance company whose products are sold has a strong process for handling customer complaints.",
+   "paras": [
+    "4(iii)",
+    "20(4)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "Medium",
+   "quote": "It shall be ensured that insurance companies whose products are being sold have robust customer grievance redressal arrangements in place."
+  },
+  {
+   "title": "Show only covered insurance products online",
+   "plain": "List or display on the website and digital channels only the insurance products covered by the arrangement.",
+   "paras": [
+    "4(iii)",
+    "20(5)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "Medium",
+   "quote": "Only such insurance products which are covered under the arrangement shall be listed or displayed on websites or any other digital banking channels offered by the RRBs"
+  }
+ ],
+ "penalties": []
+}

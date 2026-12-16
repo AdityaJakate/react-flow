@@ -1,0 +1,169 @@
+{
+ "code": "nt-13481",
+ "summary": [
+  "RBI has replaced the rules on how banks of this class lend to Infrastructure Investment Trusts (InvITs).",
+  "Banks may lend only to listed InvITs registered with and regulated by SEBI, with at least 80 per cent of their assets in completed, revenue generating projects.",
+  "Each bank needs a Board approved policy on InvIT lending and must check how the InvIT is valued.",
+  "All banks together may lend an InvIT no more than 49 per cent of the value of its assets, or a lower limit set by the bank's Board.",
+  "Banks may not finance an InvIT to buy equity in other entities.",
+  "Loans must be fully secured, with no bullet or balloon repayments, and loan agreements must protect lenders, including against early termination of the project.",
+  "The rules apply from October 1, 2026, or earlier if a bank adopts them in full. Existing InvIT loans that do not meet them may run off but cannot be renewed or enhanced."
+ ],
+ "whatChanged": "Paragraph 137A on lending to InvITs is replaced with new conditions on eligibility, policy, leverage, security and loan terms.",
+ "obligations": [
+  {
+   "title": "Lend only to SEBI registered InvITs",
+   "plain": "Lend only to InvITs that SEBI registers and regulates.",
+   "paras": [
+    "3(1)",
+    "137A(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Banks shall be permitted to lend to InvITs which are registered with and regulated by SEBI."
+  },
+  {
+   "title": "Set a Board approved policy on InvIT lending",
+   "plain": "Put in place a Board approved policy on lending to InvITs, covering appraisal, sanction conditions, underwriting norms such as DSCR, exposure limits and monitoring.",
+   "paras": [
+    "3(1)",
+    "137A(2)(i)"
+   ],
+   "due": "October 1, 2026",
+   "priority": "High",
+   "quote": "A bank shall put in place a Board approved policy on lending to InvITs"
+  },
+  {
+   "title": "Check InvIT valuations",
+   "plain": "Satisfy yourself about the valuation method and assumptions used for an InvIT, since its value rests on projected cash flows.",
+   "paras": [
+    "3(1)",
+    "137A(2)(i)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "a bank shall satisfy itself regarding the valuation methodology and the assumptions used for such valuations vis-à-vis bank’s own policy and relevant regulatory standards."
+  },
+  {
+   "title": "Check the InvIT trust deed allows the borrowing",
+   "plain": "Where the InvIT is a trust, confirm its trust deed allows borrowing in the way the bank is considering.",
+   "paras": [
+    "3(1)",
+    "137A(2)(ii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "the banks shall establish that the trust deed of the borrowing InvIT has relevant provisions for borrowings in the manner that is under consideration by the bank."
+  },
+  {
+   "title": "Monitor the end use of InvIT loans",
+   "plain": "Watch closely how InvIT loans are used, so that they do not finance activities the rules do not allow.",
+   "paras": [
+    "3(1)",
+    "137A(2)(iii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall strictly monitor the end use of funds lent to InvITs to ensure that this route is not being used to finance activities which are not directly permitted to be financed under the extant regulations."
+  },
+  {
+   "title": "Lend only to listed InvITs",
+   "plain": "Lend only to an InvIT that is listed.",
+   "paras": [
+    "3(1)",
+    "137A(2)(iv)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank may lend only to an InvIT which is listed."
+  },
+  {
+   "title": "Do not fund stressed SPVs through an InvIT",
+   "plain": "Make sure an InvIT loan is not used to fund its SPVs that already owe regulated entities and are in financial difficulty.",
+   "paras": [
+    "3(1)",
+    "137A(2)(v)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank shall ensure that lending to an InvIT is not used to fund its SPVs having existing loans from REs and which are facing financial difficulty"
+  },
+  {
+   "title": "Refinance only operating InvIT projects",
+   "plain": "Refinance an SPV's existing loans only for completed projects that have started commercial operations.",
+   "paras": [
+    "3(1)",
+    "137A(2)(vi)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "such refinancing shall be undertaken only in respect of credit facilities towards completed projects that have achieved commencement of commercial operations."
+  },
+  {
+   "title": "Avoid bullet repayments on InvIT loans",
+   "plain": "Do not use bullet or balloon repayment structures on InvIT loans. Bonds, debentures and commercial paper are outside this rule.",
+   "paras": [
+    "3(1)",
+    "137A(2)(vii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The credit facilities extended by a bank to an InvIT shall not involve bullet or ballooning repayment structures"
+  },
+  {
+   "title": "Do not fund InvITs to buy equity",
+   "plain": "Do not lend to an InvIT for buying equity of other entities.",
+   "paras": [
+    "3(1)",
+    "137A(2)(viii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Bank shall not extend finance to InvITs for acquiring equity of other entities."
+  },
+  {
+   "title": "Keep total bank lending to an InvIT within 49 per cent",
+   "plain": "Make sure all banks together have lent an InvIT and its SPVs no more than 49 per cent of the value of its assets, or a lower Board limit.",
+   "paras": [
+    "3(1)",
+    "137A(3)(iii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The aggregate exposure of all banks to a borrowing InvIT, together with its underlying SPVs / holding companies, shall not exceed 49 per cent of the value of the InvIT’s assets, or such lower limit as may be decided by the bank’s Board."
+  },
+  {
+   "title": "Take a first charge on InvIT property",
+   "plain": "Where an InvIT loan is secured on property, take an exclusive first charge, or a first pari passu charge under an inter-creditor agreement.",
+   "paras": [
+    "3(1)",
+    "137A(4)(i)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Where a charge is created over immovable property, it shall invariably be in the nature of an exclusive first charge, or a first pari passu charge where multiple lenders are involved, governed by an inter-creditor agreement or any other arrangement amongst such lenders."
+  },
+  {
+   "title": "Cover early termination risk in InvIT loans",
+   "plain": "Include protection against early termination of the underlying project in InvIT loan agreements, such as step-in rights or minimum termination payments.",
+   "paras": [
+    "3(1)",
+    "137A(4)(ii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "mitigation of risk for InvIT lenders in case of early termination of the underlying project (e.g., step-in rights for the lenders, minimum termination payments, etc.)"
+  },
+  {
+   "title": "Do not renew InvIT loans that do not comply",
+   "plain": "Existing InvIT loans that do not meet the new rules may run off, but do not renew or enhance them unless they comply.",
+   "paras": [
+    "4"
+   ],
+   "due": "October 1, 2026",
+   "priority": "High",
+   "quote": "However, the bank shall not review / renew such loans / limits after their expiry on same or different terms, even if such renewal is provided in the contract, or enhance the limits sanctioned prior to the date of these Amendment Directions coming into force, unless they are in compliance with amendments issued vide these Amendment Directions."
+  }
+ ],
+ "penalties": []
+}

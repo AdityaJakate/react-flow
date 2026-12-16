@@ -1,0 +1,59 @@
+{
+ "code": "nt-13500",
+ "summary": [
+  "From January 1, 2027, RBI rewrites the rules for rural co-operative banks on selling insurance and other third-party financial products as an agent.",
+  "Agency business now means acting as an agent of the product provider without taking any risk, and referral services means only passing on information about the provider's products.",
+  "Only regulated products count, meaning products under RBI, SEBI, IRDAI, PFRDA or an overseas regulator including IFSCA.",
+  "Insurance agency is done for a fee only with no risk, and the bank must tell customers this upfront.",
+  "The bank must make sure each insurer has a good complaints process, and only covered insurance products may appear on its digital channels.",
+  "Referral arrangements with insurers must follow the conduct rules and the relevant IRDAI regulations, and some older conditions in paragraphs 15 and 26 are removed."
+ ],
+ "whatChanged": "In paragraph 4 the definitions of agency business and referral services are replaced and definitions of regulated products and of third-party products and providers are added, paragraphs 15(2), 15(7), 15(10), 26(2) and 26(6) are omitted, new paragraphs 21A to 21D are added after paragraph 21, and paragraph 26(1) is replaced.",
+ "obligations": [
+  {
+   "title": "Sell insurance for a fee only, with no risk",
+   "plain": "Do insurance agency business only for a fee, without taking on any risk.",
+   "paras": [
+    "4(iii)",
+    "21B"
+   ],
+   "due": "January 1, 2027",
+   "priority": "High",
+   "quote": "The business shall be undertaken on fee basis without any risk participation."
+  },
+  {
+   "title": "Tell customers upfront about the fee basis",
+   "plain": "Tell customers clearly and upfront that the business is done for a fee with no risk taken by the bank.",
+   "paras": [
+    "4(iii)",
+    "21B"
+   ],
+   "due": "January 1, 2027",
+   "priority": "Medium",
+   "quote": "This shall be explicitly disclosed upfront to the customers."
+  },
+  {
+   "title": "Check the insurer's complaints process",
+   "plain": "Make sure each insurance company whose products are sold has a strong process for handling customer complaints.",
+   "paras": [
+    "4(iii)",
+    "21C"
+   ],
+   "due": "January 1, 2027",
+   "priority": "Medium",
+   "quote": "It shall be ensured that insurance companies whose products are being sold have robust customer grievance redressal arrangements in place."
+  },
+  {
+   "title": "Show only covered insurance products online",
+   "plain": "List or display on the website and digital channels only the insurance products covered by the arrangement.",
+   "paras": [
+    "4(iii)",
+    "21D"
+   ],
+   "due": "January 1, 2027",
+   "priority": "Medium",
+   "quote": "Only such insurance products which are covered under the arrangement shall be listed or displayed on websites or any other digital banking channels offered by the RCBs"
+  }
+ ],
+ "penalties": []
+}

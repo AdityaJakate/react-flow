@@ -1,0 +1,226 @@
+{
+ "code": "nt-13499",
+ "summary": [
+  "From January 1, 2027, RBI rewrites the rules for banks of this class on selling mutual funds, insurance, online trading and pension services as an agent.",
+  "Agency business now means acting as an agent of the product provider without taking any risk, and referral services means only passing on information about the provider's products.",
+  "Mutual fund marketing must follow SEBI rules, and insurance corporate agency needs a Board resolution and must follow IRDAI rules.",
+  "To act as an insurance corporate agent the bank must meet exposure norms, the rules on loans to directors and the minimum capital ratio.",
+  "Every agency business is done for a fee only with no risk, and the bank must tell customers this upfront.",
+  "The bank must make sure each mutual fund, insurer, broker or pension fund has a good complaints process, and only covered products may appear on its digital channels.",
+  "Applications for online trading now go through RBI's PRAVAAH portal, with a Board resolution that no tips or portfolio management will be offered.",
+  "Paragraphs 21, 23 and 27 and paragraphs 25(2) and 25(6) are removed."
+ ],
+ "whatChanged": "In paragraph 4 the definitions of agency business and referral services are replaced and definitions of regulated products and of third-party products and providers are added, paragraphs 19, 22, 32 and 35, paragraph 25(1), paragraph 31(2) and the opening of paragraph 33 are replaced, and paragraphs 21, 23, 25(2), 25(6) and 27 are omitted.",
+ "obligations": [
+  {
+   "title": "Follow SEBI rules when selling mutual funds",
+   "plain": "Follow SEBI's guidelines and regulations, including its code of conduct, when distributing mutual fund products.",
+   "paras": [
+    "4(ii)",
+    "19(1)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "High",
+   "quote": "A UCB shall comply with the SEBI guidelines / regulations, including its code of conduct, for distribution of mutual fund products."
+  },
+  {
+   "title": "Sell mutual funds for a fee only, with no risk",
+   "plain": "Do mutual fund business only for a fee, without taking on any risk.",
+   "paras": [
+    "4(ii)",
+    "19(3)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "High",
+   "quote": "The business shall be undertaken on fee basis without any risk participation."
+  },
+  {
+   "title": "Tell customers upfront about the fee basis for mutual funds",
+   "plain": "Tell customers clearly and upfront that mutual fund business is done for a fee with no risk taken by the bank.",
+   "paras": [
+    "4(ii)",
+    "19(3)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "Medium",
+   "quote": "This shall be explicitly disclosed upfront to the customers."
+  },
+  {
+   "title": "Check the mutual fund's complaints process",
+   "plain": "Make sure each mutual fund whose products are sold has a strong process for handling customer complaints.",
+   "paras": [
+    "4(ii)",
+    "19(4)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "Medium",
+   "quote": "It shall be ensured that Mutual Funds whose products are being sold have robust customer grievance redressal arrangements in place."
+  },
+  {
+   "title": "Show only covered mutual fund products online",
+   "plain": "List or display on the website and digital channels only the mutual fund products covered by the arrangement.",
+   "paras": [
+    "4(ii)",
+    "19(5)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "Medium",
+   "quote": "Only such mutual fund products which are covered under the arrangement shall be listed or displayed on websites or any other digital banking channels offered by the UCBs"
+  },
+  {
+   "title": "Pass a Board resolution for insurance corporate agency",
+   "plain": "Take up insurance business as a corporate agent only with a suitable Board resolution.",
+   "paras": [
+    "4(iv)",
+    "22"
+   ],
+   "due": "January 1, 2027",
+   "priority": "High",
+   "quote": "A UCB shall be permitted to undertake insurance business as corporate agent with appropriate Board Resolution in this regard"
+  },
+  {
+   "title": "Stay within exposure norms to sell insurance",
+   "plain": "To act as an insurance corporate agent, the bank must not have broken RBI's individual and group exposure norms.",
+   "paras": [
+    "4(iv)",
+    "22(1)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "High",
+   "quote": "A UCB shall not have violated individual and group exposure norms prescribed by RBI."
+  },
+  {
+   "title": "Follow the rules on loans to directors to sell insurance",
+   "plain": "To act as an insurance corporate agent, the bank must have complied with RBI rules on loans to directors, their relatives and associated firms.",
+   "paras": [
+    "4(iv)",
+    "22(2)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "High",
+   "quote": "A UCB shall have complied with RBI instructions on loans and advances to directors, their relatives, and associated firms."
+  },
+  {
+   "title": "Meet the minimum capital ratio to sell insurance",
+   "plain": "To act as an insurance corporate agent, the bank must meet the minimum capital to risk-weighted assets ratio.",
+   "paras": [
+    "4(iv)",
+    "22(3)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "High",
+   "quote": "A UCB complies with the minimum CRAR regulatory requirement."
+  },
+  {
+   "title": "Follow IRDAI rules for corporate agents",
+   "plain": "Follow IRDAI's regulations for corporate agents when selling insurance.",
+   "paras": [
+    "4(iv)",
+    "22(4)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "High",
+   "quote": "A UCB should comply with the Insurance Regulatory and Development Authority of India (IRDAI) regulations for corporate agents."
+  },
+  {
+   "title": "Sell insurance for a fee only, with no risk",
+   "plain": "Do insurance agency business only for a fee, without taking on any risk.",
+   "paras": [
+    "4(iv)",
+    "22(6)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "High",
+   "quote": "The business shall be undertaken on fee basis without any risk participation."
+  },
+  {
+   "title": "Check the insurer's complaints process",
+   "plain": "Make sure each insurance company whose products are sold has a strong process for handling customer complaints.",
+   "paras": [
+    "4(iv)",
+    "22(7)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "Medium",
+   "quote": "It shall be ensured that insurance companies whose products are being sold have robust customer grievance redressal arrangements in place."
+  },
+  {
+   "title": "Show only covered insurance products online",
+   "plain": "List or display on the website and digital channels only the insurance products covered by the arrangement.",
+   "paras": [
+    "4(iv)",
+    "22(8)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "Medium",
+   "quote": "Only such insurance products which are covered under the arrangement shall be listed or displayed on websites or any other digital banking channels offered by the UCBs"
+  },
+  {
+   "title": "Apply through PRAVAAH for online trading",
+   "plain": "To offer online trading to demat account holders, apply to RBI's Department of Regulation through the PRAVAAH portal, with a Board resolution that no tips or portfolio management services will be offered.",
+   "paras": [
+    "4(x)",
+    "32"
+   ],
+   "due": "January 1, 2027",
+   "priority": "High",
+   "quote": "to Department of Regulation, RBI with a copy of Board Resolution to the effect that they shall not be offering tips/ recommendations to their customers for on-line trading and shall also not be undertaking portfolio management services."
+  },
+  {
+   "title": "Offer online trading for a fee only, with no risk",
+   "plain": "Run online trading with a broking partner only for a fee, without taking on any risk, and tell customers this upfront.",
+   "paras": [
+    "4(x)",
+    "32(2)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "High",
+   "quote": "The business shall be undertaken on fee basis without any risk participation."
+  },
+  {
+   "title": "Check the broker's complaints process",
+   "plain": "Make sure each broking company whose products are sold has a strong process for handling customer complaints.",
+   "paras": [
+    "4(x)",
+    "32(3)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "Medium",
+   "quote": "It shall be ensured that the broking companies whose products are being sold have robust customer grievance redressal arrangements in place."
+  },
+  {
+   "title": "Run pension services for a fee only, with no risk",
+   "plain": "Run Point of Presence services for the National Pension System only for a fee, without taking on any risk, and tell customers this upfront.",
+   "paras": [
+    "4(xii)",
+    "35(2)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "High",
+   "quote": "The business shall be undertaken on fee basis without any risk participation."
+  },
+  {
+   "title": "Check the pension fund's complaints process",
+   "plain": "Make sure each pension fund whose products are sold has a strong process for handling customer complaints.",
+   "paras": [
+    "4(xii)",
+    "35(3)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "Medium",
+   "quote": "It shall be ensured that the Pension Funds whose products are being sold have robust customer grievance redressal arrangements in place."
+  },
+  {
+   "title": "Follow PFRDA instructions as a Point of Presence",
+   "plain": "Follow all instructions issued by PFRDA from time to time when acting as a Point of Presence.",
+   "paras": [
+    "4(xii)",
+    "35(4)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "High",
+   "quote": "A UCB should comply with all the instructions issued by PFRDA from time to time"
+  }
+ ],
+ "penalties": []
+}

@@ -1,0 +1,115 @@
+{
+ "code": "nt-13532",
+ "summary": [
+  "RBI has rewritten the rules on the capital charge for foreign exchange and gold open positions for banks of this class, to bring them closer to international standards.",
+  "These banks must meet the forex risk capital requirement at the close of every business day.",
+  "Positions deducted from capital, and matured unpaid or non-performing securities, are left out of the forex risk charge.",
+  "The Net Open Position covers all foreign currency and gold positions and uses a shorthand method that treats all currencies equally.",
+  "The capital charge is 9 per cent of the overall Net Open Position, on top of capital for credit and other risks.",
+  "The old rule on risk weights for open positions in paragraph 21(5) is deleted.",
+  "The changes take effect from April 1, 2027."
+ ],
+ "whatChanged": "Paragraph 29 on the capital charge for foreign exchange and gold open positions is replaced with a new method for the Net Open Position. Paragraph 21(5) on risk weights for open positions is deleted.",
+ "obligations": [
+  {
+   "title": "Meet forex risk capital at every day's close",
+   "plain": "Meet the forex risk capital requirement continuously, at the close of each business day.",
+   "paras": [
+    "29(1)",
+    "4(i)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "An LAB shall meet the capital requirements for foreign exchange risk on a continuous basis, i.e., at the close of each business day."
+  },
+  {
+   "title": "Leave capital-deducted positions out",
+   "plain": "Do not apply the forex risk charge to positions deducted from regulatory capital, or to their hedges.",
+   "paras": [
+    "29(2)",
+    "4(i)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "An LAB shall not apply foreign exchange risk capital requirement to any position that is deducted from the LAB’s regulatory capital, including a position that is hedging such a position."
+  },
+  {
+   "title": "Give bad securities credit risk capital only",
+   "plain": "Treat matured unpaid or non-performing securities as attracting capital for credit risk only.",
+   "paras": [
+    "29(3)",
+    "4(i)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "Such securities shall attract capital only for credit risk."
+  },
+  {
+   "title": "Include all foreign currency and gold positions",
+   "plain": "Include all foreign currency and gold positions, in the trading or banking book, when measuring forex risk capital.",
+   "paras": [
+    "29(4)",
+    "4(i)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "an LAB shall include all positions, within the ‘Scope of Application’ above, in foreign currencies, including gold, regardless of whether these are in the trading book or banking book."
+  },
+  {
+   "title": "Value derivatives at current spot rates",
+   "plain": "Measure derivative positions at current spot rates, with no present value adjustment.",
+   "paras": [
+    "29(11)",
+    "4(i)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "An LAB shall use the current spot rates, without present value adjustment, for measuring derivative positions."
+  },
+  {
+   "title": "Hold 9 per cent capital on the Net Open Position",
+   "plain": "Hold capital of 9 per cent of the overall Net Open Position, including gold.",
+   "paras": [
+    "29(12)",
+    "4(i)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "The capital requirement for foreign exchange positions, including gold, shall be 9 per cent of the overall Net Open Position."
+  },
+  {
+   "title": "Use the shorthand method",
+   "plain": "Measure the overall Net Open Position with the shorthand method, which treats all currencies equally.",
+   "paras": [
+    "29(12)",
+    "4(i)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "an LAB shall use a shorthand method which treats all currencies equally."
+  },
+  {
+   "title": "Use benchmark spot rates",
+   "plain": "Use spot rates from benchmark administrators authorised under FMRD's directions.",
+   "paras": [
+    "29(14)",
+    "4(i)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "An LAB shall use the spot rates based on financial benchmarks administered by benchmark administrators authorised under the relevant directions issued by FMRD."
+  },
+  {
+   "title": "Set end of business day in an approved policy",
+   "plain": "Fix your end of business day timing in an approved internal policy and apply it consistently.",
+   "paras": [
+    "29(15)",
+    "4(i)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Low",
+   "quote": "For this purpose, an LAB may define its own end of business day timings but the same shall be determined as per a duly approved internal policy and followed on a consistent basis."
+  }
+ ],
+ "penalties": []
+}

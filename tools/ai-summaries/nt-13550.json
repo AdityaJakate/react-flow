@@ -1,0 +1,74 @@
+{
+ "code": "nt-13550",
+ "summary": [
+  "RBI has revised and simplified the returns that authorised persons file under FEMA, with new formats in the Annex to the circular.",
+  "The FLM-8 return now also covers write-offs of foreign currency notes, and RBI's prior approval for writing off notes above USD 2000 is no longer needed.",
+  "Entities with Nostro accounts that report through FETERS no longer file FLM-8.",
+  "Authorised persons with franchisees must send a list of those arrangements, and Indian Agents under MTSS a list of their Sub-Agents, within 15 days of each calendar quarter end.",
+  "Several registers and returns are dropped, but FFMCs and non-bank AD Category-II entities must still keep full records of their foreign exchange deals for RBI inspection."
+ ],
+ "whatChanged": "Reporting formats are revised to match the Foreign Exchange Management (Authorised Persons) Regulations, 2026. RBI approval for writing off foreign currency notes above USD 2000 is discontinued. The FLM-1 to FLM-7 register formats, the quarterly statement of foreign currency accounts opened from export proceeds of notes and travellers' cheques, the separate list of additional MTSS locations and its quarterly confirmation, and the MTSS statement of collateral are discontinued. The Master Directions on money changing and on FEMA reporting are to be updated separately.",
+ "obligations": [
+  {
+   "title": "Report note write-offs in FLM-8",
+   "plain": "Show write-offs of foreign currency notes in the revised FLM-8 return.",
+   "paras": [
+    "3(i)"
+   ],
+   "due": "June 24, 2026",
+   "priority": "Medium",
+   "quote": "The revised format of FLM-8 shall also capture details relating to write-off of foreign currency notes."
+  },
+  {
+   "title": "Stop FLM-8 if you report through FETERS",
+   "plain": "If you keep Nostro accounts and report the transactions through FETERS, do not file FLM-8.",
+   "paras": [
+    "3(i)"
+   ],
+   "due": "June 24, 2026",
+   "priority": "Low",
+   "quote": "Entities maintaining Nostro accounts and reporting the relevant transactions through FETERS shall not submit FLM-8 returns."
+  },
+  {
+   "title": "Send your franchisee list every quarter",
+   "plain": "If you have franchisee arrangements, send a list of them within 15 days of each calendar quarter end.",
+   "paras": [
+    "3(ii)"
+   ],
+   "due": "June 24, 2026",
+   "priority": "High",
+   "quote": "Authorised Persons having franchisee arrangements shall submit a list of such arrangements within 15 days from the end of each calendar quarter."
+  },
+  {
+   "title": "Send your MTSS Sub-Agent list every quarter",
+   "plain": "As an Indian Agent under MTSS, send the list of Sub-Agents within 15 days of each calendar quarter end.",
+   "paras": [
+    "3(iii)"
+   ],
+   "due": "June 24, 2026",
+   "priority": "High",
+   "quote": "Indian Agents under MTSS shall submit the list of Sub-Agents on a quarterly basis within 15 days from the end of each calendar quarter."
+  },
+  {
+   "title": "Keep full foreign exchange records",
+   "plain": "As an FFMC or non-bank AD Category-II entity, keep complete and accurate records of every foreign exchange deal and show them to RBI when asked.",
+   "paras": [
+    "4(i)"
+   ],
+   "due": "June 24, 2026",
+   "priority": "High",
+   "quote": "However, FFMCs and non-bank AD Category-II entities shall continue to maintain complete and accurate records of all foreign exchange transactions undertaken by them and shall make such records available to the Reserve Bank for inspection/supervisory purposes, as and when required."
+  },
+  {
+   "title": "Keep MTSS collateral adequate",
+   "plain": "As an Indian Agent under MTSS, keep your collateral adequate even though the collateral return is dropped.",
+   "paras": [
+    "4(iv)"
+   ],
+   "due": "June 24, 2026",
+   "priority": "Medium",
+   "quote": "Indian Agents shall, however, continue to ensure adequacy of collateral in terms of extant instructions."
+  }
+ ],
+ "penalties": []
+}

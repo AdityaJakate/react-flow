@@ -1,0 +1,158 @@
+{
+ "code": "nt-13497",
+ "summary": [
+  "From January 1, 2027, RBI rewrites the rules for banks of this class on agency business and referral services for third-party financial products.",
+  "Under agency business the bank acts as an agent of the product provider without taking any risk, works for a fee, and must tell customers this upfront.",
+  "Only regulated products may be sold or referred, meaning products under RBI, SEBI, IRDAI, PFRDA or an overseas regulator including IFSCA.",
+  "Under referral the bank only passes on information. It must not sell, must say so in a disclaimer, and its name must not appear on the product documents.",
+  "Referred products must not be run on the bank's own platform or premises, apart from a link to the provider.",
+  "Only products covered by an agency arrangement may appear on its digital channels, and the list of referral products must be published on them."
+ ],
+ "whatChanged": "The definitions of agency business and referral services in paragraph 4 are replaced, definitions of regulated products and of third-party products and providers are added, paragraphs 7, 8 and 13 to 15 are omitted, and paragraphs 12 and 16 are replaced.",
+ "obligations": [
+  {
+   "title": "Sell only permitted regulated products",
+   "plain": "Under agency business, deal only in regulated products that the law lets you deal in.",
+   "paras": [
+    "4(iii)",
+    "12(1)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "High",
+   "quote": "Banks shall only deal with regulated financial products and services in which a bank is permitted to deal in as per sub-section (a) to (m) and (o) of Section 6(1) of the Banking Regulation Act, 1949."
+  },
+  {
+   "title": "Show only covered products on digital channels",
+   "plain": "List or display on your website and apps only the third-party products covered by the agency arrangement.",
+   "paras": [
+    "4(iii)",
+    "12(1)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "Medium",
+   "quote": "Only such TPPS which are covered under the arrangement shall be listed or displayed on websites, mobile applications, or any other digital banking channels offered by the banks."
+  },
+  {
+   "title": "Work on a fee basis with no risk",
+   "plain": "Run agency business for a fee only, without taking any risk on the product.",
+   "paras": [
+    "4(iii)",
+    "12(3)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "High",
+   "quote": "Agency business shall be undertaken on fee basis without any risk participation."
+  },
+  {
+   "title": "Tell customers it is fee-based agency business",
+   "plain": "Tell customers upfront that you act only as a fee-based agent and take no risk.",
+   "paras": [
+    "4(iii)",
+    "12(3)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "Medium",
+   "quote": "This shall be explicitly disclosed upfront to the customers."
+  },
+  {
+   "title": "Check the provider handles complaints well",
+   "plain": "Make sure each provider whose products you sell has strong grievance redressal in place.",
+   "paras": [
+    "4(iii)",
+    "12(4)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "Medium",
+   "quote": "It shall be ensured that TPPSP whose products are being sold has robust customer grievance redressal arrangements in place."
+  },
+  {
+   "title": "Refer only regulated products",
+   "plain": "Refer customers to a third-party provider only for regulated products, following the product regulator's rules.",
+   "paras": [
+    "4(v)",
+    "16"
+   ],
+   "due": "January 1, 2027",
+   "priority": "High",
+   "quote": "Banks may refer their customers to a TPPSP only for regulated financial products and services subject to the product regulator’s instructions and the conditions listed herein"
+  },
+  {
+   "title": "Do not sell under a referral",
+   "plain": "Under a referral you may market and refer a product but must not sell it.",
+   "paras": [
+    "4(v)",
+    "16(2)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "High",
+   "quote": "Banks may market and refer the TPPS to their customers but not sell under referral arrangement."
+  },
+  {
+   "title": "Show a referral disclaimer",
+   "plain": "Tell customers upfront, through a disclaimer, that your role is only to refer.",
+   "paras": [
+    "4(v)",
+    "16(2)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "Medium",
+   "quote": "The same should be made explicitly clear upfront through a disclaimer to the customers."
+  },
+  {
+   "title": "Keep your name off referred product documents",
+   "plain": "Your name or brand must not appear on any document of a referred product.",
+   "paras": [
+    "4(v)",
+    "16(3)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "Medium",
+   "quote": "The name or brand of the bank shall not feature in any of the product/ service documents."
+  },
+  {
+   "title": "Publish the list of referral products",
+   "plain": "Publish the list of products under your referral arrangements on your website, app and other digital channels.",
+   "paras": [
+    "4(v)",
+    "16(4)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "Medium",
+   "quote": "The list of TPPS under the referral arrangement of a bank shall be published on their websites, mobile application, and any other digital banking channels to ensure transparency."
+  },
+  {
+   "title": "Keep referred products off your platform",
+   "plain": "Do not run any process of a referred product on your platform, in your premises or as a micro-site, other than a link to the provider.",
+   "paras": [
+    "4(v)",
+    "16(5)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "High",
+   "quote": "No processes relating to TPPS shall either be integrated with the bank’s platform/carried out within the premises of the bank (unless specifically permitted) or be accessible in the form of a micro-site or micro-application, except for an access link to redirect the customer to the TPPSP."
+  },
+  {
+   "title": "Do due diligence on referral partners",
+   "plain": "Choose referral providers with proper due diligence to manage reputational risk.",
+   "paras": [
+    "4(v)",
+    "16(6)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "Medium",
+   "quote": "The selection of the TPPSP shall be done with proper due diligence so as to take care of the reputational risks to which the bank may be exposed to while dealing with the TPPSP."
+  },
+  {
+   "title": "Check referral partners handle complaints well",
+   "plain": "Make sure each provider whose products you refer has strong grievance redressal in place.",
+   "paras": [
+    "4(v)",
+    "16(6)"
+   ],
+   "due": "January 1, 2027",
+   "priority": "Medium",
+   "quote": "It shall be ensured that TPPSP whose products are being referred has robust customer grievance redressal arrangements in place"
+  }
+ ],
+ "penalties": []
+}

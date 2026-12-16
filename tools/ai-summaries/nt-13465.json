@@ -1,0 +1,54 @@
+{
+ "code": "nt-13465",
+ "summary": [
+  "AD Category-I banks send RBI a monthly list of branch, liaison and project offices they opened and closed, by the fifth of the next month.",
+  "From June 30, 2026 that list goes on the CIMS portal instead, under return code R343, starting with the month ending June 2026.",
+  "A bank with nothing to report still uploads a NIL report.",
+  "The monthly statement on remittances from NRO accounts has also moved to the CIMS portal, under return code R006.",
+  "The master direction on reporting under FEMA is being updated to match."
+ ],
+ "whatChanged": "Two monthly FEMA statements move from paper submission to the CIMS portal: the office opening and closing list (R343) and the NRO remittance statement (R006).",
+ "obligations": [
+  {
+   "title": "File the office opening and closing list on CIMS",
+   "plain": "From June 30, 2026, submit the monthly list of branch, liaison and project offices opened and closed on the CIMS portal.",
+   "paras": [
+    "2"
+   ],
+   "due": "June 30, 2026",
+   "priority": "High",
+   "quote": "It has now been decided that with effect from June 30, 2026, the above-mentioned statement shall be submitted on the Centralized Information Management System (CIMS) portal."
+  },
+  {
+   "title": "Use return code R343 for that list",
+   "plain": "The office opening and closing statement is filed under return code R343 on CIMS.",
+   "paras": [
+    "2"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The statement has been assigned return code - ‘R343’ on CIMS portal."
+  },
+  {
+   "title": "Upload a NIL report when there is nothing to report",
+   "plain": "If no offices opened or closed in the month, upload a NIL report instead of skipping the return.",
+   "paras": [
+    "2"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In case no data is to be furnished, AD Category – I banks shall upload a ‘NIL’ report."
+  },
+  {
+   "title": "File the NRO remittance statement on CIMS",
+   "plain": "The monthly statement of applicants and amounts remitted from NRO accounts is now filed on CIMS under return code R006.",
+   "paras": [
+    "4"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Submission of the above-mentioned statement has been shifted to CIMS portal with return code - ‘R006’."
+  }
+ ],
+ "penalties": []
+}

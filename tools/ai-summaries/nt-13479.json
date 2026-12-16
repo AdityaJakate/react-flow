@@ -1,0 +1,36 @@
+{
+ "code": "nt-13479",
+ "summary": [
+  "This change goes with the new rules that let banks lend to REITs.",
+  "Paragraph 94 of the exposure norms is deleted and a new paragraph 94A is added.",
+  "Each bank must set internal limits for its total real estate exposure, with sub-limits for kinds of real estate exposure that fit its business model.",
+  "A bank's total exposure to REITs may not exceed 10 per cent of its eligible capital base.",
+  "The change applies from October 1, 2026, or earlier if a bank adopts the REIT lending rules in full."
+ ],
+ "whatChanged": "Paragraph 94 is deleted. New paragraph 94A asks banks to set internal real estate limits and caps exposure to REITs at 10 per cent of eligible capital base.",
+ "obligations": [
+  {
+   "title": "Set internal limits for real estate exposure",
+   "plain": "Fix an internal limit for total real estate exposure, with sub-limits for its sub-categories in line with the bank's business model.",
+   "paras": [
+    "3(2)",
+    "94A"
+   ],
+   "due": "October 1, 2026",
+   "priority": "High",
+   "quote": "A bank shall fix internal limits for its aggregate exposure to real estate sector, as also sub-limits for various sub-categories of real estate exposures in accordance with its business model."
+  },
+  {
+   "title": "Cap REIT exposure at 10 per cent of capital",
+   "plain": "Keep the bank's total exposure to REITs within 10 per cent of its eligible capital base.",
+   "paras": [
+    "3(2)",
+    "94A"
+   ],
+   "due": "October 1, 2026",
+   "priority": "High",
+   "quote": "Provided that the sub-limit for a bank’s aggregate exposure towards real estate investment trusts (REITs) shall be subject to a prudential ceiling of 10 per cent of the bank’s eligible capital base."
+  }
+ ],
+ "penalties": []
+}

@@ -1,0 +1,76 @@
+{
+ "code": "nt-13553",
+ "summary": [
+  "RBI has amended the FEMA rules on deposits held by people resident outside India.",
+  "International Financial Services Centre (IFSC) is now defined, with the meaning given in the IFSC Authority Act, 2019.",
+  "A person resident outside India can now open a Special Non-Resident Rupee (SNRR) account with an authorised dealer in India or its branch outside India, including in an IFSC in India.",
+  "NRE accounts can now be credited, and NRO accounts debited, for transfers within the limit in the Remittance of Assets Regulations.",
+  "SNRR accounts can be used for permissible current and capital account transactions with residents and for any bona fide transaction with non-residents.",
+  "Transfers between non-residents through SNRR accounts are to be made on the account holder's instructions, which must state the purpose.",
+  "The changes apply from the date of publication in the Official Gazette."
+ ],
+ "whatChanged": "A definition of IFSC is inserted in regulation 2. Regulation 5(4) and paragraph 1 of Schedule 4 are replaced so an SNRR account can be opened with an authorised dealer in India or its branch outside India, including in an IFSC. New clause (k) in Schedule 1 and clause (v) in Schedule 3 allow transfers within the Remittance of Assets limit. Paragraphs 2, 5, 6, 7 and 8 of Schedule 4 are deleted, paragraph 10 is replaced and a new paragraph 16 is added.",
+ "obligations": [
+  {
+   "title": "Open SNRR accounts in India or abroad, including IFSC",
+   "plain": "Any person resident outside India may open and keep an SNRR account with you in India or with your branch outside India, including in an IFSC in India.",
+   "paras": [
+    "3"
+   ],
+   "due": "June 18, 2026",
+   "priority": "Medium",
+   "quote": "Any person resident outside India may open, hold and maintain with an authorised dealer in India or its branch outside India (including in an IFSC in India), a Special Non-Resident Rupee Account (SNRR account), specified in Schedule 4."
+  },
+  {
+   "title": "Allow NRE credits from NRO within the limit",
+   "plain": "NRE accounts may now be credited with transfers from NRO accounts within the limit in regulation 4 of the Remittance of Assets Regulations.",
+   "paras": [
+    "4"
+   ],
+   "due": "June 18, 2026",
+   "priority": "Low",
+   "quote": "Transfer from NRO account within the limit specified in Regulation 4 of Foreign Exchange Management (Remittance of Assets) Regulations, 2016."
+  },
+  {
+   "title": "Allow NRO debits to NRE or SNRR within the limit",
+   "plain": "NRO accounts may now be debited for transfers to NRE or SNRR accounts within the limit in regulation 4 of the Remittance of Assets Regulations.",
+   "paras": [
+    "5"
+   ],
+   "due": "June 18, 2026",
+   "priority": "Low",
+   "quote": "Transfer to NRE or SNRR account within the limit specified in Regulation 4 of Foreign Exchange Management (Remittance of Assets) Regulations, 2016."
+  },
+  {
+   "title": "Use SNRR accounts only for the stated purposes",
+   "plain": "SNRR accounts are for permissible current and capital account transactions with residents under FEMA rules, and for bona fide transactions with non-residents.",
+   "paras": [
+    "6"
+   ],
+   "due": "June 18, 2026",
+   "priority": "Medium",
+   "quote": "for the purpose of putting through permissible current and capital account transactions with a person resident in India in accordance with the rules and regulations framed under the Act, and for putting through any bona fide transaction with a person resident outside India."
+  },
+  {
+   "title": "Follow Schedule 3 for NRO to SNRR transfers",
+   "plain": "Transfers from an NRO account to an SNRR account must follow Schedule 3 of the Deposit Regulations.",
+   "paras": [
+    "8"
+   ],
+   "due": "June 18, 2026",
+   "priority": "Low",
+   "quote": "Transfer from NRO account to SNRR account shall be in accordance with the Schedule 3 of these regulations."
+  },
+  {
+   "title": "Act on the holder's mandate for non-resident transfers",
+   "plain": "Make transfers between non-residents through SNRR accounts only on the account holder's instructions, which must state the purpose of the transfer.",
+   "paras": [
+    "9"
+   ],
+   "due": "June 18, 2026",
+   "priority": "High",
+   "quote": "Transactions between persons resident outside India involving the SNRR accounts, which may not be subject to compliance under the Act, or the Rules and Regulations framed thereunder, are to be effected by the AD bank based on instructions/mandate from the account holder that shall indicate the underlying purpose of the transfer."
+  }
+ ],
+ "penalties": []
+}

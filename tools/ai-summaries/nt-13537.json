@@ -1,0 +1,115 @@
+{
+ "code": "nt-13537",
+ "summary": [
+  "RBI has replaced the method standalone primary dealers use to compute the capital charge for foreign exchange risk.",
+  "The forex risk requirement must be met at the close of every business day.",
+  "Positions deducted from capital, and matured unpaid or non-performing securities, are left out.",
+  "The Net Open Position covers all foreign currency assets, liabilities and off-balance sheet positions, measured with a shorthand method that treats all currencies equally.",
+  "The capital charge is 15 per cent of the overall Net Open Position, on top of capital for credit, interest rate and other risks.",
+  "Paragraph 93 is deleted.",
+  "The changes take effect from April 1, 2027."
+ ],
+ "whatChanged": "Paragraph 92 is replaced with a new method for the capital charge on foreign exchange positions, and paragraph 93 is deleted.",
+ "obligations": [
+  {
+   "title": "Meet forex risk capital at every day's close",
+   "plain": "Meet the forex risk capital requirement continuously, at the close of each business day.",
+   "paras": [
+    "92(1)",
+    "4(i)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "An SPD shall meet the capital requirements for foreign exchange risk on a continuous basis, i.e., at the close of each business day."
+  },
+  {
+   "title": "Leave capital-deducted positions out",
+   "plain": "Do not apply the forex risk charge to positions deducted from regulatory capital, or to their hedges.",
+   "paras": [
+    "92(2)",
+    "4(i)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "An SPD shall not apply foreign exchange risk capital requirement to any position that is deducted from the SPD’s regulatory capital, including a position that is hedging such a position."
+  },
+  {
+   "title": "Give bad securities credit risk capital only",
+   "plain": "Treat matured unpaid or non-performing securities as attracting capital for credit risk only.",
+   "paras": [
+    "92(3)",
+    "4(i)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "Such securities shall attract capital only for credit risk."
+  },
+  {
+   "title": "Include all foreign currency positions",
+   "plain": "Include all foreign currency assets, liabilities and off-balance sheet positions when measuring forex risk capital.",
+   "paras": [
+    "92(4)",
+    "4(i)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "For calculating the capital requirement for foreign exchange risk, an SPD shall include all assets, liabilities, and off-balance sheet positions, within the ‘Scope of Application’ above, in foreign currencies."
+  },
+  {
+   "title": "Value derivatives at current spot rates",
+   "plain": "Measure derivative positions at current spot rates, with no present value adjustment.",
+   "paras": [
+    "92(9)",
+    "4(i)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "An SPD shall use the current spot rates, without present value adjustment, for measuring derivative positions."
+  },
+  {
+   "title": "Use the shorthand method",
+   "plain": "Measure portfolio forex risk with the shorthand method, which treats all currencies equally.",
+   "paras": [
+    "92(10)",
+    "4(i)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "an SPD shall use a shorthand method which treats all currencies equally."
+  },
+  {
+   "title": "Use benchmark spot rates",
+   "plain": "Use spot rates from benchmark administrators authorised under FMRD's directions.",
+   "paras": [
+    "92(12)",
+    "4(i)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "An SPD shall use the spot rates based on financial benchmarks administered by benchmark administrators authorised under the relevant directions issued by FMRD."
+  },
+  {
+   "title": "Set end of business day in an approved policy",
+   "plain": "Fix your end of business day timing in an approved internal policy and apply it consistently.",
+   "paras": [
+    "92(13)",
+    "4(i)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Low",
+   "quote": "For this purpose, an SPD may define its own end of business day timings but the same shall be determined as per a duly approved internal policy and followed on a consistent basis."
+  },
+  {
+   "title": "Hold 15 per cent capital on the Net Open Position",
+   "plain": "Hold capital of 15 per cent of the overall Net Open Position, on top of capital for credit, interest rate and other risks.",
+   "paras": [
+    "92(14)",
+    "4(i)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "Under the Standardised approach, the capital requirement for foreign exchange positions shall be 15 per cent of the overall Net Open Position computed using the shorthand method."
+  }
+ ],
+ "penalties": []
+}

@@ -1,0 +1,102 @@
+{
+ "code": "nt-13533",
+ "summary": [
+  "Banks of this class still have no market risk or operational risk capital charge.",
+  "They must now compute the Net Open Position on foreign exchange and gold positions using a new Annex VII.",
+  "This matters for banks of this class that work as AD Category-I banks, since they must monitor their Net Open Position.",
+  "The Net Open Position must be calculated at the close of every business day and cover all foreign currency and gold positions.",
+  "It uses a shorthand method that treats all currencies equally, with spot rates from authorised benchmark administrators.",
+  "The changes take effect from April 1, 2027."
+ ],
+ "whatChanged": "The beginning of Chapter IV is replaced to say these banks compute the Net Open Position as per Annex VII, and a new Annex VII on calculating the Net Open Position is inserted after Annex VI.",
+ "obligations": [
+  {
+   "title": "Compute the Net Open Position under Annex VII",
+   "plain": "Compute the Net Open Position for foreign exchange and gold positions as Annex VII sets out.",
+   "paras": [
+    "4(i)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "However, an SFB shall compute the Net Open Position for its foreign exchange and gold positions as per methodology specified in Annex VII."
+  },
+  {
+   "title": "Calculate the Net Open Position every day",
+   "plain": "Calculate the Net Open Position at the close of each business day.",
+   "paras": [
+    "Annex VII(2)",
+    "4(ii)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "An SFB shall calculate the Net Open Position on a continuous basis, i.e., at the close of each business day."
+  },
+  {
+   "title": "Leave capital-deducted positions out",
+   "plain": "Do not include positions deducted from regulatory capital, or their hedges, in the Net Open Position.",
+   "paras": [
+    "Annex VII(3)",
+    "4(ii)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "An SFB shall not include in the Net Open Position any position that is deducted from the SFB’s regulatory capital, including a position that is hedging such a position."
+  },
+  {
+   "title": "Include all foreign currency and gold positions",
+   "plain": "Include all foreign currency and gold positions, in the trading or banking book, in the Net Open Position.",
+   "paras": [
+    "Annex VII(6)",
+    "4(ii)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "an SFB shall include all positions, within the ‘Scope of Application’ in section A above, in foreign currencies, including gold, regardless of whether these are in the trading book or banking book."
+  },
+  {
+   "title": "Value derivatives at current spot rates",
+   "plain": "Measure derivative positions at current spot rates, with no present value adjustment.",
+   "paras": [
+    "Annex VII(13)",
+    "4(ii)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "An SFB shall use the current spot rates, without present value adjustment, for measuring derivative positions."
+  },
+  {
+   "title": "Use the shorthand method",
+   "plain": "Measure portfolio forex risk with the shorthand method, which treats all currencies equally.",
+   "paras": [
+    "Annex VII(14)",
+    "4(ii)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "an SFB shall use a shorthand method which treats all currencies equally."
+  },
+  {
+   "title": "Use benchmark spot rates",
+   "plain": "Use spot rates from benchmark administrators authorised under FMRD's directions.",
+   "paras": [
+    "Annex VII(16)",
+    "4(ii)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "An SFB shall use spot rates based on financial benchmarks administered by benchmark administrators authorised under the relevant directions issued by FMRD."
+  },
+  {
+   "title": "Set end of business day in an approved policy",
+   "plain": "Fix your end of business day timing in an approved internal policy and apply it consistently.",
+   "paras": [
+    "Annex VII(17)",
+    "4(ii)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Low",
+   "quote": "For this purpose, an SFB may define its own end of business day timings, but the same shall be determined as per a duly approved internal policy and followed on a consistent basis."
+  }
+ ],
+ "penalties": []
+}

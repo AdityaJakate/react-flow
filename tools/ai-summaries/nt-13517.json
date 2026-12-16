@@ -1,0 +1,70 @@
+{
+ "code": "nt-13517",
+ "summary": [
+  "Fresh NRE term deposits of three years or more raised by banks of this class between June 19 and September 30, 2026 are exempt from CRR.",
+  "Deposits renewed on maturity in that window count too.",
+  "The exemption starts from the reporting fortnight beginning July 16, 2026, based on NDTL as on June 30, 2026.",
+  "The same deposits are also exempt from SLR.",
+  "The exemption covers only the original deposit amount, for as long as the deposit stays on the bank's books.",
+  "Money moved from NRO accounts to NRE accounts does not get the exemption.",
+  "Form A gets a new line for these deposits in item VIII."
+ ],
+ "whatChanged": "A new sub-paragraph 7 is inserted in paragraph 20, paragraph 29(5) now also refers to it, and a new item VIII.8 is added to item VIII of Annex A to Form A.",
+ "obligations": [
+  {
+   "title": "Leave out new long NRE deposits from CRR",
+   "plain": "Exclude fresh NRE term deposits of three years or more, raised from June 19 to September 30, 2026, from CRR from the fortnight starting July 16, 2026.",
+   "paras": [
+    "5(i)",
+    "20(7)"
+   ],
+   "due": "July 16, 2026",
+   "priority": "High",
+   "quote": "Fresh Non-Resident (External) Rupee (NRE) term deposits of tenor of three years or more mobilized (including deposits that are renewed upon maturity) by the banks between June 19, 2026 and September 30, 2026 are exempt from maintenance of CRR from the reporting fortnight beginning July 16, 2026 (i.e., based on the NDTL computation as on June 30, 2026) and subsequent fortnights thereafter."
+  },
+  {
+   "title": "Exempt only the original deposit amount",
+   "plain": "Apply the exemption only to the original amount, and only while the deposit stays on the bank's books.",
+   "paras": [
+    "5(i)",
+    "20(7)"
+   ],
+   "due": "June 19, 2026",
+   "priority": "Medium",
+   "quote": "The exemption on reserves maintenance is available for the original deposit amounts till such time the deposits are held in the bank books."
+  },
+  {
+   "title": "Do not exempt NRO to NRE transfers",
+   "plain": "Treat money moved from NRO accounts to NRE accounts as not exempt.",
+   "paras": [
+    "5(i)",
+    "20(7)"
+   ],
+   "due": "June 19, 2026",
+   "priority": "Medium",
+   "quote": "Any transfer from Non-Resident (Ordinary) (NRO) accounts to NRE accounts will not qualify for such exemptions"
+  },
+  {
+   "title": "Apply the exemption to SLR too",
+   "plain": "Exempt the same deposits from SLR as well.",
+   "paras": [
+    "5(ii)",
+    "29(5)"
+   ],
+   "due": "June 19, 2026",
+   "priority": "High",
+   "quote": "In paragraph 29(5), the words ‘paragraphs 20 (3), (4), (5) and (6)’ shall be substituted with ‘paragraphs 20 (3), (4), (5), (6) and (7)’."
+  },
+  {
+   "title": "Report the deposits on the new Form A line",
+   "plain": "Show these deposits on the new line for NRE term deposits in item VIII of Annex A to Form A.",
+   "paras": [
+    "5(iii)"
+   ],
+   "due": "June 19, 2026",
+   "priority": "Medium",
+   "quote": "the words “NRE Term deposits – 2026 [para 20(7)]” shall be inserted as item VIII.8."
+  }
+ ],
+ "penalties": []
+}

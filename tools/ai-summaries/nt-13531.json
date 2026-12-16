@@ -1,0 +1,193 @@
+{
+ "code": "nt-13531",
+ "summary": [
+  "RBI has rewritten the rules on the capital charge for foreign exchange risk, to bring them closer to international standards.",
+  "Banks must compute the Net Open Position and hold the capital charge at both group and standalone level, at the close of every business day.",
+  "Positions deducted from capital, and matured unpaid or non-performing securities, are left out of the forex risk charge.",
+  "Banks may leave certain structural foreign currency investments, like capital in overseas subsidiaries and branches, out of the Net Open Position if they meet set conditions.",
+  "The exclusion is capped using the CET1 ratio at quarter end and must be recalculated every quarter.",
+  "The Net Open Position uses a shorthand method that treats all currencies equally, with spot rates from authorised benchmark administrators.",
+  "The capital charge is 9 per cent of the overall Net Open Position, including gold.",
+  "The changes take effect from April 1, 2027."
+ ],
+ "whatChanged": "Paragraph 199 (Section D.4, Foreign Exchange Risk) is replaced with a new method for the Net Open Position and the capital charge on foreign exchange risk, including an option to exclude structural positions.",
+ "obligations": [
+  {
+   "title": "Compute the Net Open Position at group and solo level",
+   "plain": "Compute the Net Open Position and hold the forex risk capital charge at both consolidated and standalone level.",
+   "paras": [
+    "199(1)",
+    "4(i)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "A bank shall compute Net Open Position and maintain capital charge for foreign exchange risk at both group / consolidated level and solo / standalone level."
+  },
+  {
+   "title": "Meet forex risk capital at every day's close",
+   "plain": "Meet the forex risk capital requirement continuously, at the close of each business day.",
+   "paras": [
+    "199(2)",
+    "4(i)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "A bank shall meet the capital requirements for foreign exchange risk on a continuous basis, i.e., at the close of each business day."
+  },
+  {
+   "title": "Leave capital-deducted positions out",
+   "plain": "Do not apply the forex risk charge to positions deducted from regulatory capital, or to their hedges.",
+   "paras": [
+    "199(3)",
+    "4(i)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "A bank shall not apply foreign exchange risk capital requirement to any position that is deducted from the bank’s regulatory capital, including a position that is hedging such a position."
+  },
+  {
+   "title": "Leave matured unpaid and bad securities out",
+   "plain": "Do not apply the forex risk charge to matured unpaid or non-performing securities; they attract credit risk capital only.",
+   "paras": [
+    "199(5)",
+    "4(i)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "A bank shall not apply forex risk capital requirements to securities which are (i) already matured and remain unpaid; or (ii) have been classified as a non-performing asset / investment."
+  },
+  {
+   "title": "Keep a structural exclusion for at least six months",
+   "plain": "If you exclude a structural forex position, keep the exclusion for at least six months.",
+   "paras": [
+    "199(9)(ii)",
+    "4(i)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "The exclusion from the calculation is made for at least six months."
+  },
+  {
+   "title": "Document excluded structural positions",
+   "plain": "Document the excluded structural positions and amounts and keep them ready for supervisory review.",
+   "paras": [
+    "199(9)(v)",
+    "4(i)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "The bank shall document and have available for supervisory review the positions and amounts to be excluded from market risk capital requirements."
+  },
+  {
+   "title": "Record any alternative exclusion method in policy",
+   "plain": "If you use another method to set the structural exclusion, record it in your structural forex risk policy.",
+   "paras": [
+    "199(11)(ii)",
+    "4(i)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Low",
+   "quote": "The methodology shall be documented in the bank’s risk management policy for structural foreign exchange positions."
+  },
+  {
+   "title": "Use the quarter-end CET1 ratio for the exclusion cap",
+   "plain": "Use the CET1 ratio at quarter end to work out the maximum structural exemption.",
+   "paras": [
+    "199(12)(i)",
+    "4(i)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "A bank shall use the CET1 ratio on quarter end basis for calculating the maximum amount of exemption to structural positions."
+  },
+  {
+   "title": "Recalculate structural exemptions every quarter",
+   "plain": "Recalculate the structural exemption amounts each quarter.",
+   "paras": [
+    "199(12)(iv)",
+    "4(i)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "A bank shall re-calculate the amount of structural exemptions on a quarterly basis."
+  },
+  {
+   "title": "Include all foreign currency and gold positions",
+   "plain": "Include all foreign currency and gold positions, in the trading or banking book, when measuring forex risk capital.",
+   "paras": [
+    "199(13)",
+    "4(i)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "a bank shall include all positions, within the ‘Scope of Application’ above, in foreign currencies, including gold, regardless of whether these are in the trading book or banking book."
+  },
+  {
+   "title": "Value derivatives at current spot rates",
+   "plain": "Measure derivative positions at current spot rates, with no present value adjustment.",
+   "paras": [
+    "199(22)",
+    "4(i)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "A bank shall use the current spot rates, without present value adjustment, for measuring derivative positions."
+  },
+  {
+   "title": "Include overseas structural positions at quarter end",
+   "plain": "Include capital invested in and surplus of overseas operations in the Net Open Position based on the quarter-end position.",
+   "paras": [
+    "199(25)",
+    "4(i)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "A bank shall include the structural positions, i.e., capital invested in and accumulated / unremitted surplus of overseas operations [mentioned in sub-paragraphs (23) and (24) above] in Net Open Position based on quarter end position."
+  },
+  {
+   "title": "Use the shorthand method",
+   "plain": "Measure portfolio forex risk with the shorthand method, which treats all currencies equally.",
+   "paras": [
+    "199(26)",
+    "4(i)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "a bank shall use a shorthand method which treats all currencies equally."
+  },
+  {
+   "title": "Use benchmark spot rates",
+   "plain": "Use spot rates from benchmark administrators authorised under FMRD's directions for the shorthand method.",
+   "paras": [
+    "199(28)",
+    "4(i)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "For calculating Net Open Position as per the shorthand method, a bank shall use the spot rates based on financial benchmarks administered by benchmark administrators authorised under the relevant directions issued by FMRD."
+  },
+  {
+   "title": "Set end of business day in an approved policy",
+   "plain": "Fix your end of business day timing in an approved internal policy and apply it consistently.",
+   "paras": [
+    "199(30)",
+    "4(i)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Low",
+   "quote": "For this purpose, a bank may define its own end of business day timings, but the same shall be determined as per a duly approved internal policy and followed on a consistent basis."
+  },
+  {
+   "title": "Hold 9 per cent capital on the Net Open Position",
+   "plain": "Hold capital of 9 per cent of the overall Net Open Position, including gold, on top of other risk capital.",
+   "paras": [
+    "199(31)",
+    "4(i)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "The capital requirement for foreign exchange positions, including gold, shall be 9 per cent of the overall Net Open Position computed using the shorthand method."
+  }
+ ],
+ "penalties": []
+}

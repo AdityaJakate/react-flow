@@ -1,0 +1,125 @@
+{
+ "code": "nt-13468",
+ "summary": [
+  "RBI has opened a US Dollar-Rupee swap facility for fresh FCNR(B) deposits of three to five years, renewals included.",
+  "A bank sells US Dollars to RBI at the FBIL reference rate and buys them back at the same rate at the end of the swap, in multiples of USD one million.",
+  "A bank can use the facility once a week, for eligible deposits raised in earlier weeks that it has not yet swapped.",
+  "Each request needs a signed declaration that the deposits follow the scheme, and the bank keeps separate records with an audit trail.",
+  "The deposits have a one-year lock-in, and a swap with RBI cannot be cancelled.",
+  "The facility is open up to October 16, 2026 for deposits raised from June 8, 2026 to September 30, 2026."
+ ],
+ "whatChanged": "A new US Dollar-Rupee swap facility with RBI is available for fresh FCNR(B) deposits of three to five years raised up to September 30, 2026.",
+ "obligations": [
+  {
+   "title": "Keep separate records for swapped FCNR(B) deposits",
+   "plain": "Track deposits covered by the swap scheme apart from other FCNR(B) deposits, with a proper audit trail.",
+   "paras": [
+    "3(c)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Banks are advised to maintain separate records for FCNR (B) deposits that are covered under this scheme along with proper audit trail of transactions."
+  },
+  {
+   "title": "Price the deposits within RBI's ceiling",
+   "plain": "Banks set the interest rate on these deposits by internal policy, but within the overall ceiling RBI allows.",
+   "paras": [
+    "3(d)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Banks would be free to price these deposits as per their internal policy, but within the overall ceiling as per the extant guidelines issued by RBI."
+  },
+  {
+   "title": "Follow one conversion policy for non-dollar deposits",
+   "plain": "Convert non-dollar FCNR(B) deposits to US Dollars at market rates on the swap day, use a consistent policy and document each conversion.",
+   "paras": [
+    "3(e)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Banks may follow a consistent policy as far as conversion is concerned and should maintain a proper documentation (audit trails) of the procedure followed for such conversions."
+  },
+  {
+   "title": "Use the swap window only once a week",
+   "plain": "A bank can take a swap with RBI only once in any week.",
+   "paras": [
+    "3(f)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "However, a bank can avail of the swap facility only once in a week."
+  },
+  {
+   "title": "Match the swap tenor to the deposit tenor",
+   "plain": "Each swap runs for the same tenor as the deposits behind it.",
+   "paras": [
+    "3(b)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The tenor of the swap will be in alignment with the tenor of the underlying deposits."
+  },
+  {
+   "title": "Swap in multiples of USD one million",
+   "plain": "Sell US Dollars to RBI in multiples of USD one million and agree to buy the same amount back at the end of the swap.",
+   "paras": [
+    "3(g)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Under the swap arrangement, a bank can sell US Dollars in multiples of USD one million to RBI and simultaneously agree to buy the same amount of US Dollars at the end of the swap period."
+  },
+  {
+   "title": "Send a signed declaration with each request",
+   "plain": "Each swap request needs a declaration signed by authorised signatories that the deposits were raised under the scheme guidelines.",
+   "paras": [
+    "3(h)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Banks while submitting their request for availing the swap facility will have to furnish a declaration duly signed by their authorised signatories that the said deposits have been mobilised in conformity with the scheme guidelines."
+  },
+  {
+   "title": "Apply the one-year lock-in",
+   "plain": "Swapped deposits are locked in for one year; premature withdrawal after that is at the bank's discretion.",
+   "paras": [
+    "3(j)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The underlying deposits will have a lock-in period of one year."
+  },
+  {
+   "title": "Do not expect to cancel a swap",
+   "plain": "Once a swap is done with RBI it cannot be cancelled, even if the deposit is withdrawn early.",
+   "paras": [
+    "3(j)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "However, swaps undertaken with RBI cannot be cancelled."
+  },
+  {
+   "title": "Raise eligible deposits by September 30, 2026",
+   "plain": "Only deposits raised up to September 30, 2026 qualify, and swaps must be taken by October 16, 2026.",
+   "paras": [
+    "3(k)"
+   ],
+   "due": "October 16, 2026",
+   "priority": "High",
+   "quote": "The Swap Facility comes into effect immediately and will remain open up to October 16, 2026 for deposits mobilized between the date of this circular and September 30, 2026."
+  },
+  {
+   "title": "Follow the usual FCNR(B) rules for these deposits",
+   "plain": "Deposits raised under the facility still follow the existing FCNR(B) guidelines.",
+   "paras": [
+    "3(l)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The FCNR (B) deposits mobilized during the period of the Swap Facility shall be undertaken as per the extant guidelines applicable to such deposits."
+  }
+ ],
+ "penalties": []
+}

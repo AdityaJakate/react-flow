@@ -1,0 +1,58 @@
+{
+ "code": "nt-13510",
+ "summary": [
+  "This amends the Interest Rate on Deposits Directions for banks of this class, with effect from June 17, 2026.",
+  "Until September 30, 2026, the rule that NRE deposit rates cannot be higher than rates on comparable domestic term deposits does not apply to fresh NRE deposits of three years and more, including renewals.",
+  "Money moved from an NRO account into an NRE account does not get this exemption.",
+  "NRE and NRO deposits of other tenors must still pay no more than comparable domestic rupee term deposits.",
+  "Until September 30, 2026, the interest rate ceiling on fresh FCNR(B) deposits of three to five years, including renewals, is also removed. The ceiling for one to three years stays at the overnight reference rate or swap plus 250 basis points."
+ ],
+ "whatChanged": "Footnotes are added to paragraph 26(4) on NRE and NRO deposit rates and to the ceiling table in paragraph 31(7) on FCNR(B) deposits, temporarily lifting the limits on longer deposits until September 30, 2026.",
+ "obligations": [
+  {
+   "title": "Keep other NRE and NRO rates at or below domestic rates",
+   "plain": "For tenors not covered by the temporary exemption, pay no more on NRE and NRO deposits than on comparable domestic rupee term deposits.",
+   "paras": [
+    "5(1)",
+    "26(4)"
+   ],
+   "due": "June 17, 2026",
+   "priority": "High",
+   "quote": "Interest rates on NRE / NRO deposits shall not be higher than those offered by the bank on comparable domestic rupee term deposits"
+  },
+  {
+   "title": "Note the temporary exemption for long NRE deposits",
+   "plain": "Fresh NRE deposits of three years and more, including renewals, may pay more than comparable domestic deposits from June 17 until September 30, 2026.",
+   "paras": [
+    "5(1)",
+    "26(4)"
+   ],
+   "due": "September 30, 2026",
+   "priority": "Medium",
+   "quote": "The said restriction with respect to interest rates offered on fresh NRE deposits mobilised by banks, including the deposits that are renewed upon maturity, for three years and above tenors, is temporarily withdrawn with effect from June 17, 2026, for the period until September 30, 2026."
+  },
+  {
+   "title": "Don't extend the exemption to NRO to NRE transfers",
+   "plain": "Money transferred from an NRO account to an NRE account does not qualify for the higher rate exemption.",
+   "paras": [
+    "5(1)",
+    "26(4)"
+   ],
+   "due": "June 17, 2026",
+   "priority": "High",
+   "quote": "Any transfer from NRO accounts to NRE accounts shall not qualify for such exemption."
+  },
+  {
+   "title": "Note the temporary removal of the long FCNR(B) ceiling",
+   "plain": "Fresh FCNR(B) deposits of three to five years, including renewals, have no interest rate ceiling from June 17 until September 30, 2026.",
+   "paras": [
+    "5(2)",
+    "31(7)"
+   ],
+   "due": "September 30, 2026",
+   "priority": "Medium",
+   "quote": "The interest rate ceiling applicable to fresh FCNR(B) deposits mobilised by banks, including the deposits that are renewed upon maturity, for three years and above-upto and including five years tenors, is temporarily withdrawn with effect from June 17, 2026, for the period until September 30, 2026."
+  }
+ ],
+ "penalties": []
+}
