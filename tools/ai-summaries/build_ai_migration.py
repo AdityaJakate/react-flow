@@ -29,7 +29,7 @@ def js(v):
 def check(d, f):
     code = d["code"]
     assert os.path.basename(f) == code + ".json", f
-    assert re.fullmatch(r"md-\d+|mc-[\w-]+|n-[\w-]+|" + "|".join(sorted(KEEP_CODES)), code), code
+    assert re.fullmatch(r"md-\d+|nt-\d+|mc-[\w-]+|n-[\w-]+|" + "|".join(sorted(KEEP_CODES)), code), code
     assert not d.get("keepSummary") or code in KEEP_CODES, (code, "keepSummary")
     assert 3 <= len(d["summary"]) <= 8, (code, "summary")
     for s in d["summary"]:

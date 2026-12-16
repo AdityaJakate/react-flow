@@ -1,0 +1,44 @@
+{
+ "code": "nt-13239",
+ "summary": [
+  "This amendment clarifies who is responsible for KYC records kept in the Central KYC Records Registry (CKYCR).",
+  "The entity that last uploaded or updated a customer's KYC record in the CKYCR is responsible for verifying the customer's identity and address.",
+  "A bank that downloads and relies on a current, compliant CKYCR record does not have to verify identity and address again.",
+  "The bank that downloads the record stays responsible for the rest of customer due diligence.",
+  "It follows an office memorandum of the Department of Revenue dated September 18, 2025, and applies at once."
+ ],
+ "whatChanged": "An Explanation is inserted after sub-paragraph (10) of paragraph 64 of the KYC Directions, setting out who verifies identity and address when CKYCR records are used.",
+ "obligations": [
+  {
+   "title": "Verify identity and address of records you upload to CKYCR",
+   "plain": "If you last uploaded or updated a customer's record in the CKYCR, you are responsible for verifying their identity and address.",
+   "paras": [
+    "4(1) (para 64)"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The RE that has last uploaded or updated the customer’s KYC records in the CKYCR shall be responsible for verifying the identity and / or address of the customer, as applicable."
+  },
+  {
+   "title": "Rely on current CKYCR records without re-verifying",
+   "plain": "You need not verify identity and address again if the downloaded record is current and meets the PML Act and Rules.",
+   "paras": [
+    "4(1) (para 64)"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "any bank downloading and relying on such records from the CKCYR shall not be required to re-verify the authenticity of the customer’s identity and / or address, provided the KYC records downloaded from CKYCR are current and compliant with the PML Act, 2002 / PML Rules, 2005."
+  },
+  {
+   "title": "Keep doing all other customer due diligence",
+   "plain": "When you rely on a downloaded CKYCR record, you still carry out every other part of customer due diligence.",
+   "paras": [
+    "4(1) (para 64)"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The bank downloading and relying on KYC records downloaded from the CKCYR shall remain responsible for all aspects of CDD procedure and provisions of these Directions, except verification of identity and / or address of the customer."
+  }
+ ],
+ "penalties": []
+}

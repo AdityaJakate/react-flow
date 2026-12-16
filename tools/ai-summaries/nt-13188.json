@@ -1,0 +1,75 @@
+{
+ "code": "nt-13188",
+ "summary": [
+  "This amendment changes how often you report credit information to credit information companies (CICs).",
+  "From July 1, 2026, you report as on the 9th, 16th, 23rd and last day of each month.",
+  "The month-end report is a full file sent by the 5th of the next month. The other three are incremental files sent within four calendar days.",
+  "You also report each borrower's Central KYC (CKYC) number where you have it.",
+  "Data the CICs reject must be corrected and sent again by the next reporting date.",
+  "CICs report to RBI every half year on institutions that miss the reporting timelines."
+ ],
+ "whatChanged": "Paragraph 10(2) is replaced with weekly reporting dates, a new paragraph 12(10) adds CKYC numbers, and paragraph 15 is replaced with a deadline for fixing rejected data.",
+ "obligations": [
+  {
+   "title": "Report credit information four times a month",
+   "plain": "Report as on the 9th, 16th, 23rd and the last day of each month.",
+   "paras": [
+    "4(i) (para 10(2))"
+   ],
+   "due": "From July 1, 2026",
+   "priority": "High",
+   "quote": "A CI shall submit credit information as on 9th, 16th, 23rd and last day of the month (hereinafter referred to as the reference dates) to CICs."
+  },
+  {
+   "title": "Send the month-end full file by the 5th",
+   "plain": "The full file covers all active accounts and accounts closed since the last reporting date.",
+   "paras": [
+    "4(i) (para 10(2))"
+   ],
+   "due": "Monthly, by the 5th",
+   "priority": "High",
+   "quote": "A CI shall submit the full file containing credit information records as on the last day of the month to the CICs, by 5th day of the next month."
+  },
+  {
+   "title": "Send incremental files within four days",
+   "plain": "For the 9th, 16th and 23rd, send only new, closed, changed or overdue accounts.",
+   "paras": [
+    "4(i) (para 10(2))"
+   ],
+   "due": "Within 4 days of each date",
+   "priority": "High",
+   "quote": "The CI shall submit such credit information to CICs within four (4) calendar days from the above-mentioned dates."
+  },
+  {
+   "title": "Include accounts where only days past due changed",
+   "plain": "Accounts whose only change is days past due still go in the incremental file.",
+   "paras": [
+    "4(i) (para 10(2))"
+   ],
+   "due": "Each reporting date",
+   "priority": "Medium",
+   "quote": "Accounts with change only in days past due from the last reporting reference date shall also form part of the reporting."
+  },
+  {
+   "title": "Report borrowers' CKYC numbers",
+   "plain": "Send each borrower's CKYC number to CICs once you have it.",
+   "paras": [
+    "4(ii) (para 12(10))"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "A CI shall report Central KYC (CKYC) number of its borrowers to CICs, wherever the same is available with it or as and when CKYC number is made available (in the case of fresh applicants for CKYC number)."
+  },
+  {
+   "title": "Fix and resend rejected data",
+   "plain": "Correct data the CICs reject and resend it by the next reporting date.",
+   "paras": [
+    "4(iii) (para 15)"
+   ],
+   "due": "By the next reporting date",
+   "priority": "High",
+   "quote": "A CI shall rectify the rejected data shared by CICs and re-submit the same to CICs before/ along with submission of data of subsequent reporting reference date."
+  }
+ ],
+ "penalties": []
+}

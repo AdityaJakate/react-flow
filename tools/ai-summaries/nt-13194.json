@@ -1,0 +1,166 @@
+{
+ "code": "nt-13194",
+ "summary": [
+  "This amendment replaces the chapter on Gold Metal Loans (GML) with a new Chapter V(A) and adds definitions of GMS-linked and import-linked GML.",
+  "Banks that import gold can lend gold to jewellers, and banks under the Gold Monetization Scheme can also lend it to MMTC for minting India Gold Coins.",
+  "Each bank needs a GML policy with per-borrower and total limits and due diligence rules, and must track how the lent gold is used.",
+  "GML is treated like any other loan for capital and prudential rules and is valued daily in rupees.",
+  "Repayment tenor follows trade policy for exporters and is capped at 270 days for others, with repayment in rupees and a physical gold option for GMS-linked loans.",
+  "Banks report GML data to RBI every quarter by the 7th of the following month, in the new Annex V format.",
+  "The changes apply from April 1, 2026, or earlier if a bank adopts them in full."
+ ],
+ "whatChanged": "Definitions of Gold Metal Loans are inserted after paragraph 4(1)(xv), Chapter V on Gold Metal Loans is replaced with a new Chapter V(A) (paragraphs 51A to 55A), and Annex V, a quarterly return on Gold Metal Loans, is inserted.",
+ "obligations": [
+  {
+   "title": "Set a GML lending and risk policy",
+   "plain": "Set a policy naming the GML types you offer, a per-borrower gold limit and a limit on total GML outstanding.",
+   "paras": [
+    "4 (para 53A)"
+   ],
+   "due": "From April 1, 2026",
+   "priority": "High",
+   "quote": "A bank shall lay down a lending and risk management policy for GML which shall, inter alia, prescribe the categories of GML which the bank desires to undertake, a limit on the quantity of gold that may be lent per borrower as well as total quantity of such loans that may be outstanding at any point of time."
+  },
+  {
+   "title": "Set due diligence rules for GML borrowers",
+   "plain": "The policy must also set the due diligence for judging a borrower's eligibility and credit needs.",
+   "paras": [
+    "4 (para 53A)"
+   ],
+   "due": "From April 1, 2026",
+   "priority": "Medium",
+   "quote": "The policy shall also lay down the detailed due-diligence requirements for deciding the eligibility of GML borrowers and their credit requirements."
+  },
+  {
+   "title": "Apply capital and prudential rules to GML",
+   "plain": "Treat GML like any other loan exposure for capital adequacy and prudential limits.",
+   "paras": [
+    "4 (para 53B)"
+   ],
+   "due": "From April 1, 2026",
+   "priority": "High",
+   "quote": "GML shall be subject to capital adequacy and other prudential requirements applicable to a lender, similar to any other loan exposure."
+  },
+  {
+   "title": "Value GML daily in rupees",
+   "plain": "Value the gold lent every day in rupees, using the LBMA Gold AM price and the rupee dollar reference rate.",
+   "paras": [
+    "4 (para 53B)"
+   ],
+   "due": "Daily",
+   "priority": "High",
+   "quote": "For all prudential and accounting purposes, GML shall be valued daily at an amount arrived at by converting the gold quantity lent into Indian Rupees by crossing LBMA (London Bullion Market Association) Gold AM price fixing for Gold / US Dollar rate with the Indian Rupee-US Dollar reference rate."
+  },
+  {
+   "title": "Keep borrowers free of liability to the gold source",
+   "plain": "Borrowers must not carry any liability to the overseas gold supplier or the GMS deposit holder.",
+   "paras": [
+    "4 (para 53C)"
+   ],
+   "due": "From April 1, 2026",
+   "priority": "Medium",
+   "quote": "GML shall not involve any direct or indirect liability of the borrowers towards the lenders’ source of the gold, i.e., the overseas supplier of gold (consignor) or the GMS gold deposit account holder."
+  },
+  {
+   "title": "Monitor exposure and end use of lent gold",
+   "plain": "Track exposure and how the gold is used, and make sure borrowers do not sell or export it as primary gold.",
+   "paras": [
+    "4 (para 53D)"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "A bank shall put in place mechanism to monitor on an ongoing basis the exposure level and the end-use of the gold being lent to borrowers under GML scheme and ensure that the gold borrowed under GML scheme is neither sold nor exported by borrowers in the form of primary gold."
+  },
+  {
+   "title": "Assess credit independently on guarantee backed GML",
+   "plain": "When lending against another bank's SBLC or guarantee, both banks must assess the credit independently.",
+   "paras": [
+    "4 (para 53E)"
+   ],
+   "due": "From April 1, 2026",
+   "priority": "Medium",
+   "quote": "Such arrangements shall be subject to independent credit assessments by both the GML providing bank and the SBLC / BG issuing bank."
+  },
+  {
+   "title": "Keep margin on the guarantee in line with gold prices",
+   "plain": "The bank issuing the SBLC or guarantee must hold enough margin for gold price swings during the loan.",
+   "paras": [
+    "4 (para 53E)"
+   ],
+   "due": "During the loan tenor",
+   "priority": "Medium",
+   "quote": "Further, the SBLC / BG issuing bank shall maintain adequate margin, during the tenor of the loan, consistent with the volatility of the gold prices."
+  },
+  {
+   "title": "Lend to non-manufacturing jewellers only for job work",
+   "plain": "Jewellers who do not manufacture can borrow GML only to outsource manufacturing to firms, artisans or goldsmiths.",
+   "paras": [
+    "4 (para 52A)"
+   ],
+   "due": "From April 1, 2026",
+   "priority": "Medium",
+   "quote": "Provided that, jewellers who are not manufacturers themselves, may borrow under GML only for outsourcing their manufacturing of jewellery on job basis to any manufacturing firms / artisans / goldsmiths."
+  },
+  {
+   "title": "Fix exporter tenors under trade policy",
+   "plain": "For jewellery exporters, set the repayment tenor within the Foreign Trade Policy and its Handbook of Procedures.",
+   "paras": [
+    "4 (para 54A)"
+   ],
+   "due": "From April 1, 2026",
+   "priority": "Medium",
+   "quote": "In case of lending to jewellery exporters, the repayment tenor of GML shall be fixed by a bank subject to the terms and conditions of the extant Foreign Trade Policy (FTP) and the Handbook of Procedures of the FTP."
+  },
+  {
+   "title": "Cap other GML tenors at 270 days",
+   "plain": "For all other GML, set the tenor by policy in line with the jeweller's working capital cycle, up to 270 days.",
+   "paras": [
+    "4 (para 54B)"
+   ],
+   "due": "From April 1, 2026",
+   "priority": "High",
+   "quote": "For all GML other than lending to jewellery exporters, a bank may fix a repayment tenor as per its policy, in alignment with working capital cycle of the jeweller, subject to a ceiling of 270 days."
+  },
+  {
+   "title": "Take GML repayment in rupees",
+   "plain": "Principal and interest are repaid in rupees, based on the current value of the gold lent.",
+   "paras": [
+    "4 (para 54C)"
+   ],
+   "due": "From April 1, 2026",
+   "priority": "Medium",
+   "quote": "Repayment of GML (both principal and interest amounts) shall be made in INR, calculated on the basis of prevailing value of the gold lent."
+  },
+  {
+   "title": "Offer gold repayment on GMS-linked GML",
+   "plain": "For GMS-linked GML, let the borrower repay some or all of the principal in physical gold, on the listed conditions.",
+   "paras": [
+    "4 (para 54C)"
+   ],
+   "due": "From April 1, 2026",
+   "priority": "Medium",
+   "quote": "Provided that, in respect of GMS-linked GML, a bank shall also provide an option to the borrower to repay a part or full of the ‘principal amount’ in physical gold"
+  },
+  {
+   "title": "Report GML data every quarter",
+   "plain": "Send GML data to RBI each quarter by the 7th of the following month, in the Annex V format.",
+   "paras": [
+    "4 (para 55A)"
+   ],
+   "due": "Quarterly, by the 7th of the following month",
+   "priority": "High",
+   "quote": "A bank shall report the GML data to the Reserve Bank on a quarterly basis by seventh day of the following month as per the format given in Annex - V."
+  },
+  {
+   "title": "Apply the new GML rules from April 1, 2026",
+   "plain": "The changes come into force on April 1, 2026, and can be adopted earlier in full.",
+   "paras": [
+    "6"
+   ],
+   "due": "April 1, 2026",
+   "priority": "Low",
+   "quote": "The above amendments shall come into force from April 1, 2026."
+  }
+ ],
+ "penalties": []
+}
