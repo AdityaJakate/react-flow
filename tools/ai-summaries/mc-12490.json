@@ -1,0 +1,507 @@
+{
+ "code": "mc-12490",
+ "summary": [
+  "This master circular of April 20, 2023 sets capital adequacy rules for primary co-operative banks, covering instructions issued up to April 19, 2023. RBI's page now marks it as withdrawn.",
+  "Tier 1 banks in a single district need net worth of at least ₹2 crore and all others ₹5 crore, reaching half by March 31, 2026 and the full amount by March 31, 2028.",
+  "Tier 1 banks keep a capital to risk weighted assets ratio (CRAR) of at least 9%; Tier 2 to 4 banks keep at least 12%, phased in by March 31, 2026.",
+  "It defines what counts as Tier I and Tier II capital; Tier II is capped at 100% of Tier I and general provisions at 1.25% of risk weighted assets.",
+  "Borrowings are linked to shareholding at 5% for unsecured and 2.5% for secured loans, optional for banks with strong capital under a Board policy.",
+  "Share capital may be refunded on demand only while the bank meets, and stays above, its minimum CRAR.",
+  "Annexes set terms for preference shares, perpetual debt and long term subordinated bonds: RBI approval, limits, call options after ten years, reporting and no loans to buy them.",
+  "Banks file an annual capital adequacy return with their RBI Regional Office, signed by two authorised officials."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Meet minimum net worth",
+   "plain": "Single-district Tier 1 banks need net worth of at least ₹2 crore.",
+   "paras": [
+    "3"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "UCBs operating in a single district shall have minimum net worth of ₹2 crore."
+  },
+  {
+   "title": "Hold ₹5 crore net worth",
+   "plain": "All other banks, of every tier, need net worth of at least ₹5 crore.",
+   "paras": [
+    "3"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "All other UCBs (of all tiers) shall have minimum net worth of ₹5 crore."
+  },
+  {
+   "title": "Phase in net worth",
+   "plain": "Banks short of the minimum reach half by March 31, 2026 and the full amount by March 31, 2028.",
+   "paras": [
+    "3"
+   ],
+   "due": "2028-03-31",
+   "priority": "High",
+   "quote": "Such UCBs shall achieve at least 50 per cent of the applicable minimum net worth on or before March 31, 2026 and the entire stipulated minimum net worth on or before March 31, 2028."
+  },
+  {
+   "title": "Keep 9% CRAR in Tier 1",
+   "plain": "Tier 1 banks keep CRAR of at least 9% of risk weighted assets at all times.",
+   "paras": [
+    "4"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Tier 1 UCBs shall maintain, as hitherto, a minimum CRAR of 9 per cent of Risk Weighted Assets (RWAs) on an ongoing basis."
+  },
+  {
+   "title": "Keep 12% CRAR in Tier 2 to 4",
+   "plain": "Tier 2 to 4 banks keep CRAR of at least 12% at all times.",
+   "paras": [
+    "4"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Tier 2 to 4 UCBs shall maintain a minimum CRAR of 12 per cent of RWAs on an ongoing basis."
+  },
+  {
+   "title": "Reach 12% CRAR by 2026",
+   "plain": "Tier 2 to 4 banks below 12% reach 10% by March 2024, 11% by March 2025 and 12% by March 31, 2026.",
+   "paras": [
+    "4"
+   ],
+   "due": "2026-03-31",
+   "priority": "High",
+   "quote": "Such UCBs shall achieve the CRAR of at least 10 per cent by March 31, 2024, 11 per cent by March 31, 2025, and 12 per cent by March 31, 2026."
+  },
+  {
+   "title": "Cap Tier II at Tier I",
+   "plain": "Count Tier II capital only up to 100% of Tier I capital.",
+   "paras": [
+    "4"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The total of Tier II capital shall be limited to a maximum of 100 per cent of total Tier I capital for the purpose of compliance with CRAR norms."
+  },
+  {
+   "title": "Exclude reserves for liabilities",
+   "plain": "Do not count reserves created for outside liabilities in Tier I capital.",
+   "paras": [
+    "4.1(v)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Reserves, if any, created to meet outside liabilities should not be included in the Tier I Capital."
+  },
+  {
+   "title": "Meet revaluation reserve conditions",
+   "plain": "Revaluation reserves count in Tier I at a 55% discount only if all conditions are met.",
+   "paras": [
+    "4.1(x)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "may be reckoned as Tier 1 capital at a discount of 55 per cent"
+  },
+  {
+   "title": "Value property every three years",
+   "plain": "Get valuations from two independent valuers at least once every three years.",
+   "paras": [
+    "4.1(x)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "valuations are obtained, from two independent valuers, at least once in every three years"
+  },
+  {
+   "title": "Revalue impaired property",
+   "plain": "Revalue property at once if an event substantially impairs its value.",
+   "paras": [
+    "4.1(x)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "where the value of the property has been substantially impaired by any event, these are to be immediately revalued and appropriately factored into capital adequacy computations"
+  },
+  {
+   "title": "Deduct intangibles and losses",
+   "plain": "Deduct intangibles, losses, NPA provision shortfalls and wrongly booked NPA income from Tier I.",
+   "paras": [
+    "4.1 Note(i)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "will be deducted from Tier I Capital."
+  },
+  {
+   "title": "Provide for known losses first",
+   "plain": "Make sure all known and foreseeable losses are provided for before counting general provisions in Tier II.",
+   "paras": [
+    "4.2.1"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Adequate care must be taken to ensure that sufficient provisions have been made to meet all known losses and foreseeable potential losses before considering any amount of general provision as part of Tier II capital as indicated above."
+  },
+  {
+   "title": "Cap general provisions at 1.25%",
+   "plain": "Count general provisions in Tier II only up to 1.25% of risk weighted assets.",
+   "paras": [
+    "4.2.1"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Such provisions which are considered for inclusion in Tier II capital will be admitted up to 1.25% of total risk weighted assets."
+  },
+  {
+   "title": "Use floating provisions once",
+   "plain": "Use floating provisions either to net off gross NPAs or in Tier II, not both.",
+   "paras": [
+    "4.2.1(a)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "but cannot be used on both counts."
+  },
+  {
+   "title": "Don't count extra NPA provisions",
+   "plain": "Extra specific NPA provisions above the norms do not count as Tier II.",
+   "paras": [
+    "4.2.1(b)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The additional specific provision made by the bank will not be reckoned as Tier II capital."
+  },
+  {
+   "title": "Net off fair value provisions",
+   "plain": "Net provisions for fair value loss on restructured accounts from the loan; they are not Tier II.",
+   "paras": [
+    "4.2.1(d)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "are permitted to be netted from the relative loan asset and will not be reckoned as Tier II capital."
+  },
+  {
+   "title": "Hold 100% risk weight on open positions",
+   "plain": "Apply 100% risk weight to open foreign exchange and gold positions and build investment fluctuation reserve.",
+   "paras": [
+    "5.2"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "UCBs are advised to assign a risk weight of 100% on the open position limits on foreign exchange and gold, and to build up investment fluctuation reserve as per extant instructions."
+  },
+  {
+   "title": "Hold market risk capital as AD bank",
+   "plain": "Banks with an AD Category I licence must hold capital for market risk.",
+   "paras": [
+    "5.3"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "UCBs having AD Category I licence are required to provide capital for market risk"
+  },
+  {
+   "title": "Link unsecured loans to shares",
+   "plain": "Borrowers hold shares equal to 5% of unsecured borrowings.",
+   "paras": [
+    "6(i)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "5 per cent of the borrowings, if the borrowings are on unsecured basis."
+  },
+  {
+   "title": "Link secured loans to shares",
+   "plain": "Borrowers hold shares equal to 2.5% of secured borrowings.",
+   "paras": [
+    "6(ii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "2.5 per cent of the borrowings, in case of secured borrowings."
+  },
+  {
+   "title": "Phase shares for small enterprises",
+   "plain": "For secured loans to micro and small enterprises, collect 1% at first and 1.5% over the next two years.",
+   "paras": [
+    "6(iii)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "of which 1 per cent is to be collected initially and the balance of 1.5 per cent is to be collected in the course of next 2 years."
+  },
+  {
+   "title": "Cap share linking at 5% of capital",
+   "plain": "A borrower need not hold more than 5% of the bank's total paid up share capital.",
+   "paras": [
+    "6"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "a borrowing member may be required to hold shares for an amount that may be computed as per the extant share linking norms or for an amount that is 5 per cent of the total paid up share capital of the bank, whichever is lower."
+  },
+  {
+   "title": "Board policy on share linking",
+   "plain": "Banks meeting CRAR and 5.5% Tier 1 CRAR need a Board-approved share linking policy, applied fairly.",
+   "paras": [
+    "6"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Such UCBs shall have a Board-approved policy on share-linking to borrowing norms which shall be implemented in a transparent, consistent and non-discriminatory manner."
+  },
+  {
+   "title": "Follow norms if capital is weak",
+   "plain": "Banks below minimum CRAR or 5.5% Tier 1 CRAR must keep share linking.",
+   "paras": [
+    "6"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "UCBs, which do not maintain the minimum CRAR applicable and Tier 1 CRAR of 5.5 per cent, shall continue to be guided by the norms on share-linking to borrowing as specified above."
+  },
+  {
+   "title": "Refund shares only if CRAR holds",
+   "plain": "Refund share capital on demand only if the bank meets minimum CRAR in its audited accounts and RBI's last assessment.",
+   "paras": [
+    "7(a)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank complies with the minimum applicable regulatory CRAR, both as per the latest audited financial statements and the last CRAR as assessed by RBI during statutory inspection."
+  },
+  {
+   "title": "Don't let refunds breach CRAR",
+   "plain": "A refund must not push CRAR below the minimum.",
+   "paras": [
+    "7(b)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Such refund does not result in the CRAR of the bank falling below the minimum regulatory CRAR applicable to the bank."
+  },
+  {
+   "title": "No FD rate benchmark",
+   "plain": "Do not use the bank's fixed deposit rate as the benchmark for floating rate capital instruments.",
+   "paras": [
+    "8(a)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "For floating rate instruments, banks should not use its Fixed Deposit rate as benchmark."
+  },
+  {
+   "title": "State capital instruments aren't deposits",
+   "plain": "Say in bold in all offer material how the instrument differs from a fixed deposit and that it is not insured.",
+   "paras": [
+    "8(c)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "and that these instruments are not covered by deposit insurance."
+  },
+  {
+   "title": "Specify transfer to legal heirs",
+   "plain": "Set out how the instrument passes to legal heirs if the subscriber dies.",
+   "paras": [
+    "8(d)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The procedure for transfer to legal heirs in the event of death of the subscriber of the instrument should also be specified."
+  },
+  {
+   "title": "File annual capital return",
+   "plain": "Send the Regional Office an annual return on capital funds, risk weighted assets and CRAR.",
+   "paras": [
+    "9"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Banks should furnish to the respective Regional Offices annual return indicating (i) capital funds, (ii) conversion of off-balance sheet / non-funded exposures, (iii) calculation of risk weighted assets, and (iv) calculation of capital funds and risk assets ratio."
+  },
+  {
+   "title": "Two officials sign the return",
+   "plain": "The return is signed by two officials authorised to sign statutory returns.",
+   "paras": [
+    "9"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The returns should be signed by two officials who are authorized to sign the statutory returns submitted to Reserve Bank."
+  },
+  {
+   "title": "Get approval for preference shares",
+   "plain": "Issue perpetual non-cumulative preference shares only with RBI's prior approval and a Chartered Accountant's certificate.",
+   "paras": [
+    "Annex 3 A"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A certificate from a Chartered Accountant to the effect that the terms of the offer document are in compliance with these instructions shall also be submitted along with the application."
+  },
+  {
+   "title": "Cap perpetual instruments at 35%",
+   "plain": "Keep these preference shares and perpetual debt within 35% of Tier I capital.",
+   "paras": [
+    "Annex 3 A 2.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "shall not exceed 35 per cent of total Tier-I capital at any point of time."
+  },
+  {
+   "title": "No put or step-up options",
+   "plain": "Do not issue preference shares with a put or step-up option.",
+   "paras": [
+    "Annex 3 A 2.4"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "PNCPS shall not be issued with a 'put option' or 'step up option'."
+  },
+  {
+   "title": "Call only after ten years",
+   "plain": "A call option may be used only after ten years and with RBI's prior approval.",
+   "paras": [
+    "Annex 3 A 2.4"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The call option on the instrument is permissible after the instrument has run for at least ten years"
+  },
+  {
+   "title": "Pay dividend only from profit",
+   "plain": "Pay preference dividend only from current year profit and only if CRAR stays above minimum.",
+   "paras": [
+    "Annex 3 A 2.7.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The payment of dividend by the bank shall be subject to availability of distributable surplus out of current year’s profits"
+  },
+  {
+   "title": "Report missed dividends",
+   "plain": "Report any unpaid or reduced dividend to the RBI Department of Supervision Regional Office.",
+   "paras": [
+    "Annex 3 A 2.7.3"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "All instances of non-payment of dividend / payment of dividend at a rate less than that specified should be reported by the issuing UCB to the concerned RO of Department of Supervision (DoS), RBI."
+  },
+  {
+   "title": "Report each issue",
+   "plain": "After an issue, report the capital raised with the offer document to RBI.",
+   "paras": [
+    "Annex 3 A 2.13"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "UCBs issuing PNCPS shall submit a report to the concerned RO of DoS, RBI, giving details of the capital raised, including the terms and conditions of issue together with a copy of the Prospectus / Offer Document, soon after the issue is completed."
+  },
+  {
+   "title": "No loans to buy own instruments",
+   "plain": "Do not lend to anyone to buy the bank's or other banks' capital instruments, or invest in other banks' ones.",
+   "paras": [
+    "Annex 3 A 2.14"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "UCBs shall not grant any loan or advance to any person for purchasing their own PNCPS or the PNCPS of other banks."
+  },
+  {
+   "title": "Tier II shares run ten years",
+   "plain": "Tier II preference shares need a minimum maturity of 10 years.",
+   "paras": [
+    "Annex 3 B 2.3"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "with a minimum maturity of 10 years."
+  },
+  {
+   "title": "Redeem only with approval",
+   "plain": "Redeem Tier II preference shares at maturity only with RBI's prior approval.",
+   "paras": [
+    "Annex 3 B 2.8"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "RNCPS and RCPS shall not be redeemable at the initiative of the holder."
+  },
+  {
+   "title": "Discount redeemable shares",
+   "plain": "Apply the progressive discount to redeemable preference shares in their last five years.",
+   "paras": [
+    "Annex 3 B 2.11"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The Redeemable Preference Shares (both cumulative and non-cumulative) shall be subjected to progressive discount for capital adequacy purposes over the last five years of their tenor"
+  },
+  {
+   "title": "Cap perpetual debt at 15%",
+   "plain": "Count perpetual debt in Tier I only up to 15% of Tier I capital.",
+   "paras": [
+    "Annex 4 A 2.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The amount of PDI reckoned for Tier-I capital shall not exceed 15 per cent of total Tier-I capital"
+  },
+  {
+   "title": "Report lock-in use",
+   "plain": "Report each use of the perpetual debt lock-in clause to RBI.",
+   "paras": [
+    "Annex 4 A 2.7.4"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "All instances of invocation of the lock-in-clause should be reported by the issuing UCB to the concerned RO of DoS, RBI."
+  },
+  {
+   "title": "Check bond issue eligibility",
+   "plain": "Without RBI permission, issue subordinated bonds only if CRAR, NPA, profit, Board and system criteria are met.",
+   "paras": [
+    "Annex 4 B 2.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Prior permission of the RBI is required for banks which do not comply with the above criteria."
+  },
+  {
+   "title": "Cap subordinated bonds at 50%",
+   "plain": "Count long term subordinated bonds in Tier II only up to 50% of Tier I capital.",
+   "paras": [
+    "Annex 4 B 2.2"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The amount of LTSB eligible to be reckoned as Tier-II capital shall be limited to 50 per cent of total Tier-I capital."
+  },
+  {
+   "title": "Bonds run at least ten years",
+   "plain": "Issue subordinated bonds with a minimum maturity of ten years.",
+   "paras": [
+    "Annex 4 B 2.4"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "LTSB shall be issued with a minimum maturity of ten years."
+  },
+  {
+   "title": "Repay bonds with approval",
+   "plain": "Redeem subordinated bonds at maturity only with RBI's prior approval.",
+   "paras": [
+    "Annex 4 B 2.8"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Redemption / repayment at maturity shall be made only with the prior approval of the DoR, RBI."
+  }
+ ],
+ "penalties": []
+}

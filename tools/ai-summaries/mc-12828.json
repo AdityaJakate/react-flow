@@ -1,0 +1,474 @@
+{
+ "code": "mc-12828",
+ "summary": [
+  "This master circular gathers the exposure limits and lending restrictions for co-operative banks issued up to March 31, 2025. It adds no new instructions, and RBI's page now marks it as withdrawn.",
+  "Exposure to one borrower is capped at 15% of Tier-I capital and to a connected group at 25%, with the ceilings set by the Board each year.",
+  "At least half of all loans must be small value loans of up to ₹25 lakh (or 0.4% of Tier-I capital, capped at ₹3 crore).",
+  "Housing loans to individuals are capped at 25% of total loans, other real estate at 5%, and per-unit housing loans by the bank's tier.",
+  "Unsecured loans are limited per borrower by deposit size and CRAR, and in total to 10% of assets, with narrow exceptions.",
+  "Loans to directors, their relatives and their firms are banned, except a few listed categories, and loans on the bank's own shares are barred by law.",
+  "There are strict rules on loans against shares, finance to brokers and NBFCs, leasing, farm loans, SHG lending and borrowers with unpaid statutory dues."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Set Board-approved exposure ceilings",
+   "plain": "Fix exposure ceilings, approved by the Board, as a share of Tier-I capital, counting both loans and non-SLR investments.",
+   "paras": [
+    "3.1.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "UCBs are required to fix, with the approval of their Board of Directors, exposure ceiling in relation to their Tier-I capital."
+  },
+  {
+   "title": "Cap single borrower at 15%",
+   "plain": "Exposure to any one borrower must not go above 15% of Tier-I capital.",
+   "paras": [
+    "3.1.1"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "the exposure to an individual borrower does not exceed 15 per cent of Tier-I capital"
+  },
+  {
+   "title": "Cap borrower groups at 25%",
+   "plain": "Exposure to a group of connected borrowers must not go above 25% of Tier-I capital.",
+   "paras": [
+    "3.1.1"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "the exposure to a group of connected borrowers/parties does not exceed 25 per cent of Tier-I capital."
+  },
+  {
+   "title": "Run down legacy excess term loans",
+   "plain": "Where an old excess exposure is only term loans or non-fund facilities, take no new exposure and let them run to maturity.",
+   "paras": [
+    "3.1.2"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "while no further exposure shall be taken on such borrowers, these facilities may be allowed to continue as per their respective repayment schedule / till maturity."
+  },
+  {
+   "title": "Recompute ceilings each year",
+   "plain": "Work out the exposure ceilings every year after the audited balance sheet and tell loan sanctioning and investment teams.",
+   "paras": [
+    "3.2"
+   ],
+   "due": "Every year",
+   "priority": "Medium",
+   "quote": "The exercise of computing the exposure ceilings may be conducted every year after the finalisation and audit of balance sheet of the bank and the exposure ceilings may be advised to the loan sanctioning authorities and the investment department in the bank."
+  },
+  {
+   "title": "No exposure ahead of new capital",
+   "plain": "Do not take exposures above the ceiling in the hope that capital will come in later.",
+   "paras": [
+    "3.2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Banks should also ensure that they do not take exposures in excess of ceiling prescribed in anticipation of infusion of capital on a future date."
+  },
+  {
+   "title": "Keep half of loans as small value loans",
+   "plain": "At least 50% of loans must be small value loans, with a glide path of 40% by March 31, 2025 and 50% by March 31, 2026.",
+   "paras": [
+    "3.3"
+   ],
+   "due": "2026-03-31",
+   "priority": "High",
+   "quote": "UCBs shall have at least 50 per cent of their aggregate loans and advances comprising of Small Value Loans, i.e., loans of value not more than ₹25 lakh or 0.4 per cent of their Tier-I capital, whichever is higher, subject to a ceiling of ₹3 crore per borrower."
+  },
+  {
+   "title": "Board reviews loans by size",
+   "plain": "The Board should periodically review how loans of different sizes behave and may set lower ceilings.",
+   "paras": [
+    "3.3"
+   ],
+   "due": "Periodically",
+   "priority": "Medium",
+   "quote": "Boards of UCBs, however, shall periodically review the portfolio behaviour and quality under different loan-size categories and where necessary, may consider fixing lower ceilings."
+  },
+  {
+   "title": "Frame real estate lending norms",
+   "plain": "Set Board-approved limits on total real estate loans so credit funds construction, not speculation.",
+   "paras": [
+    "3.4.1"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "UCBs are advised to frame, with the approval of their Board of Directors, comprehensive prudential norms relating to the ceiling on the total amount of real estate loans"
+  },
+  {
+   "title": "Cap individual housing loans at 25%",
+   "plain": "Non-priority housing loans to individuals must stay within 25% of total loans and advances.",
+   "paras": [
+    "3.4.2"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "Aggregate exposure of a UCB to residential mortgages (housing loans to individuals), other than those eligible to be classified as priority sector, shall not exceed 25 per cent of its total loans and advances."
+  },
+  {
+   "title": "Cap other real estate at 5%",
+   "plain": "Real estate exposure other than individual housing loans must stay within 5% of total loans and advances.",
+   "paras": [
+    "3.4.3"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "Aggregate exposure of a UCB to real estate sector, excluding housing loans to individuals, shall not exceed five per cent of its total loans and advances."
+  },
+  {
+   "title": "Refinance gives no extra headroom",
+   "plain": "Funds from higher financing agencies or NHB refinance do not let the bank exceed housing and real estate limits.",
+   "paras": [
+    "3.4.5"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "UCBs are not permitted to exceed the limit prescribed for grant of housing, real estate, commercial real estate loans to the extent of funds obtained from higher financing agencies and refinance from National Housing Bank."
+  },
+  {
+   "title": "Keep housing loans within tier caps",
+   "plain": "A housing loan per dwelling unit is capped at ₹60 lakh for Tier 1, ₹1.40 crore for Tier 2, ₹2 crore for Tier 3 and ₹3 crore for Tier 4 banks.",
+   "paras": [
+    "3.4.6"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Housing loans to individuals shall be subject to the following ceilings"
+  },
+  {
+   "title": "Keep unsecured loans within per-borrower caps",
+   "plain": "Unsecured loans per borrower run from ₹1 lakh to ₹5 lakh by deposit size if CRAR is at least 9%, and ₹0.25 lakh to ₹2 lakh if lower.",
+   "paras": [
+    "4.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The limits on unsecured advances (with or without surety)"
+  },
+  {
+   "title": "Cap total unsecured loans at 10%",
+   "plain": "Total unsecured loans to members must not exceed 10% of total assets as per the last audited balance sheet.",
+   "paras": [
+    "4.2.1"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The total unsecured loans and advances (with surety or without surety or for cheque purchase) granted by a UCB to its members should not exceed 10 per cent of its total assets as per the audited balance-sheet as on 31 March of the preceding financial year."
+  },
+  {
+   "title": "Get NOC before financing another bank's borrower",
+   "plain": "Do not lend to a borrower already financed by another bank without that bank's no-objection; get RBI approval if the single-party limit is crossed.",
+   "paras": [
+    "4.2.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "No bank shall finance a borrower, who is already enjoying credit facilities with another bank, without obtaining a 'NOC' from such financing bank"
+  },
+  {
+   "title": "Keep the extra unsecured room for priority sector",
+   "plain": "A bank allowed 35% unsecured lending must use the extra room only for priority sector loans of up to ₹40,000 each.",
+   "paras": [
+    "4.2.2"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The entire unsecured loan portfolio in excess of the normally permitted 10 per cent, shall comprise of priority sector loans and the exposure to any individual borrower shall not exceed ₹40,000."
+  },
+  {
+   "title": "Cap small exempt unsecured loans at 15%",
+   "plain": "Unsecured loans of up to ₹10,000 kept outside the 10% cap must still stay within 15% of total assets.",
+   "paras": [
+    "4.2.3"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The unsecured loans so extended by the bank shall not exceed 15 per cent of its total assets."
+  },
+  {
+   "title": "Apply caps to salary-deduction loans",
+   "plain": "Loans repaid through salary deduction still must not exceed the per-borrower unsecured limit.",
+   "paras": [
+    "4.2.5"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "the banks should ensure that these advances do not exceed the maximum limit on unsecured advances as indicated in paragraph 4.1."
+  },
+  {
+   "title": "No loans against the bank's own shares",
+   "plain": "Section 20(1)(a) of the Banking Regulation Act bars loans on the security of the bank's own shares.",
+   "paras": [
+    "5.2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "a primary (urban) co-operative bank cannot grant loans and advances on the security of its own shares."
+  },
+  {
+   "title": "No debt waiver for directors without RBI",
+   "plain": "Do not write off debts of past or present directors or their firms without RBI's prior approval.",
+   "paras": [
+    "5.3"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "a UCB shall not, except with the prior approval of the Reserve Bank, remit in whole or in part any debt due to it"
+  },
+  {
+   "title": "No loans to directors or relatives",
+   "plain": "Do not make, renew or extend any credit to directors, their relatives or firms they are interested in, apart from the listed exceptions.",
+   "paras": [
+    "6.1.1",
+    "6.1.2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "UCBs shall not make, provide or renew any loans and advances or extend any other financial accommodation to or on behalf of their directors or their relatives, or to the firms / companies / concerns in which the directors or their relatives are interested"
+  },
+  {
+   "title": "Directors may not stand as guarantors",
+   "plain": "Directors, their relatives and their firms must not act as surety or guarantor for the bank's loans.",
+   "paras": [
+    "6.1.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Further, the directors or their relatives or the firms / companies / concerns in which the directors or their relatives are interested shall also not stand as surety / guarantor to the loans and advances or any other financial accommodation sanctioned by UCBs."
+  },
+  {
+   "title": "Cap loans to nominal members",
+   "plain": "Loans to nominal members are for short periods or consumer durables, up to ₹50,000 or ₹1 lakh depending on deposit size.",
+   "paras": [
+    "6.2"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "UCBs may sanction loans to nominal members for short / temporary period and for purchase of consumer durables, subject to the following ceiling"
+  },
+  {
+   "title": "No loans against other banks' deposits",
+   "plain": "Do not lend against fixed deposit receipts of other banks.",
+   "paras": [
+    "6.3"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The banks should desist from sanctioning advances against FDRs / term deposits of other banks."
+  },
+  {
+   "title": "Salary earners' banks: only deposit loans to non-members",
+   "plain": "A salary earners' bank may lend to non-members only against their term deposits.",
+   "paras": [
+    "6.4.2"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "No credit facilities, other than advances against term deposits, shall be granted to non-members."
+  },
+  {
+   "title": "No bridge loans to NBFCs",
+   "plain": "Do not give bridge loans or interim finance to any kind of NBFC pending its raising of long-term funds.",
+   "paras": [
+    "6.5"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "UCBs have been prohibited from entertaining any proposal for bridge loan / interim finance"
+  },
+  {
+   "title": "No credit to stockbrokers",
+   "plain": "Do not give stockbrokers any fund or non-fund credit, secured or unsecured, against any security.",
+   "paras": [
+    "6.6.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "UCBs are prohibited from extending any fund based or non fund based credit facilities, whether secured or unsecured, to stockbrokers against shares and debentures / bonds, or other securities, such as fixed deposits, LIC policies etc."
+  },
+  {
+   "title": "No facilities to commodity brokers",
+   "plain": "Do not give any facility, including guarantees, to commodity brokers.",
+   "paras": [
+    "6.6.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "UCBs are not permitted to extend any facility to commodity brokers."
+  },
+  {
+   "title": "Cap loans against shares per borrower",
+   "plain": "Loans against shares or debentures are capped at ₹5 lakh for physical and ₹10 lakh for demat holdings.",
+   "paras": [
+    "6.6.3"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Loans against the primary / collateral security of shares / debentures should be limited to ₹5 lakh if the security is in physical form and up to ₹10 lakh if the security is in demat form."
+  },
+  {
+   "title": "Keep 50% margin on share loans",
+   "plain": "Keep a 50% margin on all loans against shares and debentures.",
+   "paras": [
+    "6.6.4"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "A margin of 50 per cent should be maintained on all such advances."
+  },
+  {
+   "title": "Cap total share loans at 20% of Tier-I",
+   "plain": "All loans against shares and debentures together must stay within 20% of Tier-I capital as at the last March 31.",
+   "paras": [
+    "6.6.5"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "Aggregate of all loans against the security of shares and debentures should be within the overall ceiling of 20 per cent of Tier - I capital of the bank as on 31st March of the previous financial year"
+  },
+  {
+   "title": "Put share loans before Audit Committee",
+   "plain": "Place all approved loans against shares before the Audit Committee at least once every two months.",
+   "paras": [
+    "6.6.7"
+   ],
+   "due": "Every two months",
+   "priority": "Medium",
+   "quote": "All the approved loan proposals should be placed before the Audit Committee of the Bank at least once in two months."
+  },
+  {
+   "title": "Share loans only to unconnected individuals",
+   "plain": "Make loans against shares only to individuals with no link to any stock broking entity.",
+   "paras": [
+    "6.6.7"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Management and Audit Committee should ensure that all loans against shares are made only to those individuals who are not in any way connected with any stock broking entity."
+  },
+  {
+   "title": "No loans to buy own capital instruments",
+   "plain": "Do not lend to anyone to buy the bank's own preference shares, perpetual debt or long-term subordinated bonds.",
+   "paras": [
+    "6.7"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "UCBs shall not grant any loan or advance to any person for purchasing their own Perpetual Non Cumulative Preference Shares (PNCPS), Tier-II preference shares (such as Perpetual Cumulative Preference Shares, Redeemable Non Cumulative Preference Shares and Redeemable Cumulative Preference Shares), Perpetual Debt instruments (PDI) and Long Term Subordinated bonds (LTSB)."
+  },
+  {
+   "title": "Finance only leasing and hire purchase NBFCs",
+   "plain": "Do not finance NBFCs other than those doing hire purchase or leasing.",
+   "paras": [
+    "6.8.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Therefore, banks should not finance NBFCs, other than those engaged in hire-purchase / leasing."
+  },
+  {
+   "title": "Get Registrar approval to admit NBFC members",
+   "plain": "Get the Registrar of Co-operative Societies' prior approval before admitting leasing or hire purchase companies as members.",
+   "paras": [
+    "6.8.1"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "It will, therefore, be necessary for the UCBs to obtain prior approval of the Registrar of Co-operative Societies concerned before admitting such leasing / hire purchase companies as members."
+  },
+  {
+   "title": "Fund only full payout leases of new equipment",
+   "plain": "Finance to leasing firms only for leases that fully recover the asset cost in the primary period, and only for new equipment.",
+   "paras": [
+    "6.8.2"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "those leases where the cost of the asset is fully recovered during the primary lease period itself and further it should cover purchases of only new equipment."
+  },
+  {
+   "title": "Cap leasing and hire purchase at 5% each",
+   "plain": "Own leasing and hire purchase business must each stay within 5% of total advances.",
+   "paras": [
+    "6.9"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "Credit exposure to each of these activities should not exceed 5 per cent of total advances."
+  },
+  {
+   "title": "Book only lease interest as income",
+   "plain": "Take only the interest part of lease rentals to income and provide for depreciation.",
+   "paras": [
+    "6.9"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Only the interest component should be taken to income account."
+  },
+  {
+   "title": "Non-scheduled banks need permission for leasing",
+   "plain": "A non-scheduled bank must get RBI permission before starting leasing or hire purchase.",
+   "paras": [
+    "6.9"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Non Scheduled UCBs, which also desire to undertake these activities should obtain RBI permission."
+  },
+  {
+   "title": "Get no dues certificate for farm loans",
+   "plain": "Lend for agriculture only directly to members and after a no dues certificate from local lenders.",
+   "paras": [
+    "6.10"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Credit should be extended only after obtaining 'no dues certificate' from the existing credit agencies in the area"
+  },
+  {
+   "title": "Lend to SHGs directly",
+   "plain": "Lend to self help groups and joint liability groups directly, not through intermediaries.",
+   "paras": [
+    "6.11.2"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Lending through intermediaries will not be permitted."
+  },
+  {
+   "title": "Cap SHG loans at four times savings",
+   "plain": "A loan to an SHG should not exceed four times its savings, or ten times for well-managed groups.",
+   "paras": [
+    "6.11.5"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The maximum amount of loan to SHGs should not exceed four times of the savings of the group."
+  },
+  {
+   "title": "Check statutory dues are paid",
+   "plain": "Get a declaration from borrowers that provident fund and other statutory dues are paid; ask for proof only if in doubt.",
+   "paras": [
+    "6.12.2"
+   ],
+   "due": "At sanction",
+   "priority": "Medium",
+   "quote": "Therefore, banks should satisfy themselves that there are no arrears of Provident Fund and other statutory dues of the borrowers by obtaining a declaration from them that all such dues have been duly paid."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "Any debt that is waived in breach of Section 20A(1) of the Banking Regulation Act, 1949 is void and has no effect.",
+   "paras": [
+    "5.4"
+   ]
+  }
+ ]
+}

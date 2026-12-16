@@ -1,0 +1,1135 @@
+{
+ "code": "mc-12822",
+ "summary": [
+  "This master circular, issued April 1, 2025 and now shown by RBI as withdrawn, gathers the rules banks follow to classify loans, recognise income and set aside provisions.",
+  "A loan becomes a non-performing asset (NPA) when payments stay overdue for more than 90 days, or for one or two crop seasons on farm loans, and accounts are flagged in the day-end run.",
+  "Interest on an NPA is booked only when received, and a credit card becomes an NPA when the minimum due stays unpaid for 90 days.",
+  "Provisions run from 15% for sub-standard loans to 25% to 100% for doubtful loans by age and 100% for loss assets, with 0.25% to 1% on standard loans.",
+  "Lenders must tag stressed loans as SMA, review defaults within 30 days and put a resolution plan in place within 180 days, or make extra provisions of 20% and then 15%.",
+  "Restructured loans drop to NPA and can be upgraded only after satisfactory performance, with ratings needed for larger accounts.",
+  "It also covers project loans whose start date slips, floating provisions, write-offs, wilful defaulters, due dates in loan agreements and borrower education."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Treat 90-day overdue term loans as NPA",
+   "plain": "A term loan becomes a non-performing asset (NPA) when interest or principal stays overdue for more than 90 days.",
+   "paras": [
+    "2.1.2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "interest and/ or instalment of principal remains overdue for a period of more than 90 days in respect of a term loan"
+  },
+  {
+   "title": "Treat out of order overdrafts as NPA",
+   "plain": "A cash credit or overdraft becomes an NPA when it stays out of order.",
+   "paras": [
+    "2.1.2",
+    "2.2.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "the account remains ‘out of order’ as indicated at paragraph 2.2 below, in respect of an Overdraft/Cash Credit (OD/CC)"
+  },
+  {
+   "title": "Know when a cash credit account is out of order",
+   "plain": "It is out of order if the balance stays above the limit or drawing power for 90 days, or has no credits, or credits too small to cover interest, for 90 days.",
+   "paras": [
+    "2.2.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The outstanding balance in the CC/OD account remains continuously in excess of the sanctioned limit/drawing power for 90 days"
+  },
+  {
+   "title": "Apply the out of order test to all overdraft products",
+   "plain": "The out of order test covers every loan offered as an overdraft, including personal ones and those where only interest is credited.",
+   "paras": [
+    "2.2.2"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The definition of “out of order” as at paragraph 2.2.1 above shall be applicable to all loan products being offered as an overdraft facility, including those not meant for business purpose and/or which entail interest repayments as the only credits."
+  },
+  {
+   "title": "Treat unpaid derivative receivables as NPA",
+   "plain": "Positive mark-to-market receivables on a derivative left unpaid for 90 days from the due date are NPAs.",
+   "paras": [
+    "2.1.2",
+    "4.2.7.4"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "in respect of derivative transactions, the overdue receivables representing positive mark-to-market value of a derivative contract, if these remain unpaid for a period of 90 days from the specified due date for payment."
+  },
+  {
+   "title": "Flag overdue accounts in the day-end process",
+   "plain": "An amount not paid on its due date is overdue, and the account must be flagged in that day's end-of-day run.",
+   "paras": [
+    "2.3.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The borrower accounts shall be flagged as overdue by the banks as part of their day-end processes for the due date, irrespective of the time of running such processes."
+  },
+  {
+   "title": "Do not charge interest to income on NPAs",
+   "plain": "Do not charge or book interest on any NPA, including government guaranteed accounts.",
+   "paras": [
+    "3.1.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Therefore, the banks should not charge and take to income account interest on any NPA."
+  },
+  {
+   "title": "Spread rescheduling fees over the new term",
+   "plain": "Book fees from renegotiating or rescheduling a loan over the period of the extended credit.",
+   "paras": [
+    "3.1.3"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Fees and commissions earned by the banks as a result of renegotiations or rescheduling of outstanding debts should be recognised on an accrual basis over the period of time covered by the renegotiated or rescheduled extension of credit."
+  },
+  {
+   "title": "Reverse past interest when a loan turns NPA",
+   "plain": "When a loan becomes an NPA, reverse all interest booked in past periods that has not been received.",
+   "paras": [
+    "3.2.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "If any advance, including bills purchased and discounted, becomes NPA, the entire interest accrued and credited to income account in the past periods, should be reversed if the same is not realised."
+  },
+  {
+   "title": "Reverse fees on NPAs",
+   "plain": "Stop accruing fees and commission on NPAs and reverse uncollected amounts from past periods.",
+   "paras": [
+    "3.2.3"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In respect of NPAs, fees, commission and similar income that have accrued should cease to accrue in the current period and should be reversed with respect to past periods, if uncollected."
+  },
+  {
+   "title": "Reverse unpaid lease finance income",
+   "plain": "Reverse or provide for the unpaid finance charge on a leased asset once it becomes non-performing.",
+   "paras": [
+    "3.2.4"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "should be reversed or provided for in the current accounting period."
+  },
+  {
+   "title": "Book recoveries only from genuine credits",
+   "plain": "Interest received on an NPA counts as income only if it does not come from a new loan to the same borrower.",
+   "paras": [
+    "3.3.1"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Interest realised on NPAs may be taken to income account provided the credits in the accounts towards interest are not out of fresh/ additional credit facilities sanctioned to the borrower concerned."
+  },
+  {
+   "title": "Apply recoveries consistently",
+   "plain": "Without a clear agreement with the borrower, follow one accounting rule for applying NPA recoveries to principal or interest.",
+   "paras": [
+    "3.3.2"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "banks should adopt an accounting principle and exercise the right of appropriation of recoveries in a uniform and consistent manner."
+  },
+  {
+   "title": "Stop applying interest once a loan turns NPA",
+   "plain": "Reverse interest charged but not collected and stop charging more. Accrued interest can be kept in a memorandum account, outside gross advances.",
+   "paras": [
+    "3.4"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "On an account turning NPA, banks should reverse the interest already charged and not collected by debiting Profit and Loss account and stop further application of interest."
+  },
+  {
+   "title": "Compute NPA levels in the set format",
+   "plain": "Work out gross and net advances and gross and net NPAs in the Annex 1 format.",
+   "paras": [
+    "3.5"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Banks are advised to compute their Gross Advances, Net Advances, Gross NPAs and Net NPAs"
+  },
+  {
+   "title": "Classify NPAs into three categories",
+   "plain": "Sort NPAs into substandard (NPA up to 12 months), doubtful (substandard for 12 months) and loss assets.",
+   "paras": [
+    "4.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Banks are required to classify non-performing assets further into the following three categories based on the period for which the asset has remained non-performing and the realisability of the dues"
+  },
+  {
+   "title": "Build systems to identify NPAs on time",
+   "plain": "Put in place internal systems, including automated ones, to identify NPAs properly and on time.",
+   "paras": [
+    "4.2.2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Banks should establish appropriate internal systems (including technology enabled processes) for proper and timely identification of NPAs"
+  },
+  {
+   "title": "Ignore security when deciding NPA status",
+   "plain": "Security or the borrower's net worth does not change whether a loan is an NPA, except in the erosion cases.",
+   "paras": [
+    "4.2.3"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The availability of security or net worth of borrower/ guarantor should not be taken into account for the purpose of treating an advance as NPA or otherwise, except to the extent provided in Paragraph 4.2.9."
+  },
+  {
+   "title": "Use stock statements no older than three months",
+   "plain": "Drawing power based on stock statements older than three months is irregular.",
+   "paras": [
+    "4.2.4"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "stock statements relied upon by the banks for determining drawing power should not be older than three months."
+  },
+  {
+   "title": "Treat 90 days of irregular drawings as NPA",
+   "plain": "A working capital account becomes an NPA after 90 days of irregular drawings, even if the business is doing well.",
+   "paras": [
+    "4.2.4"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A working capital borrowal account will become NPA if such irregular drawings are permitted in the account for a continuous period of 90 days even though the unit may be working or the borrower's financial position is satisfactory."
+  },
+  {
+   "title": "Review credit limits within 180 days",
+   "plain": "Review or renew limits within three months of the due date. Accounts not reviewed within 180 days become NPAs.",
+   "paras": [
+    "4.2.4"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Hence, an account where the regular/ ad hoc credit limits have not been reviewed/ renewed within 180 days from the due date/ date of ad hoc sanction will be treated as NPA."
+  },
+  {
+   "title": "Upgrade NPAs only after all arrears are paid",
+   "plain": "An NPA can return to standard only when all interest and principal arrears on all the borrower's facilities are paid.",
+   "paras": [
+    "4.2.5"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "In case of borrowers having more than one credit facility from a bank, loan accounts shall be upgraded from NPA to standard asset category only upon repayment of entire arrears of interest and principal pertaining to all the credit facilities."
+  },
+  {
+   "title": "Check accounts regularised near the balance sheet date",
+   "plain": "Treat accounts with only a few credits just before the balance sheet date carefully, and show auditors evidence for genuine cases.",
+   "paras": [
+    "4.2.6"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Where the account indicates inherent weakness on the basis of the data available, the account should be deemed as a NPA."
+  },
+  {
+   "title": "Classify NPAs borrower-wise",
+   "plain": "If one facility or security of a borrower is an NPA, treat all the borrower's facilities and securities as NPAs.",
+   "paras": [
+    "4.2.7.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Therefore, all the facilities granted by a bank to a borrower and investment in all the securities issued by the borrower will have to be treated as NPA/NPI and not the particular facility/investment or part thereof which has become irregular."
+  },
+  {
+   "title": "Count devolved LCs and invoked guarantees with the main account",
+   "plain": "Dues from devolved letters of credit or invoked guarantees held in a separate account are part of the borrower's main account.",
+   "paras": [
+    "4.2.7.2"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "the balance outstanding in that account also should be treated as a part of the borrower’s principal operating account for the purpose of application of prudential norms on income recognition, asset classification and provisioning."
+  },
+  {
+   "title": "Move unpaid derivative income to a suspense account",
+   "plain": "After 90 days overdue, reverse derivative receivables already taken to profit and loss and hold them in a suspense account.",
+   "paras": [
+    "4.2.7.4"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "after 90 days of overdue period, the amount already taken to 'Profit and Loss a/c' should be reversed and held in a ‘Suspense Account-Crystallised Receivables’ in the same manner as done in the case of overdue advances."
+  },
+  {
+   "title": "Collect your consortium share from the lead bank",
+   "plain": "Get your share of consortium recoveries moved from the lead bank, or its express consent, so your books show the right status.",
+   "paras": [
+    "4.2.8"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The banks participating in the consortium should, therefore, arrange to get their share of recovery transferred from the lead bank or get an express consent from the lead bank for the transfer of their share of recovery, to ensure proper asset classification in their respective books."
+  },
+  {
+   "title": "Downgrade at once when security erodes",
+   "plain": "If realisable security falls below half its assessed value, classify the loan straight away as doubtful.",
+   "paras": [
+    "4.2.9.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Erosion in the value of security can be reckoned as significant when the realisable value of the security is less than 50 per cent of the value assessed by the bank or accepted by RBI at the time of last inspection, as the case may be."
+  },
+  {
+   "title": "Treat security below 10% as a loss asset",
+   "plain": "If realisable security is under 10% of the outstanding, ignore it and classify the loan as a loss asset.",
+   "paras": [
+    "4.2.9.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "If the realisable value of the security, as assessed by the bank/ approved valuers/ RBI is less than 10 per cent of the outstanding in the borrowal accounts, the existence of security should be ignored and the asset should be straightaway classified as loss asset."
+  },
+  {
+   "title": "Provide fully for frauds",
+   "plain": "Provide for the whole amount of a fraud as soon as it is found, or spread it over at most four quarters.",
+   "paras": [
+    "4.2.9.2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Banks should normally provide for the entire amount due to the bank or for which the bank is liable (including in case of deposit accounts), immediately upon a fraud being detected."
+  },
+  {
+   "title": "Disclose fraud provisions",
+   "plain": "Disclose the number of frauds, amounts involved, provision made in the year and any unamortised amount taken from other reserves.",
+   "paras": [
+    "4.2.9.2"
+   ],
+   "due": "Annually",
+   "priority": "Medium",
+   "quote": "Banks shall make suitable disclosures with regard to number of frauds reported, amount involved in such frauds, quantum of provision made during the year and quantum of unamortised provision debited from ‘other reserves’ as at the end of the year."
+  },
+  {
+   "title": "Classify PACS on-lending facility by facility",
+   "plain": "For loans to PACS or FSS for on-lending, only the facility in default for the crop season test becomes an NPA.",
+   "paras": [
+    "4.2.10"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "only that particular credit facility granted to PACS/ FSS which is in default for a period of two crop seasons in case of short duration crops and one crop season in case of long duration crops, as the case may be, after it has become due will be classified as NPA"
+  },
+  {
+   "title": "Apply crop season rules to farm loans",
+   "plain": "Short duration crop loans become NPAs after two crop seasons overdue, long duration ones after one season.",
+   "paras": [
+    "4.2.13.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A loan granted for short duration crops will be treated as NPA, if the instalment of principal or interest thereon remains overdue for two crop seasons."
+  },
+  {
+   "title": "Link rural housing repayments to crop cycles",
+   "plain": "Set interest and instalments on rural housing loans to farmers under the listed schemes to match crop cycles.",
+   "paras": [
+    "4.2.13.5"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "banks should ensure that the interest/instalment payable on such advances are linked to crop cycles."
+  },
+  {
+   "title": "Apply NPA rules to State Government guaranteed loans",
+   "plain": "State Government guaranteed loans and securities follow the normal 90-day rules, whether or not the guarantee is invoked.",
+   "paras": [
+    "4.2.14"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "State Government guaranteed advances and investments in State Government guaranteed securities would attract asset classification and provisioning norms if interest and/or principal or any other amount due to the bank remains overdue for more than 90 days."
+  },
+  {
+   "title": "Document the start date of every project",
+   "plain": "Record the date of commencement of commercial operations (DCCO) at financial closure and in the appraisal note.",
+   "paras": [
+    "4.2.15.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "For all projects financed by the FIs/ banks, the DCCO of the project should be clearly spelt out at the time of financial closure of the project and the same should be formally documented."
+  },
+  {
+   "title": "Hold provisions on projects with a deferred start date",
+   "plain": "Hold 0.40% on project loans whose DCCO moves within the allowed period, and 5% where it is extended further through restructuring.",
+   "paras": [
+    "4.2.15.2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "As such project loans will be treated as standard assets in all respects, they will attract standard asset provision of 0.40 per cent."
+  },
+  {
+   "title": "Stop accruing interest on long delayed projects",
+   "plain": "Where interest is under moratorium, stop accruing income two years (infrastructure) or one year (other projects) after the original DCCO.",
+   "paras": [
+    "4.2.15.2"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In cases where there is moratorium for payment of interest, banks should not book income on accrual basis beyond two years and one year from the original DCCO for infrastructure and non-infrastructure projects (including commercial real estate projects) respectively, considering the high risk involved in such restructured accounts."
+  },
+  {
+   "title": "Check conditions before extending DCCO on change of owner",
+   "plain": "A DCCO extension for a new owner needs proof that the old promoters caused the delay, a new owner with 51% and expertise, and proven viability.",
+   "paras": [
+    "4.2.15.3"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Banks should establish that implementation of the project is stalled/affected primarily due to inadequacies of the current promoters/management and with a change in ownership there is a very high probability of commencement of commercial operations by the project within the extended period"
+  },
+  {
+   "title": "Treat unfinished units in a deemed DCCO as NPA",
+   "plain": "If the remaining units of a project with a deemed start date do not start within one year, the account becomes an NPA.",
+   "paras": [
+    "4.2.15.4"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "If the remaining units do not commence commercial operations within the stipulated time of one year at paragraph 4.2.15.4.1 (a) above, the account shall be treated as non-performing asset and the provisions shall be made accordingly."
+  },
+  {
+   "title": "Limit cost overrun funding",
+   "plain": "Without a standby facility, fund cost overruns only for interest during construction plus up to 10% of the original project cost, after promoters bring in their share.",
+   "paras": [
+    "4.2.15.5"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Disbursement of funds for cost overruns should start only after the Sponsors/Promoters bring in their share of funding of the cost overruns"
+  },
+  {
+   "title": "Apply 5% provision when cost overrun funding misses limits",
+   "plain": "If the start date is extended within the first limit but overrun funding breaks the conditions, treat the loan as restructured standard with a 5% provision.",
+   "paras": [
+    "4.2.15.7.2"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "such loans shall be treated as ‘restructured standard’ and attract a provision of 5 per cent from the date of such restructuring till the commencement of commercial operations or 2 years from the date of restructuring, whichever is later."
+  },
+  {
+   "title": "Treat other changes to project loan terms as restructuring",
+   "plain": "Changing major terms of a project loan, beyond the allowed start date shift and overrun funding, is restructuring and the loan becomes an NPA.",
+   "paras": [
+    "4.2.15.7.5"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "shall be treated as an event of ‘restructuring’ requiring the accounts to be classified as ‘non-performing asset’ and provided for accordingly."
+  },
+  {
+   "title": "Keep working capital for projects need based",
+   "plain": "Working capital given after a project starts operating must be strictly need based, with no over-financing.",
+   "paras": [
+    "4.2.15.7.6"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Banks shall ensure that assessment of working capital loans are strictly need based and banks shall desist from over-financing."
+  },
+  {
+   "title": "Book income on sub-standard projects only in cash",
+   "plain": "For projects under implementation classified as sub-standard, recognise income only when it is received.",
+   "paras": [
+    "4.2.15.8.2"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Banks should not recognise income on accrual basis in respect of the projects under implementation which are classified as a ‘substandard’ asset."
+  },
+  {
+   "title": "Treat card accounts as NPA after 90 days",
+   "plain": "A credit card account is an NPA if the minimum amount due is not paid in full within 90 days of the payment due date.",
+   "paras": [
+    "4.2.19.2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A credit card account will be treated as non-performing asset if the minimum amount due, as mentioned in the statement, is not paid fully within 90 days from the payment due date mentioned in the statement."
+  },
+  {
+   "title": "Wait three days before reporting a card as past due",
+   "plain": "Report a card as past due to credit bureaus, or charge late fees, only after it is past due for more than three days.",
+   "paras": [
+    "4.2.19.3"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Banks shall report a credit card account as ‘past due’ to credit information companies (CICs) or levy penal charges, viz. late payment charges, etc., if any, only when a credit card account remains ‘past due’ for more than three days."
+  },
+  {
+   "title": "Write off loss assets or provide 100%",
+   "plain": "Write off loss assets. If one stays on the books, provide for the full amount.",
+   "paras": [
+    "5.2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Loss assets should be written off. If loss assets are permitted to remain in the books for any reason, 100 percent of the outstanding should be provided for."
+  },
+  {
+   "title": "Provide fully for the unsecured part of doubtful assets",
+   "plain": "Provide 100% for the part of a doubtful advance not covered by the realisable value of security.",
+   "paras": [
+    "5.3.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "100 percent of the extent to which the advance is not covered by the realisable value of the security to which the bank has a valid recourse and the realisable value is estimated on a realistic basis."
+  },
+  {
+   "title": "Provide 25% to 100% on the secured part of doubtful assets",
+   "plain": "On the secured part, provide 25% in the first year as doubtful, 40% for one to three years and 100% after three years.",
+   "paras": [
+    "5.3.2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "at the rates ranging from 25 percent to 100 percent of the secured portion depending upon the period for which the asset has remained doubtful"
+  },
+  {
+   "title": "Get yearly stock audits on large NPAs",
+   "plain": "For NPAs of ₹5 crore or more, get an external stock audit every year.",
+   "paras": [
+    "5.3.3"
+   ],
+   "due": "Annual",
+   "priority": "Medium",
+   "quote": "in cases of NPAs with balance of ₹5 crore and above stock audit at annual intervals by external agencies appointed as per the guidelines approved by the Board would be mandatory"
+  },
+  {
+   "title": "Revalue collateral property every three years",
+   "plain": "Have property held as collateral valued once every three years by valuers chosen under Board guidelines.",
+   "paras": [
+    "5.3.3"
+   ],
+   "due": "Every 3 years",
+   "priority": "Medium",
+   "quote": "Collaterals such as immovable properties charged in favour of the bank should be got valued once in three years by valuers appointed as per the guidelines approved by the Board of Directors."
+  },
+  {
+   "title": "Provide 15% on sub-standard assets",
+   "plain": "Make a general provision of 15% on the total outstanding of sub-standard assets, ignoring guarantee cover and security.",
+   "paras": [
+    "5.4.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A general provision of 15 percent on total outstanding should be made without making any allowance for ECGC guarantee cover and securities available."
+  },
+  {
+   "title": "Provide 25% on unsecured sub-standard exposures",
+   "plain": "Unsecured sub-standard exposures need 25% in total, or 20% for infrastructure loans with escrowed cash flows.",
+   "paras": [
+    "5.4.2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The ‘unsecured exposures’ which are identified as ‘substandard’ would attract additional provision of 10 per cent, i.e., a total of 25 per cent on the outstanding balance."
+  },
+  {
+   "title": "Provide 100% on unsecured doubtful assets",
+   "plain": "Unsecured doubtful assets need a 100% provision.",
+   "paras": [
+    "5.4.3"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The provisioning requirement for unsecured ‘doubtful’ assets is 100 per cent."
+  },
+  {
+   "title": "Disclose advances backed by intangible security",
+   "plain": "Disclose in the notes to accounts the advances secured by rights or licences, and the estimated value of that collateral.",
+   "paras": [
+    "5.4.4"
+   ],
+   "due": "Annual",
+   "priority": "Medium",
+   "quote": "Banks should also disclose the total amount of advances for which intangible securities such as charge over the rights, licenses, authority, etc. has been taken as also the estimated value of such intangible collateral."
+  },
+  {
+   "title": "Provide for standard assets at set rates",
+   "plain": "Make a general provision on standard assets: 0.25% for farm, housing and small business loans, 1% for commercial real estate, 0.40% for most others.",
+   "paras": [
+    "5.5.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Banks should make general provision for standard assets at the following rates for the funded outstanding on global loan portfolio basis"
+  },
+  {
+   "title": "Show standard asset provisions separately",
+   "plain": "Keep standard asset provisions out of net NPAs and show them under other liabilities in Schedule 5.",
+   "paras": [
+    "5.5.2",
+    "5.5.3"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The provisions on standard assets should not be reckoned for arriving at net NPAs."
+  },
+  {
+   "title": "Provide extra for borrowers with unhedged currency risk",
+   "plain": "Estimate the risk of borrowers' unhedged foreign currency positions and add 20 to 80 basis points of provision as the risk rises.",
+   "paras": [
+    "5.5.5"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "banks are required to estimate the riskiness of unhedged position of their borrowers"
+  },
+  {
+   "title": "Set a Board policy on floating provisions",
+   "plain": "The Board must approve a policy on how much floating provision can be built, held separately for advances and investments.",
+   "paras": [
+    "5.6.1"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank's board of directors should lay down approved policy regarding the level to which the floating provisions can be created."
+  },
+  {
+   "title": "Use floating provisions only in extraordinary cases",
+   "plain": "Use floating provisions only for specific provisions in extraordinary circumstances, with Board approval and RBI's prior permission.",
+   "paras": [
+    "5.6.2.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The floating provisions can be used only for contingencies under extraordinary circumstances for making specific provisions in impaired accounts after obtaining board’s approval and with prior permission of RBI."
+  },
+  {
+   "title": "Do not reverse floating provisions to profit",
+   "plain": "Floating provisions cannot be credited back to the profit and loss account.",
+   "paras": [
+    "5.6.3"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Floating provisions cannot be reversed by credit to the profit and loss account."
+  },
+  {
+   "title": "Disclose floating provisions in the notes",
+   "plain": "Disclose opening balance, amount added, drawdowns with purpose, and closing balance of floating provisions.",
+   "paras": [
+    "5.6.4"
+   ],
+   "due": "Annual",
+   "priority": "Medium",
+   "quote": "Banks should make comprehensive disclosures on floating provisions in the “notes on accounts” to the balance sheet"
+  },
+  {
+   "title": "Adopt a policy for higher standard asset provisions",
+   "plain": "Put in place a Board policy to provide above the minimum for stressed sectors, reviewed at least every quarter.",
+   "paras": [
+    "5.7.2"
+   ],
+   "due": "Quarterly",
+   "priority": "Medium",
+   "quote": "Banks shall put in place a Board–approved policy for making provisions for standard assets at rates higher than the regulatory minimum, based on evaluation of risk and stress in various sectors."
+  },
+  {
+   "title": "Deduct interest suspense before providing",
+   "plain": "Do not count interest suspense as a provision. Deduct it from the advance, then provide on the balance.",
+   "paras": [
+    "5.9.2"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Amounts held in Interest Suspense Account should not be reckoned as part of provisions."
+  },
+  {
+   "title": "Provide for country risk exposures",
+   "plain": "Provide 0.25% to 100% on net funded country exposures by risk category, where exposure to a country is 1% or more of total assets.",
+   "paras": [
+    "5.9.6.1",
+    "5.9.6.2"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Banks are required to make provision for country risk in respect of a country where its net funded exposure is one per cent or more of its total assets."
+  },
+  {
+   "title": "Provide fully for overdue securitisation liquidity",
+   "plain": "Liquidity facility for securitisation drawn and unpaid for over 90 days must be fully provided for.",
+   "paras": [
+    "5.9.7"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The amount of liquidity facility drawn and outstanding for more than 90 days"
+  },
+  {
+   "title": "Provide on derivative exposures like standard loans",
+   "plain": "Mark to market credit exposures on derivatives and gold need the standard asset provision of the counterparty.",
+   "paras": [
+    "5.9.8"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "shall also attract provisioning requirement as applicable to the loan assets in the 'standard' category, of the concerned counterparties."
+  },
+  {
+   "title": "Provide 2% on teaser rate housing loans",
+   "plain": "Housing loans at teaser rates need a 2% standard provision, falling to 0.40% one year after the rate resets if the loan stays standard.",
+   "paras": [
+    "5.9.9"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "the standard asset provisioning on the outstanding amount of such loans has been increased from 0.40 per cent to 2.00 per cent in view of the higher risk associated with them."
+  },
+  {
+   "title": "Keep a 70% provision coverage buffer",
+   "plain": "Hold any surplus over the 70% coverage ratio as a countercyclical buffer, used only in a downturn with RBI's approval.",
+   "paras": [
+    "5.10.3"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "this buffer will be allowed to be used by banks for making specific provisions for NPAs during periods of system wide downturn, with the prior approval of RBI."
+  },
+  {
+   "title": "Disclose the provision coverage ratio",
+   "plain": "Show the provision coverage ratio in the notes to accounts.",
+   "paras": [
+    "5.10.4"
+   ],
+   "due": "Annual",
+   "priority": "Medium",
+   "quote": "The PCR of the bank should be disclosed in the Notes to Accounts to the Balance Sheet."
+  },
+  {
+   "title": "Try all recovery before writing off",
+   "plain": "Use every means of recovery before writing off an account in full or in part.",
+   "paras": [
+    "6.2.2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Banks are required to extinguish all available means of recovery before writing off any account fully or partly."
+  },
+  {
+   "title": "Do not show partly written-off loans as standard",
+   "plain": "After a partial or technical write-off, the rest of the loan cannot be shown as standard.",
+   "paras": [
+    "6.2.2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Banks resorting to partial and technical write-offs should not show the remaining part of the loan as standard asset."
+  },
+  {
+   "title": "Disclose write-offs in the annual accounts",
+   "plain": "Give full details of write-offs, including technical write-offs, in the annual financial statements.",
+   "paras": [
+    "6.2.2"
+   ],
+   "due": "Annual",
+   "priority": "Medium",
+   "quote": "henceforth banks should disclose full details of write offs, including separate details about technical write offs, in their annual financial statements"
+  },
+  {
+   "title": "Build an early warning MIS for asset quality",
+   "plain": "Run a strong MIS that spots distress early at account and segment level.",
+   "paras": [
+    "7.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Banks should, therefore put in place a robust MIS mechanism for early detection of signs of distress at individual account level as well as at segment level (asset class, industry, geographic, size, etc.)."
+  },
+  {
+   "title": "Keep regulatory and internal data consistent",
+   "plain": "Data sent to RBI must match the bank's own MIS, with system-generated segment data on NPAs and restructured assets.",
+   "paras": [
+    "7.2"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "There should be no inconsistencies between information furnished under regulatory / statutory reporting and the banks' own MIS reporting."
+  },
+  {
+   "title": "Tag stressed loans as SMA on default",
+   "plain": "Classify a loan as SMA-0, SMA-1 or SMA-2 as soon as it defaults, by days overdue.",
+   "paras": [
+    "8.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "by classifying such assets as special mention accounts (SMA) as per the following categories."
+  },
+  {
+   "title": "Mark SMA and NPA in the day-end run",
+   "plain": "Classify accounts as SMA or NPA in the day-end process, using that calendar date as the classification date.",
+   "paras": [
+    "8.4"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Classification of borrower accounts as SMA as well as NPA shall be done as part of day-end process for the relevant date and the SMA or NPA classification date shall be the calendar date for which the day end process is run."
+  },
+  {
+   "title": "Report large borrowers to CRILC monthly",
+   "plain": "Report borrowers with ₹5 crore or more of exposure to CRILC each month.",
+   "paras": [
+    "8.5"
+   ],
+   "due": "Monthly",
+   "priority": "High",
+   "quote": "The CRILC-Main Report shall be submitted on a monthly basis."
+  },
+  {
+   "title": "Send the weekly CRILC default report",
+   "plain": "Every Friday, report defaults by borrowers with ₹5 crore or more of exposure.",
+   "paras": [
+    "8.5"
+   ],
+   "due": "Weekly",
+   "priority": "High",
+   "quote": "the lenders shall submit a weekly report of instances of default by all borrowers (with aggregate exposure of ₹5 crore and above) by close of business on every Friday, or the preceding working day if Friday happens to be a holiday."
+  },
+  {
+   "title": "Adopt a Board policy on stressed asset resolution",
+   "plain": "Have a Board approved policy for resolving stressed assets, with timelines.",
+   "paras": [
+    "9.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "All lenders must put in place Board-approved policies for resolution of stressed assets, including the timelines for resolution."
+  },
+  {
+   "title": "Review defaulted accounts within 30 days",
+   "plain": "Once a borrower is reported in default, review the account within 30 days and decide the resolution strategy.",
+   "paras": [
+    "9.1"
+   ],
+   "due": "Within 30 days of default",
+   "priority": "High",
+   "quote": "lenders shall undertake a prima facie review of the borrower account within thirty days from such default (“Review Period”)."
+  },
+  {
+   "title": "Sign an inter-creditor agreement",
+   "plain": "Where a resolution plan is to be used, all lenders must sign an inter-creditor agreement during the review period.",
+   "paras": [
+    "9.2"
+   ],
+   "due": "Within the review period",
+   "priority": "High",
+   "quote": "In cases where RP is to be implemented, all lenders shall enter into an inter-creditor agreement (ICA), during the above-said Review Period"
+  },
+  {
+   "title": "Implement the resolution plan within 180 days",
+   "plain": "For large exposures, implement the resolution plan within 180 days of the end of the review period.",
+   "paras": [
+    "9.3"
+   ],
+   "due": "180 days after the review period",
+   "priority": "High",
+   "quote": "RP shall be implemented within 180 days from the end of Review Period."
+  },
+  {
+   "title": "Document the resolution plan",
+   "plain": "Record the resolution plan clearly, even if no terms change.",
+   "paras": [
+    "9.5"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The RP shall be clearly documented by the lenders concerned (even if there is no change in any terms and conditions)."
+  },
+  {
+   "title": "Get independent credit evaluation for large plans",
+   "plain": "Plans with restructuring or ownership change for exposures of ₹100 crore or more need an independent evaluation rated RP4 or better.",
+   "paras": [
+    "10.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "shall require independent credit evaluation (ICE) of the residual debt"
+  },
+  {
+   "title": "Make extra provisions when plans are late",
+   "plain": "If a viable plan is not implemented within 180 days of the review period, provide 20% more, and 15% more after 365 days.",
+   "paras": [
+    "11.1",
+    "11.3"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Where a viable RP in respect of a borrower is not implemented within the timelines given below, all lenders shall make additional provisions"
+  },
+  {
+   "title": "Disclose resolution plans implemented",
+   "plain": "Disclose resolution plans implemented in the notes on accounts.",
+   "paras": [
+    "14"
+   ],
+   "due": "Annual",
+   "priority": "Medium",
+   "quote": "Lenders shall make appropriate disclosures in their financial statements, under ‘Notes on Accounts’, relating to RPs implemented."
+  },
+  {
+   "title": "Define signs of financial difficulty in policy",
+   "plain": "The resolution policy must set out signs of financial difficulty with numbers and qualitative tests.",
+   "paras": [
+    "16.2"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "shall also have detailed policies on various signs of financial difficulty, providing quantitative as well as qualitative parameters, for determining financial difficulty as expected from a prudent bank."
+  },
+  {
+   "title": "Downgrade restructured standard accounts to NPA",
+   "plain": "When a standard account is restructured, downgrade it to sub-standard at once. NPAs keep their earlier class.",
+   "paras": [
+    "17.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "In case of restructuring, the accounts classified as 'standard' shall be immediately downgraded as non-performing assets (NPAs), i.e., ‘sub-standard’ to begin with."
+  },
+  {
+   "title": "Upgrade small business restructured loans after a year",
+   "plain": "For small business accounts under ₹25 crore, upgrade only after a year of satisfactory performance from the first payment.",
+   "paras": [
+    "17.2.1"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An account may be considered for upgradation to ‘standard’ only if it demonstrates satisfactory performance during the specified period."
+  },
+  {
+   "title": "Require investment grade ratings for large upgrades",
+   "plain": "Restructured accounts of ₹100 crore or more need an investment grade rating to be upgraded, two ratings at ₹500 crore or more.",
+   "paras": [
+    "17.2.2.2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "the credit facilities of the borrower shall also be rated as investment grade"
+  },
+  {
+   "title": "Provide 15% more on failed restructured accounts",
+   "plain": "If a restructured borrower fails during the monitoring period, or defaults after upgrade within the specified period, provide 15% more.",
+   "paras": [
+    "17.2.2.3",
+    "17.2.2.5"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Lenders shall make an additional provision of 15% for such accounts at the end of the Review Period."
+  },
+  {
+   "title": "Book interest on restructured NPAs only in cash",
+   "plain": "Interest on restructured accounts classified as NPA is recognised only when received.",
+   "paras": [
+    "20.1"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "that in respect of the restructured accounts classified as 'non-performing assets' shall be recognised on cash basis."
+  },
+  {
+   "title": "Classify converted instruments like the restructured loan",
+   "plain": "Funded interest loans, debt or equity created by conversion take the same asset class as the restructured advance.",
+   "paras": [
+    "21.1"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "shall be placed in the same asset classification category in which the restructured advance has been classified."
+  },
+  {
+   "title": "Value converted instruments conservatively",
+   "plain": "Value instruments from stressed asset resolution on a conservative view of cash flows and discount rates.",
+   "paras": [
+    "21.4"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The overarching principle should be that valuation of instruments arising out of resolution of stressed assets shall be based on conservative assessment of cash flows and appropriate discount rates to reflect the stressed cash flows of the borrowers."
+  },
+  {
+   "title": "Park unrealised converted income as a liability",
+   "plain": "Credit unrealised income held as funded interest loans or instruments to a Sundry Liabilities (Interest Capitalization) account.",
+   "paras": [
+    "21.6"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The unrealised income represented by FITL / Debt or equity instrument should have a corresponding credit in an account styled as \"Sundry Liabilities Account (Interest Capitalization)\"."
+  },
+  {
+   "title": "Check new promoters on change in ownership",
+   "plain": "Before keeping an account standard after an ownership change, confirm the acquirer is not barred under Section 29A of the IBC and is outside the old promoter group.",
+   "paras": [
+    "22.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Lenders shall conduct necessary due diligence in this regard and clearly establish that the acquirer is not a person disqualified in terms of Section 29A of the IBC."
+  },
+  {
+   "title": "Keep provisions until the monitoring period ends",
+   "plain": "After an ownership change, provisions held can be reversed only after a satisfactory monitoring period.",
+   "paras": [
+    "22.3"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "can be reversed only after the end of monitoring period subject to satisfactory performance during the same."
+  },
+  {
+   "title": "Do not restructure fraud or wilful default accounts",
+   "plain": "Borrowers who committed fraud or wilful default cannot be restructured, unless the promoters are fully replaced.",
+   "paras": [
+    "27"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Borrowers who have committed frauds/ malfeasance/ willful default will remain ineligible for restructuring."
+  },
+  {
+   "title": "Follow the wilful defaulter rules",
+   "plain": "Strictly follow RBI's rules on wilful and large defaulters.",
+   "paras": [
+    "28.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Banks are required to strictly adhere to these guidelines."
+  },
+  {
+   "title": "Provide 5% where directors are repeat wilful defaulters",
+   "plain": "Loans to companies with a director listed more than once as a wilful defaulter need 5% if standard, and faster provisions if NPA.",
+   "paras": [
+    "28.2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "will be 5% in cases of standard accounts"
+  },
+  {
+   "title": "Do your own credit appraisal",
+   "plain": "Carry out independent credit appraisal and do not rely on reports by the borrower's consultants.",
+   "paras": [
+    "31.2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "lenders should carry out their independent and objective credit appraisal in all cases and must not depend on credit appraisal reports prepared by outside consultants, especially the in-house consultants of the borrowing entity."
+  },
+  {
+   "title": "Stress test infrastructure projects",
+   "plain": "Run sensitivity tests for delays and cost overruns, especially on infrastructure projects.",
+   "paras": [
+    "31.3"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Banks/lenders should carry out sensitivity tests/scenario analysis, especially for infrastructure projects, which should inter alia include project delays and cost overruns."
+  },
+  {
+   "title": "Check the source of promoter equity",
+   "plain": "Make sure a parent's borrowed money is not brought in as equity of the subsidiary or SPV.",
+   "paras": [
+    "31.4"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "lenders should ensure at the time of credit appraisal that debt of the parent company is not infused as equity capital of the subsidiary/SPV."
+  },
+  {
+   "title": "Set limits for unsecured consumer credit",
+   "plain": "Set Board approved limits for consumer credit sub-segments, including all unsecured consumer credit, and monitor them.",
+   "paras": [
+    "31.5"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "In particular, limits shall be prescribed for all unsecured consumer credit exposures."
+  },
+  {
+   "title": "Register security interests with CERSAI",
+   "plain": "Register securitisation, asset reconstruction and security interest transactions under the SARFAESI rules.",
+   "paras": [
+    "32"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Banks shall register the transactions relating to Securitisation, Asset Reconstruction and Security Interest as per the provisions of SARFAESI Act and SARFAESI (CERSAI) Rules, as amended time to time."
+  },
+  {
+   "title": "Board to act on asset quality",
+   "plain": "The Board must act to stop worsening asset quality and improve credit risk management.",
+   "paras": [
+    "33.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Board of Directors of banks should take all necessary steps to arrest the deteriorating asset quality in their books and should focus on improving the credit risk management system."
+  },
+  {
+   "title": "Spell out due dates in the loan agreement",
+   "plain": "Put due dates, repayment frequency, the principal and interest split and sample SMA and NPA dates in the loan agreement, and tell the borrower.",
+   "paras": [
+    "34"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "shall be clearly specified in the loan agreement and the borrower shall be apprised of the same at the time of loan sanction and also at the time of subsequent changes, if any, to the sanction terms/loan agreement till full repayment of the loan."
+  },
+  {
+   "title": "Publish borrower education on SMA and NPA",
+   "plain": "Put material on the website explaining overdue dates, SMA and NPA with examples, and have front-line staff explain them.",
+   "paras": [
+    "35"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "banks shall place consumer education literature on their websites, explaining with examples, the concepts of date of overdue, SMA and NPA classification and upgradation, with specific reference to day-end process."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "Actions to hide the real status of accounts or evergreen stressed loans face strict supervisory or enforcement action by RBI, including higher provisions and monetary penalties.",
+   "paras": [
+    "13"
+   ]
+  },
+  {
+   "text": "If a viable resolution plan is not implemented in time, lenders must make extra provisions of 20% after 180 days and 15% more after 365 days.",
+   "paras": [
+    "11.1"
+   ]
+  }
+ ]
+}

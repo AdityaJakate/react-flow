@@ -1,0 +1,609 @@
+{
+ "code": "mc-12471",
+ "summary": [
+  "This master circular, issued April 1, 2023 and now shown by RBI as withdrawn, gathers the rules banks follow when they issue guarantees, co-accept bills and open letters of credit.",
+  "Banks should favour financial guarantees, keep maturities short, normally within 10 years, and avoid large unsecured guarantees.",
+  "Guarantees for non-borrowers need a Board policy and the same credit appraisal as loans, and guarantees of ₹50,000 or more need two signatures.",
+  "Guarantees for directors must not lead to the bank lending to cover them, and brokers' guarantees need a 50% margin with 25% in cash.",
+  "Banks must not guarantee money placed with NBFCs, bonds or debt instruments, and guarantees to other lenders need a Board policy and a 10% funded share.",
+  "Invoked guarantees and letters of credit must be paid promptly, and RBI may take deterrent action if they are not.",
+  "It also lists safeguards for co-accepting bills, such as genuine trade bills only and two signatures from ₹10,000."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Prefer financial guarantees",
+   "plain": "Focus on financial guarantees and take care with performance guarantees.",
+   "paras": [
+    "2.1.1"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "the banks should confine themselves to the provision of financial guarantees and exercise due caution with regard to performance guarantee business."
+  },
+  {
+   "title": "Keep guarantee maturities short",
+   "plain": "Guarantee shorter maturities and leave longer ones to other institutions.",
+   "paras": [
+    "2.1.2"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "banks should guarantee shorter maturities and leave longer maturities to be guaranteed by other institutions."
+  },
+  {
+   "title": "Limit guarantees to 10 years unless Board policy allows",
+   "plain": "No guarantee should normally run past 10 years. Longer ones need a Board approved policy and a look at asset liability impact.",
+   "paras": [
+    "2.1.3"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "No bank guarantee should normally have a maturity of more than 10 years."
+  },
+  {
+   "title": "Set a Board policy for guarantees beyond 10 years",
+   "plain": "Guarantees beyond 10 years must follow a policy approved by the Board.",
+   "paras": [
+    "2.1.3"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "banks may evolve a policy on issuance of guarantees beyond 10 years as considered appropriate with the approval of their Board of Directors."
+  },
+  {
+   "title": "Avoid non-fund facilities for non-customers",
+   "plain": "In general, do not give non-fund facilities to parties who have no credit facility with the bank.",
+   "paras": [
+    "2.1.4"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Banks should, in general, refrain from issuing non-fund based facilities to/on behalf of constituents who do not enjoy credit facilities with them."
+  },
+  {
+   "title": "Have a Board policy for non-fund facilities to non-borrowers",
+   "plain": "Facilities for customers who borrow from no bank must follow a full Board approved policy.",
+   "paras": [
+    "2.1.4"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Provision of such facilities shall be in terms of a comprehensive Board approved policy for grant of non-fund based facility to such borrowers."
+  },
+  {
+   "title": "Get a declaration of other non-fund facilities",
+   "plain": "Ask the customer to declare non-fund facilities they already have from other banks.",
+   "paras": [
+    "2.1.4"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "banks shall obtain declaration from the customer about the non- fund based credit facilities already enjoyed by them from other banks."
+  },
+  {
+   "title": "Appraise non-fund facilities like loans",
+   "plain": "Use the same credit appraisal as for fund based facilities.",
+   "paras": [
+    "2.1.4"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Banks shall undertake the same level of credit appraisal as has been laid down for fund based facilities."
+  },
+  {
+   "title": "Do not negotiate unrestricted LCs of non-customers",
+   "plain": "Banks cannot negotiate unrestricted letters of credit of parties who are not their customers.",
+   "paras": [
+    "2.1.4"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "However, banks are prohibited from negotiating unrestricted LCs of non-constituents."
+  },
+  {
+   "title": "Check KYC before guaranteeing co-operative bank clients",
+   "plain": "Before issuing guarantees or LCs to a co-operative bank's clients, check its appraisal systems and that KYC was done.",
+   "paras": [
+    "2.1.5"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Before issuing BG/LCs to specific constituents of co-operative banks, they must satisfy themselves that KYC check has been done properly in these cases."
+  },
+  {
+   "title": "Set Board policy on unsecured exposure",
+   "plain": "The Board decides its own policy on unsecured exposures. Rights and licences are not tangible security.",
+   "paras": [
+    "2.2.1.1",
+    "2.2.1.2"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "banks’ Boards have been given the freedom to fix their own policies on their unsecured exposures."
+  },
+  {
+   "title": "Avoid large unsecured long-term guarantees",
+   "plain": "Do not give large unsecured guarantees for medium or long periods, or concentrate them on a few groups or trades.",
+   "paras": [
+    "2.2.2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "As a rule, banks should avoid giving unsecured guarantees in large amounts and for medium and long-term periods."
+  },
+  {
+   "title": "Apply exposure norms to guarantees",
+   "plain": "Guarantees for one customer or group count toward exposure limits.",
+   "paras": [
+    "2.2.2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Guarantees executed on behalf of any individual constituent, or a group of constituents, should be subject to the prescribed exposure norms."
+  },
+  {
+   "title": "Check the customer can repay a financial guarantee",
+   "plain": "Before a financial guarantee, be satisfied the customer can repay the bank if it pays out.",
+   "paras": [
+    "2.2.3"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "At the time of issuing financial guarantees, banks should be satisfied that the customer would be in a position to reimburse the bank in case the bank is required to make payment under the guarantee."
+  },
+  {
+   "title": "Know the customer before a performance guarantee",
+   "plain": "Issue performance guarantees only where you know the customer can perform the contract.",
+   "paras": [
+    "2.2.3"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "In the case of performance guarantee, banks should exercise due caution and have sufficient experience with the customer"
+  },
+  {
+   "title": "Use serially numbered guarantee forms",
+   "plain": "Issue guarantees on serially numbered security forms to stop fakes.",
+   "paras": [
+    "2.2.4"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "bank guarantees should be issued in serially numbered security forms."
+  },
+  {
+   "title": "Ask beneficiaries to verify guarantees",
+   "plain": "When sending a guarantee, tell the beneficiary to verify it with the issuing bank.",
+   "paras": [
+    "2.2.4"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Banks should, while forwarding guarantees, caution the beneficiaries that they should, in their own interest, verify the genuineness of the guarantee with the issuing bank."
+  },
+  {
+   "title": "Have two officials sign larger guarantees",
+   "plain": "Guarantees of ₹50,000 or more must be signed jointly by two officials.",
+   "paras": [
+    "2.2.5"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Bank guarantees issued for Rs.50,000/- and above should be signed by two officials jointly."
+  },
+  {
+   "title": "Audit single signature guarantees",
+   "plain": "Where only one official signs, have auditors or inspectors give these guarantees special scrutiny.",
+   "paras": [
+    "2.2.5"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "banks should devise a system for subjecting such instruments to special scrutiny by the auditors or inspectors at the time of internal inspection of branches."
+  },
+  {
+   "title": "Make sure directors meet their own guarantees",
+   "plain": "For guarantees on behalf of directors or their firms, make sure they will meet the obligation from their own funds.",
+   "paras": [
+    "2.2.6.2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "adequate and effective arrangements have been made to the satisfaction of the bank that the commitments would be met out of their own resources by the party on whose behalf guarantee was issued"
+  },
+  {
+   "title": "Do not lend to cover a director's invoked guarantee",
+   "plain": "The bank must not be asked to lend to meet the liability when a director's guarantee is invoked.",
+   "paras": [
+    "2.2.6.2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "the bank will not be called upon to grant any loan or advance to meet the liability, consequent upon the invocation of the guarantee."
+  },
+  {
+   "title": "Use the model guarantee bond",
+   "plain": "Use the model form of bank guarantee bond and name the beneficiary department and purpose.",
+   "paras": [
+    "2.2.7.2"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Banks should mention in the guarantee bonds and their correspondence with the various State Governments, the names of the beneficiary departments and the purposes for which the guarantees are executed."
+  },
+  {
+   "title": "Take 50% margin on broker guarantees",
+   "plain": "Guarantees for share, stock or commodity brokers need a 50% margin, of which 25% in cash.",
+   "paras": [
+    "2.2.8"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Banks have been advised that they should obtain a minimum margin of 50 percent while issuing such guarantees."
+  },
+  {
+   "title": "Issue payment commitments only with security rights",
+   "plain": "Custodian banks may issue payment commitments to exchanges only if the client agreement gives them a firm right over payout securities, unless pre-funded.",
+   "paras": [
+    "2.2.8.1"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Only those custodian banks would be permitted to issue IPCs who have a clause in the Agreement with their clients which gives them an inalienable right over the securities to be received as payout in any settlement."
+  },
+  {
+   "title": "Take personal guarantees only when needed",
+   "plain": "Take personal guarantees of promoters or directors only when truly warranted, not as a routine.",
+   "paras": [
+    "2.2.9"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "only when absolutely warranted after a careful examination of the circumstances of the case and not as a matter of course."
+  },
+  {
+   "title": "Get an undertaking that guarantors take no fee",
+   "plain": "Get the company and guarantors to undertake that no commission will be paid for the guarantee, and have inspectors check it.",
+   "paras": [
+    "2.2.9"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Banks should obtain an undertaking from the borrowing company as well as the guarantors that no consideration whether by way of commission, brokerage fees or any other form, would be paid by the former or received by the latter, directly or indirectly."
+  },
+  {
+   "title": "Add a guarantee covenant for stressed borrowers",
+   "plain": "If no guarantee is taken, add a covenant that directors will give one if the unit shows losses or diverts funds.",
+   "paras": [
+    "2.2.9"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "a covenant should invariably be incorporated in the loan agreement"
+  },
+  {
+   "title": "Seek State Government guarantees only when needed",
+   "plain": "Ask for State Government guarantees only on merit and when absolutely necessary.",
+   "paras": [
+    "2.2.10"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "banks could obtain guarantees of State Governments on merits and only in circumstances absolutely necessary after thorough examination of the circumstances of each case, and not as matter of course."
+  },
+  {
+   "title": "Get an undertaking on unconditional export guarantees",
+   "plain": "For unconditional guarantees to overseas buyers, get the exporter to agree the bank can pay despite any dispute.",
+   "paras": [
+    "2.3.1.1"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "banks should obtain an undertaking from the exporter to the effect that when the guarantee is invoked, the bank would be entitled to make payment, notwithstanding any dispute between the exporter and the importer."
+  },
+  {
+   "title": "Appraise and monitor project exports",
+   "plain": "The lending bank is responsible for appraising and monitoring overseas projects it finances.",
+   "paras": [
+    "2.3.2.1",
+    "2.3.2.2"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "However, the responsibility of project appraisal and that of monitoring the project lies solely on the lending banks."
+  },
+  {
+   "title": "Check exporters before export advance guarantees",
+   "plain": "Check the exporter's track record and that the export advance follows FEMA rules.",
+   "paras": [
+    "2.3.3.1",
+    "2.3.3.2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "It will be important for the banks to carry out due diligence and verify the track record of such exporters to assess their ability to execute such export orders."
+  },
+  {
+   "title": "Keep export performance guarantees as performance only",
+   "plain": "Export performance guarantees must not contain clauses that let them act as financial guarantees.",
+   "paras": [
+    "2.3.3.3"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "export performance guarantees, where permitted to be issued, shall strictly be in the nature of performance guarantee and shall not contain any clauses which may in effect allow such performance guarantees to be utilized as financial guarantees/Standby Letters of Credits."
+  },
+  {
+   "title": "Do not guarantee loans of foreign step-down entities",
+   "plain": "Guarantees for a foreign entity must not support its borrowing outside ordinary overseas business, and end use must be monitored.",
+   "paras": [
+    "2.3.5"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "such guarantees shall not be issued by banks, including overseas branches / subsidiaries of Indian banks, for the purpose of raising loans / advances of any kind by the foreign entity except in connection with the ordinary course of overseas business."
+  },
+  {
+   "title": "Do not guarantee funds placed with NBFCs",
+   "plain": "Do not issue guarantees that help place funds with NBFCs or other non-banks, including inter-company deposits.",
+   "paras": [
+    "2.4.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Banks should not execute guarantees for enabling placement of funds with NBFCs or other non-banking entities directly or indirectly, including inter-company deposits/ loans."
+  },
+  {
+   "title": "Have a Board policy for guarantees to other lenders",
+   "plain": "Guarantees to other banks or lenders need a Board policy setting limits tied to Tier I capital, security, powers and reviews.",
+   "paras": [
+    "2.4.3.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Board of Directors should reckon the integrity/ robustness of the bank’s risk management systems and, accordingly, put in place a well-laid out policy in this regard."
+  },
+  {
+   "title": "Fund at least 10% of a guaranteed exposure",
+   "plain": "A bank that guarantees a loan from another lender must itself fund at least 10% of it.",
+   "paras": [
+    "2.4.3.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The guaranteeing bank should assume a funded exposure of at least 10% of the exposure guaranteed."
+  },
+  {
+   "title": "Do not guarantee loans from overseas lenders",
+   "plain": "Do not give guarantees or comfort letters in favour of overseas lenders.",
+   "paras": [
+    "2.4.3.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Banks should not extend guarantees or letters of comfort in favour of overseas lenders including those assignable to overseas lenders."
+  },
+  {
+   "title": "Do not guarantee bonds or debt instruments",
+   "plain": "Do not guarantee bonds or debt instruments. Partial credit enhancement is allowed only as a non-funded contingent line.",
+   "paras": [
+    "2.4.3.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Banks are advised to strictly comply with the extant regulations and in particular, not to provide guarantees for issuance of bonds or debt instruments of any kind."
+  },
+  {
+   "title": "Count loans against other banks' guarantees as interbank exposure",
+   "plain": "Treat lending backed by another bank's guarantee as exposure to that bank, within a Board set sub-limit.",
+   "paras": [
+    "2.4.3.2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Exposures assumed by way of credit facilities extended against the guarantees issued by other banks/FI should be reckoned within the inter bank exposure limits prescribed by the Board of Directors."
+  },
+  {
+   "title": "Fund 5% of infrastructure projects you guarantee",
+   "plain": "For guarantees to other lenders on infrastructure projects, take at least 5% of project cost as a funded share.",
+   "paras": [
+    "2.4.5"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank issuing the guarantee takes a funded share in the project at least to the extent of 5 percent of the project cost and undertakes normal credit appraisal, monitoring and follow-up of the project."
+  },
+  {
+   "title": "Pay invoked guarantees without delay",
+   "plain": "Pay beneficiaries promptly when a guarantee is invoked, with a set procedure to avoid delays.",
+   "paras": [
+    "2.5.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Where guarantees are invoked, payment should be made to the beneficiaries without delay and demur."
+  },
+  {
+   "title": "Appraise guarantees like loans and take margin",
+   "plain": "Appraise guarantee proposals as carefully as fund based limits and take adequate margin.",
+   "paras": [
+    "2.5.7"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "it is absolutely essential for banks to appraise the proposals for guarantees with the same diligence, as in the case of fund based limits"
+  },
+  {
+   "title": "Decide refusals to pay at a senior level",
+   "plain": "Any decision not to honour an invoked guarantee must be taken at a fairly senior level after careful thought.",
+   "paras": [
+    "2.5.8"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Any decision not to honour the obligation under the guarantee invoked may be taken after careful consideration, at a fairly senior level"
+  },
+  {
+   "title": "CEO to own guarantee complaints",
+   "plain": "The CEO must take personal responsibility for complaints from Government departments about unpaid guarantees.",
+   "paras": [
+    "2.5.8"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Chief Executive Officers of banks should assume personal responsibility for such complaints received from Government departments."
+  },
+  {
+   "title": "Fix staff accountability for late payment",
+   "plain": "Fix staff accountability and take stern disciplinary action for late payment of guarantees.",
+   "paras": [
+    "2.5.8"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "For any non-payment of guarantee in time, staff accountability should be fixed and stern disciplinary action including award of major penalty such as dismissal, should be taken against the delinquent officials at all levels."
+  },
+  {
+   "title": "Release customs guarantees when stays lift",
+   "plain": "Pay guarantees to customs and excise at once when invoked after a court stay is vacated.",
+   "paras": [
+    "2.5.8"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "the guarantee amount should be released immediately when they are invoked on vacation of the stay orders by Courts."
+  },
+  {
+   "title": "Do not insist on certified court copies",
+   "plain": "Where the bank was party to the case, do not ask the Government for a certified copy of the judgement before paying.",
+   "paras": [
+    "2.5.9"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "banks should not insist on production of certified copy of the judgement"
+  },
+  {
+   "title": "Co-accept only for existing borrowers",
+   "plain": "Give co-acceptance limits only to customers who have other limits with the bank.",
+   "paras": [
+    "2.6.2"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "such limits should be extended only to those customers who enjoy other limits with the bank."
+  },
+  {
+   "title": "Co-accept only genuine trade bills",
+   "plain": "Co-accept only genuine trade bills and check the goods reach the borrower's stock.",
+   "paras": [
+    "2.6.2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Only genuine trade bills should be co-accepted and the banks should ensure that the goods covered by bills co-accepted are actually received in the stock accounts of the borrowers."
+  },
+  {
+   "title": "Do not co-accept group accommodation bills",
+   "plain": "Do not co-accept house or accommodation bills drawn by group concerns on each other.",
+   "paras": [
+    "2.6.2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The banks should not extend their co-acceptance to house bills/ accommodation bills drawn by group concerns on one another."
+  },
+  {
+   "title": "Keep records of co-accepted bills",
+   "plain": "Keep proper records of co-accepted bills per customer for internal inspectors to check.",
+   "paras": [
+    "2.6.2"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Proper records of the bills co-accepted for each customer should be maintained"
+  },
+  {
+   "title": "Have two officials sign co-acceptances",
+   "plain": "Co-acceptances of ₹10,000 or more must be signed jointly by two officials.",
+   "paras": [
+    "2.6.2"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Co-acceptances in respect of bills for Rs.10,000/- and above should be signed by two officials jointly"
+  },
+  {
+   "title": "Get head office approval above ₹20 lakh",
+   "plain": "Before discounting co-accepted bills above ₹20 lakh for one borrower, get written approval from the co-accepting bank's head office.",
+   "paras": [
+    "2.6.2"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "prior approval of the Head Office of the co-accepting bank must be obtained by the discounting bank in writing."
+  },
+  {
+   "title": "Do not co-accept bills drawn by NBFCs",
+   "plain": "Do not co-accept bills drawn by NBFCs or under buyers' line of credit schemes.",
+   "paras": [
+    "2.6.2.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Similarly, banks should not co-accept bills drawn by NBFCs."
+  },
+  {
+   "title": "Check documents before paying under import LCs",
+   "plain": "Release payment to foreign suppliers only after documents strictly match the LC terms.",
+   "paras": [
+    "2.7.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The payments should be released to the foreign parties only after ensuing that the documents are strictly in conformity with the terms of the LCs."
+  },
+  {
+   "title": "Honour LC commitments promptly",
+   "plain": "Pay promptly under letters of credit.",
+   "paras": [
+    "2.7.2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Banks should, therefore, honour their commitments under LCs and make payments promptly."
+  },
+  {
+   "title": "Follow FEMA and prudential rules",
+   "plain": "Comply with the Foreign Exchange Management (Guarantee) Regulations and all related prudential norms.",
+   "paras": [
+    "2.8",
+    "2.9"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Banks shall comply with all the related prudential norms issued by RBI as amended from time to time."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "Not honouring invoked guarantees as required will be viewed very seriously, and RBI will take deterrent action against the bank.",
+   "paras": [
+    "2.5.9"
+   ]
+  },
+  {
+   "text": "If the bank ends up lending to meet a director's invoked guarantee, it is deemed a party to breaching Section 20 of the Banking Regulation Act, 1949.",
+   "paras": [
+    "2.2.6.2"
+   ]
+  },
+  {
+   "text": "Officials who delay paying guarantees face stern disciplinary action, including dismissal.",
+   "paras": [
+    "2.5.8"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,705 @@
+{
+ "code": "mc-12288",
+ "summary": [
+  "This master circular of April 8, 2022 gathers the rules on how co-operative banks manage their loans. RBI's page now marks it as withdrawn.",
+  "The Board sets the loan policy and sanction powers, and working capital must be assessed properly, with stock statements, end-use checks and regular reviews.",
+  "Some lending is not allowed, such as bridge loans to companies, loans to buy gold and loans to buy small savings instruments, and restructuring must not be retrospective.",
+  "Penal interest is not allowed on priority sector loans up to ₹25,000, and prepayment penalties are not allowed on floating rate term loans to individuals.",
+  "Banks must share credit information on borrowers with other lenders, report to credit bureaus and file security interests with CERSAI.",
+  "Bill discounting, letters of credit, gold loans, lending to self help groups and relief after natural calamities each have their own safeguards."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Board-approved credit policy",
+   "plain": "Lay down transparent, Board-approved credit policies for each broad type of economic activity.",
+   "paras": [
+    "1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Primary (Urban) Cooperative Banks (UCBs) are expected to lay down, with the approval of their boards, transparent policies and guidelines for credit dispensation, in respect of each broad category of economic activity"
+  },
+  {
+   "title": "Assess working capital on turnover",
+   "plain": "For working capital up to ₹1 crore (₹5 crore for micro and small units), assess need at 25% of projected turnover, with the bank funding at least 20%.",
+   "paras": [
+    "2.1",
+    "2.2"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "the working capital requirement is to be assessed at 25% of the projected turnover to be shared between the borrower and the bank, viz. borrower contributing 5% of the turnover as net working capital (NWC) and bank providing finance at a minimum of 20% of the turnover."
+  },
+  {
+   "title": "Get monthly stock statements",
+   "plain": "Make sure borrowers send monthly stock and receivables statements and check them against physical stocks.",
+   "paras": [
+    "2.4"
+   ],
+   "due": "Monthly",
+   "priority": "Medium",
+   "quote": "Banks will have to ensure regular and timely submission of monthly statements of stocks, receivables, etc., by the borrowers and also periodical verification of such statements vis-a-vis physical stocks by their officials."
+  },
+  {
+   "title": "Cap book-debt finance at 75%",
+   "plain": "For larger working capital limits, keep book-debt finance within 75% of the limit for inland credit sales, and fund the rest through bills.",
+   "paras": [
+    "2.5"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "UCBs may ensure that the book-debt finance does not exceed 75% of the limits sanctioned to borrowers for financing inland credit sales."
+  },
+  {
+   "title": "Use 80% loan component for big limits",
+   "plain": "For working capital limits of ₹10 crore and above, the loan component should normally be 80% and the rest cash credit.",
+   "paras": [
+    "3.1"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In the case of borrowers enjoying working capital credit limits of ₹10 crore and above from the banking system, the loan component should normally be 80% and the remaining Cash Credit component."
+  },
+  {
+   "title": "Ad hoc limits only after full use",
+   "plain": "Give ad hoc or extra credit only once the borrower has fully used the existing limit.",
+   "paras": [
+    "3.3"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The release of ad hoc / additional credit for meeting temporary requirements may be considered by the financing bank only after the borrower has fully utilised / exhausted the existing limit."
+  },
+  {
+   "title": "Check bills limits are not misused",
+   "plain": "Make sure the bills limit is not misused.",
+   "paras": [
+    "3.8.1"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Banks must satisfy themselves that the bills limit is not mis-utilised."
+  },
+  {
+   "title": "Set and follow working capital review policy",
+   "plain": "Lay down a policy for periodic review of working capital limits and follow it strictly.",
+   "paras": [
+    "3.8.2"
+   ],
+   "due": "Periodically",
+   "priority": "Medium",
+   "quote": "UCBs may lay down policy guidelines for periodic review of the working capital limit and the same may be scrupulously adhered to."
+  },
+  {
+   "title": "Publish minimum and maximum loan rates",
+   "plain": "Publish the minimum and maximum interest rates on loans and display them in every branch.",
+   "paras": [
+    "4.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Banks are also required to publish the minimum and maximum interest rates charged on advances and display the information in every branch."
+  },
+  {
+   "title": "Board sets principles against usurious rates",
+   "plain": "The Board must lay down internal principles so interest rates do not become usurious, especially on small personal loans.",
+   "paras": [
+    "4.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Boards of banks have to lay down appropriate internal principles and procedures in this regard."
+  },
+  {
+   "title": "Interest on small farmer short loans",
+   "plain": "Total interest on a short-term loan to a small or marginal farmer (5 acres or less) must not exceed the principal.",
+   "paras": [
+    "4.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Banks should ensure that the total interest debited to an account should not exceed the principal amount in respect of short term advances granted to small and marginal farmers."
+  },
+  {
+   "title": "No prepayment charges on floating loans",
+   "plain": "Do not charge foreclosure or prepayment penalties on floating rate term loans to individuals.",
+   "paras": [
+    "4.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "UCBs will not be permitted to charge foreclosure charges / prepayment penalties on all floating rate term loans sanctioned to individual borrowers."
+  },
+  {
+   "title": "Get NOC before financing another bank's borrower",
+   "plain": "Do not lend to a borrower already financed by another bank without a no objection certificate from that bank.",
+   "paras": [
+    "4.2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "UCBs should not finance a borrower already availing credit facility from another bank without obtaining a 'No Objection Certificate' from the existing financing bank."
+  },
+  {
+   "title": "Inform lenders when opening current accounts",
+   "plain": "When a borrower of another bank opens a current account, inform the lending bank; open it after a fortnight if there is no reply.",
+   "paras": [
+    "4.3.2",
+    "4.3.3"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Banks may open current accounts of prospective customers in case no response is received from the existing bankers after a minimum waiting period of a fortnight."
+  },
+  {
+   "title": "Ask large borrowers for audited accounts",
+   "plain": "Insist on audited financial statements from borrowers with large limits.",
+   "paras": [
+    "4.4"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "the banks must insist on the audited financial statements from the borrowers enjoying large limits"
+  },
+  {
+   "title": "Watch for unpaid statutory dues",
+   "plain": "Make sure borrowers pay provident fund and similar dues promptly, and ask about them in loan application forms.",
+   "paras": [
+    "4.5"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "UCBs may ensure that borrowers enjoying credit facilities, pay the provident fund payments and similar other statutory dues promptly."
+  },
+  {
+   "title": "Avoid sanctions beyond powers",
+   "plain": "Take precautions against sanctions beyond delegated powers or without proper appraisal, to reduce fraud risk.",
+   "paras": [
+    "4.6.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Banks should take suitable precautions to avoid irregular practices such as sanctioning of advances beyond discretionary powers and / or without proper credit appraisal in order to minimise chances of frauds."
+  },
+  {
+   "title": "Delegate sanction powers formally",
+   "plain": "The Board should delegate specific sanction powers and make sure any breach is reported to head office at once.",
+   "paras": [
+    "4.6.2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Board of Directors should delegate specific powers to the Branch Managers and other functionaries at the Head Office level as also to the Chairman in the matter of sanction of advances and expenditure."
+  },
+  {
+   "title": "Report top-level sanctions beyond powers to Board",
+   "plain": "Sanctions beyond powers by the Chairman, CEO or head office executives must go to the Board.",
+   "paras": [
+    "4.6.2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Similarly, sanctions beyond discretionary powers by the Chairman, Chief Executive Officer and other executives at the Head Office should also be reported to the Board of Directors."
+  },
+  {
+   "title": "No oral or phone sanctions",
+   "plain": "Senior staff should not convey loan sanctions orally or by phone.",
+   "paras": [
+    "4.6.3"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The higher authorities at various levels should desist from the unhealthy practice of conveying sanction of advances orally or on telephone."
+  },
+  {
+   "title": "Confirm urgent oral sanctions in writing",
+   "plain": "Where an urgent oral sanction is unavoidable, record it and get written confirmation within a week or fortnight.",
+   "paras": [
+    "4.6.4.1"
+   ],
+   "due": "Within a fortnight",
+   "priority": "Medium",
+   "quote": "Written confirmation of the competent sanctioning authority should be obtained by the disbursing authority / official within a week / fortnight."
+  },
+  {
+   "title": "Punish misuse of delegated powers",
+   "plain": "Treat breaches of discretionary powers seriously and punish those responsible.",
+   "paras": [
+    "4.6.4.2"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Violations, if any, in this regard should be viewed seriously and the guilty should be punished suitably."
+  },
+  {
+   "title": "Monitor end use of cash credit",
+   "plain": "Set up arrangements so cash credit and overdraft drawals are used only for the sanctioned purpose.",
+   "paras": [
+    "4.7.1.1"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "It is, therefore, necessary for banks to evolve such arrangements as may be considered necessary to ensure that drawals from cash credit / overdraft accounts are strictly for the purpose for which the credit limits are sanctioned by them."
+  },
+  {
+   "title": "Follow up security after sanction",
+   "plain": "Follow up after sanction so that hypothecated or pledged security is intact and adequate.",
+   "paras": [
+    "4.7.1.2"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "Post sanction follow-up of loans and advances should be effective so as to ensure that the security obtained from borrowers by way of hypothecation, pledge, etc. are not tampered with in any manner and are adequate."
+  },
+  {
+   "title": "No drafts against uncleared cheques",
+   "plain": "Do not issue banker's cheques, pay orders or drafts against cheques still in clearing, or to borrowers already overdrawn.",
+   "paras": [
+    "4.7.1.4"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Banks should not issue banker's cheques / pay orders / demand drafts against instruments presented for clearing, (unless the proceeds thereof are collected and credited to the account of the party) or to borrowers whose accounts are already overdrawn or likely to be overdrawn with the issue of such instruments."
+  },
+  {
+   "title": "Guard against kite-flying",
+   "plain": "Allow drawals only against cheques for genuine trade deals and watch for kite-flying.",
+   "paras": [
+    "4.7.1.6"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Cheques against which drawals are allowed, should represent genuine trade transactions and strict vigilance should be observed against assisting kite-flying operations."
+  },
+  {
+   "title": "Tighten controls against misuse of funds",
+   "plain": "Management must review and tighten internal controls to stop misuse or diversion of funds.",
+   "paras": [
+    "4.7.2.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "UCBs should, therefore, take appropriate steps to review and tighten their internal administration and control measures so as to eliminate the scope for misuse / diversion of funds and malpractices."
+  },
+  {
+   "title": "Review advances regularly",
+   "plain": "Review advances regularly, including whether working capital limits still match the borrower's needs.",
+   "paras": [
+    "4.8"
+   ],
+   "due": "Every year",
+   "priority": "Medium",
+   "quote": "it is imperative for the banks to undertake an exercise for review of the advances on a regular basis."
+  },
+  {
+   "title": "Set up a valuation and valuer panel system",
+   "plain": "Put in place a system for realistic valuation of fixed assets and empanelment of valuers.",
+   "paras": [
+    "4.9"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "UCBs are, therefore, advised to put in place a system / procedure for realistic valuation of fixed assets and also for empanelment of valuers for the purpose"
+  },
+  {
+   "title": "Act on diversion of funds",
+   "plain": "Monitor end use, and where funds are diverted recall loans, cut limits or charge penal interest.",
+   "paras": [
+    "4.10"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Wherever diversion is observed, they should take appropriate action including recalling the loans, reduction of sanctioned limits, charging penal interest etc. to protect the bank's interest."
+  },
+  {
+   "title": "Treat sale of hypothecated stock as fraud",
+   "plain": "If hypothecated stock is sold and the money not credited to the loan, normally treat it as fraud.",
+   "paras": [
+    "4.10"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Whenever stocks under hypothecation to cash credit and other loan accounts are found to have been sold but the proceeds thereof not credited to the loan account, such action should normally be treated as a fraud."
+  },
+  {
+   "title": "Do not rely only on CA end-use certificates",
+   "plain": "Strengthen internal controls rather than rely only on chartered accountant certificates for end use.",
+   "paras": [
+    "4.13"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "UCBs, therefore, should not depend entirely on the certificates issued by the Chartered Accountants but strengthen their internal controls and the credit risk management system to enhance the quality of their loan portfolio."
+  },
+  {
+   "title": "No penal interest on small priority loans",
+   "plain": "Charge no penal interest on priority sector loans up to ₹25,000.",
+   "paras": [
+    "4.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "In the case of loans to borrowers under priority sector, no penal interest should be charged for loans up to ₹25,000."
+  },
+  {
+   "title": "Exchange borrower data quarterly",
+   "plain": "Share information on how multi-bank borrowers run their accounts with other banks at least every quarter.",
+   "paras": [
+    "5.2.1"
+   ],
+   "due": "Quarterly",
+   "priority": "Medium",
+   "quote": "Subsequently, banks should exchange information about the conduct of the borrowers' accounts with other banks at least at quarterly intervals."
+  },
+  {
+   "title": "Get declarations on other bank credit",
+   "plain": "Get a declaration from borrowers on facilities they have with other banks, including existing borrowers with limits of ₹5 crore and above.",
+   "paras": [
+    "5.2.1"
+   ],
+   "due": "At sanction",
+   "priority": "Medium",
+   "quote": "At the time of granting fresh facilities, banks may obtain declaration from the borrowers about the credit facilities already enjoyed by them from other banks."
+  },
+  {
+   "title": "Add information-sharing clauses to loan agreements",
+   "plain": "Add clauses on exchange of credit information to loan agreements, and to existing ones at renewal.",
+   "paras": [
+    "5.2.1"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The banks should incorporate suitable clauses in the loan agreements in future (at the time of next renewal in the case of existing facilities) regarding exchange of credit information so as to address confidentiality issues."
+  },
+  {
+   "title": "File security interests with CERSAI",
+   "plain": "File charges on all current secured transactions with CERSAI on an ongoing basis.",
+   "paras": [
+    "5.2.2"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "It has also been advised to file the charges relating to all current transactions with CERSAI on an ongoing basis"
+  },
+  {
+   "title": "No retrospective restructuring",
+   "plain": "Do not restructure loans with retrospective effect; normal asset classification applies while a proposal is pending.",
+   "paras": [
+    "6.2.2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Banks cannot reschedule / restructure / renegotiate borrowal accounts with retrospective effect."
+  },
+  {
+   "title": "Restructure only viable accounts",
+   "plain": "Restructure an account only if it is shown to be viable with reasonable certainty of repayment; speed up recovery on others.",
+   "paras": [
+    "6.2.4"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "No account will be taken up for restructuring by the banks unless the financial viability is established and there is a reasonable certainty of repayment from the borrower, as per the terms of restructuring package."
+  },
+  {
+   "title": "No restructuring for fraud borrowers",
+   "plain": "Borrowers involved in fraud or malfeasance cannot be restructured.",
+   "paras": [
+    "6.2.5"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The borrowers indulging in frauds and malfeasance will continue to remain ineligible for restructuring."
+  },
+  {
+   "title": "No bridge loans to any company",
+   "plain": "Bridge loans or interim finance to any company, including for Euro issues, are fully banned.",
+   "paras": [
+    "7.1.1",
+    "7.1.2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The grant of bridge loan / interim finance by UCBs to any company (including finance companies) is totally prohibited."
+  },
+  {
+   "title": "Do not disguise bridge loans",
+   "plain": "Do not get round the bridge loan ban by using other names such as notes, bonds or short-term loans repaid from future fund raising.",
+   "paras": [
+    "7.1.3"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The banks should not circumvent these instructions by purport and / or intent by sanction of credit under a different nomenclature like unsecured negotiable notes, floating rate interest bonds, etc."
+  },
+  {
+   "title": "Board policy for real estate lending",
+   "plain": "Have a Board-approved policy on real estate loan ceilings, exposure limits, margins, security and repayment.",
+   "paras": [
+    "7.2"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "UCBs should frame comprehensive prudential norms relating to the ceiling on the total amount of real estate loans, single / aggregate exposure limit for such loans, margins, security, repayment schedule and availability of supplementary finance taking into account guidelines issued by Reserve Bank of India and the policy should be approved by the banks' Board."
+  },
+  {
+   "title": "Keep gold bullet loans within limits",
+   "plain": "Bullet repayment gold loans must stay within ₹2 lakh and run for up to 12 months.",
+   "paras": [
+    "7.5.2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The amount of loan sanctioned should not exceed ₹2.00 lakh at any point of time."
+  },
+  {
+   "title": "Keep 75% LTV on bullet gold loans",
+   "plain": "Keep the loan, with interest, within 75% of gold value at all times, or treat it as an NPA.",
+   "paras": [
+    "7.5.2"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "Banks should maintain a Loan to Value (LTV) ratio of 75% on the outstanding amount of loan including the interest on an ongoing basis, failing which the loan will be treated as Non Performing Asset (NPA)."
+  },
+  {
+   "title": "No loans to buy gold",
+   "plain": "Do not lend for buying gold in any form, including jewellery, coins, gold ETFs or gold mutual funds.",
+   "paras": [
+    "7.5.5"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "UCBs were advised not to grant any advance for purchase of gold in any form, including primary gold, gold bullion, gold jewellery, gold coins, units of gold Exchange Traded Funds (ETF) and units of gold Mutual Funds."
+  },
+  {
+   "title": "No loans to buy small savings instruments",
+   "plain": "Do not lend for buying Kisan Vikas Patras or other small savings instruments.",
+   "paras": [
+    "7.6"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Banks may therefore ensure that no loans are sanctioned for acquisition of / investing in small savings instruments including KVPs."
+  },
+  {
+   "title": "Avoid large loans to public sector units",
+   "plain": "As a rule, do not give large value loans to public sector or government undertakings.",
+   "paras": [
+    "7.7"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "UCBs are advised, as a matter of principle, generally not to grant large value loans to Public Sector / Government Undertakings."
+  },
+  {
+   "title": "Board policy on bill discounting",
+   "plain": "Have a Board-approved bill discounting policy consistent with the working capital policy.",
+   "paras": [
+    "8.2"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Banks should clearly lay down a bill discounting policy approved by their Board of Directors, which should be consistent with their policy of sanctioning of working capital limits."
+  },
+  {
+   "title": "LCs and bills only for own borrowers",
+   "plain": "Open LCs and handle bills only for genuine trade of the bank's own regular borrowers.",
+   "paras": [
+    "8.3"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Banks should open letters of credit (LCs) and purchase / discount / negotiate bills under LCs only in respect of genuine commercial and trade transactions of their borrower constituents who have been sanctioned regular credit facilities by the banks."
+  },
+  {
+   "title": "Check bills are genuine",
+   "plain": "Establish that the trade behind any bill is genuine before buying, discounting or negotiating it.",
+   "paras": [
+    "8.6"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "While purchasing / discounting / negotiating bills under LCs or otherwise, banks should establish genuineness of underlying transactions / documents."
+  },
+  {
+   "title": "Keep blank LC forms safe",
+   "plain": "Keep blank LC forms in safe custody, balance them daily and issue them under joint signatures.",
+   "paras": [
+    "8.7"
+   ],
+   "due": "Daily",
+   "priority": "Medium",
+   "quote": "Banks should ensure that blank LC forms are kept in safe custody as in case of security items like blank cheques, demand drafts etc. and verified / balanced on daily basis."
+  },
+  {
+   "title": "No 'without recourse' bills or LCs",
+   "plain": "Do not open LCs or handle bills that carry a 'without recourse' clause.",
+   "paras": [
+    "8.8"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Banks should not, therefore, open LCs and purchase / discount / negotiate bills bearing the 'without recourse' clause."
+  },
+  {
+   "title": "No accommodation bills",
+   "plain": "Do not purchase, discount or negotiate accommodation bills, and keep records of the underlying trade.",
+   "paras": [
+    "8.9"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Accommodation bills should not be purchased / discounted / negotiated by banks."
+  },
+  {
+   "title": "Limit bill rediscounting",
+   "plain": "Rediscount only usance bills held by other banks, and NBFC bills only for light commercial vehicles and two or three wheelers.",
+   "paras": [
+    "8.11"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Bills rediscounts should be restricted to usance bills held by other banks."
+  },
+  {
+   "title": "Treat services bills as unsecured",
+   "plain": "Check services were actually rendered, do not rediscount services bills and count them as unsecured.",
+   "paras": [
+    "8.12"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Further, providing finance against discounting of services sector bills may be treated as unsecured advance and therefore, should be within the limits prescribed by Urban Banks Department for sanction of unsecured advances."
+  },
+  {
+   "title": "Board policy on SHG and JLG lending",
+   "plain": "Have a Board-approved policy on lending to self help groups and joint liability groups as part of the credit policy.",
+   "paras": [
+    "9.1"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "UCBs will be required to frame, with the approval of their Board, a comprehensive policy on lending to SHGs / JLGs."
+  },
+  {
+   "title": "Lend to SHGs and JLGs directly",
+   "plain": "Lend directly to groups, not through intermediaries.",
+   "paras": [
+    "9.2"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Lending through intermediaries will not be permitted."
+  },
+  {
+   "title": "Get registrar approval to enrol groups",
+   "plain": "Follow the co-operative societies law and get registrar approval where needed before enrolling and lending to groups.",
+   "paras": [
+    "9.3.2"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "UCBs would, therefore, be required to be guided by the provisions contained in the respective Act and take prior approval of the RCS / CRCS, wherever required, while enrolling such members and granting loans to SHGs / JLGs."
+  },
+  {
+   "title": "Cap SHG loans at four times savings",
+   "plain": "Loans to an SHG should not exceed four times its savings, or ten times for well-run groups.",
+   "paras": [
+    "9.7"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The maximum amount of loan to SHGs should not exceed four times of the savings of the group."
+  },
+  {
+   "title": "Board policy for disaster relief",
+   "plain": "Have a Board-approved framework for quick relief to borrowers hit by natural calamities.",
+   "paras": [
+    "11.2"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In order to avoid delay in taking relief measures on the occurrence of natural calamity, banks should evolve a suitable policy framework with the approval of the Board of Directors."
+  },
+  {
+   "title": "Board policy on property valuation",
+   "plain": "Have a Board-approved policy for valuing properties, including collateral, by independent qualified valuers.",
+   "paras": [
+    "Annex 1"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Banks should have a Board approved policy in place for valuation of properties including collaterals accepted for their exposures."
+  },
+  {
+   "title": "Two valuations for big properties",
+   "plain": "Get at least two independent valuation reports for properties worth ₹50 crore or more.",
+   "paras": [
+    "Annex 1"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The banks should obtain minimum two Independent Valuation Reports for properties valued at ₹50 crore or above."
+  },
+  {
+   "title": "Keep a register of approved valuers",
+   "plain": "Have an empanelment procedure and keep a register of approved valuers.",
+   "paras": [
+    "Annex 1"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Banks should have a procedure for empanelment of professional valuers and maintain a register of 'approved list of valuers'."
+  },
+  {
+   "title": "Check ownership of pledged gold",
+   "plain": "Satisfy yourself the borrower owns the gold ornaments and get a declaration before accepting them.",
+   "paras": [
+    "Annex 5"
+   ],
+   "due": "At sanction",
+   "priority": "Medium",
+   "quote": "The bank should satisfy itself about the ownership of the gold ornaments etc. before accepting them for pledge."
+  },
+  {
+   "title": "Appoint an approved gold appraiser",
+   "plain": "Appoint an approved jeweller or shroff to value pledged ornaments, with cash security and an indemnity bond.",
+   "paras": [
+    "Annex 5"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank should appoint an approved jeweller or shroff as an appraiser for valuation of the gold ornaments proposed to be pledged to the bank and obtain adequate security from him in the form of cash and indemnity bond."
+  },
+  {
+   "title": "Insure pledged gold against burglary",
+   "plain": "Insure pledged jewels for their appraised value against burglary.",
+   "paras": [
+    "Annex 5"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The jewels pledged to the bank should be insured for the appraised value against the risk of burglary."
+  },
+  {
+   "title": "Surprise checks of gold packets",
+   "plain": "Have an officer other than the joint custodian make surprise checks of pledged gold packets and record them in a register.",
+   "paras": [
+    "Annex 5"
+   ],
+   "due": "Periodically",
+   "priority": "Low",
+   "quote": "Surprise verification of the packets containing gold / silver ornaments by an officer other than the joint custodian be undertaken and should be recorded in a separate register with necessary details."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "Breaking the bill discounting instructions is viewed seriously and can lead to penal action by RBI.",
+   "paras": [
+    "8.14"
+   ]
+  }
+ ]
+}

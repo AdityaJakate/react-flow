@@ -1,0 +1,966 @@
+{
+ "code": "mc-12484",
+ "summary": [
+  "This master circular of April 3, 2023 gathers RBI's rules for asset reconstruction companies (ARCs) up to March 31, 2023, with the guidance notes. RBI's page now marks it as withdrawn.",
+  "ARCs must hold net owned funds of ₹300 crore, keep capital at 15% of risk weighted assets and must not take deposits.",
+  "Every key activity needs a Board-approved policy: asset acquisition, rescheduling, settlement, debt to equity conversion, SR issue, fees, outsourcing and recovery.",
+  "Taking over a borrower's management or settling dues needs an Independent Advisory Committee review, a Board decision with independent directors and fair notice to the borrower.",
+  "Assets must be realised within five years of acquisition, which the Board can stretch to eight years at most.",
+  "ARCs must invest at least 15% of the sellers' share or 2.5% of each SR class, get SRs rated by a CRA and declare NAV regularly.",
+  "A Fair Practices Code, a recovery agent code, grievance redressal and no recovery calls before 8 a.m. or after 7 p.m. protect borrowers.",
+  "Governance rules cover an independent chair, MD tenure and age limits, an Audit Committee and a Nomination and Remuneration Committee."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Keep NOF of ₹300 crore",
+   "plain": "Hold net owned funds of at least ₹300 crore at all times. ARCs that existed on October 11, 2022 need ₹200 crore by March 31, 2024 and ₹300 crore by March 31, 2026.",
+   "paras": [
+    "4(1)"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "Net Owned Fund (NOF) for ARCs shall be minimum Rs.300 crore on an ongoing basis with effect from October 11, 2022."
+  },
+  {
+   "title": "Stick to permitted business",
+   "plain": "Do only securitisation, asset reconstruction and the functions allowed under Section 10 of the SARFAESI Act.",
+   "paras": [
+    "5(i)"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "An ARC shall commence / undertake only the securitisation and asset reconstruction activities and the functions provided for in Section 10 of the Act."
+  },
+  {
+   "title": "Do not take deposits",
+   "plain": "An ARC must not raise money by way of deposits.",
+   "paras": [
+    "5(ii)"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "An ARC shall not raise monies by way of deposit."
+  },
+  {
+   "title": "Start business within six months",
+   "plain": "Begin business within six months of getting the certificate of registration. RBI may extend this up to 12 months on request.",
+   "paras": [
+    "3(iii)(a)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An ARC shall commence business within six months from the date of grant of Certificate of Registration by the Bank"
+  },
+  {
+   "title": "Asset acquisition policy in 90 days",
+   "plain": "Frame a Board-approved Financial Asset Acquisition Policy within 90 days of registration, covering acquisition norms, asset profile, valuation and realisation plans.",
+   "paras": [
+    "6A(1)(i)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Every ARC shall frame with the approval of its Board of Directors, a 'Financial Asset Acquisition Policy', within 90 days of grant of Certificate of Registration"
+  },
+  {
+   "title": "Deviate from policy only with Board nod",
+   "plain": "Any departure from the acquisition or rescheduling policy needs the Board's approval.",
+   "paras": [
+    "6A(1)(iii)",
+    "6B(3)(v)"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "Deviation from the policy should be made only with the approval of the Board of Directors."
+  },
+  {
+   "title": "Seek time for due diligence",
+   "plain": "Before bidding for stressed assets, ask the selling banks for at least two weeks to check the account and its assets.",
+   "paras": [
+    "6A(1)(iv)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Before bidding for the stressed assets, ARCs may seek from the auctioning banks adequate time, not less than two weeks, to conduct a meaningful due diligence of the account by verifying the underlying assets."
+  },
+  {
+   "title": "Buying assets from other ARCs",
+   "plain": "Buy from another ARC only for cash, at a price fair to SR holders, with the seller using the money to redeem SRs and realisation ending within eight years of the first purchase.",
+   "paras": [
+    "6A(2)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The date of redemption of underlying SRs and total period of realisation shall not extend beyond eight years from the date of acquisition of the financial asset by the first ARC."
+  },
+  {
+   "title": "No bilateral buys from sponsors or lenders",
+   "plain": "Do not buy assets one to one from a sponsor bank or FI, a bank or FI that lends to or funds you, or a group entity. Bidding in their transparent auctions is allowed.",
+   "paras": [
+    "6A(3)"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "ARCs shall not acquire financial assets from the following on a bilateral basis, whatever may be the consideration"
+  },
+  {
+   "title": "Expense due diligence costs at once",
+   "plain": "Charge pre-acquisition due diligence costs to profit and loss in the period they arise.",
+   "paras": [
+    "6A(4)"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "Expenses incurred at pre-acquisition stage for performing due diligence etc. for acquiring financial assets from banks/ FIs should be expensed immediately by recognizing the same in the statement of profit and loss for the period in which such costs are incurred."
+  },
+  {
+   "title": "Reverse unrecovered trust expenses",
+   "plain": "Reverse trust set-up costs such as stamp duty if they are not recovered within 180 days of the planning period, or earlier if SRs are downgraded below 50% NAV.",
+   "paras": [
+    "6A(4)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Expenses incurred after acquisition of assets on the formation of the trusts, stamp duty, registration, etc. which are recoverable from the trusts, should be reversed, if these expenses are not realised within 180 days from the planning period or downgrading of SRs"
+  },
+  {
+   "title": "Policy on taking over management",
+   "plain": "Have a Board-approved policy on changing or taking over a borrower's management and tell borrowers about it.",
+   "paras": [
+    "6B(1)(v)(a)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Every ARC shall frame policy guidelines regarding change in or takeover of the management of the business of the borrower, with the approval of its Board of Directors and the borrowers shall be made aware of such policy of the ARC."
+  },
+  {
+   "title": "Conditions for a takeover",
+   "plain": "Take over a borrower's management only if your dues are at least 25% of its total assets and, where there are several secured creditors, holders of at least 60% of outstanding SRs agree.",
+   "paras": [
+    "6B(1)(iii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An ARC may effect change in or takeover of the management of the business of the borrower, where the amount due to it from the borrower is not less than 25% of the total assets owned by the borrower"
+  },
+  {
+   "title": "Advisory committee reviews takeovers",
+   "plain": "An Independent Advisory Committee of technical, finance or legal experts must examine each takeover proposal first.",
+   "paras": [
+    "6B(1)(v)(b)(i)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The change in or takeover of the management of the business of the borrower should be done only after the proposal is examined by an Independent Advisory Committee to be appointed by the ARC consisting of professionals having technical/ finance/ legal background"
+  },
+  {
+   "title": "Board decides with independent directors",
+   "plain": "The Board, with at least two independent directors, weighs the committee's advice and records its decision in the minutes.",
+   "paras": [
+    "6B(1)(v)(b)(ii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The Board of Directors including at least two independent directors of the ARC should deliberate on the recommendations of the Independent Advisory Committee"
+  },
+  {
+   "title": "Record takeover due diligence",
+   "plain": "Do due diligence and record why the borrower defaulted and why a takeover is needed.",
+   "paras": [
+    "6B(1)(v)(b)(iii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The ARC shall carry out due diligence exercise and record the details of the exercise, including the findings on the circumstances which had led to default in repayment of the dues by the borrower and why the decision to change in or takeover of the management of the business of the borrower has become necessary."
+  },
+  {
+   "title": "Give 60 days' notice before takeover",
+   "plain": "Give the borrower 60 days' notice of a planned takeover and invite objections.",
+   "paras": [
+    "6B(1)(vi)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The ARC shall give a notice of 60 days to the borrower indicating its intention to effect change in or takeover of the management of the business of the borrower and calling for objections, if any."
+  },
+  {
+   "title": "Reasoned order within 30 days",
+   "plain": "After the notice period ends, the Board passes a reasoned order within 30 days and sends it to the borrower.",
+   "paras": [
+    "6B(1)(vi)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Board of Directors of ARC shall pass a reasoned order within a period of 30 days from the date of expiry of the notice period, indicating the decision of the ARC regarding the change in or takeover of the management of the business of the borrower, which shall be communicated to the borrower."
+  },
+  {
+   "title": "Report takeovers to RBI",
+   "plain": "Report every case of changing or taking over a borrower's management to RBI.",
+   "paras": [
+    "6B(1)(vii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "ARCs shall report to the Bank all cases where they have taken action to cause change in or takeover of the management of the business of the borrower for realization of its dues from the borrower"
+  },
+  {
+   "title": "No sale or lease of borrower business",
+   "plain": "Do not sell or lease a borrower's business under Section 9(1)(b) until RBI issues guidelines.",
+   "paras": [
+    "6B(2)"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "No ARC shall take the measures specified in Section 9(1)(b) of the Act, until the Bank issues necessary guidelines in this behalf."
+  },
+  {
+   "title": "Policy for rescheduling debts",
+   "plain": "Have a Board-approved policy for rescheduling borrower debts, backed by a sound business plan and cash flows.",
+   "paras": [
+    "6B(3)(i)",
+    "6B(3)(ii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Every ARC shall frame a policy, duly approved by the Board of Directors, laying down the broad parameters for rescheduling of debts due from borrowers"
+  },
+  {
+   "title": "Sign the inter-creditor agreement",
+   "plain": "Where a resolution plan is under way under the June 7, 2019 framework, sign the inter-creditor agreement and follow it.",
+   "paras": [
+    "6B(3)(vi)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "ARCs shall also sign the inter-creditor agreement (ICA) and adhere to all its provisions."
+  },
+  {
+   "title": "60% consent to enforce security",
+   "plain": "Get consent of secured creditors holding at least 60% of the borrower's dues before enforcing security interest.",
+   "paras": [
+    "6B(4)(i)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "ARCs are required to obtain, for the purpose of enforcement of security interest, the consent of secured creditors holding not less than 60% of the amount outstanding to a borrower"
+  },
+  {
+   "title": "Buy secured assets only at public auction",
+   "plain": "When selling secured assets under Section 13(4), buy them yourself only through a public auction.",
+   "paras": [
+    "6B(4)(ii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "a ARC may itself acquire the secured assets, either for its own use or for resale, only if the sale is conducted through a public auction."
+  },
+  {
+   "title": "Settlements go through the advisory committee",
+   "plain": "Settle a borrower's dues only after the Independent Advisory Committee examines the proposal.",
+   "paras": [
+    "6B(5)(i)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Settlement of dues with the borrower shall be done only after the proposal is examined by the IAC"
+  },
+  {
+   "title": "Record settlement rationale",
+   "plain": "The Board, with two independent directors, records its settlement decision and detailed reasons in the minutes.",
+   "paras": [
+    "6B(5)(ii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "the decision, along with detailed rationale, shall be specifically recorded in the minutes of the Board meeting."
+  },
+  {
+   "title": "Settle only as a last resort",
+   "plain": "Settle only after trying every way to recover and when no further recovery is likely.",
+   "paras": [
+    "6B(5)(iii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Settlement with the borrower should be done only after all possible steps to recover the dues have been taken and there are no further prospects of recovering the debt."
+  },
+  {
+   "title": "Settlement value floor",
+   "plain": "The present value of a settlement should usually be at least the realisable value of the security, and big gaps from the acquisition valuation must be explained.",
+   "paras": [
+    "6B(5)(iv)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The Net Present Value (NPV) of the settlement amount should generally be not less than the realizable value of securities."
+  },
+  {
+   "title": "Board-approved settlement policy",
+   "plain": "Have a Board-approved settlement policy that follows this framework, preferring lump sum payments.",
+   "paras": [
+    "6B(5)(v)",
+    "6B(5)(vi)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "ARCs shall frame a Board-approved policy based on the above-mentioned framework."
+  },
+  {
+   "title": "Policy for debt to equity conversion",
+   "plain": "Have a Board-approved policy for converting borrower debt into shares.",
+   "paras": [
+    "6B(6)(i)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Every ARC shall frame a policy, duly approved by the Board of Directors, laying down the broad parameters for conversion of debt into shares of the borrower company"
+  },
+  {
+   "title": "Cap equity holding at 26%",
+   "plain": "After converting debt, hold no more than 26% of the borrower's equity, unless you meet the exemption conditions on NOF, independent directors and policy.",
+   "paras": [
+    "6B(6)"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The shareholding of the ARC shall not exceed 26% of the post converted equity of the company under reconstruction."
+  },
+  {
+   "title": "Value converted shares monthly",
+   "plain": "ARCs using the exemption must mark converted shares to market at least once a month.",
+   "paras": [
+    "6B(6)(a)"
+   ],
+   "due": "Monthly",
+   "priority": "Medium",
+   "quote": "The equity shares acquired under the scheme shall be periodically valued and marked to market. The frequency of valuation shall be at least once in a month."
+  },
+  {
+   "title": "Realise assets within five years",
+   "plain": "Set a realisation policy so each asset is realised within five years of acquisition.",
+   "paras": [
+    "6C(ii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "ARC shall formulate the policy for realisation of financial assets under which the period for realisation shall not exceed five years from the date of acquisition of the financial asset concerned."
+  },
+  {
+   "title": "Board may extend to eight years",
+   "plain": "The Board may extend the realisation period, but never beyond eight years from acquisition.",
+   "paras": [
+    "6C(iii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The Board of Directors of the ARC may increase the period for realisation of financial assets so that the total period for realisation shall not exceed eight years from the date of acquisition of financial assets concerned."
+  },
+  {
+   "title": "Board sets realisation steps",
+   "plain": "The Board lays down the steps to realise assets within the allowed time.",
+   "paras": [
+    "6C(v)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The Board of Directors of the ARC shall specify the steps that will be taken by the ARC to realise the financial assets within the time frame referred to in clause (ii) or (iii) above as the case may be."
+  },
+  {
+   "title": "Issue SRs only to QBs via trusts",
+   "plain": "Issue SRs through trusts you manage, only to qualified buyers, and allow transfers only to other qualified buyers.",
+   "paras": [
+    "7(1)"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The trusts shall issue SRs only to QBs; and hold and administer the financial assets for the benefit of the QBs"
+  },
+  {
+   "title": "Policy before issuing SRs",
+   "plain": "Frame a Board-approved policy for issuing SRs under each scheme before issuing them.",
+   "paras": [
+    "7(1)(iii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The ARC proposing to issue SRs, shall, prior to such an issue, formulate a policy, duly approved by the Board of Directors, providing for issue of SRs under each scheme formulated by the trust"
+  },
+  {
+   "title": "Invest in your own SRs",
+   "plain": "Hold at least 15% of the sellers' investment or 2.5% of SRs issued, whichever is higher, in each SR class until all are redeemed.",
+   "paras": [
+    "7(2)"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "ARCs shall, by transferring funds, invest in the SRs at a minimum of either 15% of the transferors’ investment in the SRs or 2.5% of the total SRs issued, whichever is higher, of each class of SRs issued by them under each scheme on an ongoing basis till the redemption of all the SRs issued under such scheme."
+  },
+  {
+   "title": "Cap restructuring funds at 25%",
+   "plain": "ARCs with over ₹500 crore of assets may use up to 25% of scheme funds for restructuring, disclosed upfront and accounted separately.",
+   "paras": [
+    "7(3)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The extent of funds that shall be utilized for reconstruction purpose should not be more than 25% of the funds raised under the scheme in terms of Section 7(2) of the Act."
+  },
+  {
+   "title": "Disclose in the offer document",
+   "plain": "Make the disclosures listed in the Annex in every SR offer document.",
+   "paras": [
+    "7(4)",
+    "Annex (1)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Every ARC intending to issue SRs shall make disclosures in the offer document as prescribed by the Bank from time to time."
+  },
+  {
+   "title": "Quarterly updates to SR investors",
+   "plain": "Each quarter, disclose defaults, prepayments, losses, rating changes, pool changes and collections.",
+   "paras": [
+    "Annex (2)"
+   ],
+   "due": "Quarterly",
+   "priority": "Medium",
+   "quote": "Defaults, prepayments, losses, if any, during the quarter"
+  },
+  {
+   "title": "Keep capital at 15%",
+   "plain": "Maintain capital of at least 15% of risk weighted assets at all times.",
+   "paras": [
+    "8(1)"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "Every ARC shall maintain, on an ongoing basis, a capital adequacy ratio, which shall not be less than fifteen percent of its total risk weighted assets."
+  },
+  {
+   "title": "Deploy surplus funds safely",
+   "plain": "Park surplus funds under a Board policy in government securities and deposits with banks, SIDBI, NABARD or other entities RBI allows.",
+   "paras": [
+    "9(ii)"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "The ARC may deploy any surplus funds available with it, in terms of a policy framed in this regard by its Board of Directors, in Government securities and deposits with scheduled commercial banks, Small Industries Development Bank of India, National Bank for Agriculture and Rural Development or such other entity as may be specified by the Bank from time to time"
+  },
+  {
+   "title": "Cap short-term instruments at 10% of NOF",
+   "plain": "Investments in money market funds, CDs and AA- or better short-term paper are capped at 10% of NOF under a Board policy.",
+   "paras": [
+    "9(ii)"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "Maximum investment in such instruments is capped at 10% of the NOF of the ARC."
+  },
+  {
+   "title": "Property for own use up to 10%",
+   "plain": "Invest in land or buildings only for own use, up to 10% of owned fund, or when acquired in settling claims.",
+   "paras": [
+    "9(iii)"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "Provided that the restriction shall not apply to investment by ARC in land and buildings for its own use up to 10% of its owned fund"
+  },
+  {
+   "title": "Sell acquired property within five years",
+   "plain": "Dispose of land or buildings acquired while enforcing security within five years, unless RBI allows longer.",
+   "paras": [
+    "9(iii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Provided further that any land and / or building acquired by ARC in the ordinary course of its business of reconstruction of assets while enforcing its security interest, shall be disposed of within a period of five years from the date of such acquisition"
+  },
+  {
+   "title": "Close accounts on March 31",
+   "plain": "Prepare the balance sheet and profit and loss account as on March 31 every year.",
+   "paras": [
+    "10"
+   ],
+   "due": "Every year",
+   "priority": "Medium",
+   "quote": "Every ARC shall prepare its balance sheet and profit and loss account as on March 31 every year."
+  },
+  {
+   "title": "Classify assets as standard or NPA",
+   "plain": "Classify assets in own books as standard or NPA, and NPAs as sub-standard, doubtful or loss.",
+   "paras": [
+    "11(1)"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "Every ARC shall, after taking into account the degree of well-defined credit weaknesses and extent of dependence on collateral security for realisation, classify the assets"
+  },
+  {
+   "title": "Upgrade rescheduled assets after a year",
+   "plain": "A renegotiated standard asset becomes sub-standard and can be upgraded only after 12 months of good performance.",
+   "paras": [
+    "11(2)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The asset may be upgraded as a standard asset only after satisfactory performance for a period of twelve months as per the renegotiated / rescheduled terms."
+  },
+  {
+   "title": "Provide for NPAs",
+   "plain": "Provide 10% on sub-standard assets, 100% of the unsecured part plus 50% of the rest on doubtful assets, and write off loss assets.",
+   "paras": [
+    "11(3)"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "Every ARC shall make provision against NPAs"
+  },
+  {
+   "title": "Provide for SR depreciation",
+   "plain": "Treat SRs as available for sale, provide for net depreciation and ignore net appreciation.",
+   "paras": [
+    "12(i)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Net depreciation, if any shall be provided for. Net Appreciation, if any should be ignored."
+  },
+  {
+   "title": "Book SR yield only after redemption",
+   "plain": "Recognise yield and upside income on SRs only after their principal is fully redeemed.",
+   "paras": [
+    "13(i)",
+    "13(ii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Upside income should be recognized only after full redemption of SRs."
+  },
+  {
+   "title": "Realise management fees in 180 days",
+   "plain": "Base management fees on NAV, realise them within 180 days, and reverse unrealised fees or when NAV falls below 50%.",
+   "paras": [
+    "13(iii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Management fees recognized after the planning period should be realized within 180 days from the date of recognition. Unrealised Management fees should be reversed thereafter."
+  },
+  {
+   "title": "Book NPA income only when received",
+   "plain": "Recognise interest and charges on NPAs only when actually received, and reverse earlier unrealised income.",
+   "paras": [
+    "13(vi)"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "Interest and any other charges in respect of all the NPAs shall be recognised only when they are actually realised."
+  },
+  {
+   "title": "Annex disclosure schedules",
+   "plain": "Attach schedules to the balance sheet on assets bought, realised and outstanding, SRs redeemed, related parties and property acquired.",
+   "paras": [
+    "14(1)"
+   ],
+   "due": "Every year",
+   "priority": "Medium",
+   "quote": "Every ARC shall, in addition to the requirements of Schedule III of the Companies Act, 2013, prepare the following schedules and annex them to its balance sheet"
+  },
+  {
+   "title": "Disclose accounting departures",
+   "plain": "Where an accounting policy departs from RBI norms, disclose it with reasons and its financial effect.",
+   "paras": [
+    "14(2)(ii)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "the particulars of departures shall be disclosed together with the reasons therefor and the financial impact on account thereof"
+  },
+  {
+   "title": "Keep an internal control system",
+   "plain": "Run an internal control system that checks asset acquisition and reconstruction work regularly.",
+   "paras": [
+    "15"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "Every ARC shall put in place an effective Internal Control System providing for periodical checks and review of the asset acquisition procedures and asset reconstruction measures followed by the company and matters related thereto."
+  },
+  {
+   "title": "File audited balance sheet",
+   "plain": "Send the audited balance sheet with directors' and auditors' reports to RBI's regional supervision office within a month of the AGM.",
+   "paras": [
+    "18"
+   ],
+   "due": "Every year",
+   "priority": "Medium",
+   "quote": "All the ARCs were advised to furnish a copy of audited balance sheet along with the Directors' Report / Auditors' Report every year within one month from the date of Annual General Body Meeting, in which the audited accounts are adopted, to the Regional Office of the Department of Supervision of the Bank under whose jurisdiction it is registered."
+  },
+  {
+   "title": "Join a credit information company",
+   "plain": "Become a member of at least one credit information company and share accurate borrower data.",
+   "paras": [
+    "19(1)",
+    "19(2)"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "Every ARC shall become a member of at least one credit information company (CIC) which has obtained certificate of registration from the Bank in terms of Section 5 of the Credit Information Companies (Regulation) Act, 2005."
+  },
+  {
+   "title": "Report wilful defaulters quarterly",
+   "plain": "Send the list of wilful defaulters to your CIC as at the end of each quarter.",
+   "paras": [
+    "19(3)"
+   ],
+   "due": "Quarterly",
+   "priority": "Medium",
+   "quote": "ARCs should submit the list of wilful defaulters as at end of March, June, September and December every year to the CIC of which it is a member."
+  },
+  {
+   "title": "Publish suit-filed wilful defaulters",
+   "plain": "Put the list of suit-filed wilful defaulter accounts on your website.",
+   "paras": [
+    "19(4)"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "Every ARC shall place on its website the list of suit-filed accounts of wilful defaulters."
+  },
+  {
+   "title": "Register with the Central Registry",
+   "plain": "File records of all securitisation, reconstruction and security interest transactions with the Central Registry.",
+   "paras": [
+    "20"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "ARCs shall file and register the records of all transactions related to securitisation, reconstruction of financial assets and creation of security interest, if any, with Central Registry."
+  },
+  {
+   "title": "Report errant professionals to IBA",
+   "plain": "Report chartered accountants, advocates and valuers who commit serious irregularities to IBA, after giving them a month to explain.",
+   "paras": [
+    "22"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The ARCs shall report to IBA the details of Chartered Accountants, Advocates and Valuers (who have committed serious irregularities in the course of rendering their professional services) for including in the IBA database of Third Party Entities involved in fraud."
+  },
+  {
+   "title": "RBI approval for major share transfers",
+   "plain": "Get RBI's prior approval for share changes that add or remove a sponsor, or a sponsor transferring 10% or more within five years of registration.",
+   "paras": [
+    "23"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "ARCs shall obtain prior approval of Reserve Bank only for transfers that result in substantial change in management"
+  },
+  {
+   "title": "Adopt a Fair Practices Code",
+   "plain": "Have a Board-approved Fair Practices Code, follow it and put it in the public domain.",
+   "paras": [
+    "25"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "In order to achieve the highest standards of transparency and fairness in dealing with stakeholders, ARCs are advised to put in place Fair Practices Code (FPC) duly approved by their Board."
+  },
+  {
+   "title": "Sell secured assets by open auction",
+   "plain": "Invite bids publicly so as many buyers as possible can take part when selling secured assets.",
+   "paras": [
+    "25(2)(i)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "invitation for participation in auction shall be publicly solicited"
+  },
+  {
+   "title": "Check buyers under IBC Section 29A",
+   "plain": "Make sure prospective buyers are not barred under Section 29A of the IBC.",
+   "paras": [
+    "25(2)(iii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "the ARCs shall ensure compliance with Section 29A of Insolvency and Bankruptcy Code, 2016 in dealing with prospective buyers."
+  },
+  {
+   "title": "Release securities on repayment",
+   "plain": "Release all securities once dues are paid, and give notice with full details if you keep them for another claim.",
+   "paras": [
+    "25(3)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "ARCs shall release all securities on repayment of dues or on realisation of the outstanding amount of loan, subject to any legitimate right or lien for any other claim they may have against the borrower."
+  },
+  {
+   "title": "Policy on management fees",
+   "plain": "Have a transparent Board-approved policy on fees, expenses and incentives claimed from trusts, with a cap on fees.",
+   "paras": [
+    "25(4)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "ARCs shall put in place Board approved policy on the management fee, expenses and incentives, if any, claimed from trusts under their management."
+  },
+  {
+   "title": "Fees only from recoveries",
+   "plain": "Charge management fees and incentives only out of recoveries from the underlying assets.",
+   "paras": [
+    "25(4)"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "Any management fee/ incentives charged towards the asset reconstruction or securitisation activity shall come only from the recovery effected from the underlying financial assets."
+  },
+  {
+   "title": "Board-approved outsourcing policy",
+   "plain": "Have a Board-approved outsourcing policy covering activity and vendor selection and monitoring.",
+   "paras": [
+    "25(5)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "ARCs intending to outsource any of their activity shall put in place a comprehensive outsourcing policy, approved by the Board"
+  },
+  {
+   "title": "Code of conduct for recovery agents",
+   "plain": "Have a Board-approved code for recovery agents and get each agent's undertaking to follow it.",
+   "paras": [
+    "25(6)(i)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "ARCs shall put in place a Board approved Code of Conduct for Recovery Agents and obtain their undertaking to abide by that Code."
+  },
+  {
+   "title": "No harassment in recovery",
+   "plain": "Neither you nor your agents may intimidate or harass anyone, verbally or physically, while collecting dues.",
+   "paras": [
+    "25(6)(iv)"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "ARCs shall ensure that they or their agents do not resort to intimidation or harassment of any kind, either verbal or physical, against any person in their debt collection efforts"
+  },
+  {
+   "title": "No recovery calls before 8 a.m. or after 7 p.m.",
+   "plain": "Do not call borrowers about overdue loans before 8 a.m. or after 7 p.m., or call them persistently.",
+   "paras": [
+    "25(6)(iv)"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "calling the borrower before 8:00 a.m. and after 7:00 p.m. for recovery of overdue loans"
+  },
+  {
+   "title": "Set up grievance redressal",
+   "plain": "Set up grievance redressal and name the grievance officer with contact details in letters to borrowers.",
+   "paras": [
+    "25(7)"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The name and contact number of designated grievance redressal officer of the ARC should be mentioned in the communication with the borrowers."
+  },
+  {
+   "title": "Keep business information confidential",
+   "plain": "Keep information gained in business confidential, except where law, public duty or the borrower's consent allows sharing.",
+   "paras": [
+    "25(8)"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "ARCs shall keep the information, they come to acquire in course of their business, strictly confidential"
+  },
+  {
+   "title": "Board reviews code compliance",
+   "plain": "The Board reviews compliance with the Fair Practices Code from time to time.",
+   "paras": [
+    "25(9)"
+   ],
+   "due": "Periodically",
+   "priority": "Low",
+   "quote": "Compliance with FPC shall be subject to periodic review by the Board."
+  },
+  {
+   "title": "Independent chair for the Board",
+   "plain": "The Board chair must be an independent director. Quorum is one third or three directors, with at least half of those present independent.",
+   "paras": [
+    "26(1)(i)"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The Chair of the Board shall be an independent director."
+  },
+  {
+   "title": "Limit MD and CEO tenure",
+   "plain": "MDs, CEOs and whole-time directors serve up to five years per term and 15 years in a row, then need a three-year gap.",
+   "paras": [
+    "26(1)(ii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "the post of the MD/ CEO or WTD shall not be held by the same incumbent for more than fifteen years continuously."
+  },
+  {
+   "title": "Retire executives at 70",
+   "plain": "No MD, CEO or whole-time director may continue beyond 70.",
+   "paras": [
+    "26(1)(iii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "No person shall continue as MD/ CEO or WTD beyond the age of 70 years."
+  },
+  {
+   "title": "Review executive performance yearly",
+   "plain": "The Board reviews the performance of the MD, CEO and whole-time directors every year.",
+   "paras": [
+    "26(1)(iv)"
+   ],
+   "due": "Annually",
+   "priority": "Low",
+   "quote": "The performance of MD/ CEO and WTD shall be reviewed by the Board annually."
+  },
+  {
+   "title": "Run an Audit Committee",
+   "plain": "Set up an Audit Committee of non-executive directors, chaired by an independent director, meeting at least quarterly.",
+   "paras": [
+    "26(2)(i)"
+   ],
+   "due": "At least quarterly",
+   "priority": "High",
+   "quote": "The Audit Committee shall meet at least once in a quarter with a quorum of three members."
+  },
+  {
+   "title": "Nomination and Remuneration Committee",
+   "plain": "Set up a Nomination and Remuneration Committee that also checks fit and proper status of directors and sponsors.",
+   "paras": [
+    "26(2)(ii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "ARCs shall constitute a Nomination and Remuneration Committee of the Board, which shall have the same powers, functions and duties as laid down in Section 178 of the Companies Act, 2013."
+  },
+  {
+   "title": "Meet governance rules by April 10, 2023",
+   "plain": "ARCs not meeting the Board and committee rules on October 11, 2022 had to comply by April 10, 2023.",
+   "paras": [
+    "26(3)"
+   ],
+   "due": "2023-04-10",
+   "priority": "Medium",
+   "quote": "ARCs that were not in compliance with the guidelines prescribed at paragraphs 26 (1) and (2) above as on October 11, 2022, are required to comply with these guidelines latest by April 10, 2023."
+  },
+  {
+   "title": "Check directors are fit and proper",
+   "plain": "Do due diligence on each director and MD or CEO and get the Appendix I declaration. RBI must approve the appointment first.",
+   "paras": [
+    "26(4)(i)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "ARCs shall undertake due diligence to determine the suitability of the person for the post, based upon track record, integrity and other ‘fit and proper’ criteria."
+  },
+  {
+   "title": "Annual director declarations",
+   "plain": "Collect updated declarations from directors and the MD or CEO as on March 31 each year.",
+   "paras": [
+    "26(4)(ii)"
+   ],
+   "due": "Every year",
+   "priority": "Medium",
+   "quote": "with updated information shall be obtained from the directors/ MD/ CEO on an annual basis, as on March 31 of each year."
+  },
+  {
+   "title": "Directors sign a deed of covenant",
+   "plain": "Have each director sign the Appendix II covenant on joining and keep it for RBI.",
+   "paras": [
+    "26(4)(iii)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The ARC shall require the directors to execute a covenant"
+  },
+  {
+   "title": "₹1,000 crore NOF to act under IBC",
+   "plain": "Act as a resolution applicant under the IBC only with NOF of ₹1,000 crore, a Board policy and a committee of mostly independent directors.",
+   "paras": [
+    "27(i)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The ARC has a minimum NOF of ₹1,000 crore."
+  },
+  {
+   "title": "Exit IBC control within five years",
+   "plain": "Do not keep significant influence or control over a corporate debtor beyond five years after the resolution plan's approval.",
+   "paras": [
+    "27(v)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "the ARCs shall not retain any significant influence or control over the corporate debtor after five years from the date of approval of the resolution plan by the Adjudicating Authority under IBC."
+  },
+  {
+   "title": "Disclose IBC plan status quarterly",
+   "plain": "Disclose the status of approved IBC resolution plans every quarter in the financial statements.",
+   "paras": [
+    "27(vii)"
+   ],
+   "due": "Quarterly",
+   "priority": "Medium",
+   "quote": "The ARC shall disclose the implementation status of the resolution plans approved by the Adjudicating Authority on a quarterly basis in their financial statements."
+  },
+  {
+   "title": "Rate SRs twice a year",
+   "plain": "Get SRs rated within six months of acquisition, then reviewed as on June 30 and December 31, and declare NAV at once.",
+   "paras": [
+    "Guidance Note (2)(vi)"
+   ],
+   "due": "Every half year",
+   "priority": "High",
+   "quote": "ARCs will get the rating/ grading of SRs reviewed from a registered CRA as on June 30, and December 31 every year and declare the NAV of SRs forthwith"
+  },
+  {
+   "title": "Keep a rating agency for six cycles",
+   "plain": "Keep the same credit rating agency for at least six half-yearly cycles, and disclose the reason if you change.",
+   "paras": [
+    "Guidance Note (2)(vi)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "ARCs shall retain a CRA for at least 6 rating cycles (of half year each)."
+  },
+  {
+   "title": "Avoid poorly documented loans",
+   "plain": "Avoid buying loans that lack proper documents.",
+   "paras": [
+    "Guidance Note (1)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Loans not backed by proper documentation should be avoided."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "An ARC that misses a step on the NOF glide path faces supervisory action, including a ban on new business until it reaches the required NOF.",
+   "paras": [
+    "4(1)"
+   ]
+  },
+  {
+   "text": "An ARC that keeps significant influence or control over a corporate debtor beyond five years cannot submit fresh resolution plans under the IBC.",
+   "paras": [
+    "27(v)"
+   ]
+  }
+ ]
+}

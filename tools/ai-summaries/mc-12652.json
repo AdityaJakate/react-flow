@@ -1,0 +1,197 @@
+{
+ "code": "mc-12652",
+ "summary": [
+  "This master circular of April 1, 2024 consolidates the Basel III capital rules for scheduled banks, with the full text in a 328-page attachment. RBI's page now marks it as withdrawn.",
+  "Banks keep total capital of at least 9% of risk weighted assets, Common Equity Tier 1 of at least 5.5% and Tier 1 of at least 7%, on an ongoing basis.",
+  "Additional Tier 1 counts up to 1.5% and Tier 2 up to 2% within the minimums, and a capital conservation buffer of 2.5% in Common Equity Tier 1 comes on top, for 11.5% in all.",
+  "Capital adequacy applies both at group level and at the standalone level, with banking and financial subsidiaries fully consolidated and insurance and non-financial ones left out.",
+  "Investments in insurance and non-financial subsidiaries are deducted, and any capital shortfall in an unconsolidated entity is deducted from Common Equity Tier 1.",
+  "A wholly owned subsidiary set up in India by a bank from abroad meets Basel III from entry, with a 10% minimum ratio for its first three years.",
+  "Some bank types follow their own licensing guidelines for capital adequacy instead of this circular."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Hold 9% minimum CRAR",
+   "plain": "Keep Pillar 1 capital to risk weighted assets of at least 9% at all times, apart from buffers.",
+   "paras": [
+    "4.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Banks shall maintain a minimum Pillar 1 Capital to Risk-weighted Assets Ratio (CRAR) of 9% on an on-going basis"
+  },
+  {
+   "title": "Compute ratios the set way",
+   "plain": "Compute Common Equity Tier 1, Tier 1 and total capital ratios over credit, market and operational risk weighted assets.",
+   "paras": [
+    "4.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank should compute Basel III capital ratios in the following manner"
+  },
+  {
+   "title": "Keep 9% minimum total capital",
+   "plain": "Scheduled banks keep minimum total capital of 9% of risk weighted assets.",
+   "paras": [
+    "4.2.2(i)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "scheduled commercial banks operating in India shall maintain a minimum total capital (MTC) of 9% of total risk weighted assets (RWAs)"
+  },
+  {
+   "title": "Keep 5.5% Common Equity Tier 1",
+   "plain": "Common Equity Tier 1 capital stays at 5.5% or more of risk weighted assets.",
+   "paras": [
+    "4.2.2(ii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Common Equity Tier 1 (CET1) capital must be at least 5.5% of risk-weighted assets (RWAs) i.e., for credit risk + market risk + operational risk on an ongoing basis."
+  },
+  {
+   "title": "Keep 7% Tier 1",
+   "plain": "Tier 1 capital stays at 7% or more of risk weighted assets.",
+   "paras": [
+    "4.2.2(iii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Tier 1 capital must be at least 7% of RWAs on an ongoing basis."
+  },
+  {
+   "title": "Cap Additional Tier 1 at 1.5%",
+   "plain": "Within minimum Tier 1, count Additional Tier 1 up to 1.5% of risk weighted assets.",
+   "paras": [
+    "4.2.2(iii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Additional Tier 1 capital can be admitted maximum at 1.5% of RWAs."
+  },
+  {
+   "title": "Keep 9% total capital",
+   "plain": "Tier 1 plus Tier 2 capital stays at 9% or more of risk weighted assets.",
+   "paras": [
+    "4.2.2(iv)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Total Capital (Tier 1 Capital plus Tier 2 Capital) must be at least 9% of RWAs on an ongoing basis."
+  },
+  {
+   "title": "Cap Tier 2 at 2%",
+   "plain": "Within the 9% minimum, count Tier 2 capital up to 2%.",
+   "paras": [
+    "4.2.2(iv)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Tier 2 capital can be admitted maximum up to 2%."
+  },
+  {
+   "title": "Use excess Additional Tier 1",
+   "plain": "Once Common Equity Tier 1 and Tier 1 minimums are met, extra Additional Tier 1 can count toward 9%.",
+   "paras": [
+    "4.2.2(v)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "then the excess Additional Tier 1 capital can be admitted for compliance with the minimum CRAR of 9% of RWAs."
+  },
+  {
+   "title": "Hold 2.5% conservation buffer",
+   "plain": "Hold a capital conservation buffer of 2.5% of risk weighted assets in Common Equity Tier 1.",
+   "paras": [
+    "4.2.2(vi)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "banks are also required to maintain a capital conservation buffer (CCB) of 2.5% of RWAs"
+  },
+  {
+   "title": "Subsidiary meets Basel III from entry",
+   "plain": "A wholly owned subsidiary of a bank from abroad meets Basel III continuously from entry or conversion.",
+   "paras": [
+    "3.3"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The WOS shall meet the Basel III requirements on a continuous basis from the time of its entry / conversion."
+  },
+  {
+   "title": "Subsidiary holds 10% for three years",
+   "plain": "Such a subsidiary keeps a 10% minimum ratio for its first three years.",
+   "paras": [
+    "3.3"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "WOS shall, however, maintain a minimum capital adequacy ratio, on a continuous basis for an initial period of three years from the commencement of its operations, at 10 per cent."
+  },
+  {
+   "title": "Consolidate financial subsidiaries",
+   "plain": "Fully consolidate banking and financial subsidiaries, other than insurance and non-financial ones, for capital adequacy.",
+   "paras": [
+    "3.4.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "All banking and other financial subsidiaries except subsidiaries engaged in insurance and any non-financial activities (both regulated and unregulated) should be fully consolidated for the purpose of capital adequacy."
+  },
+  {
+   "title": "Deduct insurance subsidiary investments",
+   "plain": "Deduct capital investments in insurance and non-financial subsidiaries from group capital.",
+   "paras": [
+    "3.4.2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The equity and other regulatory capital investments in the insurance and non-financial subsidiaries will be deducted from consolidated regulatory capital of the group."
+  },
+  {
+   "title": "Apply adjustments at group level",
+   "plain": "Make all regulatory adjustments to the banking group's consolidated capital.",
+   "paras": [
+    "3.4.3"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "All regulatory adjustments indicated in paragraph 4.4 are required to be made to the consolidated capital of the banking group as indicated therein."
+  },
+  {
+   "title": "Make sure unconsolidated entities meet capital",
+   "plain": "Make sure majority owned financial entities left out of consolidation meet their own capital needs.",
+   "paras": [
+    "3.4.5"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Banks should ensure that majority owned financial entities that are not consolidated for capital purposes and for which the investment in equity and other instruments eligible for regulatory capital status is deducted, meet their respective regulatory capital requirements."
+  },
+  {
+   "title": "Deduct shortfalls from equity capital",
+   "plain": "Deduct any capital shortfall in an unconsolidated entity, such as an insurance subsidiary, from Common Equity Tier 1.",
+   "paras": [
+    "3.4.5",
+    "3.5.2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "In case of any shortfall in the regulatory capital requirements in the unconsolidated entity (e.g., insurance subsidiary), the shortfall shall be fully deducted from the Common Equity Tier 1 capital."
+  },
+  {
+   "title": "Deduct subsidiary capital at solo level",
+   "plain": "At solo level, deduct investments in consolidated subsidiaries' capital instruments from the bank's matching capital.",
+   "paras": [
+    "3.5.1"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In addition, investments in the capital instruments of the subsidiaries, which are consolidated in the consolidated financial statements of the group, shall be deducted from the corresponding capital instruments issued by the bank."
+  }
+ ],
+ "penalties": []
+}

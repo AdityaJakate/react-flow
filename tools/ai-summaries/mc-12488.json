@@ -1,0 +1,335 @@
+{
+ "code": "mc-12488",
+ "summary": [
+  "This master circular of April 11, 2023 gathers the housing loan rules for co-operative banks issued till that date. It adds no new instructions, and RBI's page now marks it as withdrawn.",
+  "Individual housing loans are capped at ₹60 lakh per borrower for Tier 1 banks and ₹140 lakh for Tier 2 to 4 banks, within single borrower exposure limits.",
+  "Housing, real estate and commercial real estate loans together can be at most 10% of total assets, plus another 5% for priority sector home loans to individuals.",
+  "Floating rate home loans carry no foreclosure charges, and penal interest must follow a transparent policy approved by the Board.",
+  "Loans run for at most 20 years, disbursal must follow construction stages, and land purchase by builders cannot be financed.",
+  "Before lending, the bank must check documents independently and make sure the building is authorised, following the Delhi High Court procedure in Annex 2."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Board approval for housing loan terms",
+   "plain": "Decide eligible borrowers, margins and housing loans with Board approval, based on the borrower's ability to repay.",
+   "paras": [
+    "4.1"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "UCBs, based on their commercial judgment and other prudential business considerations, with the approval of their Board of Directors, are free to identify the eligible borrowers, decide margins and grant housing loans depending upon the repaying capacity of borrowers."
+  },
+  {
+   "title": "Keep within housing loan ceilings",
+   "plain": "Keep individual housing loans within ₹60 lakh per borrower for a Tier 1 bank and ₹140 lakh for Tier 2 to 4 banks.",
+   "paras": [
+    "4.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "are permitted to extend individual housing loans upto a maximum of ₹60 lakh per individual borrower and UCBs categorized in Tier-2 to 4 can extend individual housing loans up to a maximum of ₹140.00 lakh per individual borrower subject to extant prudential exposure limits."
+  },
+  {
+   "title": "Single and group borrower limits",
+   "plain": "Keep exposure to one borrower within 15% and to a connected group within 25% of tier-I capital.",
+   "paras": [
+    "4.1"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The prudential exposure limits for UCBs for a single borrower/party and a group of connected borrowers/parties shall be 15 per cent and 25 per cent, respectively, of their tier-I capital."
+  },
+  {
+   "title": "Board sets housing loan interest rates",
+   "plain": "Set housing loan interest rates with Board approval, considering size, risk and other factors.",
+   "paras": [
+    "4.2 A"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Banks may, with the approval of their Boards, determine the rate of interest, keeping in view the size of accommodation, degree of risk and other relevant considerations."
+  },
+  {
+   "title": "No foreclosure charges on floating home loans",
+   "plain": "Do not charge foreclosure or prepayment penalties on floating rate home loans.",
+   "paras": [
+    "4.2 B"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "With effect from June 26, 2012 it has been decided that UCBs will not be permitted to charge foreclosure charges / prepayment penalties in home loans extended on floating interest rate basis."
+  },
+  {
+   "title": "Board policy on penal interest",
+   "plain": "Have a transparent, Board-approved policy for penal interest on defaults or missing financial statements, with fairness to borrowers.",
+   "paras": [
+    "4.3"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Banks may formulate, with the approval of their Boards, transparent policy for charging penal interest rates to be levied for reasons such as default in repayment, non-submission of financial statements, etc."
+  },
+  {
+   "title": "Secure housing loans properly",
+   "plain": "Secure housing loans by mortgage, government guarantee or both, or other adequate security where that is not possible.",
+   "paras": [
+    "4.4"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Where this is not feasible, banks may accept security of adequate value in the form of LIC policies, Government Promissory Notes, shares / debentures, gold ornaments or such other security as they deem appropriate."
+  },
+  {
+   "title": "Housing loans up to 20 years",
+   "plain": "Keep housing loan repayment within 20 years, including any moratorium.",
+   "paras": [
+    "4.5"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Housing loans may be repayable within a maximum period of 20 years, including moratorium or repayment holiday."
+  },
+  {
+   "title": "Limit the repayment holiday",
+   "plain": "A moratorium can run until construction ends or 18 months from first disbursal, whichever is earlier.",
+   "paras": [
+    "4.5"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "18 months from the date of disbursement of first instalment of the loan, whichever is earlier."
+  },
+  {
+   "title": "Set realistic instalments",
+   "plain": "Fix instalments realistically based on the borrower's ability to repay.",
+   "paras": [
+    "4.6"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The instalments should be fixed on a realistic basis taking into account the repaying capacity of the borrower."
+  },
+  {
+   "title": "10% cap on housing and real estate",
+   "plain": "Keep housing, real estate and commercial real estate loans within 10% of total assets.",
+   "paras": [
+    "4.7.1"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The exposure of UCBs to housing, real estate and commercial real estate loans would be limited to 10 per cent of their total assets."
+  },
+  {
+   "title": "Extra 5% for priority home loans",
+   "plain": "Go up to a further 5% of total assets only for housing loans to individuals that qualify as priority sector.",
+   "paras": [
+    "4.7.1"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The above ceiling of 10 per cent of total assets can be exceeded by an additional limit of 5 per cent of total assets for the purpose of grant of housing loans to individuals as per the eligibility limits for priority sector classification"
+  },
+  {
+   "title": "Count fund and non-fund exposure",
+   "plain": "Include both fund based and non-fund based facilities when measuring housing and real estate exposure.",
+   "paras": [
+    "4.7.3"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The exposure should take into account both fund based and non-fund based facilities."
+  },
+  {
+   "title": "Classify real estate loans correctly",
+   "plain": "Classify loans as real estate by purpose and as commercial real estate by source of repayment, using Annex 1.",
+   "paras": [
+    "4.7.5"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "While the purpose of the loan shall determine whether the loans granted against the security of immovable property need to be classified as real estate loans, the source of repayment will determine whether the exposure is against commercial real estate."
+  },
+  {
+   "title": "Limits apply to refinanced funds too",
+   "plain": "Stay within housing and real estate limits even for money from higher financing agencies or National Housing Bank refinance.",
+   "paras": [
+    "4.7.6"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "UCBs shall not exceed the limit prescribed for grant of housing, real estate, commercial real estate loans even for the funds obtained from higher financing agencies and refinance from National Housing Bank."
+  },
+  {
+   "title": "Repair loans within limits",
+   "plain": "Lend up to ₹10 lakh in metro centres and ₹6 lakh elsewhere for repairs or additions, after an engineer's or architect's estimate.",
+   "paras": [
+    "5.3"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "UCBs may extend need-based credit up to a maximum of ₹10 lakh in metropolitan centres and up to ₹6 lakh in other centres for repairs/additions/alterations, irrespective of whether the house / flat is owner occupied or tenant occupied, after obtaining such security as the banks may deem appropriate."
+  },
+  {
+   "title": "Housing boards must recover promptly",
+   "plain": "When lending to housing boards, require them to recover instalments from beneficiaries promptly and regularly.",
+   "paras": [
+    "6.2"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "should also stipulate that the boards will ensure prompt and regular recovery of loan instalments from the beneficiaries."
+  },
+  {
+   "title": "Avoid lending to builders",
+   "plain": "As a rule, do not lend to builders and contractors because it can lead to dual financing.",
+   "paras": [
+    "7.1"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Banks should, therefore, normally refrain from sanctioning loans and advances to this category of borrowers."
+  },
+  {
+   "title": "Safeguards on contractor loans",
+   "plain": "For small contractor loans, scrutinise applications, take stock statements, inspect and keep a 40 to 50 percent margin.",
+   "paras": [
+    "7.3"
+   ],
+   "due": "Periodically",
+   "priority": "Medium",
+   "quote": "maintaining a margin of not less than 40 to 50 percent, etc."
+  },
+  {
+   "title": "No loans for builders to buy land",
+   "plain": "Do not finance builders or contractors to buy land, and value land collateral only at current market price.",
+   "paras": [
+    "7.4"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "In this connection, it is clarified that UCBs should not extend fund based / non-fund based facilities to builders / contractors for acquisition of land even as a part of a housing project."
+  },
+  {
+   "title": "Disburse in line with construction",
+   "plain": "Release individual housing loans in stages of construction, never upfront for incomplete projects.",
+   "paras": [
+    "7.6"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "UCBs are advised that disbursal of housing loans sanctioned to individuals should be closely linked to the stages of construction of the housing project / houses and upfront disbursal should not be made in cases of incomplete / under-construction / green field housing projects."
+  },
+  {
+   "title": "Verify documents to stop fraud",
+   "plain": "Verify borrowers' documents independently through the bank's own lawyers before lending.",
+   "paras": [
+    "9.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Banks should, therefore, take due precaution while accepting various documents."
+  },
+  {
+   "title": "No loans for unauthorised construction",
+   "plain": "Make sure loans are not for unauthorised construction or encroachment, following the Annex 2 procedure.",
+   "paras": [
+    "9.2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Banks shall satisfy themselves that loans extended by them are not for unauthorized construction or for misuse of properties / encroachment on public land."
+  },
+  {
+   "title": "Builders must disclose the mortgage",
+   "plain": "Require builders to name the mortgagee bank in brochures and adverts and offer its NOC for sales, and release funds only when they do.",
+   "paras": [
+    "9.3"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Funds should not be released unless the builder / developer fulfils the above requirements."
+  },
+  {
+   "title": "Get the sanctioned building plan",
+   "plain": "Before a construction loan, get a copy of the plan sanctioned in the applicant's name.",
+   "paras": [
+    "Annex 2"
+   ],
+   "due": "At sanction",
+   "priority": "High",
+   "quote": "a copy of the sanctioned plan by competent authority in the name of a person applying for such credit facility must be obtained by the Banks / FIs before sanctioning the home loan."
+  },
+  {
+   "title": "Get an affidavit-cum-undertaking",
+   "plain": "Get the borrower's affidavit to build as per plan and get a completion certificate within 3 months, or the loan can be recalled.",
+   "paras": [
+    "Annex 2"
+   ],
+   "due": "At sanction",
+   "priority": "Medium",
+   "quote": "An affidavit-cum-undertaking must be obtained from the person applying for such credit facility that he shall not violate the sanctioned plan"
+  },
+  {
+   "title": "Architect certifies construction",
+   "plain": "Have the bank's architect certify construction stages and that the completion certificate is obtained.",
+   "paras": [
+    "Annex 2"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An Architect appointed by the bank must also certify at various stages of construction of building that the construction of the building is strictly as per sanctioned plan"
+  },
+  {
+   "title": "Architect certifies built property",
+   "plain": "Before disbursing a loan for a built property, have the bank's architect certify it matches the sanctioned plan.",
+   "paras": [
+    "Annex 2"
+   ],
+   "due": "At sanction",
+   "priority": "Medium",
+   "quote": "An Architect appointed by the bank must also certify before disbursement of the loan that the built-up property is strictly as per sanctioned plan and / or building bye-laws."
+  },
+  {
+   "title": "No loans in unauthorised colonies",
+   "plain": "Do not lend for properties in unauthorised colonies until they are regularised and charges paid.",
+   "paras": [
+    "Annex 2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "No loan should be given in respect of those properties which fall in the category of unauthorized colonies unless and until they have been regularized and development and other charges paid."
+  },
+  {
+   "title": "No home loans for commercial use",
+   "plain": "Do not lend on residential property the applicant says will be used commercially.",
+   "paras": [
+    "Annex 2"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "No loan should be given in respect of properties meant for residential use but which the applicant intends to use for commercial purposes and declares so while applying for loan."
+  },
+  {
+   "title": "Plot loans need intent to build",
+   "plain": "Lend for a plot only with the borrower's declaration to build a house on it within the bank's time limit.",
+   "paras": [
+    "Annex 1"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "However, finance can be granted to individuals for purchase of a plot, provided a declaration is obtained from the borrower that he intends to construct a house on the said plot, within such period as may be laid down by the banks themselves."
+  },
+  {
+   "title": "Record reasons for CRE classification",
+   "plain": "Record a reasoned note when deciding whether an exposure not in the examples is commercial real estate.",
+   "paras": [
+    "Annex 1"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Based on the above principles and illustrations given, banks should be able to determine, whether an exposure not included in the illustrative examples is a CRE or not and should record a reasoned note justifying the classification."
+  }
+ ],
+ "penalties": []
+}

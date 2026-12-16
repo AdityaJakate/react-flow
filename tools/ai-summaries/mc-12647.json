@@ -1,0 +1,568 @@
+{
+ "code": "mc-12647",
+ "summary": [
+  "This master circular of April 1, 2024 sets the rules for guarantees, co-acceptance of bills and letters of credit by primary co-operative banks. RBI's page now marks it as withdrawn.",
+  "Banks should give only financial guarantees; scheduled co-operative banks may also give performance guarantees with due caution.",
+  "Guarantees should not run beyond ten years, total guarantees stay within 10% of owned resources, and unsecured guarantees stay within the lower of 25% of owned funds or 25% of all guarantees.",
+  "Guarantee proposals get the same appraisal as fund-based limits, are issued on serially numbered security forms, and above a cut-off need two signatures and head office confirmation.",
+  "Invoked guarantees and claims under letters of credit must be honoured promptly, without insisting on certified copies of court judgments in the cases described.",
+  "Only genuine trade bills may be co-accepted, with two officials signing above a limit, proper records and periodic returns to controlling offices.",
+  "Letters of credit are issued on security forms, large ones under two signatures, only for genuine needs, and not for parties without regular credit facilities without asking their existing banker.",
+  "Dues from devolved letters of credit or invoked guarantees parked in a separate account count as part of the borrower's main account for income recognition and provisioning."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Keep guarantees within limits",
+   "plain": "Issue guarantees only within restricted limits so the bank's finances are not harmed.",
+   "paras": [
+    "1.1.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "the Primary (Urban) Co-operative Banks (UCBs) should extend guarantees within restricted limits so that their financial position is not impaired"
+  },
+  {
+   "title": "Give financial guarantees only",
+   "plain": "As a general rule, give financial guarantees and not performance guarantees.",
+   "paras": [
+    "1.1.2(i)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "As a general rule, banks may provide only financial guarantees and not performance guarantees."
+  },
+  {
+   "title": "Take care with performance guarantees",
+   "plain": "A scheduled co-operative bank may give performance guarantees for customers but must use due caution.",
+   "paras": [
+    "1.1.2(ii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "However, scheduled banks may issue performance guarantees on behalf of their constituents subject to exercising due caution in the matter."
+  },
+  {
+   "title": "Prefer short guarantee terms",
+   "plain": "Keep guarantees to fairly short maturities.",
+   "paras": [
+    "1.1.3"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "It would be desirable for UCBs to confine their guarantees to relatively short-term maturities."
+  },
+  {
+   "title": "Cap guarantee term at ten years",
+   "plain": "Never issue a guarantee for more than ten years.",
+   "paras": [
+    "1.1.3"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Guarantees should not be issued for periods exceeding ten years in any case."
+  },
+  {
+   "title": "Cap total guarantees at 10%",
+   "plain": "Keep all guarantees outstanding within 10% of owned resources: paid up capital, reserves and deposits.",
+   "paras": [
+    "1.1.4"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The total volume of guarantee obligations outstanding at any time may not exceed 10 per cent of the total owned resources of the bank comprising paid up capital, reserves and deposits."
+  },
+  {
+   "title": "Cap unsecured guarantees",
+   "plain": "Keep unsecured guarantees within 25% of owned funds or 25% of all guarantees, whichever is lower.",
+   "paras": [
+    "1.1.4"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "proportion of unsecured guarantees outstanding at any time may be limited to an amount equivalent to 25% of the owned funds (paid up capital + reserves) of the bank or 25% of the total amount of guarantees, whichever is less."
+  },
+  {
+   "title": "Prefer secured guarantees",
+   "plain": "Issue guarantees backed by security or government, institution or insurer counter guarantees where possible.",
+   "paras": [
+    "1.1.5"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Banks should preferably issue secured guarantees."
+  },
+  {
+   "title": "Avoid concentration of unsecured guarantees",
+   "plain": "Do not let unsecured guarantees pile up on particular customer groups or trades.",
+   "paras": [
+    "1.1.6"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Banks should avoid undue concentration of unsecured guarantee commitments to particular groups of customers and / or trades."
+  },
+  {
+   "title": "Board fixes unsecured guarantee limits",
+   "plain": "The Board sets how much unsecured guarantee one customer may get, tied to total unsecured guarantees and their shareholding.",
+   "paras": [
+    "1.1.6"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The banks' Board of Directors should fix suitable proportions for issuance of unsecured guarantees on behalf of any individual constituent"
+  },
+  {
+   "title": "Back deferred payment guarantees",
+   "plain": "Give deferred payment guarantees backed by tangible security or government, institution, insurer or bank counter guarantees.",
+   "paras": [
+    "1.1.7(i)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Banks should generally provide deferred payment guarantees backed by adequate tangible securities or by counter guarantees of the Central or the State Government or public sector financial institutions or of insurance companies and other banks."
+  },
+  {
+   "title": "Keep deferred guarantees within exposure ceilings",
+   "plain": "Make sure total credit, including the proposed deferred payment guarantee, stays within exposure ceilings.",
+   "paras": [
+    "1.1.7(ii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "should ensure that the total credit facilities including the proposed deferred payment guarantees do not exceed the prescribed exposure ceilings."
+  },
+  {
+   "title": "Appraise deferred guarantees like term loans",
+   "plain": "Check the project's cash flows and apply term loan appraisal criteria to deferred payment guarantees.",
+   "paras": [
+    "1.1.7(iii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The criteria generally followed for appraising a term loan proposal for acquisition of capital assets should also be applied while issuing deferred payment guarantees."
+  },
+  {
+   "title": "Take 50% margin on duty guarantees",
+   "plain": "Guarantees for customs or import duty on essential commodities need a cash margin of at least half the amount.",
+   "paras": [
+    "1.2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "without taking, as security for issue of such guarantees, a cash margin equivalent to at least one half of the amount payable under the guarantee."
+  },
+  {
+   "title": "Appraise guarantees like loans",
+   "plain": "Assess guarantee proposals with the same care as fund-based limits.",
+   "paras": [
+    "1.3(i)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "UCBs shall appraise the proposals for guarantees with the same diligence as in the case of fund based limits"
+  },
+  {
+   "title": "Use serially numbered forms",
+   "plain": "Issue guarantees on serially numbered security forms to stop fakes.",
+   "paras": [
+    "1.3(ii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Bank guarantees should be issued in security forms serially numbered to prevent issuance of fake guarantees."
+  },
+  {
+   "title": "Two signatures above cut-off",
+   "plain": "Above a bank-set cut-off, issue guarantees under two signatures in triplicate.",
+   "paras": [
+    "1.3(iii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Guarantees above a particular cut off point, as may be decided by each bank, should be issued under two signatures in triplicate, one copy each for the branch, beneficiary and Controlling Office / Head Office."
+  },
+  {
+   "title": "Require head office confirmation",
+   "plain": "Write into the guarantee that the beneficiary must get confirmation from the controlling or head office.",
+   "paras": [
+    "1.3(iii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "It should be binding on the part of the beneficiary to seek confirmation of the Controlling Office / Head Office as well for which a specific stipulation be incorporated in the guarantee itself."
+  },
+  {
+   "title": "Scrutinise current-account-only requests",
+   "plain": "Normally refuse guarantees to customers with only current accounts, and scrutinise any such request closely.",
+   "paras": [
+    "1.3(iv)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The guarantees should not normally be allowed to the customers who do not enjoy credit facilities with the banks but only maintain current accounts."
+  },
+  {
+   "title": "Record guarantee scrutiny",
+   "plain": "Record the bank's findings on such customers' finances and margin in its books.",
+   "paras": [
+    "1.3(iv)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The observations of the banks in respect of all these points should be recorded in banks' books."
+  },
+  {
+   "title": "Ask existing bankers first",
+   "plain": "When a customer banks elsewhere, find out why they came and refer to their existing bankers.",
+   "paras": [
+    "1.3(v)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "invariably, a reference should be made to their existing bankers with whom they are enjoying credit facilities."
+  },
+  {
+   "title": "Check guarantees for other banks",
+   "plain": "Examine why a customer needs a guarantee in favour of another bank, and record it.",
+   "paras": [
+    "1.3(vi)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "should examine thoroughly the reasons for approaching another bank for grant of credit facilities and satisfy themselves of the need for doing so."
+  },
+  {
+   "title": "Two officials sign inter-bank guarantees",
+   "plain": "Above a set amount, two authorised officials sign such guarantees jointly, with a proper record kept.",
+   "paras": [
+    "1.3(vi)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "should not be signed singly but by two authorised officials jointly after obtaining proper sanction and authority and proper record of such guarantee issued being maintained."
+  },
+  {
+   "title": "Don't dilute lending standards",
+   "plain": "A lending bank should not lower its appraisal just because another bank guarantees the loan.",
+   "paras": [
+    "1.3(vi)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "the availability of another bank's guarantee should not result in a dilution of the standards of evaluation of the proposal and financial discipline in lending."
+  },
+  {
+   "title": "Honour invoked guarantees promptly",
+   "plain": "Pay invoked guarantees promptly.",
+   "paras": [
+    "1.4(iv)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The UCBs should, therefore, honour bank guarantees issued by them promptly on their invocation"
+  },
+  {
+   "title": "Don't demand certified judgment copies",
+   "plain": "Where the bank was party to the case, do not insist on a certified copy of a judgment for the Government.",
+   "paras": [
+    "1.5(ii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "bank should not insist on production of certified copy of the judgment"
+  },
+  {
+   "title": "Accept attested minutes of order",
+   "plain": "Where the bank was not a party, a signed copy of the order minutes attested by Government counsel is enough.",
+   "paras": [
+    "1.5(ii)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "should be sufficient for honouring the obligation under the guarantees unless the guarantor bank decides to file any appeal against the order of the High Court."
+  },
+  {
+   "title": "Write to the ministry, not the President",
+   "plain": "Address guarantee correspondence to the Government department, not the President of India.",
+   "paras": [
+    "1.6(ii)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "should not be addressed to the President of India causing avoidable inconvenience to the President's Secretariat."
+  },
+  {
+   "title": "Co-accept only for borrowers",
+   "plain": "Set co-acceptance limits only after checking the need, and only for customers with other limits.",
+   "paras": [
+    "2.2(i)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "such limits should be extended only to their customers enjoying other limits with the bank."
+  },
+  {
+   "title": "Co-accept only genuine trade bills",
+   "plain": "Co-accept only genuine trade bills and check the goods reach the borrower's stock.",
+   "paras": [
+    "2.2(ii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Only genuine trade bills should be co-accepted and the banks should ensure that the goods covered by bills co-accepted are actually received in the stock accounts of the borrowers."
+  },
+  {
+   "title": "Verify invoice values",
+   "plain": "Check invoice values so stock is not overvalued.",
+   "paras": [
+    "2.2(iii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The valuation of the goods as mentioned in the accompanying invoice should also be verified to see that there is no over valuation of stocks."
+  },
+  {
+   "title": "No accommodation bills",
+   "plain": "Do not co-accept house or accommodation bills drawn between group concerns.",
+   "paras": [
+    "2.2(iv)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The banks should not extend their co-acceptance to house bills / accommodation bills drawn by group concerns on one another."
+  },
+  {
+   "title": "Two officials co-accept above limit",
+   "plain": "Above a set limit, two authorised officials co-accept bills jointly.",
+   "paras": [
+    "2.2(v)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The powers to co-accept bills, beyond a stipulated limit, must be exercised by two authorised officials jointly."
+  },
+  {
+   "title": "Keep co-acceptance records",
+   "plain": "Keep records of co-accepted bills per customer, checked by internal inspectors.",
+   "paras": [
+    "2.2(vi)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Proper records of the bills co-accepted for each customer should be maintained"
+  },
+  {
+   "title": "Report co-acceptances periodically",
+   "plain": "Branch managers report co-acceptance commitments and overdue bills to controlling offices.",
+   "paras": [
+    "2.2(vii)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Proper periodical returns may be prescribed so that the Branch Managers report such co-acceptance commitments entered into by them to the controlling offices."
+  },
+  {
+   "title": "Limit LCs for nominal accounts",
+   "plain": "Do not normally open letters of credit for parties with only nominal current accounts.",
+   "paras": [
+    "3.1"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "UCBs should not normally grant LC facilities in respect of parties who maintain only nominal current accounts."
+  },
+  {
+   "title": "Ask existing bankers before LCs",
+   "plain": "For current-account-only borrowers, ask their bankers why they refuse letters of credit, and set a margin.",
+   "paras": [
+    "3.1"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "banks should invariably ascertain from the existing bankers of the borrowers the reasons as to why they are not extending LC facilities to the concerned borrowers."
+  },
+  {
+   "title": "No discounting clause in inland LCs",
+   "plain": "Do not open inland letters of credit that let other banks discount usance bills.",
+   "paras": [
+    "3.2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "However, banks are not permitted to open inland LCs, providing a clause therein which would enable other banks to discount usance bills under the LCs."
+  },
+  {
+   "title": "Issue LCs on security forms",
+   "plain": "Issue letters of credit on security forms only.",
+   "paras": [
+    "3.3(i)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "LCs are issued in security forms only"
+  },
+  {
+   "title": "Two signatures on large LCs",
+   "plain": "Large letters of credit need two authorised signatures, one from head or controlling office.",
+   "paras": [
+    "3.3(ii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Large LCs are issued under two authorised signatures where one of the signatures for LCs should be from the Head Office / Controlling Office."
+  },
+  {
+   "title": "Size LCs to genuine need",
+   "plain": "Open letters of credit only for genuine needs and once the borrower can retire the bills.",
+   "paras": [
+    "3.3(iii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "LCs are not issued for amounts out of proportion to the borrowers' genuine requirements"
+  },
+  {
+   "title": "Watch raw material inventory",
+   "plain": "For raw material letters of credit, check the borrower does not hold unduly high inventory.",
+   "paras": [
+    "3.3(iv)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "borrowers do not maintain unduly high inventory of raw materials in relation to the norms / past trends."
+  },
+  {
+   "title": "Stay within consortium share",
+   "plain": "Under a consortium, open letters of credit only within the agreed share, and not outside limits without the lead bank's knowledge.",
+   "paras": [
+    "3.3(v)",
+    "3.3(vi)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Member-banks should not, however, open LCs outside the sanctioned limits without the knowledge of the lead bank / other banks"
+  },
+  {
+   "title": "Tie up funds for capital goods LCs",
+   "plain": "Open capital goods letters of credit only once long term funds are tied up.",
+   "paras": [
+    "3.3(vii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "LCs for acquisition of capital goods should be opened only after banks have satisfied themselves about tying up of funds for meeting the relative liability"
+  },
+  {
+   "title": "No working capital for capital bills",
+   "plain": "Never let working capital limits retire bills for capital assets.",
+   "paras": [
+    "3.3(viii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "In no case, working capital limits should be allowed to be utilised for retiring bills pertaining to acquisition of capital assets."
+  },
+  {
+   "title": "No facilities for non-regular parties",
+   "plain": "Do not give non-fund facilities or discount bills for parties who are not regular customers, without their banker's consent.",
+   "paras": [
+    "3.3(ix)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "banks should invariably seek the prior concurrence of the existing banker of the borrowers"
+  },
+  {
+   "title": "Remit restricted LC proceeds to banker",
+   "plain": "When negotiating a restricted letter of credit for a non-borrower, send the proceeds to the beneficiary's regular banker.",
+   "paras": [
+    "3.3(x)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "subject to the condition that the proceeds will be remitted to the regular banker of the beneficiary of the LC."
+  },
+  {
+   "title": "Honour LC commitments promptly",
+   "plain": "Pay under letters of credit promptly, and act against officials and parties where there is criminal conspiracy.",
+   "paras": [
+    "3.4(ii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "It is, therefore, necessary that all the banks should honour their commitments under LCs and make payments promptly leaving no opportunity for any complaints in this regard."
+  },
+  {
+   "title": "Observe exposure norms",
+   "plain": "Strictly follow exposure norms and restrictions for non-fund based limits.",
+   "paras": [
+    "4.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "UCBs are required to strictly observe exposure norms and statutory / other restrictions prescribed for non-fund based limits"
+  },
+  {
+   "title": "Balance off-balance sheet records",
+   "plain": "Make all branches follow the system for recording off-balance sheet deals, balanced periodically.",
+   "paras": [
+    "4.2"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "These records should be periodically balanced and internal inspectors should verify the same and offer critical comments."
+  },
+  {
+   "title": "Stop unauthorised LCs",
+   "plain": "Make sure no unauthorised letters of credit are issued.",
+   "paras": [
+    "4.3"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Banks should ensure that unauthorised LCs are not issued."
+  },
+  {
+   "title": "Monitor devolved facilities",
+   "plain": "Give staff clear instructions and closely monitor accounts where non-funded limits become funded.",
+   "paras": [
+    "4.4"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Banks must lay down clear instructions for their branch staff in respect of loan accounts where such non-funded facilities become funded on account of devolvement of bills covered under the bank's LCs or due to invocation of guarantees issued by the bank."
+  },
+  {
+   "title": "Count parked dues in main account",
+   "plain": "Treat dues parked in a separate account as part of the borrower's main account for asset classification.",
+   "paras": [
+    "4.5"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "the balance outstanding in that account also should be treated as a part of the borrower's principal operating account"
+  },
+  {
+   "title": "Get multiple banking declarations",
+   "plain": "Seek declarations from borrowers with limits of Rs.5.00 crore and above about credit from other banks.",
+   "paras": [
+    "4.6"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "all the banks may seek a declaration from their existing borrowers availing sanctioned limits of Rs.5.00 crore and above"
+  },
+  {
+   "title": "Follow ALM guidelines",
+   "plain": "Follow RBI's asset-liability management guidelines for these commitments.",
+   "paras": [
+    "4.7"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Banks should invariably follow the ALM guidelines issued by Reserve Bank in this regard."
+  }
+ ],
+ "penalties": []
+}
