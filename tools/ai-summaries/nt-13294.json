@@ -1,0 +1,55 @@
+{
+ "code": "nt-13294",
+ "summary": [
+  "This amends the NBFC Income Recognition, Asset Classification and Provisioning Directions, 2025 with immediate effect from February 13, 2026.",
+  "Default Loss Guarantee (DLG) arrangements are allowed only for digital lending and co-lending; this sets how they affect provisioning.",
+  "An NBFC may count the DLG when setting Expected Credit Loss provisions at every stage, if Indian Accounting Standards allow it, which needs the DLG to be part of the loan's contract terms and not recognised separately.",
+  "NBFCs must make the disclosures that Ind AS 1 requires.",
+  "Each time the DLG is invoked, the cover falls, so the NBFC must recompute ECL provisions across stages for the reduced cover.",
+  "New paragraphs 36A, 36B and 36C are added, with a matching change in the NBFC Credit Facilities Directions."
+ ],
+ "whatChanged": "Lets NBFCs factor Default Loss Guarantee cover into Expected Credit Loss provisions, with Ind AS 1 disclosures and recomputation after each invocation.",
+ "obligations": [
+  {
+   "title": "Apply the change now",
+   "plain": "Apply the new DLG provisioning rules from February 13, 2026.",
+   "paras": [
+    "6"
+   ],
+   "due": "February 13, 2026",
+   "priority": "High",
+   "quote": "6. The above amendment shall come into force immediately."
+  },
+  {
+   "title": "Count DLG cover in ECL provisions only where Ind AS allows",
+   "plain": "Consider DLG cover when setting ECL provisions at all stages only if the DLG is integral to the loan contract and not recognised separately.",
+   "paras": [
+    "4"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "an NBFC may consider the DLG for determining provisions under the Expected Credit Loss framework across all stages, subject to the requirements as laid down under Indian Accounting Standards, which inter alia require the DLG arrangement to be integral to the contractual terms of the loan and the DLG not being recognised separately."
+  },
+  {
+   "title": "Make Ind AS 1 disclosures",
+   "plain": "Disclose DLG-covered portfolios as Ind AS 1 requires.",
+   "paras": [
+    "4"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "36B. An NBFC shall comply with the disclosure requirements as prescribed under IndAS 1."
+  },
+  {
+   "title": "Recompute ECL after each DLG invocation",
+   "plain": "Each time the DLG is invoked, recompute ECL provisions across stages using the reduced DLG cover.",
+   "paras": [
+    "4"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "36C. Since upon every event of invocation of DLG, the DLG cover reduces to the extent of invocation, an NBFC shall recompute their ECL provisioning requirements across stages, after duly adjusting for the reduced DLG cover."
+  }
+ ],
+ "penalties": []
+}
