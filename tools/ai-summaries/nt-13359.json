@@ -1,0 +1,44 @@
+{
+ "code": "nt-13359",
+ "summary": [
+  "From April 01, 2026, overseas investment references from residents will be handled by seven RBI Regional Offices instead of the Foreign Exchange Department at Central Office.",
+  "AD banks must send these references to the designated Regional Office through RBI's PRAVAAH portal.",
+  "The Regional Office depends on the prefix of the foreign entity's UIN: for example AH goes to Ahmedabad, BG to Bengaluru, HY to Hyderabad, and KO or MA to Chennai.",
+  "Mumbai, Kolkata and New Delhi handle the other listed prefixes.",
+  "RBI will amend the Master Direction on Overseas Investment to match."
+ ],
+ "whatChanged": "Moves processing of overseas investment references from RBI Central Office to seven Regional Offices from April 01, 2026, with submission through PRAVAAH mapped by UIN prefix.",
+ "obligations": [
+  {
+   "title": "Send overseas investment references to Regional Offices",
+   "plain": "From April 01, 2026, submit references to the designated RBI Regional Office through PRAVAAH, based on the foreign entity's UIN prefix.",
+   "paras": [
+    "2"
+   ],
+   "due": "2026-04-01",
+   "priority": "High",
+   "quote": "2. AD banks, which were hitherto forwarding such references to the Central Office of the Reserve Bank, are now advised to submit the same to the designated Regional Offices through PRAVAAH portal of the Reserve Bank"
+  },
+  {
+   "title": "Note the move to seven Regional Offices",
+   "plain": "References are now processed at seven Regional Offices rather than centrally.",
+   "paras": [
+    "1"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "It has now been decided that such references shall be processed at seven Regional Offices of the Reserve Bank as specified in the following paragraph, with effect from April 01, 2026."
+  },
+  {
+   "title": "Tell customers about the change",
+   "plain": "AD banks may inform their customers about the new routing.",
+   "paras": [
+    "4"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "4. AD banks may bring the contents of the circular to the notice of their customers/ constituents concerned."
+  }
+ ],
+ "penalties": []
+}

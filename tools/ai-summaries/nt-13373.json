@@ -1,0 +1,44 @@
+{
+ "code": "nt-13373",
+ "summary": [
+  "RBI has withdrawn its April 1, 2026 circular that barred INR non-deliverable derivatives, rebooking of cancelled contracts and related-party deals.",
+  "Authorised Dealers still may not do INR foreign exchange derivative contracts with their related parties, with two exceptions.",
+  "The exceptions are cancellation and rollover of existing contracts, and back-to-back deals with non-related non-resident users under the Master Direction.",
+  "Related parties have the meaning given in Ind AS 24, IAS 24 or an equivalent accounting standard.",
+  "The changes apply immediately."
+ ],
+ "whatChanged": "Withdraws the April 1, 2026 restrictions on INR derivatives and keeps only the bar on INR derivative deals with related parties, now allowing cancellation and rollover of existing contracts and back-to-back deals with non-related non-residents.",
+ "obligations": [
+  {
+   "title": "Allow cancellation and rollover with related parties",
+   "plain": "Related-party INR derivative deals stay barred, but you may cancel and roll over existing contracts.",
+   "paras": [
+    "2(i)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(i) cancellation and rollover of existing contracts"
+  },
+  {
+   "title": "Use the Ind AS 24 meaning of related parties",
+   "plain": "Identify related parties as defined in Ind AS 24, IAS 24 or an equivalent accounting standard.",
+   "paras": [
+    "3"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "3. ‘Related parties’ shall have the same meaning as assigned to it under the Indian Accounting Standard (Ind AS) 24 – Related Party Disclosures or International Accounting Standard (IAS) 24 – Related Party Disclosures or any other equivalent accounting standards."
+  },
+  {
+   "title": "Apply the revised rules now",
+   "plain": "The withdrawal and the revised related-party rule apply immediately.",
+   "paras": [
+    "4"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "4. These instructions shall be applicable with immediate effect."
+  }
+ ],
+ "penalties": []
+}

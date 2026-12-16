@@ -1,0 +1,65 @@
+{
+ "code": "nt-13363",
+ "summary": [
+  "RBI has tightened rules on rupee foreign exchange derivatives, building on its March 27, 2026 circular, after reviewing market conditions.",
+  "Authorised Dealers must not offer non-deliverable derivative contracts involving INR to resident or non-resident users.",
+  "They may still offer deliverable contracts for hedging, as long as the user does not take offsetting non-deliverable positions.",
+  "A user may not rebook any INR derivative contract, deliverable or not, that is cancelled after this circular.",
+  "Authorised Dealers must not do INR derivative contracts with their own related parties, as defined in Ind AS 24 or IAS 24.",
+  "The rules apply immediately, until further review."
+ ],
+ "whatChanged": "Bars AD banks from offering INR non-deliverable derivatives to users, from allowing rebooking of cancelled INR derivative contracts, and from INR derivative deals with related parties, with immediate effect.",
+ "obligations": [
+  {
+   "title": "Stop offering INR non-deliverable derivatives",
+   "plain": "Do not offer non-deliverable derivative contracts involving INR to any resident or non-resident user.",
+   "paras": [
+    "2(a)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "a) Authorised Dealers shall not offer non-deliverable derivative contracts involving INR to resident or non-resident users."
+  },
+  {
+   "title": "Check users hold no offsetting NDF positions",
+   "plain": "Offer deliverable hedging contracts only where the user has no offsetting non-deliverable positions, and ask for documents as needed.",
+   "paras": [
+    "2(a)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Authorised Dealers may, however, continue to offer deliverable foreign exchange derivative contracts to users to meet their hedging requirements provided that the user does not undertake offsetting non-deliverable derivative positions."
+  },
+  {
+   "title": "Do not allow rebooking of cancelled contracts",
+   "plain": "Do not let users rebook any INR derivative contract cancelled after this circular was issued.",
+   "paras": [
+    "2(b)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "b) Authorised Dealers shall not permit a user to rebook any foreign exchange derivative contract involving INR, whether deliverable or non-deliverable, which is cancelled after the date of issuance of these instructions."
+  },
+  {
+   "title": "No INR derivatives with related parties",
+   "plain": "Do not enter into INR foreign exchange derivative contracts with your related parties under Ind AS 24 or IAS 24.",
+   "paras": [
+    "2(c)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "c) Authorised Dealers shall not undertake any foreign exchange derivative contract involving INR with their related parties."
+  },
+  {
+   "title": "Apply the restrictions now",
+   "plain": "The instructions apply immediately until RBI reviews them.",
+   "paras": [
+    "3"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "3. These instructions shall be applicable with immediate effect, until further review."
+  }
+ ],
+ "penalties": []
+}

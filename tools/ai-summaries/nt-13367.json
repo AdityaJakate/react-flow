@@ -1,0 +1,85 @@
+{
+ "code": "nt-13367",
+ "summary": [
+  "RBI wants scheduled banks to credit inward cross-border payments to customers faster.",
+  "Banks must tell customers about an inward payment as soon as the message arrives, or at the start of the next business day if it comes after hours.",
+  "Nostro account receipts should be reconciled in near real time or at intervals that normally do not exceed one hour.",
+  "Payments received during forex market hours should be credited the same business day, and later ones the next business day.",
+  "Banks may set up straight-through crediting for individual residents based on their risk assessment, and offer a digital interface for forex transactions.",
+  "These directions take effect six months from April 9, 2026."
+ ],
+ "whatChanged": "Sets timelines for scheduled banks to inform customers of inward cross-border payments, reconcile nostro accounts at least hourly, and credit beneficiaries the same or next business day, effective six months from April 9, 2026.",
+ "obligations": [
+  {
+   "title": "Inform customers on receipt of inward payments",
+   "plain": "Tell the customer about a cross-border inward payment immediately when the inward message is received.",
+   "paras": [
+    "3"
+   ],
+   "due": "October 9, 2026",
+   "priority": "High",
+   "quote": "Banks shall inform their customer of the receipt of cross-border inward transactions immediately on receipt of inward message."
+  },
+  {
+   "title": "Notify after-hours messages next morning",
+   "plain": "Inform customers of messages received after closing hours at the start of the next business day.",
+   "paras": [
+    "3"
+   ],
+   "due": "October 9, 2026",
+   "priority": "Medium",
+   "quote": "Messages received after close of operating hours of banks shall be informed to customer immediately at the start of the next business day."
+  },
+  {
+   "title": "Reconcile nostro accounts at least hourly",
+   "plain": "Reconcile and confirm nostro credits in near real time or at intervals that normally do not exceed one hour.",
+   "paras": [
+    "3"
+   ],
+   "due": "October 9, 2026",
+   "priority": "High",
+   "quote": "The reconciliation interval should normally not exceed one hour."
+  },
+  {
+   "title": "Credit beneficiaries the same business day",
+   "plain": "Try to credit payments received in forex market hours the same business day and later ones the next business day.",
+   "paras": [
+    "3"
+   ],
+   "due": "October 9, 2026",
+   "priority": "High",
+   "quote": "Banks shall endeavour to credit the inward payments received during the foreign exchange market hours within the same business day to the beneficiary’s account, and credit the inward payments received after market hours on the next business day, subject to compliance with the extant FEMA and other regulatory requirements."
+  },
+  {
+   "title": "Consider straight-through crediting",
+   "plain": "Based on your risk assessment, you may set up straight-through crediting of inward payments for individual residents.",
+   "paras": [
+    "3"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Banks may, based on their risk assessment and subject to compliance with extant FEMA guidelines, put in place straight through process for crediting the inward payments to the account of individual residents."
+  },
+  {
+   "title": "Offer a digital forex interface",
+   "plain": "Within a reasonable time, try to give customers a digital interface for forex transactions, documents and tracking.",
+   "paras": [
+    "3"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Banks may, within a reasonable time frame, endeavour to provide digital interface to their customers to facilitate foreign exchange transactions, including submission of documents or information, and monitoring of transactions."
+  },
+  {
+   "title": "Be ready six months from the circular",
+   "plain": "The para 3 directions apply six months from April 9, 2026.",
+   "paras": [
+    "4"
+   ],
+   "due": "October 9, 2026",
+   "priority": "High",
+   "quote": "4. The directions at para 3 above shall be effective six months from the date of this circular."
+  }
+ ],
+ "penalties": []
+}

@@ -1,0 +1,82 @@
+{
+ "code": "nt-13358",
+ "summary": [
+  "RBI has set out how guarantees under the new FEMA Guarantees Regulations, 2026 (FEMA 8 (R)) are reported.",
+  "The person who must report a guarantee uses three forms on the RBI website: GRN Issue, GRN Modification and GRN Invocation, and submits them to its AD bank.",
+  "The AD bank sends the returns to RBI through CIMS within thirty calendar days from the end of each quarter.",
+  "The AD bank must give each guarantee reported on Form GRN Issue a unique Guarantee Transaction Number.",
+  "For late reporting of Form GRN Invocation, the Late Submission Fee uses the liability created on invocation; for the other two forms the amount is taken as Nil.",
+  "The directions apply immediately."
+ ],
+ "whatChanged": "New reporting forms and timelines for guarantees under FEMA 8 (R), with quarterly CIMS returns by AD banks, unique Guarantee Transaction Numbers, and how the Late Submission Fee is computed.",
+ "obligations": [
+  {
+   "title": "Report guarantee issuance on Form GRN Issue",
+   "plain": "Use Form GRN Issue to report a guarantee issued, and submit it to the AD bank.",
+   "paras": [
+    "2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "a)‘Form GRN Issue’ – For reporting issuance of Guarantee."
+  },
+  {
+   "title": "Report changes on Form GRN Modification",
+   "plain": "Use Form GRN Modification for any later change in amount, an extension of period or pre-closure.",
+   "paras": [
+    "2"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "b)‘Form GRN Modification’ – For reporting any subsequent change in guarantee terms, namely - guarantee amount, extension of period or pre-closure."
+  },
+  {
+   "title": "Report invocation on Form GRN Invocation",
+   "plain": "Use Form GRN Invocation to report when a guarantee is invoked.",
+   "paras": [
+    "2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "c)‘Form GRN Invocation’ – For reporting invocation of guarantee."
+  },
+  {
+   "title": "Submit returns to RBI within 30 days of quarter end",
+   "plain": "AD banks must file the returns with RBI through CIMS within thirty calendar days from the end of each quarter.",
+   "paras": [
+    "3"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "3. The authorised dealer bank shall thereby submit the returns to the Reserve Bank of India within thirty calendar days from the end of the respective quarter through Centralised Information Management System (CIMS)"
+  },
+  {
+   "title": "Give each guarantee a unique transaction number",
+   "plain": "AD banks must assign a unique Guarantee Transaction Number to each issuance before submitting the return.",
+   "paras": [
+    "4"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "4. For each guarantee issuance, reported through ‘Form GRN Issue’, the authorised dealer bank shall provide a unique Guarantee Transaction Number before submission of the return to the Reserve Bank in the manner provided in the operational guidelines"
+  },
+  {
+   "title": "Tell customers about the new forms",
+   "plain": "AD banks may bring the circular to the notice of their customers.",
+   "paras": [
+    "6"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "6. Authorised Persons may bring the contents of the circular to the notice of their customers/ constituents concerned."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "Late reporting attracts a Late Submission Fee. For a late Form GRN Invocation, the amount (A) is the liability created towards the surety on invocation. For late Form GRN Issue and Form GRN Modification, A is taken as Nil.",
+   "paras": [
+    "5"
+   ]
+  }
+ ]
+}

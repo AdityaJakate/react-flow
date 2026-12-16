@@ -1,0 +1,125 @@
+{
+ "code": "nt-13402",
+ "summary": [
+  "Authorised Dealer Category-I banks must now report to the CCIL Trade Repository the OTC foreign exchange derivative contracts involving the rupee that their related parties undertake anywhere in the world.",
+  "Both deliverable and non-deliverable contracts are covered, and the related party may also report its own deals independently.",
+  "Back-to-back deals and deals the related parties do with other AD Cat-I banks in India need not be reported, and contracts of USD 1 million or less may be left out.",
+  "Coverage is phased in: all of the parent's deals and at least 70 per cent of other related parties' deals from July 1, 2027, at least 80 per cent from January 1, 2028, and all of them from July 1, 2028.",
+  "Each report must carry the details needed to understand the deal and be filed within two working days.",
+  "Related party has its Ind AS 24 or IAS 24 meaning, excluding associates."
+ ],
+ "whatChanged": "Extends trade repository reporting to rupee FX derivatives done globally by an AD Cat-I bank's related parties, with phased coverage from July 1, 2027 to July 1, 2028.",
+ "obligations": [
+  {
+   "title": "Report related parties' rupee FX derivatives",
+   "plain": "Report to the CCIL Trade Repository all OTC FX derivative contracts involving the rupee that your related parties undertake globally.",
+   "paras": [
+    "2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "On a review, it has been decided that an AD Cat-I bank shall report all OTC foreign exchange derivative contracts involving the Indian Rupee (INR) undertaken globally by its related parties to the TR of CCIL."
+  },
+  {
+   "title": "Report offshore related parties' deals",
+   "plain": "Send the needed details of rupee FX derivatives done by offshore related parties to the trade repository.",
+   "paras": [
+    "2(i)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(i) An AD Cat-I bank shall report the necessary details of the OTC foreign exchange derivative contracts involving INR undertaken by its offshore related parties to the TR of CCIL."
+  },
+  {
+   "title": "Cover deliverable and non-deliverable deals",
+   "plain": "Include both deliverable and non-deliverable rupee FX derivative contracts.",
+   "paras": [
+    "2(ii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(ii) All OTC deliverable and non-deliverable foreign exchange derivative contracts involving INR, undertaken globally by the related parties of the AD Cat-I bank in India shall be reported."
+  },
+  {
+   "title": "Decide on the small-deal option",
+   "plain": "You may leave out contracts with a notional of USD 1 million or equivalent or less.",
+   "paras": [
+    "2(iii)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "(b) An AD Cat-I bank shall have the option of not reporting transactions where the notional of the contract does not exceed USD 1 million or equivalent"
+  },
+  {
+   "title": "Report all of the parent's deals",
+   "plain": "From July 1, 2027, report every rupee FX derivative done by your parent and its branches.",
+   "paras": [
+    "2(iii)"
+   ],
+   "due": "July 1, 2027",
+   "priority": "High",
+   "quote": "(1) with effect from July 1, 2027, all foreign exchange derivative contracts involving INR undertaken by its parent, including the branches of the parent, are reported by it"
+  },
+  {
+   "title": "Reach 70 per cent coverage",
+   "plain": "From July 1, 2027, report at least 70 per cent of the notional value of other related parties' rupee FX derivatives.",
+   "paras": [
+    "2(iii)"
+   ],
+   "due": "July 1, 2027",
+   "priority": "High",
+   "quote": "(2) with effect from July 1, 2027, transactions reported by it constitute at least 70 per cent of the notional value of all foreign exchange derivative contracts involving INR undertaken by its related parties other than the parent"
+  },
+  {
+   "title": "Reach 80 per cent coverage",
+   "plain": "From January 1, 2028, report at least 80 per cent of that notional value.",
+   "paras": [
+    "2(iii)"
+   ],
+   "due": "January 1, 2028",
+   "priority": "High",
+   "quote": "(3) with effect from January 1, 2028, transactions reported by it constitute at least 80 per cent of the notional value of all foreign exchange derivative contracts involving INR undertaken by its related parties other than the parent"
+  },
+  {
+   "title": "Reach full coverage",
+   "plain": "From July 1, 2028, report all rupee FX derivatives of related parties other than the parent.",
+   "paras": [
+    "2(iii)"
+   ],
+   "due": "July 1, 2028",
+   "priority": "High",
+   "quote": "(4) with effect from July 1, 2028, all foreign exchange derivative contracts involving INR undertaken by its related parties other than the parent are reported by it"
+  },
+  {
+   "title": "Report every relevant field",
+   "plain": "Include all elements that give meaningful information, such as notional, counterparty, maturity date and currency.",
+   "paras": [
+    "2(iv)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(iv) An AD Cat-I bank shall report all elements of the transactions which are relevant to provide meaningful information about the transaction."
+  },
+  {
+   "title": "Report within two working days",
+   "plain": "Report each deal preferably on the trade date and in any case within two working days.",
+   "paras": [
+    "2(v)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(v) Transaction shall be reported preferably on the date of transaction, but in any case, within two working days from the date of transaction."
+  },
+  {
+   "title": "Apply the OTC definition",
+   "plain": "Treat derivatives not traded on stock exchanges, including those on electronic trading platforms, as OTC.",
+   "paras": [
+    "3"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "(ii) OTC derivatives shall mean derivatives other than those which are traded on stock exchanges and shall include those traded on electronic trading platforms."
+  }
+ ],
+ "penalties": []
+}

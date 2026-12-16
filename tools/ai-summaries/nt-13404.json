@@ -1,0 +1,125 @@
+{
+ "code": "nt-13404",
+ "summary": [
+  "RBI has amended the Credit Facilities Directions for primary co-operative banks, with effect from October 1, 2026, or earlier if a bank adopts them in full along with the Concentration Risk amendment.",
+  "Tier 1 and Tier 2 banks may lend for housing for at most 20 years including any moratorium, and the moratorium may run until construction is complete, up to 24 months from first disbursement.",
+  "Tier 3 and Tier 4 banks set housing loan tenor and moratorium in their Board-approved policy, and no moratorium is allowed on loans to buy completed houses.",
+  "Paragraphs 117 and 119 and the graduated instalments section are deleted.",
+  "Credit against deposits needs a Board policy that sets the margin, and loans against other banks' term deposit receipts are not allowed.",
+  "Single-borrower limits on unsecured advances are set at ₹5 lakh for Tier 1, ₹7.5 lakh for Tier 2 and ₹10 lakh for Tier 3 and 4."
+ ],
+ "whatChanged": "Rewrites housing loan tenor and moratorium rules, replaces the rules on credit against deposits and sets new single-borrower limits for unsecured advances, from October 1, 2026.",
+ "obligations": [
+  {
+   "title": "Cap housing loan tenor for Tier 1 and 2",
+   "plain": "Tier 1 and Tier 2 banks: keep housing loan tenor, including moratorium, within 20 years.",
+   "paras": [
+    "3(1)"
+   ],
+   "due": "October 1, 2026",
+   "priority": "High",
+   "quote": "116. (1) For Tier 1 and Tier 2 UCBs, the tenor of housing loans shall not exceed 20 years, including any moratorium period."
+  },
+  {
+   "title": "Limit the housing moratorium",
+   "plain": "Allow a moratorium only until construction is complete, and no longer than 24 months from first disbursement.",
+   "paras": [
+    "3(1)"
+   ],
+   "due": "October 1, 2026",
+   "priority": "High",
+   "quote": "Moratorium period in housing loans may be permitted upto the date of completion of construction, subject to a maximum of 24 months from the date of first disbursement of the loan."
+  },
+  {
+   "title": "Set tenor policy for Tier 3 and 4",
+   "plain": "Tier 3 and Tier 4 banks: set housing loan tenor and moratorium in the Board-approved policy.",
+   "paras": [
+    "3(1)"
+   ],
+   "due": "October 1, 2026",
+   "priority": "Medium",
+   "quote": "(2) Tier 3 and Tier 4 UCBs are permitted to determine the tenor of housing loans, including moratorium periods, as per their Board-approved policies."
+  },
+  {
+   "title": "Cover housing risk in credit policy",
+   "plain": "Set out risk management and pricing for housing loans in the credit policy, considering the borrower's life expectancy and long tenor.",
+   "paras": [
+    "3(1)"
+   ],
+   "due": "October 1, 2026",
+   "priority": "Medium",
+   "quote": "(3) The credit policy of a UCB should, at a minimum, specify risk management and pricing strategies for housing loans considering inter alia the life expectancy of the borrower and the relatively longer duration of these exposures."
+  },
+  {
+   "title": "No moratorium on completed houses",
+   "plain": "Allow a moratorium only for houses under construction, not for buying completed houses.",
+   "paras": [
+    "3(1)"
+   ],
+   "due": "October 1, 2026",
+   "priority": "High",
+   "quote": "Consequently, moratorium shall not be allowed in loans for acquisition of completed houses."
+  },
+  {
+   "title": "Drop deleted housing paragraphs",
+   "plain": "Stop applying paragraphs 117 and 119 and the graduated instalments section.",
+   "paras": [
+    "3(1)"
+   ],
+   "due": "October 1, 2026",
+   "priority": "Low",
+   "quote": "(v) Paragraph 119 shall be deleted."
+  },
+  {
+   "title": "Adopt a policy on credit against deposits",
+   "plain": "Have a Board approved policy on credit against deposits that sets the margin to keep at all times.",
+   "paras": [
+    "3(2)"
+   ],
+   "due": "October 1, 2026",
+   "priority": "High",
+   "quote": "177. A UCB shall have a Board approved policy on granting credit facilities against deposits, which shall specify inter alia, the margin required against such facilities at all times."
+  },
+  {
+   "title": "Don't lend against other banks' deposits",
+   "plain": "Do not sanction credit against fixed or term deposit receipts of other banks.",
+   "paras": [
+    "3(2)"
+   ],
+   "due": "October 1, 2026",
+   "priority": "High",
+   "quote": "A UCB shall not sanction credit facility against fixed deposit / term deposit receipts of other banks."
+  },
+  {
+   "title": "Check society law for non-member loans",
+   "plain": "Lend to non-members against deposits only where the applicable Co-operative Societies Act allows it.",
+   "paras": [
+    "3(2)"
+   ],
+   "due": "October 1, 2026",
+   "priority": "Medium",
+   "quote": "178. Notwithstanding the general permission in paragraph 177, credit facilities extended by a UCB to non-members against deposits shall also be subject to relevant enabling provisions in applicable Co-operative Societies Acts."
+  },
+  {
+   "title": "Apply new single-borrower unsecured limits",
+   "plain": "Keep unsecured advances per borrower within ₹5 lakh for Tier 1, ₹7.5 lakh for Tier 2 and ₹10 lakh for Tier 3 and 4, inside the aggregate ceiling.",
+   "paras": [
+    "3(3)"
+   ],
+   "due": "October 1, 2026",
+   "priority": "High",
+   "quote": "203. The limits on unsecured advances to a single borrower, within the aggregate ceiling of unsecured advances"
+  },
+  {
+   "title": "Apply from October 1, 2026",
+   "plain": "Apply the amendments from October 1, 2026, or earlier if adopted in full.",
+   "paras": [
+    "4"
+   ],
+   "due": "October 1, 2026",
+   "priority": "High",
+   "quote": "4. The above amendments shall come into force from October 1, 2026, or an earlier date when adopted by a UCB in entirety."
+  }
+ ],
+ "penalties": []
+}

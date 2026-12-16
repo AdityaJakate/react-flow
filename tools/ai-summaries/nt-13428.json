@@ -1,0 +1,136 @@
+{
+ "code": "nt-13428",
+ "summary": [
+  "RBI has amended the asset classification and provisioning Directions for NBFCs to fit the new calamity resolution Chapter.",
+  "Standard accounts stay Standard when a calamity resolution plan is implemented, and accounts that slipped into NPA after the calamity are upgraded.",
+  "A repeat calamity restructuring keeps the account Standard.",
+  "An extra specific provision of 5 per cent of outstanding debt is needed for each calamity restructuring, up to 100 per cent in total.",
+  "The extra provision may be written back once 20 per cent of the debt is repaid without slipping into NPA or another restructuring.",
+  "Interest is recognised on accrual for resolved accounts and on cash for repeat cases.",
+  "The changes apply from July 1, 2026."
+ ],
+ "whatChanged": "Adds asset classification, extra 5 per cent provisioning and income recognition rules for calamity resolution plans, from July 1, 2026.",
+ "obligations": [
+  {
+   "title": "Keep Standard accounts as Standard",
+   "plain": "Accounts that are Standard may stay Standard once a calamity resolution plan is implemented.",
+   "paras": [
+    "3",
+    "27A"
+   ],
+   "due": "July 1, 2026",
+   "priority": "High",
+   "quote": "borrower accounts which are classified as ‘Standard’ may be retained as such upon implementation."
+  },
+  {
+   "title": "Upgrade accounts that slipped",
+   "plain": "Upgrade to Standard any account that slipped into NPA between the calamity and the plan's implementation.",
+   "paras": [
+    "3",
+    "27A"
+   ],
+   "due": "July 1, 2026",
+   "priority": "High",
+   "quote": "Borrower accounts which may have slipped into NPA between the date of occurrence of the calamity and implementation of the resolution plan, shall be upgraded as ‘Standard’, upon implementation of the resolution plan."
+  },
+  {
+   "title": "Apply normal rules after implementation",
+   "plain": "After the plan is implemented, classify the account under the normal criteria.",
+   "paras": [
+    "3",
+    "27A"
+   ],
+   "due": "July 1, 2026",
+   "priority": "Medium",
+   "quote": "Provided that after implementation of the resolution plan, the subsequent asset classification shall be governed by the criteria laid out in these Directions."
+  },
+  {
+   "title": "Keep repeat calamity restructuring Standard",
+   "plain": "Accounts restructured for a calamity that need a further calamity restructuring stay Standard.",
+   "paras": [
+    "3",
+    "27B"
+   ],
+   "due": "July 1, 2026",
+   "priority": "Medium",
+   "quote": "where a subsequent restructuring is necessitated under the provisions of Chapter VI-A of the aforesaid Directions, shall continue to be classified as ‘Standard’."
+  },
+  {
+   "title": "Make a 5 per cent extra provision",
+   "plain": "Make an additional specific provision of 5 per cent of outstanding debt on each calamity resolution plan.",
+   "paras": [
+    "3",
+    "36D"
+   ],
+   "due": "July 1, 2026",
+   "priority": "High",
+   "quote": "36D. A NBFC shall make an additional specific provision of five percent of the outstanding debt in respect of borrowers, for whom a resolution plan has been implemented in terms of Chapter VI-A of the Reserve Bank of India (Non-Banking Financial Companies – Resolution of Stressed Assets) Directions, 2025."
+  },
+  {
+   "title": "Cap total provisions at 100 per cent",
+   "plain": "The extra provision is on top of normal provisions, up to a total of 100 per cent.",
+   "paras": [
+    "3",
+    "36D"
+   ],
+   "due": "July 1, 2026",
+   "priority": "Medium",
+   "quote": "The additional specific provisions shall be over and above the applicable prudential provisions subject to a ceiling of hundred per cent."
+  },
+  {
+   "title": "Provide 5 per cent for each repeat",
+   "plain": "Make a further 5 per cent provision for each repeat calamity restructuring.",
+   "paras": [
+    "3",
+    "36E"
+   ],
+   "due": "July 1, 2026",
+   "priority": "High",
+   "quote": "a NBFC shall make additional specific provisioning of five per cent of the outstanding debt for each instance of restructuring made under the aforesaid Directions."
+  },
+  {
+   "title": "Write back after 20 per cent repaid",
+   "plain": "Write back the extra provisions once the borrower repays 20 per cent of the debt without slipping to NPA or being restructured again.",
+   "paras": [
+    "3",
+    "36F"
+   ],
+   "due": "July 1, 2026",
+   "priority": "Medium",
+   "quote": "36F. The additional specific provisions maintained in terms of paragraph 36D and 36E above may be written back upon the borrower paying at least 20% of the outstanding debt with the NBFC, without slipping into NPA post implementation of the restructuring, and without being subjected to another restructuring."
+  },
+  {
+   "title": "Recognise interest on accrual",
+   "plain": "Recognise interest on accounts resolved under the calamity Chapter on an accrual basis.",
+   "paras": [
+    "3",
+    "40A"
+   ],
+   "due": "July 1, 2026",
+   "priority": "Medium",
+   "quote": "40A. Interest income recognition in respect of borrower accounts where resolution plan has been implemented"
+  },
+  {
+   "title": "Recognise repeat-case interest on cash",
+   "plain": "For repeat calamity restructurings, recognise interest on a cash basis.",
+   "paras": [
+    "3",
+    "40B"
+   ],
+   "due": "July 1, 2026",
+   "priority": "Medium",
+   "quote": "40B. For accounts specified at paragraph 36E of these Directions, interest income shall be recognized on cash basis."
+  },
+  {
+   "title": "Apply from July 1, 2026",
+   "plain": "These changes apply from July 1, 2026.",
+   "paras": [
+    "4"
+   ],
+   "due": "July 1, 2026",
+   "priority": "High",
+   "quote": "4. The above amendment shall come into force with effect from July 1, 2026."
+  }
+ ],
+ "penalties": []
+}

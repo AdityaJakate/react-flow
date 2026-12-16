@@ -1,0 +1,119 @@
+{
+ "code": "nt-13397",
+ "summary": [
+  "RBI has issued the Second Amendment to the Credit Risk Management Directions, 2025.",
+  "Until it moves to internal ratings, a bank may use the ECGC seven-category country classification, and ECGC gives quarterly updates on request.",
+  "A bank must assess and monitor the unhedged foreign currency exposure (UFCE) of entities and hold enough capital for it.",
+  "Only exposures where Potential Loss / EBID is above 75 per cent now carry extra capital, a 25 percentage point increase in risk weight.",
+  "The extra capital is computed at least every quarter, on the total exposure amount used for credit risk capital, with projected EBID for new entities.",
+  "Without enough data, the exposure goes in the last bucket. Paragraphs 58(7) and 58(8) are deleted.",
+  "Working capital loan repayment and rollover now follow the 2026 asset classification and 2025 stressed assets Directions.",
+  "The changes apply from April 1, 2027."
+ ],
+ "whatChanged": "Rewrites paragraphs 51, 56, 58(3) to 58(6) and Table 1 on UFCE incremental capital, deletes paragraphs 58(7) and 58(8), and revises paragraph 92(4) on working capital loans, from April 1, 2027.",
+ "obligations": [
+  {
+   "title": "Use the ECGC classification for country risk",
+   "plain": "Until moving to internal ratings, a bank may use the ECGC seven-category classification for country risk, and can ask ECGC for quarterly updates.",
+   "paras": [
+    "3(1)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "51. Till such time, as banks move over to internal rating system, a bank may use the seven-category classification followed by Export Credit Guarantee Corporation of India Ltd. (ECGC) for the above purpose."
+  },
+  {
+   "title": "Monitor borrowers' unhedged currency exposure",
+   "plain": "Assess and monitor the unhedged foreign currency exposure of entities and keep adequate capital for it.",
+   "paras": [
+    "3(2)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "56. A bank shall assess and monitor the Unhedged Foreign Currency Exposure (UCFE) of entities and maintain adequate capital for the same."
+  },
+  {
+   "title": "Add 25 points of risk weight above 75 per cent loss to EBID",
+   "plain": "Apply incremental capital to exposures to such entities. Under the new Table 1 only a Potential Loss / EBID above 75 per cent adds 25 percentage points to the risk weight, for example 50 per cent becomes 75 per cent.",
+   "paras": [
+    "3(3)",
+    "3(4)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "(ii) As an example for the 25 per centage point increase in the risk weight in case of Potential Loss / EBID exceeding 75 per cent, for an entity which otherwise attracts a risk weight of 50 per cent, the applicable risk weight would become 75 per cent."
+  },
+  {
+   "title": "Base UFCE capital on the total exposure amount",
+   "plain": "Compute incremental capital for UFCE on the total exposure amount used for credit risk capital requirements.",
+   "paras": [
+    "3(4)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "Note: The incremental capital requirements for UFCE shall be based on the total exposure amount which is used for computing credit risk capital requirements."
+  },
+  {
+   "title": "Compute UFCE capital at least quarterly",
+   "plain": "Calculate the incremental capital requirements at least once a quarter.",
+   "paras": [
+    "3(5)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "A bank shall calculate the incremental capital requirements at a minimum on a quarterly basis."
+  },
+  {
+   "title": "Use projected EBID for new projects",
+   "plain": "For projects under implementation and new entities, use projected average annual EBID for the three years from the start of commercial operations.",
+   "paras": [
+    "3(6)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "For projects under implementation and for new entities, a bank shall calculate the incremental capital requirements based on projected average annual EBID for the three years from the date of commencement of commercial operations."
+  },
+  {
+   "title": "Put exposures without data in the last bucket",
+   "plain": "Where there is not enough data to assess UFCE, place the exposure in the last bucket of Table 1, which adds 25 percentage points to the risk weight.",
+   "paras": [
+    "3(7)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "In cases where a bank is not able to get sufficient data to assess UFCE and compute incremental capital, the bank shall take a conservative view and place the exposure to the entity at the last bucket"
+  },
+  {
+   "title": "Stop using paragraphs 58(7) and 58(8)",
+   "plain": "Paragraphs 58(7) and 58(8) of the Directions are deleted.",
+   "paras": [
+    "3(8)",
+    "3(9)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Low",
+   "quote": "(8) The paragraph 58(7) of the Directions shall stand deleted."
+  },
+  {
+   "title": "Roll over working capital loans only within the rules",
+   "plain": "Banks may set instalment or bullet repayment for working capital loans and may roll them over at the borrower's request, subject to the 2026 asset classification and 2025 stressed assets Directions.",
+   "paras": [
+    "3(10)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "A bank may consider rollover of the WCLs at the request of the borrower, subject to compliance with the directions ibid."
+  },
+  {
+   "title": "Apply the changes from April 1, 2027",
+   "plain": "The amendments come into force from April 1, 2027.",
+   "paras": [
+    "4"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "4. The above amendments shall come into force from April 01, 2027."
+  }
+ ],
+ "penalties": []
+}

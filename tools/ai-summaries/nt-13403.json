@@ -1,0 +1,145 @@
+{
+ "code": "nt-13403",
+ "summary": [
+  "RBI has amended the Concentration Risk Management Directions for primary co-operative banks, with effect from October 1, 2026, or earlier if a bank adopts them in full.",
+  "Unsecured advances are redefined, with explanations on clean overdrafts, salary loans backed by an employer deduction agreement and receivables of up to 180 days.",
+  "The nominal member definition is rewritten, and co-operative societies cannot be nominal members.",
+  "Aggregate unsecured loans are capped at 20 per cent of total loans as per the last audited balance sheet, with a carve-out for small priority sector loans at banks that meet ECBA.",
+  "Paragraphs 20, 21, 22 and 24 are deleted, and loans to nominal members need a by-law provision and are limited to consumer durable loans up to ₹2.5 lakh and secured loans within Board limits.",
+  "Existing loans that don't conform may run off till maturity but cannot be renewed or enhanced unless they comply."
+ ],
+ "whatChanged": "Redefines unsecured advances and nominal members, sets a 20 per cent cap on unsecured loans, deletes paragraphs 20 to 22 and 24 and limits loans to nominal members, from October 1, 2026.",
+ "obligations": [
+  {
+   "title": "Treat clean credit as unsecured",
+   "plain": "Classify clean overdrafts, loans on personal guarantee, clean bills and cheque drawals as unsecured advances.",
+   "paras": [
+    "3(1)"
+   ],
+   "due": "October 1, 2026",
+   "priority": "Medium",
+   "quote": "Explanation 2: Clean overdrafts; loans against personal guarantee; clean bills purchased or discounted; cheques purchased; and drawals allowed against cheques sent for collection shall be treated as unsecured advances."
+  },
+  {
+   "title": "Check salary loan agreements",
+   "plain": "Treat salary loans on personal guarantee as secured only with an enforceable deduction agreement with the borrower and employer.",
+   "paras": [
+    "3(1)"
+   ],
+   "due": "October 1, 2026",
+   "priority": "Medium",
+   "quote": "Explanation 3: Advances granted to salaried employees against their personal guarantee may be treated as secured advances, if the UCB has a legally enforceable agreement with the borrower and the employer of the borrower which ensures deduction of periodic loan instalments by the employer out of the employee's salary / wages to meet the UCB's claims."
+  },
+  {
+   "title": "Check receivable tenure",
+   "plain": "Treat advances against receivables as secured only if the receivables have a tenure of 180 days or less from the start.",
+   "paras": [
+    "3(1)"
+   ],
+   "due": "October 1, 2026",
+   "priority": "Medium",
+   "quote": "Explanation 4: Advances against receivables shall be treated as secured advances provided that such receivables ab initio have a tenure of not more than 180 days."
+  },
+  {
+   "title": "Don't enrol societies as nominal members",
+   "plain": "Do not enrol a registered co-operative society as a nominal member.",
+   "paras": [
+    "3(1)"
+   ],
+   "due": "October 1, 2026",
+   "priority": "Medium",
+   "quote": "A co-operative society registered under any law shall not be eligible to become a nominal member."
+  },
+  {
+   "title": "Keep unsecured loans within 20 per cent",
+   "plain": "Keep aggregate unsecured loans at or below 20 per cent of total loans as per the audited balance sheet of March 31 of the previous year.",
+   "paras": [
+    "3(2)"
+   ],
+   "due": "October 1, 2026",
+   "priority": "High",
+   "quote": "The aggregate unsecured loans and advances granted by a UCB shall not exceed 20 per cent of its total loans and advances as per the audited balance-sheet as on March 31 of the preceding financial year."
+  },
+  {
+   "title": "Leave out small priority sector loans",
+   "plain": "If you meet ECBA, leave unsecured priority sector loans up to ₹50,000 per borrower out of the ceiling.",
+   "paras": [
+    "3(2)"
+   ],
+   "due": "October 1, 2026",
+   "priority": "Medium",
+   "quote": "unsecured advances granted up to ₹50,000 per borrower, which are eligible to be categorised as priority sector loans, shall not be reckoned for the purpose of computing the above prudential ceiling."
+  },
+  {
+   "title": "Drop the deleted paragraphs",
+   "plain": "Stop applying paragraphs 20, 21, 22 and 24.",
+   "paras": [
+    "3(2)"
+   ],
+   "due": "October 1, 2026",
+   "priority": "Low",
+   "quote": "(ii) Paragraphs 20, 21 and 22 shall be deleted."
+  },
+  {
+   "title": "Check by-laws before lending to nominal members",
+   "plain": "Lend to nominal members only if your by-laws allow it.",
+   "paras": [
+    "3(2)"
+   ],
+   "due": "October 1, 2026",
+   "priority": "High",
+   "quote": "A UCB may sanction loans to its nominal members only if it has an enabling provision in its by-laws (in conformity with the applicable co-operative societies acts) for extending credit facility to nominal members."
+  },
+  {
+   "title": "Cap consumer durable loans to nominal members",
+   "plain": "Limit consumer durable loans to nominal members to ₹2.5 lakh per borrower.",
+   "paras": [
+    "3(2)"
+   ],
+   "due": "October 1, 2026",
+   "priority": "Medium",
+   "quote": "(i) loans for purchase of consumer durables subject to a monetary ceiling of ₹2.5 lakh per borrower"
+  },
+  {
+   "title": "Keep other nominal member loans within policy",
+   "plain": "Lend to nominal members against deposits, gold and silver, insurance policies and government securities only within the Board approved ceiling.",
+   "paras": [
+    "3(2)"
+   ],
+   "due": "October 1, 2026",
+   "priority": "Medium",
+   "quote": "(ii) loans against deposits, gold and silver ornaments, life insurance policies, and government securities, within the monetary ceiling as per its Board approved policy."
+  },
+  {
+   "title": "Apply from October 1, 2026",
+   "plain": "Apply the amendments from October 1, 2026, or earlier if you adopt them in full along with the Credit Facilities amendment.",
+   "paras": [
+    "4"
+   ],
+   "due": "October 1, 2026",
+   "priority": "High",
+   "quote": "4. The above amendments shall come into force from October 1, 2026, or an earlier date when adopted by a UCB in entirety."
+  },
+  {
+   "title": "Let non-conforming loans run off",
+   "plain": "Existing loans that don't conform may run until maturity.",
+   "paras": [
+    "5"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "With a view to ensuring non-disruptive implementation of amendments issued vide these Amendment Directions, a UCB is permitted to let its existing loans, which are not in conformity with these amendments as on the effective date of these Amendment Directions, to run-off till maturity."
+  },
+  {
+   "title": "Don't renew non-conforming loans",
+   "plain": "Do not renew, review or enhance such loans unless they meet the amendments.",
+   "paras": [
+    "5"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "However, the UCB shall not review/renew such loans/ limits after their expiry on same or different terms, even if such renewal is provided in the contract, or enhance the limits sanctioned prior to the date of these Amendment Directions coming into force, unless they are in compliance with amendments issued vide these Amendment Directions."
+  }
+ ],
+ "penalties": []
+}

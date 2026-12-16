@@ -1,0 +1,234 @@
+{
+ "code": "nt-13416",
+ "summary": [
+  "RBI has added a Chapter on resolving loans of borrowers hit by a natural calamity, or by events such as riots, once a government declares it, to the Resolution of Stressed Assets Directions for this class of bank.",
+  "The Board approved policy must set objective relief principles, verifiable parameters and a delegation matrix, and the old special restructuring part is deleted.",
+  "Decisions of the special SLBC, UTLBC or DCC meeting will be shared by the convenor and must be publicised.",
+  "Standard accounts not more than 30 days overdue on the date of the calamity are eligible; resolution must be invoked within 45 days and implemented within 135 days.",
+  "Plans may reschedule payments, convert interest and add finance, with insurance proceeds, interest subvention and government relief factored in.",
+  "Relief data must be uploaded to the CIMS portal half-yearly, with a NIL statement if none was given.",
+  "The changes apply from July 1, 2026."
+ ],
+ "whatChanged": "Inserts a new Chapter IV-A on resolution of accounts hit by calamities, with definitions, Board policy contents, timelines, eligibility, plan features and CIMS reporting, and deletes the old special restructuring part, from July 1, 2026.",
+ "obligations": [
+  {
+   "title": "Set relief principles in Board policy",
+   "plain": "Put objective principles for the terms of calamity relief for each borrower or loan category in the Board approved policy.",
+   "paras": [
+    "4",
+    "9A"
+   ],
+   "due": "July 1, 2026",
+   "priority": "High",
+   "quote": "(1) the objective principles for the terms of relief to be granted to various borrower / loan categories."
+  },
+  {
+   "title": "Set a delegation matrix for relief",
+   "plain": "Set out in the policy who decides and implements relief measures, focused on implementing them on time.",
+   "paras": [
+    "4",
+    "9A"
+   ],
+   "due": "July 1, 2026",
+   "priority": "Medium",
+   "quote": "(3) the delegation matrix for deciding and implementing relief measures (if any), including for restructuring, sanction of additional finance etc., with focus on the timely implementation of relief measures."
+  },
+  {
+   "title": "Use the new natural calamity definition",
+   "plain": "Treat an event recognised under the NDRF or SDRF as a natural calamity.",
+   "paras": [
+    "4",
+    "5(9A)"
+   ],
+   "due": "July 1, 2026",
+   "priority": "Medium",
+   "quote": "(9A) ‘natural calamity’ shall mean an event recognized under the National Disaster Response Fund (NDRF) / State Disaster Response Fund (SDRF)"
+  },
+  {
+   "title": "Stop using the old special restructuring part",
+   "plain": "Stop applying the old part on special cases of restructuring, which is deleted.",
+   "paras": [
+    "4"
+   ],
+   "due": "July 1, 2026",
+   "priority": "Low",
+   "quote": "iii. Part C of the Chapter IV – Special Cases of Restructuring shall be deleted."
+  },
+  {
+   "title": "Keep existing relief cases on old rules",
+   "plain": "Accounts already given relief stay under the old rules, but any fresh resolution follows the new Chapter.",
+   "paras": [
+    "4",
+    "99B"
+   ],
+   "due": "July 1, 2026",
+   "priority": "Medium",
+   "quote": "99B. These instructions shall not apply to borrower accounts where relief measures have been already provided as on the effective date of these Amendment Directions, and such accounts shall continue to be guided by the existing prudential guidelines."
+  },
+  {
+   "title": "Act on decisions shared by the convenor",
+   "plain": "The SLBC, UTLBC or DCC convenor will send you the decisions of the special meeting; use them in your relief work.",
+   "paras": [
+    "4",
+    "99C"
+   ],
+   "due": "July 1, 2026",
+   "priority": "Medium",
+   "quote": "99C. The decisions taken in the special State Level Bankers’ Committee (SLBC) / Union Territory Level Bankers' Committee (UTLBC) / District Consultative Committee (DCC) shall be communicated to the banks by the convenor of the respective SLBC/ UTLBC / DCC."
+  },
+  {
+   "title": "Publicise the special meeting decisions",
+   "plain": "Publicise the special SLBC, UTLBC or DCC decisions through brochures, banners, newspaper ads, field visits and similar means.",
+   "paras": [
+    "4",
+    "99D"
+   ],
+   "due": "July 1, 2026",
+   "priority": "Medium",
+   "quote": "99D. The decisions taken in the special SLBC / UTLBC / DCC meeting(s) shall be given adequate publicity by banks through various methods such as brochures, banners, advertisement in newspapers, visits by field staff, and other suitable modes, for the benefit of affected borrowers."
+  },
+  {
+   "title": "Implement resolution plans for impacted borrowers",
+   "plain": "You may implement resolution plans for impacted borrowers under this Chapter, considering the proposals from the SLBC, UTLBC or DCC.",
+   "paras": [
+    "4",
+    "99E"
+   ],
+   "due": "July 1, 2026",
+   "priority": "High",
+   "quote": "99E. Banks may implement resolution plans in respect of impacted borrowers subject to the provisions of this Chapter, taking into account inter alia the proposals received from the SLBC / UTLBC / DCC."
+  },
+  {
+   "title": "Check eligibility on the calamity date",
+   "plain": "Only Standard accounts not more than 30 days in default on any facility on the date of the calamity are eligible.",
+   "paras": [
+    "4",
+    "99F"
+   ],
+   "due": "July 1, 2026",
+   "priority": "High",
+   "quote": "99F. Those borrowers shall be eligible for resolution under this Chapter whose accounts are classified as ‘Standard’, but which are not in default for more than 30 days with the bank in respect of any of their facilities, as on the date of occurrence of the calamity."
+  },
+  {
+   "title": "Exclude the refinance portfolio",
+   "plain": "Do not apply this Chapter to your refinance portfolio.",
+   "paras": [
+    "4",
+    "99H"
+   ],
+   "due": "July 1, 2026",
+   "priority": "Low",
+   "quote": "99H. The provisions of this Chapter shall not apply to the refinance portfolio of a bank."
+  },
+  {
+   "title": "Invoke in 45 days and implement in 135",
+   "plain": "Invoke resolution within 45 days of the declaration and implement it within 135 days.",
+   "paras": [
+    "4",
+    "99I"
+   ],
+   "due": "July 1, 2026",
+   "priority": "High",
+   "quote": "99I. Resolution under this Chapter shall be invoked no later than 45 days from the date of the declaration of calamity and shall be implemented within 135 days from the date of the declaration."
+  },
+  {
+   "title": "Tell borrowers about deemed invocation",
+   "plain": "Where you invoke on your own, tell the borrower and let them opt out up to 135 days from the declaration.",
+   "paras": [
+    "4",
+    "99J"
+   ],
+   "due": "July 1, 2026",
+   "priority": "High",
+   "quote": "Provided that, in such cases of deemed invocation, a bank shall communicate the same to the borrower, and shall also make available the option for the borrower to opt out of the resolution plan at any point till the end of 135 days from the date of declaration of calamity."
+  },
+  {
+   "title": "Assess viability before additional finance",
+   "plain": "A plan may include additional finance, subject to an assessment of the borrower's viability.",
+   "paras": [
+    "4",
+    "99L"
+   ],
+   "due": "July 1, 2026",
+   "priority": "Medium",
+   "quote": "99L. The resolution plan may also include proposal for sanction of additional finance to address the financial stress of the borrower, subject to due assessment of the viability prospects of the borrower."
+  },
+  {
+   "title": "Adjust insurance proceeds against fresh loans",
+   "plain": "When insurance proceeds come in, adjust them against the restructured accounts where fresh loans were given.",
+   "paras": [
+    "4",
+    "99M"
+   ],
+   "due": "July 1, 2026",
+   "priority": "Medium",
+   "quote": "The insurance proceeds upon receipt shall be adjusted towards the ‘restructured accounts' in cases where fresh loans have been granted to the borrower."
+  },
+  {
+   "title": "Pass on interest subvention benefits",
+   "plain": "Give eligible borrowers the interest subvention and prompt repayment incentive benefits notified by the Government, without exception.",
+   "paras": [
+    "4",
+    "99N"
+   ],
+   "due": "July 1, 2026",
+   "priority": "High",
+   "quote": "99N. Interest Subvention / Prompt Repayment Incentive benefits as notified by the Government from time to time shall be made available to the eligible categories of borrowers without any exception."
+  },
+  {
+   "title": "Factor in government relief",
+   "plain": "Take into account the relief already given or being given by the Central or State Government.",
+   "paras": [
+    "4",
+    "99O"
+   ],
+   "due": "July 1, 2026",
+   "priority": "Medium",
+   "quote": "99O. While extending the relief measures under this Chapter, a bank shall ensure that the relief measures already provided / being provided by GoI / States are duly factored in."
+  },
+  {
+   "title": "Accept Revenue Department title certificates",
+   "plain": "For farm loans secured by land, accept a Revenue Department certificate from farmers who have lost their title proof.",
+   "paras": [
+    "4",
+    "99P"
+   ],
+   "due": "July 1, 2026",
+   "priority": "Medium",
+   "quote": "99P. For agricultural loans, where land is taken as security, certificate issued by the Revenue Department officials, in the absence of original title record, shall be accepted for financing to farmers who have lost proof of their title such as title deed or registration certificate issued to registered share-croppers."
+  },
+  {
+   "title": "Upload relief data half-yearly to CIMS",
+   "plain": "Upload relief data to the CIMS portal within 30 days after each half-year ending September 30 and March 31.",
+   "paras": [
+    "4",
+    "99Q"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "99Q. Banks shall upload the data on relief measures on a half-yearly basis within 30 days from the end of the half-year (September 30th and March 31st of every year) on the CIMS portal."
+  },
+  {
+   "title": "Upload a NIL statement if no relief",
+   "plain": "If you gave no relief in the half-year, upload a NIL statement.",
+   "paras": [
+    "4",
+    "99R"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "99R. In case no relief measures are extended, a ‘NIL’ statement shall be uploaded by the bank."
+  },
+  {
+   "title": "Apply from July 1, 2026",
+   "plain": "These changes apply from July 1, 2026.",
+   "paras": [
+    "6"
+   ],
+   "due": "July 1, 2026",
+   "priority": "High",
+   "quote": "6. The above amendments shall come into force with effect from July 1, 2026."
+  }
+ ],
+ "penalties": []
+}

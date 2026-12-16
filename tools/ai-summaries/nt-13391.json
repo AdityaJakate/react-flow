@@ -1,0 +1,191 @@
+{
+ "code": "nt-13391",
+ "summary": [
+  "RBI has amended the Classification, Valuation, and Operation of Investment Portfolio Directions, 2025, to align them with the 2026 Asset Classification, Provisioning and Income Recognition Directions.",
+  "New definitions are added for amortised cost, effective interest rate (EIR), expected credit loss (ECL), gross carrying amount, loss allowance, Stage 1, 2 and 3, and transaction cost.",
+  "Investments are measured at fair value on initial recognition, with HTM and AFS adding or deducting directly attributable transaction costs.",
+  "HTM securities are measured at amortised cost using the EIR method, and AFS debt discounts or premiums are amortised using the EIR method.",
+  "On transition, the fair value of HTM and AFS debt securities as on March 31, 2027 becomes the new gross carrying amount, and the difference goes to Revenue or General Reserve.",
+  "Income recognition, non-performing investment (NPI) rules and provisioning are rewritten around the credit risk stages.",
+  "Paragraphs 49, 57 and 98, FAQ 23 and journal entry questions 4 to 7 are deleted, and the reclassification table and journal entry guidance are revised.",
+  "The changes apply from April 1, 2027."
+ ],
+ "whatChanged": "Adds EIR, ECL and stage-based definitions; rewrites initial recognition, HTM and AFS measurement, reclassification, income recognition, NPI and provisioning rules; sets transition at fair value as on March 31, 2027; deletes paragraphs 49, 57 and 98 and FAQ 23, from April 1, 2027.",
+ "obligations": [
+  {
+   "title": "Measure investments at fair value at first recognition",
+   "plain": "Measure all investments at fair value on initial recognition. For HTM or AFS, add or deduct transaction costs directly attributable to the acquisition.",
+   "paras": [
+    "3(5)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "43. A bank shall measure all investments at fair value on initial recognition."
+  },
+  {
+   "title": "Test acquisition cost as fair value where required",
+   "plain": "Acquisition cost is presumed to be fair value, but test that presumption for related party deals outside NDS-OM, deals under duress, deals outside the principal market, and other cases the supervisor names.",
+   "paras": [
+    "3(5)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "The presumption of acquisition cost as fair value shall be tested under the following situations"
+  },
+  {
+   "title": "Carry HTM securities at amortised cost",
+   "plain": "Measure HTM securities at amortised cost using the EIR method, with no mark to market after initial recognition.",
+   "paras": [
+    "3(6)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "48. A bank shall measure securities classified under HTM at amortised cost using the EIR method and such securities shall not be marked to market (MTM) after initial recognition."
+  },
+  {
+   "title": "Revalue AFS securities at least quarterly",
+   "plain": "Fair value AFS securities at least every quarter and amortise any discount or premium on AFS debt securities using the EIR method.",
+   "paras": [
+    "3(8)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "50. A bank shall fair value securities classified under AFS at least on a quarterly basis, if not more frequently."
+  },
+  {
+   "title": "Take Stage 1 and 2 AFS gains and losses to AFS-Reserve",
+   "plain": "Aggregate valuation gains and losses on all Stage 1 and Stage 2 AFS investments and take the net amount, after tax, to AFS-Reserve without going through profit and loss.",
+   "paras": [
+    "3(9)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "51. A bank shall aggregate the valuation gains and losses across all Stage 1 and Stage 2 investments held under AFS, irrespective of classification (e.g., Government Securities, Other approved securities, Bonds, and Debentures)."
+  },
+  {
+   "title": "Reset carrying amounts at March 31, 2027 fair value",
+   "plain": "For HTM and AFS debt securities held on March 31, 2027, adjust any difference between the old carrying amount and fair value, net of tax, in Revenue or General Reserve.",
+   "paras": [
+    "3(17)"
+   ],
+   "due": "March 31, 2027",
+   "priority": "High",
+   "quote": "(1) Any difference between the previous carrying amount and the fair value (net of applicable taxes, if any) shall be adjusted in Revenue / General Reserve."
+  },
+  {
+   "title": "Compute EIR from the transition fair value",
+   "plain": "Compute the EIR on those securities from the March 31, 2027 fair value and remaining expected cash flows, and apply it from April 1, 2027.",
+   "paras": [
+    "3(17)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "(2) The EIR on such investments shall be computed based on the fair value as on March 31, 2027, and the remaining estimated future cash flows, and shall be applied prospectively from April 1, 2027."
+  },
+  {
+   "title": "Record transition adjustments in the accounts",
+   "plain": "Make sure all adjustments from moving to the EIR framework are recognised in the financial statements.",
+   "paras": [
+    "3(17)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "The bank shall ensure that the necessary adjustments arising out of transition to the EIR framework are duly recognized in their financial statements."
+  },
+  {
+   "title": "Accrue equity dividends only once declared",
+   "plain": "Recognise dividend income on corporate shares on accrual only after the dividend is declared at the AGM and the right to receive it is established.",
+   "paras": [
+    "3(18)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "96A. A bank shall recognize income on accrual basis on shares of corporate bodies provided dividend has been declared by the corporate body in its Annual General Meeting and the owner's right to receive payment has been established."
+  },
+  {
+   "title": "Treat bonds unpaid over 90 days as NPI",
+   "plain": "A bond or debenture becomes a non-performing investment when interest or instalment is due and unpaid for more than 90 days.",
+   "paras": [
+    "3(21)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "(1) In respect of debt instruments such as bonds or debentures, an NPI is one where interest / instalment (including maturity proceeds) is due and remains unpaid for more than 90 days."
+  },
+  {
+   "title": "Segregate Stage 3 and NPI investments",
+   "plain": "Keep Stage 3 and NPI investments apart from the rest of the portfolio and leave them out of netting of valuation gains and losses.",
+   "paras": [
+    "3(22)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "100. Once an investment is classified as Stage 3 asset / NPI, it should be segregated from rest of the portfolio and not considered for netting valuation gains and losses."
+  },
+  {
+   "title": "Stop accruing income on NPIs and Stage 3 assets",
+   "plain": "Recognise income on NPIs and Stage 3 assets only when received, and ignore any MTM appreciation.",
+   "paras": [
+    "3(24)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "101. A bank shall not accrue any income on NPIs and Stage 3 assets."
+  },
+  {
+   "title": "Charge impairment provisions to profit and loss",
+   "plain": "Whatever the category, recognise the expense for impairment provisions in profit and loss, using AFS-Reserve gains first where available.",
+   "paras": [
+    "3(25)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "102. Irrespective of the category (i.e., HTM, AFS, or FVTPL (including HFT)) in which the investment has been placed, the expense for the provision for impairment shall always be recognised in the Profit and Loss Account."
+  },
+  {
+   "title": "Keep Central and SLR State Government securities out of NPI",
+   "plain": "Do not classify Central Government Securities or SLR eligible State Government Securities as NPI.",
+   "paras": [
+    "3(27)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "(1) A bank shall not classify its investment in Central Government Securities and SLR eligible State Government Securities as NPI."
+  },
+  {
+   "title": "Treat unpaid State non-SLR securities as NPI",
+   "plain": "Classify State Government non-SLR securities as NPI when any amount due stays unpaid for more than 90 days, and provide for them.",
+   "paras": [
+    "3(27)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "(3) A bank shall classify its investment in State Government non-SLR securities as NPI and apply prudential norms for identification of NPI and provisioning, if interest / instalment of principal (including maturity proceeds) or any other amount due to the bank remains unpaid for more than 90 days."
+  },
+  {
+   "title": "Stop using the deleted paragraphs",
+   "plain": "Paragraphs 49, 57 and 98, FAQ 23 and journal entry questions 4 to 7 of Annex II are deleted.",
+   "paras": [
+    "3(7)",
+    "3(10)",
+    "3(14)",
+    "3(20)",
+    "3(32)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Low",
+   "quote": "(7) Paragraph 49 shall stand deleted."
+  },
+  {
+   "title": "Apply the changes from April 1, 2027",
+   "plain": "The amendments come into force from April 1, 2027.",
+   "paras": [
+    "4"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "The above amendments shall come into force from April 01, 2027."
+  }
+ ],
+ "penalties": []
+}

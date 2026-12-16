@@ -1,0 +1,166 @@
+{
+ "code": "nt-13393",
+ "summary": [
+  "RBI has issued the Seventh Amendment to the Financial Statements: Presentation and Disclosures Directions, 2025, to align them with the 2026 Asset Classification, Provisioning and Income Recognition Directions.",
+  "Stage 1 and Stage 2 provisions are shown separately under Others in Schedule 5, not netted from gross advances.",
+  "The note on broken period interest under Interest Expended is deleted, and the notes on interest income from advances and investments are revised.",
+  "Not recognising income on Stage 3 or non-performing assets does not draw an auditor qualification under Accounting Standard 9.",
+  "New disclosures cover the transitional arrangement, stage-wise credit quality and loss allowance reconciliations for investments, loans, loan commitments, guarantees and other instruments.",
+  "The fraud, country risk and unhedged foreign currency exposure disclosures are revised.",
+  "The changes apply from April 1, 2027."
+ ],
+ "whatChanged": "Revises Schedule 5 and Schedule 13 notes, deletes the broken period interest note, rewrites the AS 9 and AS 28 paragraphs, adds transitional arrangement and stage-wise credit quality and ECL reconciliation disclosures, and revises the fraud, country risk and unhedged currency disclosures, from April 1, 2027.",
+ "obligations": [
+  {
+   "title": "Show Stage 1 and 2 provisions separately",
+   "plain": "Do not net Stage 1 and Stage 2 provisions from gross advances. Show them as Provisions against assets under Stage 1 and Stage 2 under Others in Schedule 5.",
+   "paras": [
+    "3(1)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "Provisions towards assets under Stage 1 and Stage 2 shall not be netted from gross advances and shown separately as ‘Provisions against assets under Stage 1 and Stage 2’ under ‘Others’ in Schedule 5 of the Balance Sheet."
+  },
+  {
+   "title": "Report investment income by interest, discount and dividend",
+   "plain": "Interest earned on investments includes all income from the investment portfolio by way of interest, discount and dividend.",
+   "paras": [
+    "3(3)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "Includes all income derived from the investment portfolio by way of interest / discount, dividend."
+  },
+  {
+   "title": "Drop the broken period interest note",
+   "plain": "The note under Interest Expended about booking broken period interest as an expense is deleted.",
+   "paras": [
+    "3(4)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Low",
+   "quote": "(4) Under the table titled (2) Instructions for compilation of Profit and Loss Account, with regard to Item: Interest Expended (Schedule 15), the Notes item 2 under column “Notes and Instructions for compilation” shall stand deleted."
+  },
+  {
+   "title": "Expect no qualification for unrecognised Stage 3 income",
+   "plain": "Not recognising income on Stage 3, non-performing advances or non-performing investments as RBI requires does not lead to an auditor qualification under Accounting Standard 9.",
+   "paras": [
+    "3(5)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "Non-recognition of income by a bank in case of classification to Stage 3/non-performing advances/non-performing investments, in compliance with the regulatory prescriptions of the RBI, shall not attract a qualification by the statutory auditors"
+  },
+  {
+   "title": "Apply AS 28 to non-banking assets only on signs of impairment",
+   "plain": "Accounting Standard 28 applies to non-banking assets acquired in settlement of claims only when signs of impairment are evident.",
+   "paras": [
+    "3(6)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Low",
+   "quote": "The Standard shall generally apply to non-banking assets acquired in settlement of claims only when the indications of impairment of the entity are evident."
+  },
+  {
+   "title": "Disclose the transitional arrangement",
+   "plain": "Disclose whether the regulatory transitional arrangement was applied and its impact on capital and leverage ratios compared with fully loaded ratios.",
+   "paras": [
+    "3(7)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "(2) the impact of such arrangement on the bank’s regulatory capital and leverage ratios, as compared with the bank’s fully loaded capital and leverage ratios had such transitional arrangement not been applied."
+  },
+  {
+   "title": "Disclose stage-wise credit quality of investments",
+   "plain": "Disclose the credit quality of investments covered by paragraph 17 of the 2026 Directions by stage and rating grade, for the current and previous year.",
+   "paras": [
+    "3(8)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "10(3)(x) Credit quality of Investment assets that fall under the list of assets specified in paragraph 17"
+  },
+  {
+   "title": "Reconcile the loss allowance on investments",
+   "plain": "Disclose a reconciliation of opening and closing loss allowance for those investments, by stage.",
+   "paras": [
+    "3(8)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "10(3) (xi) Reconciliation of the opening balance with the closing balance of the Loss allowance for Investments that fall under the list of assets specified in paragraph 17"
+  },
+  {
+   "title": "Disclose frauds and fraud provisions",
+   "plain": "Disclose the number and amount of frauds and the provisions made for them, for the current and previous year, in the new template.",
+   "paras": [
+    "3(9)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "(ix) Fraud accounts: A bank shall disclose details on the number and amount of frauds as well as the provisioning thereon"
+  },
+  {
+   "title": "Disclose stage-wise credit quality of loans",
+   "plain": "Disclose the credit quality of loans covered by paragraph 17 by stage and days past due, with a summary of gross carrying amount, ECL allowance and net carrying amount.",
+   "paras": [
+    "3(10)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "10(4) (xii) Credit quality of Loan Assets that fall under the list of assets specified in paragraph 17"
+  },
+  {
+   "title": "Disclose credit quality of commitments and guarantees",
+   "plain": "Disclose the credit quality of loan commitments and financial guarantees by stage, and give the same table for other financial instruments under the 2026 Directions.",
+   "paras": [
+    "3(10)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "10(4) (xiii) Credit quality of Loan commitments and financial guarantees that fall under the list of assets specified in paragraph 17"
+  },
+  {
+   "title": "Reconcile the loss allowance on loans and commitments",
+   "plain": "Disclose reconciliations of opening and closing loss allowance for loans, loan commitments, financial guarantee contracts and other financial instruments.",
+   "paras": [
+    "3(10)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "10(4) (xv) Reconciliation of the opening balance with the closing balance of the loss allowance for Loans"
+  },
+  {
+   "title": "Use the ECGC seven-category country risk scale",
+   "plain": "Until moving to internal ratings, classify country risk exposures using the ECGC seven-category classification in the revised country exposure table.",
+   "paras": [
+    "3(11)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "Till a bank moves over to internal rating systems, it shall use the seven-category classification followed by Export Credit Guarantee Corporation of India Ltd. (ECGC) for the purpose of classification for country risk exposures."
+  },
+  {
+   "title": "Disclose currency induced credit risk policies and capital",
+   "plain": "Disclose policies to manage currency induced credit risk and the incremental capital held for it.",
+   "paras": [
+    "3(12)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "Unhedged foreign currency exposure: A bank shall disclose its policies to manage currency induced credit risk. The bank shall also disclose the incremental capital held by it towards this risk."
+  },
+  {
+   "title": "Apply the changes from April 1, 2027",
+   "plain": "The amendments come into force from April 1, 2027.",
+   "paras": [
+    "4"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "4. The above amendments shall come into force from April 01, 2027."
+  }
+ ],
+ "penalties": []
+}
