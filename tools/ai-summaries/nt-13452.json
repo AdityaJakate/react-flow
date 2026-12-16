@@ -1,0 +1,57 @@
+{
+ "code": "nt-13452",
+ "summary": [
+  "This amends the Investment Portfolio Directions for this class of bank on the Investment Fluctuation Reserve (IFR), with effect from May 18, 2026, the date of issue.",
+  "RBI made the change in view of certain operational constraints faced by banks in maintaining the IFR.",
+  "Paragraph 112 is replaced: a bank must build the IFR out of realised gains on sale of investments, subject to available net profit, until it is at least 2 per cent of the AFS and FVTPL (including HFT) portfolio.",
+  "The 2 per cent minimum is checked once a year, on the AFS and FVTPL (including HFT) portfolio values as of the balance sheet date.",
+  "Transfers to the IFR are made from net profit after mandatory appropriations."
+ ],
+ "whatChanged": "Replaces paragraph 112 so that the IFR is built from realised gains on sale of investments, subject to net profit, until it is at least 2 per cent of the AFS and FVTPL (including HFT) portfolio, assessed annually.",
+ "obligations": [
+  {
+   "title": "Apply the revised IFR rule from May 18, 2026",
+   "plain": "The amendment takes effect from its date of issue, May 18, 2026.",
+   "paras": [
+    "3(ii)"
+   ],
+   "due": "May 18, 2026",
+   "priority": "Medium",
+   "quote": "(ii) These Amendment Directions shall come into effect from the date of issue."
+  },
+  {
+   "title": "Build the IFR from realised investment gains",
+   "plain": "Create the IFR out of realised gains on sale of investments, subject to available net profit, until it reaches at least 2 per cent of the AFS and FVTPL (including HFT) portfolio.",
+   "paras": [
+    "4(i)",
+    "112"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "112. A bank shall create an Investment Fluctuation Reserve (IFR) out of the realised gains on sale of investments, subject to the availability of net profit, until the balance in IFR is at least two per cent of the AFS and FVTPL (including HFT) portfolio."
+  },
+  {
+   "title": "Check the 2 per cent minimum every year",
+   "plain": "Assess the IFR minimum once a year using AFS and FVTPL (including HFT) portfolio values as of the balance sheet date.",
+   "paras": [
+    "4(i)",
+    "112"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "This minimum requirement shall be assessed annually based on the AFS and FVTPL (including HFT) portfolio values as of the balance sheet date."
+  },
+  {
+   "title": "Transfer to IFR after mandatory appropriations",
+   "plain": "Make transfers to the IFR from net profit after mandatory appropriations.",
+   "paras": [
+    "4(i)",
+    "112"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Transfer to IFR shall be made from net profit after mandatory appropriations."
+  }
+ ],
+ "penalties": []
+}

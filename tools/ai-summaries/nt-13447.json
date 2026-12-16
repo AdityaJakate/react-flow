@@ -1,0 +1,68 @@
+{
+ "code": "nt-13447",
+ "summary": [
+  "This amends the Capital Adequacy Directions for this class of bank on counting quarterly profits in CET1 capital, with immediate effect from May 08, 2026.",
+  "Paragraph 11(x) is replaced so that a bank may count current year profits for CRAR every quarter.",
+  "The quarter's financial statements must be audited or have a limited review.",
+  "The profit counted is net profit to date less a quarter of the average dividend of the last three years for each quarter elapsed (EPt = NPt minus 0.25 times D times t).",
+  "Any cumulative net loss up to the quarter end must be fully deducted from CET1 capital for that quarter."
+ ],
+ "whatChanged": "Replaces paragraph 11(x) on reckoning quarterly profits for CRAR, adding the eligible profit formula and requiring cumulative quarterly losses to be fully deducted from CET1 capital.",
+ "obligations": [
+  {
+   "title": "Apply the new quarterly profit rule now",
+   "plain": "Use the revised paragraph 11(x) from May 08, 2026.",
+   "paras": [
+    "4"
+   ],
+   "due": "May 08, 2026",
+   "priority": "High",
+   "quote": "4. These Directions shall come into force with immediate effect."
+  },
+  {
+   "title": "Count quarterly profits only after audit or review",
+   "plain": "Count current year profits for CRAR each quarter only if that quarter's financial statements are audited or have a limited review.",
+   "paras": [
+    "5",
+    "11(x)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(a) The financial statements shall be audited or subjected to limited review on a quarterly basis"
+  },
+  {
+   "title": "Reckon quarterly profits for CRAR",
+   "plain": "You may include current year profits in CRAR on a quarterly basis, subject to the audit and formula conditions.",
+   "paras": [
+    "5",
+    "11(x)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(x) A bank may reckon the profits in current financial year for CRAR calculation on a quarterly basis"
+  },
+  {
+   "title": "Reduce profits by the average dividend",
+   "plain": "Use the formula EPt = NPt minus 0.25 times D times t, where D is the average dividend of the last three financial years.",
+   "paras": [
+    "5",
+    "11(x)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "D = average dividend paid during the last three financial years"
+  },
+  {
+   "title": "Deduct cumulative losses from CET1 in full",
+   "plain": "Fully deduct any cumulative net loss up to the quarter end when calculating CET1 capital for that quarter.",
+   "paras": [
+    "5",
+    "11(x)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The cumulative net loss up to the quarter end shall be fully deducted while calculating CET1 capital for the relevant quarter"
+  }
+ ],
+ "penalties": []
+}

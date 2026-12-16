@@ -1,0 +1,57 @@
+{
+ "code": "nt-13459",
+ "summary": [
+  "This is the third amendment to the Financial Statements Directions for this class of bank, with effect from May 18, 2026, the date of issue.",
+  "RBI made it following the Investment Portfolio Amendment Directions, 2026 for this class of bank, which discontinued the Investment Fluctuation Reserve.",
+  "The compilation note for Revenue and Other Reserves under Schedule 2(IV) is replaced: Revenue Reserve means any reserve other than Capital Reserve.",
+  "Amounts kept for depreciation, renewals, fall in asset value or a known liability are not reserves.",
+  "Paragraph 10(3)(vi) is replaced with a disclosure of the movement of provisions for non-performing investments, showing opening balance, additions, write-offs or write-backs and closing balance for the current and previous year."
+ ],
+ "whatChanged": "Substitutes the notes for Revenue and Other Reserves under Schedule 2(IV) in the table under paragraph 5(1), and substitutes paragraph 10(3)(vi) with a disclosure of the movement of provisions for non-performing investments.",
+ "obligations": [
+  {
+   "title": "Apply the disclosure changes from May 18, 2026",
+   "plain": "The amendment takes effect from its date of issue, May 18, 2026.",
+   "paras": [
+    "3(ii)"
+   ],
+   "due": "May 18, 2026",
+   "priority": "Medium",
+   "quote": "(ii) These Amendment Directions shall come into effect from the date of issue."
+  },
+  {
+   "title": "Classify any non-capital reserve as Revenue Reserve",
+   "plain": "Show every reserve other than Capital Reserve as Revenue Reserve under Schedule 2(IV).",
+   "paras": [
+    "4(i)",
+    "5(1)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The expression 'Revenue Reserve' shall mean any reserve other than Capital Reserve."
+  },
+  {
+   "title": "Keep provisions out of reserves",
+   "plain": "Do not show amounts kept for depreciation, renewals, fall in asset value or a known liability as reserves.",
+   "paras": [
+    "4(i)",
+    "5(1)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The expression 'reserve' shall not include any amount retained by way of providing for depreciation, renewals, or diminution in value of assets or retained by way of providing for any known liability."
+  },
+  {
+   "title": "Disclose movement of provisions for NPIs",
+   "plain": "In the notes, show the opening balance, provisions made, write-offs or write-backs and closing balance of provisions held for non-performing investments, for the current and previous year.",
+   "paras": [
+    "4(ii)",
+    "10(3)(vi)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Movement of provisions for non-performing investments (NPIs)"
+  }
+ ],
+ "penalties": []
+}
