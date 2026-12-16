@@ -1,0 +1,46 @@
+{
+ "code": "nt-13698",
+ "summary": [
+  "RBI has cut short the window for leaving certain advances out of Adjusted Net Bank Credit (ANBC) for priority sector targets.",
+  "The exclusion covers advances against fresh FCNR(B) deposits of three to five years and NRE term deposits of three years or more that are exempt from CRR and SLR.",
+  "Only such deposits mobilised up to August 31, 2026 now count, in place of September 30, 2026.",
+  "This matches the CRR and SLR amendment directions of August 25, 2026.",
+  "The amount left out of ANBC still cannot exceed the eligible fresh FCNR(B) and NRE deposits outstanding.",
+  "The change takes effect immediately, from September 11, 2026."
+ ],
+ "whatChanged": "Item VI in the table at paragraph 6.1 now refers to the CRR and SLR Fourth Amendment Directions of August 25, 2026, so the end date of the ANBC exclusion moves from September 30, 2026 to August 31, 2026.",
+ "obligations": [
+  {
+   "title": "Exclude from ANBC only advances against deposits raised up to August 31, 2026",
+   "plain": "Leave out of ANBC only advances against eligible fresh FCNR(B) and NRE deposits mobilised up to August 31, 2026, and recompute priority sector targets.",
+   "paras": [
+    "2"
+   ],
+   "due": "September 11, 2026",
+   "priority": "High",
+   "quote": "On a review, it has been decided to amend the date “September 30, 2026” to the date “August 31, 2026” for the aforesaid exemptions."
+  },
+  {
+   "title": "Cap the ANBC exclusion at eligible deposits outstanding",
+   "plain": "The amount excluded from ANBC cannot be more than the fresh FCNR(B) and NRE deposits outstanding that are exempt from CRR and SLR.",
+   "paras": [
+    "6.1",
+    "2(i)"
+   ],
+   "due": "September 11, 2026",
+   "priority": "Medium",
+   "quote": "The amount to be excluded from ANBC for computation of priority sector targets shall not exceed the fresh outstanding FCNR (B) / NRE deposits eligible for exemption from maintenance of CRR / SLR in terms of the above Amendment Directions."
+  },
+  {
+   "title": "Note that the change applies immediately",
+   "plain": "The amendment took effect on September 11, 2026.",
+   "paras": [
+    "3"
+   ],
+   "due": "September 11, 2026",
+   "priority": "Low",
+   "quote": "The above amendment shall come into force with immediate effect."
+  }
+ ],
+ "penalties": []
+}
