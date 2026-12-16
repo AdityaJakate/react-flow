@@ -222,10 +222,13 @@ public class SeedLoader implements ApplicationRunner {
         return true;
     }
 
-    private static final java.util.regex.Pattern MD_ID =
-            java.util.regex.Pattern.compile("BS_ViewMasDirections\\.aspx\\?.*\\b[iI]d=(\\d+)");
+    private static final java.util.regex.Pattern MD_ID = java.util.regex.Pattern.compile(
+            "(?i)(?:BS_ViewMasDirections|NotificationUser|BS_CircularIndexDisplay)\\.aspx\\?.*\\bid=(\\d+)");
 
-    /** RBI's id for a Master Direction, read from its link. Other links have no catalogue id. */
+    /**
+     * RBI's id for a Master Direction or a notification, read from its link. RBI numbers both in one series, so a
+     * catalogue row with that id is the same document. Other links have no catalogue id.
+     */
     static String externalId(String url) {
         if (url == null) return null;
         java.util.regex.Matcher m = MD_ID.matcher(url);
