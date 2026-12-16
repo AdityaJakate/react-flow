@@ -1,0 +1,64 @@
+{
+ "code": "nt-13172",
+ "summary": [
+  "Until now only AD Category-I banks filed the LRS daily return on RBI's CIMS portal, and they included the LRS deals of AD Category-II entities and FFMCs attached to them.",
+  "From January 1, 2026, AD Category-II banks and entities and full-fledged money changers (FFMCs) file the LRS daily return themselves on CIMS, including a nil report where applicable.",
+  "With CIMS access they can check how much a resident individual has already remitted under LRS this financial year, by PAN, before handling the next LRS request.",
+  "They may stop sending their LRS transactions through AD Category-I banks.",
+  "Everyone must follow the CIMS user manual for this return. Newly on-boarded entities can approach the Foreign Exchange Department of their RBI Regional Office for help."
+ ],
+ "whatChanged": "AD Category-II banks and entities and FFMCs must file their own LRS daily return on CIMS from January 1, 2026, instead of reporting through AD Category-I banks.",
+ "obligations": [
+  {
+   "title": "File the LRS daily return on CIMS",
+   "plain": "AD Category-II banks and entities and FFMCs file the LRS daily return on CIMS, including a nil report if applicable, from January 1, 2026.",
+   "paras": [
+    "3"
+   ],
+   "due": "January 1, 2026",
+   "priority": "High",
+   "quote": "Accordingly, all AD Category-II banks / entities and FFMCs are advised to submit the ‘LRS daily return’ (including ‘nil’ report, if applicable) with effect from January 01, 2026."
+  },
+  {
+   "title": "Stop reporting LRS transactions through AD Category-I banks",
+   "plain": "Once filing directly, AD Category-II entities and FFMCs may stop routing their LRS transactions through AD Category-I banks.",
+   "paras": [
+    "3"
+   ],
+   "due": "January 1, 2026",
+   "priority": "Medium",
+   "quote": "Consequently, AD Category-II banks/ entities and FFMCs may discontinue submitting the LRS transactions through AD category-I banks."
+  },
+  {
+   "title": "Check the cumulative LRS amount before each remittance",
+   "plain": "Use CIMS to check the amount a resident individual has remitted under LRS this financial year, by PAN, before facilitating the next request.",
+   "paras": [
+    "2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "With this, AD Category-II banks/ entities and FFMCs shall be able to check the cumulative amount remitted by a resident individual (PAN-wise) under LRS during the current financial year, before facilitating their next requested LRS transaction."
+  },
+  {
+   "title": "Follow the CIMS user manual",
+   "plain": "All Authorised Persons follow the User Manual for the LRS daily return, found under Downloads on the CIMS portal.",
+   "paras": [
+    "4"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "All Authorised Persons, including the AD Category-II banks/ entities and FFMCs are advised to follow the instructions provided in the User Manual for submission of ‘LRS daily return’- under ‘Downloads’ on CIMS portal."
+  },
+  {
+   "title": "Raise onboarding issues with the Regional Office",
+   "plain": "Entities newly on-boarded onto CIMS can approach the Foreign Exchange Department of their RBI Regional Office to resolve issues.",
+   "paras": [
+    "4"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "It is further advised that AD Category-II banks/entities and FFMCs, who have been newly on-boarded onto CIMS may approach the Foreign Exchange Department of the concerned Regional Office of the Reserve Bank of India for resolving any issues in this regard."
+  }
+ ],
+ "penalties": []
+}

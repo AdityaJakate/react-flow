@@ -1,0 +1,191 @@
+{
+ "code": "nt-13222",
+ "summary": [
+  "A definition of current account is added to paragraph 4 of the Miscellaneous Directions of November 28, 2025.",
+  "Section B of Chapter VI is renamed Maintenance of Current Accounts, and new paragraphs 55A to 55K are added after paragraph 55.",
+  "The bank can keep current accounts freely only where the banking system's total exposure to the customer is under ₹10 crore.",
+  "Where that exposure is ₹10 crore or more, the bank can keep only collection accounts, which must pass funds on to the customer's designated account within two working days.",
+  "FEMA accounts, accounts required by a statute or regulator, and accounts of regulated entities for their regulated work are exempt from the limit.",
+  "Accounts must be checked at least every half-year, flagged in the core banking system, and kept from being used as pass-through channels.",
+  "The changes apply from April 1, 2026, and the bank can adopt them earlier in full."
+ ],
+ "whatChanged": "Paragraph 4(1A) defining current account is inserted, Chapter VI Section B is renamed Maintenance of Current Accounts, and paragraphs 55A to 55K are added.",
+ "obligations": [
+  {
+   "title": "Keep current accounts freely below ₹10 crore",
+   "plain": "Where the banking system's total exposure to the customer is under ₹10 crore, current accounts can be kept without restriction.",
+   "paras": [
+    "3(3)",
+    "55B"
+   ],
+   "due": "April 1, 2026",
+   "priority": "Medium",
+   "quote": "A bank may maintain current account without any restriction in case of customers where the aggregate exposure of the banking system to the customer is less than ₹10 crore."
+  },
+  {
+   "title": "Keep only collection accounts at ₹10 crore or more",
+   "plain": "For customers with banking system exposure of ₹10 crore or more, only collection accounts can be kept.",
+   "paras": [
+    "3(3)",
+    "55C"
+   ],
+   "due": "April 1, 2026",
+   "priority": "High",
+   "quote": "A bank may maintain only collection accounts in case of customers to whom the exposure of the banking system is ₹10 crore or more."
+  },
+  {
+   "title": "Pass collection account funds on within two working days",
+   "plain": "Money credited to a collection account must go to the customer's designated CC, current or OD account within two working days.",
+   "paras": [
+    "3(3)",
+    "55D"
+   ],
+   "due": "April 1, 2026",
+   "priority": "High",
+   "quote": "Funds credited into a collection account shall be remitted within two working days of receipt of such funds to a Cash Credit Account (CC), current account, or Overdraft Account (OD) maintained with any bank in the banking system and designated by the borrower for this purpose"
+  },
+  {
+   "title": "Debit statutory and own dues before passing funds on",
+   "plain": "Taxes and other statutory dues, and dues to the bank itself, can be taken from the collection account first.",
+   "paras": [
+    "3(3)",
+    "55D"
+   ],
+   "due": "April 1, 2026",
+   "priority": "Low",
+   "quote": "Provided that statutory dues such as taxes, and dues, if any, to the bank maintaining the collection account may be debited before remitting the funds."
+  },
+  {
+   "title": "Use exempt accounts only for their stated purpose",
+   "plain": "FEMA, statutory and regulated entity accounts are exempt, but must be used only for the permitted purposes.",
+   "paras": [
+    "3(3)",
+    "55E"
+   ],
+   "due": "April 1, 2026",
+   "priority": "Medium",
+   "quote": "Provided that banks operating the above-mentioned exempted accounts shall ensure that transactions in such accounts are used only for the permitted / specified purposes."
+  },
+  {
+   "title": "Send surplus funds in exempt accounts to the designated account",
+   "plain": "Any surplus in an exempt account must be moved to the customer's designated account.",
+   "paras": [
+    "3(3)",
+    "55E"
+   ],
+   "due": "April 1, 2026",
+   "priority": "Medium",
+   "quote": "Surplus funds, if any, in such accounts shall be remitted to the designated account."
+  },
+  {
+   "title": "Review accounts at least every half-year",
+   "plain": "Check the accounts regularly, and at least once every six months, to confirm they still meet these rules.",
+   "paras": [
+    "3(3)",
+    "55F"
+   ],
+   "due": "April 1, 2026",
+   "priority": "High",
+   "quote": "all banks shall monitor accounts maintained with them on a regular basis, and in any case at least once every half-year."
+  },
+  {
+   "title": "Tell the customer within one month when an account no longer qualifies",
+   "plain": "When exposure reaches ₹10 crore, tell the customer within a month that the account must become a collection account or be closed.",
+   "paras": [
+    "3(3)",
+    "55G"
+   ],
+   "due": "April 1, 2026",
+   "priority": "High",
+   "quote": "then the bank shall notify the customer(s) concerned promptly, and in any case within one month from the date of observing such ineligibility, that the account must either be converted to a collection account or closed."
+  },
+  {
+   "title": "Convert or close the account within three months",
+   "plain": "The conversion or closure must be finished within three months of finding that the account no longer qualifies.",
+   "paras": [
+    "3(3)",
+    "55G"
+   ],
+   "due": "April 1, 2026",
+   "priority": "High",
+   "quote": "The conversion or closure process, as the case may be, shall be completed within three months of observing such ineligibility."
+  },
+  {
+   "title": "Flag these accounts in the core banking system",
+   "plain": "Mark accounts opened under these rules in the core banking system so they are easy to find and monitor.",
+   "paras": [
+    "3(3)",
+    "55H"
+   ],
+   "due": "April 1, 2026",
+   "priority": "Medium",
+   "quote": "Accounts opened in terms of these Directions shall be appropriately flagged in the bank’s core banking solution (CBS) to ensure clear identification and to facilitate effective monitoring."
+  },
+  {
+   "title": "Monitor multiple accounts at borrower and account level",
+   "plain": "Where a borrower has several accounts, watch the accounts and their cash flows for the borrower as a whole and for each account.",
+   "paras": [
+    "3(3)",
+    "55H"
+   ],
+   "due": "April 1, 2026",
+   "priority": "Medium",
+   "quote": "Banks maintaining multiple accounts for a borrower shall ensure that such accounts and transactions and cashflows therein are monitored at the borrower level as also at the account level."
+  },
+  {
+   "title": "Stop accounts being used as pass-through channels",
+   "plain": "Accounts must be used only for the holder's own authorised business, never to route third-party transactions.",
+   "paras": [
+    "3(3)",
+    "55I"
+   ],
+   "due": "April 1, 2026",
+   "priority": "High",
+   "quote": "These accounts shall not, under any circumstances, be used as pass-through channels for facilitating third-party transactions."
+  },
+  {
+   "title": "Flag accounts allowed to carry third-party transactions",
+   "plain": "Accounts of entities licensed to handle third-party transactions must be flagged in the core banking system.",
+   "paras": [
+    "3(3)",
+    "55I"
+   ],
+   "due": "April 1, 2026",
+   "priority": "Medium",
+   "quote": "Any account that has been permitted to carry out such third-party transactions shall be appropriately flagged in the bank’s CBS to ensure clear identification and to facilitate effective monitoring."
+  },
+  {
+   "title": "Stop unlicensed deposit taking or payment services through accounts",
+   "plain": "Make sure holders without RBI authorisation do not take deposits or provide payment services through their accounts.",
+   "paras": [
+    "3(3)",
+    "55J"
+   ],
+   "due": "April 1, 2026",
+   "priority": "High",
+   "quote": "A bank shall ensure that an accountholder, who is not licensed or authorised by the Reserve Bank to accept deposits or to provide payment services, do not engage in such activities through accounts maintained with them."
+  },
+  {
+   "title": "Put in place systems to detect prohibited use",
+   "plain": "Build monitoring that flags unusually high volumes, frequent pass-through activity or transactions that don't fit the holder's business.",
+   "paras": [
+    "3(3)",
+    "55K"
+   ],
+   "due": "April 1, 2026",
+   "priority": "High",
+   "quote": "Robust monitoring systems shall be implemented to detect the above prohibited usage, including mechanisms to flag accounts exhibiting unusually high transaction volumes, frequent pass-through activities, or inconsistencies between the accountholder’s stated line of business and transactions carried out through the account."
+  },
+  {
+   "title": "Apply the changes from April 1, 2026",
+   "plain": "The new current account rules take effect on April 1, 2026, and can be adopted earlier in full.",
+   "paras": [
+    "4"
+   ],
+   "due": "April 1, 2026",
+   "priority": "Medium",
+   "quote": "The above amendments shall come into force from April 1, 2026."
+  }
+ ],
+ "penalties": []
+}

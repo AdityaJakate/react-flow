@@ -1,0 +1,169 @@
+{
+ "code": "nt-13189",
+ "summary": [
+  "Credit institutions must report credit information to credit information companies four times a month, as on the 9th, 16th, 23rd and last day of each month.",
+  "The month-end full file of all active and recently closed accounts is due by the 5th of the next month.",
+  "The mid-month reports carry only new, closed, changed or overdue accounts, and are due within four calendar days.",
+  "Credit information companies must report late-submitting institutions on the DAKSH portal every half-year.",
+  "They must use uniform data validation rules, rejection reasons, correction formats and enquiry tables, and give data quality scores faster.",
+  "Rejected data must be corrected and sent again by the next reporting date.",
+  "The changes apply from July 1, 2026."
+ ],
+ "whatChanged": "Paragraphs 15(1), 15(2), 19(1), 19(2), 20(1), 20(3), 39(1) and 39(2) are replaced, and new paragraphs 19(5) and 21(10) are added.",
+ "obligations": [
+  {
+   "title": "Report credit information four times a month",
+   "plain": "Submit credit information to credit information companies as on the 9th, 16th, 23rd and last day of each month.",
+   "paras": [
+    "4(i)",
+    "15(1)(i)"
+   ],
+   "due": "July 1, 2026",
+   "priority": "High",
+   "quote": "A CI shall submit credit information as on 9th, 16th, 23rd and last day of the month (hereinafter referred to as the reference dates) to CICs."
+  },
+  {
+   "title": "Send the full month-end file by the 5th",
+   "plain": "Send the full file of month-end credit records, including accounts closed since the last report, by the 5th of the next month.",
+   "paras": [
+    "4(i)",
+    "15(1)(ii)"
+   ],
+   "due": "July 1, 2026",
+   "priority": "High",
+   "quote": "A CI shall submit the full file containing credit information records as on the last day of the month to the CICs, by 5th day of the next month."
+  },
+  {
+   "title": "Send mid-month incremental files within four days",
+   "plain": "For the 9th, 16th and 23rd, send only new, closed, changed or overdue accounts, within four calendar days.",
+   "paras": [
+    "4(i)",
+    "15(1)(iii)"
+   ],
+   "due": "July 1, 2026",
+   "priority": "High",
+   "quote": "The CI shall submit such credit information to CICs within four (4) calendar days from the above-mentioned dates."
+  },
+  {
+   "title": "Report late-submitting institutions every half-year",
+   "plain": "Credit information companies report institutions that miss submission timelines on the DAKSH portal as on March 31 and September 30.",
+   "paras": [
+    "4(ii)",
+    "15(2)"
+   ],
+   "due": "July 1, 2026",
+   "priority": "Medium",
+   "quote": "A CIC shall report on the DAKSH portal, a list of CIs which fail to adhere to the data submission timelines to Department of Supervision, Reserve Bank of India, Central Office, at half yearly intervals (as on March 31 and September 30 each year) for information and monitoring purposes."
+  },
+  {
+   "title": "Use uniform data validation rules",
+   "plain": "Credit information companies apply the same data acceptance rules and share them with institutions to cut rejections.",
+   "paras": [
+    "4(iii)",
+    "19(1)"
+   ],
+   "due": "July 1, 2026",
+   "priority": "Medium",
+   "quote": "CICs shall implement uniform data acceptance validation rules and share the same with the CIs, so that instances of data rejection are minimised."
+  },
+  {
+   "title": "Use uniform correction formats and encryption",
+   "plain": "Credit information companies use the same online maintenance formats and encryption standards.",
+   "paras": [
+    "4(iii)",
+    "19(1)"
+   ],
+   "due": "July 1, 2026",
+   "priority": "Medium",
+   "quote": "Further, the CICs shall implement uniform Online Maintenance (process used by CIs to request changes in the credit information reported to CICs) formats and encryption standards."
+  },
+  {
+   "title": "Give standard rejection reasons",
+   "plain": "Credit information companies set rejection reasons in the same way and share them with the institutions.",
+   "paras": [
+    "4(iv)",
+    "19(2)"
+   ],
+   "due": "July 1, 2026",
+   "priority": "Medium",
+   "quote": "The reasons for rejection shall be parameterised uniformly by the CICs and circulated among the CIs concerned."
+  },
+  {
+   "title": "Fix and resend rejected data by the next reporting date",
+   "plain": "Correct data the credit information company rejected and send it again before or with the next report.",
+   "paras": [
+    "4(v)",
+    "19(5)"
+   ],
+   "due": "July 1, 2026",
+   "priority": "High",
+   "quote": "A CI shall rectify the rejected data shared by CICs and re-submit the same to CICs before/ along with submission of data of subsequent reporting reference date."
+  },
+  {
+   "title": "Give file-level data quality scores within three days",
+   "plain": "Credit information companies give a data quality index for every file and segment within three calendar days of receipt.",
+   "paras": [
+    "4(vi)",
+    "20(1)"
+   ],
+   "due": "July 1, 2026",
+   "priority": "Medium",
+   "quote": "A CIC shall provide file level DQI for all the reporting segments (Consumer, Commercial, and Microfinance) for all the files to the concerned CI within three (3) calendar days of their receipt."
+  },
+  {
+   "title": "Give monthly institution-level data quality scores by the 10th",
+   "plain": "Credit information companies give each institution its monthly data quality index for all segments by the 10th of the next month.",
+   "paras": [
+    "4(vi)",
+    "20(1)"
+   ],
+   "due": "July 1, 2026",
+   "priority": "Medium",
+   "quote": "CI level DQI shall be provided by a CIC to the concerned CI for all the reporting segments on a monthly basis by the 10th day of the next month."
+  },
+  {
+   "title": "Compute commercial and microfinance scores as weighted averages",
+   "plain": "Institution-level scores for these two segments are the weighted average of the file scores for the month.",
+   "paras": [
+    "4(vii)",
+    "20(3)"
+   ],
+   "due": "July 1, 2026",
+   "priority": "Low",
+   "quote": "The DQI scores for Commercial and Microfinance segments at CI level shall be computed as weighted average of file level DQI scores of all files submitted by a CI in a month in Commercial and Microfinance segments, respectively."
+  },
+  {
+   "title": "Use a uniform enquiry table",
+   "plain": "Credit information companies use the same table for enquiries in their enquiry module.",
+   "paras": [
+    "4(viii)",
+    "21(10)"
+   ],
+   "due": "July 1, 2026",
+   "priority": "Low",
+   "quote": "CICs shall have a uniform table for enquiry purposes in their enquiry module."
+  },
+  {
+   "title": "Share rejection reports within three days",
+   "plain": "Credit information companies load the full and weekly files and share any rejection reports within three calendar days.",
+   "paras": [
+    "4(ix)",
+    "39"
+   ],
+   "due": "July 1, 2026",
+   "priority": "Medium",
+   "quote": "A CIC shall ingest full file and weekly incremental file, as per the data acceptance rules, and share rejection reports, if any, with the CI concerned within three (3) calendar days of their receipt."
+  },
+  {
+   "title": "Apply the changes from July 1, 2026",
+   "plain": "The new reporting rules take effect on July 1, 2026.",
+   "paras": [
+    "3(ii)"
+   ],
+   "due": "July 1, 2026",
+   "priority": "Medium",
+   "quote": "These directions shall come into force from July 01, 2026."
+  }
+ ],
+ "penalties": []
+}

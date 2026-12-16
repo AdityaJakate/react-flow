@@ -1,0 +1,33 @@
+{
+ "code": "nt-13206",
+ "summary": [
+  "The Monetary Policy Committee cut the policy repo rate by 25 basis points, from 5.50 per cent to 5.25 per cent, on December 5, 2025.",
+  "The standing deposit facility rate is now 5.00 per cent.",
+  "The marginal standing facility rate is now 5.50 per cent.",
+  "The changes took effect immediately, and all other LAF terms stay the same."
+ ],
+ "whatChanged": "The repo rate falls from 5.50 to 5.25 per cent, the SDF rate to 5.00 per cent and the MSF rate to 5.50 per cent.",
+ "obligations": [
+  {
+   "title": "Apply the new 5.25 per cent repo rate",
+   "plain": "LAF participants deal at the new repo rate of 5.25 per cent from December 5, 2025.",
+   "paras": [
+    "1"
+   ],
+   "due": "December 5, 2025",
+   "priority": "High",
+   "quote": "it has been decided by the Monetary Policy Committee (MPC) to reduce the policy repo rate under the Liquidity Adjustment Facility (LAF) by 25 basis points from 5.50 per cent to 5.25 per cent with immediate effect."
+  },
+  {
+   "title": "Apply the new SDF and MSF rates",
+   "plain": "The standing deposit facility is now 5.00 per cent and the marginal standing facility 5.50 per cent.",
+   "paras": [
+    "2"
+   ],
+   "due": "December 5, 2025",
+   "priority": "High",
+   "quote": "Consequently, the standing deposit facility (SDF) rate and marginal standing facility (MSF) rate stand adjusted to 5.00 per cent and 5.50 per cent respectively, with immediate effect."
+  }
+ ],
+ "penalties": []
+}

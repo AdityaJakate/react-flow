@@ -1,0 +1,268 @@
+{
+ "code": "nt-13210",
+ "summary": [
+  "This amendment rewrites parts of the Undertaking of Financial Services Directions of November 28, 2025 for the banks those Directions cover, and takes effect from December 05, 2025.",
+  "It updates the definitions of agency business and referral services, and limits what the bank may do under a referral.",
+  "The bank may run permitted businesses itself but cannot set up subsidiaries for non-banking financial services.",
+  "Mutual fund, insurance, pension fund, advisory, portfolio management and broking business may be done only through a group entity held under an NOFHC.",
+  "Equity investment limits are set at 10 per cent of the bank's capital and reserves in one entity and 20 per cent in all, and a stake of 20 per cent or more in an entity needs prior approval.",
+  "New limits apply to investment in AIFs, REITs and InvITs, and a breach must be reported on PRAVAAH within 15 days.",
+  "A bank that does not meet the investment limits must send an action plan by March 31, 2026 and comply by March 31, 2028."
+ ],
+ "whatChanged": "Paragraphs 4, 11 to 13, 16 to 22 and 24 of the Undertaking of Financial Services Directions are changed, and paragraphs 13A, 13B, 31A to 31G and 45A are added.",
+ "obligations": [
+  {
+   "title": "Sell only regulated products under agency business",
+   "plain": "Under an agency arrangement, the bank must sign an agreement with the third-party provider and sell only regulated financial products or services.",
+   "paras": [
+    "5(i)(a)",
+    "4(1)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Under agency business arrangement, the bank shall enter into an agreement with a TPPSP for sale of only regulated financial products or services."
+  },
+  {
+   "title": "Stay out of the provider's processes under a referral",
+   "plain": "Under a referral, the bank must take no part in the third-party product's processes, and its name or brand must not appear on the product documents.",
+   "paras": [
+    "5(i)(c)",
+    "4(14)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Under referral arrangement, the bank shall neither be involved in any of the processes relating to the third-party products or services (TPPS) nor the name or brand of the bank shall feature in any of the product/service documents."
+  },
+  {
+   "title": "Keep referred products off the bank's platform",
+   "plain": "Referred products must not be built into the bank's platform, run in its premises unless permitted, or offered as a micro-site or micro-app; only a link that sends the customer to the provider is allowed.",
+   "paras": [
+    "5(i)(c)",
+    "4(14)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "No processes relating to TPPS shall either be integrated with the bank’s platform/carried out within the premises of the bank (unless specifically permitted) or be accessible in the form of a micro-site or micro-application, except for an access link to redirect the customer to the TPPSP."
+  },
+  {
+   "title": "Get RBI approval before any new form of business",
+   "plain": "The bank needs RBI's prior approval to start any form of business not permitted in these directions.",
+   "paras": [
+    "5(ii)",
+    "12"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall require prior approval of the Reserve Bank to undertake any new form of business, other than those permitted in these directions."
+  },
+  {
+   "title": "Have a policy for each form of business",
+   "plain": "Each form of business needs a policy covering its risks, how they are reduced, and the capital it needs.",
+   "paras": [
+    "5(ii)",
+    "12"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "There shall be a policy for each form of business undertaken by the bank, which comprehensively covers various aspects of the said business including identification of various risks associated with it, an appropriate risk mitigation framework, and adherence to capital allocation norms as applicable."
+  },
+  {
+   "title": "Set up no subsidiary for non-banking financial services",
+   "plain": "The bank cannot set up subsidiaries to carry on non-banking financial services.",
+   "paras": [
+    "5(ii)",
+    "13"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank cannot set up subsidiaries to undertake any non-banking financial services activities."
+  },
+  {
+   "title": "Tell RBI when an NOFHC entity starts a listed business",
+   "plain": "An NOFHC needs no prior approval for its entities to start the businesses in paragraph 13B, but must tell RBI within 15 days of the Board resolution.",
+   "paras": [
+    "5(ii)",
+    "13A"
+   ],
+   "due": "Within 15 days of the Board resolution",
+   "priority": "Medium",
+   "quote": "The NOFHC shall intimate the Reserve Bank within 15 days from the date of resolution of the Board for undertaking such businesses."
+  },
+  {
+   "title": "Run fund, insurance, advisory, PMS and broking business only through an NOFHC entity",
+   "plain": "These businesses must not be run inside the bank and may be done only through a group entity held under the NOFHC, where there is one.",
+   "paras": [
+    "5(ii)",
+    "13B"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Mutual fund business, insurance business, pension fund management, investment advisory and management services, portfolio management services and broking services shall not be carried out departmentally by the bank, but only through a group entity held under NOFHC, as applicable."
+  },
+  {
+   "title": "Keep equity in any one entity within 10 per cent",
+   "plain": "Equity investment in any one entity must not exceed 10 per cent of the bank's paid-up capital and reserves.",
+   "paras": [
+    "5(iii)",
+    "16"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Equity investment by a bank in any entity individually, shall not exceed 10 per cent of the bank’s paid-up share capital and reserves as per the last audited balance sheet or audited/unaudited balance sheet of the latest quarter, whichever is lower."
+  },
+  {
+   "title": "Keep total equity investments within 20 per cent",
+   "plain": "All equity investments together, overseas included, must not exceed 20 per cent of the bank's paid-up capital and reserves.",
+   "paras": [
+    "5(iii)",
+    "17"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The aggregate equity investments made in all entities, including overseas investments, shall not exceed 20 per cent of the bank’s paid-up share capital and reserves as per the last audited balance sheet or audited/unaudited balance sheet of the latest quarter, whichever is lower."
+  },
+  {
+   "title": "Meet capital and profit conditions for stakes under 20 per cent",
+   "plain": "The bank may take under 20 per cent of an entity without approval only if its CRAR stays at the minimum after the investment and it made a net profit in each of the two previous years.",
+   "paras": [
+    "5(iii)",
+    "18"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank’s CRAR shall not be less than the minimum prescribed capital (including Capital Conservation Buffer) post the investment"
+  },
+  {
+   "title": "Get RBI approval for a stake of 20 per cent or more",
+   "plain": "The bank needs RBI's prior approval to hold 20 per cent or more of an entity's equity.",
+   "paras": [
+    "5(iii)",
+    "20"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank, with prior approval of the Reserve Bank, may make an aggregate investment of 20 percent or more in the equity share capital of an entity."
+  },
+  {
+   "title": "Send a disposal plan for shares taken in a restructuring",
+   "plain": "Where the bank gets 20 per cent or more of a non-financial company through a debt restructuring, it must send a time-bound plan to sell the shares.",
+   "paras": [
+    "5(iii)",
+    "21"
+   ],
+   "due": "Within 30 days of the acquisition",
+   "priority": "Medium",
+   "quote": "The action plan shall be submitted within 30 days of such acquisition."
+  },
+  {
+   "title": "Sponsor at most one ARC and hold under 20 per cent",
+   "plain": "The bank may sponsor only one asset reconstruction company, and its stake in any ARC must stay under 20 per cent.",
+   "paras": [
+    "5(iii)",
+    "22"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall not sponsor (as defined in the Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest Act, 2002) more than one Asset Reconstruction Company (ARC). The aggregate shareholding of the bank in any ARC shall be less than 20 per cent of the equity share capital of the ARC."
+  },
+  {
+   "title": "Keep each AIF contribution within 10 per cent of the corpus",
+   "plain": "The bank must not put in more than 10 per cent of a Category I or II AIF scheme's corpus.",
+   "paras": [
+    "5(iv)",
+    "24"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall not contribute more than 10 percent to the corpus of a Category I or Category II AIF Scheme."
+  },
+  {
+   "title": "Make no investment in Category III AIFs",
+   "plain": "The bank must not invest in a Category III AIF scheme.",
+   "paras": [
+    "5(v)",
+    "31A"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "No bank shall make any investment in the corpus of Category III AIF scheme."
+  },
+  {
+   "title": "Do not use AIFs to get round bank rules",
+   "plain": "Exposure to a company through AIF investments must not get round any rule that applies to banks.",
+   "paras": [
+    "5(v)",
+    "31B"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Additionally, banks shall ensure that their exposure in an investee company through their investments in AIF schemes does not result in circumvention of any regulations applicable to banks."
+  },
+  {
+   "title": "Keep each REIT or InvIT holding within 10 per cent",
+   "plain": "No more than 10 per cent of a REIT's or InvIT's unit capital, within the overall 20 per cent of net worth ceiling for direct investments.",
+   "paras": [
+    "5(v)",
+    "31C"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "No bank shall make an investment of more than 10 per cent in the unit capital of a Real Estate Investment Trust/Infrastructure Investment Trust within the overall ceiling of 20 per cent of the bank’s net worth permitted for all direct investments in shares, convertible bonds/ debentures, units of equity-oriented mutual funds and exposures to AIFs."
+  },
+  {
+   "title": "Cover AIF and business line risks in ICAAP",
+   "plain": "The bank's ICAAP must account for the risks of AIF equity investments and for its capital and risk policy across all business lines.",
+   "paras": [
+    "5(v)",
+    "31D"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "As part of bank’s ICAAP framework, the following shall be accounted for the purpose of determining additional capital requirement which will be subject to Supervisory Review and Evaluation Process"
+  },
+  {
+   "title": "Report a breach of the limits on PRAVAAH",
+   "plain": "Any breach of these limits must be reported to RBI's Department of Regulation on PRAVAAH with the reason and a plan to fix it.",
+   "paras": [
+    "5(v)",
+    "31F"
+   ],
+   "due": "Within 15 days of the breach",
+   "priority": "High",
+   "quote": "Breach, if any, in the limits prescribed under this Master Direction shall be reported to the Department of Regulation of the Reserve Bank on PRAVAAH portal through the applicable form within 15 days, from the date of occurrence of such breach along with reason for such a breach and a plan to correct the same."
+  },
+  {
+   "title": "Send an action plan to meet the investment limits",
+   "plain": "A bank that does not meet the investment rules must send an action plan by March 31, 2026 and comply no later than March 31, 2028.",
+   "paras": [
+    "5(v)",
+    "31G"
+   ],
+   "due": "March 31, 2026",
+   "priority": "High",
+   "quote": "A bank which is not in conformity with the directions given in paragraphs 16 to 22 and 31A to 31C above, shall submit an action plan by March 31, 2026, to comply with the provisions contained herein within a specified timeline but not later than March 31, 2028."
+  },
+  {
+   "title": "Use the commodity rules to clear equity derivatives",
+   "plain": "A bank may become a Professional Clearing Member in equity derivatives, under the same conditions as for commodity derivatives.",
+   "paras": [
+    "5(vi)",
+    "45A"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "A bank may become Professional Clearing Member for equity derivative segment of the SEBI recognized stock exchanges."
+  },
+  {
+   "title": "Apply the changes from December 05, 2025",
+   "plain": "The amendments apply from December 05, 2025.",
+   "paras": [
+    "4"
+   ],
+   "due": "December 05, 2025",
+   "priority": "Low",
+   "quote": "The provisions shall come into effect from December 05, 2025."
+  }
+ ],
+ "penalties": []
+}

@@ -1,0 +1,56 @@
+{
+ "code": "nt-13211",
+ "summary": [
+  "This amendment changes two definitions in the Undertaking of Financial Services Directions of November 28, 2025 for the banks those Directions cover.",
+  "Agency business now means selling a third-party provider's financial products to the bank's own customers as its agent, without taking any risk, under an agreement for regulated products only.",
+  "Referral services now means only giving customers information about a third-party provider's products, with no part in the provider's processes and no bank branding on its documents.",
+  "It follows a draft direction placed on RBI's website on October 04, 2024, and takes effect from December 05, 2025."
+ ],
+ "whatChanged": "Sub-paras (1) and (3) of paragraph 4 are substituted, and the old sub-para (1), which defines Financial Services Company, becomes (1A).",
+ "obligations": [
+  {
+   "title": "Sell only regulated products under agency business",
+   "plain": "Under an agency arrangement, the bank must sign an agreement with the third-party provider and sell only regulated financial products or services.",
+   "paras": [
+    "5(i)(a)",
+    "4(1)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Under agency business arrangement, the bank shall enter into an agreement with a TPPSP for sale of only regulated financial products or services."
+  },
+  {
+   "title": "Stay out of the provider's processes under a referral",
+   "plain": "Under a referral, the bank must take no part in the third-party product's processes, and its name or brand must not appear on the product documents.",
+   "paras": [
+    "5(i)(c)",
+    "4(3)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Under referral arrangement, the bank shall neither be involved in any of the processes relating to the third-party products or services (TPPS) nor the name or brand of the bank shall feature in any of the product/service documents."
+  },
+  {
+   "title": "Keep referred products off the bank's platform",
+   "plain": "Referred products must not be built into the bank's platform, run in its premises unless permitted, or offered as a micro-site or micro-app; only a link that sends the customer to the provider is allowed.",
+   "paras": [
+    "5(i)(c)",
+    "4(3)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "No processes relating to TPPS shall either be integrated with the bank’s platform/carried out within the premises of the bank (unless specifically permitted) or be accessible in the form of a micro-site or micro-application, except for an access link to redirect the customer to the TPPSP."
+  },
+  {
+   "title": "Apply the changes from December 05, 2025",
+   "plain": "The new definitions apply from December 05, 2025.",
+   "paras": [
+    "4"
+   ],
+   "due": "December 05, 2025",
+   "priority": "Low",
+   "quote": "The provisions shall come into effect from December 05, 2025."
+  }
+ ],
+ "penalties": []
+}

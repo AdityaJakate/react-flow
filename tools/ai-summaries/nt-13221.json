@@ -1,0 +1,268 @@
+{
+ "code": "nt-13221",
+ "summary": [
+  "The Credit Risk Management Directions of November 28, 2025 gain definitions of cash credit, current account and overdraft in paragraph 4(1), and a new Chapter VIA on maintaining these accounts from April 1, 2026.",
+  "Cash credit accounts have no restriction, and current and OD accounts are unrestricted where the banking system's total exposure to the customer is under ₹10 crore.",
+  "At ₹10 crore or more, only a bank with at least a 10 per cent share of the exposure may keep current or OD accounts, with fallbacks for the two largest lenders and with NOCs; other banks keep only collection accounts.",
+  "Collection accounts must pass funds to the borrower's designated account within two working days.",
+  "FEMA, statutory and regulated-entity accounts are exempt from the eligibility test, but must be used only for their permitted purposes.",
+  "Accounts must be reviewed at least every half-year, flagged in the core banking system, and converted or closed within three months once the bank is no longer eligible.",
+  "Accounts must not be used as pass-through channels or for unlicensed deposit taking or payment services, and term loans should preferably go straight to the beneficiary."
+ ],
+ "whatChanged": "Paragraph 4(1) with definitions of cash credit, current account and overdraft is inserted, the old paragraph 4 becomes 4(2), and Chapter VIA, paragraphs 25A to 25N, is added.",
+ "obligations": [
+  {
+   "title": "Offer cash credit accounts without restriction",
+   "plain": "Cash credit accounts can be given as the customer needs, with no limit under the new chapter.",
+   "paras": [
+    "3(2)",
+    "25B"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "A bank may provide such cash credit facilities as per the needs of the customer, without any restriction under this Chapter."
+  },
+  {
+   "title": "Keep current and OD accounts freely below ₹10 crore",
+   "plain": "Where the banking system's total exposure to the customer is under ₹10 crore, current and OD accounts can be kept without restriction.",
+   "paras": [
+    "3(2)",
+    "25C"
+   ],
+   "due": "April 1, 2026",
+   "priority": "Medium",
+   "quote": "A bank may maintain current account or OD account without any restriction in cases where the aggregate exposure of the banking system to the customer is less than ₹10 crore."
+  },
+  {
+   "title": "Check the 10 per cent share before keeping current or OD accounts",
+   "plain": "For customers with banking system exposure of ₹10 crore or more, keep current or OD accounts only with at least a 10 per cent share of total or fund-based exposure.",
+   "paras": [
+    "3(2)",
+    "25D(1)"
+   ],
+   "due": "April 1, 2026",
+   "priority": "High",
+   "quote": "A minimum 10 per cent share in banking system’s aggregate fund-based exposure to the borrower"
+  },
+  {
+   "title": "Let the two largest lenders keep accounts if none qualifies",
+   "plain": "If no bank or only one bank has the 10 per cent share, the two banks with the largest exposure may keep current or OD accounts.",
+   "paras": [
+    "3(2)",
+    "25D(1)"
+   ],
+   "due": "April 1, 2026",
+   "priority": "Medium",
+   "quote": "Provided that, in case no bank within the banking system meets the above criteria, or only one bank meets the above criteria, two banks from the banking system having the largest exposures to the borrower may maintain current accounts or OD accounts."
+  },
+  {
+   "title": "Allow one more bank with an NOC for single-lender borrowers",
+   "plain": "Where only one bank lends to the borrower, one more bank of the customer's choice may keep current accounts with that lender's no-objection certificate.",
+   "paras": [
+    "3(2)",
+    "25D(1)"
+   ],
+   "due": "April 1, 2026",
+   "priority": "Medium",
+   "quote": "one more bank of the customer’s choice within the banking system may maintain current accounts, subject to furnishing of a no-objection certificate (NOC) from the bank that has the exposure to the borrower."
+  },
+  {
+   "title": "Keep only collection accounts if not eligible",
+   "plain": "A bank that does not meet the eligibility tests may keep only collection accounts for the customer.",
+   "paras": [
+    "3(2)",
+    "25D(2)"
+   ],
+   "due": "April 1, 2026",
+   "priority": "High",
+   "quote": "A bank, not meeting the eligibility criteria at paragraph (1) above, may maintain only collection accounts."
+  },
+  {
+   "title": "Add extra loan covenants where needed",
+   "plain": "Lenders may add covenants to loan agreements, agreed with the borrower, to keep credit discipline.",
+   "paras": [
+    "3(2)",
+    "25E"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "lenders may include additional covenants as per their policies in their loan agreements in mutual agreement with borrowers."
+  },
+  {
+   "title": "Sweep collection account funds within two working days",
+   "plain": "Money credited to a collection account must be moved within two working days to the borrower's designated CC, current or OD account.",
+   "paras": [
+    "3(2)",
+    "25F"
+   ],
+   "due": "April 1, 2026",
+   "priority": "High",
+   "quote": "Funds credited into a collection account shall be remitted within two working days of receipt of such funds to a CC account, current account, or OD account maintained with any bank in the banking system and designated by the borrower for this purpose"
+  },
+  {
+   "title": "Disburse overdraft from a collection OD only through the designated account",
+   "plain": "Any overdraft drawn from an OD that is a collection account must go through the designated account.",
+   "paras": [
+    "3(2)",
+    "25F"
+   ],
+   "due": "April 1, 2026",
+   "priority": "Medium",
+   "quote": "Any disbursement of overdraft limit from an OD account, which is in the nature of a collection account, shall be through the designated account only."
+  },
+  {
+   "title": "Debit only statutory dues and own dues before the sweep",
+   "plain": "Taxes and other statutory dues, and dues to the bank holding the collection account, may be debited before the funds are sent on.",
+   "paras": [
+    "3(2)",
+    "25F"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Provided that statutory dues such as taxes, and dues, if any, to the bank maintaining the collection account may be debited before remitting the funds."
+  },
+  {
+   "title": "Limit exempt accounts to their permitted purpose",
+   "plain": "FEMA, statutory and regulated-entity accounts exempt from the eligibility test must be used only for their permitted purposes.",
+   "paras": [
+    "3(2)",
+    "25G"
+   ],
+   "due": "April 1, 2026",
+   "priority": "Medium",
+   "quote": "Provided that banks operating the above-mentioned exempted accounts shall ensure that transactions in such accounts are used only for the permitted / specified purposes."
+  },
+  {
+   "title": "Sweep surplus funds from exempt accounts",
+   "plain": "Surplus money in exempt accounts must be sent to the designated account.",
+   "paras": [
+    "3(2)",
+    "25G"
+   ],
+   "due": "April 1, 2026",
+   "priority": "Medium",
+   "quote": "Surplus funds, if any, in such accounts shall be remitted to the designated account."
+  },
+  {
+   "title": "Review accounts at least every half-year",
+   "plain": "Check all such accounts regularly, and at least once every six months, for continued compliance.",
+   "paras": [
+    "3(2)",
+    "25H"
+   ],
+   "due": "April 1, 2026",
+   "priority": "High",
+   "quote": "all banks shall monitor accounts maintained with them on a regular basis, and in any case at least once every half-year."
+  },
+  {
+   "title": "Tell the customer within a month when the bank is no longer eligible",
+   "plain": "Once the bank finds it can no longer keep a current or OD account, tell the customer within one month to convert it to a collection account or close it.",
+   "paras": [
+    "3(2)",
+    "25I"
+   ],
+   "due": "April 1, 2026",
+   "priority": "High",
+   "quote": "then the bank shall notify the customer(s) concerned promptly, and in any case within one month from the date of observing such ineligibility, that the account must either be converted to a collection account or closed."
+  },
+  {
+   "title": "Convert or close ineligible accounts within three months",
+   "plain": "Finish converting or closing the account within three months of finding the bank is no longer eligible.",
+   "paras": [
+    "3(2)",
+    "25I"
+   ],
+   "due": "April 1, 2026",
+   "priority": "High",
+   "quote": "The conversion or closure process, as the case may be, shall be completed within three months of observing such ineligibility."
+  },
+  {
+   "title": "Flag these accounts in the core banking system",
+   "plain": "Mark accounts opened under these rules in the core banking system so they can be identified and monitored.",
+   "paras": [
+    "3(2)",
+    "25J"
+   ],
+   "due": "April 1, 2026",
+   "priority": "Medium",
+   "quote": "Accounts opened in terms of these Directions shall be appropriately flagged in the bank’s core banking solution (CBS) to ensure clear identification and to facilitate effective monitoring."
+  },
+  {
+   "title": "Monitor multiple accounts at borrower and account level",
+   "plain": "Where a borrower has several accounts, track accounts, transactions and cash flows both for the borrower and for each account.",
+   "paras": [
+    "3(2)",
+    "25J"
+   ],
+   "due": "April 1, 2026",
+   "priority": "Medium",
+   "quote": "Banks maintaining multiple accounts for a borrower shall ensure that such accounts and transactions and cashflows therein are monitored at the borrower level as also at the account level."
+  },
+  {
+   "title": "Stop accounts being used as pass-through channels",
+   "plain": "Accounts must be used only for the holder's own authorised business, never as pass-through channels for third-party transactions.",
+   "paras": [
+    "3(2)",
+    "25K"
+   ],
+   "due": "April 1, 2026",
+   "priority": "High",
+   "quote": "These accounts shall not, under any circumstances, be used as pass-through channels for facilitating third-party transactions."
+  },
+  {
+   "title": "Flag accounts allowed to carry third-party transactions",
+   "plain": "Accounts of regulated entities permitted to carry third-party transactions must be flagged in the core banking system.",
+   "paras": [
+    "3(2)",
+    "25K"
+   ],
+   "due": "April 1, 2026",
+   "priority": "Medium",
+   "quote": "Any account that has been permitted to carry out such third-party transactions shall be appropriately flagged in the bank’s CBS to ensure clear identification and to facilitate effective monitoring."
+  },
+  {
+   "title": "Stop unlicensed deposit taking or payment services through accounts",
+   "plain": "Make sure account holders not licensed by the Reserve Bank do not take deposits or provide payment services through their accounts.",
+   "paras": [
+    "3(2)",
+    "25L"
+   ],
+   "due": "April 1, 2026",
+   "priority": "High",
+   "quote": "A bank shall ensure that an accountholder, who is not licensed or authorised by the Reserve Bank to accept deposits or to provide payment services, do not engage in such activities through accounts maintained with them."
+  },
+  {
+   "title": "Run monitoring that flags unusual account activity",
+   "plain": "Have systems that flag very high volumes, frequent pass-through activity, or transactions that do not fit the holder's stated business.",
+   "paras": [
+    "3(2)",
+    "25M"
+   ],
+   "due": "April 1, 2026",
+   "priority": "High",
+   "quote": "Robust monitoring systems shall be implemented to detect the above prohibited usage, including mechanisms to flag accounts exhibiting unusually high transaction volumes, frequent pass-through activities, or inconsistencies between the accountholder’s stated line of business and transactions carried out through the account."
+  },
+  {
+   "title": "Pay term loans straight to the beneficiary where possible",
+   "plain": "Term loan money should preferably go directly to the identified beneficiary or end-use, not through the borrower's account.",
+   "paras": [
+    "3(2)",
+    "25N"
+   ],
+   "due": "April 1, 2026",
+   "priority": "Medium",
+   "quote": "Term loans sanctioned by the bank shall preferably be remitted directly to the intended beneficiary’s account(s) or for the specified end-use, where such beneficiary is identifiable, rather than routing the funds through the borrower’s account."
+  },
+  {
+   "title": "Apply the new chapter from April 1, 2026",
+   "plain": "The changes apply from April 1, 2026, though a bank may adopt them in full earlier.",
+   "paras": [
+    "4"
+   ],
+   "due": "April 1, 2026",
+   "priority": "Medium",
+   "quote": "The above amendments shall come into force from April 1, 2026."
+  }
+ ],
+ "penalties": []
+}

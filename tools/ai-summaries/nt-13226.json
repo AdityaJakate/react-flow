@@ -1,0 +1,146 @@
+{
+ "code": "nt-13226",
+ "summary": [
+  "Following the Banking Laws (Amendment) Act, 2025, a fortnight for CRR and SLR now runs from the 1st to the 15th and from the 16th to the last day of each month, from December 15, 2025.",
+  "References to Fridays in the CRR and SLR Directions of November 28, 2025, and in Forms A and VIII, change to days or the last day of the fortnight.",
+  "There is now a single Form A return instead of provisional, final and special ones, and the new Form A and Form VIII are filed on the CIMS portal with new return codes.",
+  "For December 16 to 31, 2025 and January 1 to 15, 2026, CRR and SLR are kept on NDTL as on November 28, 2025 and December 15, 2025; from January 16, 2026 the usual rule applies again.",
+  "For the transition days of December 13 to 15, 2025, CRR and SLR are kept on NDTL as on November 28, 2025, with at least 100 per cent of the required CRR.",
+  "In paragraph 26(3)(iii), the reference to State Development Loans is replaced by State Government Securities."
+ ],
+ "whatChanged": "Paragraphs 6(14), 6(18), 9, 21, 23, 24, 26(3)(iii), 29 to 31, 36 and 37 and Annexes I and II are changed, paragraph 33 is deleted, and paragraphs 36A and 36B are added.",
+ "obligations": [
+  {
+   "title": "Use the new calendar fortnight for CRR and SLR",
+   "plain": "A fortnight now runs from the 1st to the 15th and from the 16th to the last day of each month.",
+   "paras": [
+    "7(i)",
+    "6(14)"
+   ],
+   "due": "December 15, 2025",
+   "priority": "High",
+   "quote": "‘Fortnight’ means the period from the first day to the fifteenth day of each calendar month or sixteenth day to the last day of each calendar month, both days inclusive."
+  },
+  {
+   "title": "File a single Form A return",
+   "plain": "There is no longer a provisional, final or special Form A; the bank files one Form A return.",
+   "paras": [
+    "7(vii)",
+    "36"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The banks are required to submit single Form A return."
+  },
+  {
+   "title": "File the new Form A and Form VIII on CIMS",
+   "plain": "File Form A every fortnight from December 15, 2025 and Form VIII every month from December 2025 on the CIMS portal, using the new return codes.",
+   "paras": [
+    "7(vii)",
+    "36"
+   ],
+   "due": "December 15, 2025",
+   "priority": "High",
+   "quote": "The banks are required to submit fortnightly Form A return from December 15, 2025 and monthly Form VIII return from December 2025 on the CIMS portal."
+  },
+  {
+   "title": "Sign the returns digitally on CIMS",
+   "plain": "Submit the returns electronically on CIMS with the digital signatures of two authorised officials, not on paper.",
+   "paras": [
+    "7(vii)",
+    "36"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The banks have to submit these returns in electronic form on CIMS portal using digital signatures of two authorised officials."
+  },
+  {
+   "title": "Make sure the returns meet IT laws",
+   "plain": "The electronic returns must comply with India's IT laws.",
+   "paras": [
+    "7(vii)",
+    "36"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "While submitting these returns, banks have to ensure that the same is compliant with the prevalent IT laws of the country."
+  },
+  {
+   "title": "Keep CRR and SLR on the set NDTL dates until mid-January 2026",
+   "plain": "For December 16 to 31, 2025 use NDTL as on November 28, 2025, and for January 1 to 15, 2026 use NDTL as on December 15, 2025.",
+   "paras": [
+    "7(viii)(1)",
+    "36A"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The maintenance of CRR and SLR during the fortnight December 16-31, 2025 and the first fortnight of January 2026 (i.e., January 1-15, 2026) is to be done by the banks, based on the Net Demand and Time Liabilities (NDTL) as on November 28, 2025 and December 15, 2025, respectively."
+  },
+  {
+   "title": "Return to the usual NDTL lag from January 16, 2026",
+   "plain": "From January 16, 2026, CRR and SLR are kept on NDTL as on the last day of the second preceding fortnight.",
+   "paras": [
+    "7(viii)(1)",
+    "36A"
+   ],
+   "due": "January 16, 2026",
+   "priority": "Medium",
+   "quote": "From the subsequent fortnights starting from January 16, 2026, the maintenance shall be done, as presently applicable, i.e., based on the NDTL as on the last day of the second preceding fortnight"
+  },
+  {
+   "title": "Keep CRR and SLR on November 28 NDTL for December 13 to 15, 2025",
+   "plain": "For the three transition days, CRR and SLR are kept on NDTL as on November 28, 2025.",
+   "paras": [
+    "7(viii)(2)",
+    "36B"
+   ],
+   "due": "December 13, 2025",
+   "priority": "High",
+   "quote": "During the transition period of three days i.e., December 13-15, 2025, the maintenance of CRR and SLR is to be done by the banks, based on the Net Demand and Time Liabilities (NDTL) as on November 28, 2025."
+  },
+  {
+   "title": "Hold at least the full required CRR in the transition days",
+   "plain": "From December 13 to 15, 2025, CRR must not fall below 100 per cent of the requirement on any day.",
+   "paras": [
+    "7(viii)(2)",
+    "36B"
+   ],
+   "due": "December 13, 2025",
+   "priority": "High",
+   "quote": "Further, the banks shall maintain minimum CRR of not less than hundred per cent of the required CRR during the transition period."
+  },
+  {
+   "title": "File Form A for December 12, 2025 in the old format",
+   "plain": "Form A for December 12, 2025 is filed under the reporting structure in force before the change.",
+   "paras": [
+    "7(viii)(2)",
+    "36B"
+   ],
+   "due": "December 12, 2025",
+   "priority": "High",
+   "quote": "The banks shall also submit Form A return for December 12, 2025, as per the extant reporting structure."
+  },
+  {
+   "title": "File December 2025 Form VIII with old and new codes",
+   "plain": "Form VIII for December 2025 should be filed on CIMS under both the old and the new return codes.",
+   "paras": [
+    "7(viii)(2)",
+    "36B"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Further, the banks are advised to submit Form VIII return of December 2025 on CIMS portal, both with old and new return codes."
+  },
+  {
+   "title": "Apply the changes from December 15, 2025",
+   "plain": "The changes apply from December 15, 2025, and the transition rule for December 13 to 15 applies from December 12, 2025.",
+   "paras": [
+    "6"
+   ],
+   "due": "December 15, 2025",
+   "priority": "Low",
+   "quote": "The provisions shall come into effect from December 15, 2025, except paragraph 7 (viii) (2), which shall be effective from December 12, 2025."
+  }
+ ],
+ "penalties": []
+}
