@@ -1,0 +1,91 @@
+{
+ "code": "nt-13317",
+ "summary": [
+  "This amends the Standalone Primary Dealers Directions to clarify what counts in Tier 1 capital, with immediate effect from March 10, 2026.",
+  "Tier 1 capital is paid-up capital, statutory reserves and other disclosed free reserves, now including quarterly profits.",
+  "Quarterly profits count only if the statutory auditors carry out a limited review or audit of the quarter's financial statements.",
+  "Eligible profit is net profit to date less a quarter of the average dividend of the last three years for each quarter elapsed (EPt = NPt minus 0.25 times D times t).",
+  "Current year losses are fully deducted, along with investment in subsidiaries, intangible assets, deferred tax asset and losses brought forward.",
+  "For the exposure norms in paragraphs 159(1) to 159(6), Tier 1 Capital is taken from the latest audited or reviewed financial statements, as defined in paragraph 9(6)."
+ ],
+ "whatChanged": "Replaces the Tier 1 capital definition in paragraph 9(6) to include audited or reviewed quarterly profits net of average dividends, and adds paragraphs 159(7) and 159(8) on the Tier 1 Capital used for exposure norms.",
+ "obligations": [
+  {
+   "title": "Apply the new Tier 1 capital rule now",
+   "plain": "Use the revised paragraph 9(6) and new paragraphs 159(7) and 159(8) from March 10, 2026.",
+   "paras": [
+    "4"
+   ],
+   "due": "March 10, 2026",
+   "priority": "High",
+   "quote": "4. These Amendment Directions shall come into force with immediate effect."
+  },
+  {
+   "title": "Count quarterly profits only after auditor review",
+   "plain": "Include quarterly profits in Tier 1 capital only if the statutory auditors have done a limited review or audit of that quarter.",
+   "paras": [
+    "5(1)",
+    "9(6)(i)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The financial statements shall be subjected to limited review / audit on a quarterly basis by the statutory auditors."
+  },
+  {
+   "title": "Reduce quarterly profits by average dividend",
+   "plain": "Cut the quarterly profit counted by the average dividend of the last three years, using the formula EPt = NPt minus 0.25 times D times t.",
+   "paras": [
+    "5(1)",
+    "9(6)(ii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Such profits shall be reduced by average dividend paid in the last three years"
+  },
+  {
+   "title": "Deduct current year losses in full",
+   "plain": "Deduct any loss in the current year fully from Tier 1 capital.",
+   "paras": [
+    "5(1)",
+    "9(6)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Losses in the current year shall be fully deducted from Tier 1 capital."
+  },
+  {
+   "title": "Make the listed deductions from Tier 1 capital",
+   "plain": "Deduct investment in subsidiaries where applicable, intangible assets, current period losses, deferred tax asset and losses brought forward.",
+   "paras": [
+    "5(1)",
+    "9(6)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Investment in subsidiaries (where applicable), intangible assets, losses in current accounting period, deferred tax asset and losses brought forward from previous accounting periods shall be deducted from the Tier 1 capital."
+  },
+  {
+   "title": "Use latest financials for Tier 1 in exposure norms",
+   "plain": "Work out the Tier 1 Capital used for the exposure norms from the latest audited or limited reviewed financial statements.",
+   "paras": [
+    "5(2)",
+    "159(7)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "159(7) The applicable Tier 1 Capital for compliance with the norms stated in sub-paragraphs 159(1) to 159(6) above, shall be determined based on the SPD’s latest available financial statements (audited or subject to limited review)."
+  },
+  {
+   "title": "Use the paragraph 9(6) Tier 1 definition",
+   "plain": "Read Tier 1 Capital in the exposure norms as defined in paragraph 9(6).",
+   "paras": [
+    "5(2)",
+    "159(8)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "159(8) In this context, the term “Tier 1 Capital” shall be as defined in paragraph 9(6) of the Master Directions."
+  }
+ ],
+ "penalties": []
+}

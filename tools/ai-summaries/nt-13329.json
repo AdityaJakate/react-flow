@@ -1,0 +1,114 @@
+{
+ "code": "nt-13329",
+ "summary": [
+  "This third amendment to the Capital Adequacy Directions clarifies the counterparty credit risk (CCR) rules in paragraph 75 and largely aligns them with international standards, from March 10, 2026.",
+  "Table 14 of add-on factors for market-related off-balance sheet items is replaced, and the new factors apply to all outstanding CCR exposures.",
+  "For contracts reset to zero market value on set dates, residual maturity runs to the next reset date, with a 0.50 per cent floor for interest rate contracts over one year.",
+  "A bank that is a clearing member of SEBI-recognised exchanges in equity and commodity derivatives must keep a CCR capital charge, and only then uses the equity, precious metal and other commodity add-ons.",
+  "A 2 per cent risk weight applies to trade exposure to a qualifying central counterparty (QCCP), including where the bank must reimburse clients if the QCCP defaults.",
+  "No capital is needed for client trades the bank need not reimburse, if it holds an independent, written, reasoned legal opinion that it is protected."
+ ],
+ "whatChanged": "Substitutes Table 14 and note (b) and adds notes (e) to (g) in paragraph 75(2), and substitutes sub-paragraph (a) of paragraph 75(5)(i) on QCCP trade exposures.",
+ "obligations": [
+  {
+   "title": "Apply the CCR changes from March 10, 2026",
+   "plain": "Use the amended paragraph 75 from the date of issue.",
+   "paras": [
+    "3(ii)"
+   ],
+   "due": "March 10, 2026",
+   "priority": "High",
+   "quote": "(ii) These Amendment Directions shall come into effect from the date of issue."
+  },
+  {
+   "title": "Use the new Table 14 add-ons for all CCR exposures",
+   "plain": "Recompute potential future exposure with the substituted Table 14 add-on factors for every outstanding CCR exposure.",
+   "paras": [
+    "4.1",
+    "4.3",
+    "75(2)(e)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(e) Add-on factors as per Table 14 shall be applicable to all outstanding CCR exposures."
+  },
+  {
+   "title": "Set residual maturity to the next reset date",
+   "plain": "For contracts reset to zero market value on set payment dates, use the time to the next reset date as residual maturity.",
+   "paras": [
+    "4.2",
+    "75(2)(b)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "For contracts that are structured to settle outstanding exposure following specified payment dates and where the terms are reset such that the market value of the contract is zero on these specified dates, the residual maturity shall be set equal to the time until the next reset date."
+  },
+  {
+   "title": "Apply the 0.50 per cent add-on floor",
+   "plain": "For such interest rate contracts with more than one year left, use an add-on of at least 0.50 per cent.",
+   "paras": [
+    "4.2",
+    "75(2)(b)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "However, in the case of interest rate contracts which have residual maturities of more than one year and meet the above criteria, the add-on factor shall be subject to a floor of 0.50 per cent."
+  },
+  {
+   "title": "Hold CCR capital as an exchange clearing member",
+   "plain": "If the bank clears equity or commodity derivatives on SEBI-recognised exchanges, compute and keep a CCR capital charge under paragraph 75.",
+   "paras": [
+    "4.3",
+    "75(2)(f)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(f) A bank acting as a clearing member of SEBI-recognised stock exchanges in the equity derivatives and commodity derivatives segments shall compute and maintain capital charge for CCR, in terms of paragraph 75 of these Directions."
+  },
+  {
+   "title": "Classify precious metals correctly",
+   "plain": "Treat silver, platinum and palladium as precious metals in Table 14.",
+   "paras": [
+    "4.3",
+    "75(2)(g)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "(g) In Table 14, ‘Precious Metals’ include Silver, Platinum and Palladium."
+  },
+  {
+   "title": "Apply 2 per cent risk weight to own QCCP trades",
+   "plain": "Risk weight trade exposure to a QCCP for own OTC derivatives, exchange traded derivatives and SFTs at 2 per cent.",
+   "paras": [
+    "4.4",
+    "75(5)(i)(a)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(a) Where a bank acts as a clearing member of a QCCP for its own purposes, a risk weight of 2 per cent shall be applied to the bank’s trade exposure to the QCCP in respect of OTC derivatives transactions, exchange traded derivatives transactions, and SFTs."
+  },
+  {
+   "title": "Apply 2 per cent where clients must be reimbursed",
+   "plain": "Use the 2 per cent risk weight on client-related QCCP exposure where the bank must reimburse clients if the QCCP defaults.",
+   "paras": [
+    "4.4",
+    "75(5)(i)(a)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Where the clearing member (bank) offers clearing services to clients, the 2 per cent risk weight also applies to the clearing member’s (bank) trade exposure to the QCCP that arises in cases where the clearing member (bank) is obligated to reimburse the client for any losses on such transactions in the event that the QCCP defaults."
+  },
+  {
+   "title": "Keep a legal opinion to skip capital on client trades",
+   "plain": "Hold no capital for client QCCP trades the bank need not reimburse only if it keeps an independent, written, reasoned legal opinion that it is protected.",
+   "paras": [
+    "4.4",
+    "75(5)(i)(a)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Provided that, a clearing member (bank) is not required to maintain capital for such transactions, for the trade exposure to the QCCP, if it is not obligated to reimburse the client for such losses, provided the bank obtains and maintains an independent, written, and reasoned legal opinion that it is protected from any such liability in case of QCCP defaults"
+  }
+ ],
+ "penalties": []
+}

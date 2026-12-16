@@ -1,0 +1,44 @@
+{
+ "code": "nt-13354",
+ "summary": [
+  "RBI has reissued its February 2026 disclosure amendment for these banks on capital market exposure in revised form.",
+  "The old capital market exposure table in the Notes to Accounts is replaced with a new 'Exposure to Capital Markets' table.",
+  "The new table shows current and previous year amounts for direct investment, share-backed advances, CMI credit, loans to buy promoter shares in infrastructure companies, underwriting, IPCs and clearing member exposures.",
+  "The amounts must be computed under the concentration risk rules read with the credit facility rules.",
+  "The change applies from adoption of the revised credit facility rules or July 1, 2026, whichever is earlier."
+ ],
+ "whatChanged": "Replaces the February 13, 2026 amendment. Deletes sub-para 10(5)(ii) and inserts a new 10(5)(iia) table on exposure to capital markets in the Notes to Accounts.",
+ "obligations": [
+  {
+   "title": "Apply the new disclosure by July 1, 2026",
+   "plain": "Use the new table from adoption of the revised credit facility rules or July 1, 2026, whichever comes first.",
+   "paras": [
+    "4"
+   ],
+   "due": "2026-07-01",
+   "priority": "High",
+   "quote": "or from July 1, 2026, whichever is earlier"
+  },
+  {
+   "title": "Disclose the new capital market exposure table",
+   "plain": "Show each CME category, including CMI credit, promoter share loans for infrastructure and IPCs, for the current and previous year in the Notes to Accounts.",
+   "paras": [
+    "10(5)(iia)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "3(1) (ii) After sub-paragraph 10(5)(ii), the following new sub- paragraph (iia) shall be inserted"
+  },
+  {
+   "title": "Drop the old CME disclosure",
+   "plain": "Stop using the old sub-para 10(5)(ii) table.",
+   "paras": [
+    "10(5)(ii)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "3(1)(i) Sub-paragraph 10(5)(ii) shall be deleted."
+  }
+ ],
+ "penalties": []
+}

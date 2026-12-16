@@ -1,0 +1,69 @@
+{
+ "code": "nt-13330",
+ "summary": [
+  "This amendment to the Capital Adequacy Directions clarifies the counterparty credit risk (CCR) rules in paragraph 52 and largely aligns them with international standards, from March 10, 2026.",
+  "Table 10 of add-on factors is replaced and now covers exchange rate contracts and gold only: 1 per cent up to one year, 5 per cent over one to five years and 7.5 per cent over five years.",
+  "The Table 10 add-on factors apply to all outstanding CCR exposures.",
+  "A 2 per cent risk weight applies to trade exposure to a qualifying central counterparty (QCCP), including where the bank must reimburse clients if the QCCP defaults.",
+  "No capital is needed for client trades the bank need not reimburse, if it holds an independent, written, reasoned legal opinion that it is protected."
+ ],
+ "whatChanged": "Substitutes Table 10 and adds note (d) in paragraph 52(2), and substitutes sub-paragraph (a) of paragraph 52(5)(i) on QCCP trade exposures.",
+ "obligations": [
+  {
+   "title": "Apply the CCR changes from March 10, 2026",
+   "plain": "Use the amended paragraph 52 from the date of issue.",
+   "paras": [
+    "3(ii)"
+   ],
+   "due": "March 10, 2026",
+   "priority": "High",
+   "quote": "(ii) These Amendment Directions shall come into effect from the date of issue."
+  },
+  {
+   "title": "Use the new Table 10 add-ons for all CCR exposures",
+   "plain": "Recompute potential future exposure with the substituted Table 10 add-on factors for every outstanding CCR exposure.",
+   "paras": [
+    "4.1",
+    "4.2",
+    "52(2)(d)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(d) Add-on factors as per Table 10 shall be applicable to all outstanding CCR exposures."
+  },
+  {
+   "title": "Apply 2 per cent risk weight to own QCCP trades",
+   "plain": "Risk weight trade exposure to a QCCP for own OTC derivatives, exchange traded derivatives and SFTs at 2 per cent.",
+   "paras": [
+    "4.3",
+    "52(5)(i)(a)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(a) Where a bank acts as a clearing member of a QCCP for its own purposes, a risk weight of 2 per cent shall be applied to the bank’s trade exposure to the QCCP in respect of OTC derivatives transactions, exchange traded derivatives transactions, and SFTs."
+  },
+  {
+   "title": "Apply 2 per cent where clients must be reimbursed",
+   "plain": "Use the 2 per cent risk weight on client-related QCCP exposure where the bank must reimburse clients if the QCCP defaults.",
+   "paras": [
+    "4.3",
+    "52(5)(i)(a)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Where the clearing member (bank) offers clearing services to clients, the 2 per cent risk weight also applies to the clearing member’s (bank) trade exposure to the QCCP that arises in cases where the clearing member (bank) is obligated to reimburse the client for any losses on such transactions in the event that the QCCP defaults."
+  },
+  {
+   "title": "Keep a legal opinion to skip capital on client trades",
+   "plain": "Hold no capital for client QCCP trades the bank need not reimburse only if it keeps an independent, written, reasoned legal opinion that it is protected.",
+   "paras": [
+    "4.3",
+    "52(5)(i)(a)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Provided that, a clearing member (bank) is not required to maintain capital for such transactions, for the trade exposure to the QCCP, if it is not obligated to reimburse the client for such losses, provided the bank obtains and maintains an independent, written, and reasoned legal opinion that it is protected from any such liability in case of QCCP defaults"
+  }
+ ],
+ "penalties": []
+}

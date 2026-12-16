@@ -1,0 +1,126 @@
+{
+ "code": "nt-13347",
+ "summary": [
+  "RBI has reissued its February 2026 concentration risk amendments in revised form, to match the revised credit facility rules.",
+  "Capital market exposure now counts direct and indirect exposures, including CMI credit, acquisition finance, bridge finance and IPCs.",
+  "Total CME is capped at 40 per cent of eligible capital, direct investment at 20 per cent, and acquisition finance at 20 per cent within the 40 per cent.",
+  "Banks need intra-day sub-limits for single counterparties and in total, under a Board approved policy.",
+  "Some exposures are left out of CME, such as investments in own subsidiaries and the critical financial infrastructure listed in Annex II.",
+  "New rules say how each exposure is valued for CME, including IPCs at 30 or 50 per cent of the net settlement obligation.",
+  "The changes apply from adoption of the revised credit facility rules or July 1, 2026, whichever is earlier."
+ ],
+ "whatChanged": "Replaces the February 13, 2026 amendment. Inserts new paras 95A, 98A, 101A, 107A and 107B on what counts as capital market exposure, its 40, 20 and 20 per cent ceilings, exclusions and valuation, and substitutes the Annex II list.",
+ "obligations": [
+  {
+   "title": "Apply revised CME rules by July 1, 2026",
+   "plain": "The rules apply from the date a bank adopts the revised credit facility rules, or from July 1, 2026, whichever comes first.",
+   "paras": [
+    "4"
+   ],
+   "due": "2026-07-01",
+   "priority": "High",
+   "quote": "or from July 1, 2026, whichever is earlier"
+  },
+  {
+   "title": "Count direct and indirect capital market exposure",
+   "plain": "Include direct and indirect exposures, fund and non-fund based, in capital market exposure, such as CMI credit, acquisition finance and IPCs.",
+   "paras": [
+    "95A"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "95A. CME of a bank shall include both its direct exposures and indirect exposures (both fund based and non-fund based)"
+  },
+  {
+   "title": "Keep total CME within 40 per cent of capital",
+   "plain": "Aggregate capital market exposure, solo and consolidated, cannot exceed 40 per cent of the eligible capital base.",
+   "paras": [
+    "98A"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(1) The aggregate CME of a bank, on both solo and consolidated basis, shall not exceed 40 per cent of its eligible capital base."
+  },
+  {
+   "title": "Keep direct investment CME within 20 per cent",
+   "plain": "Direct capital market investment exposure cannot exceed 20 per cent of the eligible capital base, solo and consolidated.",
+   "paras": [
+    "98A"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(2) A bank’s direct capital market exposure, consisting of investment exposures as per paragraph 95A, shall not exceed 20 per cent of eligible capital base on both solo and consolidated basis."
+  },
+  {
+   "title": "Cap acquisition finance at 20 per cent of capital",
+   "plain": "Total acquisition finance exposure cannot exceed 20 per cent of the eligible capital base, inside the 40 per cent CME ceiling.",
+   "paras": [
+    "98A"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(3) A bank’s aggregate exposure to acquisition finance shall not exceed 20 per cent of its eligible capital base, within the aggregate CME ceiling of 40 per cent, both on a solo and consolidated basis."
+  },
+  {
+   "title": "Set intra-day CME sub-limits",
+   "plain": "Within the CME limit, set a sub-limit for intra-day exposure to a single counterparty and an aggregate intra-day limit.",
+   "paras": [
+    "98A"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(4) Within its aggregate CME limit, a bank shall have a separate sub-limit for intra-day exposure to a single counterparty, as well as an aggregate limit for all intra-day exposures."
+  },
+  {
+   "title": "Stay within the ceilings at all times",
+   "plain": "The ceilings are maximums. A bank may set lower ones but must meet them on an ongoing basis.",
+   "paras": [
+    "99"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A bank shall adhere to the ceilings on an ongoing basis."
+  },
+  {
+   "title": "Have a Board policy on intra-day CME limits",
+   "plain": "The Board must approve a policy for intra-day capital market exposure limits within the aggregate CME limits.",
+   "paras": [
+    "6(1)(v)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Policy for fixing intra-day exposure limits to the capital markets within the prudential limits prescribed in these Directions for a bank’s aggregate capital market exposures (CME)."
+  },
+  {
+   "title": "Measure credit exposure at the higher of limit or outstanding",
+   "plain": "Reckon fund and non-fund credit exposures for CME at the higher of the sanctioned limit or the outstanding.",
+   "paras": [
+    "107A"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(2) Credit exposures, both fund-based and non-fund-based, shall be reckoned for CME with reference to sanctioned limits or outstanding, whichever is higher."
+  },
+  {
+   "title": "Count IPC exposures at the set percentages",
+   "plain": "Count intraday IPCs under T+1 at 30 per cent, and overnight IPCs under T+2 at 50 per cent, of the net settlement obligation.",
+   "paras": [
+    "107A"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(i) Intraday exposures under T+1 settlement cycle - 30 per cent of the net settlement obligation"
+  },
+  {
+   "title": "Comply with Section 19(2) on converted shares",
+   "plain": "Shares from debt conversion in restructuring or insolvency are exempt from CME ceilings, but Section 19(2) of the BR Act still applies.",
+   "paras": [
+    "100"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Nonetheless, banks shall comply with the provisions of Section 19(2) of the Banking Regulation Act, 1949."
+  }
+ ],
+ "penalties": []
+}

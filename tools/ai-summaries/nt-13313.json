@@ -1,0 +1,69 @@
+{
+ "code": "nt-13313",
+ "summary": [
+  "This amends the Housing Finance Companies Directions to clarify what counts in Owned Fund, with immediate effect from March 10, 2026.",
+  "Free reserves in Owned Fund may now include quarterly profits.",
+  "Quarterly profits count only if the statutory auditors carry out a limited review or audit of the quarter's financial statements.",
+  "Eligible profit is net profit to date less a quarter of the average dividend of the last three years for each quarter elapsed (EPt = NPt minus 0.25 times D times t).",
+  "Any loss in the current year must be fully deducted from Owned Fund.",
+  "An HFC need not deduct a right-of-use asset under Ind AS 116 from Owned Fund if the leased asset is tangible."
+ ],
+ "whatChanged": "Replaces the Owned Fund definition in paragraph 10(16) of the HFC Directions so that free reserves include audited or reviewed quarterly profits, net of average dividends, current year losses are fully deducted, and tangible lease right-of-use assets are not deducted.",
+ "obligations": [
+  {
+   "title": "Apply the new Owned Fund rule now",
+   "plain": "Use the revised paragraph 10(16) from March 10, 2026.",
+   "paras": [
+    "4"
+   ],
+   "due": "March 10, 2026",
+   "priority": "High",
+   "quote": "4. These Amendment Directions shall come into force with immediate effect."
+  },
+  {
+   "title": "Count quarterly profits only after auditor review",
+   "plain": "Include quarterly profits in free reserves only if the statutory auditors have done a limited review or audit of that quarter.",
+   "paras": [
+    "5",
+    "10(16)(i)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(i) The financial statements shall be subjected to limited review / audit on a quarterly basis by the statutory auditors."
+  },
+  {
+   "title": "Reduce quarterly profits by average dividend",
+   "plain": "Cut the quarterly profit counted by the average dividend of the last three years, using the formula EPt = NPt minus 0.25 times D times t.",
+   "paras": [
+    "5",
+    "10(16)(ii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(ii) Such profits shall be reduced by average dividend paid in the last three years"
+  },
+  {
+   "title": "Deduct current year losses in full",
+   "plain": "Deduct any loss in the current year fully from Owned Fund.",
+   "paras": [
+    "5",
+    "10(16)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Losses in the current year shall be fully deducted from Owned Fund."
+  },
+  {
+   "title": "Keep right-of-use assets on tangible leases in Owned Fund",
+   "plain": "Do not deduct an Ind AS 116 right-of-use asset from Owned Fund where the leased asset is tangible.",
+   "paras": [
+    "5",
+    "10(16)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The HFC shall not be required to deduct a Right-of-Use (ROU) asset (created in terms of Ind AS 116-Leases) from Owned Fund, provided the underlying asset being taken on lease is a tangible asset."
+  }
+ ],
+ "penalties": []
+}

@@ -1,0 +1,226 @@
+{
+ "code": "nt-13346",
+ "summary": [
+  "RBI has reissued its February 2026 credit facility amendments in revised form, replacing them in full.",
+  "A new acquisition finance chapter lets banks fund Indian non-financial companies buying control of a target, under a Board policy.",
+  "Bank funding is capped at 75 per cent of deal value, the acquirer must bring its own funds, and its debt to equity must stay at or below 3:1.",
+  "A new section sets LTV ceilings and limits for loans against eligible securities, such as Rs 1 crore per individual and Rs 25 lakh for IPO, FPO or ESOP loans.",
+  "A new chapter covers credit to capital market intermediaries, which must be fully secured and cannot fund their own proprietary trading.",
+  "New definitions are added, including acquisition finance, bridge finance, CMIs, eligible securities, LTV and margin.",
+  "The changes apply from July 1, 2026, or earlier if a bank adopts them in full. Existing loans run to maturity."
+ ],
+ "whatChanged": "Replaces the February 13, 2026 amendment. Rewrites Chapter XI on acquisition finance, replaces Chapter XIII with a section on loans against eligible securities, adds Chapter XIII A on credit to capital market intermediaries, and adds new definitions, from July 1, 2026.",
+ "obligations": [
+  {
+   "title": "Apply revised credit rules from July 1, 2026",
+   "plain": "Follow the revised rules from July 1, 2026, or earlier if the bank adopts them in full. Existing loans and guarantees run to maturity, but fresh or renewed ones must comply.",
+   "paras": [
+    "4"
+   ],
+   "due": "2026-07-01",
+   "priority": "High",
+   "quote": "Any outstanding loan / guarantee up to this date shall be permitted to continue until their respective maturity; however, fresh loans / guarantees or existing loans / guarantees renewed from the date of adoption / coming into force of these Directions shall comply with these Directions."
+  },
+  {
+   "title": "Adopt a Board policy on acquisition finance",
+   "plain": "Have a Board approved acquisition finance policy with underwriting benchmarks on exposure limits, equity contribution, leverage and cash-flow certainty.",
+   "paras": [
+    "170D"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "170D. Banks shall put in place a Board approved policy on acquisition finance, suitably incorporating the underwriting benchmarks that address the structural complexities of such transactions, in particular relating to exposure limits, equity contribution, leverage multiples, and cash-flow certainty."
+  },
+  {
+   "title": "Check acquirer net worth and profit track record",
+   "plain": "A listed acquirer needs net worth of at least Rs 500 crore and net profit in each of the last three years. An unlisted one also needs an investment grade rating.",
+   "paras": [
+    "170G"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(i) If listed on a recognized stock exchange in India: (a) Minimum net worth of ₹500 crore; and (b) Net profit after taxes reported in each of the previous three consecutive financial years."
+  },
+  {
+   "title": "Cap bank funding at 75 per cent of deal value",
+   "plain": "Total bank finance for the acquisition cannot exceed 75 per cent of the acquisition value as independently assessed by the bank.",
+   "paras": [
+    "170I"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "170I. Total bank financing shall not exceed 75 per cent of the acquisition value"
+  },
+  {
+   "title": "Require the acquirer's own funds for the rest",
+   "plain": "The acquirer must pay the balance from its own funds, which excludes borrowings and similar instruments.",
+   "paras": [
+    "170J"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "170J. The acquiring company must contribute the remaining amount out of its own funds."
+  },
+  {
+   "title": "Take a corporate guarantee for SPV or subsidiary deals",
+   "plain": "Where finance goes to a subsidiary or SPV, get a corporate guarantee from the acquiring company.",
+   "paras": [
+    "170K"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "170K. A corporate guarantee from the acquiring company shall be mandatory in cases of acquisition finance extended to a subsidiary or an SPV of the acquiring company."
+  },
+  {
+   "title": "Keep acquirer debt to equity at 3:1 or less",
+   "plain": "After the acquisition, the acquirer's consolidated debt to equity ratio must stay at or below 3:1 at all times.",
+   "paras": [
+    "170L"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "170L. Post-acquisition, Debt to Equity ratio at the acquiring company’s consolidated balance sheet level shall not exceed 3:1 on a continuous basis."
+  },
+  {
+   "title": "Complete control within 12 months",
+   "plain": "Control must be established within 12 months of the first disbursal, in one transaction or a linked series.",
+   "paras": [
+    "170N"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "170N. Control may be established through a single transaction, or a series of inter-connected transactions but completed within 12 months from the date of first disbursal of the acquisition finance."
+  },
+  {
+   "title": "Do not fund related-party acquisitions",
+   "plain": "The acquirer and the target must not be related parties, except for stake increases allowed under 170N.",
+   "paras": [
+    "170O"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "170O. The acquiring company and the target company shall not be related parties"
+  },
+  {
+   "title": "Secure the loan on the target's instruments",
+   "plain": "Secure acquisition finance with the target company instruments through which control is acquired.",
+   "paras": [
+    "170P"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Provided that, acquisition finance shall be secured by the financial instruments issued by the target company through which control over it is acquired by the acquiring company, without prejudice to the provisions of Section 19(2) of the BR Act 1949."
+  },
+  {
+   "title": "Set aggregate limits for acquisition finance",
+   "plain": "Fix limits on total acquisition finance exposure within the regulatory concentration limits.",
+   "paras": [
+    "170S"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "170S. Banks shall fix limits for their aggregate exposures towards acquisition finance"
+  },
+  {
+   "title": "Write a policy for loans against securities",
+   "plain": "The policy must set collateral selection, portfolio and borrower limits, single security limits, LTV and haircuts, and valuation and margin call rules.",
+   "paras": [
+    "219A"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The policy shall, at the minimum, specify the criteria for selecting securities as collateral; determining portfolio-level as well as single borrower/group borrower limits; concentration limits for exposure to single securities; LTV/margins and haircuts for different securities; and rules for ongoing valuation and margin calls."
+  },
+  {
+   "title": "Match collateral maturity to loan tenor",
+   "plain": "Securities taken as collateral must have residual maturity at least as long as the loan tenor.",
+   "paras": [
+    "219C"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(3) ensure that the residual maturity of the securities initially taken as collateral, or subsequently substituted for the original collateral securities, is equal to or longer than the tenor of the loan."
+  },
+  {
+   "title": "Fix LTV breaches within seven working days",
+   "plain": "Monitor LTV continuously and correct any breach immediately, within seven working days at the latest.",
+   "paras": [
+    "219H"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "219H. LTV shall be monitored on an ongoing basis and a bank shall take steps to rectify the breaches immediately, but in no case later than seven working days from the day of occurrence of such a breach."
+  },
+  {
+   "title": "Cap share loans to individuals at Rs 1 crore",
+   "plain": "Loans to an individual against eligible securities other than G-secs, debt securities and debt MF units are capped at Rs 1 crore across the banking system.",
+   "paras": [
+    "219K"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "219K. The amount of loan from the banking system that can be granted to individuals against eligible securities, other than those mentioned in paragraph 219J above, shall be capped at ₹1 crore per individual."
+  },
+  {
+   "title": "Cap IPO, FPO and ESOP loans at Rs 25 lakh",
+   "plain": "Loans to an individual for IPO, FPO or ESOP subscriptions are capped at Rs 25 lakh, with at least 25 per cent cash margin.",
+   "paras": [
+    "219M"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "219M. Banks may grant loans to individuals after ensuring due diligence for subscribing to shares under initial public offer (IPO), follow-on public offer (FPO), or under employee stock option plan (ESOP) upto ₹25 lakh per individual at the banking system level."
+  },
+  {
+   "title": "Lend only to regulated CMIs",
+   "plain": "Give credit only to capital market intermediaries that are registered with and comply with a financial sector regulator.",
+   "paras": [
+    "219T"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "219T. Credit facilities may be extended only to CMIs which are registered and regulated by a financial sector regulator and are in compliance with the prudential norms prescribed by such regulator."
+  },
+  {
+   "title": "Set counterparty and aggregate CMI limits",
+   "plain": "Put in place counterparty and aggregate exposure limits for CMIs within the overall capital market exposure limits.",
+   "paras": [
+    "219V"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "219V. Banks shall put in place counterparty as well as aggregate exposure limits for CMIs, within the overall prudential limits for CME"
+  },
+  {
+   "title": "Do not fund CMI proprietary trading",
+   "plain": "No credit to a CMI to buy securities on its own account, apart from the stated exceptions such as market makers.",
+   "paras": [
+    "219Z"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "219Z. Banks shall not provide credit facilities to a CMI for acquisition of securities on its own account, including for proprietary trading or investments."
+  },
+  {
+   "title": "Fully secure all CMI credit facilities",
+   "plain": "Credit to CMIs, including intraday limits, must be fully secured, with a 40 per cent minimum haircut on equity shares.",
+   "paras": [
+    "219ZB"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "219ZB. Without prejudice to paragraphs 219Z and 219ZA, all credit facilities to CMIs, including intraday facilities, unless otherwise stated, shall be provided on a fully secured basis (i.e. 100 per cent collateral)."
+  },
+  {
+   "title": "Keep collateral cover with margin call clauses",
+   "plain": "Maintain collateral cover on an ongoing basis and include explicit margin call provisions in facility agreements.",
+   "paras": [
+    "219ZD"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "219ZD. The collateral cover, as applicable, shall be maintained on an ongoing basis and the facility agreements shall have explicit provisions for margin calls in the event of shortfalls."
+  }
+ ],
+ "penalties": []
+}

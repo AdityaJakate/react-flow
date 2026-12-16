@@ -1,0 +1,93 @@
+{
+ "code": "nt-13345",
+ "summary": [
+  "RBI has changed how ECB returns are treated and how the Late Submission Fee (LSF) is worked out under the FEMA reporting Master Direction.",
+  "Form ECB 1 and Revised Form ECB 1 are now treated as returns that do not capture flows, and their LSF is computed on that basis.",
+  "LSF is charged per return, so each late Form ECB 2 under a Loan Registration Number counts as a separate instance for the fixed part of the fee.",
+  "The designated AD Category I bank must send the complete, certified return to RBI within seven calendar days of receiving it from the borrower.",
+  "LSF is paid to the RBI Regional Office by NEFT or RTGS after RBI emails an acknowledgment of the return, and the AD bank must track that its customers pay it.",
+  "The changes apply from April 01, 2026."
+ ],
+ "whatChanged": "Reclassifies Form ECB 1 returns for LSF, makes LSF per return for Form ECB 2, sets a seven-day submission window for AD banks and a new LSF payment route, from April 01, 2026.",
+ "obligations": [
+  {
+   "title": "Apply the new ECB return rules from April 01, 2026",
+   "plain": "Use the revised ECB return and LSF rules for returns handled on or after April 01, 2026.",
+   "paras": [
+    "3"
+   ],
+   "due": "2026-04-01",
+   "priority": "High",
+   "quote": "3. These directions shall come into effect from April 01, 2026."
+  },
+  {
+   "title": "Compute LSF on Form ECB 1 as a non-flow return",
+   "plain": "Treat Form ECB 1 and Revised Form ECB 1 as returns that do not capture flows when working out the late fee.",
+   "paras": [
+    "2(i)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Late Submission Fee for delayed submission of these forms shall be computed accordingly"
+  },
+  {
+   "title": "Count each late Form ECB 2 separately",
+   "plain": "Charge the fixed LSF component for each delayed Form ECB 2 filed under an LRN as a separate instance.",
+   "paras": [
+    "2(ii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(ii) LSF amount is per return. Therefore, each delayed submission of Form ECB 2 return submitted under a Loan Registration Number (LRN) shall be treated as a separate instance for computation of the fixed component of LSF"
+  },
+  {
+   "title": "Send borrower returns to RBI within seven days",
+   "plain": "Submit each complete, certified ECB return to RBI within seven calendar days of receiving it from the borrower.",
+   "paras": [
+    "2(iii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(iii) The designated AD Category I bank shall submit the return (complete in all aspects) received from the eligible borrower, along with due certification, to the Reserve Bank within seven calendar days from the date of its receipt"
+  },
+  {
+   "title": "Route LSF payment by NEFT or RTGS",
+   "plain": "LSF is paid to the RBI Regional Office by NEFT or RTGS after RBI's acknowledgment email, following the instructions in that email.",
+   "paras": [
+    "2(iv)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(iv) The LSF, wherever applicable, shall be payable at the Regional Office concerned of the Reserve Bank by way of NEFT or RTGS, post receipt of an e-mail from the Reserve Bank acknowledging receipt of the return."
+  },
+  {
+   "title": "Monitor customers' LSF payments",
+   "plain": "For late returns, track that customers pay the applicable LSF.",
+   "paras": [
+    "2(v)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(v) In case of delayed submission of returns, the designated AD Category I bank shall monitor payment of applicable LSF by their customers/ constituents."
+  },
+  {
+   "title": "Tell customers about the changes",
+   "plain": "AD banks may inform their customers concerned about this circular.",
+   "paras": [
+    "4"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "4. Authorised Dealer banks may bring the contents of the circular to the notice of their customers/ constituents concerned."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "A Late Submission Fee applies to delayed ECB returns. It is charged per return, and each late Form ECB 2 under an LRN is a separate instance for the fixed component.",
+   "paras": [
+    "2(ii)",
+    "2(iv)"
+   ]
+  }
+ ]
+}

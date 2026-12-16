@@ -1,0 +1,33 @@
+{
+ "code": "nt-13344",
+ "summary": [
+  "RBI has set a limit on the open Rupee position (NOP-INR) that Authorised Dealers can hold in the onshore deliverable market.",
+  "The NOP-INR position must stay within US$ 100 million at the end of every business day.",
+  "Authorised Dealers must come within the limit as soon as they can, and no later than April 10, 2026.",
+  "RBI uses this power under the Risk Management and Inter-Bank Dealings Master Direction, which lets it set NOP-INR limits for exchange rate management."
+ ],
+ "whatChanged": "Sets a new end-of-day cap of US$ 100 million on Authorised Dealers' NOP-INR positions in the onshore deliverable market, to be met by April 10, 2026.",
+ "obligations": [
+  {
+   "title": "Keep NOP-INR within US$ 100 million each day",
+   "plain": "Hold the onshore deliverable NOP-INR position at or below US$ 100 million at the close of each business day.",
+   "paras": [
+    "2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "2. Accordingly, it has now been decided that Authorised Dealers shall ensure that their NOP-INR positions in the onshore deliverable market shall be maintained within US$ 100 million at the end of each business day."
+  },
+  {
+   "title": "Meet the new limit by April 10, 2026",
+   "plain": "Bring positions within the limit at the earliest, and no later than April 10, 2026.",
+   "paras": [
+    "2"
+   ],
+   "due": "2026-04-10",
+   "priority": "High",
+   "quote": "Authorised Dealers shall ensure compliance with the above at the earliest but no later than April 10, 2026."
+  }
+ ],
+ "penalties": []
+}

@@ -1,0 +1,43 @@
+{
+ "code": "nt-13348",
+ "summary": [
+  "RBI has reissued its February 2026 capital adequacy amendment on irrevocable payment commitments (IPCs) in revised form.",
+  "An IPC that a bank gives a stock exchange clearing corporation for a client is a financial guarantee with a 100 per cent credit conversion factor.",
+  "Capital is held only on the part counted as capital market exposure under the concentration risk rules, at a 125 per cent risk weight.",
+  "The change applies from adoption of the revised credit facility rules or July 1, 2026, whichever is earlier."
+ ],
+ "whatChanged": "Replaces the February 13, 2026 amendment and substitutes para 84(6): capital on IPCs is now held on the amount counted as CME, at a 125 per cent risk weight.",
+ "obligations": [
+  {
+   "title": "Apply the revised IPC capital rule by July 1, 2026",
+   "plain": "The rule applies from adoption of the revised credit facility rules or July 1, 2026, whichever comes first.",
+   "paras": [
+    "4"
+   ],
+   "due": "2026-07-01",
+   "priority": "High",
+   "quote": "or from July 1, 2026, whichever is earlier"
+  },
+  {
+   "title": "Treat IPCs as financial guarantees",
+   "plain": "Treat an IPC issued to a clearing corporation for a client as a financial guarantee with a 100 per cent CCF.",
+   "paras": [
+    "84(6)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Issue of irrevocable payment commitment by a bank to clearing corporations of stock exchanges on behalf of its client is a financial guarantee with a CCF of 100 per cent."
+  },
+  {
+   "title": "Hold capital on the CME amount at 125 per cent",
+   "plain": "Maintain capital on the IPC amount counted as CME, with a 125 per cent risk weight.",
+   "paras": [
+    "84(6)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Thus, capital is to be maintained on the amount taken for CME and the risk weight shall be 125 per cent thereon."
+  }
+ ],
+ "penalties": []
+}
