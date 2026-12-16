@@ -1,0 +1,349 @@
+{
+ "code": "md-12967",
+ "summary": [
+  "These directions set out how an All India Financial Institution must manage the risks when it hands IT services to outside service providers. They came into force on November 28, 2025.",
+  "They cover material outsourcing of IT services such as infrastructure, networks, application development, data centres, cloud and managed security. Audit services, bulk SMS, licensed software, Business Correspondents and payroll are left out.",
+  "Outsourcing never reduces the institution's own responsibility. The Board and senior management stay answerable for every outsourced service.",
+  "Each institution needs a Board-approved IT outsourcing policy, due diligence on providers, written agreements with set clauses, a central database and inventory of outsourced services, regular audits and exit plans.",
+  "Cyber incidents must reach RBI within six hours of the provider spotting them, and data breaches must be reported to RBI at once.",
+  "Extra rules apply to group, offshore, security operations centre and cloud outsourcing. Customers keep all their rights against the institution."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Bring existing IT outsourcing agreements into line",
+   "plain": "Existing IT outsourcing agreements must meet these directions at renewal or by April 10, 2026, whichever comes first. New agreements must comply from the day they are signed.",
+   "paras": [
+    "2"
+   ],
+   "due": "By April 10, 2026 or at renewal if earlier",
+   "priority": "High",
+   "quote": "Provided that an All India Financial Institution’s existing Information Technology (IT) outsourcing agreements regardless of whether they are due for renewal on or after the effective date of these Directions shall comply with the provisions of these Directions either at the time of renewal or by April 10, 2026, whichever is earlier."
+  },
+  {
+   "title": "Stay responsible for every outsourced IT service",
+   "plain": "Outsourcing does not reduce the institution's duties. The Board and senior management remain finally responsible for the outsourced service.",
+   "paras": [
+    "8",
+    "11"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The outsourcing of any IT service by an AIFI does not diminish its obligations, and those of its Board and Senior Management, who have the ultimate responsibility for the outsourced service."
+  },
+  {
+   "title": "Put in place a Board-approved IT outsourcing policy",
+   "plain": "Adopt a Board-approved policy covering roles, how services and providers are chosen, what counts as material, delegation of authority, disaster recovery, monitoring, and exit and termination.",
+   "paras": [
+    "9",
+    "15"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An AIFI intending to outsource its IT services shall put in place a comprehensive Board-approved IT outsourcing policy, the coverage of which is indicated in paragraph 15."
+  },
+  {
+   "title": "Avoid providers owned by insiders unless the Board approves",
+   "plain": "A provider that is not a group company must not be owned or controlled by a director, key managerial person, the approver of the deal or their relatives, unless the Board or its committee approves an exception with disclosure and monitoring.",
+   "paras": [
+    "10",
+    "12"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Provided that an exception to the above requirement may be made with the approval of Board or a Committee of the Board, followed by appropriate disclosure, oversight, and monitoring of such arrangements."
+  },
+  {
+   "title": "Hold providers to the institution's own standard of care",
+   "plain": "Make sure providers work to the same standard the institution would, do not harm its reputation, and do not get in the way of its oversight or of RBI's supervision.",
+   "paras": [
+    "12"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "the service provider employs the same high standard of care in performing the services as would be employed by the AIFI, if the services were conducted within the AIFI and not outsourced"
+  },
+  {
+   "title": "Assess the need before outsourcing an IT service",
+   "plain": "Weigh the benefits, risks, expected outcomes, costs and the outsourcing model before deciding to outsource.",
+   "paras": [
+    "13"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An AIFI shall evaluate the need for outsourcing of IT services based on a comprehensive assessment of attendant benefits, risks and availability of commensurate processes to manage those risks."
+  },
+  {
+   "title": "Report cyber incidents to RBI within six hours",
+   "plain": "Make providers report cyber incidents without delay, so the institution can report them to RBI within six hours of the provider detecting them.",
+   "paras": [
+    "14"
+   ],
+   "due": "Within six hours of detection",
+   "priority": "High",
+   "quote": "An AIFI shall ensure that cyber incidents are reported to it by the service provider without undue delay, so that an incident is reported by the AIFI to the RBI within six hours of detection by the service provider."
+  },
+  {
+   "title": "Have senior management run independent reviews of outsourcing",
+   "plain": "Senior management must evaluate arrangements before and during use, manage risks, test continuity plans, oversee data confidentiality, and get periodic independent reviews reported to the Board.",
+   "paras": [
+    "16"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "ensuring an independent review and audit on a periodic basis for compliance with the legislations, regulations, Board-approved policy, and performance standards and reporting the same to Board or a Committee of the Board"
+  },
+  {
+   "title": "Keep a central database of IT outsourcing arrangements",
+   "plain": "The IT function must keep a central database of all IT outsourcing arrangements open to the Board, senior management, auditors and supervisors, and monitor provider performance.",
+   "paras": [
+    "17"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "ensuring that a central database of all IT outsourcing arrangements is maintained and is accessible for review by Board, Senior Management, auditors, and supervisors"
+  },
+  {
+   "title": "Run a risk management framework for IT outsourcing",
+   "plain": "Have a framework to identify, measure, manage and report outsourcing risks, document risk assessments, and watch concentration on one or a few providers.",
+   "paras": [
+    "18",
+    "19",
+    "20"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An AIFI shall put in place a risk management framework that comprehensively deals with the processes and responsibilities for identification, measurement, mitigation, management, and reporting of risks associated with such IT outsourcing arrangements."
+  },
+  {
+   "title": "Protect customer data held by providers",
+   "plain": "The institution is responsible for customer data with providers. Give access only on a need to know basis and keep its data separate from other clients' data.",
+   "paras": [
+    "21",
+    "22",
+    "23",
+    "24",
+    "25"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Access to customer information by a service provider or its staff shall be on a ‘need to know’ basis."
+  },
+  {
+   "title": "Review providers' security practices regularly",
+   "plain": "Regularly review providers' security practices and controls, and require them to disclose security breaches.",
+   "paras": [
+    "26"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An AIFI shall review and monitor the security practices and control processes of its service providers on a regular basis and require the service provider to disclose security breaches."
+  },
+  {
+   "title": "Tell RBI at once about a security breach or data leak",
+   "plain": "Notify RBI immediately if security is breached or confidential customer information leaks, and follow RBI's incident response instructions.",
+   "paras": [
+    "27"
+   ],
+   "due": "Immediately",
+   "priority": "High",
+   "quote": "An AIFI shall immediately notify RBI in the event of breach of security, and leakage of confidential customer-related information."
+  },
+  {
+   "title": "Do due diligence on providers",
+   "plain": "Before signing or renewing, check the provider's finances, operations, reputation, conflicts, security, continuity plans and ability to keep the institution's data separate, using a risk-based approach.",
+   "paras": [
+    "28",
+    "29",
+    "30",
+    "31"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An AIFI shall perform appropriate due diligence while considering or renewing an outsourcing arrangement, to assess the capability of the service provider to comply with obligations in the outsourcing agreement on an ongoing basis."
+  },
+  {
+   "title": "Sign a legally vetted written agreement with the set clauses",
+   "plain": "Put each arrangement in a binding written agreement vetted by legal counsel, covering service standards, data access, incident reporting, data storage in India where required, audit rights, termination and confidentiality.",
+   "paras": [
+    "32",
+    "33",
+    "34"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The terms and conditions governing the outsourcing arrangement shall be carefully defined and vetted by the AIFI’s legal counsel on their legal effect and enforceability."
+  },
+  {
+   "title": "Approve subcontracting before a provider uses it",
+   "plain": "The agreement must require the institution's prior approval before the provider uses subcontractors, and make the provider liable for them.",
+   "paras": [
+    "34"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "clauses requiring prior approval or consent, as applicable, of the AIFI for the use of subcontractors by the service provider for all or part of an outsourced service"
+  },
+  {
+   "title": "Give RBI and auditors access to providers",
+   "plain": "Agreements must let RBI inspect providers and subcontractors, and providers must give the institution, its auditors and RBI full access to data and premises.",
+   "paras": [
+    "34",
+    "41"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "recognising the authority of RBI or person(s) authorised by it to perform inspection of the service provider and any of its sub-contractors"
+  },
+  {
+   "title": "Monitor and control outsourced services",
+   "plain": "Set up a management structure to track performance, uptime, service levels and incident response, with reports reviewed by senior management and adverse events taken to the Board.",
+   "paras": [
+    "35",
+    "38"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An AIFI shall have in place a management structure to monitor and control its outsourced services."
+  },
+  {
+   "title": "Audit providers regularly",
+   "plain": "Audit providers and subcontractors regularly, by internal or external auditors or a pooled audit, with frequency based on risk. Third-party certifications may be used but do not remove the institution's responsibility.",
+   "paras": [
+    "36",
+    "37",
+    "38",
+    "39"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An AIFI shall conduct regular audits (as applicable to the scope of these Directions) of service providers (including sub-contractors) with regard to the service outsourced by it."
+  },
+  {
+   "title": "Review each provider's condition periodically",
+   "plain": "Review each provider's financial and operational condition on a risk-based schedule and flag any slip in performance, security or resilience.",
+   "paras": [
+    "40"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An AIFI shall periodically review the financial, and operational condition of the service provider to assess its ability to continue to meet its obligations."
+  },
+  {
+   "title": "Keep an inventory of outsourced IT services",
+   "plain": "List all IT services outsourced, including key entities in providers' supply chains, and map the institution's dependence on third parties.",
+   "paras": [
+    "42"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An AIFI shall create an inventory of IT services outsourced to service providers (including key entities involved in their supply chains)."
+  },
+  {
+   "title": "Make providers keep tested continuity and recovery plans",
+   "plain": "Require providers to document and test business continuity and disaster recovery plans, plan for alternatives, and be able to remove or destroy the institution's data if needed.",
+   "paras": [
+    "43",
+    "44",
+    "45",
+    "46"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An AIFI shall require its service providers to develop and establish a robust framework for documenting, maintaining, and testing Business Continuity Plan (BCP), and Disaster Recovery Plan (DRP) commensurate with the nature, and scope of the outsourced service as per extant instructions issued by RBI from time to time on BCP / DR requirements."
+  },
+  {
+   "title": "Have a clear exit strategy",
+   "plain": "The policy must include exit plans for different scenarios, alternative arrangements, provider cooperation in transition, and safe removal of data, with no changes to data during the move.",
+   "paras": [
+    "47",
+    "48",
+    "49",
+    "50",
+    "51",
+    "52"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The IT outsourcing policy shall contain a clear exit strategy with regard to outsourced IT services, for ensuring business continuity during and after exit."
+  },
+  {
+   "title": "Publicise the end of a provider that dealt with customers",
+   "plain": "If an agreement ends with a provider that dealt with customers, publicise it so customers stop dealing with that provider.",
+   "paras": [
+    "53"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "the same shall be given due publicity by the AIFI so as to ensure that the customers stop dealing with the concerned service provider"
+  },
+  {
+   "title": "Keep group outsourcing at arm's length",
+   "plain": "Outsourcing within the group needs Board-approved policy and agreements, objective selection and the same risk controls as for outside providers.",
+   "paras": [
+    "54",
+    "55",
+    "56"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "An AIFI, at all times, shall maintain an arm's length relationship in dealings with its group entities."
+  },
+  {
+   "title": "Control risks of offshore providers",
+   "plain": "Use offshore providers only in jurisdictions that uphold confidentiality, watch country risk, set the governing law, and keep the right for the institution and RBI to audit them.",
+   "paras": [
+    "57",
+    "58"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "ensure the right of the AIFI, and RBI to direct, and conduct audit or inspection of the service provider based in a foreign jurisdiction"
+  },
+  {
+   "title": "Apply extra controls to an outsourced security operations centre",
+   "plain": "Identify asset owners, keep control of rules and logs, assess the centre's facilities, link its alerts to the institution's incident response, and review alert handling.",
+   "paras": [
+    "59"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "integrate the outsourced SOC reporting, and escalation process with the AIFI’s incident response process"
+  },
+  {
+   "title": "Meet the cloud services requirements",
+   "plain": "For cloud use, assess the business case, cover the full data lifecycle, adopt a cloud policy, pick providers on risk, use strong access controls, link logs to the security centre and plan the exit.",
+   "paras": [
+    "61"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "implement multi-factor authentication for access to cloud applications"
+  },
+  {
+   "title": "Keep customer complaints with the institution",
+   "plain": "The institution must handle grievances about outsourced services, and outsourcing must not reduce customers' rights against it.",
+   "paras": [
+    "62",
+    "63"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "responsibility for redressal of customers’ grievances related to outsourced services shall rest with the AIFI."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under Section 45L of the RBI Act, 1934, so failing to follow them can lead to action by RBI under that Act. They do not set out a separate penalty.",
+   "paras": [
+    "Preamble"
+   ]
+  },
+  {
+   "text": "Penalties already incurred under the repealed instructions still stand and can be imposed as if they had not been repealed.",
+   "paras": [
+    "65"
+   ]
+  }
+ ]
+}

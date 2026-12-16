@@ -1,0 +1,328 @@
+{
+ "code": "md-10485",
+ "summary": [
+  "These directions set the rules for foreign exchange and foreign currency interest rate derivatives that authorised dealers offer to users, and for exchange traded currency derivatives.",
+  "Users must be classed as retail or non-retail; retail users get a shorter list of products and must be shown the mid-market mark before the deal.",
+  "Derivatives involving the rupee are allowed only for hedging, with notional and tenor no larger than the exposure; users can hedge up to USD 5 million without showing the exposure.",
+  "Cancelled rupee contracts cannot be rebooked, and gains on hedges of anticipated exposures are passed on only when the cash flow happens.",
+  "Dealers must keep a foreign exchange risk reserve of 20 per cent of the notional on certain rupee contracts where foreign currency is bought, in their current account with RBI.",
+  "Board-set limits on open positions and gaps apply, and the rupee open position in the onshore deliverable market must stay within USD 100 million each day.",
+  "Overseas borrowings are capped at 100 per cent of unimpaired Tier I capital or USD 10 million, whichever is higher.",
+  "Daily, weekly, monthly and quarterly reports go to RBI, and all OTC derivative deals go to the CCIL trade repository within set times."
+ ],
+ "whatChanged": "Updated on December 03, 2026: contracts with micro and small enterprises no longer need a foreign exchange risk reserve, though the reserve already kept for contracts made on or before that date stays until they end.",
+ "obligations": [
+  {
+   "title": "Classify users as retail or non-retail",
+   "plain": "Classify every user as retail or non-retail before offering foreign exchange or interest rate derivatives.",
+   "paras": [
+    "A.I.2.1(i)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(i) Authorised Dealers shall classify users as retail or non-retail for the purpose of offering foreign exchange derivative contracts and foreign currency interest rate derivative contracts."
+  },
+  {
+   "title": "Reclassify a retail user only if capable",
+   "plain": "Treat a retail user as non-retail only on their request and after you are satisfied with their risk management capability.",
+   "paras": [
+    "A.I.2.1(v)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "the user makes a request to an Authorised Dealer in this regard and the Authorised Dealer is satisfied that the user has the risk management capabilities suitable for classification as a non-retail user."
+  },
+  {
+   "title": "Offer rupee derivatives only for hedging",
+   "plain": "Offer deliverable foreign exchange derivatives involving the rupee only to hedge.",
+   "paras": [
+    "A.I.2.3(ii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(ii) Authorised Dealers may offer deliverable foreign exchange derivative contracts involving INR to users for the purpose of hedging."
+  },
+  {
+   "title": "Do not let one exposure be hedged twice",
+   "plain": "Make sure the same exposure has not been hedged by another derivative.",
+   "paras": [
+    "A.I.2.4(i)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The same exposure has not been hedged using any another derivative contract"
+  },
+  {
+   "title": "Keep the hedge within the exposure",
+   "plain": "Make sure the notional and tenor of the hedge do not exceed those of the exposure.",
+   "paras": [
+    "A.I.2.4(i)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The notional amount and tenor of the derivative contract does not exceed the value and tenor of the exposure"
+  },
+  {
+   "title": "Review estimated exposures",
+   "plain": "Where the exposure is an estimate, review it from time to time.",
+   "paras": [
+    "A.I.2.4(i)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Such estimates should be reviewed periodically to ensure compliance with (c) and (d) above."
+  },
+  {
+   "title": "Tell users about the USD 5 million limit",
+   "plain": "Users can hedge up to USD 5 million across dealers without proving the exposure, but you must tell them a valid unhedged exposure must still exist.",
+   "paras": [
+    "A.I.2.4(i)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Authorised Dealers shall inform users that while they are not required to establish the existence of underlying exposure, they must ensure the existence of a valid underlying contracted exposure which has not been hedged using any other derivative contract and should be in a position to establish the same, if required."
+  },
+  {
+   "title": "Do not allow rebooking of cancelled contracts",
+   "plain": "Do not let users rebook a cancelled foreign exchange derivative involving the rupee; rollovers on maturity are allowed.",
+   "paras": [
+    "A.I.2.4(ii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Authorised Dealers shall not permit users to rebook any foreign exchange derivative contract involving the INR, whether deliverable or non-deliverable, which has been cancelled with any of the Authorised Dealers."
+  },
+  {
+   "title": "Pass on gains only at the cash flow",
+   "plain": "Pass on net gains on hedges of anticipated exposures only when the cash flow happens, pro rata for part delivery.",
+   "paras": [
+    "A.I.2.4(ii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Net gains (gains over and above losses, if any) on derivative contracts booked to hedge an anticipated exposure shall be passed on to the eligible user only at the time of the cash flow of the anticipated transaction."
+  },
+  {
+   "title": "Record exceptions on passing on gains",
+   "plain": "If you pass on gains where the cash flow did not happen for reasons beyond the user's control, keep the case and the reason on record.",
+   "paras": [
+    "A.I.2.4(iii)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Such instances along with specific justification, shall be kept on record by the Authorised Dealer."
+  },
+  {
+   "title": "Get a no double hedge undertaking",
+   "plain": "Get and keep the user's undertaking that the exposure is not hedged with another dealer, and keep documents for at least two years.",
+   "paras": [
+    "A.I.2.4(iv)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Authorised Dealers shall, at the time of offering a foreign exchange derivative contract involving INR to a user to hedge a contracted exposure, obtain and retain an undertaking from the user that the same underlying exposure has not been hedged with any other Authorised Dealer."
+  },
+  {
+   "title": "Show retail users the mid-market mark",
+   "plain": "Give retail users the mid-market mark or bid and ask price before the deal, and put it in the confirmation or term sheet.",
+   "paras": [
+    "A.I.2.4(v)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(v) While offering foreign exchange derivative / foreign currency interest rate derivative to the retail user, Authorised Dealers shall provide the mid-market mark / bid and ask price of the derivative before entering into the contract and the same must also be included in the deal confirmation / term sheet."
+  },
+  {
+   "title": "Settle non-resident payables from repatriable funds",
+   "plain": "Make sure non-resident users meet payables from repatriable funds or inward remittances.",
+   "paras": [
+    "A.I.2.4(vii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(vii) Authorised Dealer shall ensure that in the case of non-resident users, all payables incidental to the foreign exchange transactions are met by the user out of repatriable funds and / or inward remittance through normal banking channels."
+  },
+  {
+   "title": "Avoid rupee derivatives with related parties",
+   "plain": "Do not deal in foreign exchange derivatives involving the rupee with related parties, except cancellations, rollovers and back-to-back deals.",
+   "paras": [
+    "A.I.2.4(vii)(a)",
+    "C.3B"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Authorised Dealers shall not undertake any foreign exchange derivative contract involving INR with their related parties"
+  },
+  {
+   "title": "Exchanges need RBI authorisation",
+   "plain": "Stock exchanges and clearing corporations must hold RBI authorisation before dealing in foreign exchange derivatives.",
+   "paras": [
+    "A.I.3.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "3.1 Recognised Stock Exchanges and Recognised Clearing Corporations shall not deal in or otherwise undertake the business relating to foreign exchange derivatives unless they hold an authorization issued by the Reserve Bank of India under Section 10(1) of the Foreign Exchange Management Act, 1999."
+  },
+  {
+   "title": "Exchanges must warn participants of risk",
+   "plain": "Stock exchanges must make participants aware of the risks of exchange traded currency derivatives.",
+   "paras": [
+    "A.I.3.4(i)(d)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(d) Recognized Stock Exchanges shall ensure that the participants on exchanges are made adequately aware of the risks associated with exchange traded currency derivatives."
+  },
+  {
+   "title": "Have a policy for hedging own balance sheet",
+   "plain": "Use interest rate and currency hedges for your own assets and liabilities only under a top management policy, and never stand alone.",
+   "paras": [
+    "A.III.1"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "No ‘stand alone’ transactions can be initiated."
+  },
+  {
+   "title": "Frame a Board policy for treasury",
+   "plain": "Have the Board frame a policy and set limits for treasury functions.",
+   "paras": [
+    "C.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Board of Directors of Authorised Dealers should frame an appropriate policy and fix suitable limits for various Treasury functions."
+  },
+  {
+   "title": "Tell RBI the position and gap limits",
+   "plain": "Send RBI the net overnight open position and aggregate gap limits soon after Board approval.",
+   "paras": [
+    "C.2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "and the aggregate gap limits should be communicated to the Reserve Bank soon after the approval of the Board"
+  },
+  {
+   "title": "Report borrowings above the limit",
+   "plain": "If overseas borrowings above the limit are not adjusted within five days, report to RBI within 15 days of the month end.",
+   "paras": [
+    "C.5(a)"
+   ],
+   "due": "Within 15 days from the close of the month",
+   "priority": "High",
+   "quote": "If drawals in excess of the above limit are not adjusted within five days, a report, should be submitted to the Chief General Manager, Financial Markets Regulation Department, Reserve Bank of India, Central Office, 9th Floor, Central Office Building, Shahid Bhagat Singh Road, Fort, Mumbai – 400 001, within 15 days from the close of the month in which the limit was exceeded."
+  },
+  {
+   "title": "Meet conditions for borrowing above 50 per cent",
+   "plain": "For overseas borrowing above 50 per cent of Tier I capital, have a Board policy, keep a CRAR of 12 per cent and borrow for at least three years.",
+   "paras": [
+    "C.5(f)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The bank should maintain a CRAR of 12.0 per cent."
+  },
+  {
+   "title": "Novate only with consent at market rates",
+   "plain": "Novate a derivative only at market rates, with the remaining party's prior consent and a tripartite agreement.",
+   "paras": [
+    "C.7"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The novation shall be done at the prevailing market rates and with the prior consent of the remaining party, with the amount corresponding to the mark-to-market of the OTC derivative contract exchanged upfront between the transferor and the transferee."
+  },
+  {
+   "title": "Keep a foreign exchange risk reserve",
+   "plain": "Keep a reserve of 20 per cent of the rupee notional on qualifying contracts where foreign currency is bought, in your RBI current account.",
+   "paras": [
+    "C.8(ii)",
+    "C.8(vi)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(ii) The FERR shall be equal to 20 per cent of the INR equivalent of the notional amount of each derivative contract."
+  },
+  {
+   "title": "Keep details of the reserve for audit",
+   "plain": "Keep granular details of qualifying deals and the reserve, open to audit.",
+   "paras": [
+    "C.8(iii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Granular details of the qualifying transactions and associated FERR shall be maintained by the Authorised Dealer and subjected to audit."
+  },
+  {
+   "title": "Keep the rupee open position within USD 100 million",
+   "plain": "Keep the rupee open position in the onshore deliverable market within USD 100 million at the end of each business day.",
+   "paras": [
+    "Annex I.A.ii.a"
+   ],
+   "due": "End of each business day",
+   "priority": "High",
+   "quote": "ii.a Authorised Dealers shall ensure that their NOP-INR positions in the onshore deliverable market is maintained within US$ 100 million at the end of each business day."
+  },
+  {
+   "title": "Send daily turnover and position statements",
+   "plain": "Send the daily FTD and GPB statements through CIMS by the next working day.",
+   "paras": [
+    "E.A(i)"
+   ],
+   "due": "Next working day",
+   "priority": "High",
+   "quote": "i) The Head/Principal Office of each Authorised Dealer should submit daily statements of Foreign Exchange Turnover in Form FTD and Gaps, Position and Cash Balances in Form GPB through the Centralised Information Management System (CIMS)"
+  },
+  {
+   "title": "Report the reserve daily",
+   "plain": "Report the foreign exchange risk reserve kept, with contract details, through CIMS by 5 PM each business day.",
+   "paras": [
+    "E.A(xiv)"
+   ],
+   "due": "5 PM each business day",
+   "priority": "High",
+   "quote": "(xiv) Authorised Dealers shall report the details of the FERR maintained on a daily basis through CIMS by 5 PM on each business day."
+  },
+  {
+   "title": "Report derivatives to the trade repository",
+   "plain": "Report all OTC foreign exchange and interest rate derivatives to the CCIL trade repository on time; client deals by 12 noon the next business day.",
+   "paras": [
+    "E.B(i)(d)"
+   ],
+   "due": "Client deals by 12 noon next business day",
+   "priority": "High",
+   "quote": "(d) Foreign exchange derivative contracts and foreign currency interest rate derivative contracts executed with clients should be reported before 12 noon of the following business day."
+  },
+  {
+   "title": "Reconcile with the trade repository",
+   "plain": "Keep your books and the trade repository reconciled on an ongoing basis.",
+   "paras": [
+    "E.B(iv)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(iv) Authorised Dealers should ensure that outstanding balances between their books and the TR are reconciled on an ongoing basis."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under section 11 of the Foreign Exchange Management Act, 1999, and section 45W of the RBI Act, 1934, so failing to follow them can lead to action under those Acts. They do not set out a separate penalty.",
+   "paras": [
+    "2"
+   ]
+  },
+  {
+   "text": "Any fresh overseas borrowing above the limit needs RBI's prior approval.",
+   "paras": [
+    "C.5(b)"
+   ]
+  },
+  {
+   "text": "The foreign exchange risk reserve kept with RBI earns no interest.",
+   "paras": [
+    "C.8(vi)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,476 @@
+{
+ "code": "md-13524",
+ "summary": [
+  "These directions set out how banks run the Kisan Credit Card scheme, a single six-year credit facility for farmers and people in allied activities.",
+  "They apply to KCC loans sanctioned from January 1, 2027; older loans follow the earlier rules until they mature or are next renewed.",
+  "The card covers crop and allied working capital, post-harvest and household needs, asset upkeep, insurance, marketing loans and farm investment.",
+  "Short-term limits come from the scale of finance for each crop or activity plus 10 per cent for household and post-harvest needs and 20 per cent for upkeep and services.",
+  "Marginal farmers can get a Flexi KCC limit of ₹10,000 to ₹50,000 without linking it to land value.",
+  "Collateral and margin must be waived for loans up to ₹2 lakh per borrower, and may be waived up to ₹3 lakh where there is a recovery tie-up.",
+  "Banks must let farmers draw through branches, correspondents, ATMs, UPI and other digital channels, with their consent.",
+  "Data on KCC loans goes to NABARD in the set reporting format."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Apply the new rules from January 1, 2027",
+   "plain": "These rules govern KCC loans sanctioned from January 1, 2027; earlier loans keep the old rules until maturity or renewal.",
+   "paras": [
+    "2"
+   ],
+   "due": "From January 1, 2027",
+   "priority": "High",
+   "quote": "The Directions shall be applicable to loans sanctioned under the KCC Scheme with effect from January 01, 2027."
+  },
+  {
+   "title": "Offer a six-year composite facility",
+   "plain": "Give eligible borrowers one composite facility with a six-year tenure covering the listed farming and household needs.",
+   "paras": [
+    "7",
+    "8"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "banks shall extend credit to eligible borrowers for their farming and other needs as indicated below in the form of a composite facility with a tenure of six years"
+  },
+  {
+   "title": "Set the KCC limit",
+   "plain": "The sixth-year short-term limit plus the estimated long-term limit is the Composite Maximum Permissible Limit and the KCC limit.",
+   "paras": [
+    "9"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The short-term credit limit fixed for the sixth year together with the estimated long-term credit limit shall be the Composite Maximum Permissible Limit (CMPL) and is to be treated as the KCC limit."
+  },
+  {
+   "title": "Run short-term limits as revolving cash credit",
+   "plain": "Short-term crop and allied limits work as revolving cash credit with no cap on debits and credits.",
+   "paras": [
+    "10"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The short-term component of the KCC limit for the purposes of crop cultivation and allied activities shall be in the nature of revolving cash credit facility."
+  },
+  {
+   "title": "Cover tenant farmers and groups",
+   "plain": "Owner cultivators, tenant farmers, oral lessees, sharecroppers, and farmer SHGs and JLGs can get crop working capital.",
+   "paras": [
+    "11"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Self-Help Groups (SHGs) and Joint Liability Groups (JLGs) of farmers / cultivators including tenant farmers, oral lessees, and sharecroppers."
+  },
+  {
+   "title": "Add 10 per cent for household needs",
+   "plain": "Add 10 per cent of the scale-of-finance amount for post-harvest and household consumption needs.",
+   "paras": [
+    "12(1)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "10 per cent of (i) above towards post-harvest expenses and consumption requirements of household"
+  },
+  {
+   "title": "Add 20 per cent for upkeep and services",
+   "plain": "Add 20 per cent for farm asset repairs, soil testing, advisory, drone and satellite services and certification.",
+   "paras": [
+    "12(1)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "20 per cent of (i) above towards repairs and maintenance of farm assets"
+  },
+  {
+   "title": "Rework the limit when crops change",
+   "plain": "Recalculate the drawing limit if the farmer's cropping pattern changes.",
+   "paras": [
+    "12(2)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In case the cropping pattern adopted by the farmer changes for any subsequent season, the drawing limit shall be reworked by taking into consideration the crops proposed to be grown."
+  },
+  {
+   "title": "Use a 10 per cent hike when no new scale is notified",
+   "plain": "If no scale of finance is notified for a season, consider 10 per cent over last season's scale.",
+   "paras": [
+    "12(3)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "the bank shall consider applying a 10 per cent notional hike over the SoF applicable for the previous season and determine the drawable limit for the ensuing season."
+  },
+  {
+   "title": "Keep the scale if notified but unrevised",
+   "plain": "Where the scale of finance is notified but not revised, use the existing one.",
+   "paras": [
+    "12(3)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "However, in cases where the SoF has been notified but not revised, banks shall adopt the existing SoF."
+  },
+  {
+   "title": "Push for scales on uncovered crops",
+   "plain": "Loans for crops with no scale of finance fall outside KCC, and efforts must be made to get scales notified.",
+   "paras": [
+    "12(4)",
+    "15(2)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "However, efforts must be made to get the SoF of such crops notified by the SLTC / DLTC."
+  },
+  {
+   "title": "Round limits to ₹1,000",
+   "plain": "Round the KCC limit to the nearest ₹1,000.",
+   "paras": [
+    "12(5)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The KCC credit limit shall be rounded off to the nearest ₹1,000."
+  },
+  {
+   "title": "Add 10 per cent each season for the maximum limit",
+   "plain": "From the second season, set the short-term maximum limit by adding 10 per cent to the previous season's limit.",
+   "paras": [
+    "12(6)"
+   ],
+   "due": "At sanction",
+   "priority": "Medium",
+   "quote": "At the time of sanction, the maximum permissible limit (MPL) for the short-term crop loan shall be arrived at on a notional basis by adding 10 per cent to the limit of the previous crop season, from the second crop season onwards."
+  },
+  {
+   "title": "Reassess the maximum limit if exceeded",
+   "plain": "If the drawing limit goes above the maximum limit, reassess it at review.",
+   "paras": [
+    "12(6)"
+   ],
+   "due": "At review",
+   "priority": "Medium",
+   "quote": "In case the drawing limit exceeds the MPL in any crop season / year, the MPL shall be reassessed at the time of review."
+  },
+  {
+   "title": "Offer Flexi KCC to marginal farmers",
+   "plain": "Marginal farmers can get ₹10,000 to ₹50,000 based on the bank's assessment, not land value, fixed for six years.",
+   "paras": [
+    "12(7)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Marginal farmers shall also be eligible for a flexible credit limit of ₹10,000 to ₹50,000 (as Flexi KCC) as per assessment of the bank without relating it to the value of the land."
+  },
+  {
+   "title": "Match crop repayment to the season",
+   "plain": "Set the crop loan repayment period by the crop season.",
+   "paras": [
+    "13"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Banks shall fix the repayment period as per the crop season applicable."
+  },
+  {
+   "title": "Set allied limits from the scale of finance",
+   "plain": "Fix allied activity limits from the scale of finance and number of units, in the same way as crop loans.",
+   "paras": [
+    "15(1)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Banks shall fix the drawing limits for allied activities based on the SoF [as notified by SLTC / DLTC] for the respective activities and number of units (acre / unit / animal / bird, etc.)"
+  },
+  {
+   "title": "Count the household add-on only once",
+   "plain": "Where a borrower has both crop and allied limits, the 10 per cent consumption add-on counts once.",
+   "paras": [
+    "15(3)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "the additional component towards consumption requirements (10 per cent) shall be considered only once and shall not be reckoned separately for each activity."
+  },
+  {
+   "title": "Set allied drawing power from stocks or cash flows",
+   "plain": "Base allied drawing power on the scale of finance or the latest stocks, receivables or cash flows.",
+   "paras": [
+    "15(4)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The drawing power for the working capital limit for allied activities shall be determined based on the SoF / latest valuation of stocks / receivables / cash flows as per terms of sanction."
+  },
+  {
+   "title": "Match allied repayment to income",
+   "plain": "Set allied repayment by the activity's cash flow or income pattern.",
+   "paras": [
+    "16"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Banks shall fix the repayment period as per the cash flow / income generation pattern of the activity undertaken by the borrower."
+  },
+  {
+   "title": "Base term loans on repaying capacity",
+   "plain": "Set the investment limit from planned investments and the borrower's repaying capacity.",
+   "paras": [
+    "18(1)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The term loan limit shall be based on the proposed investment(s) during the tenure of the KCC facility and the bank's assessment of the repaying capacity of the borrower."
+  },
+  {
+   "title": "Repay term loans within six years",
+   "plain": "The term loan part is repaid within six years; longer investments go outside KCC.",
+   "paras": [
+    "19"
+   ],
+   "due": "Within six years",
+   "priority": "Medium",
+   "quote": "The term-loan component shall be repayable within a period of six years depending on the type of activity / investment, as per the bank’s credit policy applicable for investment credit."
+  },
+  {
+   "title": "Charge interest as the RBI rules say",
+   "plain": "Charge interest under the interest rate directions and the rules on agricultural advances.",
+   "paras": [
+    "20"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "as per other relevant guidelines issued in respect of charging interest on agricultural advances."
+  },
+  {
+   "title": "Pay interest on credit balances",
+   "plain": "Pay interest on the minimum credit balance in KCC cash credit accounts.",
+   "paras": [
+    "21"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Banks shall pay interest on the minimum credit balance in KCC cash credit accounts"
+  },
+  {
+   "title": "No collateral or margin up to ₹2 lakh",
+   "plain": "Waive collateral and margin for farm and allied loans up to ₹2 lakh per borrower.",
+   "paras": [
+    "22"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Banks shall waive collateral security and margin requirements for agricultural loans including loans for allied activities up to ₹2 lakh per borrower."
+  },
+  {
+   "title": "Record voluntary gold or silver pledges",
+   "plain": "A voluntary gold or silver pledge within the collateral-free limit is allowed, with an explicit borrower declaration kept on file.",
+   "paras": [
+    "22"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Banks shall obtain and retain explicit declaration from the borrower in such cases."
+  },
+  {
+   "title": "Set collateral above ₹2 lakh by policy",
+   "plain": "Decide collateral and margin for loans over ₹2 lakh under the credit policy and RBI rules.",
+   "paras": [
+    "23"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Banks shall decide the collateral security and margin requirements for loans above ₹2 lakh as per their credit policy and in adherence with RBI guidelines issued from time to time."
+  },
+  {
+   "title": "Optional waiver up to ₹3 lakh with tie-up",
+   "plain": "Collateral may be waived up to ₹3 lakh for loans against crops or stock with a recovery tie-up.",
+   "paras": [
+    "24"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "banks may waive collateral security for loans up to a limit of ₹3 lakh."
+  },
+  {
+   "title": "Keep sub-limits as separate accounts",
+   "plain": "Hold the short-term and long-term sub-limits as separate loan accounts within the KCC.",
+   "paras": [
+    "25"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "For operational convenience, these sub-limits shall be maintained as separate loan accounts under the composite KCC facility."
+  },
+  {
+   "title": "Monitor end use",
+   "plain": "Keep checking how the borrower uses the credit, through field visits or other means.",
+   "paras": [
+    "26"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "Banks shall ensure ongoing monitoring of the end use of the credit facility by the borrower as per the terms of sanction through field inspections and / or other means, as per their credit policy."
+  },
+  {
+   "title": "Review and renew short-term limits",
+   "plain": "Review and renew short-term crop and allied limits under the credit policy.",
+   "paras": [
+    "27"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Banks shall undertake review and renewal of the short-term limits for crop cultivation and allied activities as per their credit policy."
+  },
+  {
+   "title": "Take documents only once",
+   "plain": "Collect land or tenancy records once, when the fresh loan is applied for.",
+   "paras": [
+    "28"
+   ],
+   "due": "At application",
+   "priority": "Medium",
+   "quote": "Banks shall obtain a one-time documentation including land record / tenancy certificate / equivalent certificate as per their credit policy at the time of application for fresh loan."
+  },
+  {
+   "title": "Get a declaration at each review",
+   "plain": "At each review, get the borrower's declaration on planned activities.",
+   "paras": [
+    "28"
+   ],
+   "due": "At each review",
+   "priority": "Low",
+   "quote": "During the tenure of the facility, at the time of each review, the bank shall obtain declaration from the borrower(s) regarding proposed activity / activities."
+  },
+  {
+   "title": "Accept local certificates for sharecroppers",
+   "plain": "Accept local administration or panchayat certificates on cultivation by sharecroppers and oral lessees.",
+   "paras": [
+    "29"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In case of loans to sharecroppers and oral lessees, banks shall accept certificates provided by local administration / panchayati raj institutions regarding the cultivation of crops by such borrowers."
+  },
+  {
+   "title": "Accept an affidavit up to ₹50,000",
+   "plain": "Where certificates are hard to get, accept the borrower's affidavit for loans up to ₹50,000.",
+   "paras": [
+    "29"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "banks shall accept an affidavit submitted by such borrowers giving their occupational status (i.e., details of land tilled / crops grown), for loans up to ₹50,000."
+  },
+  {
+   "title": "Charge fees as per policy",
+   "plain": "Processing, inspection and other charges follow the charges policy and any RBI rules.",
+   "paras": [
+    "30"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Processing fees, inspection charges and other charges shall be as per the bank’s policy on applicable charges and applicable regulatory guidelines, if any."
+  },
+  {
+   "title": "Tell borrowers about insurance",
+   "plain": "Make KCC holders aware of the insurance covers they can take.",
+   "paras": [
+    "31"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Beneficiaries shall be made aware of the insurance covers available."
+  },
+  {
+   "title": "Get consent for premium debits",
+   "plain": "Get explicit consent at application if insurance premiums will be paid from the KCC account.",
+   "paras": [
+    "31"
+   ],
+   "due": "At application",
+   "priority": "High",
+   "quote": "Their explicit consent shall be obtained, at the application stage itself if the premium is to be paid through the KCC account."
+  },
+  {
+   "title": "Assign KCC-funded insurance to the bank",
+   "plain": "Insurance funded through the KCC must be assigned to the lending bank.",
+   "paras": [
+    "32"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In case insurance (crop insurance, asset insurance and personal accident insurance) is funded under the KCC facility, the same shall be assigned in favour of the lending bank."
+  },
+  {
+   "title": "Let farmers draw through any channel",
+   "plain": "Allow drawdown through branches, correspondents, ATMs, PoS, mobile and other permitted digital channels.",
+   "paras": [
+    "33"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Draw down of the limit shall be allowed as per the convenience of the farmer"
+  },
+  {
+   "title": "Enable UPI and digital operations",
+   "plain": "Enable UPI, debit cards, mobile and internet banking, NEFT, RTGS and CBDC on KCC accounts, with the holder's consent.",
+   "paras": [
+    "34"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Banks shall enable operations in KCC accounts through Unified Payments Interface (for working capital credit)"
+  },
+  {
+   "title": "Link warehouse receipt loans to the KCC",
+   "plain": "A loan against a warehouse receipt is linked to the short-term KCC loan, which is adjusted when it is disbursed.",
+   "paras": [
+    "35"
+   ],
+   "due": "At disbursal",
+   "priority": "Medium",
+   "quote": "The loan extended to the farmer in such case shall be linked with the related short-term KCC loan, if any, and the outstanding amount in such loan shall be adjusted at the time of disbursal of the loan secured by warehouse receipt."
+  },
+  {
+   "title": "Follow interest subvention rules",
+   "plain": "Follow the rules on interest subvention and prompt repayment incentive for KCC loans.",
+   "paras": [
+    "36"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Banks shall adhere to the instructions regarding interest subvention and prompt repayment incentive on KCC loans, as applicable from time to time."
+  },
+  {
+   "title": "Apply asset classification norms",
+   "plain": "Income recognition, asset classification and provisioning norms apply to KCC loans.",
+   "paras": [
+    "37"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "shall apply to loans granted under the KCC Scheme."
+  },
+  {
+   "title": "Report KCC data to NABARD",
+   "plain": "Submit data on KCC loans to NABARD in the set reporting format.",
+   "paras": [
+    "38"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Banks shall submit data on KCC loans to NABARD as per the prescribed reporting format."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under sections 21 and 35A of the Banking Regulation Act, 1949, so failing to follow them can lead to action under that Act. They do not set out a separate penalty.",
+   "paras": [
+    "Introduction"
+   ]
+  }
+ ]
+}

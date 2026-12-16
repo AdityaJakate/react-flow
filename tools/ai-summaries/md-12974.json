@@ -1,0 +1,362 @@
+{
+ "code": "md-12974",
+ "summary": [
+  "These directions set how All India Financial Institutions manage liquidity, interest rate and currency risk across their balance sheet.",
+  "The Board owns risk management, sets the limits and sets up a committee to oversee the asset liability management (ALM) system.",
+  "An asset liability committee (ALCO), headed by top management, runs balance sheet strategy, pricing and funding within those limits.",
+  "Liquidity is measured with a maturity ladder in ten time buckets. The shortfall in the first two buckets may not pass 10% and 15% of outflows.",
+  "Interest rate risk is measured with gap analysis, and institutions with good systems can add duration, simulation and value at risk methods.",
+  "The liquidity statement is prepared every fortnight and the interest rate statement every month, and both go to RBI's supervision department every quarter."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Board to own risk management and set limits",
+   "plain": "The Board decides the risk policy, sets limits for liquidity, interest rate, exchange rate and equity price risk, and names a committee to oversee ALM.",
+   "paras": [
+    "6"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Board shall have overall responsibility for management of risks and shall decide the risk management policy of an AIFl and set limits for liquidity, interest rate, exchange rate, and equity price risks."
+  },
+  {
+   "title": "Set a liquidity risk policy and tolerance",
+   "plain": "The Board sets the policy, strategy and tolerance for liquidity risk, and the tolerance is shared across the institution.",
+   "paras": [
+    "7",
+    "24"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Board shall formulate policy and strategy to manage liquidity risk, including the liquidity risk tolerance."
+  },
+  {
+   "title": "Approve Trading Book limits",
+   "plain": "The Board or ALCO approves the size, mix, maturity, holding period and cut loss limits of the Trading Book.",
+   "paras": [
+    "8",
+    "33"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The Board / ALCO of the AIFI shall approve the volume, composition, maximum maturity / duration, holding / defeasance period, and cut loss limits of the Trading Book."
+  },
+  {
+   "title": "Move to modern interest rate methods when able",
+   "plain": "With good MIS and skills, move to duration gap, simulation and value at risk methods.",
+   "paras": [
+    "9",
+    "40"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Where an AIFI has adequate MIS and technical capability, the Board / ALCO shall ensure to move to the modern techniques of Interest Rate Risk measurement like Duration Gap Analysis, Simulation, and Value at Risk"
+  },
+  {
+   "title": "Approve limits on cumulative liquidity gaps",
+   "plain": "The Board or ALCO approves internal limits on cumulative negative liquidity gaps across all time buckets.",
+   "paras": [
+    "10"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Board / ALCO shall approve internal prudential limits for cumulative negative liquidity gaps across all time buckets."
+  },
+  {
+   "title": "Approve interest rate gap limits",
+   "plain": "The Board or ALCO approves limits on interest rate gaps, as simple gap limits or by their effect on net interest income, margin or earnings at risk.",
+   "paras": [
+    "11",
+    "46"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Board / ALCO shall approve the prudential limits for interest rate gaps in various time buckets."
+  },
+  {
+   "title": "Approve behavioural bucketing",
+   "plain": "The Board or ALCO approves how assets and liabilities are slotted into time buckets based on behaviour and past data.",
+   "paras": [
+    "12"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The Board / ALCO shall approve the classification of components of assets and liabilities in the appropriate time buckets, through reasonable estimation of behavioural patterns, embedded options, and rolls-in and rolls-out based on past data or empirical studies."
+  },
+  {
+   "title": "Set up an ALM framework",
+   "plain": "Have a framework to measure, monitor and manage liquidity, interest rate and foreign exchange risk, tied to business strategy.",
+   "paras": [
+    "13",
+    "14"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An AIFI shall establish an ALM framework for measuring, monitoring, and managing liquidity risk, interest rate risk, and foreign exchange risks."
+  },
+  {
+   "title": "Have systems for gap reports",
+   "plain": "Top management makes sure systems give timely and accurate data, and at least produce liquidity and interest rate gap reports.",
+   "paras": [
+    "16",
+    "17"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An AIFI shall, at a minimum, establish systems sufficient to generate liquidity gap and interest rate gap reports in accordance with these Directions."
+  },
+  {
+   "title": "Top management to run the framework",
+   "plain": "Top management is responsible for the risk framework and must build it into daily operations and strategy.",
+   "paras": [
+    "18"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The Top Management of the AIFI shall be responsible for successful implementation of the risk management framework."
+  },
+  {
+   "title": "Set up an ALCO",
+   "plain": "Form an asset liability committee to manage the balance sheet, watch limits, take a view on interest rates and set funding and pricing strategy.",
+   "paras": [
+    "19"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An AIFI shall set up an ALCO as a decision-making unit responsible for integrated balance sheet management from a risk-return perspective, including the strategic management of interest rate and liquidity risks."
+  },
+  {
+   "title": "Staff the ALCO with the right heads",
+   "plain": "The ALCO is headed by the CEO, CMD, DMD or ED and includes the heads of investment, credit, resources, treasury and risk. You decide how often it meets.",
+   "paras": [
+    "20"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The ALCO shall include, as its members, the Heads of Investment, Credit, Resources Management, Treasury, Risk Management, and other members as deemed suitable."
+  },
+  {
+   "title": "Assess market and funding liquidity risk",
+   "plain": "Assess the risk of not meeting obligations, including sources and uses of funds, funding markets, the contingency plan and the link to capital.",
+   "paras": [
+    "23"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An AIFI should assess the risks resulting from its inability to meet its obligations as they come due, because of difficulty in liquidating assets (market liquidity risk) or in obtaining adequate funding (funding liquidity risk)."
+  },
+  {
+   "title": "Price in the cost of liquidity",
+   "plain": "Include the cost, benefit and risk of liquidity in internal pricing, performance measurement and new product approval.",
+   "paras": [
+    "24"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "an AIFI shall take into account the cost, benefit, and risk of liquidity into its internal pricing, performance measurement, and new product approval process of all significant business activities."
+  },
+  {
+   "title": "Bucket off-balance sheet cash flows",
+   "plain": "Place contingent cash flows from off-balance sheet items in time buckets by when the underlying cash flows fall.",
+   "paras": [
+    "25"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An AIFI shall ensure time bucketing of contingent cash flows emanating from the off-balance sheet items as per the timing of the underlying cash flows for the purpose of compiling the liquidity and interest rate gap reports"
+  },
+  {
+   "title": "Project cash flows and diversify funding",
+   "plain": "Have a framework that projects cash flows over set horizons and spreads funding across tenors and sources.",
+   "paras": [
+    "26"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An AIFI shall set up a robust framework to identify, measure, monitor, and control liquidity risk."
+  },
+  {
+   "title": "Use early warning indicators",
+   "plain": "Track early warning signs of liquidity stress and keep control of liquidity across entities, business lines and currencies.",
+   "paras": [
+    "27"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An AIFI shall utilise early warning indicators to identify the emergence of increased risk or vulnerabilities in its liquidity position or funding needs."
+  },
+  {
+   "title": "Stress test liquidity and plan for emergencies",
+   "plain": "Run liquidity stress tests regularly, have top management discuss the results, and use them to shape the contingency funding plan.",
+   "paras": [
+    "28"
+   ],
+   "due": "Regularly",
+   "priority": "High",
+   "quote": "An AIFI shall perform stress tests or scenario analyses on a regular basis in order to identify and quantify its exposures to possible future liquidity stresses"
+  },
+  {
+   "title": "Prepare the Statement of Liquidity",
+   "plain": "Use the maturity ladder in the Annex I format, placing all inflows and outflows by expected timing across ten time buckets.",
+   "paras": [
+    "29",
+    "30",
+    "36"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An AIFI shall adopt the maturity ladder approach as the standard tool for measuring and managing net funding requirements through preparation of Statement of Liquidity"
+  },
+  {
+   "title": "Meet Trading Book conditions",
+   "plain": "Trading Book securities need a defined size and mix, capped maturity, holding of up to 90 days, cut loss limits and daily or weekly marking to market.",
+   "paras": [
+    "31",
+    "32"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The securities which are held in the Trading Book shall be subject to the following preconditions"
+  },
+  {
+   "title": "Send the integrated VaR policy to RBI",
+   "plain": "If the Board adopts one value at risk limit for the whole balance sheet, send the approved policy note to RBI's Department of Supervision.",
+   "paras": [
+    "34"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "A copy of the approved policy note in this regard, shall be submitted to the Department of Supervision (DoS), Reserve Bank of India."
+  },
+  {
+   "title": "Keep short-term liquidity gaps within limits",
+   "plain": "The shortfall for 1 to 14 days and 15 to 28 days may not pass 10% and 15% of outflows in each bucket, and cumulative gaps stay within Board limits.",
+   "paras": [
+    "35"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The negative gap for 1-14 days and 15-28 days time-buckets shall not exceed 10 per cent and 15 per cent respectively, of the cash outflows in each time bucket."
+  },
+  {
+   "title": "Prepare currency-wise statements",
+   "plain": "Prepare liquidity and interest rate sensitivity statements for each foreign currency in which you have exposure.",
+   "paras": [
+    "37",
+    "38"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "an AIFI shall prepare, on an ongoing basis, currency-wise Statement of Liquidity and Interest Rate Sensitivity (IRS) Statement, separately for each of the currencies in which it has an exposure."
+  },
+  {
+   "title": "Measure interest rate risk with gap analysis",
+   "plain": "Use traditional gap analysis, grouping rate sensitive assets, liabilities and off-balance sheet items by residual maturity or next repricing.",
+   "paras": [
+    "40",
+    "41",
+    "42"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An AIFI shall use the Traditional Gap Analysis (TGA) to measure the interest rate risk."
+  },
+  {
+   "title": "Prepare the Interest Rate Sensitivity statement",
+   "plain": "Use the Annex II format and show interest rate gaps in the ten set time buckets.",
+   "paras": [
+    "43",
+    "44",
+    "45"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An AIFI shall identify the interest rate gaps in the following time buckets"
+  },
+  {
+   "title": "Send behavioural bucketing note to RBI",
+   "plain": "If you slot items by your own behavioural studies, get ALCO or Board approval and send the approved note to RBI's Department of Supervision.",
+   "paras": [
+    "48"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "A copy of the note approved by the ALCO / Board shall be sent to the Department of Supervision (DoS), RBI."
+  },
+  {
+   "title": "Manage embedded option risk",
+   "plain": "Assess risks from early closure of deposits, early encashment of bonds and loan prepayments. Without enough history, bucket the whole amount by the earliest exercise date.",
+   "paras": [
+    "49"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In the absence of adequate historical database, an AIFI shall classify the entire amount payable under the embedded options in the maturity ladder according to the residual period up to the earliest exercise date."
+  },
+  {
+   "title": "Run internal transfer pricing",
+   "plain": "Have a transfer pricing system that values funds at market rates and centralises interest rate risk management.",
+   "paras": [
+    "50"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An AIFI shall implement a scientifically designed internal transfer pricing (ITP) mechanism as part of its ALM system."
+  },
+  {
+   "title": "Prepare liquidity statement every fortnight",
+   "plain": "Prepare the Statement of Liquidity every fortnight.",
+   "paras": [
+    "51"
+   ],
+   "due": "Fortnightly",
+   "priority": "High",
+   "quote": "An AIFI shall prepare the Statement of Liquidity on a fortnightly basis"
+  },
+  {
+   "title": "Prepare interest rate statement every month",
+   "plain": "Prepare the Interest Rate Sensitivity statement every month.",
+   "paras": [
+    "52"
+   ],
+   "due": "Monthly",
+   "priority": "High",
+   "quote": "An AIFI shall prepare the Interest Rate Sensitivity statement on a monthly basis"
+  },
+  {
+   "title": "Review the statements and act",
+   "plain": "Top management, the Board or ALCO reviews these statements regularly and sets corrective steps where needed.",
+   "paras": [
+    "53"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Top Management / Board/ ALCO shall regularly review these statements and formulate corrective measures and devise suitable strategies wherever needed."
+  },
+  {
+   "title": "Submit the statements to RBI quarterly",
+   "plain": "Send the Statement of Liquidity and the Interest Rate Sensitivity Statement to RBI's Department of Supervision every quarter.",
+   "paras": [
+    "54"
+   ],
+   "due": "Quarterly",
+   "priority": "High",
+   "quote": "An AIFI shall submit the Statement of Liquidity and the Interest Rate Sensitivity Statement to Department of Supervision (DoS), RBI on a quarterly basis."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under section 45L of the RBI Act, 1934, so failing to follow them can lead to action under that Act. They do not set out a separate penalty.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "Penalties and proceedings for breaches of the repealed instructions still stand.",
+   "paras": [
+    "56"
+   ]
+  }
+ ]
+}

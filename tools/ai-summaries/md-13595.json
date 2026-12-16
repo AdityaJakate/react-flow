@@ -1,0 +1,174 @@
+{
+ "code": "md-13595",
+ "summary": [
+  "These directions bring together the supervisory returns an All India Financial Institution must file with RBI, with their frequency, deadlines and the data governance expected behind them. They apply from July 31, 2026.",
+  "The Board and senior management must treat data quality as a risk, document and validate data aggregation, and make sure reporting works even in a crisis.",
+  "Returns must be reconciled with the institution's own records, increasingly automated, and filed only through RBI's online portals.",
+  "A list of 17 returns sets out what each covers, from asset liability, capital, asset quality and large credit returns to large borrower credit data, defaulted borrowers, fraud and vigilance returns.",
+  "Standard deadlines run from the next Wednesday for weekly returns to 15 days for monthly and 21 days for quarterly, half-yearly and yearly ones, with special deadlines for some returns.",
+  "Late or wrong reporting can lead to a penalty or fine under the RBI Act."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Make data quality risk part of the risk framework",
+   "plain": "The Board and senior management must identify, assess and manage data quality risks within the overall risk framework, with standards for in-house and outsourced data processes.",
+   "paras": [
+    "6"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The Board and Senior Management shall include the identification, assessment, and management of data quality risks as part of its overall risk management framework."
+  },
+  {
+   "title": "Document and independently validate risk data aggregation",
+   "plain": "Fully document how risk data is gathered and reported, have it validated by staff with IT, data and reporting expertise, and give this enough resources.",
+   "paras": [
+    "7"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The Board and Senior Management shall ensure that adequate resources are deployed for this purpose."
+  },
+  {
+   "title": "Do not let group structure block consolidated reporting",
+   "plain": "The institution must be able to gather and report data at a consolidated or any other level, whatever its legal structure or locations.",
+   "paras": [
+    "8"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Data aggregation and reporting shall be independent of the choices that the AIFI makes regarding its legal organisation and geographical presence, subject to the statutory limitations, if any."
+  },
+  {
+   "title": "Check reporting impact in acquisitions, new products and IT changes",
+   "plain": "When planning an acquisition, sale, new product or IT change, check its effect on data reporting and bring it into the reporting framework within a set time.",
+   "paras": [
+    "9"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "the due diligence process shall consider the impact of such activities on data aggregation and reporting."
+  },
+  {
+   "title": "Build data architecture that works in stress too",
+   "plain": "Design data systems for complete, accurate and timely reporting in normal times and in a crisis, include reporting in business continuity planning, and set clear roles for business owners and IT.",
+   "paras": [
+    "10",
+    "11",
+    "12"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The AIFI shall design, build, and maintain the data architecture and supporting IT infrastructure for complete, accurate, and timely data aggregation as well as reporting not only in normal times but also during times of stress or crisis."
+  },
+  {
+   "title": "Be able to answer ad hoc supervisory data requests",
+   "plain": "Have enough resources and systems to meet ad hoc requests from supervisors, including in a crisis, such as exposure to one industry in one district for a given period.",
+   "paras": [
+    "13"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The AIFI should be able to generate subsets of data based on scenarios requested by the Supervisors."
+  },
+  {
+   "title": "Reconcile returns with the institution's own records",
+   "plain": "Reconcile every return with the institution's own sources, including accounting data, and keep records of data sources and aggregation rules.",
+   "paras": [
+    "14",
+    "15"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The AIFI shall maintain proper records of sources and aggregation rules for generating returns’ data."
+  },
+  {
+   "title": "Automate return generation and monitor data accuracy",
+   "plain": "Work toward more automation in producing return data, measure data accuracy, and have escalation and action plans if data quality slips.",
+   "paras": [
+    "16",
+    "17"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The AIFI shall strive to achieve a higher degree of automation in the generation of data for filing of returns."
+  },
+  {
+   "title": "File all returns online only",
+   "plain": "Submit returns only through RBI's online portals. Paper or e-mail returns are not treated as filed, except by e-mail as a stopgap when a portal is down, followed by online filing.",
+   "paras": [
+    "18"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "However, the AIFI shall re-submit the return through online mode as soon as the online portal becomes available."
+  },
+  {
+   "title": "Manage portal users and report domestic and overseas operations",
+   "plain": "Use the super user login to set up maker and checker users, track filing status on the portal, and report data on both domestic and overseas operations where applicable.",
+   "paras": [
+    "19",
+    "20"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The AIFI shall report data on its domestic and overseas operations, wherever applicable."
+  },
+  {
+   "title": "Submit the 17 listed supervisory returns accurately and on time",
+   "plain": "File each applicable return in the list, including ALE-FI, RCA-III-FI, ROR-FI, RAQ-FI, RLC-FI, CRILC, RDB, LEF, CPR, FSI, FMR and VMR-I, with accurate and complete data on time.",
+   "paras": [
+    "21"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The AIFI shall submit the applicable returns with accurate and complete data, strictly within the prescribed timelines"
+  },
+  {
+   "title": "Meet the standard filing timelines",
+   "plain": "Weekly returns are due by the following Wednesday, monthly within 15 days, and quarterly, half-yearly and yearly within 21 days. Audited returns are due within five working days of the auditor signing, and ad hoc data by the date RBI gives.",
+   "paras": [
+    "22"
+   ],
+   "due": "Weekly: next Wednesday; monthly: 15 days; others: 21 days",
+   "priority": "High",
+   "quote": "All audited returns, wherever applicable, shall be filed within five working days from the date of signing of the Auditor’s report in terms of Section 134 of the Companies Act, 2013 (solo / group level as per applicability of the return), as applicable."
+  },
+  {
+   "title": "Follow the special timelines for listed returns",
+   "plain": "Some returns have their own deadlines: the consolidated prudential return in stages, the red flagged account return within seven days, the fraud return within 14 days, fraud updates at once, and the robbery and theft return within 15 days.",
+   "paras": [
+    "23"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The timelines for submission of returns will depend on the frequency at which the return is to be submitted"
+  },
+  {
+   "title": "Furnish true and correct information",
+   "plain": "Give true and correct information in every return within the deadlines.",
+   "paras": [
+    "24"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The AIFI shall furnish true and correct information in the returns prescribed in these Directions, within the stipulated timelines."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under Chapter III-B of the RBI Act, 1934. If the institution breaks them, RBI may take action including a penalty or fine under the RBI Act.",
+   "paras": [
+    "Preamble",
+    "24"
+   ]
+  },
+  {
+   "text": "Penalties already incurred under the repealed instructions still stand and can be imposed as if they had not been repealed.",
+   "paras": [
+    "28"
+   ]
+  }
+ ]
+}

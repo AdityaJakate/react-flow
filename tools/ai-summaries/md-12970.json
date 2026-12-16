@@ -1,0 +1,487 @@
+{
+ "code": "md-12970",
+ "summary": [
+  "These directions say how an All India Financial Institution must prepare, present and disclose its financial statements. They came into force on November 28, 2025 and the page is updated as on April 1, 2026.",
+  "They apply to EXIM Bank, NABARD, SIDBI, NHB and NaBFID.",
+  "Each institution must follow the notified Accounting Standards, prepare its balance sheet and profit and loss account in the form its own Act prescribes, and also prepare consolidated statements for its group.",
+  "Both sets of statements go to RBI's Department of Supervision within one month of publishing the annual accounts.",
+  "The notes to accounts must carry a long list of minimum disclosures, from capital adequacy, bad loans and provisions to derivatives, related parties, RBI penalties and customer complaints.",
+  "Where it has subsidiaries, joint ventures or associates, the institution must also file a half-yearly consolidated prudential report on the whole group.",
+  "Chapter III gives guidance on how certain Accounting Standards apply, such as income recognition, foreign exchange rates, associates and impairment."
+ ],
+ "whatChanged": "From April 1, 2026, an amendment of January 5, 2026 adds a new disclosure of loans, contracts and arrangements with related parties in the notes to accounts.",
+ "obligations": [
+  {
+   "title": "Follow the Accounting Standards and prescribed formats",
+   "plain": "Comply strictly with the notified Accounting Standards, subject to RBI directions, and prepare the balance sheet and profit and loss account in the form required by the institution's own Act.",
+   "paras": [
+    "4"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An AIFI shall ensure strict compliance with the Accounting Standards notified under the Companies (Accounting Standards) Rules, 2021, as amended from time to time, subject to Directions / Guidelines issued by the Reserve Bank of India."
+  },
+  {
+   "title": "Prepare and disclose consolidated financial statements",
+   "plain": "Prepare consolidated statements in addition to the solo ones, under AS 21, AS 23 and AS 27, with a consolidated balance sheet, profit and loss statement, accounting policies and notes.",
+   "paras": [
+    "5",
+    "6",
+    "8"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "In addition to solo level financial statements, an AIFI shall also prepare and disclose Consolidated Financial Statements (CFS)."
+  },
+  {
+   "title": "Consolidate every subsidiary or explain why not",
+   "plain": "Consolidate all domestic and foreign subsidiaries unless AS 21 allows their exclusion, and disclose the reasons for leaving any out. Management decides and the auditors comment on omissions.",
+   "paras": [
+    "7"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The reasons for not consolidating a subsidiary shall be disclosed in CFS."
+  },
+  {
+   "title": "Have subsidiaries audited before consolidating them",
+   "plain": "Use statements drawn up to the same reporting date where possible, adjust for significant events if dates differ, and complete the statutory audit of subsidiaries before consolidation.",
+   "paras": [
+    "9"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "However, the AIFI shall ensure completion of statutory audit of the accounts of such subsidiaries before consolidation with the parent’s accounts."
+  },
+  {
+   "title": "Use uniform accounting policies across the group",
+   "plain": "Apply the same accounting policies to like transactions across the group. If that is not practicable, disclose it, relying on the subsidiaries' auditors' statement of adjustments.",
+   "paras": [
+    "10"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The CFS shall be prepared using uniform accounting policies for like transactions and other events in similar circumstances."
+  },
+  {
+   "title": "Apply the institution's own rules when consolidating",
+   "plain": "Where group entities follow different regulators' norms, use the rules that apply to the institution itself for consolidation.",
+   "paras": [
+    "11"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "for consolidation purposes, an AIFI shall use the rules and regulatory requirements applicable to AIFIs in respect of like transactions and other events in similar circumstances."
+  },
+  {
+   "title": "Value associates by the equity method",
+   "plain": "Account for associates by the equity method under AS 23 and joint ventures by proportionate consolidation under AS 27. Value unconsolidated subsidiaries and excluded associates by RBI's valuation norms.",
+   "paras": [
+    "12",
+    "13"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "For valuation, the investments in associates (other than those specifically excluded under AS 23) shall be accounted for under the ‘Equity Method’ of accounting in accordance with AS 23."
+  },
+  {
+   "title": "Send the statements to RBI within one month",
+   "plain": "Submit both the solo and consolidated financial statements to RBI's Department of Supervision within one month of publishing the annual accounts.",
+   "paras": [
+    "14"
+   ],
+   "due": "Within one month of publishing the annual accounts",
+   "priority": "High",
+   "quote": "The solo level financial statements and the CFS shall be submitted to the Department of Supervision, Reserve Bank of India within one month from the publication of an AIFI’s annual accounts."
+  },
+  {
+   "title": "Apply the one per cent materiality test for income",
+   "plain": "Not recognising income on bad loans and investments as RBI requires is in line with AS 9. An income item up to one per cent of total income, or of net profit before tax if counted net, is not material and may be recognised when received.",
+   "paras": [
+    "15(1)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "an item of income shall not be considered material if it does not exceed one per cent of the total income of the AIFI if the income is reckoned on a gross basis or one per cent of the net profit (before taxes) if the income is reckoned net of costs."
+  },
+  {
+   "title": "Use FEDAI rates for foreign currency accounts",
+   "plain": "Record foreign currency deals at FEDAI's weekly average rate of the previous week if close to the actual rate, otherwise at the day's rate, and use FEDAI's last closing spot rate as the closing rate.",
+   "paras": [
+    "15(2)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "closing rate to be applied for the purposes of AS 11 (revised 2003) for the relevant accounting period shall be the last closing spot rate of exchange announced by FEDAI for that accounting period."
+  },
+  {
+   "title": "Keep translation reserve gains out of profit on repatriation",
+   "plain": "Bringing home profits from an overseas branch is not a disposal, so do not move the matching exchange gains or losses from the translation reserve to profit and loss.",
+   "paras": [
+    "15(2)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Accordingly, an AIFI shall not recognise in the profit and loss account the proportionate exchange gains or losses held in the foreign currency translation reserve on repatriation of profits from overseas operations."
+  },
+  {
+   "title": "Judge associates by intent, not just shareholding",
+   "plain": "A stake over 20 per cent acquired by converting a loan need not make the borrower an associate if the rights are only protective. The test is whether the institution intends to gain significant influence.",
+   "paras": [
+    "15(3)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Hence the test shall not be merely the proportion of investment but the intention to acquire the power to exercise significant influence."
+  },
+  {
+   "title": "Apply the impairment standard to fixed assets only",
+   "plain": "AS 28 on impairment does not apply to investments, inventories, loans and advances. It applies mainly to fixed assets, and to leased assets and assets taken over in settlement only when impairment is evident.",
+   "paras": [
+    "15(6)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "It is clarified that the standard shall not apply to investments, inventories and financial assets such as loans and advances and shall generally be applicable in so far as it relates to fixed assets."
+  },
+  {
+   "title": "Give the required disclosures in solo and group notes",
+   "plain": "Put the listed items in the notes to accounts of both the solo and consolidated statements, add other material disclosures, and consolidate subsidiaries' prudential items as shown in their books.",
+   "paras": [
+    "16",
+    "17"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The items listed in these Directions shall be disclosed in the ‘Notes to Accounts’ to both solo level financial statements and CFS."
+  },
+  {
+   "title": "Show accounting policies and notes separately",
+   "plain": "Present the summary of significant accounting policies and the notes to accounts as separate sections.",
+   "paras": [
+    "18"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "A summary of ‘Significant Accounting Policies’ and ‘Notes to Accounts’ shall be shown separately."
+  },
+  {
+   "title": "Disclose capital, provisions and asset quality",
+   "plain": "Give the set tables on capital adequacy and capital raised, standard asset and floating provisions, bad loans and bad investments, write-offs, overseas assets, investment depreciation and provisions.",
+   "paras": [
+    "19(1)",
+    "19(2)",
+    "19(3)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "In addition to the detailed schedules to the balance sheet, an AIFI is required to furnish the following information in ‘Notes to Accounts’"
+  },
+  {
+   "title": "Disclose the provisioning coverage ratio",
+   "plain": "Disclose the ratio of provisions to gross bad assets at the close of the current and previous year.",
+   "paras": [
+    "19(3)(xi)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "PCR (ratio of provisioning to gross non-performing assets) as at close of business for the current year and previous year shall be disclosed."
+  },
+  {
+   "title": "Disclose resolution plans and project finance",
+   "plain": "Disclose resolution plans implemented, shares acquired by converting debt during restructuring, and the set table on projects under implementation and their resolution.",
+   "paras": [
+    "19(3)(iv)",
+    "19(3)(v)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "shall make appropriate disclosures in its financial statements relating to resolution plans implemented."
+  },
+  {
+   "title": "Disclose large sales out of held to maturity",
+   "plain": "If sales and transfers to or from the held to maturity category exceed five per cent of its opening book value, disclose the market value and any unprovided excess of book value over market value.",
+   "paras": [
+    "19(4)(iii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "If the value of sales and transfers of securities to / from HTM category exceeds five percent of the book value of investments held in HTM category at the beginning of the year, the AIFI shall disclose the market value of the investments held in the HTM category and indicate the excess of book value over market value for which provision is not made."
+  },
+  {
+   "title": "Disclose loan transfers every quarter",
+   "plain": "Each quarter, disclose loans transferred and acquired, with maturity, holding period, retained interest, security and ratings, and every case where the institution agreed to replace loans or pay damages.",
+   "paras": [
+    "19(5)"
+   ],
+   "due": "Quarterly",
+   "priority": "Medium",
+   "quote": "Specifically, a transferor shall disclose all instances where it has agreed to replace loans transferred to transferee(s) or pay damages arising out of any representation or warranty."
+  },
+  {
+   "title": "Disclose stressed loan sales and security receipts",
+   "plain": "Disclose stressed loans transferred and acquired, excess provisions written back on their sale, and how security receipts held spread across recovery ratings.",
+   "paras": [
+    "19(5)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The transferor(s) should also make appropriate disclosures with regard to the quantum of excess provisions reversed to the profit and loss account on account of sale of stressed loans."
+  },
+  {
+   "title": "List co-lending partners on the website",
+   "plain": "Publish a list of all active co-lending partners prominently on the website.",
+   "paras": [
+    "19(6)"
+   ],
+   "due": "From January 1, 2026",
+   "priority": "Medium",
+   "quote": "an AIFI shall also prominently disclose on their website, a list of all active CLA partners."
+  },
+  {
+   "title": "Disclose co-lending details in the notes",
+   "plain": "Disclose co-lending on an aggregate basis, such as volume, average interest rate, fees, sectors, loan performance and any default loss guarantee.",
+   "paras": [
+    "19(6)"
+   ],
+   "due": "Quarterly or annually",
+   "priority": "Medium",
+   "quote": "The disclosure shall be done on quarterly/annual basis."
+  },
+  {
+   "title": "Disclose non-fund based credit facilities",
+   "plain": "Disclose guarantees, acceptances and other non-fund based facilities in India and abroad, split into secured and unsecured portions, in the set format.",
+   "paras": [
+    "19(7)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An AIFI shall disclose the details of NFB credit facilities"
+  },
+  {
+   "title": "Disclose breaches of exposure limits",
+   "plain": "Report the number and amount of exposures above the single counterparty or group limits during the year, and say whether RBI approved each breach.",
+   "paras": [
+    "19(9)(iii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Please indicate whether the limit has been exceeded with RBI’s prior approval or otherwise."
+  },
+  {
+   "title": "Disclose concentration of credit and security",
+   "plain": "Disclose exposure to the largest counterparties and sectors, advances backed only by intangible security under a separate head, and factoring exposures.",
+   "paras": [
+    "19(9)(iii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The disclosure shall be made under a separate head to differentiate such loans from other entirely unsecured loans."
+  },
+  {
+   "title": "Disclose sub-sectors above ten per cent",
+   "plain": "Disclose borrowings from the twenty largest lenders, exposure to the twenty largest borrowers, and any sub-sector whose advances exceed ten per cent of its sector, in the format set for the institution.",
+   "paras": [
+    "19(9)(iv)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An AIFI shall disclose, in the following formats, sub sectors where the outstanding advances exceed 10 per cent of the outstanding total advances to that sector."
+  },
+  {
+   "title": "Disclose loans and contracts with related parties",
+   "plain": "Disclose loans sanctioned and outstanding to related parties, their share of total exposure, how many are stressed or bad, provisions held, and contracts awarded to related parties.",
+   "paras": [
+    "19(9)(vi)"
+   ],
+   "due": "From April 1, 2026",
+   "priority": "High",
+   "quote": "Exposures to Related Parties"
+  },
+  {
+   "title": "Explain how derivatives risk is managed",
+   "plain": "Describe derivatives use, risks, purposes, risk structure, measurement, hedging and accounting policy, and give the set figures on notional amounts, marked to market positions and interest rate sensitivity.",
+   "paras": [
+    "19(2)(iii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An AIFI shall discuss its risk management policies pertaining to derivatives with particular reference to the extent to which derivatives are used, the associated risks and business purposes served."
+  },
+  {
+   "title": "Disclose the terms of interest rate swaps",
+   "plain": "Disclose notional amounts, possible losses, collateral, concentration and fair value of swaps, with their nature, terms and accounting policies.",
+   "paras": [
+    "19(2)(i)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Nature and terms of the swaps including information on credit and market risk and the accounting policies adopted for recording the swaps shall also be disclosed."
+  },
+  {
+   "title": "Disclose all letters of comfort issued",
+   "plain": "Disclose every letter of comfort issued in the year with its financial impact, and the total obligations under letters issued earlier and still outstanding.",
+   "paras": [
+    "19(3)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An AIFI shall disclose the full particulars of all the Letters of Comfort (LoCs) issued by them during the year, including their assessed financial impact, as also their assessed cumulative financial obligations under the LoCs issued by them in the past and outstanding."
+  },
+  {
+   "title": "Disclose any draw down from reserves",
+   "plain": "Make suitable disclosure whenever reserves are drawn down, and give the maturity profile of assets and liabilities in the set buckets.",
+   "paras": [
+    "19(4)",
+    "19(5)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Suitable disclosures shall be made regarding any draw down of reserves."
+  },
+  {
+   "title": "Disclose penalties imposed by RBI",
+   "plain": "Disclose any penalty RBI imposes under the RBI Act in the notes of the next annual report. RBI will also issue a press release on it.",
+   "paras": [
+    "19(6)"
+   ],
+   "due": "In the next annual report",
+   "priority": "High",
+   "quote": "The penalty shall be disclosed in the ‘Notes on Accounts’ to the balance sheet in the concerned AIFI’s next Annual Report."
+  },
+  {
+   "title": "Disclose customer complaints",
+   "plain": "Show complaints pending at the start of the year, received, resolved and pending at the end, for the current and previous year.",
+   "paras": [
+    "19(7)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Disclosure of customer complaints"
+  },
+  {
+   "title": "Disclose securitisation exposures",
+   "plain": "As originator, disclose securitised assets held by the special purpose entities and exposures kept to meet the minimum retention rule, based on figures certified by their auditors, separately for simple and other deals.",
+   "paras": [
+    "19(8)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In the annual notes to account, the originators shall indicate the outstanding amount of securitised assets as per books of the Special Purpose Entities (SPEs) and total amount of exposures retained by the originator as on the date of balance sheet to comply with the minimum retention requirement (MRR)."
+  },
+  {
+   "title": "Disclose prior period items above one per cent",
+   "plain": "Follow AS 5 for any prior period income or expense above one per cent of total income or expense, or of net profit before tax if counted net.",
+   "paras": [
+    "19(10)(i)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "An AIFI shall ensure compliance with AS 5 in respect of any item of prior period income or prior period expenditure which exceeds one percent of the total income / total expenditure of the AIFI if the income / expenditure is reckoned on a gross basis or one percent of the net profit before taxes or net losses as the case may be if the income is reckoned net of costs."
+  },
+  {
+   "title": "Report business and geographic segments",
+   "plain": "Report the treasury, refinance, direct lending and other business segments, plus domestic and international, and add any segment that meets the AS 17 size test.",
+   "paras": [
+    "19(10)(ii)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "the AIFI shall report additional segments which meet the quantitative criterion prescribed in the AS 17 for identifying reportable segments."
+  },
+  {
+   "title": "Disclose related party relationships under AS 18",
+   "plain": "Disclose the name and nature of related parties where control exists, even without transactions. Where a category has only one party, disclose only the relationship.",
+   "paras": [
+    "19(10)(iii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The name and nature of related party relationship shall be disclosed, irrespective of whether there have been transactions, where control exists within the meaning of the Standard."
+  },
+  {
+   "title": "Prepare a consolidated prudential report for the group",
+   "plain": "Where there are subsidiaries, joint ventures or associates, prepare a prudential report on all financial entities in the group, in the solo balance sheet format, and justify any entity left out.",
+   "paras": [
+    "V.2",
+    "V.4"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Wherever an AIFI has any subsidiaries, joint ventures, or associates, in addition to the CFS, it shall also prepare CPR as prescribed in paragraph 14 relating to the entire group including all entities under its control."
+  },
+  {
+   "title": "File the group prudential report every half year",
+   "plain": "File the March report by end of June, with a provisional one on unaudited figures by June and the final by September if needed, and the September report by end of December. NHB has later dates.",
+   "paras": [
+    "V.3",
+    "V.7"
+   ],
+   "due": "March half by June 30; September half by December 31",
+   "priority": "High",
+   "quote": "The CPR for half-year ended March shall be submitted by the end of June."
+  },
+  {
+   "title": "Disclose amounts stuck in restricted group entities",
+   "plain": "For group entities under severe long-term limits on sending funds to the parent, disclose amounts due and amounts recoverable, and consider providing for the shortfall.",
+   "paras": [
+    "V.5"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In respect of related entities which operate under severe long-term restrictions which significantly impair their ability to transfer funds to the parent, an AIFI shall disclose separately the book value of the amounts due from such related entities and the net amounts recoverable from them."
+  },
+  {
+   "title": "Keep group exposure within 15 and 40 per cent",
+   "plain": "Group exposure to one borrower must not exceed 15 per cent of capital funds, and to a borrower group 40 per cent, or 50 per cent if the extra is for infrastructure.",
+   "paras": [
+    "V.10"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Exposure by the consolidated AIFI to a single borrower / debtor shall not exceed 15 per cent of its capital funds."
+  },
+  {
+   "title": "Report the group's top 20 large exposures",
+   "plain": "Report every breach of the exposure norms and at least the 20 largest exposures to borrowers and borrower groups, along with open forex positions and capital market exposure.",
+   "paras": [
+    "V.10",
+    "V.11",
+    "V.12"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "At the minimum, the top 20 large exposures to individual borrowers / borrower group of the consolidated AIFI shall be reported."
+  },
+  {
+   "title": "Exclude intra-group items from group liquidity",
+   "plain": "Report the group's maturity profile in eight buckets, leaving out transactions and exposures within the group.",
+   "paras": [
+    "V.13"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Intra-group transactions and exposures shall be excluded from this consolidation."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under Section 45L of the RBI Act, 1934, so failing to follow them can lead to action by RBI under that Act. They do not set out a separate penalty.",
+   "paras": [
+    "Preamble"
+   ]
+  },
+  {
+   "text": "Any penalty RBI imposes under the RBI Act must be disclosed in the notes of the next annual report, and RBI will publish a press release on it.",
+   "paras": [
+    "19(6)"
+   ]
+  },
+  {
+   "text": "Penalties already incurred under the repealed instructions still stand and can be imposed as if they had not been repealed.",
+   "paras": [
+    "16"
+   ]
+  }
+ ]
+}

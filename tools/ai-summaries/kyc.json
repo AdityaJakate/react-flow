@@ -1,0 +1,611 @@
+{
+ "code": "kyc",
+ "summary": [
+  "These directions set the Know Your Customer and anti-money laundering rules for NBFCs, under the Prevention of Money-Laundering Act and Rules.",
+  "They apply to NBFCs in every layer, except NBFCs that have no customer interface.",
+  "Each NBFC needs a Board-approved KYC policy, a risk assessment reviewed at least once a year, a Designated Director and a Principal Officer.",
+  "Customers must be identified before an account opens, sorted into low, medium and high risk, and have their KYC refreshed at least every 2, 8 or 10 years by risk.",
+  "NBFCs must keep records for at least five years, report to FIU-IND, upload KYC records to the central registry and screen customers against sanctions lists every day."
+ ],
+ "whatChanged": "Updated as on December 29, 2025: an NBFC that downloads current KYC records from the central registry no longer has to verify the customer's identity and address again, though it stays responsible for the rest of due diligence.",
+ "obligations": [
+  {
+   "title": "Have a Board-approved KYC policy",
+   "plain": "Adopt a KYC policy approved by the Board or a Board committee with delegated power.",
+   "paras": [
+    "6"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The NBFC shall have a KYC policy. The Board of Directors of the NBFC, or any committee to which the Board has delegated power, shall duly approve the KYC policy."
+  },
+  {
+   "title": "Run group-wide anti-money laundering programmes",
+   "plain": "If the NBFC is part of a group, run group-wide programmes against money laundering and terror financing, with safeguards on sharing information.",
+   "paras": [
+    "8"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "Accordingly, every NBFC which is part of a group, shall implement group-wide programmes against money laundering and terror financing"
+  },
+  {
+   "title": "Review the money laundering risk assessment at least once a year",
+   "plain": "Document a money laundering and terrorist financing risk assessment that fits the NBFC's size and business, and review it at least annually.",
+   "paras": [
+    "10(3)"
+   ],
+   "due": "Annually",
+   "priority": "High",
+   "quote": "However, the NBFC shall review it at least annually."
+  },
+  {
+   "title": "Report the risk assessment outcome to the Board",
+   "plain": "Put the result of each risk assessment to the Board or a Board committee, and make it available to the authorities.",
+   "paras": [
+    "10(4)"
+   ],
+   "due": "Annually",
+   "priority": "Medium",
+   "quote": "The NBFC shall present the outcome of the exercise to the Board or any committee of the Board to which the Board has delegated power in this regard."
+  },
+  {
+   "title": "Use a risk-based approach with Board-approved controls",
+   "plain": "Manage money laundering risks with Board-approved policies, controls and procedures, and strengthen them where needed.",
+   "paras": [
+    "11"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "The NBFC shall apply a Risk Based Approach (RBA) for mitigation and management of the risks (identified on its own or through national risk assessment) and shall have Board-approved policies, controls and procedures in this regard."
+  },
+  {
+   "title": "Send quarterly KYC audit notes to the Audit Committee",
+   "plain": "Have concurrent or internal audit check KYC compliance and put audit notes to the Audit Committee every quarter.",
+   "paras": [
+    "12"
+   ],
+   "due": "Quarterly",
+   "priority": "Medium",
+   "quote": "Submission of quarterly audit notes and compliance to the Audit Committee."
+  },
+  {
+   "title": "Keep KYC compliance decisions in-house",
+   "plain": "Do not outsource the decision on whether KYC norms are met.",
+   "paras": [
+    "13"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "The NBFC shall ensure that it does not outsource the decision-making functions of determining compliance with KYC norms."
+  },
+  {
+   "title": "Name a Designated Director and a Principal Officer",
+   "plain": "Appoint both, tell FIU-IND and RBI their names and contact details, and keep the two roles with different people.",
+   "paras": [
+    "14",
+    "15"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The NBFC shall not nominate the Principal Officer as the 'Designated Director'."
+  },
+  {
+   "title": "Never open anonymous or benami accounts",
+   "plain": "The Customer Acceptance Policy must bar accounts in anonymous, fictitious or benami names.",
+   "paras": [
+    "16",
+    "17"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "not open any account in an anonymous or fictitious / benami name."
+  },
+  {
+   "title": "Check new customers against sanctions lists",
+   "plain": "Have a system that makes sure no customer matches a person or entity on the sanctions lists in Chapter IX.",
+   "paras": [
+    "17(9)"
+   ],
+   "due": "At onboarding",
+   "priority": "High",
+   "quote": "put in place a suitable system to ensure that the identity of the customer does not match with any person or entity, whose name appears in the sanctions lists indicated in Chapter IX of these Directions."
+  },
+  {
+   "title": "Verify PAN and GST numbers with the issuing authority",
+   "plain": "Check any PAN obtained, and the GST number where available, with the issuing authority's verification facility.",
+   "paras": [
+    "17(10)",
+    "17(12)"
+   ],
+   "due": "At onboarding",
+   "priority": "Medium",
+   "quote": "verify the Permanent Account Number (PAN) (if obtained) from the verification facility of the issuing authority."
+  },
+  {
+   "title": "Record reasons before refusing a customer",
+   "plain": "Do not deny services to the public, including disadvantaged people and persons with disabilities, and record the reason for any rejection.",
+   "paras": [
+    "18"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "The NBFC shall not reject an application for onboarding or periodic updation of KYC without application of mind."
+  },
+  {
+   "title": "File a suspicious transaction report instead of tipping off",
+   "plain": "If due diligence would warn a suspected customer, stop it and file an STR with FIU-IND.",
+   "paras": [
+    "19"
+   ],
+   "due": "Immediately",
+   "priority": "High",
+   "quote": "Where the NBFC forms a suspicion of money laundering or terrorist financing, and it reasonably believes that performing the CDD process will tip off the customer, it shall not pursue the CDD process and instead file an STR with FIU-IND."
+  },
+  {
+   "title": "Sort customers into low, medium and high risk",
+   "plain": "Rate every customer by identity, business, location, products and channels used.",
+   "paras": [
+    "20"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The NBFC shall categorise customers into low, medium, and high-risk categories, based on its assessment and risk perception."
+  },
+  {
+   "title": "Keep a customer's risk category confidential",
+   "plain": "Do not tell customers their risk category or the reasons for it.",
+   "paras": [
+    "20(4)"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "The NBFC shall keep the risk categorisation of a customer and the specific reasons for such categorisation confidential and shall not reveal this information to the customer to avoid tipping off."
+  },
+  {
+   "title": "Identify walk-in customers at Rs 50,000 and above",
+   "plain": "Identify a walk-in customer for any transaction of Rs 50,000 or more, alone or in connected parts, and anyone who seems to split transactions to stay below it.",
+   "paras": [
+    "21"
+   ],
+   "due": "At transaction",
+   "priority": "High",
+   "quote": "Carrying out transactions for a non-account-based customer, i.e., a walk-in customer, where the amount involved is equal to or exceeds ₹50,000 whether conducted as a single transaction or several transactions that appear to be connected."
+  },
+  {
+   "title": "Keep final responsibility when relying on third-party due diligence",
+   "plain": "An NBFC may rely on a regulated third party's due diligence, but it stays responsible for it.",
+   "paras": [
+    "22"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "The NBFC will have the ultimate responsibility for customer due diligence and undertaking enhanced due diligence measures, as applicable."
+  },
+  {
+   "title": "Log Aadhaar exception cases in a central database",
+   "plain": "Record every exception made for customers who cannot complete e-KYC, and open the database to audit and supervisors.",
+   "paras": [
+    "23"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "The NBFC shall ensure to duly record the cases of exception handling in a centralised exception database."
+  },
+  {
+   "title": "Do digital KYC only through the NBFC's own authenticated app",
+   "plain": "Build a digital KYC app for customer touch points, control who can use it, and do digital KYC only through it.",
+   "paras": [
+    "24"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "The NBFC shall develop an application for digital KYC process and make it available at customer touch points for undertaking KYC of its customers and shall undertake the KYC process only through this authenticated application."
+  },
+  {
+   "title": "Cap loans on OTP e-KYC accounts at Rs 60,000 a year",
+   "plain": "Accounts opened by Aadhaar OTP e-KYC without meeting the customer can get only term loans, up to Rs 60,000 in a year.",
+   "paras": [
+    "25(5)"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The aggregate amount of term loans sanctioned shall not exceed ₹60,000 in a year."
+  },
+  {
+   "title": "Limit accounts opened by OTP e-KYC to one year",
+   "plain": "Complete full due diligence within a year, or close the deposit account and allow no further debits on the loan account.",
+   "paras": [
+    "25(6)",
+    "25(7)"
+   ],
+   "due": "Within one year",
+   "priority": "High",
+   "quote": "The NBFC shall not allow accounts, both deposit and borrowal, opened using OTP based e-KYC to operate for more than one year unless it carries out identification as per paragraph 23 or as per paragraphs 26 and 27 (V-CIP)."
+  },
+  {
+   "title": "Run video KYC from the NBFC's own secure network",
+   "plain": "Host the video KYC technology on the NBFC's own premises and start every session from its own secured network.",
+   "paras": [
+    "27(1)"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "The NBFC shall house the technology infrastructure on its own premises and the V-CIP connection and interaction shall necessarily originate from its own secured network domain."
+  },
+  {
+   "title": "Audit every video KYC account before it goes live",
+   "plain": "Make accounts opened by video KYC operational only after a concurrent audit.",
+   "paras": [
+    "27(2)"
+   ],
+   "due": "Before activation",
+   "priority": "High",
+   "quote": "The NBFC shall make all accounts opened through V-CIP operational only after subjecting them to concurrent audit to ensure the integrity of process and its acceptability of its outcome."
+  },
+  {
+   "title": "Store video KYC recordings in India",
+   "plain": "Keep all video KYC data and recordings on systems in India, with date and time stamps.",
+   "paras": [
+    "27(3)"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "The NBFC shall store the entire data and recordings of V-CIP in a system / system located in India."
+  },
+  {
+   "title": "Keep simplified accounts within Rs 50,000",
+   "plain": "Accounts opened without the usual documents stay open for 12 months, with balances up to Rs 50,000 and credits up to Rs 1 lakh a year, until full KYC is done.",
+   "paras": [
+    "28"
+   ],
+   "due": "Within 12 months",
+   "priority": "Medium",
+   "quote": "Balances in all their accounts taken together shall not exceed ₹50,000 at any point of time."
+  },
+  {
+   "title": "Collect two business proofs for a sole proprietary firm",
+   "plain": "Besides the proprietor's own KYC, get two documents proving the firm's business, or one with a contact point verification.",
+   "paras": [
+    "30",
+    "31",
+    "32"
+   ],
+   "due": "At onboarding",
+   "priority": "Medium",
+   "quote": "In addition to the above, the NBFC shall also obtain any two of the following documents or the equivalent e-documents thereof as proof of business / activity in the name of the proprietary firm"
+  },
+  {
+   "title": "Identify the beneficial owners of legal entity customers",
+   "plain": "For companies, firms, trusts and other legal persons, find and verify who the beneficial owners are.",
+   "paras": [
+    "38"
+   ],
+   "due": "At onboarding",
+   "priority": "High",
+   "quote": "For opening an account of a Legal Person who is not a natural person, the NBFC shall identify the beneficial owner(s) and shall undertake all reasonable steps in terms of sub- rule (3) of Rule 9 of the Rules to verify their identity"
+  },
+  {
+   "title": "Monitor transactions on an ongoing basis",
+   "plain": "Check that transactions match what the NBFC knows of the customer, and watch large, complex or unusual ones closely.",
+   "paras": [
+    "39",
+    "40"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The NBFC shall undertake ongoing due diligence of customers to ensure that their transactions are consistent with their knowledge about the customers, customers’ business and risk profile, the source of funds / wealth."
+  },
+  {
+   "title": "Watch accounts of multi-level marketing firms closely",
+   "plain": "Monitor transactions in accounts of marketing firms, especially multi-level marketing companies.",
+   "paras": [
+    "41(2)"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "The NBFC shall closely monitor the transactions in accounts of marketing firms, especially accounts of Multi-level Marketing (MLM) companies."
+  },
+  {
+   "title": "Refresh KYC every 2, 8 or 10 years by risk",
+   "plain": "Update KYC at least every two years for high-risk, eight for medium-risk and ten for low-risk customers, under a Board-approved policy.",
+   "paras": [
+    "42(1)"
+   ],
+   "due": "Periodically",
+   "priority": "High",
+   "quote": "However, the NBFC shall carry out periodic updation at least once in every two years for high-risk customers, once in every eight years for medium risk customers and once in every 10 years for low-risk customers from the date of opening of the account / last KYC updation."
+  },
+  {
+   "title": "Let low-risk customers keep transacting while their KYC is due",
+   "plain": "Allow low-risk individuals to transact, and update their KYC within a year of it falling due or by June 30, 2026, whichever is later.",
+   "paras": [
+    "42(2)"
+   ],
+   "due": "2026-06-30",
+   "priority": "Medium",
+   "quote": "in respect of an individual customer who is categorised as low-risk, the NBFC shall allow all transactions and ensure the updation of KYC within one year of its falling due for KYC or up to June 30, 2026, whichever is later."
+  },
+  {
+   "title": "Confirm a changed address within two months",
+   "plain": "When a customer declares a new address, verify it by positive confirmation within two months.",
+   "paras": [
+    "42(3)"
+   ],
+   "due": "Within two months",
+   "priority": "Medium",
+   "quote": "shall verify the declared address through positive confirmation within two months"
+  },
+  {
+   "title": "Send three notices before and three reminders after KYC falls due",
+   "plain": "Give at least three advance notices and three reminders, each including one letter, and record them for audit.",
+   "paras": [
+    "42(7)"
+   ],
+   "due": "2026-01-01",
+   "priority": "Medium",
+   "quote": "Prior to the due date of periodic updation of KYC, the NBFC shall give at least three advance intimations, including at least one intimation by letter, at appropriate intervals to its customers through available communication options / channels for complying with the requirement of periodic updation of KYC."
+  },
+  {
+   "title": "Apply extra checks to accounts opened without meeting the customer",
+   "plain": "Offer video KYC first, verify the address before operations, take the first credit from the customer's KYC-compliant bank account, and treat these customers as high risk.",
+   "paras": [
+    "44"
+   ],
+   "due": "At onboarding",
+   "priority": "High",
+   "quote": "The NBFC shall categorise such customers as high-risk customers and shall subject accounts opened in non-face-to-face mode to enhanced monitoring until the identity of the customer is verified in face-to-face manner or through V-CIP."
+  },
+  {
+   "title": "Get senior management approval for politically exposed persons",
+   "plain": "Check whether a customer or beneficial owner is a PEP, find the source of funds, get senior management approval and monitor the account closely. This also covers family and close associates.",
+   "paras": [
+    "45"
+   ],
+   "due": "At onboarding",
+   "priority": "High",
+   "quote": "The NBFC shall obtain approval to open an account for a PEP from the senior management"
+  },
+  {
+   "title": "Refuse intermediaries bound by client confidentiality",
+   "plain": "Do not open accounts for professional intermediaries who cannot disclose their clients' details.",
+   "paras": [
+    "46"
+   ],
+   "due": "At onboarding",
+   "priority": "Medium",
+   "quote": "The NBFC shall not open accounts of such professional intermediaries who are bound by any client confidentiality which prohibits disclosure of the client details to the NBFC."
+  },
+  {
+   "title": "Keep records for at least five years",
+   "plain": "Keep transaction records for five years from the transaction, and identity records for five years after the relationship ends.",
+   "paras": [
+    "47"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "maintain all necessary records of transactions between the NBFC and the customer, both domestic and international, for at least five years from the date of transaction"
+  },
+  {
+   "title": "Register non-profit customers on the DARPAN portal",
+   "plain": "Make sure non-profit customers are on NITI Aayog's DARPAN portal, register them if not, and keep the records for five years.",
+   "paras": [
+    "48"
+   ],
+   "due": "At onboarding",
+   "priority": "Medium",
+   "quote": "If they are not registered, the NBFC shall register the details on the DARPAN Portal."
+  },
+  {
+   "title": "Report to FIU-IND on time",
+   "plain": "Send FIU-IND the reports required under the PML record rules, in the prescribed formats and time limits.",
+   "paras": [
+    "49",
+    "50"
+   ],
+   "due": "Monthly",
+   "priority": "High",
+   "quote": "The NBFC shall furnish to the Director, Financial Intelligence Unit-India (FIU-IND), the information referred to in Rule 3 of the PML (Maintenance of Records) Rules, 2005 in accordance with Rule 7 thereof."
+  },
+  {
+   "title": "Do not restrict an account just because a report was filed",
+   "plain": "Filing a suspicious transaction report is not, by itself, a reason to restrict the account.",
+   "paras": [
+    "51"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "The NBFC shall not put any restriction on operations in the accounts merely on the basis of the STR filed."
+  },
+  {
+   "title": "Keep FIU reporting confidential",
+   "plain": "Directors, officers and staff must keep the record keeping and reporting to FIU-IND confidential.",
+   "paras": [
+    "52"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "The NBFC, its directors, officers, and all employees shall ensure that the fact of maintenance of records referred to in rule 3 of the PML (Maintenance of Records) Rules, 2005, and furnishing of the information to the Director is confidential."
+  },
+  {
+   "title": "Report sanctions-list matches to FIU-IND and the Home Ministry",
+   "plain": "Report accounts that resemble listed terrorists or entities, and follow the UAPA order on freezing assets.",
+   "paras": [
+    "54(3)",
+    "54(4)"
+   ],
+   "due": "Immediately",
+   "priority": "High",
+   "quote": "The NBFC shall report the details of accounts resembling any of the individuals / entities in the lists to FIU-IND in addition to advising the Ministry of Home Affairs (MHA) as required under UAPA notification dated February 2, 2021"
+  },
+  {
+   "title": "Block transactions with persons on the weapons of mass destruction list",
+   "plain": "Do not carry out transactions for anyone on the designated list, check customers at onboarding and periodically, and report matches to the Central Nodal Officer and RBI.",
+   "paras": [
+    "55"
+   ],
+   "due": "Immediately",
+   "priority": "High",
+   "quote": "In accordance with paragraph 3 of the aforementioned Order, the NBFC shall ensure not to carry out transactions in case the particulars of the individual / entity match with the particulars in the designated list."
+  },
+  {
+   "title": "Check the UNSCR 1718 sanctions list every day",
+   "plain": "Check the North Korea sanctions list daily and follow the related government order.",
+   "paras": [
+    "56"
+   ],
+   "due": "Daily",
+   "priority": "High",
+   "quote": "The NBFC shall verify every day, the ‘UNSCR 1718 Sanctions List of Designated Individuals and Entities‘"
+  },
+  {
+   "title": "Apply enhanced due diligence for high-risk FATF countries",
+   "plain": "Apply extra checks to relationships and transactions with persons from countries that FATF calls out, and keep written findings for RBI.",
+   "paras": [
+    "59"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The NBFC shall apply enhanced due diligence measures, which are effective and proportionate to the risks, to business relationships and transactions with natural and legal persons (including financial institutions) from countries for which this is called for by the FATF."
+  },
+  {
+   "title": "Keep customer information secret",
+   "plain": "Do not use account opening information for cross-selling or anything else without the customer's express permission.",
+   "paras": [
+    "61"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "The NBFC shall treat information collected from customers for the purpose of opening of account as confidential and shall not divulge details thereof for the purpose of cross-selling, or for any other purpose without the express permission of the customer."
+  },
+  {
+   "title": "Send updated KYC details to the central registry within seven days",
+   "plain": "When a customer gives new or updated information, pass it to CKYCR within seven days.",
+   "paras": [
+    "63(7)"
+   ],
+   "due": "Within seven days",
+   "priority": "Medium",
+   "quote": "the NBFC shall within seven days or within such period as may be notified by the Central Government, furnish the updated information to CKYCR"
+  },
+  {
+   "title": "Use the KYC Identifier instead of asking for documents again",
+   "plain": "Fetch KYC records from CKYCR with the customer's KYC Identifier, and ask for documents again only in the cases listed.",
+   "paras": [
+    "63(9)"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "For the purpose of establishing an account-based relationship, updation / periodic updation or for verification of identity of a customer, the NBFC shall seek the KYC Identifier from the customer or retrieve the KYC Identifier, if available, from the CKYCR"
+  },
+  {
+   "title": "Set up a committee to oversee FATCA and CRS reporting",
+   "plain": "If the NBFC is a Reporting Financial Institution, register on the Income Tax portal, file Form 61B or a nil report, and oversee compliance through a high-level committee.",
+   "paras": [
+    "64"
+   ],
+   "due": "Annually",
+   "priority": "Medium",
+   "quote": "Constitute a ‘High-Level Monitoring Committee’ under the Designated Director or any other equivalent functionary to ensure compliance."
+  },
+  {
+   "title": "Find and report money mule accounts",
+   "plain": "Monitor accounts to catch money mules and report suspicious transactions to FIU-IND.",
+   "paras": [
+    "65"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The NBFC shall undertake diligence measures and meticulous monitoring to identify accounts which are operated as Money Mules and take appropriate action, including reporting of suspicious transactions to FIU-IND."
+  },
+  {
+   "title": "Allot a Unique Customer Identification Code",
+   "plain": "Give every new and existing individual customer a UCIC.",
+   "paras": [
+    "66",
+    "67"
+   ],
+   "due": "At onboarding",
+   "priority": "Medium",
+   "quote": "The NBFC shall allot UCIC while entering into new relationships with individual customers as also the existing individual customers."
+  },
+  {
+   "title": "Assess money laundering risk before launching new products or technology",
+   "plain": "Assess the risks of new products, practices and technologies before launch, and manage them with extra checks and monitoring.",
+   "paras": [
+    "68"
+   ],
+   "due": "Before launch",
+   "priority": "Medium",
+   "quote": "to undertake the ML / TF risk assessments prior to the launch or use of such products, practices, services, technologies"
+  },
+  {
+   "title": "Do not send a wire transfer without the required details",
+   "plain": "Wire transfers must carry full originator and beneficiary details, and the ordering NBFC must not send one that cannot meet the rules.",
+   "paras": [
+    "69(1)",
+    "69(2)"
+   ],
+   "due": "At transaction",
+   "priority": "High",
+   "quote": "Ordering NBFC shall not execute the wire transfer if it is not able to comply with the requirements stipulated in this paragraph."
+  },
+  {
+   "title": "Review agreements with unregulated wire transfer partners",
+   "plain": "Make sure agreements with unregulated entities in the wire transfer chain set out the information duties and allow termination, and review existing ones within three months.",
+   "paras": [
+    "69(3)"
+   ],
+   "due": "Within three months",
+   "priority": "Medium",
+   "quote": "Existing agreements / arrangements, if any, with such entities shall be reviewed within three months to ensure aforementioned requirements."
+  },
+  {
+   "title": "Use AML software for third-party product sales",
+   "plain": "When selling third-party products, verify walk-in customers above Rs 50,000, take such payments only by account debit or cheque with PAN, and run software that raises alerts.",
+   "paras": [
+    "71"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "AML software capable of capturing, generating and analysing alerts for the purpose of filing CTR / STR in respect of transactions relating to third party products with customers including walk-in customers shall be available."
+  },
+  {
+   "title": "Screen staff when hiring and train them on KYC",
+   "plain": "Have a Know Your Employee screening process and an ongoing KYC and AML training programme for frontline, compliance and audit staff.",
+   "paras": [
+    "72"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "The NBFC shall put in place an on-going employee training programme so that the members of staff are adequately trained in KYC / AML / CFT policy."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "This direction does not set out its own penalties. It is issued under sections 45JA, 45K and 45L of the Reserve Bank of India Act, 1934, the Payment and Settlement Systems Act, 2007, the Foreign Exchange Management Act, 1999, the National Housing Bank Act, 1987 and Rule 9(14) of the PML Rules, 2005, so failing to follow it can lead to action under those laws.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "Each day of delay in reporting a transaction to FIU-IND, or in correcting a misreported one, counts as a separate violation.",
+   "paras": [
+    "51"
+   ]
+  },
+  {
+   "text": "If an account is found to be a money mule account and the NBFC filed no suspicious transaction report on it, the NBFC is treated as not having complied with these directions.",
+   "paras": [
+    "65"
+   ]
+  },
+  {
+   "text": "Penalties already incurred under the repealed instructions still stand and can be imposed as if they had not been repealed.",
+   "paras": [
+    "74"
+   ]
+  }
+ ],
+ "keepSummary": true
+}

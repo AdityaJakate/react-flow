@@ -1,0 +1,249 @@
+{
+ "code": "md-13526",
+ "summary": [
+  "These directions cover entities RBI authorises to run Trade Receivables Discounting System (TReDS) platforms, where MSME sellers get their invoices financed, and apply from June 23, 2026.",
+  "A platform operator must be an Indian company, authorised under RBI's payment system authorisation directions, with a net worth of at least ₹25 crore kept at all times.",
+  "Existing operators have until March 31, 2028 to meet the net worth requirement.",
+  "Platforms must check that invoices are genuine, that sellers are MSMEs and that money reaches only the seller's own bank account.",
+  "Once a buyer accepts an invoice, it must pay on the due date with no set-off, and financing is without recourse to the seller.",
+  "Platforms file each assignment of receivables with CERSAI, do due diligence on buyers and keep all master agreements.",
+  "Financiers may take credit insurance, never charged to the seller, or a government credit guarantee.",
+  "Platforms file a yearly net worth certificate and system audit report and monthly statistics with RBI."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Get authorised to run a TReDS platform",
+   "plain": "Apply for authorisation under RBI's master direction on authorisation to operate a payment system.",
+   "paras": [
+    "5"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An entity shall seek authorisation for setting up and operating TReDS platform in accordance with the RBI’s"
+  },
+  {
+   "title": "Be an Indian company",
+   "plain": "The operator must be a company incorporated in India whose memorandum covers running a TReDS platform.",
+   "paras": [
+    "6"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The entity must be a company incorporated in India and registered under the Companies Act. The Memorandum of Association of the entity must cover the proposed activity of operating as a TReDS platform."
+  },
+  {
+   "title": "Apply soon after getting a regulator NOC",
+   "plain": "A regulated entity applies with its regulator's no objection certificate within 45 days of getting it.",
+   "paras": [
+    "7"
+   ],
+   "due": "Within 45 days of the NOC",
+   "priority": "High",
+   "quote": "An entity regulated by any of the financial sector regulator(s) shall apply along with a ‘No Objection Certificate’ from such regulator(s), within 45 days of obtaining the no objection certificate."
+  },
+  {
+   "title": "Follow FDI rules",
+   "plain": "An entity with foreign investment follows the government's FDI policy and foreign exchange rules.",
+   "paras": [
+    "8"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An entity having Foreign Direct Investment (FDI) shall be guided by the Consolidated FDI policy of the Government of India and the relevant foreign exchange management regulations on this subject."
+  },
+  {
+   "title": "Hold ₹25 crore net worth",
+   "plain": "An applicant needs a net worth of at least ₹25 crore, certified by its statutory auditor.",
+   "paras": [
+    "9"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An applicant shall have a minimum net-worth of ₹25 crore and shall submit a certificate in the format"
+  },
+  {
+   "title": "Meet net worth by March 2028",
+   "plain": "Existing TReDS operators must meet the net worth requirement by March 31, 2028.",
+   "paras": [
+    "10"
+   ],
+   "due": "2028-03-31",
+   "priority": "High",
+   "quote": "Existing entities authorised to operate TReDS platform shall ensure that net-worth criterion is met latest by March 31, 2028."
+  },
+  {
+   "title": "Keep net worth at all times",
+   "plain": "Keep the minimum net worth on an ongoing basis.",
+   "paras": [
+    "11"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The minimum net-worth shall be maintained on an ongoing basis."
+  },
+  {
+   "title": "Check invoices are genuine",
+   "plain": "Put in place a way to confirm that uploaded invoices and bills are genuine.",
+   "paras": [
+    "13"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "It shall put in place a suitable mechanism to establish genuineness of the uploaded invoices / bills."
+  },
+  {
+   "title": "Bind buyers to pay on the due date",
+   "plain": "The master agreement must make the buyer's payment on the due date unconditional, with no set-off.",
+   "paras": [
+    "15(i)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "There shall be no option for the buyer for set-offs with respect to quality of goods or otherwise."
+  },
+  {
+   "title": "Get the seller's no double financing declaration",
+   "plain": "The master agreement must include the seller's declaration that the goods or services are not financed or charged elsewhere.",
+   "paras": [
+    "15(ii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Seller’s undertaking / declaration to the effect that in respect of goods or services underlying the factoring unit, no finance has been extended by any other financier / working capital financing bank"
+  },
+  {
+   "title": "File assignments with CERSAI",
+   "plain": "File each assignment of receivables to a financier with the CERSAI central registry.",
+   "paras": [
+    "15(iii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "the platform shall file the said assignment with the central registry (CERSAI)"
+  },
+  {
+   "title": "Do due diligence on buyers",
+   "plain": "Carry out customer due diligence on buyers under the KYC directions.",
+   "paras": [
+    "16"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "It shall undertake customer due diligence (CDD) of buyers"
+  },
+  {
+   "title": "Confirm sellers are MSMEs",
+   "plain": "Validate that each seller is an MSME and pay its money only into its own bank account.",
+   "paras": [
+    "17"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The platform shall put in place necessary validation mechanisms to ensure that seller is an MSME, and funds due to seller are credited in the seller’s bank account only."
+  },
+  {
+   "title": "Run transparent bidding",
+   "plain": "Get bids from several financiers openly, inform working capital banks, and serve notice of assignment on the buyer.",
+   "paras": [
+    "18"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "It shall facilitate the discounting of factoring units by way of receiving bids from multiple financiers in a transparent manner"
+  },
+  {
+   "title": "Finance without recourse to sellers",
+   "plain": "Discount invoices without recourse to the seller.",
+   "paras": [
+    "20"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Factoring units discounted under TReDS shall be “without recourse” to the sellers."
+  },
+  {
+   "title": "Do not charge insurance to sellers",
+   "plain": "If financiers take credit insurance, the seller must not pay the premium, and it gives no capital relief.",
+   "paras": [
+    "21(i)",
+    "21(ii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Premium for insurance shall not be levied on the seller."
+  },
+  {
+   "title": "Keep custody of master agreements",
+   "plain": "The platform holds all master agreements.",
+   "paras": [
+    "24"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The platform shall be in custody of all the Master agreements."
+  },
+  {
+   "title": "Settle through authorised systems",
+   "plain": "Settle payments between financier, seller and buyer smoothly through an authorised payment system.",
+   "paras": [
+    "25"
+   ],
+   "due": "On the due date",
+   "priority": "High",
+   "quote": "The platform shall facilitate efficient and seamless settlement of transactions between financier and seller for financing of trade receivables and between buyer and financier on the due date, using any authorised payment system."
+  },
+  {
+   "title": "File the yearly net worth certificate",
+   "plain": "Send the audited annual report with the auditor's net worth certificate to RBI by September 30.",
+   "paras": [
+    "27",
+    "Annexure"
+   ],
+   "due": "Annually, by September 30",
+   "priority": "High",
+   "quote": "Net-worth Certificate - Audited Annual report with statutory auditor certificate on Net-worth – by September 30"
+  },
+  {
+   "title": "File the yearly system audit report",
+   "plain": "Send the system audit report with planned corrective actions and closure dates every year.",
+   "paras": [
+    "27",
+    "Annexure"
+   ],
+   "due": "Annually",
+   "priority": "High",
+   "quote": "including corrective / preventive action planned with closure date."
+  },
+  {
+   "title": "Send monthly TReDS statistics",
+   "plain": "Send TReDS statistics to RBI by the 7th of the following month.",
+   "paras": [
+    "27",
+    "Annexure"
+   ],
+   "due": "Monthly, by the 7th",
+   "priority": "Medium",
+   "quote": "TReDS Statistics – by 7th of next month"
+  },
+  {
+   "title": "Report Board changes",
+   "plain": "Send a director's declaration and undertaking whenever the Board changes.",
+   "paras": [
+    "27",
+    "Annexure"
+   ],
+   "due": "When the Board changes",
+   "priority": "Medium",
+   "quote": "Declaration and Undertaking by the Director - Changes in Board of Directors – as and when any change takes place"
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under section 18 read with section 10(2) of the Payment and Settlement Systems Act, 2007, so failing to follow them can lead to action under that Act. They do not set out a separate penalty.",
+   "paras": [
+    "Introduction"
+   ]
+  }
+ ]
+}

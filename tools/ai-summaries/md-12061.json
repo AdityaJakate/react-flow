@@ -1,0 +1,168 @@
+{
+ "code": "md-12061",
+ "summary": [
+  "These directions govern the call, notice and term money markets, where eligible banks and primary dealers borrow and lend unsecured funds for up to one year.",
+  "Call money is overnight, notice money runs up to 14 days, and term money runs from over 14 days to one year.",
+  "Lending limits are set by each participant's Board within RBI exposure norms, and borrowing limits follow Table 1 for each type of participant.",
+  "Deals happen over the counter, including on the NDS-CALL platform, between 9 AM and 5 PM, at rates the parties agree.",
+  "Deals done off NDS-CALL, and any cancellation or early termination, must be reported on NDS-CALL within 15 minutes.",
+  "RBI may bar a participant that breaks the rules from these markets for up to a month at a time."
+ ],
+ "whatChanged": "Updated on June 8, 2023: scheduled banks' call, notice and term money borrowing limits became internal Board-approved limits within RBI's inter-bank liability limits, in place of 100% of capital funds on a fortnightly average and 125% on any day. An earlier update on June 25, 2021 added a term money limit for primary dealers.",
+ "obligations": [
+  {
+   "title": "Set Board-approved lending limits",
+   "plain": "Fix limits on outstanding lending in these markets with Board approval, within RBI's exposure norms.",
+   "paras": [
+    "4(a)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(a) Prudential limits in respect of outstanding lending transactions in the Call, Notice and Term Money Markets shall be decided by the participants with the approval of their Board within the regulatory framework of the exposure norms prescribed by the Department of Regulation of the Reserve Bank for the eligible participant concerned."
+  },
+  {
+   "title": "Keep borrowing within the Table 1 limits",
+   "plain": "Outstanding borrowing must stay within the limit Table 1 sets for your type of participant.",
+   "paras": [
+    "4(b)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Prudential limits for outstanding borrowing transactions in the Call, Notice and Term Money Markets"
+  },
+  {
+   "title": "Keep primary dealer call borrowing within 225% of NOF",
+   "plain": "A primary dealer's call and notice borrowing must stay within 225% of its net owned fund on a fortnightly daily average.",
+   "paras": [
+    "4(b)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(i) 225% of Net Owned Fund (NOF) as at the end of the previous financial year on a daily average basis in a reporting fortnight."
+  },
+  {
+   "title": "Share internal limits with the NDS-CALL operator",
+   "plain": "Internal limits fixed by the Board must be given to the NDS-CALL operator, with a copy to RBI's markets department.",
+   "paras": [
+    "4(c)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The internal limits so arrived at by the eligible participants shall be conveyed to the Clearcorp Dealing System Ltd., or any other NDS-CALL system operator authorised by the Reserve Bank for setting of limits in the NDS-CALL platform"
+  },
+  {
+   "title": "Deal only on permitted venues",
+   "plain": "Execute deals over the counter, including on NDS-CALL or another trading platform RBI has authorised.",
+   "paras": [
+    "5(b)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Call, Notice and Term Money transactions shall be executed in Over-the-Counter markets, including on the NDS-CALL platform or any other Electronic Trading Platform authorised for the purpose by the Reserve Bank."
+  },
+  {
+   "title": "Deal within market hours",
+   "plain": "Deal between 9 AM and 5 PM on business days, unless RBI sets other hours.",
+   "paras": [
+    "5(c)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The market timings for Call, Notice and Term Money transactions shall be from 9:00 AM to 5:00 PM on each business day or as specified by the Reserve Bank from time to time."
+  },
+  {
+   "title": "Follow FIMMDA market practices",
+   "plain": "Use the market practices and documents that FIMMDA prescribes with RBI.",
+   "paras": [
+    "5(d)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Eligible participants shall follow the standard market practices, methodologies and documentation prescribed by Fixed Income Money Market and Derivatives Association of India (FIMMDA), in consultation with the Reserve Bank, from time to time."
+  },
+  {
+   "title": "Do not normally cancel deals",
+   "plain": "Deals should not normally be cancelled once agreed.",
+   "paras": [
+    "6(a)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(a) A Call, Notice or Term Money transaction shall, normally, not be cancelled."
+  },
+  {
+   "title": "Terminate early only at an agreed price",
+   "plain": "Notice or term money deals may end early only at a price both sides agree.",
+   "paras": [
+    "6(b)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "(b) A Notice or Term Money transaction can be terminated before maturity at a mutually agreed price."
+  },
+  {
+   "title": "Report off-platform deals within 15 minutes",
+   "plain": "Deals not done on NDS-CALL must be reported there within 15 minutes of agreeing the rate.",
+   "paras": [
+    "7(a)"
+   ],
+   "due": "Within 15 minutes of each deal",
+   "priority": "High",
+   "quote": "(a) All Call, Notice or Term Money transactions, other than those executed on NDS-CALL platform, shall be reported to the NDS-CALL platform within 15 minutes of execution (the time when interest rate is agreed), by both counterparties to the transaction or by the Electronic Trading Platform concerned, as the case may be."
+  },
+  {
+   "title": "Become a member of NDS-CALL",
+   "plain": "Every eligible participant must hold NDS-CALL membership.",
+   "paras": [
+    "7(a)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "For this purpose, all eligible participants in the Call, Notice and Term Money Markets shall obtain membership of NDS-CALL platform."
+  },
+  {
+   "title": "Report cancellations within 15 minutes",
+   "plain": "Report any cancellation or early termination on NDS-CALL within 15 minutes.",
+   "paras": [
+    "7(c)"
+   ],
+   "due": "Within 15 minutes of cancellation",
+   "priority": "High",
+   "quote": "(c) Any cancellation or termination of a Call, Notice and Term Money transaction shall be reported on the NDS-CALL platform within 15 minutes of cancellation by each counterparty to the transaction or by the Electronic Trading Platform concerned, as the case may be."
+  },
+  {
+   "title": "Flag misreporting at once",
+   "plain": "Tell the NDS-CALL operator and RBI immediately about any wrong or duplicate report of a deal.",
+   "paras": [
+    "7(d)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "(d) Any misreporting or multiple reporting of the same OTC markets deal by a counterparty shall be immediately brought to the notice of the Clearcorp Dealing System Ltd., or any other NDS-CALL system operator authorised by the Reserve Bank and also to the Financial Markets Regulation Department, Reserve Bank of India, Central Office, Fort, Mumbai"
+  },
+  {
+   "title": "Give RBI the information it asks for",
+   "plain": "Anyone dealing in these markets must provide information or clarification that RBI asks for.",
+   "paras": [
+    "8"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The Reserve Bank may call for any information or statement or seek any clarification, which in the opinion of the Reserve Bank is relevant, from persons or agencies dealing in the Call, Notice and Term Money Markets, including eligible participants, and such persons, agencies and participants shall furnish such information, statement or clarification."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under section 45W read with section 45U of the RBI Act, 1934, so failing to follow them can lead to action under that Act.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "Besides penal or regulatory action, RBI may bar a violator from the call, notice and term money markets for up to one month at a time, after giving it a chance to defend itself, and may make that action public.",
+   "paras": [
+    "10"
+   ]
+  }
+ ]
+}

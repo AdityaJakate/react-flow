@@ -1,0 +1,215 @@
+{
+ "code": "md-12920",
+ "summary": [
+  "These directions cover market repo deals on stock exchanges, electronic trading platforms and over the counter, but not RBI's own liquidity windows.",
+  "Eligible collateral is government securities, listed corporate bonds and debentures, CPs, CDs, debt ETF units and, newly, municipal debt securities.",
+  "Regulated entities, listed companies, all India financial institutions and certain others may take part; no one may borrow against its own or a related entity's paper.",
+  "Repos run from one day to one year, settle T+0 or T+1 on delivery versus payment, and must be reported within 15 minutes when not done on a reporting platform.",
+  "Minimum haircuts are 2% for corporate bonds and local authority securities and 1.5% for CPs and CDs.",
+  "Participants sign FIMMDA's standard master repo agreement, and repo trading on any platform needs RBI's prior approval."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Do not repo your own paper",
+   "plain": "Never borrow against your own securities or those of a related entity.",
+   "paras": [
+    "3(1)(b)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Listed corporate bonds and debentures, subject to the condition that no participant shall borrow against the collateral of its own securities, or securities issued by a related entity."
+  },
+  {
+   "title": "Unlisted firms use only special securities",
+   "plain": "An unlisted company may repo only the special securities issued to it by the Government of India.",
+   "paras": [
+    "4(1)(c)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Any unlisted company, which has been issued special securities by the Government of India, using only such special securities as collateral."
+  },
+  {
+   "title": "Keep tenor between one day and one year",
+   "plain": "Do repos for at least one day and at most one year.",
+   "paras": [
+    "5"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Repos shall be undertaken for a minimum period of one day and a maximum period of one year."
+  },
+  {
+   "title": "Get approval to trade on a platform",
+   "plain": "Get RBI's prior approval before trading repos on any platform, including exchanges.",
+   "paras": [
+    "7"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "However, prior approval of the Reserve Bank is required for trading repos on any trading platform, including on recognized stock exchanges."
+  },
+  {
+   "title": "Report trades within 15 minutes",
+   "plain": "Report repos not done on a reporting platform within 15 minutes, to CROMS for government securities and F-TRAC for others.",
+   "paras": [
+    "9(1)"
+   ],
+   "due": "Within 15 minutes",
+   "priority": "High",
+   "quote": "shall be reported within 15 minutes of the trade: repo in Government securities to the Clearcorp Repo Order Matching System (CROMS) and repo in other eligible securities to the reporting platform F-TRAC, respectively."
+  },
+  {
+   "title": "Platforms share data with RBI",
+   "plain": "Trading and reporting platforms must give RBI any repo data it asks for.",
+   "paras": [
+    "9(2)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "All trading and reporting platforms, including recognized stock exchanges, for repo transactions shall provide any data or other information to the Reserve Bank or to any entity as may be required by the Reserve Bank."
+  },
+  {
+   "title": "Answer RBI data requests on time",
+   "plain": "Give RBI the information it asks for within the time set in its letter or mail.",
+   "paras": [
+    "9(3)"
+   ],
+   "due": "As stated in RBI's request",
+   "priority": "Medium",
+   "quote": "The participants to repo transactions acting under these Directions shall furnish any information or data sought by the Reserve Bank within the period stipulated in the letter/mail issued to the participant to furnish such information or data."
+  },
+  {
+   "title": "Settle the first leg T+0 or T+1",
+   "plain": "Settle the first leg of every repo the same day or the next day.",
+   "paras": [
+    "10(1)(a)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The first leg of all repo transactions shall settle either on a T+0 or T+1 basis."
+  },
+  {
+   "title": "Settle on DvP",
+   "plain": "Settle all repos on delivery versus payment.",
+   "paras": [
+    "10(1)(b)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "All repo transactions shall settle on a Delivery vs Payments (DvP) basis."
+  },
+  {
+   "title": "Use approved clearing",
+   "plain": "Settle government securities repos through CCIL or another approved agency, and others through exchange clearing houses or approved entities.",
+   "paras": [
+    "10(1)(c)",
+    "10(1)(d)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "All repos in government securities shall settle through CCIL or any other clearing agency approved by the Reserve Bank."
+  },
+  {
+   "title": "Short sell only if eligible",
+   "plain": "Sell repo securities outright only if you are allowed to short sell those securities.",
+   "paras": [
+    "11(1)(a)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Outright sale of securities acquired under repo shall be undertaken only by such entities that are eligible to undertake short sale transactions in terms of the relevant directions of the Reserve Bank and in such securities that are permitted to be short sold."
+  },
+  {
+   "title": "Price collateral at market",
+   "plain": "Price collateral at market prices in the first leg, with the second leg at that price plus interest.",
+   "paras": [
+    "12(1)(a)",
+    "12(1)(b)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Collaterals shall be priced transparently at prevailing market prices, in the first leg of a repo."
+  },
+  {
+   "title": "2% haircut on corporate bonds",
+   "plain": "Apply at least a 2% haircut on listed corporate bonds and debentures.",
+   "paras": [
+    "12(1)(c)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Listed corporate bonds and debentures shall carry a minimum haircut of 2% of market value."
+  },
+  {
+   "title": "1.5% haircut on CPs and CDs",
+   "plain": "Apply at least a 1.5% haircut on CPs and CDs.",
+   "paras": [
+    "12(1)(c)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "CPs and CDs shall carry a minimum haircut of 1.5% of market value."
+  },
+  {
+   "title": "2% haircut on local authority paper",
+   "plain": "Apply at least a 2% haircut on securities issued by a local authority.",
+   "paras": [
+    "12(1)(c)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Securities issued by a local authority shall carry a minimum haircut of 2% of market value."
+  },
+  {
+   "title": "Account as RBI's annex says",
+   "plain": "RBI-regulated entities account for repos as set out in Annex II; others follow applicable accounting standards.",
+   "paras": [
+    "13(1)",
+    "13(2)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Other eligible participants may account for repo transactions as per applicable accounting standards."
+  },
+  {
+   "title": "Count corporate bond repo for CRR and SLR",
+   "plain": "Count a bank's borrowings through corporate bond repo as liabilities for CRR and SLR.",
+   "paras": [
+    "14(2)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Borrowings by a bank through repo in corporate bonds and debentures shall be reckoned as liabilities for Cash Reserve Ratio/ Statutory Liquidity Ratio requirement"
+  },
+  {
+   "title": "Sign the FIMMDA master agreement",
+   "plain": "Sign standard bilateral master repo agreements as finalised by FIMMDA.",
+   "paras": [
+    "15(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Participants shall enter into standard bilateral master repo agreements as per the documentation finalized by FIMMDA."
+  },
+  {
+   "title": "Sign tri-party agreements",
+   "plain": "For tri-party repos, sign the tri-party agent's prescribed agreement.",
+   "paras": [
+    "15(3)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In case of tri-party repos, separate agreements between a participant and a tri-party agent shall be executed as per the documentation prescribed by the tri-party agent."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under section 45W read with section 45U of the RBI Act, 1934, so failing to follow them can lead to action under that Act. They do not set out a separate penalty.",
+   "paras": [
+    "Introduction"
+   ]
+  }
+ ]
+}

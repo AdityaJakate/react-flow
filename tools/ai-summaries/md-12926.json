@@ -1,0 +1,675 @@
+{
+ "code": "md-12926",
+ "summary": [
+  "These are the main rules for credit information companies, updated as on July 1, 2026.",
+  "No one may hold more than ten percent of a CIC unless the RBI allows a higher foreign limit.",
+  "Membership fees are capped, and specified users must meet eligibility tests, keep data in India and delete it after six months.",
+  "Lenders report data as on the 9th, 16th, 23rd and month end, and CICs give data quality scores and report late lenders to the RBI.",
+  "Give one credit report per borrower, scored 300 to 900, with one free full report a year linked on the homepage.",
+  "Corrections are made at the source, and anyone who got a wrong report in the past six months gets a free corrected copy.",
+  "Complaints not resolved in 30 days earn ₹100 a day, paid within five working days.",
+  "Customers get alerts when their report is accessed, and consent-based partners face due diligence and yearly IS audits."
+ ],
+ "whatChanged": "From July 1, 2026, the rules on reporting dates, reporting late lenders, data validation, rejection reasons and data quality scores were replaced, and new rules were added on resubmitting rejected data, a uniform enquiry table and ingesting files within three days, by Amendment Directions dated December 4, 2025.",
+ "obligations": [
+  {
+   "title": "Have a policy on free full credit reports",
+   "plain": "Keep a Board-approved policy on giving the Free Full Credit Report.",
+   "paras": [
+    "7(i)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "on making available the Free Full Credit Report (FFCR)"
+  },
+  {
+   "title": "Review the search and match logic half-yearly",
+   "plain": "Have a Board policy to review the search and match logic at least every six months.",
+   "paras": [
+    "7(ii)"
+   ],
+   "due": "At least half-yearly",
+   "priority": "High",
+   "quote": "for undertaking a periodic review, at least on a half-yearly basis, of the ‘Search & Match’ logic algorithm implemented by the CIC to provide Credit Information Report (CIR) of a borrower"
+  },
+  {
+   "title": "Have a policy on sharing SHG data",
+   "plain": "Have a Board policy on sharing aggregate self-help group credit data for planning and research.",
+   "paras": [
+    "7(iii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "on sharing the credit information relating to Self-Help Groups (SHGs) or SHG members, on an aggregate basis with the Government agencies, NABARD, banks and MFIs for the purpose of credit planning and research."
+  },
+  {
+   "title": "Publish a complaint redressal policy",
+   "plain": "Have a Board-approved complaint redressal policy in line with the best practices and show it on the website.",
+   "paras": [
+    "7(iv)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The policy shall be displayed on its website."
+  },
+  {
+   "title": "Board reviews audits, root causes and complaints",
+   "plain": "The Board reviews IS audits of consent-based partners, root cause results and complaints every quarter.",
+   "paras": [
+    "8"
+   ],
+   "due": "Complaints quarterly",
+   "priority": "High",
+   "quote": "complaints on a quarterly basis."
+  },
+  {
+   "title": "Follow the CIC Rules and Regulations",
+   "plain": "Follow the CIC Regulations and CIC Rules as amended.",
+   "paras": [
+    "12"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A CIC shall adhere to the CIC Regulations and CIC Rules as amended from time to time."
+  },
+  {
+   "title": "Cap investment at ten percent",
+   "plain": "No person may hold more than ten percent of a CIC's equity, unless the RBI allows a higher foreign limit.",
+   "paras": [
+    "13(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Investments directly or indirectly by any person, whether resident or otherwise, in a CIC, shall not exceed ten percent of the equity capital of the investee company."
+  },
+  {
+   "title": "Limits on portfolio investors",
+   "plain": "A single portfolio investor holds below ten percent, reports buys above one percent, and gets no Board seat.",
+   "paras": [
+    "13(2)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "any acquisition in excess of one percent shall have to be reported to RBI as a mandatory requirement"
+  },
+  {
+   "title": "Cap membership fees",
+   "plain": "Charge credit institutions no more than ₹10,000 once and ₹5,000 a year.",
+   "paras": [
+    "14(1)",
+    "14(2)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The annual fees charged by the CIC from the CIs shall not exceed ₹5,000 each."
+  },
+  {
+   "title": "Check eligibility of specified users",
+   "plain": "Admit specified users only if they meet the RBI's eligibility tests, such as net worth of ₹2 crore and a clean record.",
+   "paras": [
+    "14(3)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "have a net worth of not less than ₹2 crores as per the latest audited balance sheet and shall meet the requirement on a continuing basis"
+  },
+  {
+   "title": "Require users to report ownership changes",
+   "plain": "Membership agreements must require specified users to report ownership changes within 30 days.",
+   "paras": [
+    "14(4)(ii)"
+   ],
+   "due": "Within 30 days of the change",
+   "priority": "Medium",
+   "quote": "whenever there is change in ownership in SUs the same must be reported to the CIC immediately, and not later than 30 days."
+  },
+  {
+   "title": "Treat user enquiries as soft",
+   "plain": "Enquiries by specified users are soft enquiries and are not tagged on the person's credit report.",
+   "paras": [
+    "14(4)(v)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Enquiries done by the SU shall be in the nature of soft enquiry and the enquiries shall not be tagged to the SU in the Credit Information Report of the individual."
+  },
+  {
+   "title": "Stop users passing on data",
+   "plain": "Tell all specified users not to share credit information, and do due diligence before giving membership.",
+   "paras": [
+    "14(4)(vi)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A CIC shall inform all its SUs to not share the credit information received under the Act (CICRA) with any other person."
+  },
+  {
+   "title": "Set terms for specified users",
+   "plain": "Agreements require users to follow the law, get half-yearly IS audits, keep data in India and delete it after six months.",
+   "paras": [
+    "14(4)(vi)(b)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "the SU shall process and store the credit information in India."
+  },
+  {
+   "title": "Monitor specified users yearly",
+   "plain": "Check users' compliance every year and get a quarterly undertaking from them.",
+   "paras": [
+    "14(4)(vi)(c)"
+   ],
+   "due": "Annual check, quarterly undertaking",
+   "priority": "High",
+   "quote": "A CIC shall also obtain an undertaking on a quarterly basis from these entities stating that they are complying with the eligibility criteria and other operational guidelines issued by RBI on the matter."
+  },
+  {
+   "title": "Keep data updated on the reference dates",
+   "plain": "Keep credit data updated with lenders' data as on the 9th, 16th, 23rd and last day of each month.",
+   "paras": [
+    "15(1)"
+   ],
+   "due": "9th, 16th, 23rd and last day of each month",
+   "priority": "High",
+   "quote": "A CI shall submit credit information as on 9th, 16th, 23rd and last day of the month (hereinafter referred to as the reference dates) to CICs."
+  },
+  {
+   "title": "Report late data submitters",
+   "plain": "Report lenders that miss submission timelines on the DAKSH portal every half year.",
+   "paras": [
+    "15(2)"
+   ],
+   "due": "Half-yearly, as on March 31 and September 30",
+   "priority": "High",
+   "quote": "A CIC shall report on the DAKSH portal, a list of CIs which fail to adhere to the data submission timelines to Department of Supervision, Reserve Bank of India, Central Office, at half yearly intervals (as on March 31 and September 30 each year) for information and monitoring purposes."
+  },
+  {
+   "title": "Use the uniform reporting formats",
+   "plain": "Take credit data in the standard consumer, commercial and microfinance formats.",
+   "paras": [
+    "16(1)",
+    "16(2)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "CIs are mandated to report credit information to a CIC in standardised data formats for consumer segment, commercial segment and microfinance segment."
+  },
+  {
+   "title": "Report lenders missing relationship data",
+   "plain": "Send the RBI a monthly list of lenders not reporting relationship segment data.",
+   "paras": [
+    "16(6)"
+   ],
+   "due": "Monthly",
+   "priority": "Medium",
+   "quote": "A CIC shall furnish the list of CIs not adhering to the instructions on reporting of Relationship Segment (RS) data to the Department of Supervision (DoS), Central office, on a monthly basis"
+  },
+  {
+   "title": "Give clear cross-reporting guidance",
+   "plain": "Tell lenders clearly how to report when one borrower is a person and the co-borrower a company.",
+   "paras": [
+    "16(7)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "A CIC shall clearly intimate guidelines for cross reporting, e.g., where individual is borrower and corporate is co-borrower, or vice versa."
+  },
+  {
+   "title": "Enable SHG member reporting",
+   "plain": "Change systems so lenders can report self-help group member data.",
+   "paras": [
+    "17(4)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A CIC shall make the necessary changes in its systems and procedures to enable CIs report credit information regarding members of the SHGs as per Credit Information Reporting Directions issued to CIs."
+  },
+  {
+   "title": "Flag records of closed lenders",
+   "plain": "Add a disclaimer and tag lenders whose licence was cancelled, and charge them no fees.",
+   "paras": [
+    "18"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The CIC shall tag these CIs as \"Licence Cancelled Entities\" in the CIR."
+  },
+  {
+   "title": "Use uniform validation rules",
+   "plain": "Use uniform data acceptance rules, maintenance formats and encryption, and share them with lenders.",
+   "paras": [
+    "19(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "CICs shall implement uniform data acceptance validation rules and share the same with the CIs, so that instances of data rejection are minimised."
+  },
+  {
+   "title": "Give uniform, simple rejection reasons",
+   "plain": "Use uniform rejection reasons and simple rejection reports.",
+   "paras": [
+    "19(2)",
+    "19(3)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Rejection reports issued by a CIC shall be simple and understandable so that they can be used for fixing reporting and data level issues by the CIs."
+  },
+  {
+   "title": "Check identifiers every quarter",
+   "plain": "Check for identifier inconsistencies at least quarterly and report slow lenders to the RBI half-yearly.",
+   "paras": [
+    "19(4)"
+   ],
+   "due": "At least quarterly",
+   "priority": "Medium",
+   "quote": "A CIC shall undertake periodic exercises / checks, at least once in a quarter, to identify identifier inconsistencies in its database and share the findings of such identifier inconsistencies with the respective CIs for confirming the accuracy of the same."
+  },
+  {
+   "title": "Don't change data without lender confirmation",
+   "plain": "Don't change data or share it with nodal authorities to check identifiers without the lender's confirmation.",
+   "paras": [
+    "19(4)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "also not make changes to its database without obtaining confirmation from the respective CIs."
+  },
+  {
+   "title": "Give data quality scores",
+   "plain": "Give file level data quality scores within three days and lender level scores monthly by the 10th.",
+   "paras": [
+    "20(1)"
+   ],
+   "due": "File level in 3 days, lender level by 10th",
+   "priority": "High",
+   "quote": "A CIC shall provide file level DQI for all the reporting segments (Consumer, Commercial, and Microfinance) for all the files to the concerned CI within three (3) calendar days of their receipt."
+  },
+  {
+   "title": "Compute industry benchmarks",
+   "plain": "Compute monthly industry data quality scores and a half-yearly benchmark.",
+   "paras": [
+    "20(4)"
+   ],
+   "due": "Monthly",
+   "priority": "Medium",
+   "quote": "Further, a half yearly industry benchmark shall be calculated as a rolling average of preceding six months Industry level DQI score of the respective category of CIs."
+  },
+  {
+   "title": "Explain falling data quality",
+   "plain": "Tell each lender why its score fell or is below the industry benchmark.",
+   "paras": [
+    "20(5)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "CI level score has declined over the previous month"
+  },
+  {
+   "title": "Send data quality data to the RBI",
+   "plain": "Send monthly lender and industry data quality scores to the RBI every half year.",
+   "paras": [
+    "20(6)"
+   ],
+   "due": "Half-yearly, as on September 30 and March 31",
+   "priority": "Medium",
+   "quote": "A CIC shall provide monthly data of CI level DQI and industry level DQI of all segments to Department of Supervision, Reserve Bank of India, Central Office at half yearly intervals as on September 30 and March 31 each year, for information and monitoring purposes."
+  },
+  {
+   "title": "One credit report per borrower",
+   "plain": "Use standard terms and key fields, and give one report per borrower using a unique ID.",
+   "paras": [
+    "21(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A CIC shall provide a single CIR for one borrower, even if the firm / person has more than one address, by utilising a unique identification number such as PAN number, Voter ID number, Passport number, Driving License number, etc., provided by the CI."
+  },
+  {
+   "title": "Show co-borrowers and guarantors",
+   "plain": "Show co-borrowers and guarantors and list live accounts before closed ones.",
+   "paras": [
+    "21(2)",
+    "21(3)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A CIC shall capture details of co-borrowers and guarantors, wherever applicable, in the CIR."
+  },
+  {
+   "title": "Disclose unresolved disputes",
+   "plain": "Reports must show when information is disputed and not yet resolved.",
+   "paras": [
+    "21(4)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "CIR shall provide appropriate disclosures, if any information contained therein has been disputed and the matter has not been satisfactorily resolved."
+  },
+  {
+   "title": "Don't report declined loans",
+   "plain": "Never report loans that were declined earlier.",
+   "paras": [
+    "21(5)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Information relating to loans declined previously to customers shall not be reported by a CIC, as such information could be prejudicial to the interests of the customer as rejection in one CI could be used as a ground for rejection of the same by another CI."
+  },
+  {
+   "title": "Score from 300 to 900 and give a free report",
+   "plain": "Use a 300 to 900 score range and give one free full credit report a year, linked on the homepage.",
+   "paras": [
+    "21(7)"
+   ],
+   "due": "Once each calendar year",
+   "priority": "High",
+   "quote": "the credit scores shall be calibrated from 300 to 900 by a CIC to enable common classification of credit scores."
+  },
+  {
+   "title": "Show the free report link on the homepage",
+   "plain": "Display the free full credit report link prominently on the homepage.",
+   "paras": [
+    "21(7)(ii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A CIC shall prominently display the link for accessing the FFCR on its website (on the homepage itself) so that individuals are able to access their FFCR conveniently."
+  },
+  {
+   "title": "Offer a director search soft enquiry",
+   "plain": "Give enquiry sub-fields, including a director search soft enquiry, and use a uniform enquiry table.",
+   "paras": [
+    "21(8)",
+    "21(10)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "CICs shall have a uniform table for enquiry purposes in their enquiry module."
+  },
+  {
+   "title": "Train users on enquiry purposes",
+   "plain": "Run awareness programmes so users choose the right enquiry purpose.",
+   "paras": [
+    "21(9)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "A CIC shall conduct awareness programmes to sensitize SUs on the importance of choosing correct enquiry parameters and its implications."
+  },
+  {
+   "title": "Share defaulter lists",
+   "plain": "Give lenders the non-suit filed large defaulters list and show suit-filed and wilful defaulter lists online.",
+   "paras": [
+    "22",
+    "23"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Every CIC shall display the suit-filed and non-suit filed accounts of List of Wilful Defaulters (LWD) on its website."
+  },
+  {
+   "title": "Do due diligence on consent-based partners",
+   "plain": "Check entities that get credit reports with a person's consent before signing an agreement.",
+   "paras": [
+    "24(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A CIC shall put in place a robust due diligence and control mechanism while sharing credit information of individuals based on their consent with entities which are not SUs, by entering into agreement with such entities."
+  },
+  {
+   "title": "Set limits for consent-based partners",
+   "plain": "Partners use reports only for the agreed purpose, delete data after six months and keep it in India.",
+   "paras": [
+    "24(2)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The credit information received shall be processed and stored in India and not transferred outside India."
+  },
+  {
+   "title": "Require annual IS audits of partners",
+   "plain": "Partners must have a yearly IS audit by a CISA auditor, reviewed by the Board and shared with the RBI.",
+   "paras": [
+    "24(3)"
+   ],
+   "due": "At least annually",
+   "priority": "High",
+   "quote": "Such audit shall be undertaken annually or even earlier, if warranted."
+  },
+  {
+   "title": "Act on partner breaches",
+   "plain": "Take stringent action, up to ending the agreement, when a partner breaks the terms.",
+   "paras": [
+    "24(4)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Violation of any clause of the agreement by the entities or any adverse observations of the IS auditor against the entities would warrant CIC to initiate stringent action which may include, inter alia, termination of the agreement."
+  },
+  {
+   "title": "Meet correction time limits",
+   "plain": "Follow the legal time limits for correcting data and report delays to the Board.",
+   "paras": [
+    "25(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Deviations from stipulated time limits shall be monitored and commented upon in the periodical reports / reviews put up to the Board / Committee of Board on customer service."
+  },
+  {
+   "title": "Correct data at the source",
+   "plain": "Take correction requests, but change data only after the lender fixes it at source.",
+   "paras": [
+    "25(2)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The CIC shall not change borrower data unless the CI submitting the data has rectified it at the source to obviate the risk of updated data being overwritten by erroneous data in the next submission cycle by the CI."
+  },
+  {
+   "title": "Run online data correction",
+   "plain": "Give lenders read-only access to updates and run a full online correction mechanism.",
+   "paras": [
+    "25(3)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The CIC shall operationalise a full-fledged online data correction mechanism, in the interest of customer service."
+  },
+  {
+   "title": "Send free corrected reports",
+   "plain": "Send a free corrected report to everyone who got the report in the past six months.",
+   "paras": [
+    "25(4)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "In case any correction is carried out in the CIR, a CIC shall provide a free copy of the corrected report to whom the report had been issued during the previous six months."
+  },
+  {
+   "title": "Hold workshops on using reports",
+   "plain": "Hold regular workshops for lenders on using credit reports in appraisal.",
+   "paras": [
+    "26"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "A CIC shall regularly hold workshops for CIs, in association with Indian Banks Association (IBA) or Micro Finance Institutions Network (MFIN) / Sa-Dhan, as the case may be, for creating awareness about use of CIRs in credit appraisal and in better screening of loan applicants."
+  },
+  {
+   "title": "Convene the Technical Working Group",
+   "plain": "CICs take turns each year to convene the working group, which meets at least yearly.",
+   "paras": [
+    "29",
+    "31"
+   ],
+   "due": "At least once a year",
+   "priority": "Medium",
+   "quote": "Meetings of the TWG shall be held at least once in a calendar year."
+  },
+  {
+   "title": "Run the TWG sub-group",
+   "plain": "The convenor runs the sub-group, meeting at least half-yearly with agenda sent 15 days ahead.",
+   "paras": [
+    "34",
+    "35"
+   ],
+   "due": "At least half-yearly",
+   "priority": "Medium",
+   "quote": "The sub-group shall meet at least on a half yearly basis to discuss credit information reporting issues and seek potential resolutions."
+  },
+  {
+   "title": "Alert customers when reports are accessed",
+   "plain": "Send SMS or email alerts when a user accesses a customer's report.",
+   "paras": [
+    "37(i)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "CIC shall send alerts through SMS/ email to customers when their CIR is accessed by the SUs, wherever mobile number/ email ID details of the customers are available."
+  },
+  {
+   "title": "Circulate correction rejection reasons",
+   "plain": "Give lenders a list of reasons for rejecting correction requests.",
+   "paras": [
+    "37(ii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A list of reasons for rejection of data correction requests shall be circulated by a CIC to all CIs which the CIs can use while communicating the rejections of the request for data correction made by customers / CICs during the grievance redress process."
+  },
+  {
+   "title": "Do root cause analysis of complaints",
+   "plain": "Analyse complaints to find problems in the search and match logic.",
+   "paras": [
+    "38"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A CIC shall have a system of conducting Root Cause Analysis (RCA) of complaints."
+  },
+  {
+   "title": "Ingest files and share rejections in 3 days",
+   "plain": "Ingest full and weekly files and share any rejection reports within three days.",
+   "paras": [
+    "39"
+   ],
+   "due": "Within 3 calendar days of receipt",
+   "priority": "High",
+   "quote": "A CIC shall ingest full file and weekly incremental file, as per the data acceptance rules, and share rejection reports, if any, with the CI concerned within three (3) calendar days of their receipt."
+  },
+  {
+   "title": "Publish complaint data",
+   "plain": "Disclose complaints against the CIC and lenders on the website in the set format.",
+   "paras": [
+    "40"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A CIC shall disclose on its website, details of complaints registered against it and CIs"
+  },
+  {
+   "title": "Pay ₹100 a day for late corrections",
+   "plain": "Pay complainants ₹100 for each day a complaint stays unresolved beyond 30 days.",
+   "paras": [
+    "41(1)",
+    "41(2)"
+   ],
+   "due": "Resolve within 30 calendar days",
+   "priority": "High",
+   "quote": "Complainants shall be entitled to a compensation of ₹100 per calendar day in case their complaint is not resolved within a period of thirty (30) calendar days from the date of the initial filing of the complaint by the complainant with a CI / CIC."
+  },
+  {
+   "title": "Explain the outcome of every complaint",
+   "plain": "Tell complainants what was done, with reasons for any rejection.",
+   "paras": [
+    "41(3)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "In cases of rejection, the reasons for rejection shall also be provided by the CIC."
+  },
+  {
+   "title": "Coordinate complaints with many lenders",
+   "plain": "Coordinate complaints involving several lenders and tell everyone the total delay and compensation.",
+   "paras": [
+    "41(2)",
+    "41(3)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The CIC shall coordinate with all the CIs concerned and furnish the complainant with a comprehensive resolution of the grievance."
+  },
+  {
+   "title": "Collect payout details and pay in 5 days",
+   "plain": "Take bank or UPI details in complaint forms and pay compensation within five working days.",
+   "paras": [
+    "41(5)",
+    "41(6)"
+   ],
+   "due": "Within 5 working days of resolution",
+   "priority": "High",
+   "quote": "The compensation amount shall be credited to the bank account of the complainant within five working days of the resolution of the complaint."
+  },
+  {
+   "title": "Share complaint follow-up on request",
+   "plain": "Share the action taken and lender correspondence with the complainant if asked.",
+   "paras": [
+    "42"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "A CIC shall share with the complainant, if the latter desires, the details of action taken with respect to their complaint, the relevant correspondences / follow-up done with the Cis and the reply received from Cis."
+  },
+  {
+   "title": "Follow the Ombudsman rules",
+   "plain": "Follow the Internal Ombudsman Directions and the Integrated Ombudsman Scheme where they apply.",
+   "paras": [
+    "43",
+    "44"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A CIC covered under the Reserve Bank – Integrated Ombudsman Scheme, (RB-IOS) as amended from time to time, shall comply with the directions provided under the said Scheme."
+  },
+  {
+   "title": "Follow the best practices",
+   "plain": "Keep a nodal officer, train lenders, alert on multiple enquiries, be ISO 27001 certified and have a Consumer Protection Committee.",
+   "paras": [
+    "45"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "be ISO 27001 certified for Information Security"
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under sections 11 and 37 of the Credit Information Companies (Regulation) Act, 2005, so failing to follow them can lead to action under that Act.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "A CIC pays complainants ₹100 for each calendar day beyond 30 days that a complaint stays unresolved, shared with lenders by their share of the delay.",
+   "paras": [
+    "41(1)",
+    "41(4)"
+   ]
+  },
+  {
+   "text": "Lenders that delay corrections can face penal action by the RBI under the Act, even where no compensation is due.",
+   "paras": [
+    "41(4.1)(e)"
+   ]
+  },
+  {
+   "text": "Penalties and proceedings for breaches of the repealed instructions still stand.",
+   "paras": [
+    "47"
+   ]
+  }
+ ]
+}

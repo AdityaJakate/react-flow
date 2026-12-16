@@ -1,0 +1,756 @@
+{
+ "code": "md-12975",
+ "summary": [
+  "These directions set how All India Financial Institutions sort, value and run their investment portfolio.",
+  "Every investment goes into Held to Maturity (HTM), Available for Sale (AFS) or Held for Trading (HFT) when bought. HTM is capped at 25% of total investments.",
+  "HTM is held at cost, AFS is marked to market every quarter and HFT every month, with net losses provided for and net gains ignored.",
+  "Unlisted non-government securities are capped at 10% of non-government investments, and unrated, short-term, zero coupon and low coupon corporate debt is mostly barred.",
+  "Dealing needs separate front, back and accounting functions, a broker panel with a 5% limit per broker, quarterly reconciliations and half-yearly portfolio reviews for the Board.",
+  "Investments overdue for more than 90 days become non-performing, their income stops and losses must be provided for."
+ ],
+ "whatChanged": "Updated as on September 22, 2026. An amendment of September 22, 2026 adds rules for valuing units and other instruments of infrastructure and real estate investment trusts (InvITs and REITs).",
+ "obligations": [
+  {
+   "title": "Adopt a Board-approved Investment Policy",
+   "plain": "Have a Board-approved policy covering objectives, permitted securities and derivatives, dealing authority, limits, broker dealings, risk systems, valuation and reporting.",
+   "paras": [
+    "6",
+    "15"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An AIFI shall adopt a comprehensive Investment Policy duly approved by the Board."
+  },
+  {
+   "title": "Set prudential limits in the policy",
+   "plain": "Set limits for private placements, PSU, corporate and guaranteed bonds, issuer ceilings and zero coupon bonds, and make sure private placements raise no systemic concern.",
+   "paras": [
+    "15(3)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Investment Policy shall lay down prudential limits for investment in securities including those on private placement basis, sub-limits for PSU bonds, corporate bonds, guaranteed bonds, issuer ceiling, conservative limits for Zero-Coupon Bonds (ZCBs), etc."
+  },
+  {
+   "title": "Set rating and concentration limits for corporate bonds",
+   "plain": "Set minimum ratings and limits by industry, maturity, duration and issuer for corporate bond exposure.",
+   "paras": [
+    "15(4)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The Investment Policy shall stipulate minimum ratings / quality standards and industry-wise, maturity-wise, duration-wise, issuer-wise, etc., limits, for acquiring exposure in corporate bonds & debentures to mitigate concentration risk and the risk of illiquidity."
+  },
+  {
+   "title": "Cover equity investing and build research",
+   "plain": "Spell out how equity investments are made and their risks managed, and set up an equity research team suited to your scale.",
+   "paras": [
+    "15(5)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An AIFI shall also build an adequate expertise in equity research by establishing a dedicated equity research department, as warranted by its scale of operations."
+  },
+  {
+   "title": "Let an Investment Committee decide equity investments",
+   "plain": "A Board-appointed Investment Committee decides direct investments in shares and similar products, and is accountable for them.",
+   "paras": [
+    "7",
+    "15(6)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The decision to make investment in securities shall be taken by the Investment Committee set up by the AIFI's Board."
+  },
+  {
+   "title": "Appraise investments like loans",
+   "plain": "Apply loan-level credit appraisal to every investment and check the defaulter lists from credit bureaus and CRILC.",
+   "paras": [
+    "15(7)",
+    "15(8)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "All investment proposals shall be subject to the same standards of credit appraisal as any loan proposal."
+  },
+  {
+   "title": "Rate issues internally and track issuers",
+   "plain": "Do your own credit analysis and rating even for rated issues, and track issuers' finances every quarter or half year.",
+   "paras": [
+    "15(9)",
+    "15(10)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An AIFI shall make its own internal credit analysis and assign internal rating even in respect of externally rated issues and shall not rely solely on the ratings of external credit rating agencies."
+  },
+  {
+   "title": "Hold investments only in demat form",
+   "plain": "Hold all securities, privately placed or not, only in dematerialised form.",
+   "paras": [
+    "15(12)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An AIFI shall hold its investments in securities, privately placed or otherwise, only in dematerialised form."
+  },
+  {
+   "title": "Apply the rules to subsidiaries",
+   "plain": "Apply these policy rules to your subsidiaries unless their own regulator says otherwise.",
+   "paras": [
+    "16"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The aforesaid instructions shall be applicable mutatis mutandis, to the subsidiaries established by the AIFI"
+  },
+  {
+   "title": "Classify each investment when bought",
+   "plain": "Put every investment in HTM, AFS or HFT at the time of purchase and record the decision on the investment papers.",
+   "paras": [
+    "17"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An AIFI shall decide the category of the investment at the time of acquisition and the decision shall be recorded on the relevant investment document / proposal."
+  },
+  {
+   "title": "Keep HTM within 25%",
+   "plain": "Keep HTM investments at or below 25% of total investments, leaving out equity in subsidiaries, recapitalisation bonds and long-term bonds bought under your mandate.",
+   "paras": [
+    "18",
+    "19",
+    "20"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The investments included under HTM category shall not exceed 25 per cent of the AIFI’s total investments."
+  },
+  {
+   "title": "Move HTM sale profits to capital reserve",
+   "plain": "Book profit on HTM sales in profit and loss, then move it, net of tax and statutory reserve, to the Capital Reserve Account.",
+   "paras": [
+    "21"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Profit on sale of investments in this category shall be first taken to the Profit & Loss Account, and thereafter shall be appropriated to the ‘Capital Reserve Account'."
+  },
+  {
+   "title": "Sell HFT holdings within 90 days",
+   "plain": "Securities bought to trade on short-term moves go into HFT and must be sold within 90 days.",
+   "paras": [
+    "22"
+   ],
+   "due": "Within 90 days of purchase",
+   "priority": "High",
+   "quote": "Investments classified under HFT shall be sold within 90 days."
+  },
+  {
+   "title": "Keep certain holdings in AFS",
+   "plain": "Put quoted fund units and instruments received from converting loans into AFS, along with anything not in HTM or HFT.",
+   "paras": [
+    "23"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The securities which do not fall under HTM or HFT shall be classified under ‘Available for Sale (AFS)’."
+  },
+  {
+   "title": "Shift to or from HTM only once a year",
+   "plain": "Move investments into or out of HTM only once a year with Board approval, normally at the start of the year.",
+   "paras": [
+    "8",
+    "26"
+   ],
+   "due": "Start of the accounting year",
+   "priority": "High",
+   "quote": "An AIFI shall have the freedom to shift investments to / from HTM category with the approval of the Board once a year."
+  },
+  {
+   "title": "Move fund units out of HTM after three years",
+   "plain": "Shift unquoted fund units held three years in HTM to AFS at the start of the next year, in one lot.",
+   "paras": [
+    "27"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "shall be shifted to AFS at the beginning of the next accounting year in one lot to coincide with the annual transfer of investments from HTM category."
+  },
+  {
+   "title": "Transfer between categories at the right value",
+   "plain": "Move into HTM at the lower of book or market value. Move out of HTM at cost or amortised cost and revalue at once.",
+   "paras": [
+    "28",
+    "29"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Transfer of securities from AFS / HFT category to HTM category shall be made at the lower of book value or market value."
+  },
+  {
+   "title": "Approve AFS to HFT moves",
+   "plain": "Shift from AFS to HFT only with Board, ALCO or Investment Committee approval, or the chief executive's in an emergency, ratified later.",
+   "paras": [
+    "30",
+    "32"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An AIFI shall have the freedom to shift investments from AFS to HFT with the approval of its Board / ALCO (Asset Liability Committee) / Investment Committee."
+  },
+  {
+   "title": "Do not move from HFT to AFS",
+   "plain": "Moving from HFT to AFS is barred, except when markets stop you selling within 90 days, and then only with Board, ALCO or Investment Committee approval.",
+   "paras": [
+    "31"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Shifting of investments from HFT to AFS shall not be permitted."
+  },
+  {
+   "title": "Disclose large HTM sales",
+   "plain": "If sales or transfers from HTM pass 5% of its book value at the start of the year, disclose HTM market value and any unprovided loss in the notes to accounts.",
+   "paras": [
+    "33",
+    "34"
+   ],
+   "due": "Annual accounts",
+   "priority": "Medium",
+   "quote": "the AIFI shall disclose in the ‘Notes to Accounts’ to the Financial Statements, the market value of the investments held in the HTM category and the excess of book value over market value for which provision is not made."
+  },
+  {
+   "title": "Carry HTM at cost and amortise premiums",
+   "plain": "Do not mark HTM to market. Carry it at cost and spread any premium over the remaining life.",
+   "paras": [
+    "35",
+    "36"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Investments classified under HTM category shall not be marked to market."
+  },
+  {
+   "title": "Test subsidiary and JV holdings for impairment",
+   "plain": "Provide for lasting falls in value of subsidiary and joint venture holdings, checking for defaults, restructuring, downgrades, losses or delays.",
+   "paras": [
+    "37",
+    "38"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An AIFI shall recognize and provide individually for any diminution (other than temporary) in the value of each of its investments in subsidiaries / joint ventures, which are included under HTM."
+  },
+  {
+   "title": "Get a valuer for impairment tests",
+   "plain": "When impairment needs checking for a subsidiary, joint venture or material investment, get a qualified valuer and provide for any impairment.",
+   "paras": [
+    "39"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In case impairment assessment is required for an investment in a subsidiary, joint venture, or material investments, an AIFI shall obtain a valuation of the investment by a reputed / qualified valuer and make provisions for the impairment, if any."
+  },
+  {
+   "title": "Book recapitalisation securities at fair value",
+   "plain": "Recognise recapitalisation special securities received from FY 2024-25 at fair value in HTM, and book any gap to cost in profit and loss.",
+   "paras": [
+    "40"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Any difference between the acquisition cost and fair value arrived as above shall be immediately recognised in the Profit and Loss Account."
+  },
+  {
+   "title": "Mark AFS to market every quarter",
+   "plain": "Value each AFS security at least quarterly, total gains and losses by class, provide for net losses and ignore net gains.",
+   "paras": [
+    "41",
+    "42",
+    "43"
+   ],
+   "due": "Quarterly",
+   "priority": "High",
+   "quote": "The individual securities in the AFS category shall be marked to market at quarterly or more frequent intervals."
+  },
+  {
+   "title": "Mark HFT to market every month",
+   "plain": "Value each HFT security at least monthly and provide for losses as for AFS.",
+   "paras": [
+    "44",
+    "45"
+   ],
+   "due": "Monthly",
+   "priority": "High",
+   "quote": "The individual securities shall be marked to market at monthly or at more frequent intervals and provided for as in the case of those in the AFS category."
+  },
+  {
+   "title": "Use FBIL and market prices for quoted securities",
+   "plain": "Value quoted securities at FBIL prices, or otherwise at prices from authorised exchanges and platforms and FIMMDA.",
+   "paras": [
+    "46"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The ‘market value’ for the quoted securities shall be the prices declared by the FBIL"
+  },
+  {
+   "title": "Value unquoted debt at the set mark-ups",
+   "plain": "Value government securities on FBIL yields, special bonds at 25 basis points over, rated bonds at least 50 over, and discom bonds at 50, 75 or 100 over.",
+   "paras": [
+    "47",
+    "48",
+    "49",
+    "50",
+    "51"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "For rated debentures / bonds, the mark-up shall be at least 50 basis points above the rate applicable to a Government of India security of equivalent maturity."
+  },
+  {
+   "title": "Value zero coupon bonds and preference shares",
+   "plain": "Carry zero coupon bonds at cost plus accrued discount, and value preference shares on yield with discounts of 15% and more for dividend arrears.",
+   "paras": [
+    "52",
+    "53"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The overarching principle should be that valuation shall be based on conservative assessment of cash flows and appropriate discount rates to reflect the risk."
+  },
+  {
+   "title": "Mark equity to market at least weekly",
+   "plain": "Value equity at least weekly. Value unquoted shares at break-up value from a balance sheet under 18 months old, or at ₹1 a company if none is available.",
+   "paras": [
+    "54"
+   ],
+   "due": "Weekly",
+   "priority": "High",
+   "quote": "The equity shares in the AIFI’s portfolio shall be marked to market preferably on a daily basis, but at least on a weekly basis."
+  },
+  {
+   "title": "Value fund units, CP and ARC receipts",
+   "plain": "Value mutual fund units on repurchase price or NAV, commercial paper at carrying cost, and ARC receipts at the lower of redemption value and net book value.",
+   "paras": [
+    "55",
+    "56",
+    "57"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Commercial Paper shall be valued at the carrying cost."
+  },
+  {
+   "title": "Value AIF holdings",
+   "plain": "Mark quoted AIF holdings at least weekly. Value unquoted AIF units at NAV at least quarterly, using audited results once a year, or ₹1 if no statements for 18 months.",
+   "paras": [
+    "58"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The quoted equity shares / bonds / units of Category I and II AIFs shall be marked to market preferably on a daily basis, but at least on a weekly basis."
+  },
+  {
+   "title": "Value InvIT and REIT units",
+   "plain": "Value quoted InvIT and REIT instruments as quoted securities, and unquoted units at disclosed NAV, or ₹1 when NAV is not disclosed as SEBI requires.",
+   "paras": [
+    "58A",
+    "58B"
+   ],
+   "due": "From September 22, 2026",
+   "priority": "Medium",
+   "quote": "Quoted securities issued by InvITs and units of InvITs shall be valued mutatis mutandis as per instructions given in these Directions for quoted securities."
+  },
+  {
+   "title": "Value instruments from loan conversions",
+   "plain": "Value converted equity at market or break-up value, or ₹1 if NPA and unquoted, and never offset its losses against other gains.",
+   "paras": [
+    "59"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Depreciation on the instruments acquired by way of conversion, whether classified as standard or NPA, shall not be offset against the appreciation in any other securities held under the AFS category."
+  },
+  {
+   "title": "Deal in government securities through SGL",
+   "plain": "Trade government securities through SGL or CSGL accounts on delivery versus payment, and follow the RBI rules for when-issued, value free transfer, STRIPS and repo.",
+   "paras": [
+    "61",
+    "62",
+    "63",
+    "64",
+    "65"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Transactions in Government Securities shall be undertaken through SGL / CSGL account, under the Delivery Versus Payment System, in accordance with the guidelines issued by the RBI."
+  },
+  {
+   "title": "Book government securities deals the same day",
+   "plain": "Reflect every repo or outright deal in the investment account the same day, using settlement date accounting.",
+   "paras": [
+    "67",
+    "68"
+   ],
+   "due": "Same day",
+   "priority": "Medium",
+   "quote": "All the transactions put through by an AIFI, either repo transaction or on outright basis shall be reflected on the same day in its investment account."
+  },
+  {
+   "title": "Invest only in listed non-government debt",
+   "plain": "Invest only in listed non-government debt of SEBI-compliant companies, apart from the set exceptions.",
+   "paras": [
+    "70"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An AIFI shall invest only in listed non-government debt securities of companies which comply with the requirements of the SEBI"
+  },
+  {
+   "title": "Keep unlisted non-government debt within 10%",
+   "plain": "Keep unlisted non-government securities at or below 10% of non-government investments as at last March 31, with 10% more allowed for infrastructure securitisation and ARC bonds.",
+   "paras": [
+    "71",
+    "72",
+    "73",
+    "74",
+    "75"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The total investment in the unlisted non-Government securities shall not exceed 10 per cent of the AIFI’s total investment in non-government securities as on March 31 (June 30 in case of National Housing Bank) of the previous year."
+  },
+  {
+   "title": "Stop new investments after a breach",
+   "plain": "If unlisted holdings pass 10%, make no further non-government or unrated infrastructure bond investments until back within the limit.",
+   "paras": [
+    "71"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "the AIFI shall not be allowed to make further investments in non-government securities (both primary and secondary market) as also in unrated bonds issued by companies engaged in infrastructure activities till such time the AIFI’s investment in unlisted non-government securities comes within the limit of 10 per cent."
+  },
+  {
+   "title": "Avoid barred corporate debt",
+   "plain": "Do not buy non-government debt under one year, corporate zero coupon bonds without a sinking fund, or low coupon bonds.",
+   "paras": [
+    "76",
+    "77",
+    "78"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An AIFI shall not invest in non-government securities of original maturity of less than one-year."
+  },
+  {
+   "title": "Avoid unrated debt",
+   "plain": "Do not invest in unrated debt, except infrastructure bonds within the 10% unlisted limit. Otherwise buy only investment grade debt.",
+   "paras": [
+    "79",
+    "88"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An AIFI shall not invest in unrated debt securities."
+  },
+  {
+   "title": "Report and settle corporate bond trades",
+   "plain": "Report OTC corporate bond and securitised debt trades within 15 minutes on an exchange and settle them through a clearing corporation.",
+   "paras": [
+    "84",
+    "85"
+   ],
+   "due": "Within 15 minutes of the trade",
+   "priority": "Medium",
+   "quote": "All the secondary market OTC trades in corporate bonds and securitised debt instruments shall be reported within fifteen minutes of the trade on any of the stock exchanges (NSE, BSE, and MCX-SX) regulated by SEBI."
+  },
+  {
+   "title": "Do due diligence on non-government securities",
+   "plain": "Carry out due diligence and make sure the funds raised do not finance purposes RBI bars.",
+   "paras": [
+    "86",
+    "87"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An AIFI shall undertake usual due diligence in respect of investments in non- Government securities."
+  },
+  {
+   "title": "File offer documents with credit bureaus",
+   "plain": "File all offer documents with every credit information company, and report any default on privately placed debt to them.",
+   "paras": [
+    "89"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The investing AIFI shall file a copy of all offer documents with all Credit Information Companies (CICs)"
+  },
+  {
+   "title": "Board to manage and review debt investment risk",
+   "plain": "The Board makes sure risk systems for debt investments exist, and reviews turnover, limits, compliance, rating changes and non-performing investments every quarter.",
+   "paras": [
+    "9",
+    "10",
+    "90",
+    "91"
+   ],
+   "due": "Quarterly",
+   "priority": "High",
+   "quote": "The Board shall review the following aspects of investment in debt securities at least on a quarterly basis"
+  },
+  {
+   "title": "Separate dealing functions",
+   "plain": "Keep trading, settlement, monitoring and accounting separate, and keep your own and clients' back offices apart.",
+   "paras": [
+    "92(1)",
+    "92(2)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "There shall be a clear functional separation of (a) trading, (b) settlement, (c) monitoring and control, and (d) accounting."
+  },
+  {
+   "title": "Use numbered deal slips and confirmations",
+   "plain": "Prepare a numbered deal slip for every deal, send it to the back office at once, and confirm with the counterparty in writing.",
+   "paras": [
+    "92(3)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "For every transaction entered into, the trading desk shall prepare a deal slip"
+  },
+  {
+   "title": "Reconcile the investment book every quarter",
+   "plain": "Reconcile the investment book at least each quarter, and government securities balances with the Public Debt Office each quarter or more often.",
+   "paras": [
+    "92(4)",
+    "92(7)"
+   ],
+   "due": "Quarterly",
+   "priority": "High",
+   "quote": "Balances of Government Securities as per the AIFI's books shall be reconciled at quarterly intervals with the balances in the books of Public Debt Office (PDO), Mumbai."
+  },
+  {
+   "title": "Follow the FIMMDA code",
+   "plain": "Follow the FIMMDA code of conduct for government securities trades on NDS-OM and over the counter.",
+   "paras": [
+    "92(5)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "An AIFI shall adhere to the FIMMDA code of conduct while executing trades in Government Securities on NDS-OM and in the OTC market."
+  },
+  {
+   "title": "Keep stockbroker directors out of decisions",
+   "plain": "Make sure stockbrokers on the Board play no part in the Investment Committee or share investment decisions.",
+   "paras": [
+    "92(8)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An AIFI shall ensure that the stockbrokers as directors on its Board or in any other capacity, do not involve themselves in any manner with the Investment Committee or in the decisions about making investments in shares, etc., or advances against shares."
+  },
+  {
+   "title": "Report deals to top management weekly",
+   "plain": "Report securities deals, SGL bounces and a review of investment activity to top management every week.",
+   "paras": [
+    "92(9)"
+   ],
+   "due": "Weekly",
+   "priority": "Medium",
+   "quote": "An AIFI shall put in place a system to report to the Top Management, on a weekly basis, the details of transactions in securities, details of bouncing of SGL, and a review of investment transactions undertaken during the period."
+  },
+  {
+   "title": "Limit brokers to bringing parties together",
+   "plain": "Brokers only bring parties together, play no part in settlement, and never handle deals with banks or other AIFIs through their accounts.",
+   "paras": [
+    "93",
+    "96"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An AIFI engaging services of brokers shall ensure that the role of the broker shall be restricted to that of bringing the two parties to the deal together."
+  },
+  {
+   "title": "Check broker notes and brokerage",
+   "plain": "Show brokerage in the approval note, and check the broker note names the counterparty and deal time matching the deal ticket.",
+   "paras": [
+    "94",
+    "95"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Its back-office shall ensure that the deal time on the broker note and the deal ticket is the same."
+  },
+  {
+   "title": "Do not deal in physical government securities through brokers",
+   "plain": "Never transact government securities in physical form with a broker.",
+   "paras": [
+    "97"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "An AIFI shall not transact in Government Securities in physical form with any broker."
+  },
+  {
+   "title": "Keep a reviewed broker panel",
+   "plain": "Keep a top-management approved broker panel, review it every year, and record deals and brokerage per broker.",
+   "paras": [
+    "98"
+   ],
+   "due": "Yearly",
+   "priority": "Medium",
+   "quote": "An AIFI shall, with the approval of its Top Management, prepare a panel of approved brokers which shall be reviewed annually or more often if so warranted."
+  },
+  {
+   "title": "Cap business per broker at 5%",
+   "plain": "Keep each broker to 5% of all brokered deals in a year. Record the reasons for any breach and tell the Board afterwards.",
+   "paras": [
+    "11",
+    "99"
+   ],
+   "due": "Yearly",
+   "priority": "High",
+   "quote": "The aggregate upper contract limit for each of the approved brokers shall be restricted to a limit of 5 per cent of total transactions (both purchase and sales) entered into by an AIFI through all brokers during a year."
+  },
+  {
+   "title": "Review the portfolio every half year",
+   "plain": "Review the portfolio as on March 31 and September 30 and put it to the Board by end-May and end-November.",
+   "paras": [
+    "12",
+    "101(1)"
+   ],
+   "due": "By end-May and end-November",
+   "priority": "High",
+   "quote": "An AIFI shall undertake a half-yearly review of its investment portfolio as on March 31 and September 30, and place the same before its Board within two months by end-May and end-November."
+  },
+  {
+   "title": "Send the review to RBI",
+   "plain": "Send a copy of the half-yearly review to RBI's Department of Supervision by June 15 and December 15.",
+   "paras": [
+    "101(2)"
+   ],
+   "due": "By June 15 and December 15",
+   "priority": "High",
+   "quote": "A copy of the review report put up to the AIFI’s Board, shall be forwarded to the concerned office of Department of Supervision (DoS) by June 15 and December 15 (October 15 and March 15 for National Housing Bank), every year."
+  },
+  {
+   "title": "Audit treasury and broker deals every month",
+   "plain": "Have treasury and broker deals audited concurrently and report the results to the Chairman or MD every month.",
+   "paras": [
+    "101(3)",
+    "101(4)"
+   ],
+   "due": "Monthly",
+   "priority": "High",
+   "quote": "Treasury transactions shall be separately subjected to concurrent audit by internal auditors and the results of their audit shall be placed before the Chairman / Managing Director (MD) of the AIFI once every month."
+  },
+  {
+   "title": "Audit Committee to review capital market exposure",
+   "plain": "The Audit Committee reviews capital market exposure at every meeting, oversees share investments and keeps the Board informed.",
+   "paras": [
+    "13",
+    "14",
+    "101(6)",
+    "101(7)"
+   ],
+   "due": "Every Audit Committee meeting",
+   "priority": "High",
+   "quote": "The ACB shall review in every meeting the total fund based and non-fund based capital market exposure of the AIFI"
+  },
+  {
+   "title": "Get auditor certificates on compliance",
+   "plain": "Have statutory auditors certify compliance in key areas and send the certificate to RBI's regional supervision office.",
+   "paras": [
+    "101(8)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The AIFI shall get compliance in key areas certified by its statutory auditors and furnish such audit certificate to the Regional Office of DoS, RBI under whose jurisdiction the Head Office of the AIFI falls."
+  },
+  {
+   "title": "Submit the certified reconciliation each year",
+   "plain": "Send an auditor-certified reconciliation of investments to RBI's regional supervision office within a month of the year end.",
+   "paras": [
+    "101(9)"
+   ],
+   "due": "Within one month of year end",
+   "priority": "High",
+   "quote": "The statement shall be submitted to the Regional Office of the DoS, RBI under whose jurisdiction the AIFI’s Head Office is located, within one month from the close of the financial year."
+  },
+  {
+   "title": "Recognise investment income correctly",
+   "plain": "Book income on accrual only for regularly serviced guaranteed and fixed-rate securities and declared dividends, and on cash for mutual fund units.",
+   "paras": [
+    "102",
+    "103"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Income from units of mutual funds shall be recognised on cash basis."
+  },
+  {
+   "title": "Expense broken period interest",
+   "plain": "Treat broken period interest paid on government securities as an expense, not part of cost.",
+   "paras": [
+    "104"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "An AIFI shall not capitalise the broken period interest paid to the seller as part of cost and treat it as an item of expenditure under Profit & Loss Account in respect of investments in government securities."
+  },
+  {
+   "title": "Use the Investment Reserve Account correctly",
+   "plain": "Move excess AFS and HFT provisions to the Investment Reserve Account, draw on it only below the line, and never use it for dividends.",
+   "paras": [
+    "105",
+    "107",
+    "109"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The amount drawn down from the IRA shall not be available to the AIFI for payment of dividend."
+  },
+  {
+   "title": "Classify and provide for non-performing investments",
+   "plain": "Treat investments overdue past 90 days as non-performing, stop booking income, provide for losses and do not offset them against other gains.",
+   "paras": [
+    "110",
+    "111",
+    "112",
+    "113"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An AIFI shall not set-off the depreciation requirement in respect of these non-performing securities against the appreciation in respect of other performing securities."
+  },
+  {
+   "title": "Link investment and loan status by issuer",
+   "plain": "If any loan to an issuer is NPA, treat its securities as non-performing too, and the reverse.",
+   "paras": [
+    "114",
+    "115",
+    "116"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "If any credit facility availed by the issuer is NPA in the books of the AIFI, investment in any of the securities, including preference shares issued by the same issuer shall also be treated as NPI and vice versa."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under section 45L of the RBI Act, 1934, so failing to follow them can lead to action under that Act. They do not set out a separate penalty.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "Penalties and proceedings for breaches of the repealed instructions still stand.",
+   "paras": [
+    "118"
+   ]
+  }
+ ]
+}

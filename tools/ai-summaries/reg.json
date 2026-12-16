@@ -1,0 +1,290 @@
+{
+ "code": "reg",
+ "summary": [
+  "These directions sort NBFCs into Base, Middle, Upper and Top layers and set registration, net owned fund and exemption rules.",
+  "Non-deposit NBFCs move to the Middle Layer at ₹1,000 crore of assets, counting all NBFCs in a group together; deposit takers and some types are always Middle Layer or above.",
+  "The Upper Layer covers NBFCs with assets of ₹1,00,000 crore and above, which get 24 months to comply and stay there for at least five years.",
+  "Lending and investment, microfinance and factoring NBFCs need ₹10 crore of net owned funds by March 31, 2027.",
+  "From July 1, 2026, NBFCs without public funds or customer interface and under ₹1,000 crore need no registration, and existing ones may apply to deregister by December 31, 2026.",
+  "New investors from jurisdictions FATF flags must stay below 20 per cent of voting power."
+ ],
+ "whatChanged": "Updated as on July 1, 2026: NBFCs with no public funds and no customer interface and assets under ₹1,000 crore are exempt from registration from July 1, 2026, and existing ones may apply to deregister by December 31, 2026 (paragraphs 38A and 65A). A June 24, 2026 amendment defines the Upper Layer as NBFCs with assets of ₹1,00,000 crore and above, removes the older Upper Layer scoring paragraphs, and adds paragraph 36A for NBFCs in a scheduled bank's group.",
+ "obligations": [
+  {
+   "title": "Count all group NBFCs together for the Middle Layer test",
+   "plain": "If the group's NBFCs together hold ₹1,000 crore or more, lending, microfinance, factoring and mortgage guarantee NBFCs in it follow Middle Layer rules.",
+   "paras": [
+    "17",
+    "18"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "If the consolidated asset (consolidation as per paragraph 17 above) size of the NBFCs in the Group is ₹1000 crore and above, then each NBFC-ICC, NBFC-MFI, NBFC-Factor and MGC lying in the Group shall be classified as an NBFC in the Middle Layer and consequently, regulations as applicable to the Middle Layer shall be applicable to them."
+  },
+  {
+   "title": "Get group asset size certified each year",
+   "plain": "Have statutory auditors certify the March 31 asset size of all group NBFCs and send it to RBI's Department of Supervision.",
+   "paras": [
+    "20"
+   ],
+   "due": "Annually",
+   "priority": "Medium",
+   "quote": "Statutory Auditors are required to certify the asset size (as on March 31) of all the NBFCs in the Group every year."
+  },
+  {
+   "title": "Follow Middle Layer rules once assets reach ₹1,000 crore",
+   "plain": "This applies from the date the size is reached, not the next balance sheet.",
+   "paras": [
+    "22"
+   ],
+   "due": "On reaching threshold",
+   "priority": "High",
+   "quote": "All such non-deposit taking NBFCs shall comply with the regulations / directions issued to NBFCs-ML from time to time, as and when they attain an asset size of ₹1,000 crore, irrespective of the date on which such size is attained."
+  },
+  {
+   "title": "Keep Middle Layer compliance after a temporary dip",
+   "plain": "Continue until the next audited balance sheet and RBI's specific dispensation.",
+   "paras": [
+    "23"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "In such a case the NBFC shall continue to meet the reporting requirements and shall comply with the extant directions as applicable to NBFC-ML, till the submission of its next audited balance sheet to the Reserve Bank and a specific dispensation from the Reserve Bank in this regard."
+  },
+  {
+   "title": "Upper Layer: adopt a Board policy and plan within three months",
+   "plain": "Put a Board-approved policy and implementation plan in place after RBI advises the classification.",
+   "paras": [
+    "27(1)"
+   ],
+   "due": "Within 3 months of RBI advice",
+   "priority": "High",
+   "quote": "Within three months of being advised by the Reserve Bank regarding its inclusion in the NBFC-UL, the NBFC shall put in place a Board approved policy for adoption of the enhanced regulatory framework and chart out an implementation plan for adhering to the new set of regulations."
+  },
+  {
+   "title": "Upper Layer: meet the enhanced rules within 24 months",
+   "plain": "The three months for the plan count within the 24 months.",
+   "paras": [
+    "27(2)"
+   ],
+   "due": "Within 24 months of RBI advice",
+   "priority": "High",
+   "quote": "The Board shall ensure that the stipulations prescribed for the NBFC-UL are adhered to within a maximum time-period of 24 months from the date of advice regarding classification as an NBFC-UL from the Reserve Bank."
+  },
+  {
+   "title": "Upper Layer: submit the Board-approved roadmap to RBI",
+   "plain": "RBI reviews it in supervision.",
+   "paras": [
+    "27(3)"
+   ],
+   "due": "After Board approval",
+   "priority": "Medium",
+   "quote": "The roadmap as approved by the Board towards implementation of the enhanced regulatory requirement shall be submitted to the Reserve Bank and shall be subject to supervisory review."
+  },
+  {
+   "title": "Upper Layer: stay under the enhanced rules for five years",
+   "plain": "Leave earlier only through a voluntary, Board-approved strategic scale-down, not because of financial stress.",
+   "paras": [
+    "28",
+    "29"
+   ],
+   "due": "5 years from classification",
+   "priority": "Medium",
+   "quote": "Once an NBFC is categorised as NBFC-UL, it shall be subject to enhanced regulatory requirement, at least for a period of five years from its classification in the layer"
+  },
+  {
+   "title": "NBFCs in a scheduled bank group follow the bank's rules on shared businesses",
+   "plain": "Where the NBFC and its parent bank run the same business, follow the bank's undertaking of financial services directions, whatever the NBFC's layer.",
+   "paras": [
+    "36A"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "These provisions are applicable to the NBFCs which are Group entities of Scheduled Commercial Banks, irrespective of their layer-wise classification as per the provisions of these Directions."
+  },
+  {
+   "title": "Register if financial business is the principal business",
+   "plain": "A company is an NBFC when financial assets are over 50 per cent of total assets and financial income over 50 per cent of gross income.",
+   "paras": [
+    "37",
+    "38"
+   ],
+   "due": "Before starting business",
+   "priority": "High",
+   "quote": "Any company which carries on the business of a non-banking financial institution as its principal business as defined in section 45I(c) read with section 45I(f) of the RBI Act, 1934 shall be treated as an NBFC and would be requiring registration under Section 45IA of the Act."
+  },
+  {
+   "title": "Apply to deregister by December 31, 2026 if eligible",
+   "plain": "NBFCs with no public funds, no customer interface and under ₹1,000 crore may apply through PRAVAAH with the listed documents.",
+   "paras": [
+    "38A(1)",
+    "38A(2)"
+   ],
+   "due": "By December 31, 2026",
+   "priority": "High",
+   "quote": "Existing 'NBFCs not availing public funds and not having any customer interface', including those holding Certificate of Registration as 'Type I NBFC', and fulfilling the prescribed criteria for exemption, may apply to the Reserve Bank, for deregistration, within a period of six months i.e., by December 31, 2026."
+  },
+  {
+   "title": "Register as Type I when group unregistered entities reach ₹1,000 crore",
+   "plain": "Add up all unregistered Type I NBFCs in the group.",
+   "paras": [
+    "38A(1)"
+   ],
+   "due": "On reaching threshold",
+   "priority": "High",
+   "quote": "If the aggregate asset size is ₹1,000 crore or above, all 'Unregistered Type I NBFCs' in the Group are required to be registered as 'Type I NBFC' and shall be subject to applicable instructions issued by the Reserve Bank."
+  },
+  {
+   "title": "Auditors report breaches of the exemption conditions",
+   "plain": "Statutory auditors of unregistered Type I NBFCs send an exception report to RBI.",
+   "paras": [
+    "38A(4)"
+   ],
+   "due": "As it happens",
+   "priority": "High",
+   "quote": "The Statutory Auditors of the 'Unregistered Type I NBFC' shall submit an Exception Report to the Reserve Bank in case of violation of conditions on public funds or customer interface or any other condition for the exemption."
+  },
+  {
+   "title": "Register as Type I NBFC at ₹1,000 crore or more",
+   "plain": "NBFCs with no public funds or customer interface at this size apply through PRAVAAH.",
+   "paras": [
+    "38A(5)"
+   ],
+   "due": "On reaching threshold",
+   "priority": "High",
+   "quote": "'NBFCs not availing public funds and not having any customer interface' and having asset size of ₹1,000 crore or more, shall apply for registration as 'Type I NBFC'"
+  },
+  {
+   "title": "Type I NBFCs: disclose no public funds or customer interface",
+   "plain": "State it in the notes to accounts each year; auditors report any breach to RBI.",
+   "paras": [
+    "38A(6)"
+   ],
+   "due": "Annually",
+   "priority": "Medium",
+   "quote": "Type I NBFCs shall disclose in the Notes to Accounts to their financial statements that the company did not avail public funds and also did not have customer interface during the year."
+  },
+  {
+   "title": "Seek Type II registration before taking public funds or customers",
+   "plain": "Any of these NBFCs that wants public funds or a customer interface must register as Type II.",
+   "paras": [
+    "38A(8)"
+   ],
+   "due": "Before change",
+   "priority": "High",
+   "quote": "For abundant clarity, it is reiterated that in case any of these NBFCs intends to access public funds and/ or have customer interface, it shall invariably seek registration as 'Type II NBFC'."
+  },
+  {
+   "title": "Unregistered Type I NBFCs: no overseas non-financial investment",
+   "plain": "Overseas financial sector investment needs registration and RBI's prior approval.",
+   "paras": [
+    "38A(9)"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "Further, the 'Unregistered Type I NBFC' shall not undertake overseas investment in non financial sector."
+  },
+  {
+   "title": "Reach ₹10 crore net owned funds by March 31, 2027",
+   "plain": "Lending and investment, microfinance and factoring NBFCs follow the glide path; those that miss it cannot keep their registration.",
+   "paras": [
+    "39",
+    "42",
+    "43"
+   ],
+   "due": "By March 31, 2027",
+   "priority": "High",
+   "quote": "The following glide path is provided for the existing NBFCs, viz., NBFC-ICC, NBFC-MFI (without distinction in the NOF requirement for NBFCs registered in the North East Region) and NBFC-Factor to achieve the NOF of ₹10 crore"
+  },
+  {
+   "title": "Keep the net owned funds set for the NBFC type",
+   "plain": "Peer to peer, account aggregator and Type I NBFCs need ₹2 crore; infrastructure finance and debt fund NBFCs need ₹300 crore.",
+   "paras": [
+    "40",
+    "41"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "For NBFC-IFC and IDF-NBFC, the NOF shall be ₹300 crore."
+  },
+  {
+   "title": "Deduct group investments made through AIFs when computing net owned funds",
+   "plain": "Treat investments through an AIF funded 50 per cent or more by the NBFC like direct group investments.",
+   "paras": [
+    "45",
+    "46"
+   ],
+   "due": "Each computation",
+   "priority": "Medium",
+   "quote": "In the context of arriving at the NOF figure, investment made by the NBFC in entities of the same group, either directly or indirectly, through an Alternative Investment Fund (AIF), shall be treated alike, provided the funds in the AIF (in company form) have come from NBFC to the extent of 50 per cent or more; or where the beneficial owner in the case of AIF (in trust form) is the NBFC and 50 per cent of the funds in the trust have come from the NBFC."
+  },
+  {
+   "title": "Keep new investors from FATF-flagged jurisdictions below 20 per cent",
+   "plain": "They must not gain significant influence; existing investors may continue.",
+   "paras": [
+    "47",
+    "48"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "In other words, fresh investors (directly or indirectly) from such jurisdictions in aggregate should be less than the threshold of 20 per cent of the voting power (including potential voting power) of the NBFC."
+  },
+  {
+   "title": "Unregistered Type I NBFCs: pass a Board resolution each year",
+   "plain": "Resolve at the start of each year not to take public funds or have customer interface.",
+   "paras": [
+    "65A"
+   ],
+   "due": "Start of each financial year",
+   "priority": "High",
+   "quote": "It passes an annual Board Resolution at the beginning of the financial year that the company will not avail public funds and will also not have customer interface during the year"
+  },
+  {
+   "title": "Unregistered Type I NBFCs: disclose the status in accounts",
+   "plain": "State it is an unregistered Type I NBFC and its public funds and customer interface status.",
+   "paras": [
+    "65A"
+   ],
+   "due": "Annually",
+   "priority": "Medium",
+   "quote": "It discloses in its Notes to Accounts to the financial statements that it is an 'Unregistered Type I NBFC' as defined in these Directions, along with the status of public funds and customer interface."
+  },
+  {
+   "title": "Follow RBI's supervisory reporting requirements",
+   "plain": "All NBFCs report as the Department of Supervision prescribes.",
+   "paras": [
+    "68"
+   ],
+   "due": "As prescribed",
+   "priority": "Medium",
+   "quote": "The reporting requirements as prescribed by Department of Supervision of the Reserve Bank shall be adhered to by all NBFCs"
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under sections 45JA, 45K, 45L, 45M and 45NC of the Reserve Bank of India Act, 1934, the Factoring Regulation Act, 2011 and the National Housing Bank Act, 1987, so failing to follow them can lead to action under those laws.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "NBFCs that do not reach the required net owned funds in time are not eligible to hold a certificate of registration.",
+   "paras": [
+    "43"
+   ]
+  },
+  {
+   "text": "RBI treats any breach by an unregistered Type I NBFC seriously; it invites penal action under the Reserve Bank of India Act, 1934, and RBI can act under Chapter V of that Act.",
+   "paras": [
+    "38A(10)"
+   ]
+  },
+  {
+   "text": "Penalties already incurred under the repealed instructions still stand and can be imposed as if they had not been repealed.",
+   "paras": [
+    "70"
+   ]
+  }
+ ],
+ "keepSummary": true
+}

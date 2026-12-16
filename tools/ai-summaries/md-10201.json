@@ -1,0 +1,428 @@
+{
+ "code": "md-10201",
+ "summary": [
+  "This direction tells AD Category I banks how to handle payments for imports of goods and services into India under FEMA and the Foreign Trade Policy.",
+  "Import payments should normally be settled within six months of shipment, and banks may extend this up to three years for disputes or money trouble within set limits.",
+  "Advance payments are allowed without a ceiling, but above set amounts the bank needs a guarantee or standby letter of credit, with special rules for aircraft, ships and rough diamonds.",
+  "Banks must get evidence of import, track every outward remittance in IDPMS, follow up with importers who do not submit it, and keep the documents for a year.",
+  "It sets rules for gold, silver and other precious metals, import factoring, online payment gateways, and merchanting trade that must finish within nine months.",
+  "Small IDPMS entries of ₹10 lakh or less can be closed on the importer's declaration, and banks may not levy penal charges for delays."
+ ],
+ "whatChanged": "Updated on January 12, 2026: guarantees issued by AD banks now follow the Foreign Exchange Management (Guarantees) Regulations, 2026. Changes on October 01, 2025 limited foreign exchange outlay in merchanting trade to six months and set a simpler way to close small IDPMS entries.",
+ "obligations": [
+  {
+   "title": "Make sure imports follow the trade policy and FEMA rules",
+   "plain": "AD banks must ensure every import is in line with the Foreign Trade Policy, the current account rules and RBI's directions.",
+   "paras": [
+    "I(i)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Authorised Dealer Category – I (AD Category – I) banks should ensure that the imports into India are in conformity with the Foreign Trade Policy in force and Foreign Exchange Management (Current Account Transactions) Rules, 2000 framed by the Government of India vide Notification No. G.S.R.381 (E) dated May 3, 2000 and the Directions issued by Reserve Bank under Foreign Exchange Management Act, 1999 from time to time."
+  },
+  {
+   "title": "Route references to RBI through the compliance head",
+   "plain": "Any reference to RBI goes first to the regional office for the applicant's area, through the bank's compliance head.",
+   "paras": [
+    "I(v)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Such references should be routed through the Compliance Head of the AD bank."
+  },
+  {
+   "title": "Follow KYC rules in all import dealings",
+   "plain": "AD banks must follow RBI's Know Your Customer guidelines in every import transaction.",
+   "paras": [
+    "B.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "AD Category – I banks may particularly note to adhere to \"Know Your Customer\" (KYC) guidelines issued by Reserve Bank (Department of Banking Regulation) in all their dealings."
+  },
+  {
+   "title": "Allow import payments only for genuine trade",
+   "plain": "Banks may send import payments once the importer gives all details and the deal is genuine trade.",
+   "paras": [
+    "B.2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "AD Category I Banks may allow remittance for making payments for imports into India, after ensuring that all the requisite details are made available by the importer and the remittance is for bona fide trade transactions as per applicable laws in force."
+  },
+  {
+   "title": "Check the licence for negative list goods",
+   "plain": "For goods that need a licence, the bank must see the exchange control copy and make sure its conditions are met.",
+   "paras": [
+    "B.3"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "While opening letters of credit, the ‘For Exchange Control purposes’ copy of the licence should be called for and adherence to special conditions, if any, attached to such licences should be ensured."
+  },
+  {
+   "title": "Upload all outstanding import remittances to IDPMS",
+   "plain": "All import remittances outstanding on IDPMS's notified date must be uploaded to the system.",
+   "paras": [
+    "B.4(ii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "AD bank should ensure that all import remittances outstanding on the notified date of IDPMS are uploaded in IDPMS."
+  },
+  {
+   "title": "Settle import payments within six months of shipment",
+   "plain": "Import payments should be completed within six months of shipment, unless amounts are held back as a performance guarantee.",
+   "paras": [
+    "B.5.1(i)"
+   ],
+   "due": "Within 6 months of shipment",
+   "priority": "High",
+   "quote": "In terms of the extant regulations, remittances against imports should be completed not later than six months from the date of shipment, except in cases where amounts are withheld towards guarantee of performance, etc."
+  },
+  {
+   "title": "Extend settlement time six months at a time, up to three years",
+   "plain": "Banks may give six-month extensions, up to three years in all, for disputes, money trouble or a suit against the seller.",
+   "paras": [
+    "B.5.4(i)"
+   ],
+   "due": "Up to 3 years from shipment",
+   "priority": "Medium",
+   "quote": "AD Category – I banks can consider granting extension of time for settlement of import dues up to a period of six months at a time (maximum up to the period of three years) irrespective of the invoice value for delays on account of disputes about quantity or quality or non-fulfilment of terms of contract"
+  },
+  {
+   "title": "Give no extension on imports under investigation",
+   "plain": "An extension cannot be given where the import is under investigation by the Enforcement Directorate, CBI or another agency.",
+   "paras": [
+    "B.5.4(ii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The import transactions covered by the invoices are not under investigation by Directorate of Enforcement / Central Bureau of Investigation or other investigating agencies"
+  },
+  {
+   "title": "Check conditions before third party import payments",
+   "plain": "Before paying a third party, the bank must be satisfied the deal is genuine and consider the FATF statement.",
+   "paras": [
+    "B.7"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "AD bank should be satisfied with the bonafides of the transactions and should consider the Financial Action Task Force (FATF) Statement before handling the transactions"
+  },
+  {
+   "title": "Get a guarantee for advances above USD 200,000",
+   "plain": "Advance payments for goods above USD 200,000 need a standby letter of credit or guarantee from an international bank of repute.",
+   "paras": [
+    "C.1.1(i)(a)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "If the amount of advance remittance exceeds USD 200,000 or its equivalent, an unconditional, irrevocable standby Letter of Credit or a guarantee from an international bank of repute situated outside India or a guarantee of an AD Category – I bank in India, if such a guarantee is issued against the counter-guarantee of an international bank of repute situated outside India, is obtained."
+  },
+  {
+   "title": "Waive the guarantee only up to USD 5 million",
+   "plain": "For importers with a good record, banks may skip the guarantee for advances up to USD 5,000,000 under a Board policy.",
+   "paras": [
+    "C.1.1(i)(b)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "the requirement of the bank guarantee / standby Letter of Credit may not be insisted upon for advance remittances up to USD 5,000,000 (US Dollar five million)."
+  },
+  {
+   "title": "Create an ORM for every advance remittance",
+   "plain": "Banks must create an Outward Remittance Message in IDPMS for every advance import payment.",
+   "paras": [
+    "C.1.1(ii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "and AD banks are required to create Outward Remittance Message (ORM) for all such outward remittances in IDPMS & follow other extant IDPMS guidelines."
+  },
+  {
+   "title": "Pay rough diamond advances only to the mining company",
+   "plain": "Advances for rough diamonds must follow the sale contract and go straight to the mining company's account.",
+   "paras": [
+    "C.1.2(a)(iv)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Advance payments should be made strictly as per the terms of the sale contract and should be made directly to the account of the company concerned, that is, to the ultimate beneficiary and not through numbered accounts or otherwise"
+  },
+  {
+   "title": "Block payments for conflict diamonds",
+   "plain": "Banks must take care that no remittance pays for conflict diamonds.",
+   "paras": [
+    "C.1.2(a)(v)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Further, due caution may be exercised to ensure that remittance is not permitted for import of conflict diamonds (Kimberly Certification)."
+  },
+  {
+   "title": "Get aircraft imports done within six months",
+   "plain": "For aircraft advances, goods must arrive within six months, or three years for capital goods, with proof within fifteen days after.",
+   "paras": [
+    "C.1.3.3(v)"
+   ],
+   "due": "Within 6 months of remittance (3 years for capital goods)",
+   "priority": "High",
+   "quote": "Physical import of goods into India is made within six months (three years in case of capital goods) from the date of remittance and the importer gives an undertaking to furnish documentary evidence of import within fifteen days from the close of the relevant period."
+  },
+  {
+   "title": "Bring back aircraft advances if the import fails",
+   "plain": "If the aircraft or aviation goods are not imported, the advance must come back to India at once.",
+   "paras": [
+    "C.1.3.3(vii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "In the event of non-import of aircraft and aviation sector related products, AD Category - I bank should ensure that the amount of advance remittance is immediately repatriated to India."
+  },
+  {
+   "title": "Get a guarantee for service advances above USD 500,000",
+   "plain": "Advance payments for services above USD 500,000 need a guarantee from a bank of international repute.",
+   "paras": [
+    "C.1.4(a)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Where the amount of advance exceeds USD 500,000 or its equivalent, a guarantee from a bank of international repute situated outside India, or a guarantee from an AD Category – I bank in India, if such a guarantee is issued against the counter-guarantee of a bank of international repute situated outside India, should be obtained from the overseas beneficiary."
+  },
+  {
+   "title": "Follow up service advances and recover them if unused",
+   "plain": "Banks must check that the overseas party delivers the service, or else get the money brought back.",
+   "paras": [
+    "C.1.4(c)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "AD Category – I banks should also follow-up to ensure that the beneficiary of the advance remittance fulfils his obligation under the contract or agreement with the remitter in India, failing which, the amount should be repatriated to India."
+  },
+  {
+   "title": "Pay interest on import bills only up to three years",
+   "plain": "Interest on usance bills or late payments is allowed for less than three years from shipment, at the trade credit rate.",
+   "paras": [
+    "C.2(i)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "AD Category – I bank may allow payment of interest on usance bills or overdue interest on delayed payments for a period of less than three years from the date of shipment at the rate prescribed for trade credit from time to time."
+  },
+  {
+   "title": "Pay only against bills sent through banks, with exceptions",
+   "plain": "Banks should not pay where the importer got the bills straight from the supplier, except in the listed cases.",
+   "paras": [
+    "C.6.1"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "AD Category – I bank should not, therefore, make remittances where import bills have been received directly by the importers from the overseas supplier"
+  },
+  {
+   "title": "Give at most three months to submit import proof",
+   "plain": "On delivery against acceptance, the bank may give the importer up to three months from remittance to submit proof of import.",
+   "paras": [
+    "C.7.1(ii)"
+   ],
+   "due": "Within 3 months of remittance",
+   "priority": "Medium",
+   "quote": "AD bank may, if satisfied with the genuineness of request, allow reasonable time, not exceeding three months from the date of remittance, to the importer to submit the evidence of import."
+  },
+  {
+   "title": "Create ORMs for all import remittances whatever the value",
+   "plain": "Banks must create an ORM for every outward import payment and close it through the IDPMS steps.",
+   "paras": [
+    "C.7.1(iii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "AD banks are required to create Outward Remittance Message (ORM) for all such outward remittances irrespective of value and shall perform the subsequent activity viz document submission, outward remittance data, matching with ORM, closing of transactions etc. as per IDPMS guidelines."
+  },
+  {
+   "title": "Write off small IDPMS differences only up to 5 percent",
+   "plain": "Banks may close a bill of entry and ORM with a write-off of up to 5 percent of invoice value for operational reasons.",
+   "paras": [
+    "C.8(x)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "AD Category I banks can consider closure of BoE/ORM in IDPMS that involves write off to the extent of 5% of invoice value in cases where the amount declared in BoE varies from the actual remittance due to operational reasons and AD bank is satisfied with the reason/s submitted by the importer."
+  },
+  {
+   "title": "Allow no write-off in cases under suit",
+   "plain": "A write-off cannot be allowed where the case is the subject of a pending civil or criminal suit.",
+   "paras": [
+    "C.8(xiii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The case is not the subject matter of any pending civil or criminal suit"
+  },
+  {
+   "title": "Keep import documents for one year after verification",
+   "plain": "Documents proving import must be kept for a year from verification, longer where an investigation is open.",
+   "paras": [
+    "C.9(iii)"
+   ],
+   "due": "Keep for 1 year from verification",
+   "priority": "Medium",
+   "quote": "Documents evidencing import into India should be preserved by AD Category – I bank for a period of one year from the date of their verification."
+  },
+  {
+   "title": "Follow up missing import proof, including by registered letter",
+   "plain": "If no proof comes within three months, the bank must chase the importer for three more months, at least once by registered letter.",
+   "paras": [
+    "C.10(i)"
+   ],
+   "due": "Follow up for 3 months after the first 3",
+   "priority": "High",
+   "quote": "It should, however, be ensured that atleast one communication with the importer in this regard is by issuance of registered letter."
+  },
+  {
+   "title": "File the gold import returns by the 10th",
+   "plain": "The monthly and half-yearly gold import returns must be filed in CIMS by the 10th, even when nil.",
+   "paras": [
+    "C.11.1"
+   ],
+   "due": "By the 10th of the following month or half year",
+   "priority": "High",
+   "quote": "Both the returns shall be submitted, even if there is 'Nil' position, by the 10th of the following month / half year, to which it relates"
+  },
+  {
+   "title": "Cap trade credit for gold imports at 90 days",
+   "plain": "Credit for importing gold or gold jewellery cannot run beyond 90 days from shipment.",
+   "paras": [
+    "C.11.2"
+   ],
+   "due": "Within 90 days of shipment",
+   "priority": "High",
+   "quote": "Suppliers’ and Buyers’ credit (trade credit) including the usance period of Letters of Credit opened for import of gold in any form, including jewellery made of gold/precious metals or/and studded with diamonds/semi- precious/precious stones, should not exceed 90 days from the date of shipment."
+  },
+  {
+   "title": "Do not leverage gold import advances",
+   "plain": "An advance for gold through IIBX cannot be used to import more gold than the advance paid.",
+   "paras": [
+    "C.11.3"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The advance remittance for import of Gold should not be leveraged in what-so-ever form for importing Gold worth more than the advance remittance made."
+  },
+  {
+   "title": "Report clean credit extensions half yearly",
+   "plain": "Banks may report customer-wise extensions of clean credit for diamonds and stones to RBI within 15 days of each half year.",
+   "paras": [
+    "C.12.1(a)"
+   ],
+   "due": "Within 15 days of each half year",
+   "priority": "Medium",
+   "quote": "AD banks may submit a half yearly report (half year shall be April- September and October-March) of such extensions allowed customer-wise, to the respective Regional Office of the Reserve Bank within 15 days of the end of the respective half year"
+  },
+  {
+   "title": "Watch for sudden jumps in precious metal business",
+   "plain": "Large or unusual growth in precious metal or diamond imports must be examined to rule out interest or currency arbitrage.",
+   "paras": [
+    "C.12.1(b)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Further, any large or abnormal increase in the volume of business should be closely examined to ensure that the transactions are bonafide and are not intended for interest / currency arbitrage."
+  },
+  {
+   "title": "Keep merchanting trade within nine months",
+   "plain": "Merchanting trade must finish within nine months, with no foreign exchange outlay beyond six months.",
+   "paras": [
+    "C.14.1"
+   ],
+   "due": "Within 9 months",
+   "priority": "High",
+   "quote": "Letter of Credit to the supplier for the import leg is permitted against confirmed export order, keeping in view the foreign exchange outlay of six months and completion of the MTT within nine months"
+  },
+  {
+   "title": "Route each merchanting trade through one AD bank",
+   "plain": "The whole merchanting trade must go through the same AD bank, which checks the trade documents.",
+   "paras": [
+    "C.14.1"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The entire merchanting trade is to be routed through the same AD bank."
+  },
+  {
+   "title": "Get a guarantee for merchanting advances above USD 500,000",
+   "plain": "An advance for the import leg above USD 500,000 per deal needs a bank guarantee or standby letter of credit.",
+   "paras": [
+    "C.14.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "It may, however, be ensured that any such advance payment for an import leg beyond USD 500,000/- per transaction, shall be made against Bank Guarantee / an unconditional, irrevocable standby Letter of Credit from an international bank of repute."
+  },
+  {
+   "title": "Report merchanting defaults half yearly",
+   "plain": "Banks must match each merchanting trade and report defaults to RBI within 15 days of each June and December.",
+   "paras": [
+    "C.14.1"
+   ],
+   "due": "Within 15 days after June and December",
+   "priority": "High",
+   "quote": "AD bank shall ensure one-to-one matching in case of each MTT and report defaults in any leg by the traders to the concerned Regional Office of the Reserve Bank, on half yearly basis in the format as annexed, within 15 days from the close of each half year, i.e. June and December"
+  },
+  {
+   "title": "Allow no third party payments in merchanting trade",
+   "plain": "Third party payments for either leg of a merchanting trade are not allowed.",
+   "paras": [
+    "C.14.4"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Third party payments for export and import legs of the MTT are not allowed."
+  },
+  {
+   "title": "Pay overseas exporters within two days through gateways",
+   "plain": "Money in an OPGSP import collection account must reach the overseas exporter within two days.",
+   "paras": [
+    "C.15(a)"
+   ],
+   "due": "Within 2 days of credit",
+   "priority": "Medium",
+   "quote": "The balances held in the Import Collection account shall be remitted to the respective overseas exporter's account immediately on receipt of funds from the importer and, in no case, later than two days from the date of credit to the collection account."
+  },
+  {
+   "title": "Close small IDPMS entries on the importer's declaration",
+   "plain": "Entries of ₹10 lakh or less are closed when the importer declares the amount has been paid.",
+   "paras": [
+    "C.17"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Such entries shall be reconciled and closed based on a declaration provided by the concerned importer that the amount has been paid."
+  },
+  {
+   "title": "Charge no penalty for small-value delays",
+   "plain": "Banks must keep charges on small import deals fair and levy no penal charges for delays.",
+   "paras": [
+    "C.17"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "AD banks shall not levy any penal charges (penalty) for delays in adherence to any regulatory guidelines."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under sections 10(4) and 11(1) of the Foreign Exchange Management Act, 1999, so failing to follow them can lead to action under that Act.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "Merchant traders with outstanding amounts of 5 percent or more of their yearly export earnings can be put on the caution list.",
+   "paras": [
+    "C.14.1"
+   ]
+  }
+ ]
+}

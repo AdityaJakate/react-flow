@@ -1,0 +1,355 @@
+{
+ "code": "md-10192",
+ "summary": [
+  "Under the Liberalised Remittance Scheme, resident individuals, minors included, may send up to USD 2,50,000 abroad each financial year for permitted current or capital account purposes.",
+  "The limit covers travel, gifts, studies, medical treatment, emigration, upkeep of relatives and business trips, and amounts above it need RBI approval except where the direction allows estimates.",
+  "Capital account uses are a foreign currency account abroad, overseas investment and property under the 2022 overseas investment rules, and loans to NRI relatives.",
+  "Remittances are barred for margin calls, prohibited items, countries FATF lists as non-co-operative, and people or entities RBI names as terror risks.",
+  "The remitter must give PAN and Form A2 through one chosen AD branch, and unused money must be brought back within 180 days unless reinvested.",
+  "AD banks must follow KYC and anti-money laundering rules, check the source of funds, give no credit for capital account remittances, and keep records for RBI."
+ ],
+ "whatChanged": "Updated on September 06, 2024: earlier changes that year let Authorised Persons send LRS remittances to IFSCs in India for financial services there, and for transactions in other countries through a foreign currency account held in an IFSC.",
+ "obligations": [
+  {
+   "title": "Allow LRS remittances only up to USD 2,50,000 a year",
+   "plain": "AD banks may let resident individuals send up to USD 2,50,000 each financial year for permitted current or capital account purposes.",
+   "paras": [
+    "A.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Under the Liberalised Remittance Scheme, Authorised Dealers may freely allow remittances by resident individuals up to USD 2,50,000 per Financial Year (April-March) for any permitted current or capital account transaction or a combination of both."
+  },
+  {
+   "title": "Refuse LRS for companies, firms, HUFs and trusts",
+   "plain": "The scheme is only for individuals, so other kinds of remitters cannot use it.",
+   "paras": [
+    "A.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Scheme is not available to corporates, partnership firms, HUF, Trusts, etc."
+  },
+  {
+   "title": "Get Form A2 countersigned for a minor",
+   "plain": "When the remitter is a minor, the natural guardian must countersign Form A2.",
+   "paras": [
+    "A.3"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "the Form A2 must be countersigned by the minor’s natural guardian."
+  },
+  {
+   "title": "Do not club family limits for capital account remittances",
+   "plain": "Family members cannot pool their limits for capital account items unless they co-own the overseas account or investment.",
+   "paras": [
+    "A.4"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "However, clubbing is not permitted by other family members for capital account transactions such as opening a bank account/investment"
+  },
+  {
+   "title": "Block foreign currency gifts between residents abroad",
+   "plain": "A resident cannot gift foreign currency to another resident for credit to that person's LRS account abroad.",
+   "paras": [
+    "A.4"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Further, a resident cannot gift to another resident, in foreign currency, for the credit of the latter’s foreign currency account held abroad under LRS."
+  },
+  {
+   "title": "Refuse margin and other non-permitted remittances",
+   "plain": "Remittances for margins or margin calls to overseas exchanges or counterparties, and anything else FEMA does not allow, are not permitted.",
+   "paras": [
+    "A.5"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "All other transactions which are otherwise not permissible under FEMA and those in the nature of remittance for margins or margin calls to overseas exchanges/ overseas counterparty are not allowed under the Scheme."
+  },
+  {
+   "title": "Get RBI approval above the LRS limit",
+   "plain": "Releasing foreign exchange above USD 2,50,000 needs RBI's prior permission, except where the direction allows estimates.",
+   "paras": [
+    "A.7"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Release of foreign exchange exceeding USD 2,50,000, requires prior permission from the Reserve Bank of India."
+  },
+  {
+   "title": "Count tour expenses within the LRS limit",
+   "plain": "Travel, rail passes and hotel costs outside India paid through tour operators fall within the LRS limit.",
+   "paras": [
+    "A.7(a)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Further, all tour related expenses including cost of rail/road/water transportation; cost of Euro Rail; passes/tickets, etc. outside India; and overseas hotel/lodging expenses shall be subsumed under the LRS limit."
+  },
+  {
+   "title": "Limit emigration money above the cap to incidental costs",
+   "plain": "Money above the emigration limit may only cover incidental costs, not investments made to earn points for immigration.",
+   "paras": [
+    "A.7(d)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Remittance of any amount of foreign exchange outside India in excess of this limit may be allowed only towards meeting incidental expenses in the country of immigration and not for earning points or credits to become eligible for immigration by way of overseas investments in government bonds; land; commercial enterprise; etc."
+  },
+  {
+   "title": "Treat employer-paid business trips outside LRS after checks",
+   "plain": "When the employer pays for a deputed employee's trip, the AD may allow it without limit after checking it is genuine.",
+   "paras": [
+    "A.7(f)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "such expenses shall be treated as residual current account transactions outside LRS and may be permitted by the AD without any limit, subject to verifying the bonafides of the transaction."
+  },
+  {
+   "title": "Release extra medical money only against an estimate",
+   "plain": "Above the limit, medical treatment money needs an estimate from a doctor in India or a hospital or doctor abroad.",
+   "paras": [
+    "A.7(g)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "For amount exceeding the above limit, Authorised Dealers may release foreign exchange under general permission based on the estimate from the doctor in India or hospital/ doctor abroad."
+  },
+  {
+   "title": "Release extra study money only against the institution's estimate",
+   "plain": "Above the limit, study remittances need an estimate from the institution abroad.",
+   "paras": [
+    "A.7(h)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "However, AD Category I bank and AD Category II may allow remittances (without seeking prior approval of the Reserve Bank of India) exceeding USD 2,50,000 based on the estimate received from the institution abroad."
+  },
+  {
+   "title": "Allow LRS remittances to IFSCs for permitted uses",
+   "plain": "Authorised Persons may send LRS money to IFSCs in India for financial services there and for transactions elsewhere through an IFSC account.",
+   "paras": [
+    "A.11"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "remittances to International Financial Services Centres (IFSCs) in India for all permissible purposes under LRS for (i) availing financial services or financial products as per the International Financial Services Centres Authority Act, 2019 within IFSCs; and (ii) all current or capital account transactions, in any other foreign jurisdiction (other than IFSCs) through a foreign currency account held in IFSCs."
+  },
+  {
+   "title": "Keep IFSC accounts out of domestic settlements",
+   "plain": "Residents may not settle domestic deals with other residents through their foreign currency accounts in IFSCs.",
+   "paras": [
+    "A.11"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "any domestic transactions with other residents through these FCAs held in IFSC."
+  },
+  {
+   "title": "Give no credit for capital account remittances",
+   "plain": "Banks must not lend to resident individuals to help them make capital account remittances under the scheme.",
+   "paras": [
+    "A.12",
+    "B.10"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Banks should not extend any kind of credit facilities to resident individuals to facilitate capital account remittances under the Scheme."
+  },
+  {
+   "title": "Refuse remittances for prohibited or restricted items",
+   "plain": "The scheme cannot be used for items prohibited in Schedule I or restricted in Schedule II of the current account rules.",
+   "paras": [
+    "A.13"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Scheme is not available for remittances for any purpose specifically prohibited under Schedule I or any item restricted under Schedule II of Foreign Exchange Management (Current Account Transaction) Rules, 2000, dated May 3, 2000, as amended from time to time."
+  },
+  {
+   "title": "Block capital account remittances to FATF-listed countries",
+   "plain": "Capital account remittances to countries FATF lists as non-co-operative, or that RBI notifies, are not allowed.",
+   "paras": [
+    "A.14"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Scheme is not available for capital account remittances to countries identified by Financial Action Task Force (FATF) as non-co-operative countries and territories as available on FATF website"
+  },
+  {
+   "title": "Block remittances to people and entities named as terror risks",
+   "plain": "No remittance may go, directly or indirectly, to individuals or entities RBI advises pose a terrorism risk.",
+   "paras": [
+    "A.14"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Remittances directly or indirectly to those individuals and entities identified as posing significant risk of committing acts of terrorism as advised separately by the Reserve Bank to the banks is also not permitted."
+  },
+  {
+   "title": "Route all LRS remittances through one designated branch",
+   "plain": "Each remitter must name one AD branch for all their remittances under the scheme.",
+   "paras": [
+    "A.15"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The individual will have to designate a branch of an AD through which all the remittances under the Scheme will be made."
+  },
+  {
+   "title": "Collect PAN for every LRS remittance",
+   "plain": "The remitter must give their PAN for any remittance under the scheme.",
+   "paras": [
+    "A.16"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "for the resident individual to provide his/her Permanent Account Number (PAN) to make remittance under the Scheme."
+  },
+  {
+   "title": "Bring back unused foreign exchange within 180 days",
+   "plain": "Money received, unspent or unused, unless reinvested, must be repatriated and surrendered within 180 days.",
+   "paras": [
+    "A.17"
+   ],
+   "due": "Within 180 days of receipt or return to India",
+   "priority": "High",
+   "quote": "The received/realised/unspent/unused foreign exchange, unless reinvested, shall be repatriated and surrendered to an authorised person within a period of 180 days from the date of such receipt/ realisation/ purchase/ acquisition or date of return to India, as the case may be"
+  },
+  {
+   "title": "Keep rupee loans to NRI relatives interest-free for a year or more",
+   "plain": "A resident's rupee loan to an NRI or PIO relative must carry no interest and run at least one year.",
+   "paras": [
+    "A.18(i)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "the loan is free of interest and the minimum maturity of the loan is one year"
+  },
+  {
+   "title": "Keep relative loans out of barred activities",
+   "plain": "The loan cannot fund chit funds, Nidhi companies, farming, plantations, real estate business, farm houses or TDR trading.",
+   "paras": [
+    "A.18(iv)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "the loan shall not be utilized, either singly or in association with other person for any of the activities in which investment by persons resident outside India is prohibited"
+  },
+  {
+   "title": "Credit relative loans and gifts to the NRO account",
+   "plain": "Rupee loans and gifts to NRI or PIO relatives must be credited to their NRO account and cannot be sent abroad.",
+   "paras": [
+    "A.18(v)",
+    "A.18(vi)",
+    "A.19"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The amount should be credited to the Non-Resident (Ordinary) Rupee Account (NRO) a/c of the NRI / PIO and credit of such gift amount may be treated as an eligible credit to NRO a/c."
+  },
+  {
+   "title": "Keep records of each LRS transaction for RBI",
+   "plain": "AD banks must keep the information and documents behind each transaction for RBI to check.",
+   "paras": [
+    "B.4"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Authorised Dealers are also required to keep on record any information / documentation, on the basis of which the transaction was undertaken for verification by the Reserve Bank."
+  },
+  {
+   "title": "Refuse and report doubtful applicants",
+   "plain": "If an applicant will not comply, the AD must refuse in writing and report to RBI any suspected contravention.",
+   "paras": [
+    "B.4"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "In case the applicant refuses to comply with any such requirement or makes unsatisfactory compliance therewith, the Authorised Dealer shall refuse, in writing, to undertake the transaction and shall, if he has reasons to believe that any contravention / evasion is contemplated by the person, report the matter to the Reserve Bank."
+  },
+  {
+   "title": "Follow tax laws on remittances",
+   "plain": "AD banks must meet tax law requirements, including tax deduction at source, when allowing remittances.",
+   "paras": [
+    "B.5"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "It shall be mandatory on the part of Authorised Dealers to comply with the requirement of the tax laws, as applicable."
+  },
+  {
+   "title": "Apply KYC and anti-money laundering rules",
+   "plain": "AD banks must ensure KYC is done on the account and follow anti-money laundering rules when allowing the facility.",
+   "paras": [
+    "B.6"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "While allowing the facility to resident individuals, Authorised Dealers are required to ensure that “Know Your Customer” guidelines have been implemented in respect of bank accounts."
+  },
+  {
+   "title": "Check account age and source of funds",
+   "plain": "For capital account remittances the account should be at least a year old, and the AD should check a year's bank statement or tax papers.",
+   "paras": [
+    "B.7"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Further, the Authorised Dealers should obtain bank statement for the previous year from the applicant to satisfy themselves regarding the source of funds."
+  },
+  {
+   "title": "Take payment only from the remitter's own funds",
+   "plain": "Payment must come from the remitter's own money by cheque, account debit, draft, pay order or their own card.",
+   "paras": [
+    "B.8"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The Authorised Dealer should ensure that the payment is received out of funds belonging to the person seeking to make the remittances, by a cheque drawn on the applicant’s bank account or by debit to his account or by Demand Draft / Pay Order."
+  },
+  {
+   "title": "Certify each remittance as eligible",
+   "plain": "The AD must certify that the remittance is not by or to ineligible entities and follows these directions.",
+   "paras": [
+    "B.9"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The Authorised Dealer should certify that the remittance is not being made directly or indirectly by /or to ineligible entities and that the remittances are made in accordance with the instructions contained herein."
+  },
+  {
+   "title": "Keep the FATF country list current for branches",
+   "plain": "AD banks may keep and update the FATF list of non-co-operative countries for their branches handling LRS.",
+   "paras": [
+    "B.11"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Authorised Dealer may keep a record of the countries identified by FATF as non-co-operative countries and territories and accordingly update the list from time to time for necessary action by their branches handling the transactions under the Liberalised Remittance Scheme."
+  },
+  {
+   "title": "Get RBI approval before marketing deposit schemes to residents",
+   "plain": "Banks must get RBI's prior approval before marketing schemes in India that collect foreign currency deposits or act for overseas funds.",
+   "paras": [
+    "B.13"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Therefore, all banks, both Indian and foreign, including those not having an operational presence in India, should seek prior approval from RBI for the schemes being marketed by them in India to residents either for soliciting foreign currency deposits for their foreign/overseas branches or for acting as agents for overseas mutual funds or any other foreign financial services company."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under section 11 of the Foreign Exchange Management Act, 1999, so failing to follow them can lead to action under that Act. They do not set out a separate penalty.",
+   "paras": [
+    "Introduction"
+   ]
+  }
+ ]
+}

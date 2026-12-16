@@ -1,0 +1,277 @@
+{
+ "code": "md-10404",
+ "summary": [
+  "This direction tells AD banks how to handle requests from foreign companies to set up a branch office, liaison office or project office in India.",
+  "Most applications are approved by the AD bank itself, but some need RBI's prior approval, such as applicants from Pakistan, sensitive sectors, NGOs and certain border areas.",
+  "A branch office needs five years of profits and a net worth of at least USD 100,000, and a liaison office three years of profits and at least USD 50,000.",
+  "The direction sets the rules for bank accounts, annual activity certificates, extensions, police registration, extra offices, profit remittance, closure and transfer of assets.",
+  "AD banks must do due diligence and KYC, get a UIN from RBI before approving, and report adverse findings to RBI."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Process BO, LO and PO applications under RBI guidelines",
+   "plain": "AD banks consider applications from foreign companies to set up branch, liaison or project offices as per RBI's guidelines.",
+   "paras": [
+    "1(i)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Applications from foreign companies (a body corporate incorporated outside India, including a firm or other association of individuals) for establishing BO/ LO/ PO in India shall be considered by the AD Category-I bank as per the guidelines given by Reserve Bank of India (RBI)."
+  },
+  {
+   "title": "Send listed cases to RBI for prior approval",
+   "plain": "Some applications, such as those from Pakistan, sensitive sectors or NGOs, need RBI's prior approval and go to RBI's CO Cell in New Delhi.",
+   "paras": [
+    "1(ii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An application from a person resident outside India for opening of a BO/LO/PO in India shall require prior approval of Reserve Bank of India and shall be forwarded by the AD Category-I bank to the General Manager, Reserve Bank of India, Central Office Cell, Foreign Exchange Department, 6, Sansad Marg, New Delhi - 110 001 who shall process the applications in consultation with the Government of India, in the following cases"
+  },
+  {
+   "title": "Check the branch office track record",
+   "plain": "A branch office applicant needs a profit record for the last five years at home and a net worth of at least USD 100,000.",
+   "paras": [
+    "1(iii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "For Branch Office — a profit making track record during the immediately preceding five financial years in the home country and net worth of not less than USD 100,000 or its equivalent."
+  },
+  {
+   "title": "Check the liaison office track record",
+   "plain": "A liaison office applicant needs a profit record for the last three years at home and a net worth of at least USD 50,000.",
+   "paras": [
+    "1(iii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "For Liaison Office — a profit making track record during the immediately preceding three financial years in the home country and net worth of not less than USD 50,000 or its equivalent."
+  },
+  {
+   "title": "Accept a letter of comfort only from a sound parent",
+   "plain": "A subsidiary that does not meet the criteria may give a letter of comfort from a parent that does.",
+   "paras": [
+    "1(iv)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An applicant that is not financially sound and is a subsidiary of another company may submit a Letter of Comfort (LOC)"
+  },
+  {
+   "title": "Do due diligence before approving",
+   "plain": "Before approving, the AD bank checks the applicant's background, eligibility, promoters, activity, location, source of funds and KYC.",
+   "paras": [
+    "2(i)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The AD Category-I bank shall after exercising due diligence in respect of the applicant’s background, and satisfying itself as regards adherence to the eligibility criteria for establishing BO/LO/PO, antecedents of the promoter, nature and location of activity of the applicant, sources of funds, etc., and compliance with the extant KYC norms grant approval to the foreign entity for establishing BO/LO/PO in India."
+  },
+  {
+   "title": "Get a UIN from RBI before the approval letter",
+   "plain": "The AD bank sends the Form FNC and proposed approval to RBI and issues the approval letter only after RBI gives the UIN.",
+   "paras": [
+    "2(ii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "After receipt of the UIN from the Reserve Bank, the AD Category-I bank shall issue the approval letter to the non-resident entity for establishing BO/LO in India."
+  },
+  {
+   "title": "Tell RBI when an office is set up or the approval lapses",
+   "plain": "The applicant tells the AD bank when the office opens, and the AD bank tells RBI, including when an approval is surrendered or expires unused.",
+   "paras": [
+    "2(v)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An applicant that has received a permission for setting up of a BO/LO/PO shall inform the designated AD Category I bank as to the date on which the BO/LO/PO has been set up."
+  },
+  {
+   "title": "Add the six month lapse condition to approvals",
+   "plain": "Approvals must say they lapse if the office is not opened within six months; the AD bank may extend once by six months.",
+   "paras": [
+    "2(vi)"
+   ],
+   "due": "Within 6 months of approval",
+   "priority": "Medium",
+   "quote": "The approval granted by the AD Category I bank should include a proviso to the effect that in case the BO/LO/PO for which approval has been granted is not opened within six months from the date of the approval letter, the approval shall lapse."
+  },
+  {
+   "title": "Keep a liaison office to one bank account",
+   "plain": "A liaison office may hold only one bank account at a time unless RBI permits more.",
+   "paras": [
+    "3(i)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "It may be noted that an LO shall not maintain more than one bank account at any given time without the prior permission of Reserve Bank of India."
+  },
+  {
+   "title": "Limit liaison office account debits to local expenses",
+   "plain": "Debits from a liaison office account are only for the office's local expenses.",
+   "paras": [
+    "3(i)(b)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Only for meeting the local expenses of the office."
+  },
+  {
+   "title": "Get RBI approval for a Pakistan entity's PO account",
+   "plain": "A project office of an entity from Pakistan needs RBI's prior approval to open a bank account.",
+   "paras": [
+    "3(iii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An entity from Pakistan shall need prior approval of Reserve Bank of India to open a bank account for its project office in India."
+  },
+  {
+   "title": "Police the project office foreign currency accounts",
+   "plain": "The AD bank alone is responsible for allowing only approved debits and credits, and the accounts get full concurrent audit scrutiny.",
+   "paras": [
+    "3(iv)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The responsibility of ensuring that only the approved debits and credits are allowed in the foreign currency account shall rest solely with the AD Category–I bank."
+  },
+  {
+   "title": "Close project office FC accounts at project end",
+   "plain": "Project office foreign currency accounts must be closed when the project is complete.",
+   "paras": [
+    "3(iv)"
+   ],
+   "due": "At project completion",
+   "priority": "Medium",
+   "quote": "The foreign currency accounts have to be closed at the completion of the project."
+  },
+  {
+   "title": "Scrutinise annual activity certificates",
+   "plain": "The AD bank checks each AAC and reports any adverse findings to RBI's CO Cell straight away.",
+   "paras": [
+    "4(ii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The designated AD Category - I bank shall scrutinize the AACs and ensure that the activities undertaken by the BO/LO are being carried out in accordance with the terms and conditions of the approval given."
+  },
+  {
+   "title": "Decide LO extension requests within a month",
+   "plain": "The AD bank may extend a liaison office by three years if conditions are met, and must decide within one month and inform RBI.",
+   "paras": [
+    "5(i)"
+   ],
+   "due": "Within 1 month of request",
+   "priority": "Medium",
+   "quote": "Such extension has to be granted, as expeditiously as possible and in any case not later than one month from the receipt of the request under intimation to the General Manager, Reserve Bank of India, CO Cell, New Delhi quoting the reference number of the original approval letter and the UIN."
+  },
+  {
+   "title": "Give no extension to NBFC and construction LOs",
+   "plain": "Liaison offices of NBFCs and construction and development firms get two years only, with no extension.",
+   "paras": [
+    "5(ii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "No further extension would be considered for liaison offices of entities which are Non-Banking Finance Companies and those engaged in construction and development sectors (excluding infrastructure development companies)."
+  },
+  {
+   "title": "Copy approvals for listed countries to the Home Ministry",
+   "plain": "Applicants from listed countries register with the state police, and the AD bank marks a copy of the approval to the Ministry of Home Affairs.",
+   "paras": [
+    "6"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Applicants from Bangladesh, Sri Lanka, Afghanistan, Iran, China, Hong Kong, Macau or Pakistan desirous of opening BO/LO/PO in India shall have to register with the state police authorities."
+  },
+  {
+   "title": "Get RBI approval for more than four offices",
+   "plain": "A foreign entity that wants more than four offices must justify the need and get RBI's prior approval.",
+   "paras": [
+    "7(i)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "If the number of offices exceeds 4 (i.e. one BO / LO in each zone viz; East, West, North and South), the applicant has to justify the need for additional office/s and it shall require prior approval of RBI."
+  },
+  {
+   "title": "Check documents before remitting branch profits",
+   "plain": "Branch offices may remit profits net of Indian taxes only after giving audited accounts and a chartered accountant's certificate.",
+   "paras": [
+    "9(i)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "BOs are permitted to remit outside India profit of the branch net of applicable Indian taxes, on production of the following documents to the satisfaction of the AD Category-I bank through whom the remittance is effected"
+  },
+  {
+   "title": "Confirm AACs were filed before closure",
+   "plain": "Before allowing closure and remittance of winding up money, the AD bank checks that the office filed its AACs.",
+   "paras": [
+    "10(i)(e)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The designated AD Category - I banks has to ensure that the BO / LO/ PO had filed their respective AACs."
+  },
+  {
+   "title": "Ensure taxes are paid on asset transfers",
+   "plain": "When allowing transfer of an office's assets, the AD bank makes sure all taxes are paid.",
+   "paras": [
+    "11"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "AD Category-I bank must ensure payment of all applicable taxes while permitting transfer of assets."
+  },
+  {
+   "title": "Make sure offices get a PAN",
+   "plain": "Branch and liaison offices get a PAN when they set up and report it in their AACs.",
+   "paras": [
+    "12(ii)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The BOs / LOs shall obtain Permanent Account Number (PAN) from the Income Tax Authorities on setting up of their office in India and report the same in the AACs."
+  },
+  {
+   "title": "Keep each office with one designated AD bank",
+   "plain": "Each office deals through one designated AD bank, which handles due diligence and KYC.",
+   "paras": [
+    "12(iv)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Each BO/ LO/PO are required to transact through one designated AD Category-I bank only who shall be responsible for the due diligence and KYC norms of the BO/LO/PO."
+  },
+  {
+   "title": "Report unapproved offices to RBI for a UIN",
+   "plain": "Offices running without RBI approval can be regularised through their AD bank, which brings the case to RBI immediately for a UIN.",
+   "paras": [
+    "12(ix)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Such cases may be brought to the notice of Reserve Bank immediately for allotment of UIN."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under section 11 of the Foreign Exchange Management Act, 1999, so failing to follow them can lead to action under that Act.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "If an applicant misrepresents facts or gives false information, the approval becomes void from the start and is withdrawn without further notice.",
+   "paras": [
+    "Annex B"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,248 @@
+{
+ "code": "md-12108",
+ "summary": [
+  "These directions govern certificates of deposit (CDs), short-term money market instruments that banks issue against deposits for up to one year.",
+  "Only the banks listed in the directions may issue CDs, and they may be issued to any person resident in India.",
+  "CDs must be in demat form, at least Rs.5 lakh each, with a tenor from seven days to one year, and issued on a T+1 basis.",
+  "Secondary trades settle on T+0 or T+1 on a delivery versus payment basis, and issuers may buy back CDs only after seven days, on equal terms for all holders.",
+  "Banks may not lend against CDs without RBI permission, and there is no grace period for repayment.",
+  "Issues, trades and buybacks must be reported on CCIL's F-TRAC platform, and depositories report CD holdings to RBI every fortnight."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Issue CDs only in demat form",
+   "plain": "CDs must be issued in dematerialised form and held with a SEBI-registered depository.",
+   "paras": [
+    "5(a)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "CDs shall be issued only in dematerialised form and held with a depository registered with Securities and Exchange Board of India."
+  },
+  {
+   "title": "Use the Rs.5 lakh minimum denomination",
+   "plain": "Issue CDs in units of at least Rs.5 lakh and in multiples of Rs.5 lakh.",
+   "paras": [
+    "5(a)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "CDs shall be issued in minimum denomination of ₹5 lakh and in multiples of ₹5 lakh thereafter."
+  },
+  {
+   "title": "Keep the tenor between seven days and one year",
+   "plain": "A CD must run for at least seven days and no more than one year from issue.",
+   "paras": [
+    "5(a)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The tenor of a CD at issuance shall not be less than seven days and shall not exceed one year."
+  },
+  {
+   "title": "Issue CDs on a T+1 basis",
+   "plain": "Settle a new issue one business day after the offer period closes.",
+   "paras": [
+    "5(a)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "CDs shall be issued on a T+1 basis where T represents the date of closure of the offer period for issuance of the CDs."
+  },
+  {
+   "title": "Link floating rates to an approved benchmark",
+   "plain": "A floating rate CD must reset at agreed intervals and track a benchmark from an authorised administrator or one FIMMDA approves.",
+   "paras": [
+    "5(b)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "CDs may also be issued on a fixed / floating rate basis provided the interest rate on the floating rate CD is reset at periodic rests agreed to at the time of issue and is linked to a benchmark published by a Financial Benchmark Administrator or approved by the Fixed Income Money Market and Derivatives Association of India (FIMMDA) for this purpose."
+  },
+  {
+   "title": "Trade only on permitted venues",
+   "plain": "Trade CDs over the counter, including on trading platforms, or on recognised stock exchanges with RBI approval.",
+   "paras": [
+    "5(c)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "CDs shall be traded either in Over-the-Counter (OTC) markets, including on Electronic Trading Platforms, or on recognised stock exchanges with the approval of the Reserve Bank."
+  },
+  {
+   "title": "Settle OTC trades on T+0 or T+1",
+   "plain": "Settle over-the-counter CD trades the same day or the next day.",
+   "paras": [
+    "5(c)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The settlement cycle for OTC trades in CDs shall be T+0 or T+1."
+  },
+  {
+   "title": "Settle secondary trades on a DvP basis",
+   "plain": "Settle every secondary trade on a delivery versus payment basis through an approved clearing route.",
+   "paras": [
+    "5(c)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "All secondary market transactions in CDs shall be settled on a DvP basis through the clearing corporation of any recognized stock exchange or any other mechanism approved by the Reserve Bank."
+  },
+  {
+   "title": "Do not lend against CDs",
+   "plain": "Banks may not give loans against CDs unless RBI specifically allows it.",
+   "paras": [
+    "5(d)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Banks are not allowed to grant loans against CDs, unless specifically permitted by the Reserve Bank."
+  },
+  {
+   "title": "Wait seven days before a buyback",
+   "plain": "An issuer may buy back a CD only seven days after it was issued.",
+   "paras": [
+    "5(e)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Buyback of CDs can be made only 7 days after the date of issue of the CD"
+  },
+  {
+   "title": "Offer buybacks on equal terms",
+   "plain": "A buyback offer must go to every investor in that issue on the same terms, and each may accept or reject it.",
+   "paras": [
+    "5(e)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The buyback offer shall be made to all investors in a particular CD issue on identical terms and conditions."
+  },
+  {
+   "title": "Buy back at market price",
+   "plain": "Buy back CDs only at the prevailing market price.",
+   "paras": [
+    "5(e)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Buyback of CDs shall be at the prevailing market price"
+  },
+  {
+   "title": "Extinguish bought-back CDs",
+   "plain": "CDs bought back, in part or in full, must be cancelled.",
+   "paras": [
+    "5(e)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "CDs bought back, partially or in full, shall be extinguished."
+  },
+  {
+   "title": "Deal within market hours",
+   "plain": "Issue and trade CDs between 9 AM and 5 PM on business days, unless RBI sets other hours.",
+   "paras": [
+    "5(f)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Primary issuance and secondary market trading hours shall be between 9:00 AM and 5:00 PM on a business day or as specified by the Reserve Bank from time to time."
+  },
+  {
+   "title": "Repay on the due date",
+   "plain": "There is no grace period for repaying a CD.",
+   "paras": [
+    "5(g)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "There will be no grace period for repayment of CDs."
+  },
+  {
+   "title": "Follow FIMMDA procedures and documents",
+   "plain": "Use the standard procedures and documents that FIMMDA prescribes with RBI.",
+   "paras": [
+    "5(h)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Eligible participants and agencies in the CD market shall follow the standardised procedures and documentation which may be prescribed by FIMMDA, in consultation with the Reserve Bank, for operational flexibility and smooth functioning of the markets."
+  },
+  {
+   "title": "Maintain reserves on CDs",
+   "plain": "Reserve requirements on CDs follow RBI's reserve rules.",
+   "paras": [
+    "5(i)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Reserve requirements in respect of the CDs issued by banks shall be governed by relevant regulations of the Reserve Bank."
+  },
+  {
+   "title": "Report each issue by 5.30 PM",
+   "plain": "The issuer reports details of every new CD on F-TRAC by 5.30 PM on the day of issue.",
+   "paras": [
+    "6(a)"
+   ],
+   "due": "By 5.30 PM on the day of issue",
+   "priority": "High",
+   "quote": "Details of primary issuance of a CD shall be reported by the issuer to the Trade Repository (TR), i.e., Financial Market Trade Reporting and Confirmation Platform (“F-TRAC”) of the Clearing Corporation of India Ltd. (CCIL) by 5.30 PM on the day of issuance or as decided by the Reserve Bank from time to time."
+  },
+  {
+   "title": "Report trades within 15 minutes",
+   "plain": "Each counterparty reports every secondary market trade on F-TRAC within 15 minutes of agreeing the price.",
+   "paras": [
+    "6(b)"
+   ],
+   "due": "Within 15 minutes of each trade",
+   "priority": "High",
+   "quote": "All secondary market transactions executed in OTC market and/or on the recognised stock exchanges in CDs shall be reported, with time stamp, within 15 minutes of execution (the time when price is agreed) on the F-TRAC platform by each counterparty to the transaction."
+  },
+  {
+   "title": "Report buybacks by 5.30 PM",
+   "plain": "The issuer reports each buyback on F-TRAC by 5.30 PM on the day of the buyback.",
+   "paras": [
+    "6(c)"
+   ],
+   "due": "By 5.30 PM on the day of buyback",
+   "priority": "High",
+   "quote": "Details of the buyback of a CD shall be reported by the issuer on the F-TRAC platform by 5.30 PM on the day of buyback."
+  },
+  {
+   "title": "Report CD holdings every fortnight",
+   "plain": "Depositories report CDs they hold to RBI on the 15th and the last day of each month, and when asked.",
+   "paras": [
+    "6(d)"
+   ],
+   "due": "On the 15th and last day of each month",
+   "priority": "Medium",
+   "quote": "at fortnightly intervals (on the 15th day and on the last day of the month) and as and when called upon to do so by the Reserve Bank."
+  },
+  {
+   "title": "Give RBI the information it asks for",
+   "plain": "Anyone dealing in CDs must provide information or clarification that RBI asks for.",
+   "paras": [
+    "7"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The Reserve Bank may call for any information or statement or seek any clarification, which in the opinion of the Reserve Bank is relevant, from persons or agencies dealing in the CDs, including eligible issuers/ investors and such persons, agencies and participants shall furnish the information, statement or clarification."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under section 45W read with section 45U of the RBI Act, 1934, so failing to follow them can lead to action under that Act.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "Besides penal or regulatory action, RBI may bar a violator from the CD market for up to one month at a time, after giving it a chance to defend itself, and will make that action public.",
+   "paras": [
+    "9"
+   ]
+  }
+ ]
+}

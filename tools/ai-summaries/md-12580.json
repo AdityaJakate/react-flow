@@ -1,0 +1,239 @@
+{
+ "code": "md-12580",
+ "summary": [
+  "These directions let market participants lend and borrow Government securities for a fee, against other Government securities as collateral, in over-the-counter markets.",
+  "Central Government securities other than Treasury Bills can be lent, and Central and State Government securities, Treasury Bills included, can be placed as collateral.",
+  "Entities eligible for repo can lend, and entities eligible for short sales can borrow.",
+  "A transaction runs for at least one day, settles delivery versus delivery through CCIL or another approved counterparty, and is reported within 15 minutes.",
+  "Entities regulated by RBI follow the accounting and disclosure rules in the annex, and SLR credit goes to whoever holds the security.",
+  "RBI can bar a violator from these transactions for up to one month at a time, on top of other penal action."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Lend only eligible securities",
+   "plain": "Lend only Central Government securities, not Treasury Bills, or securities got through repo or another lending deal.",
+   "paras": [
+    "3(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Government securities issued by the Central Government excluding Treasury Bills shall be eligible for lending/borrowing under a GSL transaction."
+  },
+  {
+   "title": "Place only eligible collateral",
+   "plain": "Use only Central or State Government securities, Treasury Bills included, as collateral.",
+   "paras": [
+    "3(2)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Government securities issued by the Central Government (including Treasury Bills) and the State Governments shall be eligible for placing as collateral under a GSL transaction."
+  },
+  {
+   "title": "Borrow only if eligible for short sales",
+   "plain": "Only entities allowed to short sell Government securities may borrow them under these directions.",
+   "paras": [
+    "4(2)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "shall be eligible to borrow securities under a GSL transaction."
+  },
+  {
+   "title": "Keep the tenor within limits",
+   "plain": "A deal must run at least one day and no longer than the period allowed to cover a short sale.",
+   "paras": [
+    "5"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The minimum tenor of a GSL transaction shall be one day"
+  },
+  {
+   "title": "Settle delivery versus delivery",
+   "plain": "Both securities must move at the same time.",
+   "paras": [
+    "7(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "All GSL transactions shall settle on a Delivery versus Delivery basis."
+  },
+  {
+   "title": "Settle the first leg on T+0 or T+1",
+   "plain": "The first leg must settle on the trade day or the next day.",
+   "paras": [
+    "7(2)"
+   ],
+   "due": "Same day or next day",
+   "priority": "High",
+   "quote": "The first leg of all GSL transactions shall settle either on a T+0 or T+1 basis."
+  },
+  {
+   "title": "Settle through CCIL or an approved counterparty",
+   "plain": "Settle every deal through CCIL or another clearing arrangement RBI approves.",
+   "paras": [
+    "7(3)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "All GSL transactions shall settle through Clearing Corporation of India Ltd. (CCIL) or any other central counterparty or clearing arrangement approved by the Reserve Bank for the purpose."
+  },
+  {
+   "title": "Value securities at market prices",
+   "plain": "Value the securities and collateral openly at current market prices in the first leg.",
+   "paras": [
+    "8(1)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Securities/collateral under a GSL transaction shall be valued transparently at prevailing market prices in the first leg of the transaction."
+  },
+  {
+   "title": "Follow the counterparty's haircuts and margins",
+   "plain": "The central counterparty settling the deal sets the haircuts and margins.",
+   "paras": [
+    "8(2)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Haircut/ margins relating to GSL transactions shall be decided by the central counterparty settling the transactions."
+  },
+  {
+   "title": "Substitute collateral only under counterparty rules",
+   "plain": "A borrower can swap collateral for other eligible securities only as the central counterparty's rules allow.",
+   "paras": [
+    "9(2)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Securities placed as collateral may be substituted by the borrower with other eligible securities in terms of the rules of the central counterparty."
+  },
+  {
+   "title": "Report every deal within 15 minutes",
+   "plain": "Both sides, or the trading platform, must report each deal to CCIL or another approved agency within 15 minutes.",
+   "paras": [
+    "10(1)"
+   ],
+   "due": "Within 15 minutes of the deal",
+   "priority": "High",
+   "quote": "All GSL transactions shall be reported to the CCIL, or any other agency approved by the Reserve Bank for the purpose, within 15 minutes of execution, by both counterparties to the transaction or by the ETP operator concerned, as the case may be."
+  },
+  {
+   "title": "Flag misreported deals at once",
+   "plain": "Tell CCIL or the reporting agency straight away about any wrong or double report.",
+   "paras": [
+    "10(2)"
+   ],
+   "due": "Immediately",
+   "priority": "High",
+   "quote": "Any misreporting or multiple reporting of the same OTC market deal by a counterparty shall be immediately brought to the notice of CCIL or the agency referred to in para 10(1) above, as the case may be."
+  },
+  {
+   "title": "Give RBI the information it asks for",
+   "plain": "Send RBI any information, statement or clarification it asks for within the time it sets.",
+   "paras": [
+    "11"
+   ],
+   "due": "Within the time RBI sets",
+   "priority": "Medium",
+   "quote": "such persons/agencies shall furnish such information, statement or clarification within such time as specified by the Reserve Bank."
+  },
+  {
+   "title": "Follow RBI's accounting rules for these deals",
+   "plain": "Entities regulated by RBI must account for these deals as the annex sets out.",
+   "paras": [
+    "13(1)",
+    "Annex 2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The economic essence of a GSL transaction, viz., borrowing of eligible securities by placing other eligible securities, with the lender, as collateral shall be reflected in the books of the transacting parties, by accounting the same as collateralized lending and borrowing transaction, on the agreed terms."
+  },
+  {
+   "title": "Count SLR on borrowed securities, not lent ones",
+   "plain": "The borrower counts borrowed securities for SLR, and the lender cannot count securities it has lent.",
+   "paras": [
+    "14(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "SLR eligible securities borrowed under a GSL transaction shall be eligible to be reckoned for SLR by the borrower."
+  },
+  {
+   "title": "Count SLR on collateral received, not placed",
+   "plain": "The lender counts collateral received for SLR, and the borrower cannot count collateral it has placed.",
+   "paras": [
+    "14(2)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "SLR eligible securities received as collateral under a GSL transaction shall be eligible to be reckoned for SLR by the lender."
+  },
+  {
+   "title": "Sign the standard master agreement",
+   "plain": "Sign the standard bilateral master agreement drafted by FIMMDA with each counterparty, unless trading on an authorised platform.",
+   "paras": [
+    "15"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Participants undertaking GSL transactions shall enter into a standard bilateral master GSL agreement, with their counterparty, as per the documentation finalized by FIMMDA."
+  },
+  {
+   "title": "Keep lent securities on your books",
+   "plain": "The lender keeps lent securities in its investment account, and the borrower does not add them to its balance sheet.",
+   "paras": [
+    "Annex 2(a)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "the security lender shall not exclude the securities lent under a GSL transaction but continue to carry the same in its investment account reflecting its continued economic interest in the securities during the loan period."
+  },
+  {
+   "title": "Book the fee on an accrual basis",
+   "plain": "Record the lending fee as it accrues and carry only the part earned by the balance sheet date to profit and loss.",
+   "paras": [
+    "Annex 4(b)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The GSL income/expenditure shall be reckoned on accrual basis."
+  },
+  {
+   "title": "Pass on coupons received during the loan",
+   "plain": "Hand any coupon received on a lent security or collateral to its owner on the day it is received.",
+   "paras": [
+    "Annex 5(b)"
+   ],
+   "due": "On the day the coupon is received",
+   "priority": "Medium",
+   "quote": "the coupon received by the borrower (lender) of the security should be passed on to the lender (borrower) on the date of receipt, on value date basis, as the cash consideration payable by the borrower in the second leg does not include any intervening cash flows."
+  },
+  {
+   "title": "Keep marking securities to market",
+   "plain": "Keep valuing lent securities and collateral under the usual rules.",
+   "paras": [
+    "Annex 6"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The transacting parties shall continue to mark to market / value the securities lent or placed as collateral under GSL transactions as per applicable regulations / accounting standards."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under section 45W read with section 45U of the RBI Act, 1934, so failing to follow them can lead to action under that Act.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "RBI may, besides any penal or regulatory action under law, bar a person or agency that breaks these directions from these transactions for up to one month at a time, after giving it a hearing, and may make that action public.",
+   "paras": [
+    "16"
+   ]
+  }
+ ]
+}

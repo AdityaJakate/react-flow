@@ -1,0 +1,139 @@
+{
+ "code": "md-13343",
+ "summary": [
+  "Every entity other than an individual that trades over the counter in government securities, money market, foreign exchange or derivative markets needs a Legal Entity Identifier (LEI).",
+  "For non-derivative foreign exchange deals, the LEI is needed only for amounts of USD one million or more.",
+  "The LEI must come from an issuer accredited by GLEIF and must be kept current; an entity without a valid LEI cannot trade in these markets.",
+  "Entities that execute, report or hold these transactions must record the participants' LEIs in their systems.",
+  "From January 1, 2027, every over the counter derivative deal needs a Unique Transaction Identifier (UTI) of up to 52 characters, built on the LEI of the entity that generates it.",
+  "Who generates the UTI follows a fixed order, ending with the CCIL trade repository, and cross-border deals must get the UTI to CCIL within five Mumbai business days."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Get an LEI for OTC trades",
+   "plain": "Obtain an LEI from a GLEIF-accredited issuer before trading over the counter in markets RBI regulates.",
+   "paras": [
+    "5(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "All participants, resident and non-resident, undertaking transactions falling within the scope of these Direction shall obtain an LEI code from a Local Operating Unit (LOU) which is accredited by the Global Legal Entity Identifier Foundation (GLEIF)."
+  },
+  {
+   "title": "LEI for large forex deals",
+   "plain": "Clients doing non-derivative forex deals need an LEI for deals of USD one million or more.",
+   "paras": [
+    "4(2)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "For users / clients undertaking non-derivative foreign exchange transactions, the LEI code shall be applicable only for transactions involving an amount equivalent to or exceeding USD one million or equivalent thereof in other currencies."
+  },
+  {
+   "title": "Record participants' LEIs",
+   "plain": "If you execute, report or hold these transactions, capture each participant's LEI in your systems.",
+   "paras": [
+    "5(3)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Entities involved in / responsible for executing transactions, reporting or for depository functions in the markets regulated by the Reserve Bank shall capture the LEI code of the transacting participants in their systems."
+  },
+  {
+   "title": "Do not trade without an LEI",
+   "plain": "Entities without an LEI cannot transact in RBI-regulated markets.",
+   "paras": [
+    "5(4)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Entities without an LEI code shall not be eligible to undertake transactions in the financial markets regulated by the Reserve Bank."
+  },
+  {
+   "title": "Keep the LEI current",
+   "plain": "Renew the LEI so it stays current and does not lapse.",
+   "paras": [
+    "5(4)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Entities shall ensure that their LEI code is considered current under the rules of the global LEI system and has not lapsed."
+  },
+  {
+   "title": "Report a UTI for every OTC derivative",
+   "plain": "From January 1, 2027, generate or report a UTI for every OTC derivative deal under the governing directions.",
+   "paras": [
+    "1(3)",
+    "8(1)"
+   ],
+   "due": "From January 1, 2027",
+   "priority": "High",
+   "quote": "UTI shall be generated / reported for all transactions in OTC derivatives market undertaken in terms of the Governing Directions."
+  },
+  {
+   "title": "Follow the global UTI standard",
+   "plain": "Build the UTI under CPMI-IOSCO guidance: up to 52 characters, starting with the generator's LEI, unique for the deal's life.",
+   "paras": [
+    "8(2)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "UTI shall be generated in accordance with the UTI Technical Guidance issued by the Committee on Payments and Market Infrastructures (CPMI) - International Organisation of Securities Commissions (IOSCO) in February 2017."
+  },
+  {
+   "title": "Follow the UTI generation order",
+   "plain": "Decide who generates the UTI using RBI's order of responsibility; if no one does, CCIL's trade repository generates it.",
+   "paras": [
+    "8(3)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In terms of the waterfall, if a transaction is reported to the Clearing Corporation of India Limited – Trade Repository (CCIL-TR) without the UTI, the CCIL-TR shall generate the UTI for the transaction."
+  },
+  {
+   "title": "Send cross-border UTIs within five days",
+   "plain": "For deals also reportable abroad with an earlier deadline, get the UTI to CCIL's trade repository within five Mumbai business days.",
+   "paras": [
+    "8(4)"
+   ],
+   "due": "Within five Mumbai business days of the trade",
+   "priority": "High",
+   "quote": "In case the market participant is unable to obtain the UTI within the reporting deadline, the market participant may obtain and submit the UTI to CCIL-TR at the earliest thereafter, but in any case, within five Mumbai business days from the date of the transaction."
+  },
+  {
+   "title": "New UTI after novation",
+   "plain": "Keep the same UTI for amendments, but generate a new one when an event such as novation creates a new contract.",
+   "paras": [
+    "8(5)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "However, a lifecycle event such as novation that results in the creation of a new reportable derivative contract, as per extant reporting guidelines, shall necessitate the generation of a new UTI."
+  },
+  {
+   "title": "Put compliance arrangements in place",
+   "plain": "Make the arrangements needed to comply with these directions.",
+   "paras": [
+    "8(7)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Market participants shall ensure that necessary arrangements are put in place for ensuring compliance with these directions."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under section 45W read with section 45U of the RBI Act, 1934, so failing to follow them can lead to action under that Act. They do not set out a separate penalty.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "An entity without a valid LEI is not allowed to transact in the financial markets RBI regulates.",
+   "paras": [
+    "5(4)"
+   ]
+  }
+ ]
+}

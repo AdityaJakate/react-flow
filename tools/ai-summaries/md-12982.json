@@ -1,0 +1,240 @@
+{
+ "code": "md-12982",
+ "summary": [
+  "These directions set how All India Financial Institutions may raise money through term deposits, term money, certificates of deposit, commercial paper and bonds.",
+  "Borrowing through term deposits, term money, certificates of deposit and commercial paper together may not exceed 100 per cent of net owned funds.",
+  "Term deposits run one to five years, start at ₹10,000, must be rated, and can be withdrawn early only after a year, apart from listed hardship cases.",
+  "Term money runs three to six months and may be borrowed only from the kinds of bank the direction names.",
+  "Certificates of deposit are issued in demat form for one to three years from ₹5 lakh, can't be bought back early, and are reported to the CCIL trade repository.",
+  "Bonds can be issued without RBI approval but need at least three years' maturity, and no call or put option can be used in the first year.",
+  "No loans are allowed against the institution's own term deposits or certificates of deposit unless the RBI permits it."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Keep borrowings within the umbrella limit",
+   "plain": "Total borrowing through term deposits, term money, certificates of deposit and commercial paper may not exceed 100 per cent of net owned funds.",
+   "paras": [
+    "5",
+    "6"
+   ],
+   "due": "At all times",
+   "priority": "High",
+   "quote": "The aggregate borrowings under the UL shall not at any time exceed 100 per cent of the NOF of an AIFI as per its latest audited balance sheet, or as approved by the RBI."
+  },
+  {
+   "title": "Raise term deposits for one to five years",
+   "plain": "Term deposits must run at least one year and at most five years, with a minimum size of ₹10,000.",
+   "paras": [
+    "7"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An AIFI shall be permitted to raise TDs for a maturity period of not less than one year and not exceeding five years."
+  },
+  {
+   "title": "Cap brokerage on deposits at 1 per cent",
+   "plain": "Do not pay brokerage of more than 1 per cent of deposits accepted.",
+   "paras": [
+    "7"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Provided further that the AIFI shall not pay brokerage exceeding one per cent of the deposits accepted."
+  },
+  {
+   "title": "No early withdrawal in the first year",
+   "plain": "Do not allow term deposits to be withdrawn before a year, except for death, medical needs, education and other Board-approved reasons.",
+   "paras": [
+    "8"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An AIFI shall not allow premature withdrawal of TDs before completion of one year."
+  },
+  {
+   "title": "Pay no interest on withdrawals within six months",
+   "plain": "A deposit withdrawn within six months earns no interest, and one withdrawn between six months and a year earns the average savings rate.",
+   "paras": [
+    "9"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Provided that for deposits where premature withdrawal has been made before completion of six months, no interest shall be payable to the depositor."
+  },
+  {
+   "title": "Get term deposits rated",
+   "plain": "Have term deposits rated by a SEBI-approved credit rating agency.",
+   "paras": [
+    "10"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An AIFI shall mandatorily have its TDs rated from a SEBI-approved Credit Rating Agency."
+  },
+  {
+   "title": "No loans against own term deposits",
+   "plain": "Do not lend against term deposits the institution has accepted unless the RBI allows it.",
+   "paras": [
+    "11"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An AIFI shall not be permitted to provide loans against the TDs accepted, unless specifically permitted by the RBI."
+  },
+  {
+   "title": "Borrow term money for three to six months",
+   "plain": "Term money borrowing must run between three and six months.",
+   "paras": [
+    "12"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An AIFI shall be permitted to borrow through term money for a maturity period of not less than three months and not exceeding six months."
+  },
+  {
+   "title": "Borrow term money only from banks",
+   "plain": "Term money may be borrowed only from the two kinds of bank the direction names.",
+   "paras": [
+    "14"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An AIFI shall be permitted to borrow term money only from scheduled commercial banks and co-operative banks."
+  },
+  {
+   "title": "Issue certificates of deposit in demat form",
+   "plain": "Issue certificates of deposit only in dematerialised form held with a SEBI-registered depository.",
+   "paras": [
+    "15"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "CDs shall be issued only in dematerialised form and held with a depository registered with SEBI."
+  },
+  {
+   "title": "Issue certificates of deposit from ₹5 lakh",
+   "plain": "Issue certificates of deposit in lots of ₹5 lakh and multiples of it.",
+   "paras": [
+    "17"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "CDs shall be issued in a minimum denomination of ₹5 lakh and in multiples of ₹5 lakh thereafter."
+  },
+  {
+   "title": "Keep certificate of deposit tenor one to three years",
+   "plain": "Certificates of deposit must run between one and three years at issue.",
+   "paras": [
+    "18"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The tenor of a CD at issuance shall not be less than one year and shall not exceed three years."
+  },
+  {
+   "title": "No buyback, grace period or loans on certificates of deposit",
+   "plain": "Do not buy back own certificates of deposit early, give no grace period on repayment, and lend nothing against them.",
+   "paras": [
+    "18"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Provided that the AIFI shall not be permitted to buy back its own CDs before maturity."
+  },
+  {
+   "title": "Issue certificates of deposit on T+1",
+   "plain": "Issue certificates of deposit one day after the offer period closes.",
+   "paras": [
+    "19"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "CDs shall be issued on a T+1 basis where T represents the date of closure of the offer period for issuance of the CDs."
+  },
+  {
+   "title": "Link floating rate certificates of deposit to an approved benchmark",
+   "plain": "Reset floating rate certificates of deposit at agreed intervals against a benchmark from an authorised administrator or FIMMDA.",
+   "paras": [
+    "20"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Provided further that the interest rate on the floating rate CDs shall be reset at periodic rests agreed to at the time of issue and shall be linked to a benchmark published by a Financial Benchmark Administrator, as authorised by Reserve Bank, or approved by the FIMMDA for this purpose."
+  },
+  {
+   "title": "Settle secondary trades on DvP",
+   "plain": "Settle over the counter trades on T+0 or T+1, and all secondary trades on a delivery versus payment basis.",
+   "paras": [
+    "21"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Provided further that all secondary market transactions in CDs shall be settled on a Delivery versus Payment (DvP) basis through the clearing corporation of any recognized stock exchange or any other mechanism approved by the RBI."
+  },
+  {
+   "title": "Report new certificates of deposit by 5:30 PM",
+   "plain": "Report each primary issue to the CCIL trade repository by 5:30 PM on the day of issue.",
+   "paras": [
+    "22(1)"
+   ],
+   "due": "By 5:30 PM on the issue day",
+   "priority": "High",
+   "quote": "Details of primary issuance of a CD shall be reported by the issuer to the Trade Repository (TR) of the Clearing Corporation of India Ltd. (CCIL) by 5:30 PM on the day of issuance or as decided by the RBI."
+  },
+  {
+   "title": "Report secondary trades within 15 minutes",
+   "plain": "Report every secondary market trade in certificates of deposit to the trade repository within 15 minutes of agreeing the price.",
+   "paras": [
+    "22(2)"
+   ],
+   "due": "Within 15 minutes of execution",
+   "priority": "High",
+   "quote": "All secondary market transactions executed in the OTC market and / or on recognised stock exchanges in CDs shall be reported, with time stamp, within 15 minutes of execution (the time when price is agreed) on the TR by each counterparty to the transaction."
+  },
+  {
+   "title": "Issue bonds with at least three years' maturity",
+   "plain": "Bonds may be issued without RBI approval but must mature in at least three years.",
+   "paras": [
+    "24"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Provided that the minimum maturity of the bond at issuance shall be 3 years."
+  },
+  {
+   "title": "No bond options in the first year",
+   "plain": "No call, put or exit option on a bond may be used within a year of issue.",
+   "paras": [
+    "24"
+   ],
+   "due": "First year after issue",
+   "priority": "Medium",
+   "quote": "Provided further that no call or put or exit options (by whatever name called) on the bonds shall be exercisable before the expiry of one year from the date of issue of the bonds"
+  },
+  {
+   "title": "Follow other regulators' rules on issues",
+   "plain": "Also follow any other regulator's rules that apply to these instruments.",
+   "paras": [
+    "25"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An AIFI shall ensure to comply with the provisions of any directions, regulations, or guidelines issued by any regulator or any other authority that may be applicable, in respect of issue of all the above-mentioned instruments."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under section 45L of the RBI Act, 1934, so failing to follow them can lead to action under that Act. They do not set out a separate penalty.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "Penalties and proceedings for breaches of the repealed instructions still stand.",
+   "paras": [
+    "27"
+   ]
+  }
+ ]
+}

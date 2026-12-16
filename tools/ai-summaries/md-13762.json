@@ -1,0 +1,382 @@
+{
+ "code": "md-13762",
+ "summary": [
+  "These directions set the rules for White Label ATM Operators, non-bank companies that own and run ATMs for all banks' customers, and apply from November 27, 2026.",
+  "An operator needs RBI authorisation under the payment systems law and a net worth of at least ₹100 crore at all times.",
+  "New ATMs must favour semi-urban and rural areas, at least in a 1:2:3 ratio of metro and urban to semi-urban to rural, and operators cannot take over bank ATMs.",
+  "Operators earn only the interchange fee from banks and cannot charge bank customers directly.",
+  "Each operator works through one or more sponsor banks, with a three-way service agreement covering settlement and failed transaction complaints.",
+  "Operators may source cash from banks or the RBI, offer card-less withdrawal and cash deposit, co-brand with banks and show advertisements within limits.",
+  "The card issuing bank handles complaints on failed transactions, and the sponsor bank repays it for any compensation caused by its own or the operator's delay.",
+  "A monthly statistics return (R330) is due on the CIMS portal by the 7th of the next month."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Get RBI authorisation",
+   "plain": "Apply for authorisation to run White Label ATMs under the RBI's payment system authorisation directions.",
+   "paras": [
+    "3"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A non-bank entity shall seek authorisation for operating White Label ATMs in accordance with the RBI’s"
+  },
+  {
+   "title": "Cover the activity in the MOA",
+   "plain": "The company's memorandum of association must cover running these ATMs.",
+   "paras": [
+    "4"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Memorandum of Association (MOA) of the applicant entity must cover the proposed activity of operating WLAs."
+  },
+  {
+   "title": "Do not transfer the authorisation",
+   "plain": "Do not assign or transfer the authorisation without the RBI's prior approval.",
+   "paras": [
+    "4"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The authorisation issued to a WLAO cannot be assigned/transferred without prior approval of the Reserve Bank of India."
+  },
+  {
+   "title": "Keep ₹100 crore net worth",
+   "plain": "Keep net worth of at least ₹100 crore at all times.",
+   "paras": [
+    "6"
+   ],
+   "due": "At all times",
+   "priority": "High",
+   "quote": "Non-bank entities must have net worth of at least ₹100 crore as per the last audited balance sheet which have to be maintained at all times."
+  },
+  {
+   "title": "Certify new capital",
+   "plain": "If capital is added after the audit, submit a Chartered Accountant's certificate with the application.",
+   "paras": [
+    "7",
+    "8"
+   ],
+   "due": "With the application",
+   "priority": "Medium",
+   "quote": "can do so provided they submit a certificate to this effect from a Chartered Accountant that additional capital has been infused to satisfy the criterion of net-worth of ₹100 crore."
+  },
+  {
+   "title": "Start only after authorisation",
+   "plain": "Start setting up and running ATMs only after the RBI authorises you.",
+   "paras": [
+    "9"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Non-bank entities shall commence setting up and operating WLAs only after it has been authorised to do so by the RBI under the Payment and Settlement Systems Act, 2007."
+  },
+  {
+   "title": "Keep the 1:2:3 deployment ratio",
+   "plain": "Place ATMs mainly in semi-urban and rural areas, at least 1:2:3 across metro and urban, semi-urban and rural.",
+   "paras": [
+    "10"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "WLA Operators (WLAOs) must ensure that their ATM deployment pattern is biased towards semi-urban and rural regions and the region wise ratio of at least 1:2:3 in metro / urban, semi-urban and rural regions respectively is maintained."
+  },
+  {
+   "title": "Do not take over bank ATMs",
+   "plain": "Do not take over ATMs run by banks.",
+   "paras": [
+    "10"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "WLAOs would not be permitted to take over ATMs operated by banks."
+  },
+  {
+   "title": "Enable EMV chip and PIN",
+   "plain": "Enable every ATM for EMV chip and PIN cards.",
+   "paras": [
+    "11"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "All the ATMs deployed by WLAOs shall necessarily be enabled for processing EMV chip and PIN cards."
+  },
+  {
+   "title": "Count these ATMs in free transactions",
+   "plain": "Transactions at these ATMs count toward the free other-bank ATM transactions.",
+   "paras": [
+    "12"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "on number of free transactions in a month as applicable to bank customers for using other bank ATMs would be inclusive of the transactions effected at the WLAs."
+  },
+  {
+   "title": "Take only the interchange fee",
+   "plain": "Take no fee from card issuing banks other than the interchange fee.",
+   "paras": [
+    "13"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The WLA Operator would not be entitled to any fee from the card issuer-bank other than the \"Interchange\" fee payable to \"acquirer\" bank under the bank owned ATM scenario."
+  },
+  {
+   "title": "Do not charge customers directly",
+   "plain": "Never charge bank customers directly for using the ATMs.",
+   "paras": [
+    "14"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "WLAs are not permitted to charge bank customer directly for the use of WLAs."
+  },
+  {
+   "title": "Maintain and service the ATMs",
+   "plain": "Maintenance and servicing of the ATMs is the operator's job alone.",
+   "paras": [
+    "15"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Maintenance and servicing of the WLAs shall be the sole responsibility of the WLAO."
+  },
+  {
+   "title": "Choose qualified sponsor banks",
+   "plain": "Each sponsor bank must be a member of an authorised ATM or card network and of RTGS.",
+   "paras": [
+    "16"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Sponsor Bank should be a member of the ATM Network Operators/ Card Payment Network Operators authorised by the RBI and also be a member of the RTGS."
+  },
+  {
+   "title": "Settle only through the sponsor bank",
+   "plain": "Settle all ATM transactions only in the sponsor bank's books through the connected network.",
+   "paras": [
+    "17"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "ensure that the settlement of all the transactions at the WLAs shall be done only in the books of the Sponsor Bank through the ATM Network Operators/ Card Payment Network Operators with whom the WLAO has established connectivity."
+  },
+  {
+   "title": "Sign a three-way service agreement",
+   "plain": "Sign a tri-partite agreement with the network and sponsor bank covering settlement and failed transaction complaints, with clear roles.",
+   "paras": [
+    "18"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The ATM Network Operators/ Card Payment Network Operators, the WLAO and the Sponsor Bank shall enter into a tri-partite Service Level Agreements (SLAs) to address issues relating to inter-bank settlement of the transactions at the WLAs, and settlement of customer complaints relating to failed ATM transactions."
+  },
+  {
+   "title": "Networks treat operators as members",
+   "plain": "Card networks bring operators under their procedural rules and dispute resolution as if they were members.",
+   "paras": [
+    "21"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "ATM Network Operators/ Card Payment Network Operators should bring the WLAO under the ambit of the Network’s Procedural Guidelines as though they are members"
+  },
+  {
+   "title": "Accept all network cards",
+   "plain": "Accept domestic and international credit, debit and prepaid cards issued under authorised card networks.",
+   "paras": [
+    "22"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The cards issued under card payment network schemes (authorised under the PSS Act 2007) shall be accepted by WLAs."
+  },
+  {
+   "title": "Tell the RBI when card acceptance starts",
+   "plain": "Tell the RBI when you start accepting these cards.",
+   "paras": [
+    "22"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "WLAOs who have been authorised and have commenced operations are required to intimate RBI regarding commencement of this service."
+  },
+  {
+   "title": "Connect to card networks",
+   "plain": "Set up technical links with each card network directly or through a sponsor bank.",
+   "paras": [
+    "22(a)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The WLA operators (WLAO) have to ensure that they have established technical connectivity with the respective card network operators either directly or through their sponsor banks."
+  },
+  {
+   "title": "Get conversion rates only from AD banks",
+   "plain": "If you offer currency conversion for foreign cards, take rates only from an authorised dealer bank.",
+   "paras": [
+    "22(b)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The currency conversion rate will only be obtained from authorised dealer bank."
+  },
+  {
+   "title": "Sign a cash supply agreement",
+   "plain": "Sign an agreement with each cash supplier bank for genuine, good quality notes; that bank answers for note quality.",
+   "paras": [
+    "23"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A suitable Service Level Agreement (SLA) may be drawn up between the WLAO and the cash supplier bank for adequate supply of genuine and good quality notes."
+  },
+  {
+   "title": "Tell the RBI about cash sourcing",
+   "plain": "Tell the RBI when you start sourcing cash from banks other than the sponsor bank.",
+   "paras": [
+    "23"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "WLAOs who have been authorised and have commenced operations are required to intimate RBI regarding commencement of this service."
+  },
+  {
+   "title": "Buy wholesale cash in bulk only",
+   "plain": "Buy cash from the RBI or currency chests only above 1 lakh pieces, in multiples, against full payment.",
+   "paras": [
+    "24"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "WLAO may buy wholesale cash, above a threshold of 1 lakh pieces (and in multiples thereof) of any denomination, directly from the Reserve Bank (Issue Offices) and Currency Chests against full payment."
+  },
+  {
+   "title": "No extra charges on card-less withdrawal",
+   "plain": "Charge nothing on card-less withdrawals beyond the set interchange fee and customer charges.",
+   "paras": [
+    "25"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The on-us / off-us ICCW transactions shall be processed without levy of any charges other than those prescribed under the circular on Interchange Fee and Customer Charges."
+  },
+  {
+   "title": "Match card-less limits and TAT rules",
+   "plain": "Keep card-less limits in line with ATM limits, and apply the failed transaction turnaround and compensation rules.",
+   "paras": [
+    "26"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Withdrawal limits for ICCW transactions shall be in-line with the limits for regular on-us / off-us ATM withdrawals."
+  },
+  {
+   "title": "Board policy for co-branding",
+   "plain": "Co-brand with banks only under a Board approved policy that sets each partner's role.",
+   "paras": [
+    "28"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Such co-branding arrangements shall be as per the Board approved policy of the WLAO and clearly specifying the roles, responsibilities and obligations of each co-branding partner."
+  },
+  {
+   "title": "Keep the operator's name larger",
+   "plain": "Keep the operator's name permanent, larger than the partner's and prominent on the main signboard.",
+   "paras": [
+    "28"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "However, the name of WLAO should be permanently displayed, should be visually larger than the co-branding partner, and be prominently visible on the main signboard."
+  },
+  {
+   "title": "Follow advertising codes",
+   "plain": "Advertisements follow ASCI codes and other rules; financial product ads must fit RBI, SEBI, IRDAI and PFRDA rules.",
+   "paras": [
+    "29"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The advertisements placed on such ATMs would be subject to the Advertising Standards Council of India (ASCI) codes and other regulations."
+  },
+  {
+   "title": "No non-financial ads on the main signboard",
+   "plain": "Non-financial ads may go anywhere in the premises except the main signboard.",
+   "paras": [
+    "30"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "WLAO may also display advertisements pertaining to non-financial products / services anywhere within the WLA premises, including the WLA screen, except the main signboard."
+  },
+  {
+   "title": "Stop screen ads during transactions",
+   "plain": "Ads on the screen must disappear once a customer starts a transaction.",
+   "paras": [
+    "32"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The WLAO shall ensure that the advertisements running on the screen disappear once the customer commences a transaction."
+  },
+  {
+   "title": "Share records for complaints",
+   "plain": "The sponsor bank makes sure the operator gives the issuing bank the records needed for failed transaction complaints.",
+   "paras": [
+    "33"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "For this purpose, the Sponsor Bank should have necessary arrangement with the WLAO."
+  },
+  {
+   "title": "Apply complaint timelines and compensation",
+   "plain": "Bank ATM rules on complaint timelines and compensation apply to these ATMs too.",
+   "paras": [
+    "34"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The extant directives of the RBI on the timelines for resolution of complaints and compensation of failed ATM transactions at bank operated ATMs would mutatis mutandis, apply to transactions at the WLA."
+  },
+  {
+   "title": "Follow bank ATM rules",
+   "plain": "Follow all RBI rules for bank ATMs on services, operations, cyber security, cash handling and security.",
+   "paras": [
+    "35"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "at the bank ATMs would also apply to the WLAs."
+  },
+  {
+   "title": "File the R330 return monthly",
+   "plain": "Submit the WLA Statistics return (R330) every month on the CIMS portal by the 7th of the next month.",
+   "paras": [
+    "36",
+    "37"
+   ],
+   "due": "By the 7th of each month",
+   "priority": "High",
+   "quote": "The return for every month should be submitted by the 7th of the succeeding month."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under section 18 read with section 10(2) of the Payment and Settlement Systems Act, 2007, so failing to follow them can lead to action under that Act.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "If a delay by the sponsor bank or the operator in resolving a failed transaction complaint makes the issuing bank pay a penalty to the customer, the sponsor bank must compensate the issuing bank, and may recover it from the operator under their agreement.",
+   "paras": [
+    "34"
+   ]
+  }
+ ]
+}

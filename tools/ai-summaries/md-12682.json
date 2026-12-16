@@ -1,0 +1,304 @@
+{
+ "code": "md-12682",
+ "summary": [
+  "These directions set when parties to over-the-counter derivatives that are not cleared through a central counterparty must exchange variation margin and initial margin.",
+  "They cover such foreign exchange, rupee interest rate, bond forward and credit derivative contracts entered into from November 08, 2024.",
+  "Regulated entities with average outstanding non-centrally cleared derivatives of ₹25,000 crore or more must exchange variation margin, and those at ₹60,000 crore or more must also exchange initial margin, with other covered entities.",
+  "Variation margin is worked out daily on a net basis, initial margin is exchanged gross, and both must move within three business days.",
+  "Initial margin must be kept separate, cannot be reused, and can be held in India only with a scheduled bank or CCIL.",
+  "Only listed kinds of collateral may be used, with set haircuts, and entities need dispute rules, model checks and a Board policy before relying on foreign margin rules."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Work out average outstanding derivatives each year",
+   "plain": "Average the notional amount of outstanding non-centrally cleared derivatives at the end of March, April and May.",
+   "paras": [
+    "4.3(1)"
+   ],
+   "due": "Each year, using March, April and May",
+   "priority": "Medium",
+   "quote": "AANA of outstanding NCCDs shall be calculated as the simple average of the total notional amount of outstanding NCCDs as at the end of March, April and May of a year."
+  },
+  {
+   "title": "Count the whole group's contracts",
+   "plain": "Include every such contract of the consolidated group, but leave out deals inside the group.",
+   "paras": [
+    "4.3(2)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "AANA calculation shall include all NCCD contracts of the consolidated group, including those outside the scope of these Directions, but exclude intra-group transactions."
+  },
+  {
+   "title": "Exchange variation margin with covered counterparties",
+   "plain": "Exchange variation margin when the other side is also a covered entity for variation margin.",
+   "paras": [
+    "4.4(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A Domestic Covered Entity – VM shall exchange Variation Margin with a counterparty to an NCCD transaction if the counterparty is a Domestic Covered Entity – VM or a Foreign Covered Entity – VM."
+  },
+  {
+   "title": "Exchange initial margin with covered counterparties",
+   "plain": "Exchange initial margin when the other side is also a covered entity for initial margin.",
+   "paras": [
+    "4.4(2)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A Domestic Covered Entity – IM shall exchange Initial Margin with a counterparty to an NCCD transaction if the counterparty is a Domestic Covered Entity – IM or a Foreign Covered Entity – IM."
+  },
+  {
+   "title": "Check whether each counterparty is covered",
+   "plain": "Have a process to find out if a counterparty is a covered entity, for example by taking its declaration.",
+   "paras": [
+    "4.4(3)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Covered Entities shall put in place appropriate processes for ascertaining whether a counterparty to an NCCD transaction is a Covered Entity for exchange of Variation Margin or Initial Margin."
+  },
+  {
+   "title": "Manage risk on deals left out of margining",
+   "plain": "Have risk policies for deals where you choose not to exchange margin.",
+   "paras": [
+    "4.4(4)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Covered Entities shall however, develop appropriate risk management policies and procedures to manage the risks associated with such transactions."
+  },
+  {
+   "title": "Calculate variation margin daily",
+   "plain": "Calculate variation margin every day, net across contracts under one netting agreement.",
+   "paras": [
+    "5.1(2)",
+    "5.1(3)"
+   ],
+   "due": "Daily",
+   "priority": "High",
+   "quote": "Variation Margin shall be calculated on a daily basis."
+  },
+  {
+   "title": "Recalculate initial margin at least every 10 working days",
+   "plain": "Recalculate initial margin when exposure changes, and at least every 10 working days.",
+   "paras": [
+    "5.2(1)"
+   ],
+   "due": "At least every 10 working days",
+   "priority": "High",
+   "quote": "Provided that the initial margin shall be recalculated within a period not exceeding 10 working days."
+  },
+  {
+   "title": "Record why you chose the margin approach",
+   "plain": "Use one approach per asset class and record why you chose it or changed it.",
+   "paras": [
+    "5.2(3)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "the reasons for selecting the particular approach as well as reasons for change in approach, where applicable, shall be documented."
+  },
+  {
+   "title": "Exchange initial margin on a gross basis",
+   "plain": "Do not net the initial margin each side owes the other.",
+   "paras": [
+    "6(2)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Initial Margin shall be exchanged on a gross basis without any netting of Initial Margin amounts owed by the two counterparties, across all NCCD contracts that are executed under a single, legally enforceable netting agreement."
+  },
+  {
+   "title": "Exchange margin within three business days",
+   "plain": "Call and exchange margin as soon as possible, and no later than three business days after the trade or recalculation.",
+   "paras": [
+    "6(5)"
+   ],
+   "due": "Within 3 business days of trade or recalculation",
+   "priority": "High",
+   "quote": "Variation Margin and Initial Margin shall be called and exchanged at the earliest time possible after the transaction date"
+  },
+  {
+   "title": "Keep initial margin available after a default",
+   "plain": "Hold initial margin so the collecting side can use it quickly if the poster defaults.",
+   "paras": [
+    "8(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "the margin collected is available to the collecting party on a timely basis following a default by the posting party"
+  },
+  {
+   "title": "Keep initial margin separate",
+   "plain": "Keep collected initial margin apart from your own assets, and offer the poster further segregation.",
+   "paras": [
+    "8(3)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Initial Margin collected shall be segregated from the proprietary assets of the collecting party"
+  },
+  {
+   "title": "Do not reuse initial margin",
+   "plain": "Never re-pledge, reuse or use collected initial margin for any other deal.",
+   "paras": [
+    "8(4)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Initial Margin collected shall not be re-hypothecated, re-pledged or re-used or used as margin or guarantee for, or to secure any other transaction."
+  },
+  {
+   "title": "Pass interest on initial margin to the poster",
+   "plain": "Make sure interest earned on initial margin is paid to or held for the party that posted it.",
+   "paras": [
+    "8(6)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The Covered Entity shall ensure that the interest accrued to the counterparty are paid to or held for the benefit of the counterparty, as the case may be."
+  },
+  {
+   "title": "Check the collateral service provider",
+   "plain": "Satisfy yourself that the collateral service provider can safely keep the initial margin.",
+   "paras": [
+    "9(2)",
+    "9(4)",
+    "9(5)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The Covered Entity shall satisfy itself of the ability of the collateral service provider to safekeep the Initial Margin collected."
+  },
+  {
+   "title": "Apply haircuts to collateral",
+   "plain": "Apply at least the haircuts in Annex III to collateral received.",
+   "paras": [
+    "10(5)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Risk-sensitive haircuts shall be applied to the value of the collateral received."
+  },
+  {
+   "title": "Add the 8% currency mismatch haircut",
+   "plain": "Apply an extra 8% haircut to collateral in a currency other than the agreed one.",
+   "paras": [
+    "10(6)",
+    "10(7)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "an additional currency mismatch haircut of eight per cent shall be applied to all non-cash collateral received in a currency other than the base currency or eligible currencies as agreed in the credit support annex."
+  },
+  {
+   "title": "Do not accept the counterparty's own securities",
+   "plain": "Securities issued by either party or their related parties cannot be used as collateral.",
+   "paras": [
+    "10(8)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Securities issued by either of the counterparties to an NCCD transaction, or their related parties, shall not be accepted as collateral."
+  },
+  {
+   "title": "Control risks on collateral received",
+   "plain": "Set controls for wrong-way, concentration and liquidity risk on collateral.",
+   "paras": [
+    "10(9)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Counterparties shall establish appropriate controls to manage the risks associated with the collateral received"
+  },
+  {
+   "title": "Have a Board policy before using foreign margin rules",
+   "plain": "Have a Board-approved policy for judging foreign margin rules and put each assessment to the Board's risk committee.",
+   "paras": [
+    "11(4)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "the Domestic Covered Entity shall put in place a Board-approved policy for the comparability assessment."
+  },
+  {
+   "title": "Do a legal review for doubtful jurisdictions",
+   "plain": "Before skipping margin where netting may not be enforceable, do and record a legal review and set limits.",
+   "paras": [
+    "11(7)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The Domestic Covered Entity shall undertake a legal review and document the basis for identifying a jurisdiction where close-out netting and/or collateral arrangements are not legally enforceable"
+  },
+  {
+   "title": "Put dispute rules in place before trading",
+   "plain": "Have policies to resolve margin disputes, with escalation, before the first deal.",
+   "paras": [
+    "12(1)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Counterparties shall ensure that appropriate policies and procedures for dispute resolution are in place before undertaking an NCCD transaction."
+  },
+  {
+   "title": "Pay the undisputed margin first",
+   "plain": "In a dispute, exchange the amount not in dispute and settle the rest quickly.",
+   "paras": [
+    "12(2)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "In case of a margin dispute, counterparties shall exchange the non-disputed amount first"
+  },
+  {
+   "title": "Validate the margin model every year",
+   "plain": "If you use a model, have it independently validated at the start and at least yearly.",
+   "paras": [
+    "Annex II(2)"
+   ],
+   "due": "At least once a year",
+   "priority": "Medium",
+   "quote": "The model shall be subject to initial and periodical (at least once a year) independent validation to validate its conceptual soundness and the appropriateness of the model for the derivatives for which it is being used"
+  },
+  {
+   "title": "Get the margin model approved and documented",
+   "plain": "Get the Board to approve the model and document its method, validation and back-testing.",
+   "paras": [
+    "Annex II(3)",
+    "Annex II(4)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Covered Entities shall document the model methodology, model specifications, validation reports and back-testing methodology and results."
+  },
+  {
+   "title": "Give RBI information when asked",
+   "plain": "Give RBI any information or clarification it asks for within its time frame.",
+   "paras": [
+    "13"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "the agency shall furnish such additional information and clarification within the time frame specified."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under section 45W read with section 45U of the RBI Act, 1934 and the Foreign Exchange Management Act, 1999, so failing to follow them can lead to action under those Acts. They do not set out a separate penalty.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "RBI can direct an entity to use the standardised method for initial margin, and can set extra conditions for using foreign margin rules.",
+   "paras": [
+    "5.2(4)",
+    "11(6)"
+   ]
+  }
+ ]
+}

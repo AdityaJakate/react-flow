@@ -1,0 +1,360 @@
+{
+ "code": "md-12156",
+ "summary": [
+  "These directions set the rules for prepaid payment instruments (PPIs) such as wallets and prepaid cards, issued by banks and non-banks.",
+  "A non-bank needs RBI authorisation, must be an Indian company, and needs Rs.5 crore net worth at application and Rs.15 crore by the end of its third year.",
+  "They set PPI types and limits: small PPIs, full-KYC PPIs up to Rs.2 lakh outstanding, gift PPIs and PPIs for mass transit.",
+  "Non-bank issuers must keep customer money in an escrow account that never falls below outstanding PPIs and merchant dues, with a quarterly auditor certificate.",
+  "PPIs must be valid for at least a year from the last load, pay no interest, and carry no paper vouchers.",
+  "Issuers must follow KYC and PMLA rules, keep transaction logs for ten years and file suspicious transaction reports.",
+  "They need strong security, two factor authentication for wallet debits, a grievance system, and limits on customer liability for unauthorised transactions."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Get RBI authorisation before operating",
+   "plain": "No entity may set up or run a PPI payment system without RBI approval.",
+   "paras": [
+    "1.7"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "No entity can set up and operate payment systems for PPIs without prior approval / authorisation of RBI."
+  },
+  {
+   "title": "Be an Indian company",
+   "plain": "A non-bank applying for authorisation must be a company incorporated in India.",
+   "paras": [
+    "4.2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Non-bank entities applying for authorisation shall be a company incorporated in India and registered under the Companies Act, 1956 / 2013."
+  },
+  {
+   "title": "Hold Rs.5 crore net worth at application",
+   "plain": "A non-bank applicant needs a positive net worth of at least Rs.5 crore in its latest audited balance sheet.",
+   "paras": [
+    "4.5"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "All non-bank entities seeking authorisation from RBI under the PSS Act shall have a minimum positive net-worth of Rs.5 crore as per the latest audited balance sheet at the time of submitting the application."
+  },
+  {
+   "title": "Reach Rs.15 crore net worth by year three",
+   "plain": "By the end of the third financial year after final authorisation, net worth must reach Rs.15 crore and stay there.",
+   "paras": [
+    "4.5"
+   ],
+   "due": "By the end of the third financial year after final authorisation",
+   "priority": "High",
+   "quote": "Thereafter, by the end of the third financial year from the date of receiving final authorisation, they shall achieve a minimum positive net-worth of Rs.15 crore which shall be maintained at all times."
+  },
+  {
+   "title": "Submit the system audit report within six months",
+   "plain": "After in-principle approval, submit a satisfactory system audit report within six months, or the approval lapses.",
+   "paras": [
+    "5.4"
+   ],
+   "due": "Within six months of in-principle approval",
+   "priority": "High",
+   "quote": "The entity shall submit a satisfactory System Audit Report (SAR) to RBI within these six months, failing which the in-principle approval shall lapse automatically."
+  },
+  {
+   "title": "Start business within six months of authorisation",
+   "plain": "Begin operations within six months of the certificate of authorisation, or it lapses.",
+   "paras": [
+    "5.6"
+   ],
+   "due": "Within six months of the certificate of authorisation",
+   "priority": "High",
+   "quote": "Entities granted final authorisation shall commence business within six months from the grant of CoA failing which the authorisation shall lapse automatically."
+  },
+  {
+   "title": "Report a change in control within 15 days",
+   "plain": "Tell RBI within 15 days, with full details, of any takeover, change in control or change in management.",
+   "paras": [
+    "5.10"
+   ],
+   "due": "Within 15 days of the change",
+   "priority": "High",
+   "quote": "Any takeover or acquisition of control or change in management of a non-bank entity shall be communicated to the CGM, DPSS, CO, RBI, Mumbai within 15 days with complete details"
+  },
+  {
+   "title": "Keep transaction logs for ten years",
+   "plain": "Keep a log of every PPI transaction for at least ten years.",
+   "paras": [
+    "6.3"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "PPI issuer shall maintain a log of all the transactions undertaken using the PPIs for at least ten years."
+  },
+  {
+   "title": "File suspicious transaction reports",
+   "plain": "File suspicious transaction reports with FIU-IND.",
+   "paras": [
+    "6.3"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The PPI issuer shall also file Suspicious Transaction Reports (STRs) to Financial Intelligence Unit-India (FIU-IND)."
+  },
+  {
+   "title": "Pay no interest on balances",
+   "plain": "Do not pay interest on money held in PPIs.",
+   "paras": [
+    "7.4"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "PPI issuer shall not pay any interest on PPI balances."
+  },
+  {
+   "title": "Cap cash loading at Rs.50,000 a month",
+   "plain": "Cash loaded into PPIs must not exceed Rs.50,000 a month, within the PPI's overall limit.",
+   "paras": [
+    "7.6"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Cash loading to PPIs shall be limited to Rs.50,000/- per month subject to overall limit of the PPI."
+  },
+  {
+   "title": "Issue no paper vouchers",
+   "plain": "Do not issue PPIs as paper vouchers.",
+   "paras": [
+    "7.7"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "No PPI shall be issued in the form of paper vouchers."
+  },
+  {
+   "title": "Allow no remittance without KYC",
+   "plain": "No remittance may be made from a PPI unless KYC requirements are met.",
+   "paras": [
+    "7.12"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "There shall be no remittance without compliance to KYC requirements."
+  },
+  {
+   "title": "Keep full-KYC balances within Rs.2 lakh",
+   "plain": "The amount outstanding in a full-KYC PPI must never exceed Rs.2 lakh.",
+   "paras": [
+    "9.2"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The amount outstanding shall not exceed Rs.2,00,000/- at any point of time"
+  },
+  {
+   "title": "Limit other fund transfers to Rs.10,000 a month",
+   "plain": "Fund transfers from full-KYC PPIs, other than to pre-registered beneficiaries, are limited to Rs.10,000 a month.",
+   "paras": [
+    "9.2"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Funds transfer limits for all other cases shall be restricted to Rs.10,000/- per month"
+  },
+  {
+   "title": "Keep the escrow balance covered every day",
+   "plain": "At the end of each day, the escrow balance must cover outstanding PPIs and amounts due to merchants.",
+   "paras": [
+    "12.3(ii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The balance in the escrow account shall not, at the end of the day, be lower than the value of outstanding PPIs and payments due to merchants."
+  },
+  {
+   "title": "Submit the quarterly escrow certificate",
+   "plain": "Submit the auditor certificate on the escrow balance within a fortnight after each quarter ends.",
+   "paras": [
+    "12.3(ix)"
+   ],
+   "due": "Within a fortnight after each quarter",
+   "priority": "High",
+   "quote": "The certificate shall be submitted within a fortnight from the end of quarter to which it pertains."
+  },
+  {
+   "title": "Keep PPIs valid for at least a year",
+   "plain": "Every PPI must stay valid for at least one year from its last load or reload.",
+   "paras": [
+    "13.1"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "All PPIs issued in the country shall have a minimum validity period of one year from the date of last loading / reloading in the PPI."
+  },
+  {
+   "title": "Do not take expired balances as profit early",
+   "plain": "A non-bank issuer may not move unclaimed balances to its profit and loss account for at least three years after the PPI expires.",
+   "paras": [
+    "13.3"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Non-bank PPI issuer cannot transfer the outstanding balance to its Profit & Loss account for at least three years from the expiry date of PPI."
+  },
+  {
+   "title": "Use two factor authentication for wallet debits",
+   "plain": "Every wallet debit, including cash withdrawal, must be validated with two factor authentication.",
+   "paras": [
+    "15.3"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Issuer shall introduce a system where all wallet transactions involving debit to the wallet, including cash withdrawal transactions, shall be permitted only by validation through a Two Factor Authentication (2FA)."
+  },
+  {
+   "title": "Report security incidents immediately",
+   "plain": "Report frauds and security incidents to DPSS, RBI at once.",
+   "paras": [
+    "15.7"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The same shall be reported immediately to DPSS, CO, RBI, Mumbai."
+  },
+  {
+   "title": "Disclose terms and charges clearly",
+   "plain": "Give holders all key terms in clear, simple language when issuing the PPI.",
+   "paras": [
+    "16.1"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "PPI issuer shall disclose all important terms and conditions in clear and simple language (preferably in English, Hindi and the local language) to the holders while issuing the instruments."
+  },
+  {
+   "title": "Resolve complaints within 30 days",
+   "plain": "Start acting on a complaint quickly, ideally within 48 hours, and try to resolve it within 30 days.",
+   "paras": [
+    "16.2"
+   ],
+   "due": "Within 30 days of the complaint",
+   "priority": "High",
+   "quote": "PPI issuer shall initiate action to resolve any customer complaint / grievance expeditiously, preferably within 48 hours and endeavour to resolve the same not later than 30 days from the date of receipt of such complaint / grievance."
+  },
+  {
+   "title": "Offer six months of statements",
+   "plain": "Let holders generate or receive account statements covering at least the past six months.",
+   "paras": [
+    "16.4"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "PPI issuer shall provide an option for the PPI holders to generate / receive account statements for at least past 6 months."
+  },
+  {
+   "title": "Send the quarterly grievance report",
+   "plain": "A non-bank issuer reports complaints and action taken every quarter by the 10th of the next month.",
+   "paras": [
+    "16.6"
+   ],
+   "due": "Quarterly, by the 10th of the following month",
+   "priority": "Medium",
+   "quote": "on a Quarterly basis by the 10th of the following month to the respective Regional Office of DPSS, RBI."
+  },
+  {
+   "title": "Make customers register for SMS alerts",
+   "plain": "A non-bank issuer must make customers register for SMS alerts for electronic payments.",
+   "paras": [
+    "17.4"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Non-bank PPI issuer shall ensure that its customers mandatorily register for SMS alerts and wherever available also register for e-mail alerts, for electronic payment transactions."
+  },
+  {
+   "title": "Give 24x7 fraud reporting access",
+   "plain": "Customers must be able to report unauthorised transactions or a lost PPI at any time.",
+   "paras": [
+    "17.4"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "To facilitate this, non-bank PPI issuer shall provide customers with 24x7 access via website / SMS / e-mail / a dedicated toll-free helpline for reporting unauthorised transactions that have taken place and / or loss or theft of the PPI."
+  },
+  {
+   "title": "Credit disputed amounts within 10 days",
+   "plain": "Once a customer reports an unauthorised transaction, credit the amount back to the PPI within 10 days.",
+   "paras": [
+    "17.7"
+   ],
+   "due": "Within 10 days of the customer's report",
+   "priority": "High",
+   "quote": "On being notified by the customer, the non-bank PPI issuer shall credit (notional reversal / shadow reversal) the amount involved in the unauthorised electronic payment transaction to the customer’s PPI within 10 days from the date of such notification by the customer"
+  },
+  {
+   "title": "Settle liability within 90 days",
+   "plain": "Resolve the complaint and set any customer liability within 90 days, or pay the customer as the liability table says.",
+   "paras": [
+    "17.8"
+   ],
+   "due": "Within 90 days of the complaint",
+   "priority": "High",
+   "quote": "Non-bank PPI issuer shall ensure that a complaint is resolved and liability of the customer, if any, established within such time, as may be specified in the non-bank PPI issuer’s Board approved policy, but not exceeding 90 days from the date of receipt of the complaint"
+  },
+  {
+   "title": "Keep a Board-approved customer protection policy",
+   "plain": "A non-bank issuer needs a Board-approved customer relations policy covering liability for unauthorised transactions.",
+   "paras": [
+    "17.9"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Non-bank PPI issuer shall formulate / revise its customer relations policy, with approval of its Board, to cover aspects of customer protection"
+  },
+  {
+   "title": "Prove customer liability yourself",
+   "plain": "The issuer, not the customer, must prove that the customer is liable.",
+   "paras": [
+    "17.10"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The burden of proving customer liability in case of unauthorised electronic payment transactions shall lie on the non-bank PPI issuer."
+  },
+  {
+   "title": "Submit the annual system audit report",
+   "plain": "A non-bank issuer submits a system audit report, including a cyber security audit, within two months after its financial year ends.",
+   "paras": [
+    "18.2"
+   ],
+   "due": "Within two months after the financial year ends",
+   "priority": "High",
+   "quote": "Authorised non-bank PPI issuer shall submit a System Audit Report (SAR), including cyber security audit conducted by CERT-IN empaneled auditor, within two months of the close of its financial year to the respective Regional Office of DPSS, RBI."
+  },
+  {
+   "title": "Run risk-based transaction monitoring",
+   "plain": "Monitor transactions based on risk as part of fraud risk management.",
+   "paras": [
+    "18.3"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Risk-based transaction monitoring or surveillance process shall be implemented as part of fraud risk management system."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under section 18 read with section 10(2) of the Payment and Settlement Systems Act, 2007, so failing to follow them can lead to action under that Act. They do not set out a separate penalty.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "In-principle approval lapses if a satisfactory system audit report is not submitted within six months, and final authorisation lapses if business does not start within six months.",
+   "paras": [
+    "5.4",
+    "5.6"
+   ]
+  }
+ ]
+}

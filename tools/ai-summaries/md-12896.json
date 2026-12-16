@@ -1,0 +1,979 @@
+{
+ "code": "md-12896",
+ "summary": [
+  "These directions set the rules for payment aggregators, the firms that collect customer payments for merchants and pass the money on to them.",
+  "They cover three kinds of aggregator: physical point of sale, online, and cross-border, plus the banks that hold their accounts or acquire their merchants.",
+  "A bank needs no licence to act as an aggregator, but a non-bank must be an Indian company and get RBI authorisation through the online portal.",
+  "A non-bank aggregator needs a net worth of ₹15 crore when it applies and ₹25 crore by the end of its third financial year, kept at all times.",
+  "Merchant money must sit in a separate escrow account with a scheduled bank, used only for permitted credits and debits, with no cash-on-delivery use.",
+  "Aggregators must check every merchant under the KYC rules, using the central KYC registry where possible, and bring older merchants up to standard within a year.",
+  "They need a dispute and refund process, a grievance officer, a Board-approved information security policy, an annual CERT-In audit and the baseline technology controls in Annexure 1.",
+  "Cross-border aggregators keep inward and outward funds apart, cap each transaction at ₹25 lakh and deal in foreign currency only with authorised dealers."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Non-bank must get RBI authorisation",
+   "plain": "A non-bank entity must apply to the RBI online for authorisation before acting as an aggregator.",
+   "paras": [
+    "5(b)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A non-bank entity shall seek authorisation for operating as a PA by submitting an application"
+  },
+  {
+   "title": "Apply within 45 days of another regulator's NOC",
+   "plain": "An entity regulated by another financial regulator must apply with that regulator's NOC, within 45 days of getting it.",
+   "paras": [
+    "5(b)"
+   ],
+   "due": "Within 45 days of the NOC",
+   "priority": "Medium",
+   "quote": "An entity, regulated by any of the financial sector regulator(s), shall apply along with a ‘No Objection Certificate’ (NOC) from such regulator(s), within 45 days of obtaining the NOC."
+  },
+  {
+   "title": "Be an Indian company",
+   "plain": "A non-bank aggregator must be a company incorporated in India, with the activity covered in its Memorandum of Association.",
+   "paras": [
+    "5(c)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A non-bank PA shall be a company incorporated in India under the Companies Act, 2013."
+  },
+  {
+   "title": "Tell the RBI about existing physical business",
+   "plain": "An authorised aggregator already doing physical point of sale business must tell the RBI, which will issue a revised certificate.",
+   "paras": [
+    "5(d)(i)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "already carrying on business as a PA-P – shall intimate RBI."
+  },
+  {
+   "title": "Give 30 days notice before a new category",
+   "plain": "An authorised aggregator must tell the RBI at least 30 days before starting business in another aggregator category.",
+   "paras": [
+    "5(d)(i)"
+   ],
+   "due": "At least 30 days before starting",
+   "priority": "Medium",
+   "quote": "desirous of commencing business in another PA category – shall intimate RBI at least 30 days prior to commencing the new business."
+  },
+  {
+   "title": "Pending applicants report physical business",
+   "plain": "An entity with a pending online or cross-border application had to report any physical point of sale business through the portal.",
+   "paras": [
+    "5(d)(ii)"
+   ],
+   "due": "By December 31, 2025",
+   "priority": "Medium",
+   "quote": "shall intimate the Reserve Bank about its existing PA-P business, if any, through the online portal, by December 31, 2025."
+  },
+  {
+   "title": "Physical-only aggregators apply by the deadline",
+   "plain": "An entity doing only physical point of sale aggregation had to apply for authorisation.",
+   "paras": [
+    "5(d)(iii)"
+   ],
+   "due": "By December 31, 2025",
+   "priority": "High",
+   "quote": "An entity carrying on only PA-P business shall apply for authorisation as prescribed in 5 (b) above, by December 31, 2025."
+  },
+  {
+   "title": "Wind up if no application was made",
+   "plain": "An entity that did not apply in time must tell its banks at once and close the business.",
+   "paras": [
+    "5(d)(iii)"
+   ],
+   "due": "By February 28, 2026",
+   "priority": "High",
+   "quote": "An entity which fails to apply by the due date shall intimate its banker(s) forthwith and wind up its business by February 28, 2026."
+  },
+  {
+   "title": "Have ₹15 crore net worth when applying",
+   "plain": "An applicant must have at least ₹15 crore net worth when it applies.",
+   "paras": [
+    "6(a)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An entity seeking authorisation to commence or carry on PA business shall have a minimum net-worth of ₹15 crore at the time of tendering application for authorisation"
+  },
+  {
+   "title": "Reach ₹25 crore net worth",
+   "plain": "Net worth must reach at least ₹25 crore by the end of the third financial year after authorisation.",
+   "paras": [
+    "6(a)"
+   ],
+   "due": "By the end of the third financial year after authorisation",
+   "priority": "High",
+   "quote": "shall attain a minimum net-worth of ₹25 crore by the end of third financial year of grant of authorisation."
+  },
+  {
+   "title": "Keep minimum net worth at all times",
+   "plain": "The required net worth must be kept on an ongoing basis.",
+   "paras": [
+    "6(b)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The minimum networth, as applicable, shall be maintained by a PA on an ongoing basis."
+  },
+  {
+   "title": "Count compulsorily convertible preference shares",
+   "plain": "Net worth may include preference shares that must convert into equity and cannot be withdrawn.",
+   "paras": [
+    "6(c)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "In addition to the items provided in the said circular, “net worth” shall also include preference shares that are compulsorily convertible to equity."
+  },
+  {
+   "title": "Deduct deferred tax assets from net worth",
+   "plain": "Any deferred tax assets in the components must be taken out when working out net worth.",
+   "paras": [
+    "6(c)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Additionally, if Deferred Tax Assets have been included in any of the components, the same shall be deducted while arriving at the net-worth value."
+  },
+  {
+   "title": "Follow FDI policy",
+   "plain": "An entity with foreign direct investment must follow the government's FDI policy and FEMA rules.",
+   "paras": [
+    "6(d)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An entity, having Foreign Direct Investment (FDI), shall be guided by the Consolidated FDI Policy of the Government of India"
+  },
+  {
+   "title": "Send an auditor's net worth certificate",
+   "plain": "Submit a statutory auditor's certificate on net worth with the application, or a provisional balance sheet if newly formed.",
+   "paras": [
+    "6(e)"
+   ],
+   "due": "With the application",
+   "priority": "Medium",
+   "quote": "A newly incorporated non-bank entity which may not have an audited statement of financial accounts shall submit a certificate in the enclosed format from their statutory auditor regarding current networth along with a provisional balance sheet as of recent date."
+  },
+  {
+   "title": "Be professionally managed",
+   "plain": "The aggregator must be professionally managed.",
+   "paras": [
+    "7(a)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A PA shall be professionally managed."
+  },
+  {
+   "title": "Promoters and directors must be fit and proper",
+   "plain": "Promoters and directors must have a record of integrity and none of the listed disqualifications, such as conviction or insolvency.",
+   "paras": [
+    "7(a)",
+    "7(b)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The promoters and directors of the entity shall satisfy the fit and proper criteria"
+  },
+  {
+   "title": "Get approval before a takeover",
+   "plain": "Any takeover, change of control or management change must follow the RBI's July 4, 2022 prior-approval rules, even while an application is pending.",
+   "paras": [
+    "7(c)"
+   ],
+   "due": "Before the change",
+   "priority": "High",
+   "quote": "Any takeover or acquisition of control or change in the management of a non-bank PA"
+  },
+  {
+   "title": "Set up a dispute resolution process",
+   "plain": "Have a process for payment disputes on transactions handled, including refund timelines.",
+   "paras": [
+    "8(a)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A PA shall have a dispute resolution mechanism to handle payment related disputes in transactions facilitated by it."
+  },
+  {
+   "title": "Follow failed-transaction timelines",
+   "plain": "Follow the RBI's turnaround times for failed transactions, use proper reason codes and respond to chargebacks.",
+   "paras": [
+    "8(a)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "This includes assigning of proper reason codes, responding to chargeback, disputes raised against their onboarded merchants, etc."
+  },
+  {
+   "title": "Spell out roles in agreements",
+   "plain": "Agreements with merchants, acquiring banks and others must set out each party's role, including refunds, failed transactions and grievances.",
+   "paras": [
+    "8(b)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Agreements between a PA, its merchants, its acquiring banks, and all other stakeholders shall clearly delineate the roles and responsibilities of the involved parties"
+  },
+  {
+   "title": "Publish merchant and privacy policies",
+   "plain": "Put merchant policies, the privacy policy and other terms on the website or app.",
+   "paras": [
+    "8(c)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The PA shall disclose comprehensive information regarding its merchant policies, privacy policy and other terms and conditions on its website and / or its mobile application."
+  },
+  {
+   "title": "Appoint a merchant grievance officer",
+   "plain": "Name an officer for merchant issues with an escalation matrix, and show both clearly on the website.",
+   "paras": [
+    "8(d)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The PA shall appoint an officer responsible for responding to issues raised by its merchants along with an escalation matrix for grievance redressal."
+  },
+  {
+   "title": "Build fraud detection systems",
+   "plain": "Put in place information and data security systems to detect and prevent fraud.",
+   "paras": [
+    "9(a)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "PA shall put in place adequate Information and Data Security infrastructure and systems for detection and prevention of frauds."
+  },
+  {
+   "title": "Check merchants meet PCI standards",
+   "plain": "Make sure merchants' systems meet PCI-DSS and PCI-SSF where they apply.",
+   "paras": [
+    "9(a)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "PA shall ensure that infrastructure of the merchants is compliant with security standards like PCI-DSS and PCI-SSF, as may be applicable."
+  },
+  {
+   "title": "Board-approved information security policy",
+   "plain": "Adopt a Board-approved information security policy for the payment systems run and act on it.",
+   "paras": [
+    "9(b)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "PA shall put in place a Board approved Information Security Policy for safety and security of the payment systems operated by it"
+  },
+  {
+   "title": "Adopt the baseline technology controls",
+   "plain": "Follow the baseline technology recommendations in Annexure 1, which are mandatory for aggregators.",
+   "paras": [
+    "9(b)",
+    "Annexure 1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Indicative baseline technology-related recommendations for adoption by the PAs (mandatory)"
+  },
+  {
+   "title": "Store payment data as required",
+   "plain": "Follow the RBI's payment system data storage rules for operators.",
+   "paras": [
+    "9(c)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "PA shall comply with data storage requirements as applicable to Payment System Operators (PSOs)"
+  },
+  {
+   "title": "Annual CERT-In system and cyber audit",
+   "plain": "Have CERT-In empanelled auditors do an annual system and cyber security audit, and send the report to the RBI regional office.",
+   "paras": [
+    "9(d)",
+    "Annexure 2"
+   ],
+   "due": "Annually",
+   "priority": "High",
+   "quote": "An annual system audit, including cyber security audit, conducted by CERT-In empanelled auditors shall be carried out and report thereof shall be submitted to the respective Regional Office of DPSS, RBI"
+  },
+  {
+   "title": "Collect only for contracted merchants",
+   "plain": "Aggregate funds only for merchants with whom there is a contract.",
+   "paras": [
+    "10(a)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A PA shall aggregate funds only for the merchant with whom it has a contractual relationship."
+  },
+  {
+   "title": "Do not run a marketplace",
+   "plain": "An aggregator business must not carry on marketplace business.",
+   "paras": [
+    "10(b)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A PA business shall not carry out marketplace business."
+  },
+  {
+   "title": "Show extra charges before payment",
+   "plain": "Follow the MDR rules, and show any charge beyond the price clearly to the payer before the transaction.",
+   "paras": [
+    "10(c)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A PA shall also ensure that any charges, other than the price of goods / service / investment amount, charged by a merchant, are distinctly displayed to the payer prior to the transaction."
+  },
+  {
+   "title": "Do not cap amounts by payment mode",
+   "plain": "Leave transaction limits to the issuing bank or entity.",
+   "paras": [
+    "10(d)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "A PA shall not place limits on transaction amount for a particular payment mode."
+  },
+  {
+   "title": "No ATM PIN for online card payments",
+   "plain": "Do not offer the ATM PIN as an authentication factor for card-not-present payments.",
+   "paras": [
+    "10(e)",
+    "Annexure 1 (2.2)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A PA shall not give an option for ATM PIN as a factor of authentication for card-not-present transactions."
+  },
+  {
+   "title": "Refund to the original payment method",
+   "plain": "Send refunds back to the original method unless the payer asks for another mode of their own.",
+   "paras": [
+    "10(f)",
+    "Annexure 1 (2.4)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "All refunds shall be made to the original method of payment, unless specifically instructed by the payer to credit the refund to an alternate mode belonging to the same payer."
+  },
+  {
+   "title": "Keep cross-border inward and outward funds apart",
+   "plain": "Cross-border aggregators must not mix or net off inward and outward funds.",
+   "paras": [
+    "11(a)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "No co-mingling of funds or netting off for outward and inward transactions is permitted under any circumstance."
+  },
+  {
+   "title": "No small prepaid instruments for outward payments",
+   "plain": "Outward payments can use any authorised instrument except a small prepaid payment instrument.",
+   "paras": [
+    "11(c)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Outward transactions can be carried out using any payment instrument provided by authorised payment systems in India, except small Prepaid Payment Instrument."
+  },
+  {
+   "title": "Deal in foreign currency only with authorised dealers",
+   "plain": "A cross-border aggregator may buy or sell foreign currency only with an authorised dealer.",
+   "paras": [
+    "11(d)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A PA-CB shall not purchase foreign currency from, or sell it to, any entity other than an Authorised Dealer (AD)."
+  },
+  {
+   "title": "Cap cross-border payments at ₹25 lakh",
+   "plain": "Each inward or outward cross-border transaction can be at most ₹25 lakh.",
+   "paras": [
+    "11(d)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "In respect of inward or outward transactions processed by a PA - CB, the maximum value per transaction shall be ₹25 lakh."
+  },
+  {
+   "title": "Banks holding collection accounts ensure FEMA compliance",
+   "plain": "Authorised dealer banks holding inward or outward collection accounts must make sure FEMA is followed.",
+   "paras": [
+    "11(e)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "AD-I banks maintaining Inward Collection Accounts (InCAs) / Outward Collection Accounts (OCAs), as defined in paragraph 16a. below of this MD, shall ensure that all requirements under FEMA are adhered to."
+  },
+  {
+   "title": "Banks automate data fetch from cross-border aggregators",
+   "plain": "Authorised dealer banks need automated processes to get the required data from cross-border aggregators.",
+   "paras": [
+    "11(f)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "AD-I Bank shall have automated processes to fetch the requisite information from a PA – CB."
+  },
+  {
+   "title": "Flag cross-border transactions",
+   "plain": "Mark each cross-border payment as cross-border, from the timelines the RBI sets.",
+   "paras": [
+    "11(g)"
+   ],
+   "due": "From the date the RBI sets",
+   "priority": "Medium",
+   "quote": "To establish the bonafides of a transaction, the payment transaction (outward / inward) shall be identified as a cross-border transaction."
+  },
+  {
+   "title": "Help close EDPMS and IDPMS entries",
+   "plain": "Give exporters' and importers' banks the papers needed to close their EDPMS or IDPMS entries.",
+   "paras": [
+    "11(h)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "PA – CB shall provide the documents / information required by the exporter / importer to the AD bank of the exporter / importer, for closure of their corresponding entry in Export Data Processing and Monitoring System (EDPMS) / Import Data Processing and Management System (IDPMS)"
+  },
+  {
+   "title": "Non-rupee settlement only for direct exporters",
+   "plain": "Settle in foreign currency only for Indian exporters onboarded directly by the inward aggregator.",
+   "paras": [
+    "11(i)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Settlement in non-INR currencies shall be permitted only for those merchants (Indian exporters) which have been directly onboarded by the PA – CB facilitating inward transactions."
+  },
+  {
+   "title": "Annual net worth certificate",
+   "plain": "Send audited accounts with a statutory auditor's net worth certificate every year.",
+   "paras": [
+    "12",
+    "Annexure 2"
+   ],
+   "due": "By September 30 each year",
+   "priority": "High",
+   "quote": "Net-worth Certificate - Audited Annual report with statutory auditor certificate on Net-worth – by September 30th"
+  },
+  {
+   "title": "Quarterly escrow balance certificate",
+   "plain": "Send an auditor's certificate on escrow balances every quarter.",
+   "paras": [
+    "12",
+    "18(e)",
+    "Annexure 2"
+   ],
+   "due": "By the 15th of the month after each quarter",
+   "priority": "High",
+   "quote": "Auditor’s Certificate on Maintenance of Balance in Escrow Account – by 15th of the month following the quarter end."
+  },
+  {
+   "title": "Quarterly banker's escrow certificate",
+   "plain": "Online and physical aggregators send a banker's certificate on escrow debits and credits every quarter.",
+   "paras": [
+    "12",
+    "Annexure 2"
+   ],
+   "due": "By the 15th of the month after each quarter",
+   "priority": "Medium",
+   "quote": "Bankers’ Certificate on Escrow Account Debits and Credits – Internally Audited – by 15th of the month following the quarter end in case of PA – O and PA – P."
+  },
+  {
+   "title": "Quarterly banker's certificate on collection accounts",
+   "plain": "Cross-border aggregators send a banker's certificate on inward and outward collection account debits and credits every quarter.",
+   "paras": [
+    "12",
+    "Annexure 2"
+   ],
+   "due": "By the 15th of the month after each quarter",
+   "priority": "Medium",
+   "quote": "Bankers’ Certificate on InCA / OCA Debits and Credits – Internally Audited – by 15th of the month following the quarter end in case of PA - CB."
+  },
+  {
+   "title": "Monthly transaction statistics",
+   "plain": "Send statistics of transactions handled every month.",
+   "paras": [
+    "12",
+    "Annexure 2"
+   ],
+   "due": "By the 7th of each month",
+   "priority": "Medium",
+   "quote": "Statistics of Transactions Handled – by 7th of next month"
+  },
+  {
+   "title": "Report Board changes",
+   "plain": "Send a director's declaration and undertaking whenever the Board changes.",
+   "paras": [
+    "12",
+    "Annexure 2"
+   ],
+   "due": "Whenever the Board changes",
+   "priority": "Medium",
+   "quote": "Declaration and Undertaking by the Director - Changes in Board of Directors – as and when happens."
+  },
+  {
+   "title": "Do KYC on every merchant",
+   "plain": "Carry out customer due diligence on merchants under the KYC Directions.",
+   "paras": [
+    "13(a)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A PA shall undertake customer due diligence (CDD) of its merchants in accordance with MD on KYC."
+  },
+  {
+   "title": "Pull merchant KYC from the central registry",
+   "plain": "With the merchant's consent, retrieve its KYC record from the central KYC registry when onboarding.",
+   "paras": [
+    "13(a)"
+   ],
+   "due": "At onboarding",
+   "priority": "High",
+   "quote": "While onboarding, the PA shall, with the merchant’s consent, retrieve the merchant’s KYC record from CKYCR."
+  },
+  {
+   "title": "Simpler checks for small merchants",
+   "plain": "For merchants under ₹40 lakh turnover or ₹5 lakh exports, PAN check, contact point visit and one OVD can be used instead.",
+   "paras": [
+    "13(b)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Obtain a copy of the PAN / Form 60 of the merchant and verify the PAN from issuing authority."
+  },
+  {
+   "title": "Check merchant background",
+   "plain": "Do a background and antecedent check on each merchant.",
+   "paras": [
+    "13(c)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A PA shall undertake background and antecedent check of the merchant."
+  },
+  {
+   "title": "Onboarding aggregator does the KYC",
+   "plain": "Where one aggregator works through another, the one that onboards the merchant does its due diligence.",
+   "paras": [
+    "13(d)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In case a PA contracts with another PA that onboards the merchant, the latter is responsible for carrying out due diligence of the merchant."
+  },
+  {
+   "title": "Assign merchant codes and IDs",
+   "plain": "Arrange the right Merchant Category Code and merchant or terminal ID for every merchant, and capture the merchant's name on each transaction.",
+   "paras": [
+    "13(e)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "PA shall facilitate allotment of appropriate Merchant Category Code and Merchant ID / Terminal ID to its merchants including those onboarded through an overseas PA."
+  },
+  {
+   "title": "Marketplaces collect only for their sellers",
+   "plain": "Make sure an onboarded marketplace does not take payments for sellers not on its platform.",
+   "paras": [
+    "13(f)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A PA shall ensure that a marketplace onboarded by it does not accept payments for a seller not onboarded on to the marketplace’s platform."
+  },
+  {
+   "title": "Pay only into the merchant's own account",
+   "plain": "Validate that money due to a merchant goes only to that merchant's bank account.",
+   "paras": [
+    "13(g)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Necessary validation mechanisms shall be put in place by a PA to ensure that funds due to a merchant are credited in the merchant’s bank account only."
+  },
+  {
+   "title": "Monitor merchant transactions",
+   "plain": "Watch merchants' later transactions to make sure they fit their business profile.",
+   "paras": [
+    "13(h)"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The PA must also monitor transactions subsequently undertaken by the merchants to ensure that these transactions are in line with latter’s business profile"
+  },
+  {
+   "title": "Register with FIU-IND",
+   "plain": "A non-bank aggregator must register with FIU-IND and meet its reporting rules.",
+   "paras": [
+    "13(i)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Non-bank PA shall register itself with the Financial Intelligence Unit-India (FIU-IND) in compliance with MD on KYC and meet the reporting requirements listed therein."
+  },
+  {
+   "title": "Bring older merchants up to the new checks",
+   "plain": "Merchants onboarded up to December 31, 2025 must meet the due diligence rules within a year of these Directions.",
+   "paras": [
+    "13(j)"
+   ],
+   "due": "By September 15, 2026",
+   "priority": "High",
+   "quote": "shall ensure that merchants onboarded till December 31, 2025, comply with the above due diligence requirements within one year from the date of this MD."
+  },
+  {
+   "title": "Onboard new merchants under these rules",
+   "plain": "Merchants onboarded from January 1, 2026 must go through these due diligence rules.",
+   "paras": [
+    "13(j)"
+   ],
+   "due": "From January 1, 2026",
+   "priority": "High",
+   "quote": "From January 1, 2026, merchants should be onboarded in accordance with due diligence requirements prescribed in this MD."
+  },
+  {
+   "title": "Acquiring bank policy for aggregator merchants",
+   "plain": "An acquiring bank needs a policy for processing payments for merchants that come through an authorised non-bank aggregator.",
+   "paras": [
+    "14(a)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Acquiring bank shall have a policy for processing payments for merchants acquired through an authorised non-bank PA."
+  },
+  {
+   "title": "Acquiring bank can get merchant details",
+   "plain": "The acquiring bank need not redo merchant KYC but must be able to get the details when needed.",
+   "paras": [
+    "14(b)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Acquiring bank need not undertake the customer due diligence of the merchant itself but should be able to obtain the required details whenever required."
+  },
+  {
+   "title": "Acquiring bank checks merchants meet its policy",
+   "plain": "The acquiring bank makes sure merchants onboarded by the aggregator meet its merchant acquiring policy.",
+   "paras": [
+    "14(c)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Acquiring Bank of a non-bank PA shall ensure that merchants onboarded by the PA are in compliance with acquiring bank’s policy for merchant acquiring."
+  },
+  {
+   "title": "Vet agents used for merchant KYC",
+   "plain": "Agents may help only with digital KYC and assisted video KYC, and must themselves be checked.",
+   "paras": [
+    "15(a)",
+    "15(b)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The non-bank PA shall carry out due diligence of the persons appointed as authorised / designated agents."
+  },
+  {
+   "title": "Record which agent assisted",
+   "plain": "Keep details of the agent who assisted each merchant where agents are used.",
+   "paras": [
+    "15(a)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "PA shall maintain the details of the agent assisting the merchant, where services of such agents are employed."
+  },
+  {
+   "title": "Aggregator stays responsible for KYC",
+   "plain": "Responsibility for due diligence stays with the aggregator even when agents help.",
+   "paras": [
+    "15(c)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The ultimate responsibility of due diligence shall lie on PA and agents can only be used for limited purposes as prescribed above."
+  },
+  {
+   "title": "Hold merchant funds in an escrow account",
+   "plain": "A non-bank aggregator must keep merchant funds in a separate escrow account with a scheduled bank in India.",
+   "paras": [
+    "16(a)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A non-bank PA shall maintain the funds collected on behalf of its merchants in a separate escrow account with any Scheduled Commercial Bank (SCB) in India."
+  },
+  {
+   "title": "Follow the escrow rules in Table 1",
+   "plain": "Meet the Table 1 rules on permitted credits and debits, day-end balances, interest and opening timelines.",
+   "paras": [
+    "16(a)"
+   ],
+   "due": "By December 31, 2025",
+   "priority": "High",
+   "quote": "the instructions mentioned therein must be adhered to by December 31, 2025"
+  },
+  {
+   "title": "Use escrow only for aggregator business",
+   "plain": "Use the escrow accounts only for authorised aggregator business.",
+   "paras": [
+    "16(a)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Such escrow accounts shall only be utilised for authorised PA business and not for any other business."
+  },
+  {
+   "title": "No loans against the core portion",
+   "plain": "Banks must not lend against, issue receipts for or mark a lien on the interest-earning core portion.",
+   "paras": [
+    "17(c)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "No loan is permissible against the core portion."
+  },
+  {
+   "title": "Work out the core portion per account",
+   "plain": "Calculate the core portion separately for each escrow account and show balances in the auditor's certificates.",
+   "paras": [
+    "17(d)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The core portion shall be calculated separately for each escrow account."
+  },
+  {
+   "title": "Give the escrow bank the merchant list",
+   "plain": "Send the escrow bank the list of onboarded merchants and eligible third parties, and update it before settling to them.",
+   "paras": [
+    "18(a)"
+   ],
+   "due": "Before each settlement",
+   "priority": "High",
+   "quote": "PA shall submit the list of merchants onboarded by it to the bank where it is maintaining the escrow account and update the list prior to initiating settlement to these merchants."
+  },
+  {
+   "title": "Escrow bank pays only eligible merchants",
+   "plain": "The escrow bank must pay only eligible merchants and allow only permitted debits and credits.",
+   "paras": [
+    "18(a)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The bank shall ensure that payments are made only to eligible merchants and for permissible debits or credits as defined under this MD."
+  },
+  {
+   "title": "Add the escrow-use clause to the bank agreement",
+   "plain": "The agreement with the escrow bank must limit use of the balance to permitted debits and credits.",
+   "paras": [
+    "18(a)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "There shall be an exclusive clause in the agreement signed between the PA and the bank maintaining escrow account towards usage of balance in escrow account only as per the permissible debits or credits"
+  },
+  {
+   "title": "No cash-on-delivery through escrow",
+   "plain": "Do not run the escrow account for cash-on-delivery transactions.",
+   "paras": [
+    "18(b)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The escrow account shall not be operated for ‘Cash-on-Delivery’ transactions."
+  },
+  {
+   "title": "Pay foreign merchants only from the outward account",
+   "plain": "Payments to foreign merchants must go only by debit to the outward collection account.",
+   "paras": [
+    "18(c)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Onward transfer to the foreign merchants shall be carried out only by debit to the OCA."
+  },
+  {
+   "title": "Keep cross-border accounts apart from domestic escrow",
+   "plain": "A cross-border aggregator that also does domestic business keeps its collection accounts separate from domestic escrow.",
+   "paras": [
+    "18(d)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "In case a PA-CB also engages in domestic PA activity, InCA and OCA shall be kept separate from the escrow account(s) opened for such domestic PA activity."
+  },
+  {
+   "title": "Separate certificates for domestic and cross-border",
+   "plain": "Submit escrow certificates separately for domestic and cross-border activity, covering any additional account.",
+   "paras": [
+    "18(e)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The certificates shall be submitted separately for domestic activity, i.e. PA – O / P and cross border activity, i.e. PA – CB."
+  },
+  {
+   "title": "Move escrow banks without delaying merchants",
+   "plain": "If the escrow account moves to another bank, do it quickly without disturbing merchant payments, and tell the RBI.",
+   "paras": [
+    "18(f)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In case there is a need to shift the escrow account from one bank to another, the same shall be effected in a time-bound manner without impacting the payment cycle to merchants, under advice to RBI."
+  },
+  {
+   "title": "Banks count escrow balances in NDTL",
+   "plain": "Banks include escrow balances in net demand and time liabilities for reserve requirements.",
+   "paras": [
+    "18(g)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "For banks, the outstanding balance in the escrow account shall be part of the ‘net demand and time liabilities’ (NDTL) for the purposes of maintenance of reserve requirements."
+  },
+  {
+   "title": "Route refunds back through escrow",
+   "plain": "Send reversals and refunds back through the escrow account unless the merchant handles the refund and the payer knows.",
+   "paras": [
+    "18(h)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Credits towards reversed transactions (where funds are received by PA) and refund transactions shall be routed back through the escrow account unless the refund is directly managed by the merchant and the payer has been made aware of the same, in terms of the contract between a PA and merchant."
+  },
+  {
+   "title": "Assess security risks and report to the Board",
+   "plain": "Carry out a full security risk assessment and present risk, audit and incident reports to the Board.",
+   "paras": [
+    "Annexure 1 (1.1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Reports on risk assessment, security compliance posture, security audit reports and security incidents shall be presented to the Board."
+  },
+  {
+   "title": "Report security incidents and breaches",
+   "plain": "Report security incidents and card data breaches to the RBI in time, with a monthly incident report.",
+   "paras": [
+    "Annexure 1 (1.3)"
+   ],
+   "due": "Monthly",
+   "priority": "High",
+   "quote": "Monthly cyber security incident reports with root cause analysis and preventive actions undertaken shall be submitted to RBI."
+  },
+  {
+   "title": "Security check when onboarding merchants",
+   "plain": "Assess each merchant's security at onboarding to make sure baseline controls are met.",
+   "paras": [
+    "Annexure 1 (1.4)"
+   ],
+   "due": "At onboarding",
+   "priority": "Medium",
+   "quote": "The entities shall undertake comprehensive security assessment during merchant onboarding process to ensure these minimal baseline security controls are adhered to by the merchants."
+  },
+  {
+   "title": "Give audit and VAPT reports to the IT Committee",
+   "plain": "Submit quarterly internal and annual external audits, half-yearly VAPT and PCI compliance reports to the IT Committee.",
+   "paras": [
+    "Annexure 1 (1.5)"
+   ],
+   "due": "Quarterly, half-yearly and yearly",
+   "priority": "Medium",
+   "quote": "The entities shall carry out and submit to the IT Committee quarterly internal and annual external audit reports"
+  },
+  {
+   "title": "Review the security policy every year",
+   "plain": "Review the Board-approved information security policy at least once a year.",
+   "paras": [
+    "Annexure 1 (1.6)"
+   ],
+   "due": "Annually",
+   "priority": "Medium",
+   "quote": "Board approved information security policy shall be reviewed atleast annually."
+  },
+  {
+   "title": "Set up an IT Steering Committee",
+   "plain": "Form an IT Steering Committee to help management carry out the Board's IT strategy.",
+   "paras": [
+    "Annexure 1 (1.7.2)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An IT Steering Committee shall be created with representations from various business functions as appropriate."
+  },
+  {
+   "title": "Have a cyber crisis management plan",
+   "plain": "Prepare a cyber crisis plan covering detection, containment, response and recovery.",
+   "paras": [
+    "Annexure 1 (1.7.4)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The entities shall prepare a comprehensive Cyber Crisis Management Plan approved by the IT strategic committee and shall include components such as Detection, Containment, Response and Recovery."
+  },
+  {
+   "title": "Keep data within Indian jurisdiction",
+   "plain": "Do not store data on infrastructure belonging to external jurisdictions.",
+   "paras": [
+    "Annexure 1 (1.16)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The entities shall take preventive measures to ensure storing data in infrastructure that do not belong to external jurisdictions."
+  },
+  {
+   "title": "Right to audit in outsourcing contracts",
+   "plain": "Outsourcing agreements must let the aggregator and regulators audit security, or the vendor sends yearly audit reports.",
+   "paras": [
+    "Annexure 1 (1.17)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "There shall be an outsourcing agreement providing ‘right to audit’ clause to enable the entities / their appointed agencies and regulators to conduct security audits."
+  },
+  {
+   "title": "Merchants must not store card credentials",
+   "plain": "Customer card credentials must not be stored in databases or servers the merchant can access.",
+   "paras": [
+    "Annexure 1 (2.1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The customer card credentials shall not be stored within the database or the server accessed by the merchant."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under section 18 read with section 10(2) of the Payment and Settlement Systems Act, 2007, and sections 10(4) and 11(1) of FEMA, 1999, so failing to follow them can lead to action under those Acts.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "An entity doing only physical point of sale aggregation that did not apply for authorisation by December 31, 2025 must tell its banks at once and wind up its business by February 28, 2026.",
+   "paras": [
+    "5(d)(iii)"
+   ]
+  },
+  {
+   "text": "An application from an entity that does not meet the minimum capital, or is incomplete or not in the set form, will be returned.",
+   "paras": [
+    "5(e)"
+   ]
+  }
+ ]
+}

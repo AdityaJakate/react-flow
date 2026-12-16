@@ -1,0 +1,296 @@
+{
+ "code": "md-12163",
+ "summary": [
+  "These directions set conduct and risk rules for entities allowed to act as market-makers in over-the-counter derivatives, in force from January 03, 2022.",
+  "The Board must approve a written framework covering risk appetite, permitted products and limits, and policies for new products, due diligence, risk, controls and audit.",
+  "Market-makers may deal only in products their governing directions allow and that they can price on their own.",
+  "New products need due diligence, sign off by the Chief Compliance Officer and Chief Risk Officer, and Board approval.",
+  "Before a deal, the market-maker classifies the user, gives product and risk disclosure statements, and checks suitability and appropriateness.",
+  "Deals must be at market rates, confirmed to the user, valued on request, and backed by separate front and back offices, internal audit and records kept at least two years."
+ ],
+ "whatChanged": "Updated on February 21, 2025: bond forwards were added as a defined and generic derivative, and the Forward Contracts in Government Securities Directions, 2025 were added to the governing directions for interest rate derivatives.",
+ "obligations": [
+  {
+   "title": "Board approves the derivative business framework",
+   "plain": "The Board must approve written policies setting how the derivative business runs and how its risks are managed.",
+   "paras": [
+    "3.2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Consistent with its general responsibility for corporate governance, the Board of Directors (or equivalent forum) of the market-maker shall approve written policies which define the overall framework within which the derivative business shall be conducted, and the related risks managed."
+  },
+  {
+   "title": "Set risk appetite in line with capital",
+   "plain": "The framework must set the overall risk appetite in line with strategy, capital and ability to manage risk.",
+   "paras": [
+    "3.2(i)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Establish the entity’s overall appetite for taking risk and ensure that it is consistent with its strategic objectives, capital strength and capability to manage risk effectively"
+  },
+  {
+   "title": "Specify permitted products and limits",
+   "plain": "The framework must list permitted activities, products and limits.",
+   "paras": [
+    "3.2(ii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Specify permitted activities, products and limits for the derivative business"
+  },
+  {
+   "title": "Set Board reporting",
+   "plain": "The framework must say what reports go to the Board and its committees, and how often.",
+   "paras": [
+    "3.2(iv)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Detail the type and frequency of reports which are to be made available to the Board of Directors (or equivalent forum) and its committees."
+  },
+  {
+   "title": "Have a process for approving new products",
+   "plain": "The new product policy must set how products are evaluated and approved.",
+   "paras": [
+    "4.1"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The policy for the introduction of new OTC derivative products shall, at a minimum, include the process for evaluation and approval of new products."
+  },
+  {
+   "title": "Deal only in permitted products",
+   "plain": "Deal only in derivatives your governing directions allow.",
+   "paras": [
+    "4.2.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Market-makers shall deal only in derivative products permitted in terms of the Governing Directions."
+  },
+  {
+   "title": "Avoid derivatives on derivatives unless allowed",
+   "plain": "Do not deal in products whose underlying is another derivative unless specifically allowed.",
+   "paras": [
+    "4.2.3"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Market-makers shall not deal in derivative products containing a derivative instrument as underlying, unless specifically permitted in terms of the Governing Directions."
+  },
+  {
+   "title": "Do not deal in products you cannot price",
+   "plain": "Do not deal in a product, directly or back to back, that you cannot price yourself.",
+   "paras": [
+    "4.2.4"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Market-makers shall not deal in derivative products, either directly or on a back-to-back basis, which they cannot price independently."
+  },
+  {
+   "title": "Get compliance and risk sign off on new products",
+   "plain": "The Chief Compliance Officer and Chief Risk Officer must sign off before a new product is approved.",
+   "paras": [
+    "4.3.2"
+   ],
+   "due": "Before approving a new product",
+   "priority": "High",
+   "quote": "The Chief Compliance Officer (CCO) and the Chief Risk Officer (CRO) shall sign off before approval of new products."
+  },
+  {
+   "title": "Get Board approval for every new product",
+   "plain": "The Board must approve all new products and make sure applicable rules are documented and followed.",
+   "paras": [
+    "4.3.3"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "All new products shall be approved by the Board of Directors (or equivalent forum) which shall, inter alia, ensure that all regulations applicable to the product are documented and are complied with."
+  },
+  {
+   "title": "Document pricing and valuation methods",
+   "plain": "Write down how each product is priced and valued.",
+   "paras": [
+    "4.4.1"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Details of pricing and valuation methodology of the products shall be documented."
+  },
+  {
+   "title": "Validate valuation models independently",
+   "plain": "Check valuation models from time to time through independent review and back-testing.",
+   "paras": [
+    "4.4.3"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The model shall be periodically validated through independent review and back-testing."
+  },
+  {
+   "title": "Classify users under the governing directions",
+   "plain": "Classify each user and offer products as the governing directions allow.",
+   "paras": [
+    "5.1.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The user shall be classified and offered derivative products in terms of the Governing Directions."
+  },
+  {
+   "title": "Give a product disclosure statement",
+   "plain": "Give the user a statement with the product's features, terms, risks, costs and an example.",
+   "paras": [
+    "5.1.2"
+   ],
+   "due": "Before the deal",
+   "priority": "High",
+   "quote": "A product disclosure statement containing standard information about the product shall be made available to the user for providing adequate information to decide if the product will meet its needs and to facilitate comparison with other products."
+  },
+  {
+   "title": "Check the product suits the user",
+   "plain": "Offer only products that fit the user's goals and risk appetite, and document and escalate if the user proceeds anyway.",
+   "paras": [
+    "5.1.3(i)"
+   ],
+   "due": "Before the deal",
+   "priority": "High",
+   "quote": "The product offered to the user shall be consistent with the objective and risk appetite of the user."
+  },
+  {
+   "title": "Give a risk disclosure statement for each deal",
+   "plain": "Give the user a risk disclosure statement with sensitivity and scenario analysis for every deal.",
+   "paras": [
+    "5.1.3(iii)"
+   ],
+   "due": "Before each deal",
+   "priority": "High",
+   "quote": "A risk disclosure statement shall be provided to the user for each derivative transaction."
+  },
+  {
+   "title": "Do enhanced checks for structured derivatives",
+   "plain": "Carry out deeper due diligence before offering a structured derivative.",
+   "paras": [
+    "5.1.3(iv)"
+   ],
+   "due": "Before the deal",
+   "priority": "High",
+   "quote": "Enhanced due diligence, commensurate with the complexity of the product, shall be carried out before offering a structured derivative to the user."
+  },
+  {
+   "title": "Verify the user's dealers are authorised",
+   "plain": "Check that the people dealing for the user are properly authorised.",
+   "paras": [
+    "5.1.4"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Due diligence shall be carried out to verify that the persons undertaking the derivative transaction are duly authorised."
+  },
+  {
+   "title": "Deal fairly at market rates",
+   "plain": "Do every deal, including roll-overs and restructuring, fairly, openly and at current market rates.",
+   "paras": [
+    "5.2.1",
+    "5.2.2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Transactions, including roll-over, restructuring and novation, shall be undertaken at prevailing market rates."
+  },
+  {
+   "title": "Confirm deals with the user",
+   "plain": "Send a deal confirmation and get the user's confirmation in a legally enforceable way.",
+   "paras": [
+    "5.3.1"
+   ],
+   "due": "On the deal day",
+   "priority": "High",
+   "quote": "Confirmation of the same shall be obtained from the user in a manner that ensures its legal enforceability."
+  },
+  {
+   "title": "Share mark-to-market values",
+   "plain": "Give users the market value of their positions as agreed and whenever they ask.",
+   "paras": [
+    "5.3.2"
+   ],
+   "due": "As agreed and on request",
+   "priority": "Medium",
+   "quote": "Mark-to-market value of all the positions shall be provided to the user as per the periodicity mutually agreed between the market-maker and the user, and whenever demanded by the user."
+  },
+  {
+   "title": "Put material information in writing",
+   "plain": "Give all material information to the user in writing, including electronically.",
+   "paras": [
+    "5.4.1"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "All material information given to the user shall be in writing (including in electronic form)."
+  },
+  {
+   "title": "Set limits and stress test positions",
+   "plain": "Identify all risks, set limits, and stress test risk positions.",
+   "paras": [
+    "6.1",
+    "6.3",
+    "6.4"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Stress testing of risk positions shall be conducted."
+  },
+  {
+   "title": "Separate front and back offices",
+   "plain": "Keep trading and trade processing apart, both by function and physically.",
+   "paras": [
+    "7.2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "There shall be clear separation, both functionally and physically, between the front office, which is responsible for the conduct of trading operations, and the back office, which is responsible for processing the resultant trades."
+  },
+  {
+   "title": "Audit the derivative business internally",
+   "plain": "Have independent, qualified internal auditors test risk management and controls.",
+   "paras": [
+    "8.1",
+    "8.2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Internal audit shall be conducted by qualified professionals, who are independent of the business line being audited."
+  },
+  {
+   "title": "Report unimplemented audit findings",
+   "plain": "Tell the Audit Committee when management fails to act on audit recommendations in time.",
+   "paras": [
+    "8.3"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Failure of management to implement the recommendations of the internal auditor within an agreed timeframe shall be reported to the Audit Committee of the Board of Directors (or equivalent forum)."
+  },
+  {
+   "title": "Keep records at least two years after the deal",
+   "plain": "Keep records for the legal period, or at least two years after the product or deal ends where none is set.",
+   "paras": [
+    "9.1"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Wherever statutory retention periods are not stipulated, such records shall be preserved as per the internal policy of the market-maker subject to the condition that they are preserved for at least two years after the life of the product/transaction."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under section 45W read with section 45U of the RBI Act, 1934, so failing to follow them can lead to action under that Act. They do not set out a separate penalty.",
+   "paras": [
+    "Introduction"
+   ]
+  }
+ ]
+}

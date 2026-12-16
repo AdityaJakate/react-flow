@@ -1,0 +1,356 @@
+{
+ "code": "md-12971",
+ "summary": [
+  "These directions set a fair and open process for an All India Financial Institution to declare a borrower a wilful defaulter, and a system to share information on wilful and large defaulters so they stop getting fresh credit. They came into force on November 28, 2025.",
+  "They apply to EXIM Bank, NABARD, NHB, SIDBI and NaBFID. The bar on fresh credit to wilful defaulters and the large defaulter rules apply to every entity RBI regulates.",
+  "A wilful defaulter is a borrower or guarantor who defaults on ₹25 lakh or more while able to pay, or after diverting or siphoning funds, selling pledged assets, or failing to bring in promised equity. A large defaulter owes ₹1 crore or more and has been sued or classed doubtful or loss.",
+  "Every bad loan of ₹25 lakh or more must be checked for wilful default, and any classification finished within six months of the loan turning bad, through an identification committee, a show cause notice, a review committee and a reasoned order.",
+  "Wilful defaulters get no fresh credit, and none for new ventures for five years after removal from the list. Lists of wilful and large defaulters go to all credit information companies every month.",
+  "The directions also cover guarantors, compromise settlements, loan transfers, insolvency resolutions, end use checks and complaints against negligent auditors and third parties."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Adopt a Board-approved wilful defaulter policy",
+   "plain": "Frame a Board-approved policy covering who issues notices and orders, how often accounts are re-examined, criteria for publishing photographs, end use measures and the forensic audit threshold.",
+   "paras": [
+    "4"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An AIFI shall frame a Board approved policy for the implementation of these Directions"
+  },
+  {
+   "title": "Classify wilful defaulters only by the set procedure",
+   "plain": "Follow the set procedure, judge the borrower's track record rather than isolated incidents, and treat a default as wilful only if it is intentional, deliberate and calculated.",
+   "paras": [
+    "5(1)",
+    "5(2)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The identification of the wilful default should be made keeping in view the track record of the borrowers and should not be decided on the basis of isolated transactions / incidents."
+  },
+  {
+   "title": "Set up identification and review committees",
+   "plain": "An identification committee led by a whole-time director other than the CEO examines the evidence. A separate review committee chaired by the CEO with two independent or non-executive directors decides.",
+   "paras": [
+    "3(1)(ix)",
+    "3(1)(xv)",
+    "5(3)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The evidence of wilful default shall be examined by an Identification Committee."
+  },
+  {
+   "title": "Issue a show cause notice with 21 days to reply",
+   "plain": "If the identification committee finds wilful default, issue a show cause notice, share all the material it rests on, and allow 21 days for a reply.",
+   "paras": [
+    "5(4)"
+   ],
+   "due": "21 days to reply",
+   "priority": "High",
+   "quote": "The AIFI shall disclose to them all materials and information on which show cause notice is based."
+  },
+  {
+   "title": "Give a 15 day chance to object and a personal hearing",
+   "plain": "Tell the person of the proposal with reasons, allow a written representation to the review committee within 15 days, and offer a personal hearing. Lawyers are not allowed in this in-house process.",
+   "paras": [
+    "5(6)",
+    "5(7)",
+    "5(9)",
+    "5(10)"
+   ],
+   "due": "15 days for representation",
+   "priority": "High",
+   "quote": "The Review Committee shall provide an opportunity for a personal hearing also to the borrower / guarantor / promoter / director / persons who are in charge and responsible for the management of the affairs of the entity."
+  },
+  {
+   "title": "Pass and serve a reasoned order",
+   "plain": "The review committee must pass a reasoned order and communicate it. Notices and orders must say they have the committee's approval and name its members.",
+   "paras": [
+    "5(11)",
+    "5(12)",
+    "5(13)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Review Committee shall pass a reasoned order and the same shall be communicated to the wilful defaulter."
+  },
+  {
+   "title": "Protect independent and nominee directors",
+   "plain": "Do not classify a non-whole-time, independent or nominee director as a wilful defaulter unless their consent, connivance or unobjected awareness is clearly proved. If classified, report them as such.",
+   "paras": [
+    "5(14)",
+    "5(15)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A director other than whole-time director, including an independent director / nominee director, shall not be considered as wilful defaulter unless it is conclusively established"
+  },
+  {
+   "title": "Check every bad loan of ₹25 lakh or more",
+   "plain": "Examine the wilful default angle in every bad loan with ₹25 lakh or more outstanding.",
+   "paras": [
+    "6(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An AIFI shall examine the 'wilful default' aspect in all Non-Performing Assets (NPA) accounts with outstanding amount of ₹25 lakh and above or as may be notified by Reserve Bank of India from time to time."
+  },
+  {
+   "title": "Finish classification within six months",
+   "plain": "If screening shows wilful default, complete the classification within six months of the loan turning bad. Re-examine other accounts as often as the Board policy says.",
+   "paras": [
+    "6(2)",
+    "6(3)"
+   ],
+   "due": "Within six months of the loan becoming bad",
+   "priority": "High",
+   "quote": "If wilful default is observed in the internal preliminary screening, an AIFI shall complete the process of classification/ declaring the borrower as a wilful defaulter by following the mechanism set out in Paragraph 5, within six months of the account being classified as NPA"
+  },
+  {
+   "title": "Consider criminal action and publishing photographs",
+   "plain": "Consider in each case whether criminal proceedings are warranted, and publish photographs of wilful defaulters only under a Board-approved, non-discriminatory policy.",
+   "paras": [
+    "7(1)",
+    "7(2)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An AIFI shall formulate a non-discriminatory board-approved policy that clearly sets out the criteria based on which the photographs of persons classified and declared as wilful defaulter shall be published."
+  },
+  {
+   "title": "Give no fresh credit to wilful defaulters",
+   "plain": "Give no additional credit to a wilful defaulter named by any lender or to its associated entities, until one year after its name is removed from the list.",
+   "paras": [
+    "7(3)"
+   ],
+   "due": "Until one year after removal from the list",
+   "priority": "High",
+   "quote": "No additional credit facility shall be granted by the AIFI to the wilful defaulter or any entity with which the wilful defaulter is associated."
+  },
+  {
+   "title": "Bar finance for new ventures for five years",
+   "plain": "Give no credit for new ventures to a wilful defaulter or its associated entities for five years after its name is removed from the list.",
+   "paras": [
+    "7(3)"
+   ],
+   "due": "Five years after removal from the list",
+   "priority": "High",
+   "quote": "No credit facility shall be granted by the AIFI for floating of new ventures to the wilful defaulter or any entity with which the wilful defaulter is associated for a period of five years after the name of wilful defaulter has been removed from the List of Wilful Defaulters by the lenders."
+  },
+  {
+   "title": "Add a covenant against listed directors",
+   "plain": "Loan agreements must bar the borrower from putting anyone on the wilful defaulter list on its board or in management, and require prompt removal if found.",
+   "paras": [
+    "7(4)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An AIFI shall incorporate a covenant in the agreement while extending credit facility to a borrower that it shall not induct a person whose name appears in the LWD on its board or as a person in charge and responsible for the management of the affairs of the entity."
+  },
+  {
+   "title": "Freeze credit while a listed person stays on",
+   "plain": "Do not renew, enhance, restructure or give fresh credit to a borrower while its promoter, director or manager remains on the wilful defaulter list.",
+   "paras": [
+    "7(4)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Under no circumstances shall an AIFI renew / enhance / provide fresh credit facilities or restructure existing facilities provided to such a borrower so long as the name of its promoter and / or the director (s) and / or the person in charge and responsible for the management of the affairs of the entity remains in the LWD."
+  },
+  {
+   "title": "Take prompt recovery action",
+   "plain": "Start legal action against borrowers and guarantors for foreclosure or recovery promptly wherever warranted.",
+   "paras": [
+    "7(5)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An AIFI shall, wherever warranted, initiate legal action against the borrowers / guarantors for foreclosure / recovery of dues expeditiously."
+  },
+  {
+   "title": "Keep the process transparent and audited",
+   "plain": "Run a transparent process that leaves little room for discretion. Internal audit must check compliance, and the Audit Committee must review wilful default cases and their root causes periodically.",
+   "paras": [
+    "8",
+    "9"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The Audit Committee of the AIFI shall periodically review the cases of wilful default and recommend steps to be taken to prevent such occurrences and their early detection should these occur."
+  },
+  {
+   "title": "Treat refusing guarantors as possible wilful defaulters",
+   "plain": "A guarantor's liability is immediate once claimed. A guarantor, or a group company, that refuses to pay when the guarantee is invoked must be considered for classification as a wilful defaulter.",
+   "paras": [
+    "10"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In case the said guarantor refuses to comply with the demand made by the AIFI, such guarantor shall also be considered for classification as a wilful defaulter by following the mechanism as set out in Paragraphs 5 and 6."
+  },
+  {
+   "title": "Report large defaulters to credit bureaus monthly",
+   "plain": "Each month, send all credit information companies the lists of large defaulters, both suit filed and those classed doubtful or loss, counting unapplied interest towards the ₹1 crore threshold.",
+   "paras": [
+    "11"
+   ],
+   "due": "Monthly",
+   "priority": "High",
+   "quote": "For calculating the threshold of ₹1 crore, the unapplied interest, if any, shall also be included."
+  },
+  {
+   "title": "Report wilful defaulters to credit bureaus monthly",
+   "plain": "Each month, send all credit information companies the lists of wilful defaulters, suit filed and non-suit filed, including cases at overseas branches where host laws allow.",
+   "paras": [
+    "12(1)",
+    "12(3)"
+   ],
+   "due": "Monthly",
+   "priority": "High",
+   "quote": "Cases of wilful defaults at overseas branches of an AIFI shall be reported, if such disclosure is not prohibited under the laws of the host country."
+  },
+  {
+   "title": "Remove names within 30 days once dues fall",
+   "plain": "Tell all credit information companies within 30 days when a wilful defaulter's outstanding falls below ₹25 lakh, subject to the compromise settlement rule.",
+   "paras": [
+    "12(2)"
+   ],
+   "due": "Within 30 days",
+   "priority": "High",
+   "quote": "The AIFI shall inform all credit information companies the removal of the name of the wilful defaulter from the LWD, promptly and not later than thirty days, from the date when the outstanding amount falls below the threshold of ₹25 lakh or as notified by Reserve Bank of India from time to time, subject to Paragraph 13(2)."
+  },
+  {
+   "title": "Delist after a compromise only on full payment",
+   "plain": "Remove a wilful defaulter who settled only after the full compromise amount is paid. If the settlement is cancelled, report the revised amount.",
+   "paras": [
+    "13"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Any account included in LWD, where the AIFI has entered into a compromise settlement with the borrower, shall be removed from the LWD only when the borrower has fully paid the compromise amount."
+  },
+  {
+   "title": "Investigate before transferring a defaulted loan",
+   "plain": "Before transferring a defaulted loan of ₹25 lakh or more, investigate wilful default, finish any classification and report it, and pass the details to the buyer. A transfer is not a recovery.",
+   "paras": [
+    "14(1)",
+    "14(2)",
+    "14(3)",
+    "14(4)"
+   ],
+   "due": "Before the transfer",
+   "priority": "High",
+   "quote": "Before transferring a defaulted loan with outstanding of ₹25 lakh and above, irrespective of its classification as NPA, to other transferees, an AIFI shall internally conduct a comprehensive investigation from a wilful default perspective."
+  },
+  {
+   "title": "Keep reporting acquired wilful default loans",
+   "plain": "As buyer of a wilful default loan, keep reporting it until the balance plus the seller's write-off falls below ₹25 lakh.",
+   "paras": [
+    "14(5)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An AIFI, which is a transferee in case of a loan in which wilful default has been observed, shall continue to report the account as a wilful defaulter until the balance remaining to be recovered in their account plus the amount written off by the transferor falls below the threshold of ₹25 lakh or as notified by Reserve Bank of India from time to time, subject to the provisions contained in Paragraph 13."
+  },
+  {
+   "title": "Delist after a resolution that changes control",
+   "plain": "Remove the borrower from the list once a resolution plan with a change of control is implemented. The bars on fresh credit still apply to the old promoters and directors.",
+   "paras": [
+    "15"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The penal measures as detailed in Paragraph 7(3) shall not be applicable to such entities / business enterprises after implementation of the resolution plan involving change in ownership, under the IBC or the resolution framework Directions issued by the Reserve Bank."
+  },
+  {
+   "title": "Report accurately, with guarantors and director IDs",
+   "plain": "The institution is responsible for correct data. Cross-check directors with the Registrar of Companies, report defaulting guarantors, and give directors' full names and DIN.",
+   "paras": [
+    "16",
+    "17",
+    "18"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The responsibility for reporting correct information and also ensuring the accuracy of facts and figures rests with the reporting AIFI."
+  },
+  {
+   "title": "Check defaulter lists at credit appraisal",
+   "plain": "At appraisal, check whether any director, guarantor or manager is on the large defaulter or wilful defaulter lists using DIN or PAN, and confirm identity from independent sources if names match.",
+   "paras": [
+    "19(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "In case of any doubt arising on account of identical names, the AIFI shall use independent sources for confirmation of the identity of directors rather than seeking a declaration from the borrowing company."
+  },
+  {
+   "title": "Monitor end use of funds",
+   "plain": "Track end use closely, take certificates from borrowers and act legally on false ones, and include end use measures in the loan policy, such as reviews of reports, inspections, stock audits and site visits.",
+   "paras": [
+    "19(2)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An AIFI shall closely monitor the end-use of funds and obtain certificates from borrowers certifying that the funds have been utilised for the purpose for which they were obtained."
+  },
+  {
+   "title": "Complain about negligent auditors",
+   "plain": "If a borrower's accounts are falsified and its auditors were negligent, consider a complaint to NFRA or ICAI, and forward it to RBI and IBA after hearing the auditor.",
+   "paras": [
+    "20(1)",
+    "20(2)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Pending disciplinary action by NFRA / ICAI, the complaints shall be forwarded to the Reserve Bank (Department of Supervision, Central Office) and Indian Banks' Association (IBA)."
+  },
+  {
+   "title": "Use separate audit mandates and forensic audits",
+   "plain": "For diversion checks, give the borrower's auditors a separate mandate backed by loan covenants, or use own auditors, and consider forensic audits above the Board's threshold.",
+   "paras": [
+    "20(4)",
+    "20(5)",
+    "20(6)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "To facilitate such certification by the auditors, the AIFI shall ensure that appropriate covenants in the loan agreements are incorporated to enable the award of such a mandate by the AIFI to the auditor."
+  },
+  {
+   "title": "Report negligent third parties to IBA",
+   "plain": "Send IBA details of valuers, lawyers and other third parties who were negligent or helped a wilful default, after hearing them and recording due process.",
+   "paras": [
+    "21"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Before reporting to IBA, an AIFI shall satisfy itself of the involvement of concerned third parties and also provide them with an opportunity of being heard."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "Anyone RBI regulates must deny further credit to a wilful defaulter and its associated entities, and give no credit for new ventures for five years after it is delisted.",
+   "paras": [
+    "2(2)",
+    "7(3)"
+   ]
+  },
+  {
+   "text": "These directions are issued under Section 45L of the RBI Act, 1934 and Section 11 of the Credit Information Companies (Regulation) Act, 2005, so breaches can lead to action by RBI under those Acts. They do not set out a separate penalty for the institution.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "Penalties already incurred under the repealed instructions still stand and can be imposed as if they had not been repealed.",
+   "paras": [
+    "22(2)"
+   ]
+  }
+ ]
+}

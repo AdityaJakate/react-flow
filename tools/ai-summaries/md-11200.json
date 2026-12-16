@@ -1,0 +1,252 @@
+{
+ "code": "md-11200",
+ "summary": [
+  "This direction tells authorised dealer banks how to handle foreign investment into Indian companies and LLPs under FEMA and the Non-Debt Instruments Rules, 2019.",
+  "It lists sectors closed to foreign investment, and requires Government approval for investors from countries that share a land border with India and for Pakistan.",
+  "It sets rules for equity instruments such as partly paid shares, warrants, convertible debentures and preference shares, and for pricing when shares are issued or transferred.",
+  "Downstream investment by a foreign owned or controlled Indian entity counts as indirect foreign investment and must follow the same entry routes, caps and pricing.",
+  "Companies must issue shares within 60 days of receiving money from abroad or refund it, and all deals must go through banking channels."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Do not allow foreign investment in prohibited sectors",
+   "plain": "Foreign investment is banned in lottery, gambling and betting, chit funds, Nidhi companies, trading in transferable development rights, real estate business or farm houses, tobacco cigarettes and cigars, atomic energy and railway operations.",
+   "paras": [
+    "3.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Gambling and betting including casinos."
+  },
+  {
+   "title": "Use the Government route for land border country investors",
+   "plain": "An investor from a country that shares a land border with India, or whose beneficial owner is a citizen of such a country, can invest only with Government approval.",
+   "paras": [
+    "3.2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "3.2 Investment under Schedule I of NDI Rules by an entity or a citizen of a country, which shares land border with India or where the beneficial owner of an investment into India is a citizen of any such country, or where the beneficial ownership of an investment is vested in any such country shall invest only under the Government route."
+  },
+  {
+   "title": "Report investments with any land border ownership",
+   "plain": "Where an investor has any direct or indirect owner from a land border country but Government approval is not needed, the investment must still be reported as RBI requires.",
+   "paras": [
+    "3.2.1"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "3.2.1 Investments into India from an investor entity having any direct or indirect ownership by a citizen or an entity of a country sharing land border with India and where such investment does not require government approval under the provisions of para 3.2, shall be subject to reporting requirements specified by the Reserve Bank."
+  },
+  {
+   "title": "Get approval when ownership shifts to a restricted country",
+   "plain": "If a transfer of existing or future FDI means the beneficial owner now falls under the land border or Pakistan restrictions, that change also needs Government approval.",
+   "paras": [
+    "3.4"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "3.4 In the event of the transfer of ownership of any existing or future FDI in an entity in India, directly or indirectly, resulting in the beneficial ownership falling within the restriction or purview of (3.2) and (3.3) above, such subsequent change in beneficial ownership shall also require government approval."
+  },
+  {
+   "title": "Collect partly paid share money on time",
+   "plain": "For partly paid shares issued to a non-resident, take 25% of the price upfront and the rest within twelve months of issue, unless a monitoring agency is appointed.",
+   "paras": [
+    "4.3.1",
+    "4.3.2"
+   ],
+   "due": "Within 12 months of issue",
+   "priority": "High",
+   "quote": "4.3.1 Partly paid shares that have been issued to a person resident outside India should be fully called-up within twelve months of such issue."
+  },
+  {
+   "title": "Collect share warrant money within 18 months",
+   "plain": "Fix the warrant price or conversion formula upfront, take at least 25% upfront and the balance within eighteen months of issue.",
+   "paras": [
+    "4.4.2"
+   ],
+   "due": "Within 18 months of issue",
+   "priority": "High",
+   "quote": "At least twenty five percent of the consideration has to be received upfront and the balance amount within eighteen months of issuance of share warrants."
+  },
+  {
+   "title": "Fix conversion price upfront for convertibles",
+   "plain": "For convertible debentures and preference shares, the company must set the price or conversion formula at issue, and the conversion price must not be below fair value at issue.",
+   "paras": [
+    "4.6.1",
+    "4.7.1",
+    "8.1.2"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The price at the time of conversion should not in any case be lower than the fair value worked out, at the time of issuance of such instruments, in accordance with the NDI rules."
+  },
+  {
+   "title": "Treat non-convertible debentures as borrowing",
+   "plain": "Debentures that are not fully and compulsorily convertible are debt, so funds received after June 7, 2007 must follow the external commercial borrowing rules.",
+   "paras": [
+    "4.6.4"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "4.6.4 Non-convertible/ optionally convertible/ partially convertible debentures, funds for which have been received after June 07, 2007, shall be treated as debt and shall conform to External Commercial Borrowing (ECB) guidelines framed under Foreign Exchange Management (Borrowing and Lending in Foreign Exchange) Regulations, 2018, as amended from time to time."
+  },
+  {
+   "title": "Make FPIs sell shares that breach limits within five days",
+   "plain": "If a portfolio investor's purchase breaches the aggregate or sectoral limit, it must sell those shares to an eligible resident within five trading days after settlement.",
+   "paras": [
+    "7.1.4"
+   ],
+   "due": "5 trading days after settlement",
+   "priority": "High",
+   "quote": "the FPI is required to sell such equity instruments within five trading days after settlement to a person resident in India eligible to hold such instruments."
+  },
+  {
+   "title": "Check fit and proper rules for financial sector transfers",
+   "plain": "When shares of a financial sector company move from a resident to a non-resident, the bank must meet that sector regulator's fit and proper or due diligence rules for the investor.",
+   "paras": [
+    "7.12"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "In case of transfer of equity instruments of a company in the financial sector from a resident to a person resident outside India, 'fit and proper/ due diligence' requirement as regards the non-resident investor as stipulated by the respective financial sector regulator shall have to be complied with by the AD bank."
+  },
+  {
+   "title": "Route transfer payments through banking channels",
+   "plain": "Money for a share transfer between a resident and a non-resident must come or go through banking channels in India or through permitted repatriable accounts.",
+   "paras": [
+    "7.13.1",
+    "10.1.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "10.1.1 All transaction relating to foreign investment in India are required to be undertaken through banking channels in India and are subject to payment of applicable taxes and other duties/ levies in India."
+  },
+  {
+   "title": "Follow pricing floors and ceilings",
+   "plain": "Shares issued or sold to a non-resident must not be priced below SEBI rules or a certified fair valuation, and shares bought back from a non-resident must not be priced above it. No assured exit price can be promised.",
+   "paras": [
+    "8.1",
+    "8.2",
+    "8.3"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "8.3.2 The guiding principle would be that the person resident outside India is not guaranteed any assured exit price at the time of making such investment/ agreement and shall exit at the price prevailing at the time of exit."
+  },
+  {
+   "title": "Use a valuation certificate no older than 90 days",
+   "plain": "A valuation certificate used for pricing must be no more than ninety days old on the date of investment, unless the price is set under SEBI rules.",
+   "paras": [
+    "8.11"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The valuation certificate issued by a Chartered Accountant or a SEBI registered Merchant Banker or a practicing Cost Accountant, for application of pricing guidelines, must not be more than ninety days old as on the date of the investment"
+  },
+  {
+   "title": "Apply foreign investment rules to downstream investment",
+   "plain": "An Indian entity receiving indirect foreign investment must follow the entry route, sectoral caps, pricing and other conditions that apply to foreign investment.",
+   "paras": [
+    "9.3.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "9.3.1 An Indian entity which has received indirect foreign investment is required to comply with the entry route, sectoral caps, pricing guidelines and other FDI linked performance conditions as applicable for foreign investment."
+  },
+  {
+   "title": "Fund downstream investment from abroad, not local borrowing",
+   "plain": "The investing entity must bring funds from abroad or use internal accruals, and must not use money borrowed in India. It also needs Board approval.",
+   "paras": [
+    "9.3.5",
+    "9.3.6",
+    "9.3.7"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "9.3.6 The Indian entity making the downstream investment that is treated as Indirect Foreign Investment for the investee Indian entity is required to bring in the requisite funds from abroad and not use funds borrowed in the domestic markets."
+  },
+  {
+   "title": "Get a yearly auditor certificate on downstream compliance",
+   "plain": "The first level Indian company is responsible for downstream compliance at every level, must get a yearly certificate from its statutory auditor and mention compliance in the Directors' report.",
+   "paras": [
+    "9.7.1"
+   ],
+   "due": "Annually",
+   "priority": "Medium",
+   "quote": "Such first level company shall obtain a certificate to this effect from its statutory auditor on an annual basis."
+  },
+  {
+   "title": "Tell RBI at once about a qualified auditor report",
+   "plain": "If the statutory auditor gives a qualified report on downstream compliance, tell the RBI Regional Office straight away and get its acknowledgement.",
+   "paras": [
+    "9.7.2"
+   ],
+   "due": "Immediately",
+   "priority": "High",
+   "quote": "9.7.2 In case the statutory auditor has given a qualified report, the same should be immediately brought to the notice of the Regional Office of the RBI in whose jurisdiction the Registered Office of the company is located and shall also obtain acknowledgement from the RO."
+  },
+  {
+   "title": "Remit sale proceeds only when conditions are met",
+   "plain": "A bank may remit sale proceeds, net of taxes, only if the security was held on a repatriation basis and was sold within pricing rules or with RBI approval.",
+   "paras": [
+    "10.2.2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "the security was held by the seller on repatriation basis"
+  },
+  {
+   "title": "Route queries to RBI through a nodal office",
+   "plain": "Send foreign investment queries that need RBI guidance through a designated nodal office of the bank, with your recommendation, the FEMA provisions and documents.",
+   "paras": [
+    "11"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Such representation shall be routed through a nodal office of the AD bank specifically designated for this purpose, along with specific recommendation/ observations, FEMA provisions, reason for submission to Reserve Bank and relevant documents."
+  },
+  {
+   "title": "File FC-GPR for pre-incorporation expense shares",
+   "plain": "A wholly owned subsidiary issuing shares against pre-incorporation expenses must file Form FC-GPR within thirty days of issue, and within one year of incorporation, with an auditor certificate.",
+   "paras": [
+    "Annex 1, 1.3.1"
+   ],
+   "due": "30 days from issue",
+   "priority": "High",
+   "quote": "Form FC-GPR, as prescribed in the Master Direction on Reporting as amended from time to time, is filed by the Indian company within thirty days from the date of issue of equity instruments but not later than one year from the date of incorporation."
+  },
+  {
+   "title": "Issue shares within 60 days or refund the money",
+   "plain": "If shares are not issued within sixty days of receiving the money, refund it through banking channels within fifteen days after those sixty days. Paying delay interest does not cure the breach.",
+   "paras": [
+    "Annex 1, 2.3",
+    "Annex 1, 2.6"
+   ],
+   "due": "Issue within 60 days, refund within 15 days after",
+   "priority": "High",
+   "quote": "2.3 If the equity instruments are not issued by the Indian company within sixty days from the date of receipt of the consideration, the amount so received has to be refunded to the person concerned by outward remittance through banking channels"
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under sections 10(4) and 11(1) of the Foreign Exchange Management Act, 1999, read with the Non-Debt Instruments Rules, so failing to follow them can lead to action under that Act.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "Failing to issue shares within 60 days and refund the money within the next 15 days is a contravention of the Non-Debt Instruments Rules, even if interest for the delay is paid.",
+   "paras": [
+    "Annex 1, 2.6"
+   ]
+  },
+  {
+   "text": "Partly paid units issued by an Alternative Investment Fund to non-residents before the 2024 amendment must be regularised through compounding under FEMA.",
+   "paras": [
+    "2.28"
+   ]
+  }
+ ]
+}

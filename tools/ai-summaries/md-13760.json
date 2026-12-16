@@ -1,0 +1,634 @@
+{
+ "code": "md-13760",
+ "summary": [
+  "These directions bring 25 older circulars on card payments into one set of rules for payment system providers and participants, banks and non-banks alike, and apply from November 27, 2026.",
+  "All credit, debit and prepaid cards must be EMV chip cards, and card machines must take PIN and biometric checks; magnetic stripe processing of chip cards is not allowed.",
+  "Card issuers must let eligible customers pick from more than one card network, and must not sign network deals that stop them using other networks.",
+  "Contactless card payments up to ₹5,000 need no extra authentication, but ATM and online card payments always do.",
+  "New cards work only at ATMs and card machines in India until the customer turns on online, international or contactless use, with 24x7 controls and alerts.",
+  "Token service providers run tokenisation, need customer consent with extra authentication, yearly CERT-In audits and monthly data to the RBI.",
+  "Only card issuers and card networks may store full card data for online payments; others keep at most the last four digits and the issuer's name.",
+  "Debit card merchant fees are capped, merchants must not pass them to customers, and tokenisation must be free for cardholders."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Issue only EMV chip cards",
+   "plain": "Issue every credit, debit and prepaid card as an EMV chip card.",
+   "paras": [
+    "D(a)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "All credit, debit, and PPI cards issued by banks and non-banks shall necessarily be chip cards adhering to EMV payment standard"
+  },
+  {
+   "title": "Enable PIN and biometric checks",
+   "plain": "Enable all ATMs and card machines for PIN and biometric checks as extra authentication.",
+   "paras": [
+    "D(b)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "All card present acceptance (ATMs / PoS) infrastructure shall also be enabled for PIN and biometric validation as Additional Factor of Authentication (AFA)."
+  },
+  {
+   "title": "No magnetic stripe processing of chip cards",
+   "plain": "Do not process chip and PIN cards on the magnetic stripe from the start.",
+   "paras": [
+    "D(c)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Ab-initio processing of EMV Chip and PIN cards based on magnetic stripe shall not be permitted."
+  },
+  {
+   "title": "Flag magnetic stripe fallback",
+   "plain": "Tell the card issuer in the transaction message when a payment falls back to the magnetic stripe.",
+   "paras": [
+    "D(c)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Fall back to magnetic stripe, if any, shall be indicated to the card issuer as part of the transaction message."
+  },
+  {
+   "title": "Acquire domestic payments through an Indian bank",
+   "plain": "For Indian cards used for purchases in India, acquire through a bank in India and settle only in rupees.",
+   "paras": [
+    "D(e)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "the acquisition shall be through a bank in India, and the transaction should necessarily settle only in Indian currency."
+  },
+  {
+   "title": "No exclusive card network deals",
+   "plain": "Do not sign deals with card networks that stop you using other networks.",
+   "paras": [
+    "E(a)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Credit card issuers shall not enter into any arrangement or agreement with card networks"
+  },
+  {
+   "title": "Offer a choice of card network",
+   "plain": "Let eligible customers choose from several card networks at issue, and existing cardholders at renewal. Issuers with 10 lakh or fewer active credit cards are exempt.",
+   "paras": [
+    "E(b)",
+    "E(d)"
+   ],
+   "due": "At issue or next renewal",
+   "priority": "High",
+   "quote": "Card issuers shall provide an option to their eligible customers to choose from multiple card networks at the time of issue."
+  },
+  {
+   "title": "Align network agreements",
+   "plain": "Bring existing network agreements in line when amended or renewed, and all new ones.",
+   "paras": [
+    "E(c)"
+   ],
+   "due": "At amendment or renewal",
+   "priority": "Medium",
+   "quote": "Card issuers and card networks shall ensure adherence to the above requirements in existing agreements at the time of amendment or renewal thereof, and in fresh agreements executed."
+  },
+  {
+   "title": "Follow the authentication directions",
+   "plain": "Card payments, tokenised ones included, follow the RBI authentication directions for digital payments.",
+   "paras": [
+    "F(a)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Card transactions (including tokenised card transactions) shall adhere to provisions"
+  },
+  {
+   "title": "Take an undertaking for travel card exemption",
+   "plain": "Before letting corporate travel cards skip extra authentication, take the set undertaking from the company.",
+   "paras": [
+    "F(b)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "card issuers issuing such cards should take an undertaking from such entities"
+  },
+  {
+   "title": "Authenticate mail and phone orders",
+   "plain": "Mail and phone order payments need extra authentication; alert the cardholder if one goes through without it.",
+   "paras": [
+    "F(c)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "In case of Mail Order Telephone Order (MOTO) transactions, AFA mandate has to be complied with."
+  },
+  {
+   "title": "Apply the ₹5,000 contactless limit",
+   "plain": "Skip extra authentication only for contactless EMV payments up to ₹5,000 each.",
+   "paras": [
+    "F(d)(i)",
+    "F(d)(ii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The AFA requirement is relaxed for small value card present transactions using contactless technology subject to adherence to EMV standards for transactions up to ₹5,000/- per transaction."
+  },
+  {
+   "title": "Authenticate above the limit",
+   "plain": "Above the limit, process the card as a contact payment with extra authentication.",
+   "paras": [
+    "F(d)(iii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Beyond this transaction limit, the card has to be processed as a contact payment and AFA will be mandatory."
+  },
+  {
+   "title": "Allow contact payment by choice",
+   "plain": "Let customers pay by contact even below the limit; do not force contactless.",
+   "paras": [
+    "F(d)(iv)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In other words, customers cannot be compelled to do a contactless payment."
+  },
+  {
+   "title": "No relaxation for ATM or online",
+   "plain": "The contactless relaxation never applies to ATM or card not present payments.",
+   "paras": [
+    "F(d)(viii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The above relaxations do not apply to ATM transactions and CNP transactions irrespective of the transaction value."
+  },
+  {
+   "title": "Issue cards for domestic contact use only",
+   "plain": "New and reissued cards work only at ATMs and card machines in India until the cardholder enables other uses.",
+   "paras": [
+    "G(a)"
+   ],
+   "due": "At issue or reissue",
+   "priority": "High",
+   "quote": "At the time of issue / re-issue, all cards (physical and virtual) shall be enabled for use only at contact-based points of usage [viz. ATMs and PoS devices] within India."
+  },
+  {
+   "title": "Let cardholders switch uses on and off",
+   "plain": "Let cardholders switch each type of use on or off and set limits for it.",
+   "paras": [
+    "G(a)(i)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "facility to switch on / off and set / modify transaction limits (within the overall card limit, if any, set by the issuer) for all types of transactions – domestic and international, at PoS / ATMs / online transactions / contactless transactions, etc."
+  },
+  {
+   "title": "Offer card controls 24x7",
+   "plain": "Offer these controls round the clock through app, internet banking, ATMs or phone menu.",
+   "paras": [
+    "G(a)(ii)"
+   ],
+   "due": "24x7",
+   "priority": "High",
+   "quote": "the above facility on a 24x7 basis through one or more of the channels - mobile application / internet banking / ATMs / Interactive Voice Response (IVR)."
+  },
+  {
+   "title": "Alert on card status changes",
+   "plain": "Send SMS or email alerts whenever a card's status changes.",
+   "paras": [
+    "G(a)(iii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "alerts / information / status, etc., through SMS / e-mail, as and when there is any change in status of the card."
+  },
+  {
+   "title": "Same TSP tokenises and de-tokenises",
+   "plain": "Only the token service provider that issued a token can turn it back into card data.",
+   "paras": [
+    "H(a)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The ability to tokenise and de-tokenise card data shall be with the same TSP."
+  },
+  {
+   "title": "Log tokenisation requests",
+   "plain": "Log every tokenisation and de-tokenisation request so it can be retrieved.",
+   "paras": [
+    "H(b)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Tokenisation and de-tokenisation requests should be logged by the TSP and available for retrieval, if required."
+  },
+  {
+   "title": "Token requestors keep no card data",
+   "plain": "Token requestors must not store the card number or any other card detail.",
+   "paras": [
+    "H(c)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Token requestors shall not store PAN or any other card detail."
+  },
+  {
+   "title": "Store tokens and keys securely",
+   "plain": "Keep tokens and their keys secure once a card is registered.",
+   "paras": [
+    "H(d)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Secure storage of tokens and associated keys by token requestor on successful registration of card shall be ensured."
+  },
+  {
+   "title": "Protect the link between card and token",
+   "plain": "Make sure no one but the TSP can work out the card number from a token or the other way round.",
+   "paras": [
+    "H(e)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Adequate safeguards shall be put in place to ensure that PAN cannot be found out from the token and vice versa, by anyone except the TSP."
+  },
+  {
+   "title": "Get explicit consent to tokenise",
+   "plain": "Register a card on a token requestor app only with the customer's explicit consent.",
+   "paras": [
+    "H(f)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Registration of card on token requestor’s app shall be done only with explicit consent of the customer."
+  },
+  {
+   "title": "No pre-ticked consent",
+   "plain": "Confirm consent with extra authentication and never through pre-ticked or forced options.",
+   "paras": [
+    "H(f)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "shall not be obtained through pre-selected, default /automatic / forced options, including checkboxes, radio buttons or similar mechanisms."
+  },
+  {
+   "title": "Let cardholders pick token uses",
+   "plain": "Let cardholders register or remove a card for each use, such as contactless, QR or in-app.",
+   "paras": [
+    "H(h)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Cardholders shall be provided the option to register or de-register their cards for specific use cases, i.e., contactless, QR code based, in-app payments, etc."
+  },
+  {
+   "title": "Let customers set token limits",
+   "plain": "Let customers set and change per-payment and daily limits on tokenised payments.",
+   "paras": [
+    "H(i)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Customer shall be given option to set and modify per transaction and daily transaction limits for tokenised card transactions."
+  },
+  {
+   "title": "Certify the payment chain",
+   "plain": "The TSP certifies every entity in the payment chain for tokenised payment changes.",
+   "paras": [
+    "I(a)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "TSP shall get the Token Requestors (TR), card issuers, acquirers, their service providers and any other entity involved in payment transaction chain certified in respect of changes done for processing of tokenised card transactions."
+  },
+  {
+   "title": "Follow global testing standards",
+   "plain": "All certification and security testing follows international standards.",
+   "paras": [
+    "I(a)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "All certification / security testing by the TSP shall conform to international best practices / globally accepted standards."
+  },
+  {
+   "title": "Audit tokenisation entities yearly",
+   "plain": "Audit the systems and security of every tokenisation entity at least once a year.",
+   "paras": [
+    "I(b)"
+   ],
+   "due": "At least annually",
+   "priority": "High",
+   "quote": "TSPs shall put in place a mechanism for periodic system (including security) audit at frequent intervals (at least annually), of all entities involved in providing card tokenisation services."
+  },
+  {
+   "title": "Use CERT-In auditors",
+   "plain": "Use CERT-In empanelled auditors for these audits.",
+   "paras": [
+    "I(b)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "This system audit shall be undertaken by empanelled auditors of Indian Computer Emergency Response Team (CERT-In)"
+  },
+  {
+   "title": "Send the audit report to the RBI",
+   "plain": "Send the RBI the audit report with auditor comments on gaps and how they were fixed.",
+   "paras": [
+    "I(b)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A copy of this audit report shall be furnished to the Reserve Bank, with comments of auditors on deviations, if any, from the conditions listed in this Chapter, along with the compliance thereto."
+  },
+  {
+   "title": "Report token data monthly",
+   "plain": "Send data on tokenised payments to the RBI every month in the set format.",
+   "paras": [
+    "I(b)"
+   ],
+   "due": "Monthly",
+   "priority": "High",
+   "quote": "Data on tokenised transactions shall be submitted at monthly intervals"
+  },
+  {
+   "title": "Certify token requestors",
+   "plain": "The TSP certifies each token requestor's systems, app security, device access and other functions.",
+   "paras": [
+    "I(c)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The TSP shall get the token requestor certified"
+  },
+  {
+   "title": "Accept device token requests only from the device",
+   "plain": "Make sure device token payments come only from the identified device.",
+   "paras": [
+    "J(c)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The TSP shall put in place a mechanism to ensure that the transaction request originate only from the “identified” device."
+  },
+  {
+   "title": "Make lost device reporting easy",
+   "plain": "Let customers easily report a lost device or other event that could expose tokens.",
+   "paras": [
+    "J(d)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Card issuers shall ensure easy access to customers for reporting loss of “identified device” or any other such event which may expose tokens to unauthorised usage."
+  },
+  {
+   "title": "Deactivate exposed tokens at once",
+   "plain": "Set up a way to deactivate exposed tokens and keys immediately.",
+   "paras": [
+    "J(d)"
+   ],
+   "due": "Immediately",
+   "priority": "High",
+   "quote": "Card network, along with card issuers and token requestors, shall put in place a system to immediately de-activate such tokens and associated keys."
+  },
+  {
+   "title": "Check merchant token requests",
+   "plain": "Make sure card on file token payments come from the merchant and requestor tied to the token.",
+   "paras": [
+    "K(a)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The TSP shall put in place a mechanism to ensure that the transaction request has originated from the merchant and the token requestor with whom the token is associated."
+  },
+  {
+   "title": "Let cardholders remove merchant tokens",
+   "plain": "Merchants let cardholders remove a saved token.",
+   "paras": [
+    "K(c)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The merchant shall give an option to the cardholder to de-register the token."
+  },
+  {
+   "title": "List merchants holding tokens",
+   "plain": "Token requestors and card issuers show cardholders which merchants hold their tokens and let them remove any.",
+   "paras": [
+    "K(c)",
+    "K(d)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A facility shall also be given by the card issuer to the cardholder to view the list of merchants in respect of whom the CoFT has been opted by her / him, and to de-register any such token."
+  },
+  {
+   "title": "Get consent again on card renewal",
+   "plain": "When a card is renewed or replaced, get fresh consent before linking it to earlier merchants.",
+   "paras": [
+    "K(e)"
+   ],
+   "due": "On renewal or replacement",
+   "priority": "High",
+   "quote": "Whenever a card is renewed or replaced, the card issuer shall seek explicit consent of the cardholder for linking it with the merchants with whom (s)he had earlier registered the card."
+  },
+  {
+   "title": "Consent and AFA for issuer tokenisation",
+   "plain": "When tokenising through the issuer, get explicit consent and extra authentication.",
+   "paras": [
+    "L(c)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "CoFT generation shall be done only on explicit customer consent, and with AFA validation."
+  },
+  {
+   "title": "Publish the merchant list",
+   "plain": "Issuers that tokenise give the full list of merchants they can tokenise for.",
+   "paras": [
+    "L(f)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The card issuer shall provide a complete list of merchants for whom it can provide tokenisation services."
+  },
+  {
+   "title": "TSPs own tokenisation compliance",
+   "plain": "Token service providers are responsible for full and ongoing compliance.",
+   "paras": [
+    "M(b)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Complete and ongoing compliance with the directions shall be the responsibility of the respective TSPs."
+  },
+  {
+   "title": "Monitor tokenisation for misuse",
+   "plain": "Watch for faults or suspicious activity in tokenisation and alert everyone involved.",
+   "paras": [
+    "M(c)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "TSP shall ensure monitoring to detect any malfunction, anomaly, suspicious behaviour or the presence of unauthorized activity within the tokenisation process, and implement a process to alert all stakeholders."
+  },
+  {
+   "title": "Do not store full card data",
+   "plain": "Only card issuers and networks may store full card data for online payments; others must delete what they hold.",
+   "paras": [
+    "N(a)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "No entity in the card transaction / payment chain, other than the card issuers and / or card networks, shall store the actual card data for card not present transactions."
+  },
+  {
+   "title": "Purge stored card data",
+   "plain": "Delete any card data stored earlier.",
+   "paras": [
+    "N(a)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Any such data stored previously shall be purged."
+  },
+  {
+   "title": "Keep only limited card data",
+   "plain": "For tracking or reconciliation, keep only the last four digits and the issuer's name.",
+   "paras": [
+    "N(b)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "entities can store limited data – last four digits of actual card number and card issuer’s name – in compliance with the applicable standards."
+  },
+  {
+   "title": "Networks own card data compliance",
+   "plain": "Card networks are responsible for everyone following the storage limits.",
+   "paras": [
+    "N(c)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Complete and ongoing compliance with the above by all entities involved shall be the responsibility of the card networks."
+  },
+  {
+   "title": "Keep debit card MDR within caps",
+   "plain": "Keep debit card merchant fees within the caps: 0.40% (max ₹200) for small merchants and 0.90% (max ₹1,000) for others on card machines and online, a bit lower for QR.",
+   "paras": [
+    "O",
+    "O(a)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Acquirers shall ensure that MDR levied on the merchant shall not exceed the cap rates as prescribed above."
+  },
+  {
+   "title": "Merchants must not pass on MDR",
+   "plain": "Make sure merchants you onboard do not charge customers the debit card fee.",
+   "paras": [
+    "O(b)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "System participants are advised to ensure that merchants on-boarded by them do not pass on MDR charges to customers while accepting payments through debit cards."
+  },
+  {
+   "title": "Unbundle MDR by card type",
+   "plain": "Show merchant fees separately for each type of card.",
+   "paras": [
+    "O(c)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "System participants shall ensure that MDR is clearly unbundled for different categories of cards."
+  },
+  {
+   "title": "Separate agreements by card type",
+   "plain": "Use separate agreements or annexes for debit, credit and prepaid cards.",
+   "paras": [
+    "O(d)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "System participants shall enter into separate agreements or annexes within the same agreement for debit cards, credit cards and prepaid cards so as to bring in more clarity and transparency"
+  },
+  {
+   "title": "Explain charges to merchants",
+   "plain": "Explain the charges for each card type to merchants when onboarding them.",
+   "paras": [
+    "O(e)"
+   ],
+   "due": "At onboarding",
+   "priority": "Medium",
+   "quote": "System participants shall educate the merchants regarding the charges associated with different categories of cards at the time of acquisition."
+  },
+  {
+   "title": "Set up token dispute resolution",
+   "plain": "TSPs set up a way to resolve disputes on tokenised payments.",
+   "paras": [
+    "P(a)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Dispute resolution process shall be put in place by TSP for tokenised card transactions."
+  },
+  {
+   "title": "Do not charge for tokenisation",
+   "plain": "Never charge cardholders for tokenisation.",
+   "paras": [
+    "P(b)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "No charges shall be recovered from the cardholder for availing tokenisation service."
+  },
+  {
+   "title": "Explain contactless cards",
+   "plain": "Explain contactless technology, its use and risks, the logo, and the ₹5,000 no-PIN limit when issuing.",
+   "paras": [
+    "P(c)"
+   ],
+   "due": "At issue",
+   "priority": "Medium",
+   "quote": "clearly explain to customers about the technology, its use, and risks while issuing contactless cards"
+  },
+  {
+   "title": "Tell customers their liability",
+   "plain": "At issue, state the customer's maximum liability and their duty to report lost cards.",
+   "paras": [
+    "P(d)"
+   ],
+   "due": "At issue",
+   "priority": "High",
+   "quote": "Card Issuers shall clearly indicate the maximum liability devolving on the customer, if any, at the time of issuance of cards along with the responsibility of the customer to report the loss of cards to the issuer."
+  },
+  {
+   "title": "Offer easy lost card reporting",
+   "plain": "Let customers report lost or stolen cards easily through several channels.",
+   "paras": [
+    "P(e)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Card Issuers shall put in place a robust mechanism for seamless reporting of lost/stolen cards, which can be accessed through multiple channels (website, phone banking, SMS, IVR etc.)."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under section 18 read with section 10(2) of the Payment and Settlement Systems Act, 2007, so failing to follow them can lead to action under that Act.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "If a customer loses money because a chip card was processed on its magnetic stripe against these rules, the acquirer bears that loss.",
+   "paras": [
+    "D(c)"
+   ]
+  }
+ ]
+}

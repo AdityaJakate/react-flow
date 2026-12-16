@@ -1,0 +1,1014 @@
+{
+ "code": "md-12981",
+ "summary": [
+  "These directions bring together the rules for All India Financial Institutions on digital lending, project finance, guarantees and other non-fund facilities, and a few other kinds of credit.",
+  "A Board-approved credit policy must cover digital lending and default loss guarantees, project finance, non-fund facilities, finance to NBFCs, bridge loans and lending to InvITs.",
+  "Digital loans go straight between the borrower's bank account and the lender, with a key fact statement, a cooling-off exit of at least one day, grievance officers and strict data rules.",
+  "Default loss guarantees from lending service providers are capped at 5 per cent of the disbursed portfolio, must be invoked within 120 days of overdue and are disclosed monthly.",
+  "Project loans need financial closure, a documented start date shared by all lenders, enough land in hand, staged disbursal and a project database updated within 15 days of any change.",
+  "Guarantees must be irrevocable and unconditional, electronic guarantees need strong controls, and partial credit enhancement is capped at 50 per cent of a bond issue and 20 per cent of Tier 1 capital.",
+  "Lending to NBFCs, infrastructure, bridge loans and InvITs comes with listed limits, and no loans are given against the institution's own term deposits or certificates of deposit."
+ ],
+ "whatChanged": "From July 15, 2026, the July 15, 2026 amendment let projects that can run as separate viable units be financed separately, and set the right of way rule for generation projects that include transmission lines. From October 1, 2026, the June 10, 2026 amendment replaced the InvIT lending rules with new conditions on listing, repayment structure, acquisition finance, leverage and security.",
+ "obligations": [
+  {
+   "title": "Keep a Board credit policy",
+   "plain": "Have a Board-approved credit policy covering digital lending, project finance, non-fund facilities, finance to NBFCs, bridge loans and InvIT lending, as relevant.",
+   "paras": [
+    "5"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An AIFI shall put in place Board approved credit policy covering, inter alia, the areas specified below, to the extent such activities are undertaken by it."
+  },
+  {
+   "title": "Put digital lending with a service provider under contract",
+   "plain": "Any digital lending through a lending service provider needs a contract that sets out each side's roles, rights and duties.",
+   "paras": [
+    "6(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Digital lending by an AIFI involving a LSP, shall be carried out under a contractual agreement between the AIFI and the LSP, which clearly defines the respective roles, rights, and obligations of each party thereto."
+  },
+  {
+   "title": "Do enhanced due diligence on service providers",
+   "plain": "Check a lending service provider's technology, data privacy, conduct with borrowers, track record and ability to comply before signing up.",
+   "paras": [
+    "6(2)"
+   ],
+   "due": "Before the agreement",
+   "priority": "High",
+   "quote": "An AIFI shall conduct enhanced due diligence before they enter into an agreement with a LSP for digital lending, taking into account LSP’s technical capabilities, robustness of data privacy policies and storage systems, fairness in conduct with borrowers, past records of conduct and ability to comply with all applicable regulations and statutes."
+  },
+  {
+   "title": "Review service providers regularly",
+   "plain": "Review each service provider's conduct against the contract from time to time and act on any deviation.",
+   "paras": [
+    "6(3)"
+   ],
+   "due": "Periodically",
+   "priority": "Medium",
+   "quote": "An AIFI shall carry out periodic review of the conduct of the LSP vis-à-vis the terms of the contractual agreement and shall take appropriate action in the event of any deviation therefrom."
+  },
+  {
+   "title": "Monitor loans sourced through service providers",
+   "plain": "Set out in policy how loan portfolios originated with service providers' help are monitored.",
+   "paras": [
+    "6(4)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An AIFI shall lay down, as part of its policy, suitable monitoring mechanisms for the loan portfolios originated with the support of LSPs."
+  },
+  {
+   "title": "Stay fully liable for service providers",
+   "plain": "Outsourcing to a service provider never reduces the institution's duties, and it stays fully responsible for what the provider does.",
+   "paras": [
+    "6(7)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "As an overarching principle, any outsourcing agreement entered into by an AIFI with an LSP shall in no manner dilute or absolve the AIFI of its obligations under any statutory or regulatory provision, and the AIFI shall remain fully responsible and liable for all acts and omissions of the LSP."
+  },
+  {
+   "title": "Show all matching loan offers fairly",
+   "plain": "Where a service provider works with several lenders, the borrower must see every matching offer with the lender's name, amount, tenor, APR, repayment and penal charges.",
+   "paras": [
+    "7(2)",
+    "7(4)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "LSP shall provide a digital view of all the loan offers matching the borrower’s request on the DLA which meets the requirement of the borrower. The name of the unmatched lenders shall also be disclosed in the digital view."
+  },
+  {
+   "title": "Keep loan matching consistent and documented",
+   "plain": "The service provider must match borrowers to lenders the same way for similar cases and document the method and any change.",
+   "paras": [
+    "7(3)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The mechanism adopted by the LSP and any subsequent changes to this mechanism shall be properly documented."
+  },
+  {
+   "title": "No push or dark patterns in offers",
+   "plain": "Offers must be shown without bias and without dark patterns that steer a borrower to one lender.",
+   "paras": [
+    "7(5)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The content displayed by the LSP shall be unbiased, objective and shall not directly/ indirectly promote or push a product of a particular lender, including the use of dark patterns/deceptive patterns designed to mislead borrowers into choosing a particular loan offer."
+  },
+  {
+   "title": "Assess and record borrower creditworthiness",
+   "plain": "Collect at least age, occupation and income before lending, and keep the record for audit.",
+   "paras": [
+    "8(1)"
+   ],
+   "due": "Before each loan",
+   "priority": "High",
+   "quote": "The same shall be kept on record for audit purposes."
+  },
+  {
+   "title": "No automatic credit limit increases",
+   "plain": "Increase a credit limit only on the borrower's explicit request, evaluated and kept on record.",
+   "paras": [
+    "8(2)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An AIFI shall ensure that there is no automatic increase in credit limit unless an explicit request is received, evaluated and kept on record from the borrower for such increase."
+  },
+  {
+   "title": "Send signed loan documents automatically",
+   "plain": "Digitally signed loan documents, including the key fact statement, sanction letter and terms, go to the borrower's verified email or SMS when the loan is signed.",
+   "paras": [
+    "9(3)"
+   ],
+   "due": "On execution of the loan",
+   "priority": "High",
+   "quote": "An AIFI shall ensure that digitally signed documents (on the letter head of the AIFI) viz., KFS, summary of loan product, sanction letter, terms and conditions, account statements, privacy policies of the AIFI / LSP with respect to storage and usage of borrowers’ data, etc. shall automatically flow to the borrower on the registered and verified email/ SMS upon execution of the loan contract/ transactions."
+  },
+  {
+   "title": "Publish digital lending details on the website",
+   "plain": "Keep the website current with digital lending products and apps, service providers, customer care and grievance details, links to the RBI complaint system and Sachet, and privacy policies.",
+   "paras": [
+    "9(4)"
+   ],
+   "due": "Keep current",
+   "priority": "Medium",
+   "quote": "An AIFI shall maintain a website of their own in public domain, which shall be kept up to date, inter-alia, with the following details at a prominent single place on the website for ease of accessibility"
+  },
+  {
+   "title": "Link lending apps to the website",
+   "plain": "Digital lending apps and service providers must link to the institution's website.",
+   "paras": [
+    "9(5)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "AIFI shall ensure that DLAs / LSPs have links to the above website of the AIFI."
+  },
+  {
+   "title": "Tell borrowers about recovery agents first",
+   "plain": "Before a recovery agent contacts a defaulting borrower, send the agent's details by email or SMS.",
+   "paras": [
+    "10"
+   ],
+   "due": "Before the agent makes contact",
+   "priority": "High",
+   "quote": "In case of a loan default, when a recovery agent is assigned for recovery or there is a change in the recovery agent already assigned, the particulars of such recovery agent authorised to approach the borrower for recovery shall be communicated to the borrower through email/ SMS before the recovery agent contacts the borrower for recovery."
+  },
+  {
+   "title": "Disburse only to the borrower's bank account",
+   "plain": "Pay loans into the borrower's own bank account, never to a third party or service provider, apart from listed exceptions.",
+   "paras": [
+    "11(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "AIFI shall ensure that in no case, disbursal is made to a third-party account, including the accounts of LSP, except as provided for in this Chapter."
+  },
+  {
+   "title": "Take repayments directly with no pool accounts",
+   "plain": "Repayments go straight into the institution's bank account, with no third party pass-through or pool account.",
+   "paras": [
+    "11(2)",
+    "11(3)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An AIFI shall ensure that all loan servicing, repayment, etc. is executed by the borrower directly in the AIFI’s bank account without any pass-through account/ pool account of any third party, including the accounts of LSP."
+  },
+  {
+   "title": "Pay service provider fees yourself",
+   "plain": "Fees due to service providers are paid by the institution and never collected from borrowers.",
+   "paras": [
+    "11(4)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An AIFI shall ensure that any fees, charges, reimbursements, etc. payable to LSP are paid directly by the AIFI and are not charged to or collected from the borrowers separately by LSP."
+  },
+  {
+   "title": "Credit cash recoveries the same day",
+   "plain": "Any cash recovered on a delinquent loan must show in full in the borrower's account the same day.",
+   "paras": [
+    "11(5)"
+   ],
+   "due": "Same day",
+   "priority": "Medium",
+   "quote": "However, any recovery by cash shall be duly reflected in full in the borrower’s account on the same day and AIFI shall ensure that any fees, charges, etc., payable to LSPs for such recovery are paid directly by the AIFI and are not charged by LSP to the borrower either directly or indirectly from the recovery proceeds."
+  },
+  {
+   "title": "Offer a cooling-off exit",
+   "plain": "Let borrowers exit a digital loan without penalty during a cooling-off period of at least one day, paying principal and proportionate APR.",
+   "paras": [
+    "12(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The cooling off period shall be determined by the AIFI as part of their credit policy, subject to the period so determined not being less than one day."
+  },
+  {
+   "title": "Disclose any exit processing fee upfront",
+   "plain": "A reasonable one-time processing fee may be kept on an early exit, but it must be shown upfront in the key fact statement.",
+   "paras": [
+    "12(2)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "This, if applicable, shall be disclosed to the customer upfront in KFS."
+  },
+  {
+   "title": "Name grievance officers for digital lending",
+   "plain": "Appoint nodal grievance officers for digital lending complaints and show their contacts on the website, the apps and the key fact statement.",
+   "paras": [
+    "13(1)",
+    "13(2)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Contact details of the nodal grievance redressal officers shall be prominently displayed on the websites of the AIFI, its LSP and on the DLA, as well as in the KFS provided to the borrower."
+  },
+  {
+   "title": "Let borrowers complain on the app and website",
+   "plain": "Offer a way to lodge complaints on the app and website, and tell borrowers they can go to the RBI if not resolved within 30 days.",
+   "paras": [
+    "13(3)",
+    "13(4)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "This information shall be suitably conveyed to the borrower."
+  },
+  {
+   "title": "Collect only needed data with consent",
+   "plain": "Apps collect only data that is needed, with prior explicit consent and an audit trail, and stay away from files, contacts and call logs.",
+   "paras": [
+    "14(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An AIFI shall ensure that any collection of data by their DLA and DLA of their LSP is need-based and with prior and explicit consent of the borrower having audit trail."
+  },
+  {
+   "title": "Let borrowers control their data",
+   "plain": "Borrowers can give or deny consent for specific data, limit sharing, revoke consent and ask for deletion.",
+   "paras": [
+    "14(2)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The borrower shall be provided with an option to give or deny consent for use of specific data, restrict disclosure to third parties, data retention, revoke consent already granted to collect personal data and if required, make the AIFI/LSP delete/ forget the data."
+  },
+  {
+   "title": "Get consent before sharing personal data",
+   "plain": "Share personal information with a third party only with the borrower's explicit consent, unless law or regulation requires it.",
+   "paras": [
+    "14(3)",
+    "14(4)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Explicit consent of the borrower shall be taken before sharing personal information with any third party, except for cases where such sharing is required as per statutory or regulatory requirement."
+  },
+  {
+   "title": "Limit what service providers store",
+   "plain": "Service providers may keep only basic data needed for their work, and the institution stays responsible for data privacy.",
+   "paras": [
+    "15(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Responsibility regarding data privacy and security of the customer’s personal information on an ongoing basis shall be that of the AIFI."
+  },
+  {
+   "title": "Publish a data storage policy",
+   "plain": "Have and publish a clear policy on what customer data is stored, for how long, how it is used and destroyed, and how breaches are handled.",
+   "paras": [
+    "15(2)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An AIFI shall ensure that clear policy guidelines regarding the storage of customer data including the type of data that can be stored, the length of time for which data can be stored, restrictions on the use of data, data destruction protocol, standards for handling security breach, etc., are put in place and also disclosed by the AIFI and the LSP engaged by the RE prominently on their website and DLA at all times."
+  },
+  {
+   "title": "No biometric data unless the law allows",
+   "plain": "Do not collect or store biometric data unless a statute allows it.",
+   "paras": [
+    "15(3)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An AIFI shall ensure that no biometric data is stored/ collected by the AIFI and LSP, unless allowed under extant statutory guidelines."
+  },
+  {
+   "title": "Keep data on servers in India",
+   "plain": "Store all data in India, and bring back and delete within 24 hours any data processed abroad.",
+   "paras": [
+    "15(4)"
+   ],
+   "due": "Within 24 hours of processing abroad",
+   "priority": "High",
+   "quote": "Further, in case the data is processed outside India, the same shall be deleted from servers outside India and brought back to India within 24 hours of processing."
+  },
+  {
+   "title": "Publish a comprehensive privacy policy",
+   "plain": "Have a privacy policy that complies with the law, publish it, and list third parties allowed to collect data.",
+   "paras": [
+    "16"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Details of third parties (where applicable) allowed to collect personal information through the DLA shall also be disclosed in the privacy policy."
+  },
+  {
+   "title": "Meet cybersecurity standards for digital lending",
+   "plain": "The institution and its service providers must meet the technology and cybersecurity standards set by the RBI and other agencies.",
+   "paras": [
+    "17"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An AIFI shall ensure that they and the LSPs engaged by them comply with various technology standards/ requirements on cybersecurity stipulated by the Reserve Bank and other relevant agencies, or as may be specified from time to time, for undertaking digital lending."
+  },
+  {
+   "title": "Report all digital loans to credit bureaus",
+   "plain": "Report every loan made through digital lending apps to credit information companies, whatever its type or tenor, including buy now pay later style credit.",
+   "paras": [
+    "18"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Extension of structured digital lending products by an AIFI and / or LSPs engaged by AIFI over a merchant platform involving short term, unsecured / secured credits or deferred payments, need to be reported to CICs by the AIFI."
+  },
+  {
+   "title": "Report lending apps on the CIMS portal",
+   "plain": "List every digital lending app used, own or partner, on the RBI's CIMS portal and update it when apps are added or dropped.",
+   "paras": [
+    "19(1)",
+    "19(2)"
+   ],
+   "due": "Update when apps change",
+   "priority": "High",
+   "quote": "An AIFI shall update the aforesaid list as and when additional DLA (s) are deployed or the engagement with the existing DLA (s) ceases to exist by filing the updated data in the CIMS portal."
+  },
+  {
+   "title": "Have the compliance officer certify app data",
+   "plain": "The Chief Compliance Officer or a Board-named official certifies the app data on the portal is correct and the apps comply.",
+   "paras": [
+    "19(3)",
+    "19(4)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Chief Compliance Officer of the AIFI or any other official designated by the Board of the AIFI for the purpose shall certify that the data on DLAs submitted by them on the CIMS portal is correct and the DLAs are compliant with all the extant regulatory instructions, including the provisions of this Chapter."
+  },
+  {
+   "title": "Keep app data correct and handle complaints",
+   "plain": "App data is published by the RBI without checks, so keep it correct and handle all app complaints yourself.",
+   "paras": [
+    "19(5)",
+    "19(6)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "All issues and grievances of customers concerning DLAs shall be addressed and dealt with by the AIFI directly."
+  },
+  {
+   "title": "Take default loss guarantees only from eligible providers",
+   "plain": "Enter default loss guarantee deals only with a service provider, or another lender acting as one, that is a company under the Companies Act.",
+   "paras": [
+    "20"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Further, the LSP providing DLG shall be incorporated as a company under the Companies Act, 2013."
+  },
+  {
+   "title": "Set a default loss guarantee policy",
+   "plain": "Policy must set eligibility for providers, the cover, monitoring and fees before any deal, and must not replace proper credit appraisal.",
+   "paras": [
+    "21(1)",
+    "21(2)"
+   ],
+   "due": "Before any deal",
+   "priority": "High",
+   "quote": "An AIFI shall ensure that any DLG arrangement does not act as a substitute for credit appraisal requirements and robust credit underwriting standards need to be put in place irrespective of the DLG cover."
+  },
+  {
+   "title": "Get an auditor-certified declaration from the provider",
+   "plain": "Each time a deal is made or renewed, get the provider's auditor-certified declaration of guarantees outstanding, lenders, portfolios and past default rates.",
+   "paras": [
+    "21(3)"
+   ],
+   "due": "Each time a deal is made or renewed",
+   "priority": "Medium",
+   "quote": "The declaration shall also contain past default rates on similar portfolios."
+  },
+  {
+   "title": "No default loss guarantees on revolving or guaranteed loans",
+   "plain": "Do not take such guarantees on revolving credit or on loans already covered by trust fund credit guarantee schemes.",
+   "paras": [
+    "22(1)",
+    "22(2)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An AIFI shall not enter into DLG arrangements for revolving credit facilities offered through digital lending channel."
+  },
+  {
+   "title": "Back each default loss guarantee with a contract",
+   "plain": "The contract must set the cover, its form, the invocation timeline and the disclosures.",
+   "paras": [
+    "23"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Extent of DLG cover."
+  },
+  {
+   "title": "Accept guarantees only as cash, FDs or bank guarantees",
+   "plain": "Take default loss guarantee cover only as cash, a fixed deposit with a lien, or a bank guarantee.",
+   "paras": [
+    "24"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Cash deposited with the AIFI."
+  },
+  {
+   "title": "Cap default loss guarantees at 5 per cent",
+   "plain": "Cover on a fixed portfolio may not exceed 5 per cent of the amount disbursed from it.",
+   "paras": [
+    "25(1)",
+    "25(2)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An AIFI shall ensure that the total amount of DLG cover on any outstanding portfolio which is specified upfront shall not exceed five per cent of the total amount disbursed out of that loan portfolio at any given time."
+  },
+  {
+   "title": "Classify and provide for loans regardless of the guarantee",
+   "plain": "Classify individual loans as NPAs and provide for them as usual, whatever guarantee cover exists, and never reinstate cover once invoked.",
+   "paras": [
+    "26"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "DLG amount once invoked by the AIFI shall not be reinstated, including through loan recovery."
+  },
+  {
+   "title": "Deduct guarantees given from capital",
+   "plain": "An institution that provides a default loss guarantee deducts the full outstanding amount from its capital.",
+   "paras": [
+    "27(2)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In case, DLG provider is an AIFI, it shall deduct full amount of the DLG which is outstanding from its capital."
+  },
+  {
+   "title": "Invoke the guarantee within 120 days",
+   "plain": "Invoke a default loss guarantee within 120 days overdue, and keep the agreement in force for the longest loan tenor.",
+   "paras": [
+    "28"
+   ],
+   "due": "Within 120 days overdue",
+   "priority": "High",
+   "quote": "An AIFI shall invoke DLG within a maximum overdue period of 120 days, unless the loan dues are made good by the borrower before that."
+  },
+  {
+   "title": "Make providers publish guarantees monthly",
+   "plain": "Service providers must publish the number and amount of portfolios with guarantees, within 7 working days after each month.",
+   "paras": [
+    "29"
+   ],
+   "due": "Within 7 working days after each month",
+   "priority": "Medium",
+   "quote": "Disclosure under para (1) above shall be made on a monthly basis, with the disclosure for any given month to be provided no later than seven working days following the conclusion of that month."
+  },
+  {
+   "title": "Cover project finance in the credit policy",
+   "plain": "The credit policy must include clauses for sanctioning project finance loans in line with these rules.",
+   "paras": [
+    "35"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The credit policy of an AIFI shall incorporate suitable clauses for sanction of project finance exposures, taking into account inter alia the provisions under the directions in this Chapter."
+  },
+  {
+   "title": "Reach financial closure before disbursing",
+   "plain": "Achieve financial closure and document the original start date before paying out, with a staged disbursal schedule and realistic repayments.",
+   "paras": [
+    "36"
+   ],
+   "due": "Before disbursement",
+   "priority": "High",
+   "quote": "Financial closure has been achieved and original DCCO is clearly spelt out and documented prior to disbursement of funds."
+  },
+  {
+   "title": "Keep repayment within 85 per cent of project life",
+   "plain": "The repayment tenor, including any moratorium, may not exceed 85 per cent of the project's economic life.",
+   "paras": [
+    "36(3)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Provided that, the original or revised repayment tenor, including the moratorium period, if any, shall not exceed 85 per cent of the economic life of a project."
+  },
+  {
+   "title": "Use one start date across all lenders",
+   "plain": "The original, extended or actual start date of commercial operations must be the same for every lender.",
+   "paras": [
+    "37"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "For a given project, original / extended / actual DCCO, as the case may be, shall be same across all lenders to the project."
+  },
+  {
+   "title": "Hold the minimum share in under-construction projects",
+   "plain": "Hold at least 10 per cent of total lending up to ₹1,500 crore, or the higher of 5 per cent and ₹150 crore above that.",
+   "paras": [
+    "38"
+   ],
+   "due": "Until actual start of operations",
+   "priority": "High",
+   "quote": "For projects where aggregate exposure of all lenders is more than ₹1,500 crore, the exposure floor for an individual AIFI shall be 5 per cent or ₹150 crore, whichever is higher."
+  },
+  {
+   "title": "Get project approvals before financial closure",
+   "plain": "All needed approvals, such as environmental and legal clearances, must be in place before financial closure.",
+   "paras": [
+    "39"
+   ],
+   "due": "Before financial closure",
+   "priority": "High",
+   "quote": "An AIFI shall ensure that all applicable approvals / clearances for implementing / constructing the project are obtained before financial closure."
+  },
+  {
+   "title": "Check land is available before disbursing",
+   "plain": "Before disbursing, have at least 50 per cent of land or right of way for PPP infrastructure and 75 per cent for other projects.",
+   "paras": [
+    "41"
+   ],
+   "due": "Before disbursement",
+   "priority": "High",
+   "quote": "An AIFI shall ensure availability of sufficient land / right of way for all projects before disbursement of funds, subject to the following minimum requirements"
+  },
+  {
+   "title": "Wait for the appointed date on PPP projects",
+   "plain": "For PPP infrastructure, start disbursing only after the appointed date is declared.",
+   "paras": [
+    "42"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "In case of infrastructure projects under PPP model, disbursement of funds shall begin only after declaration of the Appointed Date or its equivalent, for the project."
+  },
+  {
+   "title": "Get a viability study when the appointed date moves",
+   "plain": "If the appointed date changes, reassess viability, with a techno-economic study where total lending is ₹100 crore or more.",
+   "paras": [
+    "43"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A Techno-Economic Viability (TEV) study shall be required for this purpose for all projects where the aggregate exposure of all lenders is ₹100 crore or more."
+  },
+  {
+   "title": "Disburse in step with project progress",
+   "plain": "Pay out in line with construction stages and equity infusion, certified by the lenders' independent engineer or architect.",
+   "paras": [
+    "44"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The lender’s Independent Engineer (LIE) / Architect shall certify the stages of completion of the project."
+  },
+  {
+   "title": "Keep a project finance database",
+   "plain": "Capture and maintain project data, at least the listed parameters, in electronic form.",
+   "paras": [
+    "45"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "Creation and Maintenance of Database - Project specific data, in electronic and easily accessible format, shall be captured and maintained by the AIFI on an ongoing basis."
+  },
+  {
+   "title": "Update project data within 15 days",
+   "plain": "Record any change in a project loan's details within 15 days of the change.",
+   "paras": [
+    "46"
+   ],
+   "due": "Within 15 days of a change",
+   "priority": "Medium",
+   "quote": "An AIFI shall update any change in parameters of a project finance exposure at the earliest, but not later than 15 days from such change."
+  },
+  {
+   "title": "Cover non-fund facilities in the credit policy",
+   "plain": "The credit policy must cover types and limits of guarantees and similar facilities, appraisal, security, fraud prevention, monitoring and audit.",
+   "paras": [
+    "51"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The credit policy of the AIFI shall incorporate suitable provisions for issue of NFB facilities, inter alia, covering aspects relating to type of NFB facilities, limits granted, credit appraisal, security requirement, fraud prevention, overall monitoring mechanism including post-sanction monitoring, delegation matrix, audit and internal controls, compliance to uniform standards issued by standard setting bodies and other safeguards."
+  },
+  {
+   "title": "Give non-fund facilities only to funded customers",
+   "plain": "Issue guarantees and similar facilities only to customers with a funded facility, apart from listed exceptions.",
+   "paras": [
+    "52"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The AIFI shall issue a NFB facility only on behalf of a customer having funded credit facility from the AIFI."
+  },
+  {
+   "title": "No guarantees of others' deposits or bonds",
+   "plain": "Do not guarantee repayment of money raised by others through deposits or bonds unless the RBI allows it.",
+   "paras": [
+    "53"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The AIFI shall not issue a NFB facility to any entity assuring redemption / repayment of funds raised by any entity via deposits, issuance of bonds, or in any other form, unless specifically permitted under any regulatory guidelines / directions issued by the Reserve Bank."
+  },
+  {
+   "title": "Make guarantees irrevocable and unconditional",
+   "plain": "Guarantees must be irrevocable, unconditional and paid without demur when invoked.",
+   "paras": [
+    "55"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "In general, a guarantee (or a counter-guarantee) issued by the AIFI (guarantor) shall be irrevocable (i.e., there shall be no clause in the contract that would allow the guarantor to unilaterally cancel the same), unconditional (i.e., there shall be no clause in the contract that could prevent the bank from being obliged to pay out in a timely manner in the event that the original counterparty fails to meet its obligation), incontrovertible and shall contain a clear mechanism for honouring the same without demur as and when invoked."
+  },
+  {
+   "title": "Set ceilings and a policy for guarantees",
+   "plain": "Set internal ceilings, especially for unsecured guarantees, and cover invocation, claim period, tenor, fees and release of security in policy.",
+   "paras": [
+    "56",
+    "57"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The AIFI shall put in place suitable internal aggregate / individual ceilings for issuance of guarantees in general and unsecured guarantees in particular."
+  },
+  {
+   "title": "Honour guarantees when invoked",
+   "plain": "Pay a guarantee when invoked under its terms unless a court order stops it.",
+   "paras": [
+    "58"
+   ],
+   "due": "When invoked",
+   "priority": "High",
+   "quote": "The AIFI shall honour the guarantee issued by it as and when invoked in accordance with the terms and conditions of the guarantee deed unless there is court order restraining the same."
+  },
+  {
+   "title": "Set an SOP for electronic guarantees",
+   "plain": "Electronic guarantees need enabling policy and an SOP covering their whole life, and none is issued before the transaction is in the core system.",
+   "paras": [
+    "59",
+    "60",
+    "61"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Electronic Guarantees shall not be issued without ensuring that the underlying transaction has been duly reflected in the Core Banking System (CBS) / Trade Finance System (TFS)."
+  },
+  {
+   "title": "Integrate electronic guarantee systems end to end",
+   "plain": "The core or trade finance system must link to the electronic guarantee provider's APIs in straight-through mode, with all lifecycle events available.",
+   "paras": [
+    "63",
+    "64"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The CBS / TFS shall be integrated with the APIs and other related messaging platforms offered by the electronic Guarantee service provider, in Straight Through Processing (STP) mode, without any manual intervention."
+  },
+  {
+   "title": "Separate roles for electronic guarantees",
+   "plain": "Use maker, checker and authorizer roles, no generic user IDs, and access on a need to know basis.",
+   "paras": [
+    "65",
+    "66",
+    "67"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The system access shall be provided only to specified users, and access through generic user IDs shall not be permitted."
+  },
+  {
+   "title": "Audit and secure electronic guarantees",
+   "plain": "Reconcile electronic guarantees periodically, cover them in concurrent audit, penetration tests and IS audit, and connect them to SIEM and SOC monitoring.",
+   "paras": [
+    "68",
+    "69",
+    "70",
+    "72",
+    "73"
+   ],
+   "due": "Periodically",
+   "priority": "Medium",
+   "quote": "The issuance of electronic Guarantees shall be mandatorily covered within the scope of concurrent audit and RBIA of the AIFI."
+  },
+  {
+   "title": "Have business continuity plans for e-guarantees",
+   "plain": "Put business continuity and contingency plans in place for electronic guarantee system failures.",
+   "paras": [
+    "74"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Business Continuity Measures and contingency plans for system failures, shall be put in place by the AIFI."
+  },
+  {
+   "title": "No guarantees to help another lender fund a borrower",
+   "plain": "Do not guarantee another regulated entity's funded loan to a borrower unless the RBI allows it, apart from trade transactions.",
+   "paras": [
+    "75"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The AIFI shall not provide a guarantee favouring another RE to enable it to provide any fund based credit facility to an obligor unless specifically permitted by RBI."
+  },
+  {
+   "title": "Co-accept only genuine trade bills",
+   "plain": "Co-accept only genuine trade bills, check the goods arrive, and keep records that internal audit covers.",
+   "paras": [
+    "77",
+    "78",
+    "79"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Only genuine trade bills shall be co-accepted, and it shall be ensured that the goods covered by bills co-accepted are actually received in the stock accounts of the borrowers."
+  },
+  {
+   "title": "Cover partial credit enhancement in policy",
+   "plain": "The credit policy must cover how much enhancement to give, underwriting, risk, pricing and limits.",
+   "paras": [
+    "84"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The credit policy of the AIFI shall incorporate suitable provisions for issue of PCE, covering issues such as quantum of PCE, underwriting standards, assessment of risk, pricing, setting limits, etc."
+  },
+  {
+   "title": "Document partial credit enhancement in a binding agreement",
+   "plain": "Sign a clear agreement with the issuer, bond trustee and other lenders that says when the facility is drawn.",
+   "paras": [
+    "86"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The documentation for the facility shall clearly define the circumstances under which the facility would be drawn upon."
+  },
+  {
+   "title": "Keep partial credit enhancement within 50 per cent of the issue",
+   "plain": "One provider, and all providers together, may cover at most 50 per cent of a bond issue, given at issue and never as a guarantee.",
+   "paras": [
+    "87",
+    "88"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The PCE exposure limit by a single AIFI shall be 50 per cent of the bond issue size."
+  },
+  {
+   "title": "Don't invest in credit-enhanced bonds",
+   "plain": "Do not invest in corporate bonds credit-enhanced by any RBI-regulated entity.",
+   "paras": [
+    "89"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "As the purpose of PCE by AIFIs is to enable wide investor participation in the corporate bond market, AIFIs shall not invest in corporate bonds which are credit enhanced by any Regulated Entity of the Reserve Bank."
+  },
+  {
+   "title": "Enhance only bonds rated BBB minus or better",
+   "plain": "Bonds must be rated at least BBB minus before enhancement, by at least two agencies, with both ratings disclosed.",
+   "paras": [
+    "90",
+    "91",
+    "92"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "To be eligible for PCE, corporate bonds shall be rated by a minimum of two ECAI at all times."
+  },
+  {
+   "title": "Repay drawn enhancement within 30 days",
+   "plain": "A drawn tranche must be repaid within 30 days, and becomes an NPA if unpaid 90 days after that, along with the borrower's other loans.",
+   "paras": [
+    "96"
+   ],
+   "due": "Within 30 days of drawal",
+   "priority": "High",
+   "quote": "Keeping this aspect in view, a drawn tranche of the contingent PCE facility shall be required to be repaid within 30 days from the date of its drawal (due date)."
+  },
+  {
+   "title": "Keep total enhancement within 20 per cent of Tier 1",
+   "plain": "Total partial credit enhancement exposure may not exceed 20 per cent of Tier 1 capital.",
+   "paras": [
+    "97"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The aggregate PCE exposure of a AIFI shall not exceed 20 per cent of its Tier 1 capital."
+  },
+  {
+   "title": "Limit enhancement for NBFC and HFC bonds",
+   "plain": "Such bonds need at least three years' tenor, may only refinance existing debt, and exposure per issuer is capped at 1 per cent of capital funds.",
+   "paras": [
+    "98",
+    "99",
+    "100"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The exposure of a AIFI by way of PCEs to bonds issued by each such NBFC / HFC shall be restricted to one percent of capital funds of the AIFI within the extant single / group borrower exposure limits."
+  },
+  {
+   "title": "Ring-fence project cash flows for enhanced bonds",
+   "plain": "Hold project assets and cash flows in an escrow run by a bond trustee, and honour the full commitment whatever the borrower's asset class.",
+   "paras": [
+    "102",
+    "104"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "AIFI shall honour the full PCE commitment irrespective of the asset classification of the concerned borrower’s credit facilities."
+  },
+  {
+   "title": "Don't fund listed NBFC activities",
+   "plain": "Do not finance NBFCs for bill discounting, current investments, investments in group firms, inter-corporate loans or bridge loans.",
+   "paras": [
+    "109"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Bridge loans in any form to any category of NBFCs (including RNBCs)."
+  },
+  {
+   "title": "Finance only viable infrastructure projects",
+   "plain": "Fund technically feasible, viable and bankable infrastructure projects, with in-house appraisal skills and no substitution of state budgets.",
+   "paras": [
+    "110"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An AIFI shall have the requisite expertise for appraising technical feasibility, financial viability and bankability of projects, with particular reference to the risk analysis and sensitivity analysis."
+  },
+  {
+   "title": "Check infrastructure repayment comes from the project",
+   "plain": "Make sure the project's revenue, not budgets, services the debt, and that SPV loans are for specific projects.",
+   "paras": [
+    "110(4)",
+    "110(5)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "In the case of financing SPVs, banks and financial institutions shall ensure that the funding proposals are for specific monitorable projects."
+  },
+  {
+   "title": "Follow the conditions for promoter share finance",
+   "plain": "Financing promoters' share purchases in infrastructure firms is capped at 50 per cent, needs asset security, Board approval and a tenor of up to seven years.",
+   "paras": [
+    "114"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The proposal for AIFI finance shall have the approval of the Board."
+  },
+  {
+   "title": "Don't rely on state guarantees for appraisal",
+   "plain": "Appraise government-owned projects properly and do not use state guarantees as a substitute.",
+   "paras": [
+    "115"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "State Government guarantees shall not be taken as a substitute for satisfactory credit appraisal and such appraisal requirements shall not be diluted on the basis of any reported arrangement with the Reserve Bank or any bank for regular standing instructions / periodic payment instructions for servicing the loans / bonds."
+  },
+  {
+   "title": "Watch liquidity on long infrastructure loans",
+   "plain": "Take care that long-term infrastructure lending does not cause liquidity mismatches.",
+   "paras": [
+    "119"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The AIFI shall, therefore, exercise due caution on their asset-liability position to ensure that they do not run into liquidity mismatches on account of lending to such projects."
+  },
+  {
+   "title": "Grant bridge loans only for allowed purposes",
+   "plain": "Bridge loans to non-NBFC companies are only against expected equity under a Board policy or own commitments, never against rights issues.",
+   "paras": [
+    "121",
+    "122"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Provided that the AIFI shall not grant any advance against rights issues irrespective of the source of repayment of such advance."
+  },
+  {
+   "title": "Keep a Board policy on InvIT lending",
+   "plain": "Lend only to SEBI-registered listed InvITs under a Board policy on appraisal, limits, DSCR benchmarks and monitoring.",
+   "paras": [
+    "126A",
+    "126B"
+   ],
+   "due": "From October 1, 2026",
+   "priority": "High",
+   "quote": "An AIFI may lend only to an InvIT which is listed."
+  },
+  {
+   "title": "Monitor InvIT end use and repayment shape",
+   "plain": "Check InvIT loan end use, avoid funding stressed SPVs and avoid bullet or balloon repayments.",
+   "paras": [
+    "126B"
+   ],
+   "due": "From October 1, 2026",
+   "priority": "High",
+   "quote": "An AIFI shall strictly monitor the end use of funds lent to InvITs to ensure that this route is not being used to finance activities which are not directly permitted to be financed under the extant regulations."
+  },
+  {
+   "title": "Limit InvIT acquisition finance to 75 per cent",
+   "plain": "Acquisition finance needs a Board policy and may not exceed 75 per cent of the independently assessed acquisition value.",
+   "paras": [
+    "126C"
+   ],
+   "due": "From October 1, 2026",
+   "priority": "High",
+   "quote": "Total financing extended by the lenders for this purpose shall not exceed 75 per cent of the acquisition value"
+  },
+  {
+   "title": "Fully secure InvIT lending",
+   "plain": "InvIT loans must be fully secured, with an exclusive or pari passu first charge on property and strong lender protections.",
+   "paras": [
+    "126E"
+   ],
+   "due": "From October 1, 2026",
+   "priority": "High",
+   "quote": "Where a charge is created over immovable property, it shall invariably be in the nature of an exclusive first charge, or a first pari passu charge where multiple lenders are involved, governed by an inter-creditor agreement or any other arrangement amongst such lenders."
+  },
+  {
+   "title": "Set export credit rates by Board policy",
+   "plain": "Set interest rates on export credit under a Board policy.",
+   "paras": [
+    "126 (export credit)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "AIFIs shall determine interest rate on export credit as per the policy approved by their Board, subject to the extant regulatory provisions."
+  },
+  {
+   "title": "No loans against own deposits or CDs",
+   "plain": "Do not lend against the institution's own term deposits or certificates of deposit unless the RBI allows it.",
+   "paras": [
+    "127",
+    "128"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "No loans shall be sanctioned by AIFIs against their CDs, unless specifically permitted by the Reserve Bank."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under section 45L of the RBI Act, 1934, so failing to follow them can lead to action under that Act. They do not set out a separate penalty.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "A drawn partial credit enhancement left unpaid for 90 days after its due date becomes an NPA, and the borrower's other loans are classified as NPA too.",
+   "paras": [
+    "96"
+   ]
+  },
+  {
+   "text": "Default loss guarantee cover does not stop loans being classified and provided for as NPAs.",
+   "paras": [
+    "26"
+   ]
+  },
+  {
+   "text": "Penalties and proceedings for breaches of the repealed instructions still stand.",
+   "paras": [
+    "131"
+   ]
+  }
+ ]
+}

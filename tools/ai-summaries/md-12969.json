@@ -1,0 +1,437 @@
+{
+ "code": "md-12969",
+ "summary": [
+  "These directions set the Know Your Customer and anti-money laundering rules for All India Financial Institutions, under the Prevention of Money-Laundering Act and Rules. They also apply to their branches and majority-owned subsidiaries abroad, unless local law forbids it.",
+  "Each institution needs a Board-approved KYC policy, a yearly money laundering and terrorist financing risk assessment, a Designated Director and a Principal Officer.",
+  "Customers must be identified and checked before an account opens, sorted into low, medium and high risk, and their KYC refreshed every 2, 8 or 10 years by risk.",
+  "Video KYC, digital KYC and Aadhaar OTP e-KYC are allowed under set conditions. OTP-based accounts are capped and must complete full KYC within a year.",
+  "Records must be kept for at least five years, reports filed with FIU-IND on time, and customers screened every day against sanctions lists.",
+  "KYC records must go to the central KYC registry within 10 days of opening an account. There are extra rules for politically exposed persons, correspondent relationships and wire transfers."
+ ],
+ "whatChanged": "Updated as on December 29, 2025. An institution that downloads KYC records from the central registry need not verify the customer's identity and address again, if the records are current and compliant. It stays responsible for the rest of the due diligence.",
+ "obligations": [
+  {
+   "title": "Have a Board-approved KYC policy",
+   "plain": "Adopt a KYC policy approved by the Board or its committee, covering customer acceptance, risk management, customer identification and transaction monitoring, plus a policy on changes to registered mobile numbers.",
+   "paras": [
+    "6"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The AIFI shall have a KYC policy. The Board of Directors of the AIFI, or any committee to which the power has been delegated shall duly approve the KYC policy."
+  },
+  {
+   "title": "Run group-wide anti-money laundering programmes",
+   "plain": "An institution that is part of a group must run group-wide programmes, including sharing information for due diligence, with safeguards against tipping off.",
+   "paras": [
+    "8"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Accordingly, every AIFI which is part of a group, shall implement group-wide programmes against money laundering and terror financing, including group-wide policies for sharing information required for the purposes of client due diligence, money laundering, and terrorist finance risk management, and such programmes shall include adequate safeguards on the confidentiality and use of information exchanged, including safeguards to prevent tipping-off."
+  },
+  {
+   "title": "Assess money laundering and terrorist financing risk at least yearly",
+   "plain": "Carry out and document a risk assessment of clients, countries, products and channels, review it at least once a year, and put the outcome before the Board.",
+   "paras": [
+    "10",
+    "11"
+   ],
+   "due": "At least annually",
+   "priority": "High",
+   "quote": "However, the AIFI shall review it at least annually."
+  },
+  {
+   "title": "Audit KYC compliance and report quarterly to the Audit Committee",
+   "plain": "Name senior management for KYC, allocate responsibility, have independent and concurrent audit of KYC compliance, and send quarterly audit notes to the Audit Committee.",
+   "paras": [
+    "12"
+   ],
+   "due": "Quarterly",
+   "priority": "Medium",
+   "quote": "Submission of quarterly audit notes and compliance to the Audit Committee."
+  },
+  {
+   "title": "Do not outsource KYC decisions",
+   "plain": "Decisions on whether a customer meets KYC norms must stay inside the institution.",
+   "paras": [
+    "13"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The AIFI shall ensure that it does not outsource the decision-making functions of determining compliance with KYC norms."
+  },
+  {
+   "title": "Name a Designated Director and a Principal Officer",
+   "plain": "Appoint both, tell FIU-IND and RBI their names and contact details, and do not make the Principal Officer the Designated Director.",
+   "paras": [
+    "14",
+    "15"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The AIFI shall not nominate the Principal Officer as the 'Designated Director'."
+  },
+  {
+   "title": "Never open anonymous or benami accounts",
+   "plain": "Do not open an account in an anonymous, fictitious or benami name, or where due diligence cannot be done. Consider a suspicious transaction report in such cases.",
+   "paras": [
+    "17"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "not open any account in an anonymous or fictitious / benami name."
+  },
+  {
+   "title": "Screen new customers against sanctions lists and verify PAN and GST",
+   "plain": "Have a system to check customers against sanctions lists, and verify PAN, GST numbers and digital signatures with the issuing authorities.",
+   "paras": [
+    "17"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "put in place a suitable system to ensure that the identity of the customer does not match with any person or entity, whose name appears in the sanctions lists indicated in Chapter IX of these Directions."
+  },
+  {
+   "title": "Do not refuse an account without recording reasons",
+   "plain": "Customer acceptance must not shut out the public, especially disadvantaged people and persons with disabilities. Record the reasons for any rejection.",
+   "paras": [
+    "18"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The AIFI shall not reject an application for onboarding or periodic updation of KYC without application of mind."
+  },
+  {
+   "title": "Sort customers into risk categories",
+   "plain": "Classify customers as low, medium or high risk using identity, status, business, location, products and channels, and keep the category confidential from the customer.",
+   "paras": [
+    "20"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The AIFI shall categorise customers into low, medium, and high-risk categories, based on its assessment and risk perception."
+  },
+  {
+   "title": "Review risk categories at least every six months",
+   "plain": "Match monitoring to the customer's risk and review risk categorisation at least once every six months. Watch high-risk and multi-level marketing accounts closely.",
+   "paras": [
+    "40"
+   ],
+   "due": "At least every six months",
+   "priority": "Medium",
+   "quote": "The AIFI shall put in place a system of periodic review of risk categorisation of accounts, with such periodicity being at least once in every six months, and shall establish the need for applying enhanced due diligence measures."
+  },
+  {
+   "title": "Identify customers in the required cases",
+   "plain": "Identify customers when an account opens, for international money transfers by non-account holders, when data looks doubtful, and when someone seems to split transactions below ₹50,000. Do not ask for introductions.",
+   "paras": [
+    "21"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "When the AIFI has reason to believe that a customer (account-based or walk-in) is intentionally structuring a transaction into a series of transactions below the threshold of ₹50,000."
+  },
+  {
+   "title": "Stay responsible when relying on third-party due diligence",
+   "plain": "Due diligence by a regulated third party may be used if records come at once, the third party is not in a high-risk country, and the institution keeps final responsibility.",
+   "paras": [
+    "22"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The AIFI will have the ultimate responsibility for customer due diligence and undertaking enhanced due diligence measures, as applicable."
+  },
+  {
+   "title": "Run digital KYC only through the institution's own app",
+   "plain": "Digital KYC must use the institution's authenticated app with live photos, geo-tagged watermarks and OTP signatures, and never the officer's own mobile number.",
+   "paras": [
+    "24"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The AIFI shall develop an application for digital KYC process and make it available at customer touch points for undertaking KYC of its customers and shall undertake the KYC process only through this authenticated application."
+  },
+  {
+   "title": "Limit accounts opened by OTP e-KYC to one year",
+   "plain": "Accounts opened with Aadhaar OTP e-KYC without meeting the customer are capped at ₹1 lakh balance, ₹2 lakh credits a year and ₹60,000 of term loans, and must complete full KYC within a year or be closed or frozen.",
+   "paras": [
+    "25"
+   ],
+   "due": "Within one year of opening",
+   "priority": "High",
+   "quote": "The AIFI shall not allow accounts, both deposit and borrowal, opened using OTP based e-KYC to operate for more than one year unless it carries out identification as per paragraph 23 or as per paragraphs 26 and 27 (V-CIP)."
+  },
+  {
+   "title": "Meet the video KYC standards",
+   "plain": "Video KYC must run on the institution's own secured network, with end-to-end encryption, Indian IP addresses only, liveness checks, trained officials, recordings stored in India and a concurrent audit before accounts go live.",
+   "paras": [
+    "26",
+    "27"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The AIFI shall make all accounts opened through V-CIP operational only after subjecting them to concurrent audit to ensure the integrity of process and its acceptability of its outcome."
+  },
+  {
+   "title": "Collect set documents from firms and legal entities",
+   "plain": "Get two proofs of business for sole proprietors, and certified documents for companies, partnerships, trusts and associations, and identify their beneficial owners.",
+   "paras": [
+    "29",
+    "30",
+    "32",
+    "33",
+    "34",
+    "35",
+    "36",
+    "37"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "For opening an account in the name of a sole proprietary firm, the AIFI shall carry out the CDD of the individual (proprietor)."
+  },
+  {
+   "title": "Monitor transactions on an ongoing basis",
+   "plain": "Keep checking that transactions fit what is known of the customer, and watch large or unusual transactions, high turnover and third-party cheques followed by cash withdrawals.",
+   "paras": [
+    "38",
+    "39"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The AIFI shall undertake ongoing due diligence of customers to ensure that their transactions are consistent with their knowledge about the customers, customers’ business and risk profile, the source of funds / wealth."
+  },
+  {
+   "title": "Refresh KYC every 2, 8 or 10 years by risk",
+   "plain": "Update KYC at least every two years for high risk, eight years for medium risk and ten years for low risk customers. Low-risk individuals can keep transacting until one year after their KYC falls due or June 30, 2026, whichever is later.",
+   "paras": [
+    "41"
+   ],
+   "due": "Every 2, 8 or 10 years by risk",
+   "priority": "High",
+   "quote": "However, the AIFI shall carry out periodic updation at least once in every two years for high-risk customers, once in every eight years for medium risk customers and once in every 10 years for low-risk customers from the date of opening of the account / last KYC updation."
+  },
+  {
+   "title": "Send KYC update notices before and after the due date",
+   "plain": "Give at least three advance notices and three reminders, each including at least one letter, and record them in the system. This had to be in place by January 1, 2026.",
+   "paras": [
+    "41"
+   ],
+   "due": "Not later than January 1, 2026",
+   "priority": "Medium",
+   "quote": "The AIFI shall expeditiously implement the same but not later than January 01, 2026."
+  },
+  {
+   "title": "Get PAN or Form 60 from existing customers",
+   "plain": "Obtain PAN or Form 60 by the date the government notifies, or temporarily stop operations after giving notice and a hearing, with relaxations for those unable to provide it.",
+   "paras": [
+    "42"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Provided that before temporarily ceasing operations for an account, the AIFI shall give the customer an accessible notice and a reasonable opportunity to be heard."
+  },
+  {
+   "title": "Apply extra checks to accounts opened without meeting the customer",
+   "plain": "Offer video KYC first, link only the account opening mobile number, verify address before operations, verify PAN, take the first credit from a KYC-compliant account, and treat the customer as high risk.",
+   "paras": [
+    "43"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The AIFI shall categorise such customers as high-risk customers and shall subject accounts opened in non-face-to-face mode to enhanced monitoring until the identity of the customer is verified in face-to-face manner or through V-CIP."
+  },
+  {
+   "title": "Get senior management approval for politically exposed persons",
+   "plain": "Have systems to spot politically exposed persons, establish their source of funds, get senior management approval to open or continue the account, and monitor it closely. This also covers family and close associates.",
+   "paras": [
+    "44"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "the AIFI shall obtain approval to open an account for a PEP from the senior management"
+  },
+  {
+   "title": "Keep records for at least five years",
+   "plain": "Keep transaction records for at least five years from the transaction and identity records for at least five years after the relationship ends, and give them quickly to authorities on request.",
+   "paras": [
+    "47"
+   ],
+   "due": "At least five years",
+   "priority": "High",
+   "quote": "maintain all necessary records of transactions between the AIFI and the customer, both domestic and international, for at least five years from the date of transaction"
+  },
+  {
+   "title": "Register non-profit customers on the DARPAN portal",
+   "plain": "Make sure non-profit customers are registered on NITI Aayog's DARPAN portal, register them if not, and keep the records for five years after the relationship ends.",
+   "paras": [
+    "48"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "If they are not registered, the AIFI shall register the details on the DARPAN Portal."
+  },
+  {
+   "title": "Report to FIU-IND on time",
+   "plain": "File the prescribed reports with FIU-IND, use software that raises alerts on unusual transactions, keep reporting confidential, and do not restrict an account just because a suspicious transaction report was filed.",
+   "paras": [
+    "49",
+    "50",
+    "51",
+    "52"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The AIFI shall not put any restriction on operations in the accounts merely on the basis of the STR filed."
+  },
+  {
+   "title": "Screen customers against sanctions lists every day",
+   "plain": "Check the UN and Indian terrorism sanctions lists daily, report matches to FIU-IND and the Home Ministry, and follow the asset-freezing procedures.",
+   "paras": [
+    "53",
+    "55",
+    "56"
+   ],
+   "due": "Daily",
+   "priority": "High",
+   "quote": "The AIFI shall verify the aforementioned lists, i.e., UNSC Sanctions Lists and lists as available in the Schedules to the Prevention and Suppression of Terrorism (Implementation of Security Council Resolutions) Order, 2007, as amended from time to time, on a daily basis, and any modifications to the lists in terms of additions, deletions or other changes shall be taken into account by the AIFI for meticulous compliance."
+  },
+  {
+   "title": "Block transactions of persons on the weapons of mass destruction list",
+   "plain": "Do not transact for designated persons, check customers at onboarding and periodically, report matches at once, and forward unfreezing requests within two working days.",
+   "paras": [
+    "54"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "In accordance with paragraph 3 of the aforementioned Order, the AIFI shall ensure not to carry out transactions in case the particulars of the individual / entity match with the particulars in the designated list."
+  },
+  {
+   "title": "Apply enhanced checks for high-risk jurisdictions",
+   "plain": "Use FATF statements to identify countries that fall short, apply enhanced due diligence to dealings with them, and keep written findings for RBI.",
+   "paras": [
+    "58"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The AIFI shall give special attention to business relationships and transactions with persons (including legal persons and other financial institutions) from or in countries that do not or insufficiently apply the FATF Recommendations and jurisdictions included in FATF Statements."
+  },
+  {
+   "title": "Keep customer information secret",
+   "plain": "Do not share customer information for cross-selling or other purposes without the customer's express permission, except where law or public duty requires.",
+   "paras": [
+    "60"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The AIFI shall maintain secrecy regarding the customer information that arises out of the contractual relationship between the AIFI and the customer."
+  },
+  {
+   "title": "Upload KYC records to the central registry within 10 days",
+   "plain": "Upload KYC records to the central KYC registry within 10 days of opening an account, send updates within seven days, and use the KYC Identifier instead of asking for the same documents again.",
+   "paras": [
+    "62"
+   ],
+   "due": "Within 10 days of opening an account",
+   "priority": "High",
+   "quote": "In terms of provision of Rule 9(1A) of the PML Rules, the AIFI shall capture customer’s KYC records and upload onto CKYCR within 10 days of commencement of an account-based relationship with the customer."
+  },
+  {
+   "title": "Meet FATCA and CRS reporting duties",
+   "plain": "If a reporting financial institution, register on the income tax portal, file reports with the Designated Director's digital signature, build an IT and audit framework, and set up a high-level monitoring committee.",
+   "paras": [
+    "63"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Constitute a ‘High-Level Monitoring Committee’ under the Designated Director or any other equivalent functionary to ensure compliance."
+  },
+  {
+   "title": "Detect money mule accounts",
+   "plain": "Monitor accounts to find money mules and report them. If a mule account is found and no suspicious transaction report was filed, the institution is treated as not complying.",
+   "paras": [
+    "64"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The AIFI shall undertake diligence measures and meticulous monitoring to identify accounts which are operated as Money Mules and take appropriate action, including reporting of suspicious transactions to FIU-IND."
+  },
+  {
+   "title": "Allot a Unique Customer Identification Code",
+   "plain": "Give every individual customer, new and existing, a Unique Customer Identification Code.",
+   "paras": [
+    "65",
+    "66"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The AIFI shall allot Unique Customer Identification Code (UCIC) while entering into new relationships with individual customers as also the existing individual customers."
+  },
+  {
+   "title": "Assess risks before launching new products or technologies",
+   "plain": "Assess money laundering and terrorist financing risks before launching new products, practices or technologies.",
+   "paras": [
+    "67"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "to undertake the ML / TF risk assessments prior to the launch or use of such products, practices, services, technologies"
+  },
+  {
+   "title": "Control correspondent relationships",
+   "plain": "Have a Board-approved policy, assess each respondent's controls, get senior management approval, and never deal with a shell bank.",
+   "paras": [
+    "68"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The AIFI shall not enter into or continue a correspondent relationship with a shell bank."
+  },
+  {
+   "title": "Send full originator and beneficiary details with wire transfers",
+   "plain": "Cross-border and qualifying domestic wire transfers must carry complete originator and beneficiary details. Do not execute a transfer that cannot meet these rules.",
+   "paras": [
+    "69"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Ordering AIFI shall not execute the wire transfer if it is not able to comply with the requirements stipulated in this paragraph."
+  },
+  {
+   "title": "Screen staff and train them on KYC",
+   "plain": "Screen staff when hiring and run ongoing KYC and anti-money laundering training, tailored for frontline, compliance and onboarding staff.",
+   "paras": [
+    "71"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The AIFI shall put in place an adequate screening mechanism, including Know Your Employee / Staff policy, as an integral part of its personnel recruitment / hiring process."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under the Banking Regulation Act, the RBI Act, 1934, the Payment and Settlement Systems Act, 2007, the Foreign Exchange Management Act, 1999 and Rule 9(14) of the PML Rules, so failing to follow them can lead to action under those laws. They do not set out a separate penalty.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "Each day of delay in reporting a transaction to FIU-IND, or in correcting a misreported one, counts as a separate violation.",
+   "paras": [
+    "51"
+   ]
+  },
+  {
+   "text": "If a money mule account is found and no suspicious transaction report was filed, the institution is treated as not complying with these directions.",
+   "paras": [
+    "64"
+   ]
+  },
+  {
+   "text": "Penalties already incurred under the repealed instructions still stand and can be imposed as if they had not been repealed.",
+   "paras": [
+    "73"
+   ]
+  }
+ ]
+}

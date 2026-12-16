@@ -1,0 +1,232 @@
+{
+ "code": "md-13723",
+ "summary": [
+  "This direction brings RBI's rules on note sorting machines used by banks into one place, and was issued on October 02, 2026.",
+  "Machines run by banks, their staff or their agents must check every note for authenticity before sorting it for fitness.",
+  "Only genuine notes that pass every fitness test can be reissued; phased-out series are always sorted as unfit.",
+  "Fitness tests cover soiling, limpness, dog-ears, tears, holes, stains, graffiti, folds, decolouration and repairs, with set limits.",
+  "Mutilated, imperfect, mismatched and built-up notes go to suspect or reject, and are checked by hand.",
+  "Banks test machines every quarter, recalibrate them if needed and keep a signed certificate.",
+  "Discontinued machine models must be phased out by June 30, 2027, and only BIS certified machines may be bought from now on."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Use machines that meet RBI parameters",
+   "plain": "Machines used by banks, directly or through agents, must meet these minimum authentication and fitness standards.",
+   "paras": [
+    "2.2",
+    "3"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "These parameters are applicable to machines operated by banks, either directly by their staff or indirectly by their agents."
+  },
+  {
+   "title": "Separate counterfeits and unfit notes",
+   "plain": "Machines must reliably pick out suspected counterfeits and unfit notes.",
+   "paras": [
+    "2.2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The machines shall be able to identify and segregate suspected counterfeits and notes which are unfit for circulation in terms of these standards in a reliable and consistent manner."
+  },
+  {
+   "title": "Reissue only genuine fit notes",
+   "plain": "Recycle or reissue a note only if the machine finds it genuine and fit; check authenticity first.",
+   "paras": [
+    "2.1",
+    "2.2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Notes can only be recycled / reissued if they are evaluated as genuine and fit according to these parameters."
+  },
+  {
+   "title": "Sort phased-out series as unfit",
+   "plain": "When RBI phases out a series, machines must sort all those notes as unfit whatever their condition.",
+   "paras": [
+    "2.3"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "As and when the Reserve Bank of India decides to phase out a specific series of a specific denomination of notes, the machines shall sort all the phased-out notes as unfit, irrespective of their physical condition."
+  },
+  {
+   "title": "Check against RBI's security features",
+   "plain": "Check notes against the genuine note features RBI publishes, and mark any note missing a feature as suspect.",
+   "paras": [
+    "4"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Any note which is not found to be having all the features of a genuine note shall be classified by the machine as suspect / reject."
+  },
+  {
+   "title": "Sort soiled notes as unfit",
+   "plain": "Sort notes above the soiling limits for their denomination as unfit, checking both sides.",
+   "paras": [
+    "5(i)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Both the obverse and the reverse of the note shall be checked for soiling."
+  },
+  {
+   "title": "Sort limp notes as unfit",
+   "plain": "Sort notes with worn out or very weak paper as unfit.",
+   "paras": [
+    "5(ii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Notes with very low stiffness of paper, i.e. with paper which is worn out in circulation or mechanically mutilated shall be sorted as unfit."
+  },
+  {
+   "title": "Sort dog-eared and chipped notes as unfit",
+   "plain": "Sort notes with dog-ears over 100 mm² and a short edge over 5 mm, and chipped notes, as unfit.",
+   "paras": [
+    "5(iii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Banknotes with dog-ears with an area of more than 100 mm² and a minimum length of the smaller edge greater than 5 mm shall be sorted as unfit. Chipped notes shall also be sorted as unfit."
+  },
+  {
+   "title": "Sort torn notes as unfit",
+   "plain": "Sort notes with tears larger than the limits in Table 3 as unfit.",
+   "paras": [
+    "5(iv)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Notes exhibiting at least one tear at the edge shall be classified as those having tears."
+  },
+  {
+   "title": "Sort notes with holes as unfit",
+   "plain": "Sort notes with a hole larger than 8 mm² as unfit.",
+   "paras": [
+    "5(v)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Notes with holes with area exceeding 8 mm² shall be sorted as unfit."
+  },
+  {
+   "title": "Sort stained notes as unfit",
+   "plain": "Sort notes with stains over 500 mm² in total, or a single stain over 200 mm², as unfit, checking both sides.",
+   "paras": [
+    "5(vi)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In case the total area covered by stains exceeds 500 mm², the note shall be sorted as unfit. A note with a single stain covering an area of more than 200 mm² shall be sorted as unfit."
+  },
+  {
+   "title": "Treat graffiti like stains",
+   "plain": "Apply the stain limits to graffiti, checking both sides; light pencil marks may pass.",
+   "paras": [
+    "5(vii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Fitness sorting criteria in case of graffiti shall be the same as those for stains."
+  },
+  {
+   "title": "Sort folded notes as unfit",
+   "plain": "Sort notes whose folds shorten or narrow them by more than 5 mm as unfit.",
+   "paras": [
+    "5(viii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Crumpled / folded notes shall be sorted as unfit if the folds result in reduction of the original note in length or width greater than 5 mm."
+  },
+  {
+   "title": "Sort decoloured notes as unfit",
+   "plain": "Sort notes with ink partly or wholly missing as unfit, checking both sides.",
+   "paras": [
+    "5(ix)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Notes affected by decolouration shall be sorted as unfit if the ink is partially or wholly missing from its surface."
+  },
+  {
+   "title": "Reject heavily repaired notes",
+   "plain": "Sort notes repaired with tape, paper or glue beyond the size and thickness limits as suspect or reject.",
+   "paras": [
+    "5(x)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A repaired note is created by joining parts of the same note together, for example, by using extraneous matter such as tape, paper or glue."
+  },
+  {
+   "title": "Reject mutilated and built-up notes",
+   "plain": "Classify mutilated, imperfect, mismatched and built-up notes as suspect or reject.",
+   "paras": [
+    "6.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "shall be classified as suspect / reject."
+  },
+  {
+   "title": "Inspect rejects by hand",
+   "plain": "Check every suspect or reject note manually for wrongdoing.",
+   "paras": [
+    "6.2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Suspect / Reject notes shall be subjected to Manual Inspection for any wrongdoings."
+  },
+  {
+   "title": "Test machines every quarter",
+   "plain": "Test machines for accuracy and consistency each quarter, recalibrate if needed, and keep a certificate signed by bank officials.",
+   "paras": [
+    "7"
+   ],
+   "due": "Quarterly",
+   "priority": "High",
+   "quote": "Banks shall ensure that the Note Sorting machines are tested for accuracy and consistency on a quarterly basis and recalibrated, if required. A certificate (signed by Bank Officials) to this effect shall be maintained for records."
+  },
+  {
+   "title": "Phase out discontinued models by June 2027",
+   "plain": "Retire machine models that are no longer produced by June 30, 2027.",
+   "paras": [
+    "8.2"
+   ],
+   "due": "2027-06-30",
+   "priority": "High",
+   "quote": "NSM models deployed at banks which have been discontinued from production, shall be phased out on or before June 30, 2027."
+  },
+  {
+   "title": "Buy only BIS certified machines",
+   "plain": "From now on, buy only note sorting machines certified by BIS under IS 18663: 2024.",
+   "paras": [
+    "8.1",
+    "8.2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Going forward, banks shall only procure the BIS certified Note Sorting Machines (NSMs)."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under sections 35A and 56 of the Banking Regulation Act, 1949, so failing to follow them can lead to action under that Act.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "Missing the June 30, 2027 deadline to phase out discontinued machine models leads to penalties under RBI's master direction on incentives and penalties for currency distribution and customer service.",
+   "paras": [
+    "8.2"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,183 @@
+{
+ "code": "md-13374",
+ "summary": [
+  "These directions cover recurring payments set up through e-mandates on cards, prepaid instruments and UPI, domestic or cross-border, and apply from April 21, 2026.",
+  "Registering, changing or withdrawing an e-mandate, and the first payment under it, need an additional factor of authentication.",
+  "Each e-mandate must show its validity period, and customers can change it, cap variable amounts or withdraw it at any time.",
+  "Issuers must notify the customer at least 24 hours before each debit, let them opt out, and send a notice after each debit with grievance details.",
+  "Recurring payments up to ₹15,000 need no extra authentication; insurance premiums, mutual fund investments and credit card bills can go up to ₹1,00,000.",
+  "Customers pay no charge for the e-mandate facility, and acquirers must make sure their merchants follow these rules."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Register e-mandates with AFA",
+   "plain": "Register an e-mandate only after a successful additional factor of authentication, besides the usual checks.",
+   "paras": [
+    "4(a)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The mandate shall be registered only after successful validation of additional factor of authentication (AFA), in addition to the normal process required by the issuer."
+  },
+  {
+   "title": "State the validity period",
+   "plain": "Every e-mandate must specify its validity period.",
+   "paras": [
+    "4(b)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Every e-mandate registered by the issuer shall specify the validity period of the e-mandate."
+  },
+  {
+   "title": "Let customers change or withdraw mandates",
+   "plain": "Let customers change the validity period or withdraw the e-mandate at any time, and tell them this at registration.",
+   "paras": [
+    "4(b)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The issuer shall provide the customer with a facility to modify the validity period or withdraw the e-mandate at any point of time. Information about this facility shall be clearly communicated to the customer at the time of registration."
+  },
+  {
+   "title": "Let customers cap variable mandates",
+   "plain": "For variable e-mandates, let the customer set the maximum value of any recurring payment.",
+   "paras": [
+    "4(c)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "In the case of variable e-mandates, the issuer shall provide the customer with a facility to specify the maximum value of any recurring transaction."
+  },
+  {
+   "title": "Let customers pick the notice channel",
+   "plain": "Let customers choose or change how they get pre-debit notices, such as SMS or email.",
+   "paras": [
+    "4(d)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The customer shall be given a facility to choose or change a mode among available options (SMS, email, etc.) for receiving the pre-transaction notification from the issuer."
+  },
+  {
+   "title": "Use AFA to change or withdraw a mandate",
+   "plain": "Validate any change to or withdrawal of an e-mandate with AFA.",
+   "paras": [
+    "4(e)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Any modification in, or withdrawal of, an existing e-mandate shall require AFA validation by the issuer."
+  },
+  {
+   "title": "Use AFA for the first payment",
+   "plain": "Validate the first payment under an e-mandate with AFA; it can be combined with registration.",
+   "paras": [
+    "5(a)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The first transaction under an e-mandate shall require AFA validation."
+  },
+  {
+   "title": "Notify customers 24 hours before debit",
+   "plain": "Send a pre-debit notice at least 24 hours before each charge, with merchant, amount, date, mandate reference and reason.",
+   "paras": [
+    "6(a)",
+    "6(b)"
+   ],
+   "due": "At least 24 hours before each debit",
+   "priority": "High",
+   "quote": "An issuer shall send a pre-transaction notification to the customer, at least 24 hours prior to the actual charge / debit."
+  },
+  {
+   "title": "Let customers opt out of a payment",
+   "plain": "Let customers opt out of any payment or the e-mandate, validate it with AFA and confirm it to them.",
+   "paras": [
+    "6(c)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Any such opt-out shall be validated by the issuer using AFA. An intimation to this effect shall be sent to the customer."
+  },
+  {
+   "title": "Send a notice after each debit",
+   "plain": "Send a post-debit notice with merchant, amount, date and time, references, reason and grievance details.",
+   "paras": [
+    "7"
+   ],
+   "due": "After each debit",
+   "priority": "High",
+   "quote": "An issuer shall send a post-transaction notification to the customer."
+  },
+  {
+   "title": "Use AFA above ₹15,000",
+   "plain": "Recurring payments above ₹15,000 each need AFA.",
+   "paras": [
+    "8(a)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "All recurring transactions may be authorised without AFA up to ₹15,000/- per transaction. Transactions above this amount shall be subject to AFA."
+  },
+  {
+   "title": "Apply the ₹1 lakh limit for set categories",
+   "plain": "Insurance premiums, mutual fund investments and credit card bills can go without AFA up to ₹1,00,000 each.",
+   "paras": [
+    "8(b)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Payment of insurance premiums, subscription to mutual funds, and credit card bill payments may be made without AFA up to ₹1,00,000/- per transaction."
+  },
+  {
+   "title": "Provide a dispute system",
+   "plain": "Put in place a system for customers to raise disputes and grievances.",
+   "paras": [
+    "9(a)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An appropriate dispute redressal system shall be put in place by the issuer to facilitate the customer to lodge grievance/s."
+  },
+  {
+   "title": "Apply limited liability rules",
+   "plain": "RBI's rules limiting customer liability for unauthorised transactions apply to e-mandate payments too.",
+   "paras": [
+    "9(b)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "RBI instructions on limiting liability of customers for unauthorised transactions shall be applicable to recurring transactions under e-mandates as well."
+  },
+  {
+   "title": "Charge nothing for e-mandates",
+   "plain": "Do not charge customers for using the e-mandate facility.",
+   "paras": [
+    "10(a)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "No charges shall be levied to the customer for availing the e-mandate facility for recurring transactions."
+  },
+  {
+   "title": "Make merchants comply",
+   "plain": "Acquirers must make sure the merchants they onboard follow these directions.",
+   "paras": [
+    "10(c)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An acquirer shall ensure compliance with these directions by merchants on-boarded by them."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under section 10(2) read with section 18 of the Payment and Settlement Systems Act, 2007, so failing to follow them can lead to action under that Act. They do not set out a separate penalty.",
+   "paras": [
+    "Introduction"
+   ]
+  }
+ ]
+}

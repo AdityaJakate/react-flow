@@ -1,0 +1,808 @@
+{
+ "code": "md-13583",
+ "summary": [
+  "These rules set the cybersecurity, IT governance, resilience and audit framework for credit information companies, effective July 31, 2026.",
+  "The Board approves IT and cyber policies and reviews them yearly, with an IT Strategy Committee meeting each quarter.",
+  "Appoint a Head of IT and an independent CISO who reports to risk management and briefs the Board each quarter.",
+  "Keep asset inventories, prevent data leaks, block unauthorised software and devices, and patch critical flaws quickly.",
+  "Use multi-factor authentication for privileged users, DMARC for email and a security operations centre staffed round the clock.",
+  "Test critical systems every six months for vulnerabilities and yearly by penetration test, and run DR drills every six months.",
+  "Report cyber incidents to the RBI on DAKSH within six hours and notify CERT-In.",
+  "Vendor contracts must give audit and RBI inspection rights, and critical apps need source code or an escrow."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Board approves IT and cyber policies",
+   "plain": "The Board approves IT, business continuity, information security and cybersecurity policies.",
+   "paras": [
+    "6"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Board of Directors shall approve the strategies and policies related to Information Technology, Information Assets, Business Continuity, Information Security and Cybersecurity (including Incident Response and Recovery Management / Cyber Crisis Management) frameworks."
+  },
+  {
+   "title": "Board reviews the policies every year",
+   "plain": "Place these strategies and policies before the Board at least once a year.",
+   "paras": [
+    "7"
+   ],
+   "due": "Annually",
+   "priority": "High",
+   "quote": "Such strategies and policies shall be placed before the Board for review at least annually."
+  },
+  {
+   "title": "Audit Committee oversees IS audit",
+   "plain": "The Audit Committee of the Board oversees information systems audit.",
+   "paras": [
+    "9",
+    "218"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The Audit Committee of the Board (ACB) shall be responsible for exercising oversight of IS Audit of the CIC."
+  },
+  {
+   "title": "Set up an IT governance framework",
+   "plain": "Put in place an IT governance framework with clear roles and oversight.",
+   "paras": [
+    "11"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "includes adequate oversight mechanisms to ensure accountability and mitigation of IT and cyber / information security risks."
+  },
+  {
+   "title": "Include IT risks in risk policy",
+   "plain": "Risk management policy must assess IT-related risks periodically.",
+   "paras": [
+    "12"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Enterprise-wide risk management policy or operational risk management policy shall also incorporate periodic assessment of IT-related risks (both inherent and potential risk)."
+  },
+  {
+   "title": "Have an information security policy",
+   "plain": "Put in place an information security policy, including penal measures for breaches.",
+   "paras": [
+    "13"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The CIC shall put in place an Information Security Policy that takes into consideration, inter alia, aspects such as the objectives, scope, ownership, and responsibility for the policy; information security organisational structure; exceptions; compliance review and penal measures for non-compliance of policies."
+  },
+  {
+   "title": "Have a separate cybersecurity policy",
+   "plain": "Have a Board-approved cybersecurity policy, separate from the IT policy.",
+   "paras": [
+    "14"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The cybersecurity policy shall be distinct and separate from the broader IT policy / Information Security policy so that it can highlight the risks from cyber threats and the measures to address / mitigate these risks."
+  },
+  {
+   "title": "Set up a Board IT Strategy Committee",
+   "plain": "Form an IT Strategy Committee of at least three directors, chaired by an independent IT expert.",
+   "paras": [
+    "15",
+    "16"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "ITSC has minimum of three directors (including the Chairperson of the ITSC) as members."
+  },
+  {
+   "title": "IT Strategy Committee meets quarterly",
+   "plain": "The IT Strategy Committee meets at least every quarter.",
+   "paras": [
+    "17"
+   ],
+   "due": "Quarterly",
+   "priority": "Medium",
+   "quote": "The ITSC shall meet at least on a quarterly basis."
+  },
+  {
+   "title": "Committee reviews business continuity yearly",
+   "plain": "The IT Strategy Committee reviews business continuity and disaster recovery at least yearly.",
+   "paras": [
+    "18"
+   ],
+   "due": "Annually",
+   "priority": "Medium",
+   "quote": "review, at least on an annual basis, the adequacy and effectiveness of the Business Continuity Planning and Disaster Recovery (DR) Management of the CIC"
+  },
+  {
+   "title": "Set up an IT Steering Committee",
+   "plain": "Form an IT Steering Committee of senior IT and business staff that meets every quarter.",
+   "paras": [
+    "20"
+   ],
+   "due": "Quarterly",
+   "priority": "Medium",
+   "quote": "The CIC shall establish an IT Steering Committee with representation at Senior Management level from IT and business functions which shall meet at least on a quarterly basis."
+  },
+  {
+   "title": "Form an Information Security Committee",
+   "plain": "Form an Information Security Committee, headed from risk management, under the IT Strategy Committee.",
+   "paras": [
+    "22"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The head of the ISC shall be from risk management vertical."
+  },
+  {
+   "title": "Appoint a Head of IT",
+   "plain": "Appoint a senior, technically competent Head of IT Function.",
+   "paras": [
+    "23"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The CIC shall appoint a sufficiently senior level, technically competent, and experienced official in IT related aspects as Head of IT Function (or by whatever nomenclature the CIC uses, such as Chief Technology Officer, Chief Information Officer)."
+  },
+  {
+   "title": "Appoint an independent CISO",
+   "plain": "Name a senior CISO who doesn't report to the Head of IT and has no business targets.",
+   "paras": [
+    "26"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The CISO shall not have any direct reporting relationship with the Head of IT Function and shall not be given any business targets."
+  },
+  {
+   "title": "CISO reports to risk management",
+   "plain": "The CISO reports directly to the executive overseeing risk management.",
+   "paras": [
+    "27"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The CISO shall directly report to the Executive Director or equivalent executive overseeing the risk management function."
+  },
+  {
+   "title": "CISO reviews cyber risks quarterly",
+   "plain": "The CISO places a review of cyber risks before the Board or a committee every quarter.",
+   "paras": [
+    "27"
+   ],
+   "due": "Quarterly",
+   "priority": "High",
+   "quote": "The CISO shall place a review of cybersecurity risks / arrangements / preparedness of the CIC before the Board / Risk Management Committee of the Board (RMCB) / ITSC at least on a quarterly basis."
+  },
+  {
+   "title": "Test new IT products before launch",
+   "plain": "Put new business applications through product approval and quality assurance.",
+   "paras": [
+    "31"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The CIC shall ensure that any new IT application proposed for introduction as a business product undergoes the prescribed product approval and quality assurance process."
+  },
+  {
+   "title": "Review IT architecture yearly",
+   "plain": "The IT Strategy Committee reviews the IT architecture at least once a year.",
+   "paras": [
+    "32"
+   ],
+   "due": "Annually",
+   "priority": "Medium",
+   "quote": "The IT architecture shall be reviewed by the ITSC at least annually and upgraded, as required, based on the CIC’s risk assessment and in a phased manner."
+  },
+  {
+   "title": "Avoid unsupported hardware and software",
+   "plain": "Track end-of-support dates and replace systems before support ends.",
+   "paras": [
+    "36",
+    "37"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The CIC shall develop a technology refresh plan for the replacement of hardware and software in a timely manner before they reach EOS."
+  },
+  {
+   "title": "Review IT risk policy yearly",
+   "plain": "The risk committee and IT Strategy Committee update IT and cyber risks in the risk policy yearly.",
+   "paras": [
+    "38"
+   ],
+   "due": "Annually",
+   "priority": "Medium",
+   "quote": "The RMCB in consultation with the ITSC shall periodically review and update the same at least on an annual basis."
+  },
+  {
+   "title": "Review security set-up yearly",
+   "plain": "Review security infrastructure and policies at least once a year.",
+   "paras": [
+    "42"
+   ],
+   "due": "Annually",
+   "priority": "High",
+   "quote": "The CIC shall review the security infrastructure and security policies at least annually, factoring in its own experiences and emerging threats and risks."
+  },
+  {
+   "title": "Keep an inventory of information assets",
+   "plain": "Maintain an up-to-date inventory of information assets showing business criticality.",
+   "paras": [
+    "46"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The CIC shall maintain an up-to-date inventory of information assets, including business and customer data / information, business applications, supporting IT infrastructure, key personnel and facilities (such as hardware, software, network devices, and services) indicating their business criticality."
+  },
+  {
+   "title": "Have a data leak prevention strategy",
+   "plain": "Protect sensitive business and customer data on devices, in transit and in storage, including at vendors.",
+   "paras": [
+    "50",
+    "51"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The CIC shall develop a comprehensive data loss / leakage prevention strategy to safeguard sensitive (including confidential) business and customer data / information."
+  },
+  {
+   "title": "Protect customer data wherever it sits",
+   "plain": "Keep customers' personal data confidential whether held in-house or by vendors.",
+   "paras": [
+    "52"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The CIC shall ensure that the confidentiality of such custodial information is not compromised at any situation and to this end, shall put in place suitable systems and processes across the data / information lifecycle."
+  },
+  {
+   "title": "Have a data migration policy",
+   "plain": "Have a data migration policy with audit trails and sign-offs at each stage.",
+   "paras": [
+    "54"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The CIC shall put in place a data migration policy specifying a systematic process for data migration, ensuring data integrity, completeness, and consistency."
+  },
+  {
+   "title": "Block unauthorised software",
+   "plain": "Control software installation and block unauthorised software on all devices.",
+   "paras": [
+    "56"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The CIC shall also have a mechanism to block / prevent and identify installation and running of unauthorised software / applications on such devices / systems."
+  },
+  {
+   "title": "Apply critical patches quickly",
+   "plain": "Deploy patches for actively exploited critical vulnerabilities under an emergency process.",
+   "paras": [
+    "57"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "the CIC shall have a mechanism to deploy such patches expeditiously, in accordance with its emergency patch management process."
+  },
+  {
+   "title": "Keep DC and DR sites far apart",
+   "plain": "Place data centre and disaster recovery sites so one threat cannot hit both.",
+   "paras": [
+    "61"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The DC and DR sites shall be geographically well separated so that both the sites are not affected by a similar threat associated to their location."
+  },
+  {
+   "title": "Assess IT capacity yearly",
+   "plain": "Assess IT capacity needs at least once a year.",
+   "paras": [
+    "64"
+   ],
+   "due": "Annually",
+   "priority": "Medium",
+   "quote": "On an annual or more frequent basis, the CIC shall proactively assess capacity requirement of IT resources."
+  },
+  {
+   "title": "Apply secure baseline configurations",
+   "plain": "Document and apply baseline security settings to all devices and review them.",
+   "paras": [
+    "65"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The CIC shall document and apply baseline security requirements / configurations to all categories of devices including endpoints / workstations, mobile devices, operating systems, databases, applications, network devices, security devices, and security systems, throughout the lifecycle (from conception to deployment) and carry out reviews periodically."
+  },
+  {
+   "title": "Allow only authorised network access",
+   "plain": "Permit network access only when authorised, with time limits and periodic audits.",
+   "paras": [
+    "67"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The CIC shall ensure that only authorised access is permitted to its networks."
+  },
+  {
+   "title": "Block unknown devices on the network",
+   "plain": "Automatically detect and block unauthorised device connections.",
+   "paras": [
+    "73"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The CIC shall have mechanism to automatically identify unauthorised device connections to the CIC’s network and block such connections."
+  },
+  {
+   "title": "Use layered boundary defences",
+   "plain": "Use firewalls, proxies, DMZ, intrusion prevention and detection, and real-time traffic filtering.",
+   "paras": [
+    "76"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The CIC shall ensure that boundary defences are multi-layered with properly configured firewalls, proxies, DMZ perimeter networks, and network-based Intrusion Prevention System (IPS) and Intrusion Detection System (IDS)."
+  },
+  {
+   "title": "Support IPv6 on public systems",
+   "plain": "Enable public-facing IT infrastructure to handle IPv6 traffic.",
+   "paras": [
+    "77"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The CIC shall enable its public facing IT infrastructure to handle Internet Protocol Version 6 (IPv6) traffic."
+  },
+  {
+   "title": "Separate development, test and production",
+   "plain": "Keep development, test and production environments separate.",
+   "paras": [
+    "81"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The CIC shall properly segregate the development, test, and production environments."
+  },
+  {
+   "title": "Test application security beyond OWASP top 10",
+   "plain": "Test web and mobile apps across their life cycle, not only against the OWASP top 10.",
+   "paras": [
+    "84",
+    "85"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The scope of application security assessments shall be comprehensive and shall not be restricted to testing solely against the OWASP top 10 vulnerabilities."
+  },
+  {
+   "title": "Get source code or escrow for critical apps",
+   "plain": "Obtain source code of critical applications, or set up an escrow with all updates.",
+   "paras": [
+    "89"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The CIC shall obtain the source codes for all critical applications from its vendors."
+  },
+  {
+   "title": "Get vendor certificates of clean code",
+   "plain": "Get written confirmation that applications are free of known vulnerabilities and malware, again after material changes.",
+   "paras": [
+    "91"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The CIC shall obtain a certificate or a written confirmation from the application developer or vendor stating that the application is free of known vulnerabilities, malware, and any covert channels in the code."
+  },
+  {
+   "title": "Keep and monitor audit logs",
+   "plain": "Ensure systems handling sensitive data keep audit trails, and monitor logs regularly.",
+   "paras": [
+    "92",
+    "95"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The CIC shall put in place a system for regularly monitoring the audit trails and system logs to detect, understand or recover from any unauthorised activity or attack."
+  },
+  {
+   "title": "Have change and patch management policies",
+   "plain": "Document change and patch management, with impact checks, approvals and a fallback.",
+   "paras": [
+    "97"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A mechanism is established to recover from failed changes / patch deployment or unexpected results."
+  },
+  {
+   "title": "Find the root cause of incidents",
+   "plain": "Determine the root cause of each detected incident and patch the weakness.",
+   "paras": [
+    "101"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "As part of its threat mitigation strategy, the CIC shall determine the root cause of any detected incident and implement necessary patches to address the vulnerabilities."
+  },
+  {
+   "title": "Grant access only on business need",
+   "plain": "Allow access to information assets only where a valid business need exists.",
+   "paras": [
+    "103"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Access to information assets shall be allowed only where a valid business need exists."
+  },
+  {
+   "title": "No admin rights on user machines",
+   "plain": "Disallow admin rights on user devices except for a set time when needed.",
+   "paras": [
+    "107"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The CIC shall disallow administrative rights on end-user workstations / PCs / laptops and provide access rights on a need-to-know basis and for specific duration when it is required following an established process."
+  },
+  {
+   "title": "Use multi-factor authentication for privileged users",
+   "plain": "Require multi-factor authentication for privileged users of critical systems and activities.",
+   "paras": [
+    "109"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The CIC, based on the risk assessment, shall implement two-factor or multi-factor authentication, including mandatory multi-factor authentication for privileged users of (i) critical information systems and (ii) critical activities."
+  },
+  {
+   "title": "Deactivate dormant accounts",
+   "plain": "Limit failed logins and deactivate dormant accounts.",
+   "paras": [
+    "111"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The CIC shall implement controls to minimise invalid logon counts and deactivate dormant accounts."
+  },
+  {
+   "title": "Secure remote working",
+   "plain": "Use multi-factor authentication and secure remote access for teleworking.",
+   "paras": [
+    "113"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "implement multi-factor authentication for enterprise access (logical) to critical systems"
+  },
+  {
+   "title": "Protect against email spoofing",
+   "plain": "Use secure mail with anti-spoofing, attachment controls and DMARC.",
+   "paras": [
+    "116",
+    "119"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The CIC shall implement Domain-based Message Authentication, Reporting, and Conformance (DMARC) solution for the email domains."
+  },
+  {
+   "title": "Ban removable media by default",
+   "plain": "Allow removable devices only when specifically authorised, and scan them first.",
+   "paras": [
+    "120",
+    "123"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "As a default rule, the CIC shall not permit use of removable devices and media in the CIC environment unless specifically authorised for defined use and duration of use."
+  },
+  {
+   "title": "Assess vendor risks",
+   "plain": "Run vendor risk assessments covering concentration, conflicts, single points of failure and supply chain.",
+   "paras": [
+    "125",
+    "126"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The CIC shall be accountable for ensuring appropriate management and assurance on security risks in outsourced and partner arrangements."
+  },
+  {
+   "title": "Keep audit and RBI inspection rights",
+   "plain": "Vendor agreements must give the CIC audit rights and the RBI inspection rights.",
+   "paras": [
+    "131"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The CIC shall necessarily enter into an agreement with the service provider that amongst others provides for right to audit by the CIC and right of RBI or persons authorised by it to perform inspection."
+  },
+  {
+   "title": "Background checks for vendor staff",
+   "plain": "Require background checks and non-disclosure agreements for third-party staff.",
+   "paras": [
+    "134"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Background checks, non-disclosure and security policy compliance agreements shall be mandated for all third-party service providers."
+  },
+  {
+   "title": "Use strong encryption",
+   "plain": "Use strong, current, non-deprecated cryptographic standards.",
+   "paras": [
+    "135"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The CIC shall adopt internationally accepted and published standards that are not deprecated / demonstrated to be insecure / vulnerable, and the configurations involved in implementing such controls shall be compliant with extant laws and regulatory instructions."
+  },
+  {
+   "title": "No manual changes to data in transfer",
+   "plain": "Automate data transfers between critical applications with no manual edits.",
+   "paras": [
+    "136",
+    "137"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "the CIC shall ensure that there is no manual intervention or manual modification in data while it is being transferred from one process to another or from one application to another, in respect of critical applications."
+  },
+  {
+   "title": "Set up a Cyber Security Operation Centre",
+   "plain": "Set up a security operations centre for continuous surveillance.",
+   "paras": [
+    "138",
+    "206"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The CIC shall set up a Cyber Security Operation Centre (CSOC) to ensure continuous surveillance and keep itself regularly updated on the latest nature of emerging cyber threats."
+  },
+  {
+   "title": "Use anti-malware everywhere",
+   "plain": "Run anti-malware with behaviour detection on all devices and gateways, managed centrally.",
+   "paras": [
+    "140"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The CIC shall also implement tools and processes for centralised management and monitoring of these measures."
+  },
+  {
+   "title": "Subscribe to anti-phishing services",
+   "plain": "Use external anti-phishing services to take down phishing sites and rogue apps.",
+   "paras": [
+    "143"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The CIC shall subscribe to anti-phishing / anti-rogue app services from external service providers for identifying and taking down phishing websites / rogue applications."
+  },
+  {
+   "title": "Run VA every six months and PT yearly",
+   "plain": "For critical or customer-facing systems, run vulnerability assessment every six months and penetration tests yearly.",
+   "paras": [
+    "146"
+   ],
+   "due": "VA every 6 months, PT every 12 months",
+   "priority": "High",
+   "quote": "For critical information systems and / or those in the DMZ having customer interface, VA shall be conducted at least once in every six months and PT at least once in 12 months."
+  },
+  {
+   "title": "Fix vulnerabilities on time",
+   "plain": "Fix vulnerabilities found in a time-bound way and stop known ones coming back.",
+   "paras": [
+    "148"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The CIC shall ensure to fix the identified vulnerabilities and associated risks in a time-bound manner by undertaking requisite corrective measures and ensure that the compliance is sustained to avoid recurrence of known vulnerabilities such as those available in Common Vulnerabilities and Exposures (CVE) database."
+  },
+  {
+   "title": "Use independent testers",
+   "plain": "VA and PT must be done by trained, independent experts.",
+   "paras": [
+    "150"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "VA / PT shall be conducted by appropriately trained and independent information security experts / auditors."
+  },
+  {
+   "title": "Report VA and PT closure quarterly",
+   "plain": "Report the status of VA and PT findings to the committees each quarter.",
+   "paras": [
+    "156"
+   ],
+   "due": "Quarterly",
+   "priority": "Medium",
+   "quote": "The status of the closure of the VA / PT observations shall be put to the ITSC and ISC at least on a quarterly basis."
+  },
+  {
+   "title": "Run DR drills every six months",
+   "plain": "Run disaster recovery drills for critical systems at least every six months, for a full working day.",
+   "paras": [
+    "160",
+    "162"
+   ],
+   "due": "Half-yearly",
+   "priority": "High",
+   "quote": "Periodicity of DR drills for critical information systems shall be at least on a half-yearly basis and for other information systems, as per the CIC’s risk assessment."
+  },
+  {
+   "title": "Test backups",
+   "plain": "Back up data and restore it periodically to check it works.",
+   "paras": [
+    "164"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The CIC shall backup data and periodically restore such backed-up data to check its usability."
+  },
+  {
+   "title": "Aim for near zero RPO",
+   "plain": "Aim for minimal recovery time and near zero data loss for critical systems.",
+   "paras": [
+    "166"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The CIC shall prioritise achieving minimal RTO (as approved by the CIC’s ITSC) and a near zero RPO for critical information systems."
+  },
+  {
+   "title": "Keep DC and DR identical",
+   "plain": "Keep configurations and security patches identical at the data centre and DR site.",
+   "paras": [
+    "168"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The CIC shall ensure that the configurations of information systems and deployed security patches at the DC and DR are identical."
+  },
+  {
+   "title": "Have an incident response policy",
+   "plain": "Have a cyber incident response and recovery policy covering roles, reporting, recovery and testing.",
+   "paras": [
+    "170"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The CIC shall put in place cyber incident response and recovery management policy and related procedures"
+  },
+  {
+   "title": "Report cyber incidents within six hours",
+   "plain": "Report cyber incidents on the RBI's DAKSH platform within six hours, and notify CERT-In.",
+   "paras": [
+    "177"
+   ],
+   "due": "Within 6 hours of detection",
+   "priority": "High",
+   "quote": "The CIC shall report cyber incidents within six hours of detection on DAKSH platform"
+  },
+  {
+   "title": "Take part in cyber drills",
+   "plain": "Take part in cyber drills run by CERT-In, IDRBT and similar bodies.",
+   "paras": [
+    "183"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The CIC shall periodically and actively participate in cyber drills and related simulation exercises conducted under the aegis of institutions / agencies such as Cert-IN and IDRBT."
+  },
+  {
+   "title": "Have a Cyber Crisis Management Plan",
+   "plain": "Document a cyber crisis plan covering detection, containment, response and recovery.",
+   "paras": [
+    "187",
+    "188"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The CIC shall document a Cyber Crisis Management Plan (CCMP) which shall be part of the overall Board approved framework in cybersecurity."
+  },
+  {
+   "title": "Track cyber metrics",
+   "plain": "Develop key performance and risk indicators, including recovery time and data loss targets.",
+   "paras": [
+    "189",
+    "190"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The CIC shall develop a comprehensive set of metrics that provide for prospective and retrospective measures, like key performance indicators and key risk indicators."
+  },
+  {
+   "title": "Train staff, Board and management",
+   "plain": "Make cyber training mandatory for new joiners, yearly for managers, and yearly for the Board.",
+   "paras": [
+    "198",
+    "199"
+   ],
+   "due": "Annually",
+   "priority": "High",
+   "quote": "Cybersecurity awareness programmes shall be mandatory for all new recruits, and annual training shall be conducted for lower and middle management."
+  },
+  {
+   "title": "Educate customers on credential sharing",
+   "plain": "Teach customers the risks of sharing passwords, OTPs and PINs, and act on phishing reports.",
+   "paras": [
+    "201",
+    "202"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The CIC shall educate the customers about the risks and consequences of sharing their login credentials, passwords, One-Time Passwords (OTPs), Personal Identification Numbers (PINs), and other authentication information."
+  },
+  {
+   "title": "Monitor transactions for fraud",
+   "plain": "Run risk-based transaction monitoring across all delivery channels.",
+   "paras": [
+    "204"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The CIC shall implement risk-based transaction monitoring or surveillance process as part of fraud risk management system across all delivery channels."
+  },
+  {
+   "title": "Keep forensic and DDoS help on standby",
+   "plain": "Have forensic investigation and DDoS mitigation services on standby.",
+   "paras": [
+    "205"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The CIC shall have support / arrangement for network forensics / forensic investigation / DDoS mitigation services on standby."
+  },
+  {
+   "title": "Staff the SOC round the clock",
+   "plain": "Run Level 1 monitoring 24x7 with trained staff, plus Level 2 and Level 3 experts.",
+   "paras": [
+    "215",
+    "217"
+   ],
+   "due": "24x7",
+   "priority": "High",
+   "quote": "Round-the-clock Level 1 monitoring by adequately trained personnel with relevant product and vendor certifications"
+  },
+  {
+   "title": "Have an IS audit policy",
+   "plain": "Have an IS audit policy approved and reviewed yearly by the Audit Committee.",
+   "paras": [
+    "219"
+   ],
+   "due": "Annually",
+   "priority": "High",
+   "quote": "The ACB shall approve the policy and review it at least annually."
+  },
+  {
+   "title": "Plan IS audits by risk",
+   "plain": "Plan IS audits using a risk-based approach, with skilled internal staff.",
+   "paras": [
+    "221",
+    "222"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The CIC shall carry out IS Audit planning by adopting a risk-based audit approach."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under sections 10 and 11 of the Credit Information Companies (Regulation) Act, 2005, so failing to follow them can lead to action under that Act. They do not set out a separate penalty.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "Penalties and proceedings for breaches of the repealed instructions still stand.",
+   "paras": [
+    "225"
+   ]
+  }
+ ]
+}

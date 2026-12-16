@@ -1,0 +1,353 @@
+{
+ "code": "md-10202",
+ "summary": [
+  "This direction brings together the reports and returns that authorised persons, AD banks and businesses must file under the Foreign Exchange Management Act, 1999.",
+  "It covers money changing, money transfer services, rupee drawing arrangements, LRS remittances, branch and liaison offices, foreign investment, external commercial borrowing, non-resident accounts, immovable property, overseas investment and exports.",
+  "Most foreign investment reports, such as FC-GPR, FC-TRS, ESOP, LLP and CN forms, are filed in the Single Master Form on RBI's FIRMS platform, usually within 30 or 60 days.",
+  "AD banks report LRS transactions daily on CIMS, NRO remittances within 7 days of each month end, and non-resident deposit data by the 10th of the next month.",
+  "Late reports attract a late submission fee under a fixed matrix, and not reporting at all can lead to penal action under FEMA."
+ ],
+ "whatChanged": "Updated on October 01, 2026: export reporting now follows the Foreign Exchange Management (Export and Import of Goods and Services) Regulations, 2026, several older export and import reporting items were removed, and the monthly return on non-resident deposits (NRD-CSR) moved to RBI's CIMS Sankalan portal.",
+ "obligations": [
+  {
+   "title": "Send the monthly foreign currency notes statement",
+   "plain": "Authorised persons send a monthly consolidated statement of foreign currency notes bought and sold by all their offices, including franchisees, in form FLM 8.",
+   "paras": [
+    "I.1"
+   ],
+   "due": "Monthly",
+   "priority": "Medium",
+   "quote": "A monthly consolidated statement for sale and purchase of foreign currency notes by all its offices including by franchisees / FxCs (FLM 8)"
+  },
+  {
+   "title": "List MTSS sub-agents every quarter",
+   "plain": "Indian agents under the money transfer service scheme send the list of their sub-agents to the RBI regional office within 15 days of each quarter end.",
+   "paras": [
+    "I.2(a)"
+   ],
+   "due": "Within 15 days of quarter end",
+   "priority": "Medium",
+   "quote": "Indian Agents under MTSS shall submit the list of Sub-Agents to the respective Regional Office of RBI within 15 days from the end of a quarter."
+  },
+  {
+   "title": "File a NIL MTSS report when nothing came in",
+   "plain": "If no money transfer remittance was received in a quarter, a NIL report still has to be filed.",
+   "paras": [
+    "I.2(c)"
+   ],
+   "due": "Within 15 days of quarter end",
+   "priority": "Low",
+   "quote": "In case no remittance was received during a quarter, a ‘NIL’ report shall be submitted."
+  },
+  {
+   "title": "Check rupee drawing account funds",
+   "plain": "Banks review the rupee drawing arrangement statement to see whether funds in the account cover the expected pipeline debits.",
+   "paras": [
+    "I.3(b)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "This statement should be critically examined to ascertain whether funds held in the account are adequate to cover estimated pipeline debits."
+  },
+  {
+   "title": "Share RDA reports with top management",
+   "plain": "Rupee drawing arrangement statements go to the bank's top management with notes on the corrective steps taken.",
+   "paras": [
+    "I.3"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The relative statements/ reports should invariably be submitted to their respective Top Management with suitable explanatory notes indicating corrective measures taken/ being initiated wherever necessary."
+  },
+  {
+   "title": "Report LRS transactions daily on CIMS",
+   "plain": "AD banks report each LRS transaction on CIMS by the close of the next working day.",
+   "paras": [
+    "II.1"
+   ],
+   "due": "Next working day (T+1)",
+   "priority": "High",
+   "quote": "AD Category-I banks are required to furnish the transaction-wise information on a daily (T+1) basis i.e. by the close of business of the next working day, under LRS daily return on Centralised Information Management System (CIMS)"
+  },
+  {
+   "title": "Match LRS data in FETERS and CIMS",
+   "plain": "AD banks make sure the LRS figures they report in FETERS agree with what they report in CIMS.",
+   "paras": [
+    "II.3"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "AD banks should continue to ensure that the data pertaining to LRS transactions reported by them in FETERS tallies with the data reported by them in CIMS."
+  },
+  {
+   "title": "File the annual activity certificate for BO and LO",
+   "plain": "Branch and liaison offices send their annual activity certificate and audited accounts to their AD bank and the tax department by September 30 each year.",
+   "paras": [
+    "III.1(i)"
+   ],
+   "due": "September 30 every year",
+   "priority": "High",
+   "quote": "The Annual Activity Certificate (AAC) (Annex I) as at the end of March 31 along with the audited financial statements including receipt and payment account are required to be submitted to the designated AD Category – I bank and a copy of the same to the Director General of Income Tax (International Taxation), Drum Shape Building, I.P. Estate, New Delhi 110002, by the BO/LO on or before September 30 of every year."
+  },
+  {
+   "title": "Send the monthly list of offices opened and closed",
+   "plain": "AD banks send a consolidated list of branch, liaison and project offices opened and closed in a month by the fifth of the next month.",
+   "paras": [
+    "III.2"
+   ],
+   "due": "Fifth of the next month",
+   "priority": "Medium",
+   "quote": "AD Category-I bank shall submit a consolidated list of all the BOs/LOs/ POs opened and closed by them during a month (as per Annex II), by the fifth of the succeeding month"
+  },
+  {
+   "title": "Report offices of entities from listed countries to the police",
+   "plain": "Entities from Bangladesh, Sri Lanka, Afghanistan, Iran, China, Hong Kong, Macau or Pakistan register with the state police and send a report to the state DGP within five working days of the office starting work.",
+   "paras": [
+    "III.5"
+   ],
+   "due": "Within 5 working days of starting",
+   "priority": "High",
+   "quote": "Entities from Bangladesh, Sri Lanka, Afghanistan, Iran, China, Hong Kong, Macau or Pakistan which are setting up a BO/LO/PO in India should register with the state police authorities and are required to submit an annual report (as per Annex III) within five working days of the BO/LO/PO becoming functional to the Director General of Police (DGP) of the state concerned in which the BO/LO/PO has established its office"
+  },
+  {
+   "title": "Use the Single Master Form on FIRMS",
+   "plain": "Foreign investment reports are filed through the Single Master Form on the FIRMS platform unless stated otherwise.",
+   "paras": [
+    "IV.A"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "All the reporting prescribed under this direction, except specifically stated otherwise, is required to be done through the Single Master Form (SMF) available on the FIRMS platform"
+  },
+  {
+   "title": "File an entity master on FIRMS",
+   "plain": "An Indian entity that has, or expects, foreign investment files an entity master on FIRMS.",
+   "paras": [
+    "IV.A"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "an Indian entity which has received foreign investment or indirect foreign investment or expects to receive it, is required to file an entity master on the FIRMS platform."
+  },
+  {
+   "title": "File FC-GPR within 30 days of issue",
+   "plain": "Companies report the issue of equity instruments to foreign investors in form FC-GPR within 30 days of issue.",
+   "paras": [
+    "IV.1(b)(i)"
+   ],
+   "due": "Within 30 days of issue",
+   "priority": "High",
+   "quote": "in the Single Master Form not later than thirty days from the date of issue of the equity instruments."
+  },
+  {
+   "title": "File the FLA return by July 15",
+   "plain": "Companies with FDI and LLPs with foreign capital contribution file the annual FLA return by July 15 each year.",
+   "paras": [
+    "IV.1(c)"
+   ],
+   "due": "July 15 every year",
+   "priority": "High",
+   "quote": "An Indian company which has received FDI or an LLP which has received investment by way of capital contribution in the previous year(s) including the current year, shall submit form FLA to the Reserve Bank on or before the 15th day of July of each year."
+  },
+  {
+   "title": "File FC-TRS within 60 days of transfer",
+   "plain": "Transfers of equity instruments between residents and non-residents are reported in form FC-TRS within 60 days of transfer or receipt of funds, whichever is earlier.",
+   "paras": [
+    "IV.2(b)(7)"
+   ],
+   "due": "Within 60 days",
+   "priority": "High",
+   "quote": "The form FCTRS has to be filed with the AD bank within sixty days of transfer of equity instruments or receipt/ remittance of funds whichever is earlier."
+  },
+  {
+   "title": "Do a KYC check on share sale money",
+   "plain": "Money received from a non-resident buyer for equity instruments goes through a KYC check by the bank that receives it.",
+   "paras": [
+    "IV.2(c)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The sale consideration in respect of equity instruments purchased by a person resident outside India, remitted into India through normal banking channels, is subject to a KYC check"
+  },
+  {
+   "title": "Mark ECB conversion on Form ECB-2",
+   "plain": "When an ECB is fully converted to equity, the company reports it and marks the Form ECB-2 as wholly converted.",
+   "paras": [
+    "IV.4(i)"
+   ],
+   "due": "Within 7 working days of month close",
+   "priority": "Medium",
+   "quote": "The words \"ECB wholly converted to equity\" shall be clearly indicated on top of the Form ECB-2."
+  },
+  {
+   "title": "File Form ESOP within 30 days",
+   "plain": "Companies that issue ESOPs to non-resident employees or directors file Form ESOP within 30 days of issue.",
+   "paras": [
+    "IV.5"
+   ],
+   "due": "Within 30 days of issue",
+   "priority": "Medium",
+   "quote": "employees’ stock option (ESOP) to persons resident outside India who are its employees/ directors or employees/ directors of its holding company/ joint venture/ wholly owned overseas subsidiary/ subsidiaries shall file Form ESOP"
+  },
+  {
+   "title": "File Form DRR for depository receipts",
+   "plain": "Domestic custodians report the issue or transfer of depository receipts in Form DRR within 30 days of the issue closing.",
+   "paras": [
+    "IV.6"
+   ],
+   "due": "Within 30 days of issue close",
+   "priority": "Medium",
+   "quote": "The domestic custodian shall report the issue/ transfer of sponsored/ unsponsored depository receipts as per DR Scheme 2014 in Form DRR within 30 days of close of the issue/ program."
+  },
+  {
+   "title": "File LLP forms for foreign capital",
+   "plain": "LLPs report foreign capital contribution in Form LLP (I) within 30 days, and transfers between residents and non-residents in Form LLP (II) within 60 days.",
+   "paras": [
+    "IV.7(a)",
+    "IV.7(b)"
+   ],
+   "due": "Within 30 or 60 days",
+   "priority": "Medium",
+   "quote": "The LLPs shall report disinvestment/ transfer of capital contribution or profit share between a resident and a non-resident (or vice versa) within 60 days from the date of receipt of funds in Form Foreign Direct Investment-LLP(II)."
+  },
+  {
+   "title": "File Form CN for convertible notes",
+   "plain": "Start-ups issuing convertible notes to non-residents file Form CN within 30 days of issue.",
+   "paras": [
+    "IV.8(a)"
+   ],
+   "due": "Within 30 days of issue",
+   "priority": "Medium",
+   "quote": "A start-up company issuing Convertible Notes (CNs) to a person resident outside India shall file Form CN within 30 days of issue."
+  },
+  {
+   "title": "Forward ECB returns within seven days",
+   "plain": "The AD bank sends the borrower's complete ECB return, with its certification, to RBI within seven calendar days of getting it.",
+   "paras": [
+    "V.3"
+   ],
+   "due": "Within 7 calendar days",
+   "priority": "High",
+   "quote": "The designated AD Category I bank shall submit the return (complete in all aspects) received from the eligible borrower, along with due certification, to the Reserve Bank within seven calendar days from the date of its receipt"
+  },
+  {
+   "title": "Report NRO remittances monthly",
+   "plain": "AD banks report remittances from NRO accounts on CIMS (return R006) within 7 days of each month end.",
+   "paras": [
+    "VI.1"
+   ],
+   "due": "Within 7 days of month end",
+   "priority": "Medium",
+   "quote": "return code ‘R006’ named as ‘Details of remittances made from NRO account’ within 7 days of the end of the reporting month."
+  },
+  {
+   "title": "Report accounts of Bangladesh nationals",
+   "plain": "Banks report accounts opened for Bangladesh nationals to their head office, which sends a quarterly report to the Ministry of Home Affairs.",
+   "paras": [
+    "VI.2"
+   ],
+   "due": "Quarterly",
+   "priority": "Medium",
+   "quote": "The accounts opened by an authorised dealer or an authorised bank in respect of individual/s of Bangladesh nationality should be reported by it to its Head Office"
+  },
+  {
+   "title": "Send the monthly NRD-CSR return by the 10th",
+   "plain": "Banks with non-resident deposits send monthly data on CIMS Sankalan (return R012) by the 10th of the following month.",
+   "paras": [
+    "VI.3",
+    "VI.3(c)"
+   ],
+   "due": "10th of the next month",
+   "priority": "High",
+   "quote": "The NRD-CSR report may be submitted on or before 10th of the month following the month to which the NRD data pertains."
+  },
+  {
+   "title": "Declare immovable property in Form IPI",
+   "plain": "A foreign entity's branch or office (other than a liaison office) that buys immovable property in India files Form IPI with RBI within 90 days.",
+   "paras": [
+    "VII"
+   ],
+   "due": "Within 90 days of acquisition",
+   "priority": "Medium",
+   "quote": "is required to file with the Reserve Bank, a declaration in the form IPI as prescribed by Reserve Bank from time to time, not later than ninety days from the date of such acquisition."
+  },
+  {
+   "title": "Report overseas direct investment in Form FC",
+   "plain": "Residents who make overseas direct investment, a financial commitment, restructuring or disinvestment report it in Form FC.",
+   "paras": [
+    "VIII.2(a)(i)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "who has made Overseas Direct Investment (ODI) or is making any financial commitment or undertaking restructuring or undertaking disinvestment in a foreign entity, shall report it"
+  },
+  {
+   "title": "Report overseas portfolio investment in Form OPI",
+   "plain": "Residents other than individuals report overseas portfolio investment, and its sale, in Form OPI.",
+   "paras": [
+    "VIII.2(b)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A person resident in India other than a resident individual, making any Overseas Portfolio Investment (OPI) or transferring such investment by way of sale, shall report the same"
+  },
+  {
+   "title": "Declare exports in the EDF",
+   "plain": "Exporters of goods and services, including software, declare the full export value in the Export Declaration Form.",
+   "paras": [
+    "IX.1(a)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An exporter of goods and services (including software) shall submit to the specified authority, a declaration in the Export Declaration Form (EDF) specifying the amount representing the full export value in terms of Foreign Exchange Management (Export and Import of Goods and Services) Regulations, 2026"
+  },
+  {
+   "title": "Treat incomplete returns as still late",
+   "plain": "An incomplete return counts as delayed until the complete return reaches RBI.",
+   "paras": [
+    "XIII.2"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In case the return (whether in physical or electronic form) is incomplete then the delay will continue till such time the return is received complete in all respects."
+  },
+  {
+   "title": "Forward applications to RBI without delay",
+   "plain": "AD banks must not delay forwarding completed applications to RBI.",
+   "paras": [
+    "XIII.4"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The AD banks are required to ensure that there is no delay at their end in forwarding the completed application to the Reserve Bank."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "A late submission fee (LSF) applies to delayed FEMA reports. It is ₹7,500 for each late periodic return such as Form ODI Part II or APR, FC-GPR (B), FLA, Form OPI and Form ECB 1, and ₹7,500 plus 0.025% of the amount involved for each year of delay for flow returns such as FC-GPR, FC-TRS, Form ESOP, Form LLP (I) and (II), Form CN, Form ODI Part I and III, Form FC and Form ECB-2. The fee is charged per return, is capped at 100 per cent of the amount involved and cannot be refunded.",
+   "paras": [
+    "XIII.1",
+    "XIII.3"
+   ]
+  },
+  {
+   "text": "The LSF option is open only up to three years from the due date. A person who neither files on time nor files with LSF is liable to penal action under the Foreign Exchange Management Act, 1999.",
+   "paras": [
+    "XIII.1(f)",
+    "XIII.1(g)"
+   ]
+  },
+  {
+   "text": "An AD bank that delays forwarding a completed application to RBI can face action under section 11(3) of the Foreign Exchange Management Act, 1999.",
+   "paras": [
+    "XIII.4"
+   ]
+  },
+  {
+   "text": "For ECB returns, the AD bank must monitor that customers pay any applicable LSF on late returns.",
+   "paras": [
+    "V.4"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,374 @@
+{
+ "code": "sec",
+ "summary": [
+  "These directions set how NBFCs may securitise loans and invest in securitisation notes.",
+  "NBFCs may not do re-securitisation, synthetic securitisation, or securitise revolving credit, restructured loans in their specified period, bullet loans or loans with under 365 days left, with narrow exceptions.",
+  "Originators keep a minimum retention of 5 or 10 per cent of the loans securitised, and total retained exposure to a scheme is capped at 20 per cent.",
+  "The special purpose entity must be independent of the originator, notes have a ₹1 crore minimum ticket, and issues to fifty or more persons are listed.",
+  "Investors must do due diligence, stress test and value their positions under a Board-approved policy.",
+  "Simple, transparent and comparable securitisations can get lighter capital treatment if they meet every criterion."
+ ],
+ "whatChanged": "Updated as on July 1, 2026: the exclusion for certain NBFCs was reworded to cover NBFCs holding a Certificate of Registration as a Type I NBFC.",
+ "obligations": [
+  {
+   "title": "Do not undertake barred securitisation activities",
+   "plain": "No re-securitisation, synthetic securitisation, short-term paper against long-term assets, or the excluded asset types.",
+   "paras": [
+    "5"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "An NBFC shall not undertake the securitisation activities or assume securitisation exposures"
+  },
+  {
+   "title": "Securitise only standard loans that meet the holding period",
+   "plain": "Underlying loans must be standard and held for the minimum holding period.",
+   "paras": [
+    "6",
+    "7",
+    "8"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "all other on-balance sheet exposures of originators, which are in the nature of loans and advances and are classified as Standard, are eligible as underlying assets in a securitisation transaction."
+  },
+  {
+   "title": "Protect the rights of underlying borrowers",
+   "plain": "Include enabling clauses and obtain any consent the borrower contracts require.",
+   "paras": [
+    "9"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "The transactions undertaken in terms of these directions must not contravene the rights of underlying obligors."
+  },
+  {
+   "title": "Keep the minimum retention requirement",
+   "plain": "Retain 5 per cent for loans of 24 months or less and RMBS, and 10 per cent for longer or bullet loans.",
+   "paras": [
+    "10",
+    "11",
+    "12"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "For underlying loans with original maturity of 24 months or less, the MRR shall be 5 per cent of the book value of the loans being securitised."
+  },
+  {
+   "title": "Do not hedge, sell or move the retained interest",
+   "plain": "Hold the retention in the NBFC itself, in the same form, for the life of the deal.",
+   "paras": [
+    "14"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "MRR should not be reduced either through hedging of credit risk or selling or encumbering the retained interest."
+  },
+  {
+   "title": "Apply the same underwriting to securitised loans",
+   "plain": "Disclose any change in underwriting standards to holders of securitisation exposures.",
+   "paras": [
+    "16",
+    "17"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "Underwriting standards for exposures securitised should not be less stringent than those applied to exposures retained on the balance sheet of the originator."
+  },
+  {
+   "title": "Disclose payment priorities and triggers",
+   "plain": "Define payment priorities upfront and disclose all triggers in offer documents and investor reports.",
+   "paras": [
+    "18",
+    "19",
+    "20"
+   ],
+   "due": "At issuance",
+   "priority": "Medium",
+   "quote": "the priorities of payments for all liabilities in all circumstances should be clearly defined at the time of securitisation and appropriate legal comfort regarding their enforceability should be provided."
+  },
+  {
+   "title": "Include early amortisation triggers in replenishing deals",
+   "plain": "Cover credit deterioration, too few new assets and originator insolvency.",
+   "paras": [
+    "21"
+   ],
+   "due": "At issuance",
+   "priority": "Medium",
+   "quote": "Securitisations featuring a replenishment period should include provisions for appropriate early amortisation events and/or triggers of termination of the replenishment period"
+  },
+  {
+   "title": "Disclose material changes in risk within 14 days",
+   "plain": "Tell investors, rating agencies and service providers within 14 calendar days.",
+   "paras": [
+    "22"
+   ],
+   "due": "Within 14 days",
+   "priority": "High",
+   "quote": "the originator shall ensure that same is adequately informed and disclosed to investors, credit rating agencies and other service providers within a maximum time frame of 14 calendar days."
+  },
+  {
+   "title": "Cap retained exposure to a scheme at 20 per cent",
+   "plain": "Credit-enhancing interest-only strips and swaps are excluded.",
+   "paras": [
+    "23",
+    "24",
+    "25"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The total exposure of an originator to the securitisation exposures belonging to a particular securitisation structure or scheme should not exceed 20 per cent of the total securitisation exposures created by such structure or scheme."
+  },
+  {
+   "title": "Issue notes with a minimum ticket of Rs 1 crore",
+   "plain": "List any offer made to fifty or more persons under SEBI rules.",
+   "paras": [
+    "26",
+    "27"
+   ],
+   "due": "At issuance",
+   "priority": "High",
+   "quote": "The minimum ticket size for issuance of securitisation notes shall be ₹1 crore."
+  },
+  {
+   "title": "Keep the special purpose entity independent",
+   "plain": "Deal at arm's length, hold no share capital, have at most one board seat without veto, and do not support its losses.",
+   "paras": [
+    "28",
+    "29"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "Any transaction between the originator and the SPE should be strictly on arm’s length basis."
+  },
+  {
+   "title": "Notify RBI when replacing assets or paying damages",
+   "plain": "Report every case of asset replacement or damages under representations and warranties.",
+   "paras": [
+    "30"
+   ],
+   "due": "As it happens",
+   "priority": "Medium",
+   "quote": "An originator should notify RBI (Department of Supervision) of all instances where it has agreed to replace assets sold to SPE or pay damages arising out of any representation or warranty."
+  },
+  {
+   "title": "Sell assets to the SPE only for cash",
+   "plain": "Receive payment by transfer and issue notes within 30 days.",
+   "paras": [
+    "31"
+   ],
+   "due": "At transfer",
+   "priority": "High",
+   "quote": "Originators shall sell assets to SPE only on cash basis and the sale consideration should be received not later than the transfer of the asset to the SPE."
+  },
+  {
+   "title": "Do not book unrealised gains on sale",
+   "plain": "NBFCs not on Ind AS hold them in an Unrealised Gain on Loan Transfer Transactions account.",
+   "paras": [
+    "33",
+    "34"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "The unrealised gains should not be recognised in Profit and Loss account"
+  },
+  {
+   "title": "Disclose STC compliance to investors",
+   "plain": "Give transaction-level information so investors can judge if the deal qualifies as simple, transparent and comparable.",
+   "paras": [
+    "74"
+   ],
+   "due": "At issuance",
+   "priority": "Medium",
+   "quote": "The originator shall disclose to investors all necessary information at the transaction level to allow investors to determine whether the securitisation is STC compliant."
+  },
+  {
+   "title": "Meet the conditions for supporting facilities",
+   "plain": "Facilities must be separate, at arm's length, limited in amount and time, and backed by a legal opinion.",
+   "paras": [
+    "80",
+    "81"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "Such facility provider(s) must be regulated by at least one financial sector regulator."
+  },
+  {
+   "title": "Provide credit enhancement only at the start",
+   "plain": "Write off any drawdown at once, or hold capital on the full securitised assets.",
+   "paras": [
+    "83"
+   ],
+   "due": "At issuance",
+   "priority": "High",
+   "quote": "Credit enhancement facility should be provided only at the initiation of the securitisation transaction."
+  },
+  {
+   "title": "Reset credit enhancement only under the set conditions",
+   "plain": "Re-rate all tranches, get investor consent, wait for enough amortisation and six months between resets.",
+   "paras": [
+    "84",
+    "85",
+    "86",
+    "87"
+   ],
+   "due": "At reset",
+   "priority": "Medium",
+   "quote": "However, a minimum gap of six months should be maintained between successive resets."
+  },
+  {
+   "title": "Classify long-drawn liquidity facilities as NPA",
+   "plain": "Provide fully for drawings outstanding over 90 days.",
+   "paras": [
+    "91"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "If the drawings under the facility are outstanding for more than 90 days, it should be classified as NPA and fully provided for."
+  },
+  {
+   "title": "Underwrite only investment grade senior notes",
+   "plain": "Sell devolved notes within three months or hold capital as if on books.",
+   "paras": [
+    "94"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "An originator may underwrite only investment grade senior notes issued by the SPE."
+  },
+  {
+   "title": "Keep servicer cash flows separate",
+   "plain": "Hold collections in trust without co-mingling and remit them as agreed.",
+   "paras": [
+    "95"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The service provider shall hold in trust, on behalf of the investors, the cash flows arising from the underlying and should avoid co-mingling of these cash flows with their own cash flows."
+  },
+  {
+   "title": "Invest only where retention, holding period and KYC are disclosed",
+   "plain": "Check the originator's explicit disclosure before buying notes.",
+   "paras": [
+    "97",
+    "98"
+   ],
+   "due": "Before investing",
+   "priority": "High",
+   "quote": "NBFC can invest in securitised notes only if the originator has explicitly disclosed to the purchasing NBFC that it has adhered to the MRR and MHP requirements and will adhere to MRR on an ongoing basis, as applicable and advised in this direction."
+  },
+  {
+   "title": "Understand and record the risks before investing",
+   "plain": "Have formal policies, track pool performance, and record the originator's reputation and loss history.",
+   "paras": [
+    "99",
+    "100",
+    "101",
+    "102"
+   ],
+   "due": "Before investing",
+   "priority": "Medium",
+   "quote": "NBFC shall have a comprehensive understanding of the risk characteristics of its individual securitisation exposures as well as the risk characteristics of the pools underlying its securitisation exposures, at all times."
+  },
+  {
+   "title": "Stress test securitisation positions",
+   "plain": "Run regular stress tests and hold extra capital if needed.",
+   "paras": [
+    "103"
+   ],
+   "due": "Periodically",
+   "priority": "Medium",
+   "quote": "NBFC should regularly perform its own stress tests appropriate to its securitisation positions."
+  },
+  {
+   "title": "Have a Board-approved valuation policy for notes held",
+   "plain": "Describe models, assumptions, back-testing and stress testing.",
+   "paras": [
+    "104"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "NBFC shall have Board approved policies detailing valuation of the securitisation notes in which they have invested."
+  },
+  {
+   "title": "Monitor underlying exposures on an ongoing basis",
+   "plain": "Track delinquency, defaults and prepayment and adjust exposure limits as needed.",
+   "paras": [
+    "106",
+    "107"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "NBFC needs to monitor on an ongoing basis and in a timely manner, performance information on the exposures underlying their securitisation positions and take appropriate action, if any, required."
+  },
+  {
+   "title": "Hold capital against all securitisation exposures",
+   "plain": "Cover credit enhancements, liquidity facilities, retained tranches and notes held.",
+   "paras": [
+    "108"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The NBFCs shall maintain capital against all securitisation exposure amounts, including those arising from the provision of credit risk mitigants to a securitisation transaction, investments in asset-backed or mortgage-backed securities, retention of a subordinated tranche, and extension of a liquidity facility or credit enhancement."
+  },
+  {
+   "title": "Get third-party servicer data certified",
+   "plain": "Have third-party auditors certify servicer data, preferably at least yearly.",
+   "paras": [
+    "109"
+   ],
+   "due": "Annually",
+   "priority": "Medium",
+   "quote": "In such cases of obtaining data from third-party entities, originator must get information duly certified by the respective third-party auditors, preferably at a frequency of no more than a year."
+  },
+  {
+   "title": "Disclose holding period and retention every half year",
+   "plain": "Publish at origination, each September and March, and on any breach, in the Annex I format.",
+   "paras": [
+    "110",
+    "112",
+    "113"
+   ],
+   "due": "Half-yearly",
+   "priority": "High",
+   "quote": "The disclosure should be made at origination of the transaction, and should be confirmed thereafter at a minimum half yearly (September and March), and at any point where the requirement is breached."
+  },
+  {
+   "title": "Report securitisation transactions to RBI quarterly",
+   "plain": "Submit transaction and note details each quarter in the format RBI advises.",
+   "paras": [
+    "115"
+   ],
+   "due": "Quarterly",
+   "priority": "High",
+   "quote": "The originator must also submit the details of the securitisation transactions undertaken, including the details of the securitisation notes issued, to the Reserve Bank on a quarterly basis."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under sections 45JA, 45K, 45L, 45M and 45MA of the Reserve Bank of India Act, 1934, the National Housing Bank Act, 1987 and the Factoring Regulation Act, 2011, so failing to follow them can lead to action under those laws.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "A credit enhancement provider that does not meet the conditions must hold capital equal to the full value of the securitised assets.",
+   "paras": [
+    "83"
+   ]
+  },
+  {
+   "text": "If RBI finds a deal does not meet the simple, transparent and comparable criteria, it can take supervisory action, including requiring extra capital and denying the lighter capital treatment.",
+   "paras": [
+    "79"
+   ]
+  },
+  {
+   "text": "Penalties already incurred under the repealed instructions still stand and can be imposed as if they had not been repealed.",
+   "paras": [
+    "117"
+   ]
+  }
+ ],
+ "keepSummary": true
+}

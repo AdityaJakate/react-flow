@@ -1,0 +1,405 @@
+{
+ "code": "md-13214",
+ "summary": [
+  "These directions, in force from March 1, 2026, govern Rupee interest rate derivatives traded over the counter and on recognised stock exchanges.",
+  "Every OTC deal needs a market-maker or an RBI-authorised central counterparty on one side, and any floating rate used must be a benchmark from an authorised administrator.",
+  "Market-makers classify users as retail or non-retail; retail users get only plain products, and resident retail users may use them only to hedge.",
+  "Non-residents may trade, but non-hedging positions share an overall ₹1,000 crore PVBP cap that CCIL tracks daily.",
+  "Market-makers report OTC deals to CCIL's trade repository within 30 minutes, with tighter or looser timelines for some deal types, and report cross-border remittances to RBI by the 10th of each month.",
+  "A market-maker can now exit a position by novating it to another market-maker at market rates, with the other party's consent.",
+  "Breaking these directions can lead to penal action and a ban from the market of up to one month at a time."
+ ],
+ "whatChanged": "Updated on September 22, 2026: the rule on exiting a position was replaced. A market-maker can now exit by novating the position to another eligible market-maker at market rates, with the remaining party's prior consent and a tripartite agreement.",
+ "obligations": [
+  {
+   "title": "Have a market-maker on one side",
+   "plain": "Make sure at least one party to every IRD deal is a market-maker or an RBI-authorised central counterparty.",
+   "paras": [
+    "5.1(ii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "At least one of the parties to an interest rate derivative transaction shall be a market-maker or a central counterparty authorised by the Reserve Bank for the purpose."
+  },
+  {
+   "title": "Check central treasury authority",
+   "plain": "For a non-resident trading through its central treasury or group entity, check that entity is authorised to deal on its behalf.",
+   "paras": [
+    "3.2"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In case of such transactions, the market-maker shall ensure that the central treasury / group entity is appropriately authorised by the user to deal for and on its behalf."
+  },
+  {
+   "title": "Exchanges need RBI approval for products",
+   "plain": "Exchanges must get RBI's prior approval before launching or changing an IRD product.",
+   "paras": [
+    "4.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The exchange shall obtain prior approval of the Reserve Bank before introducing any new IRD product or carrying out modifications to an existing product."
+  },
+  {
+   "title": "Use published benchmarks",
+   "plain": "Any floating rate, price or index in an IRD must be a benchmark published by an authorised administrator.",
+   "paras": [
+    "4.2",
+    "5.6(i)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Any floating interest rate or price or index used in IRDs in OTC markets shall be a benchmark published by an FBA."
+  },
+  {
+   "title": "Keep FPI futures within limits",
+   "plain": "FPIs' combined net long position in interest rate futures must stay within ₹5,000 crore, and short positions within their holdings.",
+   "paras": [
+    "4.4"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The total gross short (sold) position of any FPI shall not exceed its consolidated long position in Government securities and Interest Rate Futures, at any point in time."
+  },
+  {
+   "title": "Exchanges warn users of risks",
+   "plain": "Exchanges must make users aware of the risks of IRD products.",
+   "paras": [
+    "4.5"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Recognised stock exchanges shall ensure that users participating on the exchanges are made adequately aware of the risks associated with IRD products."
+  },
+  {
+   "title": "Exchanges report to RBI",
+   "plain": "Exchanges must send RBI the IRD returns and information it asks for, as and when specified.",
+   "paras": [
+    "4.7"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Recognised stock exchanges shall furnish returns, documents and other information relating to IRD transactions to the Reserve Bank or any other agency as may be required by the Reserve Bank in the manner and format and within the time frame as may be specified by the Reserve Bank."
+  },
+  {
+   "title": "Classify every user",
+   "plain": "Classify each user as retail or non-retail before offering IRD contracts.",
+   "paras": [
+    "5.2(i)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A User shall be classified by market-makers either as retail or non-retail for the purpose of offering interest rate derivative contracts."
+  },
+  {
+   "title": "Treat others as retail",
+   "plain": "Classify any user who does not qualify as non-retail as a retail user, and let non-retail users opt to be retail.",
+   "paras": [
+    "5.2(iii)",
+    "5.2(iv)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Any user who is not eligible to be classified as a non-retail user shall be classified as a retail user."
+  },
+  {
+   "title": "Offer retail users only plain products",
+   "plain": "Offer retail users only FRAs, swaps, bought European options, bought caps and floors, and collars where they do not net receive premium.",
+   "paras": [
+    "5.3(i)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Interest rate collar and reverse interest rate collar, subject to the condition that the retail user shall not be a net receiver of premium."
+  },
+  {
+   "title": "No leveraged products",
+   "plain": "Do not offer leveraged derivatives or derivatives on derivatives, even to non-retail users.",
+   "paras": [
+    "5.3(ii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Any other IRD product, including derivatives having cash instrument(s) and/or permitted derivative(s) as components but excluding leveraged derivatives and derivatives containing a derivative instrument as underlying."
+  },
+  {
+   "title": "Hedging only for resident retail users",
+   "plain": "Offer IRD products to resident retail users, and to those opted into non-retail by request, only for hedging.",
+   "paras": [
+    "5.4(i)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "only for the purpose of hedging."
+  },
+  {
+   "title": "Hedging only for some non-residents",
+   "plain": "Offer IRDs to non-resident individuals, IRDs on government securities to any non-resident, and MMIFOR-based IRDs to anyone, only for hedging.",
+   "paras": [
+    "5.4(iii)",
+    "5.4(iv)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A market-maker shall offer IRD products based on MMIFOR to users only for the purpose of hedging."
+  },
+  {
+   "title": "Check back-to-back entities",
+   "plain": "Use only overseas entities allowed to deal in derivatives as dealers under their local laws for back-to-back deals.",
+   "paras": [
+    "5.5(a)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The back-to-back arrangement may be put in place through an overseas entity (including overseas branches, IFSC Banking Units (IBUs), wholly owned subsidiaries or joint ventures of market-makers) provided that the overseas entity is eligible to deal with derivatives in the capacity of a dealer / market-maker as per the host jurisdiction laws and regulations."
+  },
+  {
+   "title": "Report related party deals",
+   "plain": "Report IRD deals done globally by offshore related parties to CCIL's trade repository, as set out in Annex II.",
+   "paras": [
+    "5.5(a)",
+    "Annex II"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "All Rupee IRD transactions, undertaken globally by the related parties of the market-maker in India shall be reported to the TR."
+  },
+  {
+   "title": "Meet related party reporting coverage",
+   "plain": "Make reported deals cover at least 80% of offshore related party IRD notional from January 1, 2027, and 90% from January 1, 2028.",
+   "paras": [
+    "Annex II 3"
+   ],
+   "due": "80% from January 1, 2027; 90% from January 1, 2028",
+   "priority": "High",
+   "quote": "transactions reported by it constitute at least 80 per cent of the gross notional value of all IRD transactions, undertaken offshore by offshore related parties"
+  },
+  {
+   "title": "Report related party deals within two days",
+   "plain": "Report related party deals on the trade date if possible, and within two working days at most.",
+   "paras": [
+    "Annex II 5"
+   ],
+   "due": "Within two working days",
+   "priority": "Medium",
+   "quote": "Transaction shall be reported preferably on the date of transaction, but in any case within two working days from the date of transaction."
+  },
+  {
+   "title": "Share overseas deal data with RBI",
+   "plain": "Give RBI the information it asks for on IRD deals done through overseas entities.",
+   "paras": [
+    "5.5(a)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The market-maker shall provide information regarding IRD transactions, including FCS-IRD transactions, undertaken through the overseas entity (including overseas branches, IBUs, wholly owned subsidiaries and joint ventures of the market-makers), as may be required by the Reserve Bank in the prescribed manner and time."
+  },
+  {
+   "title": "Stop at the PVBP cap",
+   "plain": "Stop offering non-hedging IRDs to non-residents once the ₹1,000 crore PVBP cap is reached.",
+   "paras": [
+    "5.5(b)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Market-makers shall not offer any IRD/ FCS-IRD to a non-resident for purposes other than hedging after the PVBP cap is reached."
+  },
+  {
+   "title": "Keep non-resident payment records",
+   "plain": "Route non-resident payments through INR or vostro accounts, or normal banking channels for FCS-IRD, and keep full records.",
+   "paras": [
+    "5.5(c)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The market-makers shall maintain complete details of such transactions."
+  },
+  {
+   "title": "Use accredited brokers",
+   "plain": "Use only brokers accredited by FIMMDA for IRD deals.",
+   "paras": [
+    "5.6(ii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A market-maker undertaking an IRD transaction through a broker shall ensure that the broker has been accredited by the Fixed Income Money Market and Derivatives Association of India (FIMMDA) for the purpose."
+  },
+  {
+   "title": "Settle through approved arrangements",
+   "plain": "Settle IRD deals bilaterally or through an RBI-approved clearing arrangement.",
+   "paras": [
+    "5.6(iii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An IRD transaction shall be settled bilaterally or through any clearing arrangement approved by the Reserve Bank for the purpose."
+  },
+  {
+   "title": "Novate on fair terms",
+   "plain": "When novating, use market rates, get the remaining party's prior consent, settle mark-to-market upfront and sign a tripartite agreement.",
+   "paras": [
+    "5.6(iv)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The novation shall be done at the prevailing market rates and with the prior consent of the remaining party, with the amount corresponding to the mark-to-market of the OTC derivative exchanged upfront between the transferor and the transferee."
+  },
+  {
+   "title": "Use a standard novation agreement",
+   "plain": "Use a FIMMDA or central counterparty standard agreement, or a standard master agreement, for novation.",
+   "paras": [
+    "5.6(iv)(d)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Market participants shall use any standard agreement devised or recommended by FIMMDA in consultation with market participants, or by a central counterparty for the purpose."
+  },
+  {
+   "title": "Trade within market hours",
+   "plain": "Trade OTC IRDs between 9 AM and 5 PM on business days, except FCS-IRD.",
+   "paras": [
+    "5.6(vi)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Market hours for IRD transactions in OTC market shall be from 9:00 AM to 5:00 PM on each business day or as specified by the Reserve Bank from time to time."
+  },
+  {
+   "title": "Follow market-maker and market abuse rules",
+   "plain": "Comply with RBI's directions on market-makers in OTC derivatives and on preventing market abuse.",
+   "paras": [
+    "5.6(vii)",
+    "5.6(viii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A market participant shall comply with the Reserve Bank of India (Prevention of Market Abuse) Directions, 2019"
+  },
+  {
+   "title": "Report OTC deals within 30 minutes",
+   "plain": "Report OTC IRD deals, including client trades, to CCIL's trade repository within 30 minutes.",
+   "paras": [
+    "5.7(a)(i)"
+   ],
+   "due": "Within 30 minutes",
+   "priority": "High",
+   "quote": "All IRD transactions (including client trades) undertaken by a market-maker, other than FCS-IRD transactions with non-residents and structured derivative transactions, shall be reported within 30 minutes of the transactions."
+  },
+  {
+   "title": "Report FCS-IRD by next day noon",
+   "plain": "Report FCS-IRD deals with non-residents before noon on the next business day.",
+   "paras": [
+    "5.7(a)(i)"
+   ],
+   "due": "Before 12 noon next business day",
+   "priority": "High",
+   "quote": "All FCS-IRD transactions undertaken by a market-maker with non-residents, either directly or by way of a back-to-back arrangement shall be reported before 12:00 noon of the following business day."
+  },
+  {
+   "title": "Report structured deals same day",
+   "plain": "Report structured derivative deals before the trade repository closes for the day.",
+   "paras": [
+    "5.7(a)(i)"
+   ],
+   "due": "Same day",
+   "priority": "High",
+   "quote": "All structured derivative transactions undertaken by a market-maker during the day shall be reported before closure of the TR of CCIL for the day."
+  },
+  {
+   "title": "Flag hedging in client reports",
+   "plain": "Show in each client trade report whether the trade is for hedging or other purposes.",
+   "paras": [
+    "5.7(a)(iii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Market-makers shall ensure that the reporting details of a client OTC IRD trade also include the detail of whether the trade has been undertaken for hedging or other purposes."
+  },
+  {
+   "title": "Report unwinds and novations",
+   "plain": "Report all unwinding and novation details to the trade repository.",
+   "paras": [
+    "5.7(a)(iv)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Market-makers shall report all unwinding and novation details to the TR of CCIL."
+  },
+  {
+   "title": "Report back-to-back client details",
+   "plain": "Report the non-resident client's details for back-to-back deals.",
+   "paras": [
+    "5.7(a)(v)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "For transactions undertaken under a back-to-back arrangement, trade details, including particulars of the non–resident client shall be reported to the TR."
+  },
+  {
+   "title": "Own report accuracy",
+   "plain": "Market-makers are responsible for the accuracy of what they report.",
+   "paras": [
+    "5.7(a)(vi)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The market-makers shall be responsible for ensuring the accuracy in respect of the transactions reported."
+  },
+  {
+   "title": "Reconcile with the trade repository",
+   "plain": "Reconcile book balances with the trade repository and put them under concurrent audit.",
+   "paras": [
+    "5.7(a)(vii)"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "Market-makers shall ensure that outstanding balances between their books and the TR are reconciled and subjected to concurrent audit on an ongoing basis."
+  },
+  {
+   "title": "Report remittances monthly",
+   "plain": "Report cross-border remittances from IRD deals to RBI through CIMS by the 10th of the next month.",
+   "paras": [
+    "5.7(b)"
+   ],
+   "due": "By the 10th of the following month",
+   "priority": "High",
+   "quote": "Cross-border remittances arising out of transactions in IRD, including FCS-IRD, shall be reported by banks to the Reserve Bank for every month through the Centralised Information Management System (CIMS) by the 10th day of the following month"
+  },
+  {
+   "title": "Follow prudential and accounting rules",
+   "plain": "Apply your regulator's prudential norms and the applicable accounting standards to IRD deals.",
+   "paras": [
+    "6(i)",
+    "6(ii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Market participants shall follow the applicable prudential norms including those related to capital adequacy, exposure norms, related party transactions, KYC/AML requirements, etc., issued by their respective regulators for IRD transactions."
+  },
+  {
+   "title": "Answer RBI's information requests",
+   "plain": "Give RBI the information or clarification it asks for within its deadline.",
+   "paras": [
+    "7"
+   ],
+   "due": "As specified by RBI",
+   "priority": "Medium",
+   "quote": "such persons/agencies shall furnish such information, statement or clarification within such time as specified by the Reserve Bank."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under section 45W read with section 45U of the RBI Act, 1934, so failing to follow them can lead to action under that Act.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "If a person breaks these directions, RBI may, besides any penal or regulatory action under law, bar that person from the IRD markets for up to one month at a time, after a hearing, and may make this public.",
+   "paras": [
+    "9"
+   ]
+  }
+ ]
+}

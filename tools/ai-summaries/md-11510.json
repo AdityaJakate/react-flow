@@ -1,0 +1,182 @@
+{
+ "code": "md-11510",
+ "summary": [
+  "This direction now covers trade credits: loans from an overseas supplier, bank or other recognised lender to an Indian importer for goods allowed under the Foreign Trade Policy.",
+  "The external commercial borrowing rules that used to sit in paras 1 to 12, and the structured obligations part, have been deleted from this direction.",
+  "Trade credit can be in a foreign currency or in rupees, with set limits per import, a maximum period from the date of shipment and an all-in-cost ceiling.",
+  "Authorised dealer banks may give guarantees up to the trade credit amount, but cannot issue letters of undertaking or comfort for import trade credit.",
+  "Authorised dealer banks file a monthly Form TC statement with RBI and check that their customers follow the trade credit rules."
+ ],
+ "whatChanged": "Updated on February 16, 2026: the external commercial borrowing framework in paras 1 to 12 and the definitions in para 1 were deleted, so the direction now holds the trade credit rules. An earlier update on January 12, 2026 pointed it to the new Foreign Exchange Management (Guarantees) Regulations, 2026.",
+ "obligations": [
+  {
+   "title": "Keep each trade credit within the automatic route limit",
+   "plain": "Under the automatic route, a trade credit can be up to USD 150 million per import for oil and gas refining and marketing, airline and shipping companies, and up to USD 50 million per import for others.",
+   "paras": [
+    "14(iii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Up to USD 150 million or equivalent per import transaction for oil/gas refining & marketing, airline and shipping companies. For others, up to USD 50 million or equivalent per import transaction."
+  },
+  {
+   "title": "Keep to the maximum trade credit period",
+   "plain": "Count the period from the date of shipment. It can be up to three years for capital goods, and up to one year or the operating cycle, whichever is less, for non-capital goods. Shipyards and shipbuilders can take up to three years for non-capital goods.",
+   "paras": [
+    "14(v)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The period of TC, reckoned from the date of shipment, shall be up to three years for import of capital goods."
+  },
+  {
+   "title": "Stay within the all-in-cost ceiling",
+   "plain": "The total cost of a rupee trade credit can be at most the benchmark rate plus 250 basis points a year. For a new foreign currency trade credit it is the benchmark rate plus 300 basis points.",
+   "paras": [
+    "14(vi)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Benchmark rate plus 250 bps spread."
+  },
+  {
+   "title": "Have a Board approved risk management policy",
+   "plain": "An entity raising foreign currency trade credit must follow any hedging rules of its own regulator and have a Board approved risk management policy.",
+   "paras": [
+    "14(viii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Such entities shall have a board approved risk management policy."
+  },
+  {
+   "title": "Do not switch a rupee trade credit into foreign currency",
+   "plain": "A foreign currency trade credit can be moved to another foreign currency or to rupees, but a rupee trade credit cannot be changed into a foreign currency.",
+   "paras": [
+    "14(ix)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Change of currency from INR to any freely convertible foreign currency is not permitted."
+  },
+  {
+   "title": "Follow the SEZ Act for SEZ trade credits",
+   "plain": "Trade credit deals involving units or developers in a special economic zone, including a free trade and warehousing zone, must also follow the SEZ Act, 2005. The date ownership of the goods passes is the trade credit date.",
+   "paras": [
+    "15.1",
+    "15.2"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "TC transactions in respect of SEZs and DTAs as permitted above should also be in compliance with applicable provisions of SEZ Act, 2005 as amended from time to time."
+  },
+  {
+   "title": "Cap bank guarantees at the trade credit amount",
+   "plain": "An authorised dealer bank may give a guarantee to the overseas lender for the importer, for no more than the trade credit amount and for no longer than the allowed trade credit period.",
+   "paras": [
+    "16.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Bank guarantees may be given by the ADs, on behalf of the importer, in favour of overseas lender of TC not exceeding the amount of TC."
+  },
+  {
+   "title": "Do not issue letters of undertaking or comfort",
+   "plain": "Authorised dealer banks may not issue a letter of undertaking or a letter of comfort for trade credit for imports into India.",
+   "paras": [
+    "16.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Issuance of Letter of Undertaking (LoU) / Letter of Comfort (LoC) for Trade Credits for imports into India by AD Category -I banks is not permitted."
+  },
+  {
+   "title": "Get a no objection certificate before allowing a charge",
+   "plain": "Before allowing a charge on the importer's assets for a trade credit, the bank checks that a no objection certificate has been taken from existing lenders in India where needed, and that the loan agreement has a security clause.",
+   "paras": [
+    "16.2"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "No objection certificate, wherever necessary, from the existing lenders in India has been obtained"
+  },
+  {
+   "title": "Keep the security co-terminus with the trade credit",
+   "plain": "Any charge or guarantee given as security must end when the underlying trade credit ends.",
+   "paras": [
+    "16.2"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "such arrangement is co-terminus with underlying TC"
+  },
+  {
+   "title": "Limit payments when a guarantee is invoked",
+   "plain": "If a corporate or personal guarantee is invoked, the total paid under it must not be more than what is due on the trade credit.",
+   "paras": [
+    "16.2"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In case of invocation, the total payments towards guarantee should not exceed the dues towards trade credit"
+  },
+  {
+   "title": "File the monthly Form TC statement",
+   "plain": "Send one consolidated Form TC each month covering drawal, use and repayment of trade credits approved by all branches, to RBI's Department of Economic Policy and Research, so it reaches by the 10th of the next month. Give each trade credit a unique number.",
+   "paras": [
+    "17.1"
+   ],
+   "due": "10th of the following month",
+   "priority": "High",
+   "quote": "AD Category I banks are required to furnish details of TCs like drawal, utilisation, and repayment of TC approved by all its branches, in a consolidated statement, during a month, in Form TC"
+  },
+  {
+   "title": "Report long suppliers' credit and delayed import dues",
+   "plain": "Also report suppliers' credit beyond 180 days, and any permissions given to settle delayed import dues under the import directions, in the same monthly statement.",
+   "paras": [
+    "17.1"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Suppliers’ credit beyond 180 days and up to one year/three years from the date of shipment for non-capital/capital goods respectively, should also be reported by the AD banks."
+  },
+  {
+   "title": "Make sure customers follow the trade credit rules",
+   "plain": "The importer is mainly responsible, but the authorised dealer bank is also expected to check that its customers follow the trade credit rules and FEMA. Any document can be used to check the trade credit arrangement.",
+   "paras": [
+    "18"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "the ADs are also expected to ensure compliance with applicable parameters of the trade credit policy / provisions of Foreign Exchange Management Act, 1999 by their constituents."
+  },
+  {
+   "title": "Prevent double financing in SEZ deals",
+   "plain": "The bank must make sure there is no double financing on trade credits between units or developers within or across special economic zones.",
+   "paras": [
+    "18"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "ADs should ensure that there is no double financing on account of these transactions"
+  },
+  {
+   "title": "Check the period for non-capital goods",
+   "plain": "For non-capital goods, the bank checks that the trade credit period is the lower of the operating cycle or one year, or three years for shipyards and shipbuilders.",
+   "paras": [
+    "18"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "ADs should also ensure that for import of non-capital goods, the period of TC, as applicable, is lower of operating cycle or one year (three years for shipyards / shipbuilders)."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under sections 10(4) and 11(1) of the Foreign Exchange Management Act, 1999, so failing to follow them can lead to action under that Act. They do not set out a separate penalty.",
+   "paras": [
+    "Introduction"
+   ]
+  }
+ ]
+}

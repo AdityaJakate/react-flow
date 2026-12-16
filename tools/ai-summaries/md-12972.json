@@ -1,0 +1,627 @@
+{
+ "code": "md-12972",
+ "summary": [
+  "These directions set how All India Financial Institutions spot, report and resolve stressed loans, and how they treat restructured, settled and written-off accounts.",
+  "Stress must be flagged on the day of default as SMA-0, SMA-1 or SMA-2, reported monthly to CRILC for borrowers of ₹5 crore and above, and reported weekly every Friday.",
+  "Lenders review a defaulted account jointly within 30 days, sign an inter-creditor agreement and implement a resolution plan within 180 days, or hold extra provisions of 20% and then 35%.",
+  "A restructured standard account drops to NPA at once and can be upgraded only after satisfactory performance, with an investment grade rating for exposures of ₹100 crore and above.",
+  "Compromise settlements and technical write-offs need a Board policy, approval one level above the sanctioning authority, quarterly reporting and a cooling period of at least 12 months.",
+  "Project loans can keep their standard status after a deferment of the start of commercial operations within set limits, with extra provisions for each quarter of delay.",
+  "There are rules for calamity relief, government debt relief schemes, immovable assets taken over from borrowers, and instruments received in a restructuring."
+ ],
+ "whatChanged": "Updated as on October 1, 2026. From July 1, 2026, an amendment of April 29, 2026 adds a chapter for resolving loans of borrowers hit by a declared natural calamity or riots. From October 1, 2026, an amendment of July 16, 2026 adds rules for taking over, valuing and selling immovable assets from defaulting borrowers.",
+ "obligations": [
+  {
+   "title": "Have a Board policy for stressed assets",
+   "plain": "Adopt a Board-approved policy for resolving stressed loans, with timelines and clear signs of financial difficulty, both numbers and judgement based.",
+   "paras": [
+    "7"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An AIFI shall put in place Board-approved policies for resolution of stressed assets, including the timelines for resolution as well as detailed policies on various signs of financial difficulty"
+  },
+  {
+   "title": "Add ratios to the signs of difficulty",
+   "plain": "Back up RBI's indicative list of warning signs with your own financial ratios and operating measures.",
+   "paras": [
+    "9"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An AIFI shall complement the above list of non-exhaustive enumeration of financial difficulty indicators with key financial ratios and operational parameters which may include quantitative and qualitative aspects."
+  },
+  {
+   "title": "Have a policy for settlements and write-offs",
+   "plain": "Adopt a Board-approved policy for compromise settlements and technical write-offs, covering the process, staff accountability, permitted sacrifice and how security is valued.",
+   "paras": [
+    "10"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An AIFI shall put in place Board-approved policies for undertaking compromise settlements with the borrowers as well as for technical write-offs"
+  },
+  {
+   "title": "Approve settlements one level higher",
+   "plain": "Settlements and write-offs must be approved by an authority at least one level above the one that sanctioned the loan.",
+   "paras": [
+    "10(5)(i)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "delegation of power for such approvals rests with an authority (individual or committee, as the case may be) which is at least one level higher in hierarchy than the authority vested with power to sanction the credit / investment exposure."
+  },
+  {
+   "title": "Keep the sanctioning official out",
+   "plain": "Anyone who helped sanction a loan cannot take part in approving its settlement.",
+   "paras": [
+    "10(5)(i)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Provided that any official who was part of sanctioning the loan (as individual or part of a committee) shall not be part of the approving the proposal for compromise settlement of the same loan account, in any capacity."
+  },
+  {
+   "title": "Board approval for fraud settlements",
+   "plain": "Every settlement with a borrower classified as fraud or wilful defaulter needs Board approval.",
+   "paras": [
+    "10(5)(ii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "proposals for compromise settlements in respect of borrowers classified as fraud or wilful defaulter, as permitted in terms of paragraphs 83 to 98, shall require approval of the Board in all cases."
+  },
+  {
+   "title": "Have a policy on derivative instalments",
+   "plain": "Adopt a Board policy for letting clients pay the settled mark-to-market value of terminated derivatives in instalments.",
+   "paras": [
+    "11"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An AIFI shall put in place Board approved policy for permitting payment in instalments of the crystallized Mark to Market (MTM) value of partially or fully terminated derivative contracts in terms of paragraphs 42 and 43."
+  },
+  {
+   "title": "Cover calamity relief in the policy",
+   "plain": "Add calamity relief to the Board policy: principles for relief by borrower type, the possible relief measures and who decides them.",
+   "paras": [
+    "12A"
+   ],
+   "due": "From July 1, 2026",
+   "priority": "Medium",
+   "quote": "the objective principles for the terms of relief to be granted to various borrower / loan categories."
+  },
+  {
+   "title": "Cover taken-over assets in the policy",
+   "plain": "Add rules on taking over and selling immovable assets from borrowers: a limit as a share of total assets, eligibility, approvals and a disposal period of no more than seven years.",
+   "paras": [
+    "12B"
+   ],
+   "due": "From October 1, 2026",
+   "priority": "Medium",
+   "quote": "Such provisions shall specify inter-alia the limit on SNFAs as a share of total assets, eligibility criteria, delegation matrix, recovery efforts to be explored before acquisition and maximum period for disposal not exceeding seven years."
+  },
+  {
+   "title": "Flag stress as SMA on default",
+   "plain": "Classify a loan as SMA-0, SMA-1 or SMA-2 as soon as any amount is overdue, for all loans of any size except crop-season farm loans.",
+   "paras": [
+    "13",
+    "14"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An AIFI shall recognise incipient stress in loan accounts, immediately on default, by classifying such assets as special mention accounts (SMA)"
+  },
+  {
+   "title": "Report large borrowers to CRILC monthly",
+   "plain": "Report credit information, including SMA status, to CRILC every month for borrowers with ₹5 crore or more of exposure.",
+   "paras": [
+    "15"
+   ],
+   "due": "Monthly",
+   "priority": "High",
+   "quote": "An AIFI shall report credit information, including classification of an account as SMA, to Central Repository of Information on Large Credits (CRILC), on all borrowers having aggregate exposure of ₹5 crore and above with them, on a monthly basis."
+  },
+  {
+   "title": "Send the weekly default report",
+   "plain": "Report defaults by borrowers with ₹5 crore or more of exposure by close of business every Friday, or the working day before if Friday is a holiday.",
+   "paras": [
+    "16"
+   ],
+   "due": "Every Friday",
+   "priority": "High",
+   "quote": "An AIFI shall submit a weekly report of instances of default by all borrowers (with aggregate exposure of ₹5 crore and above) by close of business on every Friday, or the preceding working day if Friday happens to be a holiday."
+  },
+  {
+   "title": "Report to information utilities",
+   "plain": "Follow the insolvency law rules on sending financial information to information utilities, with systems to make sure it happens.",
+   "paras": [
+    "17"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An AIFI shall adhere to the relevant provisions on submission of financial information to information utilities of Insolvency and Bankruptcy Code, 2016"
+  },
+  {
+   "title": "Review a defaulted account jointly",
+   "plain": "Once a borrower defaults with any specified lender, review the account jointly with the other lenders within the 30-day review period and agree a resolution strategy.",
+   "paras": [
+    "4(13)",
+    "20",
+    "21"
+   ],
+   "due": "Within 30 days of default",
+   "priority": "High",
+   "quote": "the specified lenders shall jointly undertake a prima facie review of the borrower account within the Review Period."
+  },
+  {
+   "title": "Sign an inter-creditor agreement",
+   "plain": "Where a resolution plan will be implemented, all specified lenders must sign an inter-creditor agreement within the review period.",
+   "paras": [
+    "24"
+   ],
+   "due": "Within the review period",
+   "priority": "High",
+   "quote": "all specified lenders, shall enter into an inter-creditor agreement, during the Review Period"
+  },
+  {
+   "title": "Follow the 75% and 60% voting rule",
+   "plain": "Decisions backed by lenders holding 75% of the debt by value and 60% by number bind all signatories, and dissenting lenders must get at least liquidation value.",
+   "paras": [
+    "25"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "any decision agreed by signatories representing 75 per cent by value of total outstanding credit facilities (fund based as well non-fund based) and 60 per cent of signatories by number shall be binding upon all the signatories"
+  },
+  {
+   "title": "Document every resolution plan",
+   "plain": "Write down the resolution plan even when no terms change.",
+   "paras": [
+    "28"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The resolution plan shall be clearly documented by the AIFI (even if there is no change in any terms and conditions)."
+  },
+  {
+   "title": "Get independent credit evaluation",
+   "plain": "Plans with restructuring or a change in ownership at ₹100 crore and above need one evaluation by an authorised rating agency, two at ₹500 crore and above, and every opinion must be RP4 or better.",
+   "paras": [
+    "29",
+    "31",
+    "32",
+    "33"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Only such resolution plans which receive a credit opinion of RP4 or better for the residual debt from one or two credit rating agencies, as the case may be, shall be considered for implementation."
+  },
+  {
+   "title": "Lenders hire and pay the raters",
+   "plain": "The lenders, not the borrower, engage the rating agencies for independent credit evaluation and pay their fees.",
+   "paras": [
+    "34"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The credit rating agencies shall be directly engaged by the specified lenders for the purpose of independent credit evaluation and the payment of fee for such assignments shall be made by the specified lenders."
+  },
+  {
+   "title": "Implement the plan within 180 days",
+   "plain": "For exposures above the threshold, implement the resolution plan within 180 days from the end of the review period.",
+   "paras": [
+    "38",
+    "39"
+   ],
+   "due": "Within 180 days of the review period",
+   "priority": "High",
+   "quote": "resolution plan shall be implemented within 180 days from the end of Review Period"
+  },
+  {
+   "title": "Restructure derivatives at market rates",
+   "plain": "Treat any change to a derivative contract as restructuring, settle the change in mark-to-market value in cash and use current market rates.",
+   "paras": [
+    "41"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The restructuring of the derivative contract shall be carried out at prevalent market rates, and not on the basis of off-market rates."
+  },
+  {
+   "title": "Allow MTM instalments only when safe",
+   "plain": "Let a client pay settled mark-to-market value in instalments only when repayment is reasonably certain, before contract maturity and at least quarterly.",
+   "paras": [
+    "43"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An AIFI shall permit repayment in instalments only if there is a reasonable certainty of repayment by the client."
+  },
+  {
+   "title": "Make extra provisions for late plans",
+   "plain": "If a viable plan is not implemented in 180 days, hold an extra 20% provision, and 15% more after 365 days, capped at 100% of the outstanding.",
+   "paras": [
+    "44",
+    "45",
+    "46"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The additional specific provisions shall be made over and above the higher of the following, subject to the total provisions held being capped at 100 per cent of total outstanding"
+  },
+  {
+   "title": "Downgrade on restructuring",
+   "plain": "A standard account becomes sub-standard as soon as it is restructured, and an NPA keeps its category.",
+   "paras": [
+    "49",
+    "50"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "shall be immediately downgraded as non-performing assets"
+  },
+  {
+   "title": "Upgrade only after good performance",
+   "plain": "Upgrade a restructured account only after it performs well during the monitoring period, and for ₹100 crore and above only with an investment grade rating.",
+   "paras": [
+    "55",
+    "56"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "the credit facilities of the borrower shall also be rated as investment grade (BBB- or better), at the time of upgrade, by credit rating agencies accredited by the Reserve Bank for the purpose of bank loan ratings."
+  },
+  {
+   "title": "Add 15% when a plan fails",
+   "plain": "Hold an extra 15% provision when a restructured account fails during the monitoring period or defaults again before the specified period ends.",
+   "paras": [
+    "60"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An AIFI shall make additional specific provision of 15 per cent for an account referred to in paragraphs 57 and 58 at the end of the Review Period."
+  },
+  {
+   "title": "Book restructured NPA interest on cash",
+   "plain": "Recognise interest on restructured standard accounts as it accrues, but on restructured NPAs only when received.",
+   "paras": [
+    "70",
+    "71"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Interest income in respect of restructured accounts classified as 'standard assets' may be recognized on accrual basis and that in respect of the restructured accounts classified as 'non-performing assets' shall be recognised on cash basis."
+  },
+  {
+   "title": "Check the new owner",
+   "plain": "Before treating a change in ownership as standard, check that the acquirer is not barred under section 29A of the insolvency law and is not linked to the old promoters.",
+   "paras": [
+    "73"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The AIFI shall conduct necessary due diligence in this regard and clearly establish that the acquirer is not a person disqualified in terms of Section 29A of the Insolvency and Bankruptcy Code, 2016."
+  },
+  {
+   "title": "Do not restructure fraud accounts",
+   "plain": "Borrowers who committed fraud or wilful default, and entities linked to a wilful defaulter, cannot be restructured, unless new promoters fully replace the old ones.",
+   "paras": [
+    "80",
+    "81"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Borrowers who have committed frauds/ malfeasance/ wilful default as well as any entity with which a wilful defaulter is associated shall remain ineligible for restructuring."
+  },
+  {
+   "title": "Report settlements upward quarterly",
+   "plain": "Report settlements and write-offs to the next higher authority at least every quarter, and those approved by the MD and CEO or a Board committee to the Board.",
+   "paras": [
+    "90"
+   ],
+   "due": "Quarterly",
+   "priority": "Medium",
+   "quote": "There shall be a reporting mechanism to the next higher authority, at least on a quarterly basis, with respect to compromise settlements and technical write offs approved by a particular authority."
+  },
+  {
+   "title": "Set a reporting format for settlements",
+   "plain": "The Board must set a format covering trends, fraud and wilful default cases, groupings by amount and approver, and recovery from written-off accounts.",
+   "paras": [
+    "91"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The Board shall mandate a suitable reporting format so as to ensure adequate coverage of the following aspects at the minimum"
+  },
+  {
+   "title": "Apply a cooling period after settlement",
+   "plain": "Wait at least 12 months, or longer under the Board policy, before lending again to a borrower who settled, except farm credit where the policy decides.",
+   "paras": [
+    "92",
+    "93"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Provided that the cooling period in respect of exposures other than farm credit exposures shall be subject to a floor of 12 months"
+  },
+  {
+   "title": "Get a consent decree for court cases",
+   "plain": "Where recovery proceedings are pending in a court or tribunal, a settlement needs a consent decree from it.",
+   "paras": [
+    "97"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Wherever an AIFI had commenced recovery proceedings under a judicial forum and the same is pending before such judicial forum, any settlement arrived at with the borrower shall be subject to obtaining a consent decree from the concerned judicial authorities."
+  },
+  {
+   "title": "Keep to Lok Adalat limits",
+   "plain": "Refer cases up to ₹20 lakh to Lok Adalats run by civil courts. Lok Adalats run by debt recovery tribunals can take cases of ₹10 lakh and above.",
+   "paras": [
+    "98"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The monetary ceiling of the cases to be referred to the Lok Adalats, organised by Civil Courts shall be ₹20 lakh."
+  },
+  {
+   "title": "Watch projects for early stress",
+   "plain": "Monitor projects under construction and start a resolution plan well before trouble.",
+   "paras": [
+    "101",
+    "102"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An AIFI shall monitor the performance of the project and any buildup of stress on an ongoing basis and shall be expected to initiate a resolution plan well in advance."
+  },
+  {
+   "title": "Tell the consortium about credit events",
+   "plain": "Report a credit event on a project to CRILC and to every other member of the consortium.",
+   "paras": [
+    "103",
+    "104"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An AIFI, which is part of a consortium / multiple lending arrangement shall also report occurrence of such credit event to all other members of the consortium / multiple lending arrangement."
+  },
+  {
+   "title": "Downgrade if a project plan fails",
+   "plain": "If a plan that defers the start of commercial operations is not implemented as required, downgrade the project loan to NPA at once.",
+   "paras": [
+    "108",
+    "110",
+    "111"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "If a resolution plan involving change in DCCO is not successfully implemented in terms of paragraphs 108 and/ or 110, then the account shall be downgraded to NPA immediately."
+  },
+  {
+   "title": "Provide for each quarter of delay",
+   "plain": "For a standard project loan whose start date was deferred, hold an extra 0.375% for infrastructure or 0.5625% for other projects for each quarter of delay.",
+   "paras": [
+    "115",
+    "116"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "an AIFI shall maintain additional specific provisions of 0.375 per cent for infrastructure project loans and 0.5625 per cent for non-infrastructure project loans (including CRE and CRE-RH), for each quarter of deferment"
+  },
+  {
+   "title": "Invoke calamity relief within 45 days",
+   "plain": "Start calamity resolution within 45 days of the calamity being declared and implement it within 135 days.",
+   "paras": [
+    "119M"
+   ],
+   "due": "From July 1, 2026",
+   "priority": "High",
+   "quote": "Resolution under this Chapter shall be invoked no later than 45 days from the date of the declaration of calamity and shall be implemented within 135 days from the date of the declaration."
+  },
+  {
+   "title": "Let borrowers opt out of relief",
+   "plain": "When relief starts without a request from the borrower, tell the borrower and let them opt out until day 135.",
+   "paras": [
+    "119N"
+   ],
+   "due": "From July 1, 2026",
+   "priority": "Medium",
+   "quote": "Provided that, in such cases of deemed invocation, a AIFI shall communicate the same to the borrower, and shall also make available the option for the borrower to opt out of the resolution plan at any point till the end of 135 days from the date of declaration of calamity."
+  },
+  {
+   "title": "Pass on government interest benefits",
+   "plain": "Give eligible borrowers every interest subvention and prompt repayment benefit the government announces, and count government relief already given.",
+   "paras": [
+    "119S",
+    "119T"
+   ],
+   "due": "From July 1, 2026",
+   "priority": "Medium",
+   "quote": "Interest Subvention / Prompt Repayment Incentive benefits as notified by the Government from time to time shall be made available to the eligible categories of borrowers without any exception."
+  },
+  {
+   "title": "Upload calamity relief data half-yearly",
+   "plain": "Upload relief data on the CIMS portal within 30 days after each half-year ending September 30 and March 31, or a NIL statement if no relief was given.",
+   "paras": [
+    "119W",
+    "119X"
+   ],
+   "due": "Within 30 days of each half-year",
+   "priority": "Medium",
+   "quote": "AIFI shall upload the data on relief measures on a half-yearly basis within 30 days from the end of the half-year (September 30th and March 31st of every year) on the CIMS portal."
+  },
+  {
+   "title": "Work out dues under debt relief schemes",
+   "plain": "Before a government debt relief scheme, work out what each covered borrower will owe, including interest, so the government can plan its share.",
+   "paras": [
+    "122",
+    "123"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An AIFI shall clearly determine the eventual outstanding that may crystallise in their books in respect of the borrowers proposed to be covered under the DRS"
+  },
+  {
+   "title": "Explain debt relief terms to borrowers",
+   "plain": "When taking a borrower's consent for a debt relief scheme, explain its terms, the cooling period and the effect on their credit score.",
+   "paras": [
+    "124"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The terms and conditions of the scheme as well as the prudential aspects, including cooling period for extending fresh credit, impact on credit score etc., shall be clearly communicated to the borrowers at the time of obtaining explicit consent from the borrower for availing benefits under a proposed DRS."
+  },
+  {
+   "title": "Keep the debt on the borrower",
+   "plain": "Do not book a claim on the government under a debt relief scheme. The loan stays with the borrower until the money arrives.",
+   "paras": [
+    "130",
+    "131"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "There shall not be creation of any receivable against the Government on account of the DRS and the exposure shall continue to be on the borrower till receipt of funds by the AIFI."
+  },
+  {
+   "title": "Follow up old government dues",
+   "plain": "Hold a 100% provision on dues from older relief schemes pending with a government for over 90 days, and follow up for payment.",
+   "paras": [
+    "134",
+    "135"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An AIFI shall take necessary action and actively follow up with the respective Governments for settlement of dues referred to in paragraph 134."
+  },
+  {
+   "title": "Bring old taken-over assets in line",
+   "plain": "Bring immovable assets taken over from borrowers and held on September 30, 2026 in line with the new rules.",
+   "paras": [
+    "135B"
+   ],
+   "due": "By September 30, 2027",
+   "priority": "High",
+   "quote": "In respect of any SNFA outstanding in the books of an AIFI as on September 30, 2026 ('Legacy SNFAs'), compliance with these Directions shall be achieved latest by September 30, 2027."
+  },
+  {
+   "title": "Take over assets only from NPA borrowers",
+   "plain": "Take an immovable asset from a borrower only when its loan is non-performing.",
+   "paras": [
+    "135D"
+   ],
+   "due": "From October 1, 2026",
+   "priority": "Medium",
+   "quote": "SNFA shall be acquired only in cases where an AIFI's exposures to a borrower is classified as non-performing."
+  },
+  {
+   "title": "Value taken-over assets carefully",
+   "plain": "Record a taken-over asset at the lower of the loan's net book value or a distress sale value from at least two independent valuers.",
+   "paras": [
+    "135G"
+   ],
+   "due": "From October 1, 2026",
+   "priority": "Medium",
+   "quote": "Upon acquisition, SNFA shall be recorded in the balance sheet at the lower of the net book value (NBV) of the extinguished exposure or the distress sale value of the SNFA arrived by at least two independent external valuers."
+  },
+  {
+   "title": "Sell taken-over assets within 7 years",
+   "plain": "Sell a taken-over asset within the policy period, at most seven years, by public auction where possible.",
+   "paras": [
+    "135J",
+    "135K"
+   ],
+   "due": "From October 1, 2026",
+   "priority": "High",
+   "quote": "An AIFI shall dispose of the SNFA within the maximum period of disposal as envisaged in the AIFI's policy, subject to a maximum period of seven years."
+  },
+  {
+   "title": "Never sell back to the borrower",
+   "plain": "Do not sell a taken-over asset back to the borrower or its related parties, even after it is put to own use.",
+   "paras": [
+    "135L"
+   ],
+   "due": "From October 1, 2026",
+   "priority": "High",
+   "quote": "A SNFA shall not be sold back to the borrower or its related parties."
+  },
+  {
+   "title": "Keep taken-over assets out of NPA figures",
+   "plain": "Show taken-over assets under their own balance sheet head, outside NPA and stress figures, and report them on the CIMS portal.",
+   "paras": [
+    "135N",
+    "135O"
+   ],
+   "due": "From October 1, 2026",
+   "priority": "Medium",
+   "quote": "SNFAs shall not be included in the total stock of residual exposure / Gross NPA / Net NPA / Stressed exposures / Provisioning Coverage Ratio."
+  },
+  {
+   "title": "Classify new instruments like the loan",
+   "plain": "Instruments received in a restructuring take the same asset category as the restructured loan and move with it.",
+   "paras": [
+    "137",
+    "138"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The Funded Interest Term Loan (FITL) / debt / equity instruments created by conversion of principal / unpaid interest, as the case may be, shall be placed in the same asset classification category by an AIFI in which the restructured advance has been classified."
+  },
+  {
+   "title": "Park unrealised interest separately",
+   "plain": "Credit unrealised income from instruments received in a restructuring to a sundry liabilities account until it is realised.",
+   "paras": [
+    "149",
+    "150"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The unrealised income represented by FITL / Debt or equity instrument should have a corresponding credit in an account styled as ‘Sundry Liabilities Account (Interest Capitalization)’."
+  },
+  {
+   "title": "Report debt to equity conversions monthly",
+   "plain": "Report shares acquired by converting debt to RBI's Department of Supervision every month, and disclose them in the notes to accounts.",
+   "paras": [
+    "153"
+   ],
+   "due": "Monthly",
+   "priority": "Medium",
+   "quote": "such acquisition shall require reporting to Department of Supervision, Reserve Bank of India, CO every month along with the regular DBS Return on Asset Quality and disclosure by the AIFI in the Notes to Accounts in Annual Financial Statements."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under Chapter IIIB of the RBI Act, 1934, so failing to follow them can lead to action under that Act. They do not set out a separate penalty.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "Any step to hide the real status of accounts or to evergreen stressed loans faces stringent supervisory or enforcement action, including higher provisions on those accounts and monetary penalties.",
+   "paras": [
+    "19"
+   ]
+  },
+  {
+   "text": "A viable resolution plan not implemented within 180 days of the review period needs an extra 20% provision, rising to 35% after 365 days, until the plan is implemented or the dues are recovered.",
+   "paras": [
+    "44",
+    "46",
+    "47"
+   ]
+  },
+  {
+   "text": "Dues from relief schemes announced before December 31, 2024 that are pending with a government for more than 90 days need a 100% provision.",
+   "paras": [
+    "134"
+   ]
+  },
+  {
+   "text": "Penalties and proceedings for breaches of the repealed instructions still stand.",
+   "paras": [
+    "159"
+   ]
+  }
+ ]
+}

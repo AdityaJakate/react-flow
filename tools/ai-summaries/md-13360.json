@@ -1,0 +1,350 @@
+{
+ "code": "md-13360",
+ "summary": [
+  "This direction sets the incentives RBI pays banks for currency chests and for exchanging and distributing notes and coins, and the penalties for poor customer service, ATM cash-outs and currency chest lapses.",
+  "Incentives cover chests in the North-East and hilly parts of Jammu and Kashmir and Ladakh, soiled note exchange, mutilated note adjudication and coin distribution, claimed by invoice to RBI.",
+  "Branches face a ₹10,000 penalty for each lapse in exchange service, rising to ₹5 lakh for more than five lapses in a year, and ₹10,000 for each counterfeit note paid out.",
+  "An ATM out of cash for more than ten hours in a month costs ₹10,000, and banks and ATM operators must send RBI an audited monthly cash-out statement.",
+  "Currency chests must report every transaction on the CyM-CC portal by 7 pm the same day; late or wrong reports draw penal interest at Bank Rate plus 2%, and some reporting errors a flat ₹50,000.",
+  "Shortages, counterfeit and mutilated notes in chest balances and soiled note remittances are recovered with penalties per piece or as a share of their value.",
+  "Appeals go to the Regional Office within one month, and grounds such as new staff or clerical errors are not accepted."
+ ],
+ "whatChanged": "Updated on May 27, 2026. RBI's page does not show the earlier version, so the change is not listed here.",
+ "obligations": [
+  {
+   "title": "Claim incentives by invoice",
+   "plain": "Currency chest banks claim incentives by raising an invoice to RBI.",
+   "paras": [
+    "Ch II 2.3"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The CC holding banks shall raise invoice to RBI for claiming incentives."
+  },
+  {
+   "title": "Pass incentives to linked branches",
+   "plain": "Share incentives with linked branches pro rata for the notes and coins they handled.",
+   "paras": [
+    "Ch II 2.4"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The CC branch shall pass on the incentive to the linked branches for the soiled notes deposited/ coins distributed/ mutilated notes adjudicated by them on pro-rata basis."
+  },
+  {
+   "title": "Issue coins over the counter",
+   "plain": "Give coins to any member of the public when you have stock.",
+   "paras": [
+    "Ch III 1.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "a) Non-issue of coins over the counter to any member of public despite having stock."
+  },
+  {
+   "title": "Accept low-value notes",
+   "plain": "Accept notes of ₹50 and below from the public and linked branches for exchange or deposit.",
+   "paras": [
+    "Ch III 1.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "b) Non acceptance of lower denomination notes (i.e. denomination of ₹50 and below) tendered by members of public and linked bank branches for exchange/ deposit."
+  },
+  {
+   "title": "Keep counterfeit notes out of payouts",
+   "plain": "Do not pay out counterfeit notes through ATMs or counters, and impound any you detect.",
+   "paras": [
+    "Ch III 1.2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Counterfeit notes detected in ATM dispensations / disbursement over the counter or wilful non-impounding of counterfeit notes detected at the banks."
+  },
+  {
+   "title": "Monitor and refill ATM cash",
+   "plain": "Strengthen systems to watch cash in ATMs and refill them in time to avoid cash-outs.",
+   "paras": [
+    "Ch III"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Banks / White Label ATM Operators (WLAOs) shall strengthen their systems/ mechanisms to monitor availability of cash in ATMs and ensure timely replenishment to avoid cash-outs."
+  },
+  {
+   "title": "Report ATM cash-out downtime",
+   "plain": "Send RBI's Issue Office a system statement of ATM downtime due to cash-outs, for ATMs out of cash over 10 hours in a month.",
+   "paras": [
+    "Ch III 2.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "For this purpose, banks/WLAOs shall submit system generated statement on downtime of ATMs due to non-replenishment of cash to the IO of RBI under whose jurisdiction these ATMs are located."
+  },
+  {
+   "title": "Submit audited cash-out statements monthly",
+   "plain": "Submit the audited cash-out statement every month by the end of the next month.",
+   "paras": [
+    "Ch III 2.1"
+   ],
+   "due": "By the end of the following month",
+   "priority": "High",
+   "quote": "The duly audited such statements shall be submitted every month by end of the ensuing month."
+  },
+  {
+   "title": "Keep CCTV working in chests",
+   "plain": "Keep chest CCTV working and preserve recordings for the required period.",
+   "paras": [
+    "Ch III 3.5"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "a) Non-functioning of CCTV, non-compliance with rules/ guidelines pertaining to CCTV recording preservation period, and related issues"
+  },
+  {
+   "title": "Keep branch cash out of the chest vault",
+   "plain": "Do not keep branch cash or documents in the chest strong room.",
+   "paras": [
+    "Ch III 3.5"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "b) Branch cash/ documents kept in strong room (CC’s vault)"
+  },
+  {
+   "title": "Sort notes with machines",
+   "plain": "Use note sorting machines for notes of ₹100 and above and for remittances, and keep them updated.",
+   "paras": [
+    "Ch III 3.5"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "c) Non-utilisation of Note Sorting Machines (NSMs) for sorting of notes"
+  },
+  {
+   "title": "Verify chest balances by surprise",
+   "plain": "Check chest balances by surprise every two months by unconnected officials and every six months by the controlling office.",
+   "paras": [
+    "Ch III 3.5"
+   ],
+   "due": "Every two months and every six months",
+   "priority": "High",
+   "quote": "d) Non-conduct of surprise verification of CC balances - at (i) bimonthly intervals by officials unconnected with the operations of CC, and (ii) six-monthly intervals by officials from the Controlling Office"
+  },
+  {
+   "title": "Serve linked branches",
+   "plain": "Do not deny chest facilities to linked branches or branches of other banks.",
+   "paras": [
+    "Ch III 3.6"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "a) Denial of facilities/ services to linked branches/ of other banks."
+  },
+  {
+   "title": "Keep chest transactions to set amounts",
+   "plain": "Deposit into or withdraw from a chest at least ₹50,000, then in multiples of ₹10,000.",
+   "paras": [
+    "Ch IV 1.1"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The minimum amount of deposit into / withdrawal from CC shall be ₹50,000/-and thereafter, in multiples of ₹10,000/-."
+  },
+  {
+   "title": "Report chest transactions by 7 pm",
+   "plain": "Report every chest transaction on the CyM-CC portal by 7 pm the same day.",
+   "paras": [
+    "Ch IV 1.2"
+   ],
+   "due": "Same day by 7 pm",
+   "priority": "High",
+   "quote": "The CCs shall invariably report all transactions through CyM-CC portal on the same day by 7 pm."
+  },
+  {
+   "title": "Report on local holidays",
+   "plain": "On a local holiday when the portal is up, report the day's transactions by 7 pm.",
+   "paras": [
+    "Ch IV 1.3"
+   ],
+   "due": "Same day by 7 pm",
+   "priority": "Medium",
+   "quote": "In case CyM CC portal is available on the day a specific CC is permitted to operate (i.e. on a local holiday), the CC shall report the transactions in CyM on the same day by 7 PM."
+  },
+  {
+   "title": "Email totals when the portal is closed",
+   "plain": "When the portal is closed, email the Issue Office the day's totals and closing balance by 7 pm and enter them in CyM the next working day.",
+   "paras": [
+    "Ch IV 1.3"
+   ],
+   "due": "By 7 pm, then next working day",
+   "priority": "Medium",
+   "quote": "the CC shall report denomination-wise consolidated deposit and/ or withdrawal amount and denomination-wise chest closing balance of the day by 7 pm to the concerned Issue Office of RBI by e-mail and report day’s transactions in CyM on the next working day."
+  },
+  {
+   "title": "Record user switches",
+   "plain": "Keep records of any switch of CyM user rights between chests for audit.",
+   "paras": [
+    "Ch IV 1.4"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Proper record of such authorisations shall be maintained for audit purposes."
+  },
+  {
+   "title": "Cover CyM access in the BCP",
+   "plain": "Include CyM user switching in the chest business continuity plan.",
+   "paras": [
+    "Ch IV 1.4"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "CC holding banks are advised to include this aspect in their CC Business Continuity Plan (BCP)."
+  },
+  {
+   "title": "Do not report RBI remittances as deposits",
+   "plain": "Do not report fresh or reissuable notes from RBI or presses as deposits.",
+   "paras": [
+    "Ch IV 2.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Particular care shall be taken to ensure that remittances of fresh / re-issuable notes sent to CCs from RBI / Note Printing Presses are not reported as ‘deposit’ transactions."
+  },
+  {
+   "title": "Count only eligible cash in balances",
+   "plain": "Include in chest balances only cash held by the joint custodians and freely available to them.",
+   "paras": [
+    "Ch IV 2.2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Only cash held in the custody of joint custodians and 'freely available' to them is eligible for inclusion in the chest balances."
+  },
+  {
+   "title": "Do not report remittances as withdrawals",
+   "plain": "Do not show soiled note remittances to RBI as withdrawals.",
+   "paras": [
+    "Ch IV 3.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Soiled note remittances sent to RBI shall not be shown as withdrawal by CCs and in case of such reporting penalty shall be levied."
+  },
+  {
+   "title": "Report diversions in the module",
+   "plain": "Report all chest diversions through the Diversion Module of the CyM-CC portal.",
+   "paras": [
+    "Ch IV 3.2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "All CC diversions (both between CCs of the same bank and between CCs of different banks) have to be reported through the ‘Diversion Module’ of CyM-CC Portal."
+  },
+  {
+   "title": "Enter and acknowledge diversions",
+   "plain": "The sending chest enters the diversion and the receiving chest acknowledges it.",
+   "paras": [
+    "Ch IV 3.2"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The CC sending the diversion should initiate the entry and the receiving CC should acknowledge the same."
+  },
+  {
+   "title": "Appeal within one month",
+   "plain": "Appeal a penalty to the Regional Office through the controlling office within one month of the debit.",
+   "paras": [
+    "Ch V 2"
+   ],
+   "due": "Within one month of the debit or penalty",
+   "priority": "Medium",
+   "quote": "Appeal against the decision of the Competent Authority may be made by the Controlling Office of the CC / bank branch to the Regional Director / Chief General Manage-r / Officer-in-Charge of the Regional Office concerned, within one month from the date of debit / imposition of penalty"
+  },
+  {
+   "title": "Seek waivers on the portal in time",
+   "plain": "Apply for any waiver on the CyM-CC portal within the set time; non-chest banks apply by email.",
+   "paras": [
+    "Ch V 3.3"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Any penalty/ penal interest waiver request shall be considered, only if the application for the same is made in the CyM-CC portal within the prescribed timelines."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "₹10,000 for each lapse in exchange service, such as refusing coins, low-value notes or soiled and mutilated notes; ₹5 lakh if a branch has more than five lapses in a calendar year, and the penalty is made public.",
+   "paras": [
+    "Ch III 1.1"
+   ]
+  },
+  {
+   "text": "₹10,000 for each instance of counterfeit notes paid out through ATMs or counters, or not impounded, also for ATM operators.",
+   "paras": [
+    "Ch III 1.2"
+   ]
+  },
+  {
+   "text": "A flat ₹10,000 for each ATM out of cash for more than ten hours in a month, also for ATM operators.",
+   "paras": [
+    "Ch III 2.1"
+   ]
+  },
+  {
+   "text": "Shortages in remittances and chest balances: the loss is recovered plus ₹50 a piece for notes up to ₹50, and the face value a piece for ₹100 notes and above and for coins.",
+   "paras": [
+    "Ch III 3.1"
+   ]
+  },
+  {
+   "text": "Counterfeit notes in soiled note remittances: the value is recovered, plus 50% of it for ₹50 notes and 100%, 150% or 200% for ₹100 and above, by counterfeit rate.",
+   "paras": [
+    "Ch III 3.2"
+   ]
+  },
+  {
+   "text": "Counterfeit notes found in a chest balance: the value is recovered, plus 50% of it for ₹50 notes and 200% for ₹100 and above.",
+   "paras": [
+    "Ch III 3.3"
+   ]
+  },
+  {
+   "text": "Mutilated notes in remittances and chest balances: ₹50 a piece plus the loss.",
+   "paras": [
+    "Ch III 3.4"
+   ]
+  },
+  {
+   "text": "Chest operating lapses such as CCTV, vault use, sorting machines or surprise checks: ₹5,000 each, ₹10,000 if repeated.",
+   "paras": [
+    "Ch III 3.5"
+   ]
+  },
+  {
+   "text": "Breaking the chest agreement with RBI: ₹10,000 each, ₹5 lakh for more than five instances, and the penalty is made public.",
+   "paras": [
+    "Ch III 3.6"
+   ]
+  },
+  {
+   "text": "Late or wrong chest reporting: penal interest at Bank Rate plus 2% on the amount due for the period of delay.",
+   "paras": [
+    "Ch IV 2"
+   ]
+  },
+  {
+   "text": "Reporting remittances as withdrawals, diversions as deposits or withdrawals, or late reports with a net deposit: a flat ₹50,000.",
+   "paras": [
+    "Ch IV 3"
+   ]
+  },
+  {
+   "text": "Waivers are not given for wrong reporting, or on grounds such as new staff, clerical errors or no use of RBI funds.",
+   "paras": [
+    "Ch V 3.4",
+    "Ch V 3.5"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,849 @@
+{
+ "code": "md-13597",
+ "summary": [
+  "These directions set how an All India Financial Institution (EXIM Bank, NABARD, SIDBI, NHB and NaBFID) governs IT and protects itself against cyber threats. They cover Board oversight, IT and security risk management, baseline cyber controls, a Cyber Security Operations Centre and IS audit. They apply from July 31, 2026.",
+  "The Board approves IT, information security, cybersecurity and business continuity policies and reviews them every year. A Board IT Strategy Committee of at least three directors meets quarterly, alongside an IT Steering Committee and an Information Security Committee headed from risk management.",
+  "A Head of IT acts as the first line of defence. An independent CISO with no business targets and no reporting line to the Head of IT reports cyber risk to the Board or its committees at least every quarter.",
+  "Baseline controls include an asset inventory, data leak prevention, blocking unauthorised software and removable media, quick patching, secure networks and email with DMARC, MFA for privileged users, audit logs, strong cryptography and anti-phishing services.",
+  "Critical and customer-facing systems need VA every six months and PT every year, with closure reported quarterly. Red teaming is optional. DR drills run at least every six months for a full working day, and critical systems aim for near zero data loss.",
+  "Cyber incidents must be reported to RBI on DAKSH within six hours of detection. The institution needs a cyber crisis management plan, a 24x7 CSOC, vendor controls, staff, Board and customer awareness, and a risk-based IS audit."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Board approves IT, information security, cybersecurity and BCP policies",
+   "plain": "The Board must approve the strategies and policies for IT, information assets, business continuity, information security and cybersecurity, and review them at least once a year.",
+   "paras": [
+    "6",
+    "7"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Board of Directors shall approve the strategies and policies related to Information Technology, Information Assets, Business Continuity, Information Security and Cybersecurity (including Incident Response and Recovery Management / Cyber Crisis Management) frameworks."
+  },
+  {
+   "title": "Set up an IT Governance Framework",
+   "plain": "Put in place an IT governance framework covering strategy, risk, resources, performance and continuity, with clear roles for the Board and senior management, and include IT risk in enterprise risk management.",
+   "paras": [
+    "10",
+    "11",
+    "12"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The AIFI shall put in place a robust IT Governance Framework based on the focus areas outlined in paragraph 10 above"
+  },
+  {
+   "title": "Have separate Information Security and Cybersecurity policies",
+   "plain": "Keep an Information Security Policy and a Board-approved Cybersecurity Policy. The cybersecurity policy must be separate from the wider IT or information security policy.",
+   "paras": [
+    "13",
+    "14"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The cybersecurity policy shall be distinct and separate from the broader IT policy / Information Security policy so that it can highlight the risks from cyber threats and the measures to address / mitigate these risks."
+  },
+  {
+   "title": "Form an IT Strategy Committee with at least three directors, meeting quarterly",
+   "plain": "Set up a Board-level IT Strategy Committee of at least three directors, chaired by an independent director with at least seven years of IT experience. It must meet at least every quarter.",
+   "paras": [
+    "8",
+    "15",
+    "16",
+    "17"
+   ],
+   "due": "Quarterly",
+   "priority": "High",
+   "quote": "The ITSC shall meet at least on a quarterly basis."
+  },
+  {
+   "title": "IT Strategy Committee oversees IT strategy, budgets, risk and BCP",
+   "plain": "The IT Strategy Committee guides IT strategy, checks budgets and risk processes, reviews IT capacity, approves access standards, and reviews business continuity and DR at least once a year.",
+   "paras": [
+    "18"
+   ],
+   "due": "Annually",
+   "priority": "High",
+   "quote": "review, at least on an annual basis, the adequacy and effectiveness of the Business Continuity Planning and Disaster Recovery (DR) Management of the AIFI"
+  },
+  {
+   "title": "Audit Committee oversees IS audit",
+   "plain": "The Audit Committee of the Board oversees the information systems audit of the institution.",
+   "paras": [
+    "9",
+    "218"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The Audit Committee of the Board (ACB) shall be responsible for exercising oversight of IS Audit of the AIFI."
+  },
+  {
+   "title": "Senior management executes IT strategy and builds cyber hygiene",
+   "plain": "Senior management must carry out the approved IT strategy, keep IT and security running well, run IT risk processes, build a culture of cyber hygiene and keep the cyber posture strong.",
+   "paras": [
+    "19"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "necessary IT risk management processes are in place and create a culture of IT risk awareness and cyber hygiene practices in the AIFI"
+  },
+  {
+   "title": "Run an IT Steering Committee that meets quarterly",
+   "plain": "Set up an IT Steering Committee of senior IT and business managers. It meets at least every quarter, oversees continuity and DR, and updates the IT Strategy Committee and the MD or CEO.",
+   "paras": [
+    "20",
+    "21"
+   ],
+   "due": "Quarterly",
+   "priority": "Medium",
+   "quote": "The AIFI shall establish an IT Steering Committee with representation at Senior Management level from IT and business functions which shall meet at least on a quarterly basis."
+  },
+  {
+   "title": "Form an Information Security Committee headed from risk management",
+   "plain": "Form an Information Security Committee, including the CISO, under the IT Strategy Committee. It must be headed by someone from risk management and handles security policies, projects, incidents and audit findings.",
+   "paras": [
+    "22"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The head of the ISC shall be from risk management vertical."
+  },
+  {
+   "title": "Appoint a Head of IT as first line of defence",
+   "plain": "Appoint a senior, technically competent Head of IT. That person aligns IT projects with the IT strategy, sets up DR and continuity plans, and as first line of defence manages IT controls and IT risk.",
+   "paras": [
+    "23",
+    "24",
+    "25"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "As the first line of defence, the Head of IT Function shall ensure effective assessment, evaluation, and management of IT controls and IT risk, including the implementation of robust internal controls"
+  },
+  {
+   "title": "Appoint an independent CISO with no business targets",
+   "plain": "Designate a senior executive, preferably a General Manager, as CISO with a reasonable minimum term, enough staff and budget. The CISO must not report to the Head of IT and must not have business targets.",
+   "paras": [
+    "26"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The CISO shall not have any direct reporting relationship with the Head of IT Function and shall not be given any business targets."
+  },
+  {
+   "title": "Define CISO duties and have the CISO report cyber risk quarterly",
+   "plain": "Document the CISO's duties. The CISO drives cyber strategy, runs the SOC, reports to the executive director overseeing risk, and reviews cyber risk before the Board or its committees at least every quarter.",
+   "paras": [
+    "27"
+   ],
+   "due": "Quarterly",
+   "priority": "High",
+   "quote": "The CISO shall place a review of cybersecurity risks / arrangements / preparedness of the AIFI before the Board / Risk Management Committee of the Board (RMCB) / ITSC at least on a quarterly basis."
+  },
+  {
+   "title": "Manage IT projects and new technology within risk appetite",
+   "plain": "Use a defined project management approach and enterprise architecture method. Adopt new technology only within risk appetite, and put every new business application through product approval and quality assurance.",
+   "paras": [
+    "28",
+    "29",
+    "30",
+    "31"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The AIFI shall ensure that any new IT application proposed for introduction as a business product undergoes the prescribed product approval and quality assurance process."
+  },
+  {
+   "title": "Review IT architecture yearly and record risk-cost trade-offs",
+   "plain": "Design the IT architecture with security in mind. The IT Strategy Committee reviews it at least once a year, and any risk-cost trade-off decisions must be written down.",
+   "paras": [
+    "32"
+   ],
+   "due": "Annually",
+   "priority": "Medium",
+   "quote": "The IT architecture shall be reviewed by the ITSC at least annually and upgraded, as required, based on the AIFI’s risk assessment and in a phased manner."
+  },
+  {
+   "title": "Run IT service management and replace systems before end of support",
+   "plain": "Have an IT service management framework and service level process, classify assets by criticality, avoid unsupported hardware and software, and plan replacements before end of support.",
+   "paras": [
+    "33",
+    "34",
+    "35",
+    "36",
+    "37"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The AIFI shall develop a technology refresh plan for the replacement of hardware and software in a timely manner before they reach EOS."
+  },
+  {
+   "title": "Include IT and cyber risk in the risk policy and review yearly",
+   "plain": "The risk management policy must cover IT and cyber risks. The Board risk committee, with the IT Strategy Committee, reviews it at least once a year.",
+   "paras": [
+    "38"
+   ],
+   "due": "Annually",
+   "priority": "Medium",
+   "quote": "The RMCB in consultation with the ITSC shall periodically review and update the same at least on an annual basis."
+  },
+  {
+   "title": "Build an IT and Information Security Risk Management Framework",
+   "plain": "Set up a risk management framework with security controls, clear roles, protection of critical systems and secure handling of data. Role conflicts and accountability gaps must be found and removed or managed.",
+   "paras": [
+    "39"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Areas of possible role conflicts and accountability gaps must be specifically identified and eliminated or managed"
+  },
+  {
+   "title": "Assess risk for every asset and review security yearly",
+   "plain": "Assess the risk of each information asset against recognised standards, make staff and vendors follow security policies, rate inherent risk, and review security infrastructure and policies at least once a year.",
+   "paras": [
+    "40",
+    "41",
+    "42",
+    "43",
+    "44",
+    "45"
+   ],
+   "due": "Annually",
+   "priority": "Medium",
+   "quote": "The AIFI shall review the security infrastructure and security policies at least annually, factoring in its own experiences and emerging threats and risks."
+  },
+  {
+   "title": "Keep an inventory of information assets and a data dictionary",
+   "plain": "Keep an up-to-date inventory of data, applications, infrastructure, key people and facilities with their criticality. Classify data, keep an enterprise data dictionary and protect data wherever it goes.",
+   "paras": [
+    "46",
+    "47",
+    "48",
+    "49"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The AIFI shall maintain an up-to-date inventory of information assets, including business and customer data / information, customer data / information, business applications, supporting IT infrastructure, key personnel and facilities (such as hardware, software, network devices, and services) indicating their business criticality."
+  },
+  {
+   "title": "Have a data leak prevention strategy, including at vendors",
+   "plain": "Build a strategy to stop loss or leakage of sensitive business and customer data on devices, in transit and in storage, apply the same at vendors, and be able to wipe or lock lost laptops and phones.",
+   "paras": [
+    "50",
+    "51",
+    "52",
+    "53"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The AIFI shall develop a comprehensive data loss / leakage prevention strategy to safeguard sensitive (including confidential) business and customer data / information."
+  },
+  {
+   "title": "Have a data migration policy with audit trails and sign offs",
+   "plain": "Keep a data migration policy that protects data integrity and completeness, keeps audit trails and gets sign off from business users and application owners at each stage.",
+   "paras": [
+    "54"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The AIFI shall put in place a data migration policy specifying a systematic process for data migration, ensuring data integrity, completeness, and consistency."
+  },
+  {
+   "title": "Block unauthorised software and patch quickly",
+   "plain": "Keep a central software inventory, control and block unauthorised software on all devices, apply security patches quickly (urgently for actively exploited flaws), and govern exceptions through a policy.",
+   "paras": [
+    "55",
+    "56",
+    "57",
+    "58"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The AIFI shall also have a mechanism to block / prevent and identify installation and running of unauthorised software / applications on such devices / systems."
+  },
+  {
+   "title": "Secure and separate DC and DR sites",
+   "plain": "Protect data centre and DR sites against natural and man-made threats, monitor environmental alarms, keep the two sites geographically well apart and put them under e-surveillance.",
+   "paras": [
+    "59",
+    "60",
+    "61",
+    "62"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The DC and DR sites shall be geographically well separated so that both the sites are not affected by a similar threat associated to their location."
+  },
+  {
+   "title": "Assess IT capacity at least yearly",
+   "plain": "Make sure systems can support all business functions and channels, and assess IT capacity needs at least once a year against past peaks, current needs and future plans.",
+   "paras": [
+    "63",
+    "64"
+   ],
+   "due": "Annually",
+   "priority": "Medium",
+   "quote": "On an annual or more frequent basis, the AIFI shall proactively assess capacity requirement of IT resources."
+  },
+  {
+   "title": "Apply and review secure baseline configurations",
+   "plain": "Document and apply secure baseline settings for every kind of device and system, and periodically review critical devices like firewalls and switches, including at third-party sites.",
+   "paras": [
+    "65",
+    "66"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The AIFI shall document and apply baseline security requirements / configurations to all categories of devices including endpoints / workstations, mobile devices, operating systems, databases, applications, network devices, security devices, and security systems, throughout the lifecycle (from conception to deployment) and carry out reviews periodically."
+  },
+  {
+   "title": "Control network access and block unauthorised devices",
+   "plain": "Allow only authorised, time-limited network access, keep a network diagram and device inventory, secure wireless, connect only compliant devices, automatically block unknown devices and keep SOPs.",
+   "paras": [
+    "67",
+    "68",
+    "69",
+    "70",
+    "71",
+    "72",
+    "73",
+    "74",
+    "75"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The AIFI shall have mechanism to automatically identify unauthorised device connections to the AIFI’s network and block such connections."
+  },
+  {
+   "title": "Use layered boundary defences and support IPv6",
+   "plain": "Use layered firewalls, proxies, DMZ, IPS and IDS with real-time traffic filtering, and make public facing IT infrastructure handle IPv6 traffic.",
+   "paras": [
+    "76",
+    "77"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The AIFI shall enable its public facing IT infrastructure to handle Internet Protocol Version 6 (IPv6) traffic."
+  },
+  {
+   "title": "Build security into the application life cycle",
+   "plain": "Build security into every stage of application development, use secure coding and threat modelling, separate development, test and production, and test applications beyond the OWASP top 10.",
+   "paras": [
+    "78",
+    "79",
+    "80",
+    "81",
+    "82",
+    "83",
+    "84",
+    "85"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The scope of application security assessments shall be comprehensive and shall not be restricted to testing solely against the OWASP top 10 vulnerabilities."
+  },
+  {
+   "title": "Containerise business apps on phones and vet new technology",
+   "plain": "Run business apps on phones in an encrypted container that can be wiped remotely, and bring new technology into critical systems only once IT and security teams are comfortable with it.",
+   "paras": [
+    "86",
+    "87"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The AIFI shall implement measures to initiate a remote wipe on the containerised app, rendering the data unreadable, in case of requirement."
+  },
+  {
+   "title": "Get source code or escrow and vendor clean-code certificates",
+   "plain": "Bind vendors to support their software, get the source code of critical applications or an escrow arrangement, and get a vendor certificate that the code is free of known vulnerabilities and malware, again after material changes.",
+   "paras": [
+    "88",
+    "89",
+    "90",
+    "91"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The AIFI shall obtain the source codes for all critical applications from its vendors."
+  },
+  {
+   "title": "Keep and monitor detailed audit logs",
+   "plain": "Make sure systems touching sensitive data keep detailed audit trails fit for audit and forensics, and monitor logs regularly to detect unauthorised activity.",
+   "paras": [
+    "92",
+    "93",
+    "94",
+    "95",
+    "96"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The AIFI shall put in place a system for regularly monitoring the audit trails and system logs to detect, understand or recover from any unauthorised activity or attack."
+  },
+  {
+   "title": "Run documented change and patch management",
+   "plain": "Have documented change and patch procedures, a risk-based patching strategy, configuration baselines, and find the root cause of every detected incident and patch it.",
+   "paras": [
+    "97",
+    "98",
+    "99",
+    "100",
+    "101",
+    "102"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "As part of its threat mitigation strategy, the AIFI shall determine the root cause of any detected incident and implement necessary patches to address the vulnerabilities."
+  },
+  {
+   "title": "Grant access only on business need and watch privileged users",
+   "plain": "Give access only where there is a real business need, closely supervise and log privileged users, protect credentials, encrypt access and remove admin rights from end-user machines.",
+   "paras": [
+    "103",
+    "104",
+    "105",
+    "106",
+    "107"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Personnel with elevated system access entitlements shall be closely supervised with all their system activities logged and periodically reviewed."
+  },
+  {
+   "title": "Use central authentication and MFA for privileged users",
+   "plain": "Use central authentication with strong passwords and least privilege, multi-factor authentication for privileged users of critical systems, control admin access, disable dormant accounts and watch for odd logins.",
+   "paras": [
+    "108",
+    "109",
+    "110",
+    "111",
+    "112"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The AIFI, based on the risk assessment, shall implement two-factor or multi-factor authentication, including mandatory multi-factor authentication for privileged users of (i) critical information systems and (ii) critical activities."
+  },
+  {
+   "title": "Secure teleworking with MFA",
+   "plain": "For remote work, secure the systems and connections used, require multi-factor login to critical systems, identify remote devices and protect shared data.",
+   "paras": [
+    "113"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "implement multi-factor authentication for enterprise access (logical) to critical systems"
+  },
+  {
+   "title": "Verify customer identity and let customers verify the institution",
+   "plain": "Use an authentication framework so customers are positively identified on every channel and can check they are dealing with the real institution.",
+   "paras": [
+    "114",
+    "115"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The AIFI shall implement an authentication framework to ensure positive identity verification for customers accessing its services and to enable customers to verify the authenticity of the AIFI, across all delivery channels."
+  },
+  {
+   "title": "Secure e-mail with anti-spoofing and DMARC",
+   "plain": "Protect mail against spoofing, look-alike domains, bad attachments and spam, control attachment types, implement DMARC and press vendors and partners to do the same.",
+   "paras": [
+    "116",
+    "117",
+    "118",
+    "119"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The AIFI shall implement Domain-based Message Authentication, Reporting, and Conformance (DMARC) solution for the email domains."
+  },
+  {
+   "title": "Block removable media unless authorised",
+   "plain": "By default do not allow USB drives and other removable media unless specifically authorised for a defined use and time. Scan media for malware and erase data after use.",
+   "paras": [
+    "120",
+    "121",
+    "122",
+    "123",
+    "124"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "As a default rule, the AIFI shall not permit use of removable devices and media in the AIFI environment unless specifically authorised for defined use and duration of use."
+  },
+  {
+   "title": "Assess and oversee IT vendors and partners",
+   "plain": "Run a vendor risk assessment covering concentration, conflicts, single points of failure, customer data and supply chain risk. The institution stays accountable for security in outsourced and partner arrangements.",
+   "paras": [
+    "125",
+    "126",
+    "127",
+    "128",
+    "129",
+    "130"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The AIFI shall be accountable for ensuring appropriate management and assurance on security risks in outsourced and partner arrangements."
+  },
+  {
+   "title": "Put audit and RBI inspection rights in vendor contracts",
+   "plain": "Sign agreements with IT service providers that give the institution audit rights and RBI inspection rights, follow data location rules, and do background checks and NDAs for vendor staff on critical assets.",
+   "paras": [
+    "131",
+    "132",
+    "133",
+    "134"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The AIFI shall necessarily enter into an agreement with the service provider that amongst others provides for right to audit by the AIFI and right of RBI or persons authorised by it to perform inspections."
+  },
+  {
+   "title": "Use strong, current cryptography",
+   "plain": "Use strong key lengths, algorithms and protocols that follow accepted standards and are not deprecated or known to be insecure.",
+   "paras": [
+    "135"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The AIFI shall adopt internationally accepted and published standards that are not deprecated / demonstrated to be insecure / vulnerable, and the configurations involved in implementing such controls shall be compliant with extant laws and regulatory instructions."
+  },
+  {
+   "title": "Allow no manual changes to data between critical applications",
+   "plain": "Data moving between critical applications must flow through tested, automated straight through processing with authentication and audit trails, with no manual changes.",
+   "paras": [
+    "136",
+    "137"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In order to prevent unauthorised modification of data, the AIFI shall ensure that there is no manual intervention or manual modification in data while it is being transferred from one process to another or from one application to another, in respect of critical applications."
+  },
+  {
+   "title": "Set up a Cyber Security Operations Centre",
+   "plain": "Set up a Cyber Security Operations Centre for continuous surveillance and to keep up with emerging cyber threats.",
+   "paras": [
+    "138"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The AIFI shall set up a Cyber Security Operations Centre (CSOC) to ensure continuous surveillance and keep itself regularly updated on the latest nature of emerging cyber threats."
+  },
+  {
+   "title": "Defend against malware at every layer and whitelist websites",
+   "plain": "Run anti-malware with behavioural detection on all devices, servers and gateways under central monitoring, whitelist websites, and consider secure web gateways that inspect HTTPS traffic.",
+   "paras": [
+    "139",
+    "140",
+    "141",
+    "142"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The AIFI shall implement whitelisting of internet websites / systems."
+  },
+  {
+   "title": "Subscribe to anti-phishing and rogue app takedown services",
+   "plain": "Subscribe to outside services that find and take down phishing websites and rogue apps.",
+   "paras": [
+    "143"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The AIFI shall subscribe to anti-phishing / anti-rogue app services from external service providers for identifying and taking down phishing websites / rouge applications."
+  },
+  {
+   "title": "Run VA every six months and PT every year on critical systems",
+   "plain": "Test critical and internet facing systems throughout their life. Critical or customer-facing systems need a vulnerability assessment at least every six months and a penetration test at least every 12 months, on production where possible.",
+   "paras": [
+    "144",
+    "145",
+    "146",
+    "147"
+   ],
+   "due": "VA every 6 months; PT every 12 months",
+   "priority": "High",
+   "quote": "For critical information systems and / or those in the DMZ having customer interface, VA shall be conducted at least once in every six months and PT at least once in 12 months."
+  },
+  {
+   "title": "Fix vulnerabilities on time and use independent VA and PT auditors",
+   "plain": "Fix found vulnerabilities on time, keep a documented VA and PT approach covering cloud systems, use trained independent auditors, review their performance and have IS audit and senior management track the follow up.",
+   "paras": [
+    "148",
+    "149",
+    "150",
+    "151",
+    "152",
+    "153",
+    "154",
+    "155"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "VA / PT shall be conducted by appropriately trained and independent information security experts / auditors."
+  },
+  {
+   "title": "Report VA and PT closure status quarterly",
+   "plain": "Put the status of closing VA and PT findings before the IT Strategy Committee and the Information Security Committee at least every quarter.",
+   "paras": [
+    "156"
+   ],
+   "due": "Quarterly",
+   "priority": "Medium",
+   "quote": "The status of the closure of the VA / PT observations shall be put to the ITSC and ISC at least on a quarterly basis."
+  },
+  {
+   "title": "Consider red teaming exercises",
+   "plain": "The institution may run red teaming exercises that simulate an attacker to find weaknesses and test its defences.",
+   "paras": [
+    "157"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The AIFI may conduct red teaming exercises to identify the vulnerabilities and the business risk, assess the efficacy of the defences and check the mitigating controls already in place by simulating the objectives and actions of an attacker."
+  },
+  {
+   "title": "Follow ISO 22301 style BCP and DR policy",
+   "plain": "Base the BCP and DR policy on best practice like ISO 22301, update it after major changes, and design continuity to recover critical operations securely after a cyber attack.",
+   "paras": [
+    "158",
+    "159"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The BCP and DR policy shall adopt best practices (e.g., ISO 22301) to guide its actions in reducing the likelihood or impact of disruptive incidents and maintaining business continuity."
+  },
+  {
+   "title": "Run DR drills every six months for a full working day",
+   "plain": "Run DR drills for critical systems at least every six months, fix major issues before the next drill, run on the DR site for at least a full working day and test different scenarios.",
+   "paras": [
+    "160",
+    "161",
+    "162",
+    "163"
+   ],
+   "due": "Half-yearly",
+   "priority": "High",
+   "quote": "Periodicity of DR drills for critical information systems shall be at least on a half-yearly basis and for other information systems, as per the AIFI’s risk assessment."
+  },
+  {
+   "title": "Test backups and aim for near zero RPO on critical systems",
+   "plain": "Back up and test restore of data, meet set recovery time and recovery point targets, aim for minimal RTO and near zero RPO on critical systems, keep DC and DR identical and test with vendors and partners.",
+   "paras": [
+    "164",
+    "165",
+    "166",
+    "167",
+    "168",
+    "169"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The AIFI shall prioritise achieving minimal RTO (as approved by the AIFI’s ITSC) and a near zero RPO for critical information systems."
+  },
+  {
+   "title": "Have a cyber incident response and recovery policy",
+   "plain": "Have an incident response and recovery policy covering classification, roles, reporting, communication, containment, review and testing. Train responders, plan for ransomware and DDoS, quarantine affected systems and analyse root cause.",
+   "paras": [
+    "170",
+    "171",
+    "172",
+    "173",
+    "174",
+    "175",
+    "176"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The AIFI shall document and communicate strategies to respond to advanced attacks such as ransomware / cyber extortion, data destruction, and DDoS."
+  },
+  {
+   "title": "Report cyber incidents to RBI on DAKSH within six hours",
+   "plain": "Report every cyber incident to RBI on the DAKSH platform within six hours of detecting it, tell CERT-In, and escalate to the Board, senior management and customers as needed.",
+   "paras": [
+    "177",
+    "178"
+   ],
+   "due": "Within 6 hours of detection",
+   "priority": "High",
+   "quote": "The AIFI shall report cyber incidents within six hours of detection on DAKSH platform"
+  },
+  {
+   "title": "Share threat intelligence and join cyber drills",
+   "plain": "Share threat information with industry, CERT-In and others, take part in cyber drills by CERT-In and IDRBT, learn from incidents, test crisis communication and link SOC, incident response and forensics.",
+   "paras": [
+    "179",
+    "180",
+    "181",
+    "182",
+    "183",
+    "184",
+    "185",
+    "186"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The AIFI shall periodically and actively participate in cyber drills and related simulation exercises conducted under the aegis of institutions / agencies such as Cert-IN and IDRBT."
+  },
+  {
+   "title": "Document a Cyber Crisis Management Plan",
+   "plain": "Keep a Cyber Crisis Management Plan within the Board-approved cyber framework, covering detection, containment, response and recovery for threats like zero-day attacks, ransomware and phishing.",
+   "paras": [
+    "187",
+    "188"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The AIFI shall document a Cyber Crisis Management Plan (CCMP) which shall be part of the overall Board approved framework in cybersecurity."
+  },
+  {
+   "title": "Track cyber and IT metrics",
+   "plain": "Track key performance and risk indicators such as malware coverage and patch latency, recovery metrics like RPO and RTO for critical systems, IT maturity, and how well the cyber framework is followed.",
+   "paras": [
+    "189",
+    "190",
+    "191",
+    "192"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The AIFI shall develop a comprehensive set of metrics that provide for prospective and retrospective measures, like key performance indicators and key risk indicators."
+  },
+  {
+   "title": "Train staff on cybersecurity, including all new recruits",
+   "plain": "Share security policies with staff, vendors and partners, give targeted training to key roles, encourage reporting of suspicious activity, test awareness, train every new recruit and train lower and middle management yearly.",
+   "paras": [
+    "193",
+    "194",
+    "195",
+    "196",
+    "197",
+    "198"
+   ],
+   "due": "Annually",
+   "priority": "Medium",
+   "quote": "Cybersecurity awareness programmes shall be mandatory for all new recruits, and annual training shall be conducted for lower and middle management."
+  },
+  {
+   "title": "Train the Board and senior management on cyber risk every year",
+   "plain": "Keep the Board and senior management aware of cyber threats and give them training on IT and cyber risks every year.",
+   "paras": [
+    "199"
+   ],
+   "due": "Annually",
+   "priority": "Medium",
+   "quote": "The AIFI shall also provide annual training to all Board members and Senior Management on IT and cybersecurity risks and evolving best practices."
+  },
+  {
+   "title": "Educate customers and act on phishing reports",
+   "plain": "Raise customer awareness of cyber risks and of not sharing passwords, OTPs or PINs, encourage them to report phishing, and act on those reports.",
+   "paras": [
+    "200",
+    "201",
+    "202",
+    "203"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The AIFI shall encourage customers to report phishing mails / phishing sites and on such reporting, the AIFI shall take effective remedial action."
+  },
+  {
+   "title": "Monitor transactions by risk across all channels",
+   "plain": "Run risk-based transaction monitoring as part of fraud risk management across every delivery channel.",
+   "paras": [
+    "204"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The AIFI shall implement risk-based transaction monitoring or surveillance process as part of fraud risk management system across all delivery channels."
+  },
+  {
+   "title": "Keep forensics and DDoS mitigation support on standby",
+   "plain": "Keep network forensics, forensic investigation and DDoS mitigation services ready on standby.",
+   "paras": [
+    "205"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The AIFI shall have support / arrangement for network forensics / forensic investigation / DDoS mitigation services on standby."
+  },
+  {
+   "title": "Govern the CSOC with dashboards and Board briefings",
+   "plain": "Set up a CSOC framework that fits the risk profile, with Board and senior management briefings on threats, dashboards, metrics and clear reporting.",
+   "paras": [
+    "206",
+    "207"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The AIFI shall put in place a framework for establishment and operation of a Cyber Security Operations Centre (CSOC), commensurate with its technology risk profile, scale and complexity of operations, business requirements and applicable regulatory and legal obligations."
+  },
+  {
+   "title": "Give the CSOC SIEM, analytics, forensics and honeypot capabilities",
+   "plain": "Equip the CSOC with log collection and SIEM, alerting, root cause analysis, indicator collection, honeypots, analytics, malware analysis and forensic tools, with a scalable and highly available design.",
+   "paras": [
+    "208",
+    "209",
+    "210",
+    "211",
+    "212",
+    "213",
+    "214"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The CSOC shall include tools and technologies for malware detection and analysis as well as imaging solutions for data to address the forensics requirements."
+  },
+  {
+   "title": "Staff the CSOC 24x7 at three levels",
+   "plain": "Staff the CSOC around the clock with trained Level 1 monitoring, Level 2 specialists and Level 3 advanced analysts, and plan hiring, training, pay and capacity for these roles.",
+   "paras": [
+    "215",
+    "216",
+    "217"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Round-the-clock Level 1 monitoring by adequately trained personnel with relevant product and vendor certifications"
+  },
+  {
+   "title": "Have an IS Audit Policy approved by the Audit Committee",
+   "plain": "Keep an IS Audit Policy setting its mandate, scope and frequency. The Audit Committee approves it and reviews it at least once a year, and gives direction on critical IT and cyber issues.",
+   "paras": [
+    "219",
+    "220"
+   ],
+   "due": "Annually",
+   "priority": "Medium",
+   "quote": "The ACB shall approve the policy and review it at least annually."
+  },
+  {
+   "title": "Keep a skilled IS audit function using a risk-based plan",
+   "plain": "Have a skilled IS audit function within internal audit, stay accountable when using outside auditors, plan audits on a risk basis and consider continuous auditing of critical systems.",
+   "paras": [
+    "221",
+    "222",
+    "223"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The AIFI shall carry out IS Audit planning by adopting a risk-based audit approach."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under Sections 45L and 45M of the RBI Act, 1934, so failing to follow them can lead to action by RBI under that Act.",
+   "paras": [
+    "Preamble"
+   ]
+  },
+  {
+   "text": "Penalties already incurred under the repealed instructions still stand and can be imposed as if they had not been repealed.",
+   "paras": [
+    "225"
+   ]
+  }
+ ]
+}

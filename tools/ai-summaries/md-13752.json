@@ -1,0 +1,184 @@
+{
+ "code": "md-13752",
+ "summary": [
+  "These directions bring the domestic money transfer rules into one place for banks and authorised payment system operators and participants, and apply from November 11, 2026.",
+  "The framework helps people without bank access, such as migrant workers, send small amounts through formal channels.",
+  "Banks may send money from a customer's account for cash pay-out to someone without an account, up to ₹10,000 a time and ₹25,000 a month per beneficiary.",
+  "A walk-in customer can send up to ₹50,000 by NEFT at a branch, or up to ₹5,000 a time and ₹25,000 a month through agents or ATMs.",
+  "Remitters are registered with a verified mobile number and a self-certified identity document, and every payment needs extra authentication.",
+  "Banks must watch for unusual credits, alert customers, investigate spikes and report suspicious transactions.",
+  "Card-to-card transfers are outside these directions, and complaints fall under the Integrated Ombudsman Scheme."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Record the beneficiary's name and address",
+   "plain": "For cash pay-out, keep a record of the beneficiary's name and address.",
+   "paras": [
+    "6"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The remitting bank shall obtain and keep a record of the name and address of the beneficiary."
+  },
+  {
+   "title": "Cap cash pay-out amounts",
+   "plain": "Keep cash pay-out within ₹10,000 a transaction and ₹25,000 a month per beneficiary.",
+   "paras": [
+    "7"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The maximum amount that may be transferred under the Cash Pay-out Service shall be ₹10,000 per transaction, subject to an overall monthly ceiling of ₹25,000 per beneficiary."
+  },
+  {
+   "title": "Cap walk-in NEFT at ₹50,000",
+   "plain": "Let walk-in customers send at most ₹50,000 by NEFT at a branch.",
+   "paras": [
+    "8"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A walk-in customer at a bank branch can remit funds up to ₹50,000 to the bank account of a beneficiary through NEFT."
+  },
+  {
+   "title": "Cap agent and ATM pay-in",
+   "plain": "Through agents or ATMs, allow at most ₹5,000 a transaction and ₹25,000 a month per remitter.",
+   "paras": [
+    "9"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "up to a maximum amount of ₹5,000 per transaction with a monthly cap of ₹25,000 per remitter."
+  },
+  {
+   "title": "Register remitters properly",
+   "plain": "Register each remitter with a verified mobile number and a self-certified identity document under the KYC directions.",
+   "paras": [
+    "10"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Remitting banks / BCs shall register the remitter based on a verified cell phone number and a self-certified Officially Valid Document (OVD), as prescribed under the applicable"
+  },
+  {
+   "title": "Use extra authentication on every payment",
+   "plain": "Validate every remitter transaction with an additional factor of authentication.",
+   "paras": [
+    "11"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Every transaction undertaken by a remitter shall be validated by an Additional Factor of Authentication (AFA)."
+  },
+  {
+   "title": "Follow tax rules on cash deposits",
+   "plain": "Follow the Income-tax Act rules on cash deposits.",
+   "paras": [
+    "12"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Remitting banks and their BCs shall comply with the applicable provisions of the Income-Tax Act, 2025, and the rules/regulations framed thereunder, as amended from time to time, pertaining to cash deposits."
+  },
+  {
+   "title": "Include remitter details in the message",
+   "plain": "Put the remitter's details in the IMPS or NEFT transaction message.",
+   "paras": [
+    "13"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The remitting bank shall include the details of the remitter as part of the IMPS/NEFT transaction message."
+  },
+  {
+   "title": "Flag cash-based remittances",
+   "plain": "Mark the transaction message as a cash-based remittance.",
+   "paras": [
+    "14"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The transaction message shall include an identifier to identify the fund transfer as a cash-based remittance."
+  },
+  {
+   "title": "Set velocity checks and alerts",
+   "plain": "Put in place safeguards including velocity checks and alerts to customers on credits.",
+   "paras": [
+    "15"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Banks and non-banks, as applicable, shall put in place robust systems of safeguards, including velocity checks and alerts to customers regarding credits into accounts using the facilities provided under these Directions."
+  },
+  {
+   "title": "Investigate unusual credits at once",
+   "plain": "Investigate any sudden rise in credits to an account or group of accounts straight away.",
+   "paras": [
+    "16"
+   ],
+   "due": "Immediately",
+   "priority": "High",
+   "quote": "Any unusual spurt in the volume of credits in a particular account or group of accounts shall be investigated immediately."
+  },
+  {
+   "title": "Report suspicious transactions",
+   "plain": "Alert the right authorities about suspicious transactions.",
+   "paras": [
+    "17"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Appropriate authorities shall be alerted regarding suspicious transactions."
+  },
+  {
+   "title": "Transfer in real time",
+   "plain": "Make transfers in real time or close to it.",
+   "paras": [
+    "18"
+   ],
+   "due": "Real time",
+   "priority": "Medium",
+   "quote": "Fund transfers under these Directions are expected to be effected on a real-time or near-real-time basis."
+  },
+  {
+   "title": "Settle only through approved systems",
+   "plain": "Settle between banks only through RBI-approved payment systems.",
+   "paras": [
+    "19"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Inter-bank settlement of funds under the Domestic Money Transfer framework shall be effected using only RBI-approved payment systems."
+  },
+  {
+   "title": "Keep charges reasonable",
+   "plain": "Any charges for these services should be reasonable.",
+   "paras": [
+    "20"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Banks and non-banks, as applicable, may fix reasonable charges for Domestic Money Transfer services with a view to popularising the facility."
+  },
+  {
+   "title": "Cover complaints under the Ombudsman Scheme",
+   "plain": "Complaints on these services fall under the Integrated Ombudsman Scheme; set up a way to handle them.",
+   "paras": [
+    "21",
+    "22"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Customer grievances under these Directions shall fall within the purview"
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under section 18 read with section 10(2) of the Payment and Settlement Systems Act, 2007, so failing to follow them can lead to action under that Act. They do not set out a separate penalty.",
+   "paras": [
+    "Introduction"
+   ]
+  }
+ ]
+}

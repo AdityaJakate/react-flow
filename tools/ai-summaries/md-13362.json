@@ -1,0 +1,403 @@
+{
+ "code": "md-13362",
+ "summary": [
+  "Every bank branch must issue good notes and coins, exchange soiled, mutilated and imperfect notes, and accept coins and small notes, for customers and non-customers alike, on all working days.",
+  "Up to 20 soiled notes worth ₹5,000 a day are exchanged free over the counter; larger lots are taken against a receipt and paid within 7 days to the tenderer's account.",
+  "Mutilated notes are adjudicated by the branch's Prescribed Officer under the Note Refund Rules; branches that cannot do so send them to the linked chest and pay within 30 days.",
+  "Counter notes must be machine-checked, counterfeit notes are never returned or destroyed, and deliberately cut notes are reported to RBI and, in large numbers, to the police.",
+  "Branches must keep note counting machines and coin sachets at counters, display the exchange notice board, and keep at least one bag of coins in each denomination.",
+  "Non-compliance is penalised under RBI's Master Direction on incentives and penalties for currency operations."
+ ],
+ "whatChanged": "Updated on September 1 and October 16, 2026: branches sending mutilated notes to a chest should see that the value is credited on the day they are adjudicated, and a new paragraph 15 requires personal data collected under these rules to be handled under the DPDP Act, 2023.",
+ "obligations": [
+  {
+   "title": "Serve everyone on all working days",
+   "plain": "Provide note and coin services to the public without discrimination on all working days.",
+   "paras": [
+    "1.7"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "All branches shall provide the above facilities to members of public without any discrimination on all working days."
+  },
+  {
+   "title": "Exchange for non-customers too",
+   "plain": "Make sure every branch exchanges notes and coins for customers and others.",
+   "paras": [
+    "1.3"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Banks shall ensure that all their branches provide facility for exchange of notes and coins not only to their customers but also others."
+  },
+  {
+   "title": "Keep ATMs stocked",
+   "plain": "Banks and ATM operators must monitor ATM cash and refill in time to prevent cash-outs.",
+   "paras": [
+    "1.2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "banks/ White Label ATM Operators (WLAOs) shall strengthen their systems/ mechanisms to monitor availability of cash in ATMs and ensure timely replenishment to prevent cash-outs and thereby avoid inconvenience to members of the public."
+  },
+  {
+   "title": "Keep coin sachets at counters",
+   "plain": "Keep coin sachets of 100 pieces or small values at counters for customers.",
+   "paras": [
+    "1.4"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "such sachets shall be kept at the counters and made available to the customers."
+  },
+  {
+   "title": "Accept coins and small notes",
+   "plain": "Never refuse coins or small denomination notes at the counter.",
+   "paras": [
+    "1.5"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "None of the bank branches shall refuse to accept coins and/ or small denomination notes tendered at their counters."
+  },
+  {
+   "title": "Publicise the facilities",
+   "plain": "Give wide publicity to the exchange facilities at branches.",
+   "paras": [
+    "1.8"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The availability of the above-mentioned facilities at the bank branches shall be given wide publicity for information of the public at large."
+  },
+  {
+   "title": "Machine-check counter notes",
+   "plain": "Check notes received at the counter for authenticity by machine before exchange or credit.",
+   "paras": [
+    "1.10"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Banknotes tendered over the counter of a bank branch shall be examined for authenticity through machines before providing exchange or credit."
+  },
+  {
+   "title": "Never return counterfeit notes",
+   "plain": "Never return a counterfeit note to the tenderer or destroy it; follow the counterfeit notes direction.",
+   "paras": [
+    "1.10"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "When a banknote tendered at the counter is found to be counterfeit, under no circumstance it shall be returned to the tenderer or destroyed"
+  },
+  {
+   "title": "Accept soiled notes",
+   "plain": "Accept soiled notes for exchange, account credit or government dues.",
+   "paras": [
+    "3"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "These notes shall be accepted over bank counters for exchange or credit to accounts of the public maintained with banks or in payment of Government dues."
+  },
+  {
+   "title": "Never reissue soiled notes",
+   "plain": "Do not reissue soiled notes; deposit them in chests for remittance to RBI.",
+   "paras": [
+    "3"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "However, in no case, these notes shall be issued to the public as re-issuable notes, and such notes shall be deposited in Currency Chests (CCs) for onward transmission to RBI offices as soiled note remittances for further processing."
+  },
+  {
+   "title": "Stop dealers cornering exchange",
+   "plain": "Make sure money changers and dealers in defective notes do not corner the exchange facility.",
+   "paras": [
+    "4.1"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The branches shall take steps to ensure that the exchange facilities are not cornered by private money changers or professional dealers of defective notes."
+  },
+  {
+   "title": "Send fragile notes to RBI",
+   "plain": "Do not accept brittle, charred or stuck notes; direct holders to RBI's Issue Office.",
+   "paras": [
+    "5"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Notes which have turned extremely brittle, charred or inseparably stuck up together and, therefore, cannot withstand normal handling, shall not be accepted by the bank branches for exchange."
+  },
+  {
+   "title": "Exchange small soiled lots free",
+   "plain": "Exchange up to 20 soiled notes worth up to ₹5,000 a day over the counter free of charge.",
+   "paras": [
+    "6.1.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Where the number of notes presented by a person is up to 20 pieces with a maximum value of ₹5,000 per day, banks shall exchange them over the counter, free of charge."
+  },
+  {
+   "title": "Pay bulk soiled lots within 7 days",
+   "plain": "Take larger soiled lots against a receipt showing a payment date no more than 7 days away.",
+   "paras": [
+    "6.1.2"
+   ],
+   "due": "Within 7 days",
+   "priority": "High",
+   "quote": "The probable date of payment shall be informed to the tenderers on the receipt itself and the same shall not exceed 7 days."
+  },
+  {
+   "title": "Credit exchange value electronically",
+   "plain": "Collect the tenderer's bank account details to credit the exchange value electronically.",
+   "paras": [
+    "6.1.2",
+    "6.2.4"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Bank account details shall be obtained from the tenderers for crediting the exchange value by electronic means."
+  },
+  {
+   "title": "Exchange mutilated notes with receipts",
+   "plain": "Exchange mutilated and imperfect notes and give a receipt for notes sent for adjudication.",
+   "paras": [
+    "6.2.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "All bank branches shall exchange mutilated and imperfect notes and issue receipt for the notes presented for adjudication"
+  },
+  {
+   "title": "Take bulk mutilated lots on receipt",
+   "plain": "Take more than 10 mutilated notes or over ₹5,000 a day against a receipt, for credit later.",
+   "paras": [
+    "6.2.3"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Where the number of notes presented by a person exceeds 10 pieces or ₹5,000 in value per day, bank branches shall accept them against receipt, for value to be credited later."
+  },
+  {
+   "title": "Send notes you cannot adjudicate",
+   "plain": "Non-chest branches that cannot adjudicate send mutilated notes to the linked chest, against a receipt.",
+   "paras": [
+    "6.2.4"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "If the non-CC branches are not able to adjudicate the mutilated notes, the notes shall be received against a receipt and sent to the linked CC branch for adjudication."
+  },
+  {
+   "title": "Pay within 30 days",
+   "plain": "Show a payment date no more than 30 calendar days away, and credit the value on the day the notes are adjudicated.",
+   "paras": [
+    "6.2.4"
+   ],
+   "due": "Within 30 calendar days",
+   "priority": "High",
+   "quote": "The probable date of payment shall be informed to the tenderers on the receipt itself and the same shall not exceed 30 calendar days"
+  },
+  {
+   "title": "Take care with large lots",
+   "plain": "Take the usual precautions when notes worth over ₹50,000 are tendered for exchange.",
+   "paras": [
+    "6.3"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In case value of soiled/ mutilated/ imperfect notes tendered for exchange is above ₹50,000, banks are expected to take the usual precautions."
+  },
+  {
+   "title": "Provide note counting machines",
+   "plain": "Keep note counting machines, or dual display ones, at payment counters.",
+   "paras": [
+    "7"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The banks shall provide note counting machines/ dual display note counting machines at the payment counters to enable the customers to satisfy themselves about the numerical accuracy of the note issued."
+  },
+  {
+   "title": "Check bulk coin customers",
+   "plain": "Check that bulk coin customers are KYC compliant and keep a record of coins supplied.",
+   "paras": [
+    "8.1"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Banks may ascertain that such customers are KYC compliant constituents of the bank and the record of coins thus supplied may be maintained."
+  },
+  {
+   "title": "Keep giving coins at counters",
+   "plain": "Continue giving coins to retail customers at branch counters.",
+   "paras": [
+    "8.1"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Disbursement of coins to retail customers through counters of bank branches shall continue."
+  },
+  {
+   "title": "Keep one bag of each coin",
+   "plain": "Each branch keeps at least one bag of coins in each denomination.",
+   "paras": [
+    "8.2"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "all banks may ensure that each of their branches maintain a minimum stock of one bag of coins in each denomination."
+  },
+  {
+   "title": "Record adjudication on dated stamps",
+   "plain": "The Prescribed Officer initials the dated PAY, PAID or REJECT stamp after adjudicating.",
+   "paras": [
+    "10.1.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "After adjudicating mutilated notes, the Prescribed Officer is required to record her/ his order by subscribing her/ his initials to the dated 'PAY'/ 'PAID'/ 'REJECT' stamp."
+  },
+  {
+   "title": "Keep stamps in safe custody",
+   "plain": "Stamps carry the bank and branch name and stay with the Prescribed Officer.",
+   "paras": [
+    "10.1.1"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "These stamps shall also carry the name of the bank and branch concerned and such stamps shall be held under the custody of the 'Prescribed Officer' to avoid misuse."
+  },
+  {
+   "title": "Never issue stamped notes",
+   "plain": "Never issue notes bearing PAY, PAID or REJECT stamps to the public.",
+   "paras": [
+    "10.1.2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "All bank branches are instructed to not issue the notes bearing PAY/ PAID/ REJECT stamps to the public even through oversight."
+  },
+  {
+   "title": "Do not write on banknotes",
+   "plain": "Do not write anything on any part of a banknote.",
+   "paras": [
+    "10.2.1"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Banks shall desist from writing anything whatsoever on any part of the banknote."
+  },
+  {
+   "title": "Do not reissue defaced notes",
+   "plain": "Do not reissue notes with slogans, scribbling or stains; send them to the chest for RBI.",
+   "paras": [
+    "10.2.3"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Such notes received from members of public shall not be reissued for circulation and be remitted to CC for onward remittance to RBI Offices."
+  },
+  {
+   "title": "Report deliberately cut notes",
+   "plain": "Report deliberately cut notes, with the tenderer's name and the notes' count and denominations, to RBI's Issue Department.",
+   "paras": [
+    "10.3"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The details of such instances together with the name of the tenderer, the number of notes tendered and their denominations, shall be reported to the DGM/ GM, Issue Department, Reserve Bank of India under whose jurisdiction the branch falls."
+  },
+  {
+   "title": "Tell the police about large lots",
+   "plain": "Report to the local police when many deliberately cut notes are tendered.",
+   "paras": [
+    "10.3"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The matter shall also be reported to local police in case a large number of such notes are tendered."
+  },
+  {
+   "title": "Remit full value paid notes",
+   "plain": "Send full value paid notes to the linked chest branch.",
+   "paras": [
+    "11.1"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "the full value paid notes shall be remitted by all branches to the CC branches with which they have been linked to."
+  },
+  {
+   "title": "Send half value and rejected notes",
+   "plain": "Non-chest branches pack half value and rejected notes with a separate invoice and send them to the chest or RBI.",
+   "paras": [
+    "11.3"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The branches other than the CC branches shall pack the half value/ reject notes separately along with a separate invoice and send them to their linked CC branches or to Issue Office (RBI) concerned by registered and insured post as and when required."
+  },
+  {
+   "title": "Report adjudicated notes quarterly",
+   "plain": "Chest branches send RBI a quarterly statement of notes adjudicated, in the Annex I format.",
+   "paras": [
+    "11.5"
+   ],
+   "due": "Every quarter",
+   "priority": "Medium",
+   "quote": "All CC branches are required to submit to our RBI Issue Offices a quarterly statement showing the number of notes adjudicated during the quarter"
+  },
+  {
+   "title": "Send Prescribed Officers for training",
+   "plain": "Send Prescribed Officers to RBI's adjudication training.",
+   "paras": [
+    "12"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "it is imperative that the Prescribed Officers of the branches are deputed for such programmes."
+  },
+  {
+   "title": "Display the exchange notice board",
+   "plain": "Display a board saying soiled and mutilated notes and coins are accepted and exchanged here.",
+   "paras": [
+    "13"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "All bank branches are required to display at their branch premises, at a prominent place, a board indicating the availability of note and coin exchange facility with the legend, \"SOILED/ MUTILATED NOTES AND COINS ARE ACCEPTED AND EXCHANGED HERE\" for information of general public."
+  },
+  {
+   "title": "Make surprise compliance visits",
+   "plain": "Senior officers make surprise visits, record compliance and fix gaps promptly.",
+   "paras": [
+    "14.1"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The Senior Officers/ Zonal Managers/ Regional Managers of banks shall pay surprise visits to the branches/ CCs, record the position of compliance to the above measures in their visit reports and ensure prompt remedial action, wherever necessary."
+  },
+  {
+   "title": "Protect personal data",
+   "plain": "Handle personal data collected under these rules as the DPDP Act, 2023 and its rules require.",
+   "paras": [
+    "15.2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "banks shall ensure that such data is processed in accordance with the applicable provisions of the DPDP Act, 2023, and the rules framed thereunder."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "Any breach of this direction is treated as a breach of RBI instructions and penalised under RBI's Master Direction on incentives and penalties for currency distribution, exchange and chest reporting.",
+   "paras": [
+    "14.2"
+   ]
+  }
+ ]
+}

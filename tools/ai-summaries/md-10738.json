@@ -1,0 +1,265 @@
+{
+ "code": "md-10738",
+ "summary": [
+  "These directions explain the foreign exchange rules for general, health and life insurance, both from insurers outside India and from Indian insurers, and what authorised dealers must check before letting money move.",
+  "Residents may hold a health policy from a foreign insurer within the Liberalised Remittance Scheme limit, but insuring property, ships or aircraft in India with a foreign insurer needs IRDAI permission.",
+  "Claims under foreign currency policies can be remitted abroad only on set conditions, and residents are never paid claims in foreign currency.",
+  "Life policies in foreign currency need premiums paid from foreign currency sources, and maturity or claim money from such policies has to be brought back to India within seven days.",
+  "Insurers keep only minimum balances in foreign currency accounts abroad and bring surplus funds back to India regularly.",
+  "Reinsurance remittances follow the arrangements approved by each insurer's Board, and brokers need set documents before remitting premium."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Get IRDAI permission to insure Indian assets abroad",
+   "plain": "Do not insure property in India, or a ship, vessel or aircraft registered in India, with a foreign insurer without IRDAI permission.",
+   "paras": [
+    "2.A.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "No person shall take out or renew any policy of insurance in respect of any property in India or any ship or other vessel or aircraft registered in India with an insurer whose principal place of business is outside India without permission of Insurance Regulatory and Development Authority of India (IRDAI)."
+  },
+  {
+   "title": "Keep foreign health premiums within LRS",
+   "plain": "A resident may hold a health policy from a foreign insurer only if total remittances, premium included, stay within the Liberalised Remittance Scheme limit.",
+   "paras": [
+    "2.A.1"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A person resident in India may take or continue to hold a health insurance policy issued by an insurer outside India provided aggregate remittance including amount of premium does not exceed the limits prescribed by RBI under the Liberalised Remittance Scheme (LRS) from time to time."
+  },
+  {
+   "title": "SEZ units pay foreign premiums from forex balances",
+   "plain": "SEZ units may hold general or health policies from foreign insurers only if they pay the premium from their foreign exchange balances.",
+   "paras": [
+    "2.A.1"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "provided the premium is paid by the units out of their foreign exchange balances."
+  },
+  {
+   "title": "Insure marine hull war risks only in India",
+   "plain": "Take all risk war cover on Indian marine hulls only from insurers in India.",
+   "paras": [
+    "2.A.2"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Insurance on Indian marine hulls covering All Risks against war and other allied risks (arising out of civil commotion, political or labour disturbances etc.) is required to be obtained only from the Insurers in India."
+  },
+  {
+   "title": "Bring foreign life policy proceeds home in 7 days",
+   "plain": "If premium on a foreign life policy was paid from India, bring the maturity or claim money back to India through banking channels within seven days of receiving it.",
+   "paras": [
+    "2.B"
+   ],
+   "due": "Within 7 days of receipt",
+   "priority": "High",
+   "quote": "the policy holder shall repatriate to India through normal banking channels, the maturity proceeds or amount of any claim due on the policy, within a period of seven days from the receipt thereof."
+  },
+  {
+   "title": "Ask for proof of foreign exchange premium",
+   "plain": "When premium is paid in foreign exchange, documentary evidence can be asked for when accepting it.",
+   "paras": [
+    "3.2"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Appropriate documentary evidence may be insisted upon at the time of accepting payment."
+  },
+  {
+   "title": "Issue cover on Indian assets of foreign firms only in rupees",
+   "plain": "Insurance on risks in India on assets owned by Indian branches or offices of foreign companies and banks may be issued only in rupees.",
+   "paras": [
+    "3.4"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "However, Insurance cover on risks inside India (including All Risks Insurance) on assets in India owned by Indian branches/offices of foreign companies, banks, etc., may be issued only in INR."
+  },
+  {
+   "title": "Get RBI approval for foreign currency claims in Nepal and Bhutan",
+   "plain": "Paying general or health claims in foreign currency to persons in Nepal and Bhutan needs RBI approval unless the premium was also collected in foreign currency.",
+   "paras": [
+    "3.5"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Payments in foreign currency towards claims under general/health insurance policies will require prior approval of Reserve Bank, except where premium thereon was also collected in foreign currency."
+  },
+  {
+   "title": "Remit claims only after the insurer admits them",
+   "plain": "Allow a foreign currency claim remittance only once the insurer's competent authority has admitted the claim and it is settled as per the surveyor's report.",
+   "paras": [
+    "3.6(i)",
+    "3.6(ii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "i) The claim has been admitted by the competent authority of the insurer"
+  },
+  {
+   "title": "Never pay residents claims in foreign currency",
+   "plain": "Settle claims for resident beneficiaries only in the rupee equivalent, never in foreign currency.",
+   "paras": [
+    "3.6(iv)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Under no circumstances payment in foreign currency be made to a resident beneficiary"
+  },
+  {
+   "title": "Check import claims were not already paid in forex",
+   "plain": "For import claims, the insurer must be satisfied that the importer has not already remitted foreign exchange.",
+   "paras": [
+    "3.6(v)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Remittance in foreign exchange is not already made by Importer"
+  },
+  {
+   "title": "Check export claims were paid in forex",
+   "plain": "For export claims, the insurer must be satisfied that the exporter received payment in foreign exchange.",
+   "paras": [
+    "3.6(vi)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Insurance company is satisfied that the payment is received in foreign exchange by the Indian exporter"
+  },
+  {
+   "title": "Record why originals are missing",
+   "plain": "If original documents are not available, photocopies can be accepted with the reasons the originals are missing.",
+   "paras": [
+    "3.6 Note (a)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Where original documents are not available for any reason, photo copies may be accepted with reasons for non-availability of the original documents."
+  },
+  {
+   "title": "Have the Board approve reinsurance each year",
+   "plain": "Reinsurance arrangements are set each year and approved by the insurer's Board, and remittances follow the terms the Board lays down.",
+   "paras": [
+    "3.7",
+    "4.5"
+   ],
+   "due": "Every year",
+   "priority": "Medium",
+   "quote": "which is to be approved by the respective insurer's Board in compliance with IRDAI Regulations."
+  },
+  {
+   "title": "Get a CA certificate before brokers remit premium",
+   "plain": "A broker remitting reinsurance premium must give a chartered accountant's certificate that the amount matches the insurers' statements.",
+   "paras": [
+    "3.8(iii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "iii) A certificate from the Chartered Accountant of the broker, prepared on the basis of certificates and statements obtained from the insurers, to the effect that the proposed remittance of reinsurance premium sought, is in agreement with the various statements/certificates obtained from the insurer/s."
+  },
+  {
+   "title": "Get the IRDAI letter for direct brokers",
+   "plain": "A direct insurance broker placing business outside India must produce IRDAI's approval letter.",
+   "paras": [
+    "3.8(iv)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "iv) Copy of approval letter from IRDAI for placing business outside India by direct insurance brokers."
+  },
+  {
+   "title": "Keep only minimum balances abroad",
+   "plain": "Keep only the minimum needed in foreign currency accounts abroad and bring surplus funds back to India regularly.",
+   "paras": [
+    "3.9",
+    "4.6"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Insurers should endeavour to keep in their foreign currency accounts only the minimum balances required for normal business and transfer to India regularly all surplus funds held at foreign centres."
+  },
+  {
+   "title": "Pay foreign currency life premiums from foreign funds",
+   "plain": "Foreign currency life policies for returning residents need premiums paid from foreign currency funds abroad or their RFC account.",
+   "paras": [
+    "4.2(a)(i)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "provided the premium are paid out of remittances from foreign currency funds held by them abroad or from their Resident Foreign Currency (RFC) account with authorised dealers in India."
+  },
+  {
+   "title": "Get RBI approval to convert rupee life policies",
+   "plain": "Converting a resident's rupee life policy into foreign currency, or moving its records abroad, needs RBI's prior approval.",
+   "paras": [
+    "4.2(a)(iii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(iii) Conversion of Rupee policies on the lives of persons resident in India into foreign currency or transfer of records of such policies to a country outside India is not permitted without prior approval of Reserve Bank."
+  },
+  {
+   "title": "Collect non-resident forex premiums from abroad or NRE/FCNR",
+   "plain": "Foreign currency policies for non-residents need premiums collected in foreign currency from abroad or from NRE or FCNR accounts.",
+   "paras": [
+    "4.2(b)(i)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "provided the premium are collected in foreign currency from abroad or out of NRE/FCNR accounts of the insured or his family members held in India."
+  },
+  {
+   "title": "Get a 7-day repatriation undertaking",
+   "plain": "Before allowing foreign currency premium on a transferred policy, get the holder's undertaking to bring maturity or claim money back within seven days.",
+   "paras": [
+    "4.2(b)(iii)"
+   ],
+   "due": "Within 7 days of receipt",
+   "priority": "Medium",
+   "quote": "provided the policy holder undertakes to repatriate to India the maturity proceeds or any claim amounts due on the policy through normal banking channels with in a period of seven days from the receipt thereof."
+  },
+  {
+   "title": "Pay foreign currency claims in proportion to forex premium",
+   "plain": "On rupee life policies, pay non-resident claimants in foreign currency only in the share of premium that was paid in foreign currency.",
+   "paras": [
+    "4.3(i)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "payments in foreign currency will be permitted only in proportion in which the amount of premium has been paid in foreign currency in relation to the total premium payable."
+  },
+  {
+   "title": "Pay non-repatriable rupee policies only to NRO",
+   "plain": "Claims on rupee policies paid with non-repatriable rupees go only in rupees to the beneficiary's NRO account.",
+   "paras": [
+    "4.3(iv)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "may be paid only in rupees by credit to NRO account of the beneficiary."
+  },
+  {
+   "title": "Recover staff loans abroad in foreign currency",
+   "plain": "Loans to overseas staff against provident fund balances are allowed only if recovered in foreign currency.",
+   "paras": [
+    "4.8(iii)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "provided loan recoveries will be made in foreign currency."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under section 11 of the Foreign Exchange Management Act, 1999, so failing to follow them can lead to action under that Act. They do not set out a separate penalty.",
+   "paras": [
+    "Introduction"
+   ]
+  }
+ ]
+}

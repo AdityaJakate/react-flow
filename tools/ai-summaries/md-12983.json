@@ -1,0 +1,712 @@
+{
+ "code": "md-12983",
+ "summary": [
+  "These directions set how much capital an All India Financial Institution must hold against its risks, following the Basel III framework.",
+  "Total capital must stay at least 9 per cent of risk-weighted assets, with CET 1 at least 5.5 per cent and Tier 1 at least 7 per cent, at all times.",
+  "Capital is tested both for the institution alone and for its group, leaving out insurance and non-financial subsidiaries.",
+  "Detailed terms are set for each kind of capital instrument, including perpetual preference shares, perpetual bonds and Tier 2 bonds.",
+  "Each institution runs a Board-approved internal capital adequacy assessment (ICAAP) and sends the ICAAP document to the RBI by the end of June each year.",
+  "Pillar 3 disclosures go on the institution's website at least half-yearly, with some tables quarterly.",
+  "A leverage ratio of at least 4 per cent must be kept at all times and disclosed and reported to the RBI every quarter."
+ ],
+ "whatChanged": "Amended by the Amendment Directions of January 9, 2026, the Second Amendment Directions of March 10, 2026, the Third Amendment Directions of June 16, 2026, and the Fifth Amendment Directions from October 7, 2026.",
+ "obligations": [
+  {
+   "title": "Board approves the ICAAP design",
+   "plain": "The Board must approve the structure, design and contents of the internal capital adequacy assessment.",
+   "paras": [
+    "6",
+    "223"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The structure, design and contents of an AIFI's Internal Capital Adequacy Assessment Process (ICAAP) should be approved by the Board of Directors"
+  },
+  {
+   "title": "Keep a Board-approved capital plan",
+   "plain": "Have a capital plan approved by the Board that sets capital goals, the timeline and who is responsible.",
+   "paras": [
+    "6",
+    "227"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An AIFI shall have an explicit, Board-approved capital plan which should spell out the institution's objectives in regard to level of capital, the time horizon for achieving those objectives, and in broad terms, the capital planning process and the allocated responsibilities for that process."
+  },
+  {
+   "title": "Keep a Board-approved disclosure policy",
+   "plain": "Have a Board-approved policy on what to disclose and the controls over disclosure.",
+   "paras": [
+    "6",
+    "240"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An AIFI shall have a formal disclosure policy approved by the Board of Directors that addresses the AIFI’s approach for determining what disclosures it shall make and the internal controls over the disclosure process."
+  },
+  {
+   "title": "Board reviews the ICAAP every year",
+   "plain": "At least once a year, the Board must check and record whether the ICAAP meets its aims.",
+   "paras": [
+    "7",
+    "224"
+   ],
+   "due": "Yearly",
+   "priority": "High",
+   "quote": "The Board shall assess and document, at least once a year, whether the processes relating to the ICAAP implemented by an AIFI successfully achieve the objectives envisaged by the board."
+  },
+  {
+   "title": "Meet capital ratios alone and as a group",
+   "plain": "Meet the capital ratios both for the institution on its own and for its consolidated group.",
+   "paras": [
+    "8"
+   ],
+   "due": "At all times",
+   "priority": "High",
+   "quote": "An AIFI shall comply with the capital adequacy ratio requirements at two levels on an ongoing basis"
+  },
+  {
+   "title": "Deduct shortfalls in unconsolidated entities",
+   "plain": "Any capital shortfall in an entity left out of consolidation, such as an insurance subsidiary, comes fully out of CET 1 capital.",
+   "paras": [
+    "8"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "In case of any shortfall in the regulatory capital requirements in the unconsolidated entity (e.g., insurance subsidiary), the shortfall shall be fully deducted from the Common Equity Tier 1 (CET 1) capital."
+  },
+  {
+   "title": "Leave insurance subsidiaries out of consolidation",
+   "plain": "Do not consolidate insurance and non-financial subsidiaries, joint ventures or associates for capital adequacy.",
+   "paras": [
+    "8"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The insurance and non-financial subsidiaries / joint ventures / associates of an AIFI shall not be consolidated for the purpose of capital adequacy."
+  },
+  {
+   "title": "Make sure deducted entities meet their own capital",
+   "plain": "Majority-owned financial entities that are not consolidated must still meet their own capital rules.",
+   "paras": [
+    "8"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An AIFI shall ensure that majority owned financial entities that are not consolidated for capital purposes and for which the investment in equity and other instruments eligible for regulatory capital status is deducted, meet their respective regulatory capital requirements."
+  },
+  {
+   "title": "Keep total capital at 9 per cent",
+   "plain": "Keep total capital at least 9 per cent of risk-weighted assets at all times.",
+   "paras": [
+    "9",
+    "11"
+   ],
+   "due": "At all times",
+   "priority": "High",
+   "quote": "An AIFI shall maintain a minimum total capital (MTC) of 9 per cent of the total RWAs on an ongoing basis i.e., Capital to Risk-weighted Assets Ratio (CRAR) shall be at least 9 per cent on an ongoing basis."
+  },
+  {
+   "title": "Keep CET 1 at 5.5 per cent",
+   "plain": "Keep CET 1 capital at least 5.5 per cent of risk-weighted assets at all times.",
+   "paras": [
+    "11"
+   ],
+   "due": "At all times",
+   "priority": "High",
+   "quote": "CET 1 capital shall be at least 5.5 per cent of the RWAs on an ongoing basis."
+  },
+  {
+   "title": "Keep Tier 1 at 7 per cent",
+   "plain": "Keep Tier 1 capital at least 7 per cent of risk-weighted assets at all times.",
+   "paras": [
+    "11"
+   ],
+   "due": "At all times",
+   "priority": "High",
+   "quote": "Tier 1 capital shall be at least 7 per cent of the RWAs on an ongoing basis."
+  },
+  {
+   "title": "Revalue property every three years",
+   "plain": "Property revaluation reserves count only at a 55 per cent discount, and only if two independent valuers value the property at least every three years.",
+   "paras": [
+    "12"
+   ],
+   "due": "Every three years",
+   "priority": "Medium",
+   "quote": "valuations are obtained, from two independent valuers, at least once in every three years"
+  },
+  {
+   "title": "Count current profits only if provisions are steady",
+   "plain": "Current-year profits can count quarterly only if last year's quarterly NPA provisions stayed within 25 per cent of their average.",
+   "paras": [
+    "12"
+   ],
+   "due": "Quarterly",
+   "priority": "Medium",
+   "quote": "An AIFI may reckon the profits in current financial year for CRAR calculation on a quarterly basis provided the incremental provisions made for Non-Performing Assets (NPAs) at the end of any of the four quarters of the previous financial year have not deviated more than 25 per cent from the average of the four quarters."
+  },
+  {
+   "title": "Deduct losses to date from CET 1",
+   "plain": "Subtract the cumulative net loss up to each quarter end when working out CET 1 for that quarter.",
+   "paras": [
+    "12"
+   ],
+   "due": "Quarterly",
+   "priority": "High",
+   "quote": "Cumulative net loss up to the quarter end shall be deducted while calculating CET 1 for the relevant quarter."
+  },
+  {
+   "title": "Pay share dividends from this year's profit",
+   "plain": "Dividends on common shares may come only from the current year's profit.",
+   "paras": [
+    "13"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "As regards ‘distributable items’, dividend on common shares shall be paid out of current year’s profit only"
+  },
+  {
+   "title": "No loans against own shares",
+   "plain": "Do not lend against the institution's own shares, because that counts as funding its own capital.",
+   "paras": [
+    "13"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An AIFI shall also not extend loans against its own shares as this shall be construed as indirect funding of its own capital."
+  },
+  {
+   "title": "Keep Additional Tier 1 within 1.5 per cent",
+   "plain": "Perpetual preference shares and perpetual bonds together count as Additional Tier 1 only up to 1.5 per cent of risk-weighted assets.",
+   "paras": [
+    "16",
+    "17"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "While complying with minimum Tier 1 of 7 per cent of RWAs, an AIFI shall not admit, PNCPS together with PDI in AT 1 capital, more than 1.5 per cent of RWAs."
+  },
+  {
+   "title": "No put option on perpetual preference shares",
+   "plain": "Perpetual preference shares can't carry a put option, and a call is allowed only after five years.",
+   "paras": [
+    "16"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "PNCPS shall not be issued with a 'put option'."
+  },
+  {
+   "title": "Get RBI approval before any call",
+   "plain": "Calling a capital instrument needs the RBI's prior approval.",
+   "paras": [
+    "16",
+    "17",
+    "20"
+   ],
+   "due": "Before each call",
+   "priority": "High",
+   "quote": "To exercise a call option an AIFI shall receive prior approval of the Reserve Bank (Department of Regulation)"
+  },
+  {
+   "title": "Replace capital before calling it",
+   "plain": "Call an instrument only if it is replaced with capital of the same or better quality, or capital stays well above the minimum.",
+   "paras": [
+    "16",
+    "17",
+    "20"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "It replaces the called instrument with capital of the same or better quality and the replacement of this capital is done at conditions which are sustainable for the income capacity of an AIFI."
+  },
+  {
+   "title": "Get RBI approval for any buy-back",
+   "plain": "Repaying, buying back or redeeming the principal needs the RBI's prior approval, and the market can't be led to expect it.",
+   "paras": [
+    "16",
+    "17"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Principal of the instruments may be repaid (e.g., through repurchase or redemption) only with prior approval of the Reserve Bank and an AIFI shall not assume or create market expectations that supervisory approval shall be given"
+  },
+  {
+   "title": "Keep full discretion to cancel payouts",
+   "plain": "Keep the right to cancel dividends or coupons at any time, and cancelling is not a default.",
+   "paras": [
+    "16",
+    "17"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An AIFI shall have full discretion at all times to cancel distributions / payments."
+  },
+  {
+   "title": "Make preference dividends non-cumulative",
+   "plain": "A missed dividend on perpetual preference shares is never paid later.",
+   "paras": [
+    "16"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The dividend shall not be cumulative."
+  },
+  {
+   "title": "Get approval for a floating reference rate",
+   "plain": "Ask the RBI before offering a floating reference rate, and avoid rates linked to the institution's own credit standing.",
+   "paras": [
+    "16",
+    "17",
+    "20"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An AIFI desirous of offering floating reference rate shall take prior approval of the Reserve Bank (Department of Regulation) as regard permissibility of such reference rates."
+  },
+  {
+   "title": "No lending against own capital instruments",
+   "plain": "Do not buy or fund the purchase of the institution's own capital instruments, or lend against them.",
+   "paras": [
+    "16",
+    "17",
+    "20"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An AIFI shall also not grant advances against the security of PNCPS issued by it."
+  },
+  {
+   "title": "Report missed payouts and unused calls",
+   "plain": "Tell the RBI's Department of Regulation and Department of Supervision about every missed dividend or coupon and every call not exercised.",
+   "paras": [
+    "16",
+    "17",
+    "20"
+   ],
+   "due": "Each time it happens",
+   "priority": "High",
+   "quote": "All instances of non-payment of dividends and non-exercise of call option shall be notified by the issuing AIFI to the Chief General Managers-in-Charge of Department of Regulation and Department of Supervision respectively of the Reserve Bank, Mumbai."
+  },
+  {
+   "title": "Keep foreign investors within limits",
+   "plain": "Foreign institutional investors may hold up to 49 per cent of an issue and NRIs up to 24 per cent, with per-investor caps of 10 and 5 per cent.",
+   "paras": [
+    "16",
+    "17"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Investment by Foreign Institutional Investors (FIIs) and Non-Resident Indians (NRIs) shall be within an overall limit of 49 per cent and 24 per cent of the issue respectively, subject to the investment by each FII not exceeding 10 per cent of the issue, and investment by each NRI not exceeding 5 per cent of the issue."
+  },
+  {
+   "title": "Report foreign money raised within 30 days",
+   "plain": "Report to the RBI's Foreign Exchange Department, issue by issue, the amount raised from foreign investors and NRIs.",
+   "paras": [
+    "16"
+   ],
+   "due": "Within 30 days of each issue",
+   "priority": "Medium",
+   "quote": "The issue-wise details of amount raised as PNCPS qualifying for AT 1 capital by an AIFI from FIIs / NRIs are required to be reported within 30 days of the issue"
+  },
+  {
+   "title": "Report each capital issue to the RBI",
+   "plain": "Send the RBI a report on each issue, certified by the compliance officer, soon after it closes.",
+   "paras": [
+    "16",
+    "17",
+    "20"
+   ],
+   "due": "Soon after each issue",
+   "priority": "High",
+   "quote": "An AIFI issuing PDIs shall submit a report to the Chief General Manager-in-Charge, Department of Regulation, Reserve Bank, Mumbai giving details of the debt raised as per the format prescribed below duly certified by the Chief Compliance Officer of the AIFI, soon after the issue is completed."
+  },
+  {
+   "title": "Report coupons paid from statutory reserves",
+   "plain": "If a coupon has to be paid out of statutory reserves, tell the RBI within 21 days.",
+   "paras": [
+    "17"
+   ],
+   "due": "Within 21 days",
+   "priority": "High",
+   "quote": "In such cases, the AIFI shall report to the Reserve Bank within twenty-one days from the date of such appropriation."
+  },
+  {
+   "title": "Explain risks clearly to retail investors",
+   "plain": "Sales material for retail investors must say in bold how the bond differs from a fixed deposit and that it has no deposit insurance, and investors must sign off.",
+   "paras": [
+    "16",
+    "17",
+    "20"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "All the publicity material, application form and other communication with the investor shall clearly state in bold letters (Arial with font size 14) how a PDI is different from Fixed Deposit particularly that it is not covered by Deposit Insurance."
+  },
+  {
+   "title": "Don't benchmark to the deposit rate",
+   "plain": "For floating rate instruments sold to retail investors, do not use the institution's fixed deposit rate as the benchmark.",
+   "paras": [
+    "17",
+    "20"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "For floating rate instruments, an AIFI shall not use its fixed deposit rate as benchmark"
+  },
+  {
+   "title": "Cap perpetual bonds raised overseas",
+   "plain": "No more than 49 per cent of the eligible amount may be raised in foreign currency or rupee bonds overseas.",
+   "paras": [
+    "17"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Not more than 49 per cent of the eligible amount shall be issued in foreign currency and / or in rupee denominated bonds overseas"
+  },
+  {
+   "title": "Keep a legal opinion for overseas issues",
+   "plain": "For capital bonds issued overseas, get and keep a legal opinion from a lawyer in that country that the terms can be enforced.",
+   "paras": [
+    "17",
+    "20"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An AIFI raising PDIs overseas shall obtain and keep on record a legal opinion from an advocate / attorney practising in the relevant legal jurisdiction"
+  },
+  {
+   "title": "Cap general provisions in Tier 2",
+   "plain": "General provisions and loss reserves count as Tier 2 only up to 1.25 per cent of credit risk-weighted assets.",
+   "paras": [
+    "18"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "However, these items together shall be admitted as Tier 2 capital up to a maximum of 1.25 per cent of the total credit RWAs under the standardised approach."
+  },
+  {
+   "title": "Tier 2 bonds run at least five years",
+   "plain": "Tier 2 bonds need a maturity of at least five years, with no step-ups or rewards for early redemption.",
+   "paras": [
+    "20"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The debt instruments shall have a minimum maturity of five years and there are no step-ups or other incentives to redeem."
+  },
+  {
+   "title": "Discount Tier 2 bonds near maturity",
+   "plain": "Tier 2 bonds count for less each year in their last five years, as the discount table shows.",
+   "paras": [
+    "20"
+   ],
+   "due": "Last five years of tenor",
+   "priority": "Medium",
+   "quote": "The debt instruments shall be subjected to a progressive discount for capital adequacy purposes."
+  },
+  {
+   "title": "Cap foreign currency Tier 2 at 25 per cent",
+   "plain": "Tier 2 bonds in foreign currency may not exceed 25 per cent of unimpaired Tier 1 capital.",
+   "paras": [
+    "20"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The total outstanding amount of Tier 2 Instruments in foreign currency shall not exceed 25 per cent of the unimpaired Tier 1 capital."
+  },
+  {
+   "title": "Keep foreign investment in Tier 2 under USD 500 million",
+   "plain": "Investment by foreign institutional investors in rupee Tier 2 bonds has its own ceiling of USD 500 million.",
+   "paras": [
+    "20"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "However, investment by FIIs in these instruments shall be subject to a separate ceiling of USD 500 million."
+  },
+  {
+   "title": "Use the Basic Indicator Approach",
+   "plain": "Work out the operational risk capital charge with the Basic Indicator Approach.",
+   "paras": [
+    "209",
+    "212",
+    "214"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An AIFI shall adopt the Basic Indicator Approach (BIA) for calculating the Operational Risk capital charge."
+  },
+  {
+   "title": "Prepare the ICAAP for each group entity",
+   "plain": "Prepare the ICAAP for each entity in the group on its own and for the group as a whole.",
+   "paras": [
+    "223"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The ICAAP shall be prepared, on a solo basis, at every tier for each entity within the group, as also at the level of the consolidated AIFI"
+  },
+  {
+   "title": "Keep the risk function independent",
+   "plain": "The chief risk officer must be independent of business lines and report straight to the CEO or managing director and the Board.",
+   "paras": [
+    "223"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An AIFI’s risk function and its chief risk officer (CRO) or equivalent position shall be independent of the individual business lines and report directly to the Chief Executive Officer (CEO) / Managing Director and the institution’s board of directors or its committee in line with extant requirements."
+  },
+  {
+   "title": "Set the risk appetite and limits",
+   "plain": "The Board and senior management must set the risk appetite and firm-wide limits that match it.",
+   "paras": [
+    "223"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Board and senior management shall define the institution’s risk appetite"
+  },
+  {
+   "title": "Report ICAAP results to the Board",
+   "plain": "Give the Board a written record of the ICAAP results from time to time, including stress test results.",
+   "paras": [
+    "223"
+   ],
+   "due": "Periodically",
+   "priority": "High",
+   "quote": "As the ICAAP is an ongoing process, a written record on the outcome of the ICAAP shall be periodically submitted by an AIFI to its Board of Directors."
+  },
+  {
+   "title": "Send the ICAAP document by end of June",
+   "plain": "Send the Board-approved ICAAP document to the RBI's Department of Supervision by the end of June each year.",
+   "paras": [
+    "223"
+   ],
+   "due": "By June 30 each year",
+   "priority": "High",
+   "quote": "The document shall reach the Reserve Bank latest by end of the first quarter (i.e., April-June) of the relevant financial year."
+  },
+  {
+   "title": "Get approval for advanced approaches",
+   "plain": "Ask the RBI before moving to the advanced approaches for measuring risk.",
+   "paras": [
+    "225"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "However, the AIFI shall take prior approval of the Reserve Bank for migrating to the advanced approaches."
+  },
+  {
+   "title": "Have the ICAAP reviewed independently",
+   "plain": "The ICAAP must be reviewed regularly and independently through internal or external audit.",
+   "paras": [
+    "226"
+   ],
+   "due": "Regularly",
+   "priority": "High",
+   "quote": "The ICAAP shall be subject to regular and independent review through an internal or external audit process, separately from the SREP conducted by the Reserve Bank"
+  },
+  {
+   "title": "Review risk processes regularly",
+   "plain": "Review risk management processes regularly, covering data, assumptions, concentration risk and stress testing.",
+   "paras": [
+    "226"
+   ],
+   "due": "Periodically",
+   "priority": "Medium",
+   "quote": "As a minimum, an AIFI shall conduct periodic reviews of its risk management processes"
+  },
+  {
+   "title": "Set capital targets that fit the risks",
+   "plain": "Set capital targets that match the institution's risk profile and operating environment.",
+   "paras": [
+    "228"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An AIFI shall set its capital targets which are consistent with its risk profile and operating environment."
+  },
+  {
+   "title": "Run stress tests as part of the ICAAP",
+   "plain": "Run stress tests regularly on material risks to see how unlikely but possible events would hurt.",
+   "paras": [
+    "229"
+   ],
+   "due": "Periodically",
+   "priority": "High",
+   "quote": "As part of the ICAAP, an AIFI shall, as a minimum, conduct relevant stress tests periodically, particularly in respect of its material risk exposures"
+  },
+  {
+   "title": "Keep disclosures in line with risk management",
+   "plain": "Disclosures must match how senior management and the Board assess and manage risk.",
+   "paras": [
+    "235"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An AIFI’s disclosures shall be consistent with how senior management and the Board of Directors assess and manage the risks of the AIFI."
+  },
+  {
+   "title": "Validate all disclosures",
+   "plain": "Check disclosures properly, for example against the audited financial statements.",
+   "paras": [
+    "238"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The disclosures shall be subjected to adequate validation."
+  },
+  {
+   "title": "Publish Pillar 3 disclosures half-yearly",
+   "plain": "Publish Pillar 3 disclosures at least every half year, and the capital and credit risk tables in Annex III every quarter.",
+   "paras": [
+    "241"
+   ],
+   "due": "Half-yearly, some tables quarterly",
+   "priority": "High",
+   "quote": "An AIFI shall make Pillar 3 disclosures at least on a half yearly basis, irrespective of whether financial statements are audited"
+  },
+  {
+   "title": "Keep a Regulatory Disclosures Section online",
+   "plain": "Keep a Regulatory Disclosures Section on the website, linked clearly from the home page.",
+   "paras": [
+    "242"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An AIFI shall maintain a ‘Regulatory Disclosures Section’ on its websites, where all the information relating to disclosures shall be made available to the market participants."
+  },
+  {
+   "title": "Keep three years of disclosures online",
+   "plain": "Keep at least three years of past disclosure templates on the website.",
+   "paras": [
+    "242"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "An archive for at least three years of all templates relating to prior reporting periods shall be made available by an AIFI on its websites."
+  },
+  {
+   "title": "Reconcile capital to the balance sheet",
+   "plain": "Disclose a full reconciliation of all regulatory capital items back to the balance sheet.",
+   "paras": [
+    "243"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An AIFI shall disclose a full reconciliation of all regulatory capital elements back to the balance sheet in the audited (or unaudited) financial statements."
+  },
+  {
+   "title": "Use the disclosure template as it is",
+   "plain": "Do not add or remove rows or columns in the common disclosure template.",
+   "paras": [
+    "243"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "An AIFI shall not add or delete any rows / columns from the common reporting template."
+  },
+  {
+   "title": "Keep the capital instruments report current",
+   "plain": "Update the main features report whenever a capital instrument is issued, repaid, converted or changed.",
+   "paras": [
+    "241",
+    "243"
+   ],
+   "due": "With each change",
+   "priority": "Medium",
+   "quote": "An AIFI shall keep the completed main features report up-to-date."
+  },
+  {
+   "title": "Update instrument terms promptly",
+   "plain": "When the terms of a capital instrument change, update the published terms promptly.",
+   "paras": [
+    "243"
+   ],
+   "due": "Promptly after each change",
+   "priority": "Medium",
+   "quote": "Whenever there is a change in the terms and conditions of a capital instrument, an AIFI shall update them promptly and make publicly available such updated disclosure."
+  },
+  {
+   "title": "Keep the leverage ratio at 4 per cent",
+   "plain": "Keep a leverage ratio of at least 4 per cent at all times.",
+   "paras": [
+    "245"
+   ],
+   "due": "At all times",
+   "priority": "High",
+   "quote": "An AIFI shall maintain minimum leverage ratio of 4 per cent."
+  },
+  {
+   "title": "Disclose the leverage ratio quarterly",
+   "plain": "Publish the leverage ratio every quarter, for the institution alone and for the group.",
+   "paras": [
+    "245",
+    "253"
+   ],
+   "due": "Quarterly",
+   "priority": "High",
+   "quote": "An AIFI shall publicly disclose its Basel III leverage ratio on both on a standalone and consolidated basis and on a quarterly basis."
+  },
+  {
+   "title": "Report the leverage ratio to the RBI quarterly",
+   "plain": "Report the leverage ratio and its workings to the RBI's Department of Supervision every quarter.",
+   "paras": [
+    "253"
+   ],
+   "due": "Quarterly",
+   "priority": "High",
+   "quote": "An AIFI shall also report its leverage ratio to the Reserve Bank (Department of Supervision) along with detailed calculations of capital and exposure measures on a quarterly basis."
+  },
+  {
+   "title": "Keep every leverage disclosure online",
+   "plain": "Keep all past leverage ratio templates on the website, with no time limit.",
+   "paras": [
+    "253"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "an AIFI shall make available on its websites, an ongoing archive of all reconciliation templates, disclosure templates and explanatory tables relating to prior reporting periods"
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under section 45L of the RBI Act, 1934, so failing to follow them can lead to action under that Act.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "Breaking the disclosure rules can lead to a penalty, including a money penalty.",
+   "paras": [
+    "236"
+   ]
+  },
+  {
+   "text": "Where disclosure is a condition for a lower risk weight or a specific method, an institution that does not disclose may not use that lower risk weight or method.",
+   "paras": [
+    "236"
+   ]
+  },
+  {
+   "text": "Falling below the minimum capital may breach RBI regulations and bring corrective action from the RBI, which can also require more capital under Pillar 2.",
+   "paras": [
+    "222"
+   ]
+  },
+  {
+   "text": "A capital shortfall in an entity left out of consolidation is fully deducted from CET 1 capital.",
+   "paras": [
+    "8"
+   ]
+  },
+  {
+   "text": "Penalties and proceedings for breaches of the repealed instructions still stand.",
+   "paras": [
+    "256"
+   ]
+  }
+ ]
+}

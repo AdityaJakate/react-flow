@@ -1,0 +1,346 @@
+{
+ "code": "md-12870",
+ "summary": [
+  "No one may run an electronic trading platform for securities, money market, forex or derivative instruments without RBI's prior authorisation.",
+  "An operator must be a company incorporated in India, have at least three years of experience running trading infrastructure, and keep a net worth of at least ₹5 crore at all times.",
+  "Operators need fair membership rules, member due diligence with LEI or PAN, fair pre-trade and post-trade information, and risk, surveillance and algo trading controls.",
+  "They must run a business continuity plan, strong cyber security and a yearly IT audit, and keep platform data for at least 10 years.",
+  "Reports go to RBI every quarter by the 15th of the next month and a yearly compliance report by April 30.",
+  "RBI may cancel an authorisation after a hearing, and an operator can only stop operating with RBI's prior approval."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Get RBI authorisation first",
+   "plain": "Do not run an electronic trading platform without RBI's prior authorisation.",
+   "paras": [
+    "3"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Save as otherwise permitted in these Directions, no entity shall operate an ETP covered under the scope of these Directions without obtaining prior authorisation of the Reserve Bank."
+  },
+  {
+   "title": "Trade only approved instruments",
+   "plain": "Allow only instruments RBI approved for the platform.",
+   "paras": [
+    "3"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "ETP operators authorised by the Reserve Bank shall ensure that transactions only in instruments approved by the Reserve Bank at the time of authorisation or at any later point of time when conditions of authorisation are altered are contracted on their platform."
+  },
+  {
+   "title": "Be an Indian company",
+   "plain": "The operator must be a company incorporated in India.",
+   "paras": [
+    "4(a)(i)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The entity shall be a company incorporated in India."
+  },
+  {
+   "title": "Have three years of experience",
+   "plain": "The entity or at least two key managerial personnel need three years of trading infrastructure experience.",
+   "paras": [
+    "4(a)(i)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The entity seeking authorisation as an ETP operator or a minimum of two of its key managerial personnel shall have experience of at least three years in operating trading infrastructure in financial markets."
+  },
+  {
+   "title": "Keep ₹5 crore net worth",
+   "plain": "Keep a net worth of at least ₹5 crore at all times.",
+   "paras": [
+    "4(a)(ii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An entity seeking authorisation as an ETP operator under these Directions shall have a minimum net-worth of ₹5 crore (Rupees five crore only) and shall continue to maintain this minimum net-worth at all times."
+  },
+  {
+   "title": "Keep robust technology",
+   "plain": "Maintain reliable, available, scalable and secure technology suited to the operations.",
+   "paras": [
+    "4(a)(iii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Obtain and maintain robust technology infrastructure with a high degree of reliability, availability, scalability and security in respect of its systems, data and network, appropriate to support its operations and manage the associated risks."
+  },
+  {
+   "title": "Share trade information in real time",
+   "plain": "Be able to share trade information in real time or near real time.",
+   "paras": [
+    "4(a)(iii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Ensure capability to disseminate trade information on a real-time basis or near real-time basis."
+  },
+  {
+   "title": "Stop at once if cancelled",
+   "plain": "If RBI cancels the authorisation, stop operations and return the original letter.",
+   "paras": [
+    "5(g)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "In case of cancellation of authorisation by the Reserve Bank, the operator of the ETP concerned shall stop the ETP operations with immediate effect or from any other date which the Reserve Bank may specifically indicate."
+  },
+  {
+   "title": "Set fair membership criteria",
+   "plain": "Have objective, fair and transparent membership criteria.",
+   "paras": [
+    "6(a)(i)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Have objective, fair and transparent membership criteria"
+  },
+  {
+   "title": "Do member due diligence",
+   "plain": "Check all members at onboarding and keep their information.",
+   "paras": [
+    "6(a)(ii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Undertake due diligence at the time of on-boarding of all members and maintain all relevant information about its members"
+  },
+  {
+   "title": "Identify members by LEI or PAN",
+   "plain": "Identify each member uniquely using LEI and/or PAN.",
+   "paras": [
+    "6(a)(iii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Identify its members uniquely using Legal Entity Identifier (LEI) and/or Permanent Account Number (PAN)"
+  },
+  {
+   "title": "Share pre-trade and post-trade data fairly",
+   "plain": "Give members pre-trade and post-trade information on a fair, non-discriminatory basis.",
+   "paras": [
+    "6(a)(v)",
+    "6(a)(vi)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Make available post-trade information such as the price, volume and time of transactions or such other information, to its members, in a fair and non-discriminatory basis consistent with the rules governing transactions"
+  },
+  {
+   "title": "Make rules freely available",
+   "plain": "Make all platform rules and documents freely available to members.",
+   "paras": [
+    "6(a)(vii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Ensure that all documents, rules or regulations referred to in paragraph 6(a)(iv) above are freely available to its members."
+  },
+  {
+   "title": "Run a risk management framework",
+   "plain": "Put in place full risk management and internal controls over all operations.",
+   "paras": [
+    "6(b)(i)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An ETP operator shall put in place a comprehensive risk management framework, including a robust internal control framework, covering all aspects of its operations."
+  },
+  {
+   "title": "Control access and errors",
+   "plain": "Prevent unauthorised access and use pre-trade and post-trade controls against erroneous trades.",
+   "paras": [
+    "6(b)(ii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Put in place appropriate pre-trade and post-trade controls to reduce the likelihood of erroneous transactions such as off-market quotes or trades, fat finger errors, unintended or uncontrolled trading activity by members, etc."
+  },
+  {
+   "title": "Test and onboard algo systems",
+   "plain": "Where algo trading is allowed, set a testing and onboarding framework for algo systems.",
+   "paras": [
+    "6(b)(iii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Put in place a framework for testing and on-boarding of algo systems"
+  },
+  {
+   "title": "Set rules for exigencies",
+   "plain": "Have transparent rules for suspending trading, cancelling trades and system faults.",
+   "paras": [
+    "6(b)(iv)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Such exigencies should be dealt with in accordance with clearly laid down rules and regulations."
+  },
+  {
+   "title": "Resolve member disputes",
+   "plain": "Have an arrangement for disputes between members.",
+   "paras": [
+    "6(b)(v)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An ETP operator shall put in place an arrangement to address any dispute that may arise or is likely to arise between its members."
+  },
+  {
+   "title": "Run surveillance",
+   "plain": "Monitor trading in real time and after the fact to keep markets fair.",
+   "paras": [
+    "6(c)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An ETP operator shall implement surveillance systems and controls to ensure fair and orderly trading to maintain market integrity and monitor trading activity on a real time and post facto basis."
+  },
+  {
+   "title": "Disclose conflicts of interest",
+   "plain": "Tell RBI about conflicts from related parties or group agencies.",
+   "paras": [
+    "6(d)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An ETP operator shall identify and disclose to the Reserve Bank conflicts of interest, if any, arising from the participation of related parties or group agencies."
+  },
+  {
+   "title": "Keep fees fair and transparent",
+   "plain": "Use a fair, non-discriminatory and transparent fee structure.",
+   "paras": [
+    "6(e)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An ETP operator shall implement a fair, non-discriminatory and transparent fee structure for its members."
+  },
+  {
+   "title": "Manage outsourcing risk",
+   "plain": "Govern outsourcing risks and keep it from hindering compliance.",
+   "paras": [
+    "6(f)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "It has an effective governance and risk management mechanism for managing all risks inherent in such outsourcing relationships"
+  },
+  {
+   "title": "Have a business continuity plan",
+   "plain": "Keep a BCP with contingency and disaster recovery arrangements.",
+   "paras": [
+    "6(g)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An ETP operator shall have in place a suitable Business Continuity Plan (BCP) including contingency and disaster recovery arrangements that are appropriate to the nature, scale and complexity of its business to ensure continuity and availability of its operations."
+  },
+  {
+   "title": "Keep strong cyber security",
+   "plain": "Put in place robust information and cyber security controls.",
+   "paras": [
+    "6(h)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An ETP operator shall put in place robust information/cyber security controls and processes along with adequate information and data security infrastructure."
+  },
+  {
+   "title": "Do a yearly IT audit",
+   "plain": "Get an IT/IS audit at least once a year by qualified auditors.",
+   "paras": [
+    "6(i)"
+   ],
+   "due": "Yearly",
+   "priority": "High",
+   "quote": "An ETP operator shall carry out IT/IS audit, at least once in a year, by auditors with Certified Information System Auditor (CISA) certificates or auditors empanelled by Indian Computer Emergency Response Team (CERT-In) or such other professional bodies."
+  },
+  {
+   "title": "Keep data for 10 years",
+   "plain": "Keep all platform data retrievable for at least 10 years.",
+   "paras": [
+    "6(j)(ii)"
+   ],
+   "due": "10 years",
+   "priority": "High",
+   "quote": "All data relating to activities on the ETP shall be maintained in easily retrievable media for at least 10 years."
+  },
+  {
+   "title": "Send a quarterly report",
+   "plain": "Report on the platform's functioning by the 15th of the month after each quarter.",
+   "paras": [
+    "7(i)"
+   ],
+   "due": "15th of the month after each quarter",
+   "priority": "High",
+   "quote": "on or before the 15th day of the month following the quarter."
+  },
+  {
+   "title": "Send a yearly compliance report",
+   "plain": "Report compliance status for each financial year by April 30.",
+   "paras": [
+    "7(ii)"
+   ],
+   "due": "April 30 each year",
+   "priority": "High",
+   "quote": "An ETP operator shall furnish a report, in respect of each financial year, to the Reserve Bank, on the status of their compliance with these Directions and the terms and conditions prescribed to them at the time of grant of authorization or subsequently on or before the 30th of April of the succeeding financial year."
+  },
+  {
+   "title": "Report trades to a repository",
+   "plain": "Report transaction information to a trade repository as RBI specifies.",
+   "paras": [
+    "7(iii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An ETP operator shall report transaction information to any trade repository or reporting platform, in the format and within the timeframe prescribed and in the manner, as specified by the Reserve Bank."
+  },
+  {
+   "title": "Report disruptions promptly",
+   "plain": "Tell RBI promptly of any disruption or market abuse.",
+   "paras": [
+    "7(vi)"
+   ],
+   "due": "Promptly",
+   "priority": "High",
+   "quote": "of any event resulting in disruption of activities or market abuse."
+  },
+  {
+   "title": "Get approval to stop operating",
+   "plain": "End operations only with RBI's prior approval and return the authorisation letter.",
+   "paras": [
+    "8"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In such case, the ETP operator shall surrender to the Reserve Bank the letter of authorisation in original granted to it to commence or carry on the ETP operations."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under section 45W read with section 45U of the RBI Act, 1934, so failing to follow them can lead to action under that Act.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "RBI may take steps, including imposing extra conditions, if an operator breaks these directions or its authorisation conditions.",
+   "paras": [
+    "5(e)"
+   ]
+  },
+  {
+   "text": "After a hearing, RBI may cancel the authorisation for a breach of law, RBI instructions or authorisation conditions, or in the public interest. The operator must then stop at once and return the original authorisation letter.",
+   "paras": [
+    "5(f)",
+    "5(g)"
+   ]
+  }
+ ]
+}

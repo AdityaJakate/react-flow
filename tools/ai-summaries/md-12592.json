@@ -1,0 +1,352 @@
+{
+ "code": "md-12592",
+ "summary": [
+  "These directions set the rules for issuing, trading and repaying commercial paper (CP) and non-convertible debentures (NCDs) of up to one year, from April 01, 2024.",
+  "Companies, NBFCs including HFCs, InvITs, REITs, AIFIs and other bodies with net worth of ₹100 crore or more can issue them if all their loans are standard.",
+  "Issues must be in demat form, in ₹5 lakh units, rated at least A3, settled within T+4 days and run through an issuing and paying agent (IPA).",
+  "CPs run 7 days to one year and NCDs 90 days to one year, with no call or put options, underwriting or investment in related-party issues.",
+  "Defaults must be reported and made public the same day, and a defaulting issuer cannot issue again for up to six months.",
+  "Issues, trades, buybacks and defaults must be reported on CCIL's F-TRAC platform, and RBI can bar violators from the market for up to a month at a time."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Issue only if all loans are standard",
+   "plain": "An issuer's fund-based facilities from banks, AIFIs and NBFCs must be standard when it issues.",
+   "paras": [
+    "3(a)",
+    "3(b)"
+   ],
+   "due": "At the time of issue",
+   "priority": "High",
+   "quote": "all fund-based facilities availed, if any, by the issuer from banks/ AIFIs / NBFCs are classified as Standard at the time of issue."
+  },
+  {
+   "title": "Do not invest in related-party issues",
+   "plain": "No one may buy CPs or NCDs issued by a related party, in the primary or secondary market.",
+   "paras": [
+    "4"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Provided that no person, resident or non-resident, can invest in CPs and NCDs issued by related parties either in the primary or through the secondary market."
+  },
+  {
+   "title": "Issue only in demat form",
+   "plain": "Issue CPs and NCDs in dematerialised form, held with a SEBI-registered depository.",
+   "paras": [
+    "5(a)(i)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "CPs and NCDs shall be issued in dematerialised form and held with a depository registered with SEBI."
+  },
+  {
+   "title": "Issue in units of ₹5 lakh",
+   "plain": "Use a minimum denomination of ₹5 lakh and multiples of ₹5 lakh.",
+   "paras": [
+    "5(a)(ii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "CPs and NCDs shall be issued in minimum denomination of ₹5 lakh and in multiples of ₹5 lakh thereafter."
+  },
+  {
+   "title": "Keep within the allowed tenor",
+   "plain": "CPs must run 7 days to one year and NCDs 90 days to one year.",
+   "paras": [
+    "5(a)(iii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The tenor of a CP shall not be less than seven days or more than one year. The tenor of an NCD shall not be less than ninety days or more than one year."
+  },
+  {
+   "title": "Do not add options, underwriting or co-acceptance",
+   "plain": "Do not issue CPs or NCDs with call or put options, or have them underwritten or co-accepted.",
+   "paras": [
+    "5(a)(iv)",
+    "5(a)(v)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Issuance of a CP/NCD with options (call/put) is not permitted."
+  },
+  {
+   "title": "Make the minimum offer document disclosures",
+   "plain": "Include at least the disclosures in Annex I in the offer document.",
+   "paras": [
+    "5(a)(vi)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The end-use of the funds raised through a CP or an NCD shall be disclosed in the offer document."
+  },
+  {
+   "title": "Settle primary issues within T+4",
+   "plain": "Settle both the funds and the instruments within four working days of the deal date.",
+   "paras": [
+    "5(a)(vii)"
+   ],
+   "due": "Within T+4 working days",
+   "priority": "High",
+   "quote": "shall be settled within a period not exceeding T+4 working days"
+  },
+  {
+   "title": "Cap individual subscriptions at 25%",
+   "plain": "Individuals and HUFs together may take no more than 25% of any primary issue.",
+   "paras": [
+    "5(a)(viii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Total subscription by all individuals, including Hindu Undivided Families, in any primary issuance of CPs or NCDs shall not exceed 25 per cent of the total amount issued."
+  },
+  {
+   "title": "Link floating NCD coupons to approved benchmarks",
+   "plain": "Tie floating-rate NCD coupons to an FBA benchmark, a FIMMDA-approved rate or an RBI policy rate.",
+   "paras": [
+    "5(b)(iii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The coupon on floating rate NCDs shall be linked to a benchmark published by a Financial Benchmark Administrator or approved by the Fixed Income Money Market and Derivatives Association of India (FIMMDA) for this purpose."
+  },
+  {
+   "title": "Disclose the end-use of funds",
+   "plain": "Say in the offer document how the money will be used, with exact detail if not for current assets or operating costs.",
+   "paras": [
+    "5(d)(i)",
+    "5(d)(ii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Where funds raised are used for purposes other than financing current assets and operating expenses, the exact/ specific end-use shall be disclosed in the offer document."
+  },
+  {
+   "title": "Give the IPA an end-use certificate",
+   "plain": "Give the IPA a CEO or CFO certificate on use of funds within 3 months of issue or at maturity, if earlier.",
+   "paras": [
+    "5(d)(iii)"
+   ],
+   "due": "Within 3 months of issue or at maturity, whichever is earlier",
+   "priority": "High",
+   "quote": "The certificate shall be provided to the IPA within 3 months of the issue of CP/NCD or on maturity of the issue, whichever is earlier."
+  },
+  {
+   "title": "Get at least an A3 rating",
+   "plain": "The minimum credit rating for an issue is A3 on SEBI's scale.",
+   "paras": [
+    "5(e)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The minimum credit rating, assigned by a Credit Rating Agency (CRA), for the issuance of CPs and NCDs shall be ‘A3’ as per rating symbol and definition prescribed by SEBI."
+  },
+  {
+   "title": "Appoint an IPA and, for NCDs, a debenture trustee",
+   "plain": "Appoint an IPA for every issue and a debenture trustee for every NCD issue, and route subscriptions through the IPA.",
+   "paras": [
+    "5(f)(i)",
+    "5(f)(ii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An IPA shall be appointed for each issuance of a CP and an NCD. A Debenture Trustee shall also be appointed for each issuance of an NCD."
+  },
+  {
+   "title": "Keep within Board-approved issue limits",
+   "plain": "Keep total CPs and NCDs within limits set by the Board and any limit set by your regulator.",
+   "paras": [
+    "5(f)(iii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The aggregate amount of CPs and NCDs which can be issued by an issuer shall be within such limits as may be approved by the Board of Directors or its equivalent body."
+  },
+  {
+   "title": "Settle secondary trades on T+0 or T+1",
+   "plain": "Settle OTC trades on the same or next day, with CP trades settled on a DvP basis.",
+   "paras": [
+    "5(g)(ii)",
+    "5(g)(iii)"
+   ],
+   "due": "T+0 or T+1",
+   "priority": "Medium",
+   "quote": "The settlement cycle for OTC trades in CPs and NCDs shall be either T+0 or T+1."
+  },
+  {
+   "title": "Follow buyback conditions",
+   "plain": "Buy back only after the minimum period, on identical terms to all investors and at market price, through the IPA.",
+   "paras": [
+    "5(h)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The buyback offer shall be extended to all investors in a particular issue on identical terms and conditions."
+  },
+  {
+   "title": "Fund redemptions by 3 PM",
+   "plain": "Make redemption money available to the IPA by 3:00 PM on the due date, with no grace period.",
+   "paras": [
+    "5(i)"
+   ],
+   "due": "3:00 PM on redemption date",
+   "priority": "High",
+   "quote": "The issuer shall make the funds for redemption available to the IPA by 3:00 P.M. on the redemption date."
+  },
+  {
+   "title": "Report a default to the IPA by 5 PM",
+   "plain": "Tell the IPA, and the debenture trustee for NCDs, about a default before 5 PM that day.",
+   "paras": [
+    "5(j)(i)"
+   ],
+   "due": "Before 5:00 PM on the day of default",
+   "priority": "High",
+   "quote": "shall inform the details of any default in payments related to a CP/NCD to the IPA before 5:00 pm on the date of the default."
+  },
+  {
+   "title": "Make defaults public",
+   "plain": "Publish details of any default, for example on your website.",
+   "paras": [
+    "5(j)(ii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Information about any default in payments related a CP/NCD shall be publicly disseminated (e.g., through its website) by the issuer."
+  },
+  {
+   "title": "Share partial repayments in proportion",
+   "plain": "Distribute any partial repayment on a defaulted issue in proportion to each investor's holding.",
+   "paras": [
+    "5(j)(iii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Partial repayments, if any, of a CP/NCD shall be distributed to investors of the CP/NCD in proportion to the investment made in the CP /NCD."
+  },
+  {
+   "title": "Stop issuing after a default",
+   "plain": "After a default, do not issue until full repayment or six months, whichever is earlier.",
+   "paras": [
+    "5(j)(vi)"
+   ],
+   "due": "Until repaid or six months after default",
+   "priority": "High",
+   "quote": "In the event of default of a CP / NCD, the issuer shall not be allowed to issue CPs or NCDs till full repayment of the defaulted obligation or six months after the date of default, whichever is earlier."
+  },
+  {
+   "title": "Trade only in market hours",
+   "plain": "Issue and trade between 9:00 AM and 5:00 PM on working days.",
+   "paras": [
+    "5(k)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Primary issuance and secondary market trading hours shall be between 9:00 AM and 5:00 PM on a working day or as specified by the Reserve Bank from time to time."
+  },
+  {
+   "title": "Report primary issues on F-TRAC",
+   "plain": "The IPA must report every primary issue on F-TRAC by 5:30 PM on the issue day.",
+   "paras": [
+    "6(a)"
+   ],
+   "due": "By 5:30 PM on issue day",
+   "priority": "High",
+   "quote": "Details of all issuances in primary markets of the CPs and NCDs shall be reported by the IPA on the F-TRAC platform by 5:30 PM on the day of issuance."
+  },
+  {
+   "title": "Report secondary trades within 15 minutes",
+   "plain": "Each party must report every secondary trade on F-TRAC within 15 minutes of execution.",
+   "paras": [
+    "6(b)"
+   ],
+   "due": "Within 15 minutes of execution",
+   "priority": "High",
+   "quote": "shall be reported with time stamp within 15 minutes of execution (the time when price is agreed) on the F-TRAC platform by each counterparty to the transaction."
+  },
+  {
+   "title": "Report buybacks and defaults on F-TRAC",
+   "plain": "The IPA must report buybacks, defaults and repayments of defaults on F-TRAC by 5:30 PM that day.",
+   "paras": [
+    "6(c)",
+    "6(d)"
+   ],
+   "due": "By 5:30 PM on the day",
+   "priority": "High",
+   "quote": "Instances of default and repayment of defaulted obligation shall be reported by the IPA on the F-TRAC platform by 5:30 PM on the day of default or the day of repayment of defaulted obligations, as the case may be."
+  },
+  {
+   "title": "Depositories report holdings fortnightly",
+   "plain": "Depositories must report CP and NCD holdings to RBI on the 15th and last day of each month.",
+   "paras": [
+    "6(e)"
+   ],
+   "due": "Fortnightly",
+   "priority": "Medium",
+   "quote": "at fortnightly intervals (on the 15th day and on the last day of the month) or as and when called upon to do so by the Reserve Bank."
+  },
+  {
+   "title": "Debenture trustees report quarterly",
+   "plain": "Debenture trustees must report outstanding NCDs and defaults to RBI within 15 days of each quarter end.",
+   "paras": [
+    "6(f)"
+   ],
+   "due": "Within 15 days of quarter end",
+   "priority": "Medium",
+   "quote": "The Debenture Trustee shall report the details of the outstanding amount of NCDs and the particulars of default in repayment of NCD, at quarterly intervals (within 15 days from the end of the quarter)"
+  },
+  {
+   "title": "IPA checks each issue",
+   "plain": "The IPA must check the issuer is authorised and the issue complies, hold the documents and issue its certificate.",
+   "paras": [
+    "7(a)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Ensure that the issuer of a CP/NCD is authorised to borrow through CPs and/or NCDs and that the issuance is in compliance with these Directions."
+  },
+  {
+   "title": "Use only an eligible rating agency",
+   "plain": "Ratings must come from a SEBI-registered agency accredited by RBI for bank loan ratings.",
+   "paras": [
+    "7(c)(i)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A CRA registered with SEBI and accredited by the Reserve Bank as External Credit Assessment Institution (ECAI) for assigning bank loan ratings shall be eligible to rate CPs and NCDs."
+  },
+  {
+   "title": "Give RBI information when asked",
+   "plain": "Any participant must give RBI the information or clarification it asks for in time.",
+   "paras": [
+    "8"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "the agency shall furnish such additional information and clarification within the time frame specified."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "RBI may, in addition to any penal or regulatory action under law, bar a violator from the CP and NCD markets for up to one month at a time after a hearing, and will make that action public.",
+   "paras": [
+    "10"
+   ]
+  },
+  {
+   "text": "RBI may stop an IPA, a debenture trustee or a rating agency that breaks these directions from acting in that role for a period it decides.",
+   "paras": [
+    "7(a)(vii)",
+    "7(b)(iv)",
+    "7(c)(iv)"
+   ]
+  },
+  {
+   "text": "A defaulting issuer cannot issue CPs or NCDs until it repays in full or six months pass, whichever is earlier.",
+   "paras": [
+    "5(j)(vi)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,608 @@
+{
+ "code": "md-13779",
+ "summary": [
+  "These directions set the routes through which persons resident outside India can invest in Indian debt instruments, and apply with immediate effect from December 4, 2026.",
+  "Foreign portfolio investors can buy government securities under the General Route within set limits, or without limit in specified central government securities under the Fully Accessible Route.",
+  "Corporate debt securities, other than money market instruments, can be bought without limit under the Single Access Route, subject to bans on short optionality, partly paid instruments and some short-duration products.",
+  "Holders of Special Rupee Vostro Accounts can invest their surplus rupees in central government securities, bonds and commercial papers, with AD Category-I banks running the accounts and reporting.",
+  "No new investments are allowed under the Voluntary Retention Route; existing ones keep the old rules until their retention period ends.",
+  "OTC government securities trades by FPIs must be reported to NDS-OM within three hours of market close on the trade date.",
+  "Breaches of limits must be reversed, and custodians report violations to SEBI unless a minor one is fixed within five working days.",
+  "A separate scheme lets eligible investors in the IFSC trade and settle sovereign green bonds."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Stop new VRR investments",
+   "plain": "No new investments may be made under the Voluntary Retention Route.",
+   "paras": [
+    "7"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "No further investments in debt instruments under the VRR shall be permitted."
+  },
+  {
+   "title": "Stay within limits",
+   "plain": "FPIs and custodians are responsible for keeping within all limits, including 6 per cent of central and 2 per cent of state government securities.",
+   "paras": [
+    "9",
+    "12",
+    "21"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The primary responsibility of complying with all applicable limits / regulations / directions for investment in debt instruments by FPIs shall lie with the FPIs and the custodians."
+  },
+  {
+   "title": "Count municipal bonds under state limit",
+   "plain": "Municipal bond holdings count against the state government securities limit.",
+   "paras": [
+    "9"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Investments in municipal bonds shall be reckoned under the investment limit for State Government Securities."
+  },
+  {
+   "title": "Count reinvested coupons",
+   "plain": "Reinvested coupons are added to limit use when limits are reset.",
+   "paras": [
+    "10(1)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Such reinvestments will be added to the amount of utilisation at the time of periodic re-setting of limits."
+  },
+  {
+   "title": "Reinvest sale proceeds within two days",
+   "plain": "Sale or redemption proceeds can be reinvested within two working days whatever the limit; later reinvestment needs available limit.",
+   "paras": [
+    "10(2)"
+   ],
+   "due": "Within two working days",
+   "priority": "Medium",
+   "quote": "Any reinvestment beyond two working days shall be subject to availability of limits for that category."
+  },
+  {
+   "title": "CCIL tracks limit use",
+   "plain": "CCIL monitors how much of the FPI limits is used and publishes the levels.",
+   "paras": [
+    "11"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The Clearing Corporation of India Ltd. (CCIL) shall monitor the utilisation of the investment limits for FPI investment in Central Government Securities and State Government Securities."
+  },
+  {
+   "title": "Specified securities stay eligible",
+   "plain": "Once a security is put under the Fully Accessible Route it stays eligible until maturity, with no investment limit.",
+   "paras": [
+    "14(3)",
+    "15"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "FPI investment in ‘specified securities’ under this Route shall not be subject to any investment limit as applicable for investments in Government Securities through the General Route."
+  },
+  {
+   "title": "No short optionality",
+   "plain": "FPIs must not buy corporate debt with an option exercisable within a year of issue.",
+   "paras": [
+    "20(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "corporate debt securities with any optionality clause that is exercisable within a year from the date of issue"
+  },
+  {
+   "title": "No short amortised debt",
+   "plain": "FPIs must not buy partly paid debt or amortised corporate debt with a duration of up to one year.",
+   "paras": [
+    "20(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "amortised corporate debt securities where the duration of the instrument is up to one year."
+  },
+  {
+   "title": "End-use limits on unlisted bonds",
+   "plain": "Unlisted bonds bought by FPIs cannot fund real estate business, capital market or land purchase.",
+   "paras": [
+    "20(2)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "FPI investment in unlisted corporate debt securities in the form of non-convertible debentures / bonds issued by public or private companies shall be subject to end-use restrictions on investments in real estate business, capital market, and purchase of land."
+  },
+  {
+   "title": "Sell if a bond is not listed in time",
+   "plain": "If a to-be-listed bond is not listed within SEBI's period, the FPI must sell it at once.",
+   "paras": [
+    "20(3)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "If the corporate debt security is not listed within such period prescribed by Securities and Exchange Board of India (SEBI) for the purpose, the FPI shall immediately sell the corporate debt security to the issuer or to a third party."
+  },
+  {
+   "title": "Include a buyback clause",
+   "plain": "The offer terms must make the issuer redeem or buy back the bond if it is not listed in time.",
+   "paras": [
+    "20(3)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "the terms of offer to an FPI investing in such securities shall contain a clause requiring the issuer to immediately redeem / buyback the corporate debt security in such an eventuality."
+  },
+  {
+   "title": "Use only SRVA surplus",
+   "plain": "SRVA purchases are paid from the surplus balance, and all proceeds go back to the same account.",
+   "paras": [
+    "28"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The amount of consideration for purchase of eligible instruments shall be paid out of the rupee surplus balance held in the SRVA and all sale / maturity proceeds and interest payments shall be credited to the same account."
+  },
+  {
+   "title": "SRVA bonds follow FPI rules",
+   "plain": "Bond investments from an SRVA follow the same conditions as for FPIs.",
+   "paras": [
+    "26"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Investments in non-convertible debentures / bonds shall be in terms of the same stipulations prescribed for FPIs in paragraphs 19 and 20 of these Directions."
+  },
+  {
+   "title": "SRVA compliance responsibility",
+   "plain": "SRVA holders and the AD Category-I banks holding the accounts are responsible for compliance.",
+   "paras": [
+    "27"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The primary responsibility of complying with all applicable limits / conditions for such investment shall lie with the SRVA holders and the AD Category – I banks where these accounts are maintained."
+  },
+  {
+   "title": "Open separate security accounts",
+   "plain": "AD banks open separate security accounts for SRVA holders' government securities.",
+   "paras": [
+    "29(1)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "open separate security accounts for SRVA holders for holding all their investments in Central Government Securities (including Treasury Bills)"
+  },
+  {
+   "title": "Help open demat accounts",
+   "plain": "AD banks help SRVA holders open separate demat accounts for bonds and commercial papers.",
+   "paras": [
+    "29(2)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "facilitate opening of separate demat accounts for SRVA holders for holding all their investments in non-convertible debentures / bonds and commercial papers issued by an Indian company"
+  },
+  {
+   "title": "Give NDS-OM access",
+   "plain": "AD banks help SRVA holders trade government securities on NDS-OM.",
+   "paras": [
+    "29(3)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "facilitate SRVA holders to access Negotiated Dealing System-Order Matching (NDS-OM) Electronic Trading Platform for undertaking transactions in Central Government Securities (including Treasury Bills)"
+  },
+  {
+   "title": "Report SRVA OTC trades to NDS-OM",
+   "plain": "AD banks report SRVA holders' OTC government securities trades made off NDS-OM.",
+   "paras": [
+    "29(4)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "report to NDS-OM all over-the-counter transactions in Central Government Securities (including Treasury Bills), undertaken by the SRVA holders outside that platform, in terms of extant guidelines"
+  },
+  {
+   "title": "Report SRVA bond trades to depositories",
+   "plain": "AD banks report SRVA holders' bond and commercial paper trades to a SEBI-registered depository.",
+   "paras": [
+    "29(5)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "report the transactions by SRVA holders in non-convertible debentures / bonds and commercial papers issued by an Indian company to depository(ies) registered with SEBI."
+  },
+  {
+   "title": "Send SRVA reports to the RBI",
+   "plain": "AD banks send any reports on these trades in the RBI's format and timelines.",
+   "paras": [
+    "29(6)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "furnish any report / information relating to these transactions in such format and within such timelines as the Reserve Bank may prescribe"
+  },
+  {
+   "title": "Check SRVA investments comply",
+   "plain": "AD banks make sure SRVA investments follow all rules and laws.",
+   "paras": [
+    "29(7)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "ensure that investment by SRVA holders in eligible instruments are in compliance with all applicable regulations and legal provisions."
+  },
+  {
+   "title": "Individual investor compliance",
+   "plain": "Individual non-residents and their AD Category-I banks are responsible for compliance.",
+   "paras": [
+    "32"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The primary responsibility of complying with all applicable regulations / directions for investments in debt instruments by individual PROIs, including NRIs and OCIs, shall lie with the PROIs and the AD Category-I banks, through which such investments are being made."
+  },
+  {
+   "title": "Report FPI OTC trades in three hours",
+   "plain": "Report FPI OTC government securities trades to NDS-OM on the trade date within three hours of market close.",
+   "paras": [
+    "33(4)"
+   ],
+   "due": "Trade date, within 3 hours of market close",
+   "priority": "High",
+   "quote": "All OTC trades in Government Securities undertaken by FPIs (except transactions undertaken using the NDS-OM web module) shall be reported to the NDS-OM platform on the trade date within three hours after the close of trading hours for the Government Securities market"
+  },
+  {
+   "title": "Domestic counterparties keep reporting",
+   "plain": "Domestic participants, including FPI counterparties, keep reporting trades to NDS-OM.",
+   "paras": [
+    "33(4)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Domestic market participants, including domestic counterparties to transactions with FPIs, shall continue to report transactions to the NDS-OM platform as per extant instructions."
+  },
+  {
+   "title": "Settle web module trades T+1",
+   "plain": "OTC trades settle T+1 or T+2, but NDS-OM web module trades settle only T+1.",
+   "paras": [
+    "33(5)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "However, transactions undertaken through the NDS-OM web module shall be settled only on a T+1 basis."
+  },
+  {
+   "title": "Lend for margins under credit policy",
+   "plain": "AD banks may lend to FPIs for CCIL margins under their credit risk framework.",
+   "paras": [
+    "33(3)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "AD Category-I Banks may lend to FPIs in accordance with their credit risk management frameworks for the purpose of placing margins with CCIL for the settlement of Government Securities transactions by FPIs."
+  },
+  {
+   "title": "Count at face value",
+   "plain": "Measure investment amounts at the face value of the securities.",
+   "paras": [
+    "34"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Amounts of investment in Central Government Securities (including Treasury Bills), State Government Securities, and corporate debt securities shall be reckoned in terms of the face value of securities."
+  },
+  {
+   "title": "Follow the payment rules",
+   "plain": "Pay for and repatriate investments as Schedule 1 of the Debt Instruments Regulations sets out.",
+   "paras": [
+    "36"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The mode of payment for investments in eligible instruments by all non-residents and remittance / credit of sale / maturity proceeds thereof shall be in terms of paragraphs 2 and 4 of Schedule 1 to the Foreign Exchange Management (Debt Instruments) Regulations, 2019."
+  },
+  {
+   "title": "Give the RBI information",
+   "plain": "Give any information or clarification the RBI asks for, on time and in its format.",
+   "paras": [
+    "37"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Such persons, agencies and participants shall furnish such information, statement or clarification within such time, and in the manner, as specified by the Reserve Bank, from time to time."
+  },
+  {
+   "title": "Reverse limit breaches",
+   "plain": "Any transaction or investment that breaches a limit must be reversed.",
+   "paras": [
+    "39"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Any transaction / investment in breach of applicable investment limit shall need to be reversed."
+  },
+  {
+   "title": "Fix minor violations in five days",
+   "plain": "FPIs can fix minor violations with custodian approval, within five working days.",
+   "paras": [
+    "40"
+   ],
+   "due": "Within five working days",
+   "priority": "High",
+   "quote": "FPIs are permitted, with the approval of the custodian, to regularize minor violations immediately upon notice, and in any case, within five working days from occurrence of the violation."
+  },
+  {
+   "title": "Custodians report violations to SEBI",
+   "plain": "Custodians report to SEBI all violations other than minor ones fixed in time.",
+   "paras": [
+    "40"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Custodians shall report to SEBI all violations that do not fall within the ambit of minor violations as well as minor violations that have not been regularised within the time period permitted as above."
+  },
+  {
+   "title": "Keep 75 per cent of VRR invested",
+   "plain": "Existing VRR investors keep at least 75 per cent of their committed size invested through the retention period.",
+   "paras": [
+    "Annex I 4(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An FPI shall invest at least 75 per cent of its CPS within three months from the date of allotment and remain invested to a minimum extent of 75 per cent of the CPS at all times during the committed retention period."
+  },
+  {
+   "title": "Block repatriation below 75 per cent",
+   "plain": "Custodians must not allow repatriation that drops a VRR investor below 75 per cent.",
+   "paras": [
+    "Annex I 4(3)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Custodians shall not permit any repatriation from the cash accounts of an FPI, if such transaction leads to the FPI’s assets falling below the minimum stipulated level of 75 per cent of CPS during the retention period."
+  },
+  {
+   "title": "Tell custodian about a VRR rollover",
+   "plain": "An FPI extending its retention period tells its custodian before the period ends, and the custodian tells CCIL.",
+   "paras": [
+    "Annex I 5(1)"
+   ],
+   "due": "Before the retention period ends",
+   "priority": "Medium",
+   "quote": "the FPI shall convey this decision to its custodian before the end of the committed retention period."
+  },
+  {
+   "title": "Buyer takes on VRR terms",
+   "plain": "An FPI buying VRR holdings early follows all the seller's VRR terms.",
+   "paras": [
+    "Annex I 5(2)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The FPI (or FPIs) buying such investment shall abide by all the terms and conditions applicable to the selling FPI under the VRR."
+  },
+  {
+   "title": "Use SNRR accounts for VRR",
+   "plain": "All VRR money flows go through separate SNRR accounts.",
+   "paras": [
+    "Annex I 6"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "All fund flows relating to investment through the VRR shall be reflected in such account(s)."
+  },
+  {
+   "title": "Custodians keep VRR legal papers",
+   "plain": "Custodians keep legal documents with FPIs that let them enforce the VRR rules.",
+   "paras": [
+    "Annex I 7"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Custodians shall ensure that appropriate legal documentation with FPIs are in place to enable the custodians to ensure that the Directions under the VRR are adhered to."
+  },
+  {
+   "title": "Disclose default bond offers",
+   "plain": "A VRR investor buying default bonds discloses its offer terms to the debenture trustees.",
+   "paras": [
+    "Annex I 2"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An FPI which proposes to acquire default bonds shall disclose to the Debenture Trustees the terms of its offer to the existing debenture holders / beneficial owners from whom it is acquiring the bonds."
+  },
+  {
+   "title": "Cap VRR repos at 10 per cent",
+   "plain": "Repo borrowing or lending under VRR stays within 10 per cent of VRR investments.",
+   "paras": [
+    "Annex I 2(2)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Repos and reverse repos, subject to the amount borrowed or lent under repo not exceeding 10 per cent of the investments by an FPI under VRR."
+  },
+  {
+   "title": "Open CSGL and current accounts",
+   "plain": "The IFSC depository and clearing corporation each open a CSGL account and a current account with the RBI.",
+   "paras": [
+    "Annex III 6(3)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The authorised depository and the authorised clearing corporation(s) shall each open a CSGL account and a current account with the Reserve Bank"
+  },
+  {
+   "title": "Fund the account for auctions",
+   "plain": "The clearing corporation funds its RBI current account at start of day on auction settlement date.",
+   "paras": [
+    "Annex III 7(4)"
+   ],
+   "due": "Start of day on settlement date",
+   "priority": "High",
+   "quote": "The authorised clearing corporation(s) shall ensure that its current account with the Reserve Bank is funded at the start of the day on the settlement date of the primary auction so as to meet the settlement obligations arising from subscriptions in the primary auction by the investors."
+  },
+  {
+   "title": "Credit allotted bonds the same day",
+   "plain": "The depository credits allotted green bonds to investors' accounts on the same day.",
+   "paras": [
+    "Annex III 7(5)"
+   ],
+   "due": "Same day",
+   "priority": "High",
+   "quote": "The authorised depository shall ensure that the securities are credited to the demat / securities account of the investors on the same day."
+  },
+  {
+   "title": "No IBU to IBU trades",
+   "plain": "Two eligible IFSC banking units must not trade with each other.",
+   "paras": [
+    "Annex III 8(1)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Transactions between two eligible IBUs shall not be undertaken."
+  },
+  {
+   "title": "No overnight IBU positions",
+   "plain": "IFSC banking units trade back to back and keep no overnight open securities position.",
+   "paras": [
+    "Annex III 8(2)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "the eligible IBUs shall not maintain any overnight open securities position."
+  },
+  {
+   "title": "Credit coupons the same day",
+   "plain": "The depository passes coupon and redemption money to investors on the same day, after tax.",
+   "paras": [
+    "Annex III 9(1)"
+   ],
+   "due": "Same day",
+   "priority": "High",
+   "quote": "The authorised depository, in turn, shall credit the coupon and redemption proceeds to the accounts of the investors on the same day / for the same value date, after deduction of applicable taxes."
+  },
+  {
+   "title": "No derivatives or repo on green bonds",
+   "plain": "Investors must not repackage, write derivatives on, or repo these green bonds.",
+   "paras": [
+    "Annex III 10(1)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Investors shall not be permitted to repackage or write any derivative instrument on underlying securities held by them under the Scheme."
+  },
+  {
+   "title": "KYC under IFSCA rules",
+   "plain": "Do KYC on IFSC investors as IFSCA's rules require.",
+   "paras": [
+    "Annex III 11"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The KYC verification / due diligence of investors shall be undertaken as per the rules and procedures prescribed by the IFSCA."
+  },
+  {
+   "title": "Keep scheme data ten years",
+   "plain": "Keep all scheme data in easily retrievable form for at least ten years.",
+   "paras": [
+    "Annex III 12(1)"
+   ],
+   "due": "At least 10 years",
+   "priority": "Medium",
+   "quote": "All data relating to activities / transactions under this Scheme shall be maintained by the authorised depository and authorised clearing corporation(s) in easily retrievable media for at least ten years from the date of transaction."
+  },
+  {
+   "title": "Keep data confidential",
+   "plain": "Keep all scheme data confidential, private and secure.",
+   "paras": [
+    "Annex III 12(2)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The authorised depository and the authorised clearing corporation(s) shall ensure strict confidentiality, privacy, and security of all data."
+  },
+  {
+   "title": "Report IFSC trades in three hours",
+   "plain": "Report secondary green bond trades to CCIL within three hours of trading close.",
+   "paras": [
+    "Annex III 13(1)",
+    "Annex III 13(2)"
+   ],
+   "due": "Within 3 hours of trading close",
+   "priority": "High",
+   "quote": "The authorised depository and / or the authorised clearing corporation(s) shall report such transactions at the earliest and no later than three hours after the close of trading hours for the securities."
+  },
+  {
+   "title": "Send end of day holdings",
+   "plain": "The depository sends the RBI an end of day statement of holdings.",
+   "paras": [
+    "Annex III 13(3)"
+   ],
+   "due": "Daily",
+   "priority": "Medium",
+   "quote": "An end of day statement of holdings shall be submitted by the authorised depository to the Reserve Bank, or any other agency specified by the Reserve Bank, in a manner and format as may be specified by the Reserve Bank."
+  },
+  {
+   "title": "Report beneficial owners",
+   "plain": "The depository sends beneficial owner details to the RBI as it specifies.",
+   "paras": [
+    "Annex III 13(4)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The authorised depository shall also submit the details of the beneficial owners, based on the information requested and provided by investors relating to their holdings, to the Reserve Bank in a manner, format, and periodicity as may be specified by the Reserve Bank."
+  },
+  {
+   "title": "Tell the RBI of disruptions",
+   "plain": "Tell the RBI without undue delay of settlement disruptions or market abuse.",
+   "paras": [
+    "Annex III 13(6)"
+   ],
+   "due": "Without undue delay",
+   "priority": "High",
+   "quote": "The Reserve Bank shall be kept informed of any material event resulting in disruptions in the settlement of securities or any instances of market abuse without undue delay."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under sections 10(4) and 11(1) of the Foreign Exchange Management Act, 1999 and section 45W of the RBI Act, 1934, so failing to follow them can lead to action under those Acts.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "Any transaction that breaches an investment limit or macro-prudential control is not allowed, and an investment in breach of a limit must be reversed.",
+   "paras": [
+    "39"
+   ]
+  },
+  {
+   "text": "Violations by FPIs face regulatory action decided by SEBI. Minor violations can be fixed with the custodian's approval within five working days; the rest are reported to SEBI.",
+   "paras": [
+    "40"
+   ]
+  },
+  {
+   "text": "Under the IFSC green bond scheme, a depository or clearing corporation that breaks the CSGL account guidelines faces RBI action, including a penalty under section 30 of the Government Securities Act, 2006.",
+   "paras": [
+    "Annex III 6(3)"
+   ]
+  },
+  {
+   "text": "A clearing corporation that fails to meet auction settlement obligations is treated as bouncing an SGL form and faces the penal provisions for that.",
+   "paras": [
+    "Annex III 7(4)"
+   ]
+  },
+  {
+   "text": "Penalties and proceedings for breaches of the repealed instructions still stand.",
+   "paras": [
+    "43"
+   ]
+  }
+ ]
+}

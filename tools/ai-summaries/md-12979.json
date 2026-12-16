@@ -1,0 +1,342 @@
+{
+ "code": "md-12979",
+ "summary": [
+  "These directions set how All India Financial Institutions manage credit risk, including lending to their own directors and related parties.",
+  "A Board-approved credit risk policy must cover related party lending, legal entity identifiers, filing of security interest and limits on revolving facilities.",
+  "No loans against the institution's own shares or to its directors and their firms, with a few listed exceptions such as loans against deposits.",
+  "Loans to related parties above a materiality threshold of ₹5 crore to ₹25 crore need Board or committee sanction, and interested people step out of the decision.",
+  "Related party loans are listed, reviewed by internal auditors at least quarterly, and deviations go to the Audit Committee.",
+  "Non-individual borrowers with ₹5 crore or more of exposure need a legal entity identifier, or get no new or renewed credit.",
+  "Security interest is filed with CERSAI, and working capital finance and revolving underwriting are not allowed without RBI permission."
+ ],
+ "whatChanged": "From April 1, 2026, the January 5, 2026 amendment added full rules on lending to related parties and specified employees, with materiality thresholds, recusal, monitoring and enforcement, and removed the earlier chapter. From July 1, 2026, the April 29, 2026 amendment requires credit assessments to factor in the impact of calamities on borrowers.",
+ "obligations": [
+  {
+   "title": "Keep a Board credit risk policy",
+   "plain": "Have a Board-approved credit risk policy covering related party lending, legal entity identifiers, security interest filing and revolving facility limits.",
+   "paras": [
+    "5"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An AIFI shall put in place a comprehensive Board approved policy on Credit Risk Management."
+  },
+  {
+   "title": "Factor calamities into credit assessments",
+   "plain": "Credit assessments must allow for the impact of calamities on borrowers who may be hit by them.",
+   "paras": [
+    "5A"
+   ],
+   "due": "From July 1, 2026",
+   "priority": "High",
+   "quote": "Credit assessments carried out by a AIFI shall suitably factor in the possible impact of calamities on borrowers who may be impacted by such events."
+  },
+  {
+   "title": "Name a committee for related party lending",
+   "plain": "The Board sets up a committee on lending to related parties, or names an existing one other than the Audit Committee.",
+   "paras": [
+    "4(1)(iia)"
+   ],
+   "due": "From April 1, 2026",
+   "priority": "Medium",
+   "quote": "AIFIs may also identify any existing Committee, other than the Audit Committee, for this purpose."
+  },
+  {
+   "title": "No loans against own shares",
+   "plain": "Do not lend against the security of the institution's own shares.",
+   "paras": [
+    "17A"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An AIFI cannot grant any loans and advances on the security of its own shares."
+  },
+  {
+   "title": "No loans to directors or their firms",
+   "plain": "Do not commit to loans for directors, firms or companies where a director is involved or has substantial interest, or people a director guarantees.",
+   "paras": [
+    "17B"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "any firm in which any of its directors is interested as Partner, Manager, Employee or Guarantor"
+  },
+  {
+   "title": "Do not renew or enhance older facilities to director-linked firms",
+   "plain": "A facility given before a director joined can run, but cannot be renewed, enhanced or changed until the director leaves one of the boards.",
+   "paras": [
+    "17C(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "the AIFI shall not further renew such a facility on or after its contracted maturity or renewal date; enhance the limit; or change any of the terms of the facility before its maturity."
+  },
+  {
+   "title": "Charge directors at least the staff rate",
+   "plain": "Personal loans allowed to directors under the staff policy or pay package carry an interest rate no lower than staff loans.",
+   "paras": [
+    "17C(4)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The interest rate charged on all such loans shall not be lower than the rate charged to the employees."
+  },
+  {
+   "title": "Fully cash-secure non-fund facilities for directors",
+   "plain": "Non-fund based facilities for a director or their related party must be fully backed by cash collateral, except for derivatives.",
+   "paras": [
+    "17C(5)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "provided that all such facilities shall be fully secured by cash collateral of equivalent or higher value."
+  },
+  {
+   "title": "Board oversees related party lending",
+   "plain": "The Board is responsible for putting in place ways to carry out the related party lending policy.",
+   "paras": [
+    "17E"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Board shall have the overall responsibility of ensuring that suitable mechanisms are put in place for implementation of the policy on lending to related parties by the AIFI."
+  },
+  {
+   "title": "Cover related party lending in the credit policy",
+   "plain": "The credit policy must have specific provisions and added safeguards for lending to related parties.",
+   "paras": [
+    "17F"
+   ],
+   "due": "From April 1, 2026",
+   "priority": "High",
+   "quote": "The policy shall prescribe, inter alia, additional safeguards to address the risks emanating from lending to related parties."
+  },
+  {
+   "title": "Cover loans to specified employees",
+   "plain": "The policy must have specific provisions for lending to specified employees and their relatives.",
+   "paras": [
+    "17G"
+   ],
+   "due": "From April 1, 2026",
+   "priority": "Medium",
+   "quote": "The policy shall also have specific provisions for lending to ‘specified employees’ of the AIFI and their relatives."
+  },
+  {
+   "title": "Let staff report doubtful related party loans",
+   "plain": "Under the whistleblowing mechanism, encourage staff to raise concerns about related party loans safely, and remove quid pro quo deals.",
+   "paras": [
+    "17H"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Further, the policy shall as a part of the whistleblowing mechanism, encourage employees to communicate confidentially and without the risk of reprisal, legitimate concerns about illegal, unethical, or questionable loans to related parties"
+  },
+  {
+   "title": "Set limits for related party loans",
+   "plain": "Set an aggregate limit for related party loans, with sub-limits for one related party and a group, all within RBI's exposure limits.",
+   "paras": [
+    "17I"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The policy shall specify aggregate limits for loans towards related parties."
+  },
+  {
+   "title": "Set a materiality threshold",
+   "plain": "Set a materiality threshold in the policy, no higher than ₹25 crore, ₹10 crore or ₹5 crore depending on asset size, applied per transaction.",
+   "paras": [
+    "17J"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "shall be subject to a materiality threshold as per the credit policy"
+  },
+  {
+   "title": "Get Board or committee sanction above the threshold",
+   "plain": "Loans to related parties above the threshold are sanctioned only by the Board or the related party lending committee.",
+   "paras": [
+    "17L"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "All loans above the prescribed materiality threshold shall be sanctioned either by the Board or the ‘Committee on Lending to Related Parties’ of the AIFI."
+  },
+  {
+   "title": "Step out of decisions on own related party loans",
+   "plain": "Directors, key managers and specified employees take no part in decisions on loans to themselves or their related parties, including later changes.",
+   "paras": [
+    "17M"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Directors, KMP, or ‘specified employees’ shall recuse themselves from deliberations and decision on loan proposals, or contracts and arrangements, involving themselves or their related parties."
+  },
+  {
+   "title": "Keep an updated list of related parties",
+   "plain": "Maintain and regularly update a list of related persons and parties and the loans sanctioned to them.",
+   "paras": [
+    "17N"
+   ],
+   "due": "Periodically",
+   "priority": "High",
+   "quote": "An AIFI shall put in place a suitable mechanism for maintaining and periodically updating the list of all the related persons, and the related parties thereof, as well as the loans sanctioned by the AIFI to such related persons and related parties."
+  },
+  {
+   "title": "Report loans to specified employees yearly",
+   "plain": "Report credit given to specified employees and their relatives to the Board every year.",
+   "paras": [
+    "17O"
+   ],
+   "due": "Annually",
+   "priority": "Medium",
+   "quote": "Credit facilities sanctioned to ‘specified employees’ and their relatives shall be reported to the Board on an annual basis."
+  },
+  {
+   "title": "Have internal auditors review quarterly",
+   "plain": "Internal auditors check at least every quarter that the related party lending rules are followed.",
+   "paras": [
+    "17P"
+   ],
+   "due": "Quarterly or more often",
+   "priority": "High",
+   "quote": "Periodic reviews shall be conducted at quarterly or shorter intervals by internal auditors"
+  },
+  {
+   "title": "Report policy deviations to the Audit Committee",
+   "plain": "Report any departure from the related party lending policy, with reasons, to the Audit Committee.",
+   "paras": [
+    "17Q"
+   ],
+   "due": "As they occur",
+   "priority": "Medium",
+   "quote": "Any deviation from the policy relating to lending to related parties and reasons therefor shall be reported to the Audit Committee of the Board."
+  },
+  {
+   "title": "Treat workarounds as related party lending",
+   "plain": "Any structure set up to get round these rules, such as reciprocal lending, is always treated as related party lending.",
+   "paras": [
+    "17R"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Any product, entity or structure formed with the objective of circumventing these Directions through various means, such as reciprocal lending or quid pro quo arrangements, and identified as such by the auditors of the AIFI or by the supervisory authority and investigating agencies shall always be treated as lending to related party."
+  },
+  {
+   "title": "Require legal entity identifiers from large borrowers",
+   "plain": "Make sure non-individual borrowers with total exposure of ₹5 crore or more from lenders get a legal entity identifier.",
+   "paras": [
+    "19"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "AIFIs shall ensure that non-individual borrowers with aggregate exposure of ₹5 crore and above from banks"
+  },
+  {
+   "title": "Check total exposure for the identifier rule",
+   "plain": "Work out a borrower's total exposure from own records, the CRILC database or the borrower's declaration.",
+   "paras": [
+    "19"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Lenders shall ascertain the position of aggregate exposure based on information available either with them, or Central Repository of Information on Large Credits (CRILC) database or declaration obtained from the borrower."
+  },
+  {
+   "title": "No new credit without an identifier",
+   "plain": "Give no new, renewed or enhanced credit to a borrower that has not got its identifier, except government departments and agencies.",
+   "paras": [
+    "20"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Borrowers who fail to obtain LEI codes from an authorised Local Operating Unit (LOU) shall not be sanctioned any new exposure nor shall they be granted renewal / enhancement of any existing exposure."
+  },
+  {
+   "title": "Encourage identifiers for group entities",
+   "plain": "Encourage large borrowers to get identifiers for their parent, subsidiaries and associates.",
+   "paras": [
+    "20"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "An AIFI shall encourage large borrowers to obtain LEI for their parent entity as well as all subsidiaries and associates."
+  },
+  {
+   "title": "Make sure borrowers renew identifiers",
+   "plain": "Check that borrowers renew their identifiers as GLEIF requires.",
+   "paras": [
+    "23"
+   ],
+   "due": "As GLEIF requires",
+   "priority": "Medium",
+   "quote": "After obtaining LEI code, an AIFI shall also ensure that borrowers renew the codes as per GLEIF guidelines."
+  },
+  {
+   "title": "File security interest with CERSAI",
+   "plain": "File charges on all current transactions, including mortgages, hypothecation and intangible assets, with CERSAI on an ongoing basis.",
+   "paras": [
+    "26",
+    "27"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "An AIFI is advised to file the charges relating to all current transactions with CERSAI on an ongoing basis."
+  },
+  {
+   "title": "No working capital finance without RBI permission",
+   "plain": "Give working capital finance only with RBI's specific permission, or when banks cannot meet the need due to a temporary liquidity squeeze.",
+   "paras": [
+    "28"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An AIFI shall not be permitted to extend working capital finance, unless specifically permitted by the Reserve Bank."
+  },
+  {
+   "title": "Get an auditor certificate under multiple banking",
+   "plain": "Before adding working capital finance for a borrower with several lenders, get an auditor's certificate of what is already borrowed.",
+   "paras": [
+    "28"
+   ],
+   "due": "Before each further request",
+   "priority": "Medium",
+   "quote": "Provided further that in case of a counterparty whose working capital is financed under multiple banking arrangement (MBAs), the AIFI shall obtain an auditor's certificate indicating the extent of funds already borrowed, before considering the request for further working capital finance."
+  },
+  {
+   "title": "No revolving underwriting of floating rate notes",
+   "plain": "Do not offer revolving underwriting facilities for short-term floating rate notes, bonds or debentures of companies.",
+   "paras": [
+    "29"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An AIFI shall not be permitted to extend revolving underwriting facility to Short Term Floating Rate Notes / Bonds or Debentures issued by companies."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under section 45L of the RBI Act, 1934, so failing to follow them can lead to action under that Act.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "Breaking or getting round the related party lending rules can lead to monetary penalties, full provisioning, staff accountability exercises, forensic audits, restrictions or other enforcement action.",
+   "paras": [
+    "17S"
+   ]
+  },
+  {
+   "text": "Any structure built to get round these rules is treated as related party lending.",
+   "paras": [
+    "17R"
+   ]
+  },
+  {
+   "text": "Penalties and proceedings for breaches of the repealed instructions still stand.",
+   "paras": [
+    "31"
+   ]
+  }
+ ]
+}

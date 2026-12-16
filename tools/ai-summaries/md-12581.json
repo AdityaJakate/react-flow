@@ -1,0 +1,412 @@
+{
+ "code": "md-12581",
+ "summary": [
+  "These directions cover anyone who runs a financial benchmark, such as a rate, price or index, used in markets that RBI regulates.",
+  "No one may run a benchmark covered by these directions without RBI's authorisation, and the administrator must be a company incorporated in India.",
+  "Administrators of significant benchmarks need a net worth of at least ₹5 crore, and others need at least ₹1 crore, at all times.",
+  "Significant benchmarks need a published methodology, an Oversight Committee, a code of conduct for submitters, audits, and records kept for up to ten years.",
+  "Other benchmarks follow a lighter set of rules, with a yearly methodology review and data kept for three years.",
+  "RBI can inspect administrators, add conditions or restrictions, and revoke an authorisation after giving the administrator a chance to respond."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Get RBI authorisation before running a benchmark",
+   "plain": "Do not run a benchmark covered by these directions without RBI's authorisation.",
+   "paras": [
+    "6(i)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "No FBA shall administer a benchmark under the scope of these Directions without obtaining authorization from the Reserve Bank under these Directions."
+  },
+  {
+   "title": "Be a company incorporated in India",
+   "plain": "Only a company incorporated in India can act as a benchmark administrator.",
+   "paras": [
+    "4(i)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An FBA shall be a company incorporated in India."
+  },
+  {
+   "title": "Keep ₹5 crore net worth for significant benchmarks",
+   "plain": "An administrator of a significant benchmark must hold at least ₹5 crore net worth at all times.",
+   "paras": [
+    "4(ii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An FBA administering a ‘significant benchmark’ shall maintain a minimum net-worth of ₹5 crore at all times."
+  },
+  {
+   "title": "Keep ₹1 crore net worth for other benchmarks",
+   "plain": "An administrator of a non-significant benchmark must hold at least ₹1 crore net worth at all times.",
+   "paras": [
+    "4(ii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An FBA administering a ‘non-significant benchmark’ shall maintain a minimum net-worth of ₹1 crore at all times."
+  },
+  {
+   "title": "Apply for authorisation if already running a benchmark",
+   "plain": "Administrators already running a benchmark had to apply within three months of the directions.",
+   "paras": [
+    "6(iii)"
+   ],
+   "due": "Within three months of December 28, 2023",
+   "priority": "High",
+   "quote": "An FBA which is already administering a benchmark on the date of issuance of these Directions shall make an application seeking authorization under these Directions within three months from the date of issuance of the Directions."
+  },
+  {
+   "title": "Stop a benchmark if not seeking authorisation",
+   "plain": "An existing administrator of a non-significant benchmark that does not apply must stop running it within three months.",
+   "paras": [
+    "6(iv)"
+   ],
+   "due": "Within three months of December 28, 2023",
+   "priority": "High",
+   "quote": "it shall cease to administer the benchmark within three months from the date of issuance of the Directions."
+  },
+  {
+   "title": "Reapply when a benchmark becomes significant",
+   "plain": "If RBI names your benchmark as significant, apply for authorisation as a significant benchmark within three months.",
+   "paras": [
+    "6(v)"
+   ],
+   "due": "Within three months of RBI's notice",
+   "priority": "High",
+   "quote": "the FBA administering the ‘non-significant benchmark’ shall make an application seeking authorization to continue to administer the benchmark as a ‘significant benchmark’ under these Directions within three months from the date of notification."
+  },
+  {
+   "title": "Answer RBI's questions on the application",
+   "plain": "Give RBI any extra information or clarification it asks for within the time it sets.",
+   "paras": [
+    "6(vi)"
+   ],
+   "due": "Within the time RBI sets",
+   "priority": "Medium",
+   "quote": "the applicant shall furnish such additional information or clarification within the time prescribed by the Reserve Bank."
+  },
+  {
+   "title": "Design significant benchmarks to be accurate",
+   "plain": "A significant benchmark must accurately and reliably represent the instrument it refers to.",
+   "paras": [
+    "7(ii)(a)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "FBAs shall ensure that a ‘significant benchmark’ is designed to be an accurate and reliable representation of the referenced (specified) financial instrument."
+  },
+  {
+   "title": "Base benchmarks on real market trades",
+   "plain": "Build significant benchmarks from an active market of arm's length trades, and record why when other data is used.",
+   "paras": [
+    "7(ii)(b)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "FBAs shall ensure that the data used to construct a ‘significant benchmark’ is based on an active market involving arm’s length transactions."
+  },
+  {
+   "title": "Publish the order of data inputs and expert judgement",
+   "plain": "Set and publish how data inputs are ranked and when expert judgement is used.",
+   "paras": [
+    "7(ii)(c)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "FBAs shall establish and publish the procedure regarding the hierarchy of data inputs and exercise of expert judgment used for the determination of ‘significant benchmarks’."
+  },
+  {
+   "title": "Publish the calculation methodology",
+   "plain": "Write down how each significant benchmark is calculated, with examples, and publish it on your website.",
+   "paras": [
+    "7(ii)(d)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "FBAs shall document the methodology of calculating the ‘significant benchmarks’ that they are administering with illustrations and publish the same on their official website."
+  },
+  {
+   "title": "Announce methodology changes 15 days ahead",
+   "plain": "Announce any change to a significant benchmark's methodology on your website at least 15 days before it takes effect.",
+   "paras": [
+    "7(ii)(e)"
+   ],
+   "due": "At least 15 days before a change",
+   "priority": "High",
+   "quote": "Any amendment to the methodology that FBAs decide to make shall be announced on their official websites at least 15 days prior to such amendments coming into effect."
+  },
+  {
+   "title": "Set up a formal way to talk with market participants",
+   "plain": "Have a formal process for working with market participants on the benchmark.",
+   "paras": [
+    "7(ii)(f)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "FBAs shall establish a formal process for interacting with market participants in the benchmark administration process."
+  },
+  {
+   "title": "Set up an Oversight Committee",
+   "plain": "Form an Oversight Committee to review how significant benchmarks are set.",
+   "paras": [
+    "7(iii)(a)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The oversight function shall be carried out by a committee, to be called ‘Oversight Committee’, specifically set up for carrying out the function."
+  },
+  {
+   "title": "Give stakeholders fair seats on the committee",
+   "plain": "Have a policy that gives major stakeholders fair representation on the Oversight Committee.",
+   "paras": [
+    "7(iii)(c)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "FBAs shall have a policy to ensure that the Oversight Committee has fair representation of major stakeholders."
+  },
+  {
+   "title": "Limit committee membership to five years",
+   "plain": "No one may sit on the Oversight Committee for more than five years in total.",
+   "paras": [
+    "7(iii)(d)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "No person shall be a member of the Oversight Committee for more than five years irrespective of the number of terms."
+  },
+  {
+   "title": "Review submissions at least once a year",
+   "plain": "For benchmarks built from submissions, the committee must look for odd or suspicious submissions at least yearly.",
+   "paras": [
+    "7(iii)(f)"
+   ],
+   "due": "At least once a year",
+   "priority": "High",
+   "quote": "Undertake regular reviews at periods not exceeding one year to detect potentially anomalous or suspicious submissions and initiate follow up action thereafter."
+  },
+  {
+   "title": "Protect benchmark data",
+   "plain": "Keep strong controls over how data is collected, stored, processed and shared.",
+   "paras": [
+    "7(iv)(a)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "FBAs shall ensure effective controls over data collection, storage, processing and dissemination to maintain data security, confidentiality and integrity."
+  },
+  {
+   "title": "Publish conflict of interest measures and send them to RBI",
+   "plain": "Put a document on your conflict of interest measures on your website and give RBI a copy.",
+   "paras": [
+    "7(iv)(b)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A separate document detailing the measures taken to minimize the conflict of interest shall be placed on the website of the FBA, a copy of which shall also be submitted to the Reserve Bank."
+  },
+  {
+   "title": "Publish a code of conduct for submitters",
+   "plain": "Write a code of conduct for those who send inputs for significant benchmarks and publish it.",
+   "paras": [
+    "7(iv)(e)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "FBAs shall formulate a Code of Conduct for submitters of inputs for calculation of ‘significant benchmarks’ and publish the same on their website."
+  },
+  {
+   "title": "Keep a business continuity plan",
+   "plain": "Have a business continuity plan and backup procedures for disruptions.",
+   "paras": [
+    "7(iv)(f)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "FBAs shall have a business continuity plan and contingency procedures to overcome disruptions to normal business."
+  },
+  {
+   "title": "Get an independent audit of the whole process",
+   "plain": "Have the inputs, calculation and values of significant benchmarks audited independently from time to time.",
+   "paras": [
+    "7(iv)(h)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "FBAs shall carry out independent audit of the entire benchmark administration process that shall include audit of the inputs, calculation process and values of the ‘significant benchmark’ on a periodic basis."
+  },
+  {
+   "title": "Store benchmark data only in India",
+   "plain": "Keep control of outsourced work and store the calculation data in systems located only in India.",
+   "paras": [
+    "7(v)(c)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "shall ensure that the data used for the calculation of benchmarks is stored in systems located only in India."
+  },
+  {
+   "title": "Stay responsible for outsourced work",
+   "plain": "The administrator answers for everything done by those it outsources benchmark work to.",
+   "paras": [
+    "7(v)(d)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "the FBA shall be responsible for all acts of omissions and commissions of the entities to which it has outsourced its work."
+  },
+  {
+   "title": "Have a Board approved complaints policy",
+   "plain": "Have a Board approved policy for complaints about significant benchmarks.",
+   "paras": [
+    "7(vi)(a)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "FBAs shall have a Board approved policy to handle complaints related to ‘significant benchmark’ administration."
+  },
+  {
+   "title": "Have a whistleblower policy",
+   "plain": "Set up a whistleblower policy to catch misconduct in running significant benchmarks early.",
+   "paras": [
+    "7(vi)(b)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "FBAs shall establish an effective ‘whistleblower’ policy to facilitate early detection of any potential misconduct or irregularities in the ‘significant benchmark’ administration process."
+  },
+  {
+   "title": "Keep written records for five years",
+   "plain": "Keep all written benchmark records for five years and have them ready for RBI.",
+   "paras": [
+    "7(vii)(a)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "FBAs shall retain all written records relating to the benchmarks for a period of five years, which shall be made readily available to the Reserve Bank."
+  },
+  {
+   "title": "Keep significant benchmark data for ten years",
+   "plain": "Keep data on significant benchmarks for ten years, and data tied to disputes for two years after they end.",
+   "paras": [
+    "7(vii)(b)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "FBAs shall preserve all data in their possession in connection with ‘significant benchmarks’ for a period of ten years from the date of receipt/creation of data."
+  },
+  {
+   "title": "Publish significant benchmarks within 15 days",
+   "plain": "Make significant benchmarks public on release day or no more than 15 days later.",
+   "paras": [
+    "7(viii)(a)"
+   ],
+   "due": "Within 15 days of release",
+   "priority": "High",
+   "quote": "FBAs shall make public the ‘significant benchmarks’, either on the day of their release or with a lag not exceeding 15 days from the release."
+  },
+  {
+   "title": "Publish changes to other benchmarks 15 days ahead",
+   "plain": "For non-significant benchmarks, publish methodology changes at least 15 days before they take effect.",
+   "paras": [
+    "8(i)"
+   ],
+   "due": "At least 15 days before a change",
+   "priority": "High",
+   "quote": "Any amendment to the methodology shall also be published at least 15 days prior to coming into effect of such amendments."
+  },
+  {
+   "title": "Review other benchmarks' methodology yearly",
+   "plain": "For non-significant benchmarks, keep an oversight function and review the methodology at least once a year.",
+   "paras": [
+    "8(ii)"
+   ],
+   "due": "At least once a year",
+   "priority": "Medium",
+   "quote": "FBAs shall develop an appropriate oversight function for the various aspects of the benchmark determination process and shall undertake a review of the methodology of the benchmark, at least once in a year."
+  },
+  {
+   "title": "Keep other benchmarks' data for three years",
+   "plain": "For non-significant benchmarks, keep data for three years from when it was received or created.",
+   "paras": [
+    "8(v)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "FBAs shall preserve all data in their possession in connection with the benchmarks they administer for a period of three years from the date of receipt/creation of data."
+  },
+  {
+   "title": "Send RBI the data and reports it asks for",
+   "plain": "Send RBI data and reports in the format and on the timelines it sets.",
+   "paras": [
+    "10(i)"
+   ],
+   "due": "As RBI advises",
+   "priority": "Medium",
+   "quote": "All FBAs authorised under these Directions shall submit to the Reserve Bank such data and reports within such timelines and in such formats as advised from time to time."
+  },
+  {
+   "title": "File periodic compliance returns",
+   "plain": "Send RBI periodic returns on your compliance with its directions.",
+   "paras": [
+    "10(ii)"
+   ],
+   "due": "As RBI advises",
+   "priority": "Medium",
+   "quote": "FBAs shall also submit periodic return/report on their compliance with the directions/instructions issued by the Reserve Bank within such timelines and in such formats as advised from time to time."
+  },
+  {
+   "title": "Get RBI approval before stopping operations",
+   "plain": "An authorised administrator can stop running a benchmark only with RBI's prior approval and on its terms.",
+   "paras": [
+    "12(i)"
+   ],
+   "due": "Before stopping operations",
+   "priority": "High",
+   "quote": "may terminate its operation with the prior approval of the Reserve Bank and shall comply with the terms and conditions stipulated by the Reserve Bank."
+  },
+  {
+   "title": "Return the authorisation letter on closing",
+   "plain": "When operations end, hand the original authorisation letter back to RBI.",
+   "paras": [
+    "12(iii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In case of termination of operation, the FBA shall surrender to the Reserve Bank the letter of authorisation in original."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under section 45W read with section 45U of the RBI Act, 1934, so failing to follow them can lead to action under that Act.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "RBI may impose additional conditions or restrictions on an administrator found breaking these directions or its authorisation conditions.",
+   "paras": [
+    "9(ii)"
+   ]
+  },
+  {
+   "text": "RBI may revoke an authorisation for adverse findings, material violations or a breach of authorisation conditions, after giving the administrator a fair chance to defend itself. RBI's decision is final.",
+   "paras": [
+    "11(i)",
+    "11(iv)"
+   ]
+  },
+  {
+   "text": "After revocation the administrator must stop as RBI directs, may have to keep running the benchmark until another arrangement is in place, may face closer monitoring including a third party audit, and must return its authorisation letter.",
+   "paras": [
+    "11(ii)",
+    "11(iii)"
+   ]
+  }
+ ]
+}

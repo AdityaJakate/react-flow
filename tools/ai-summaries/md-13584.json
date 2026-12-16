@@ -1,0 +1,256 @@
+{
+ "code": "md-13584",
+ "summary": [
+  "These directions set how Asset Reconstruction Companies must manage their data and file supervisory returns with the RBI.",
+  "The Board and senior management must treat data quality as a risk and fund proper validation of risk reporting.",
+  "Data systems must give complete, accurate and timely figures, including during stress, and be part of business continuity planning.",
+  "Returns must be reconciled with the company's own records, sourced properly and generated with as much automation as possible.",
+  "Returns go online through RBI portals; paper or email copies are not accepted unless allowed.",
+  "Three returns apply: quarterly financial parameters, a yearly statutory auditor certificate and quarterly overseas investments.",
+  "Quarterly and yearly returns are due within 21 days, and audited returns within five working days of the auditor signing.",
+  "Wrong or late returns can lead to a penalty under the SARFAESI Act."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Manage data quality risk",
+   "plain": "Include finding, assessing and managing data quality risk in the overall risk management framework, covering in-house and outsourced work.",
+   "paras": [
+    "6"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Board and Senior Management shall include the identification, assessment, and management of data quality risks as part of its overall risk management framework."
+  },
+  {
+   "title": "Have data policies",
+   "plain": "The framework must include standards and policies on data confidentiality, integrity, availability and risk.",
+   "paras": [
+    "6"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The framework shall include standards for both in-house and outsourced risks for data-related processes, policies on data confidentiality, integrity, availability, and risk management."
+  },
+  {
+   "title": "Document and validate risk reporting",
+   "plain": "Fully document risk data aggregation and reporting and validate it to high standards.",
+   "paras": [
+    "7"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The ARC shall ensure that the risk data aggregation capabilities and risk reporting practices are fully documented and subjected to high standards of validation that are aligned with the ARC’s other independent risk management reviews."
+  },
+  {
+   "title": "Use skilled staff for validation",
+   "plain": "Validation must be done by staff with IT, data and reporting expertise, with enough resources provided.",
+   "paras": [
+    "7"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Validation of risk data aggregation and risk reporting practices should be conducted by staff with specific Information Technology (IT), data, and reporting expertise."
+  },
+  {
+   "title": "Don't let group structure block reporting",
+   "plain": "Make sure the group structure does not stop data being aggregated and reported at any level.",
+   "paras": [
+    "8"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Data aggregation and reporting shall be independent of the choices that the ARC makes regarding its legal organisation and geographical presence, subject to the statutory limitations, if any."
+  },
+  {
+   "title": "Check reporting impact in deals and changes",
+   "plain": "Due diligence on acquisitions, divestitures, new products and IT changes must consider the effect on reporting.",
+   "paras": [
+    "9"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "While considering any acquisition / divestiture, new product development, IT change initiatives, the due diligence process shall consider the impact of such activities on data aggregation and reporting."
+  },
+  {
+   "title": "Build reliable data systems",
+   "plain": "Build and maintain data systems that give complete, accurate and timely data, including during stress or crisis.",
+   "paras": [
+    "10"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The ARC shall design, build, and maintain the data architecture and supporting IT infrastructure for complete, accurate, and timely data aggregation as well as reporting not only in normal times but also during times of stress or crisis."
+  },
+  {
+   "title": "Cover reporting in business continuity",
+   "plain": "Treat data aggregation and reporting as part of business continuity planning and impact analysis.",
+   "paras": [
+    "11"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The data aggregation and reporting practices shall be considered an essential part of the ARC’s business continuity planning process and subject to a business impact analysis."
+  },
+  {
+   "title": "Set data roles",
+   "plain": "Set roles for business owners and IT so data stays current and matches the definitions and reporting policies.",
+   "paras": [
+    "12"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Roles and responsibilities shall be established among business owners and the IT team so as to ensure that the data is kept current and aligned with the data definitions and the ARC’s data reporting policies."
+  },
+  {
+   "title": "Be ready for ad hoc requests",
+   "plain": "Have enough resources and systems to answer on-demand requests and supervisory queries, including in a crisis.",
+   "paras": [
+    "13"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The ARC should be able to generate subsets of data based on scenarios requested by the Supervisors."
+  },
+  {
+   "title": "Reconcile every return",
+   "plain": "Reconcile all returns and risk reports with the company's own sources, including accounts where appropriate.",
+   "paras": [
+    "14"
+   ],
+   "due": "Before filing",
+   "priority": "High",
+   "quote": "All returns / risk reports shall be reconciled with the ARC’s own sources, including accounting data where appropriate, to ensure accuracy, consistency, and completeness of the same."
+  },
+  {
+   "title": "Keep records of data sources",
+   "plain": "Keep proper records of the sources and rules used to build return data.",
+   "paras": [
+    "15"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The ARC shall maintain proper records of sources and aggregation rules for generating returns’ data."
+  },
+  {
+   "title": "Automate return generation",
+   "plain": "Aim for more automation in producing return data.",
+   "paras": [
+    "16"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The ARC shall strive to achieve a higher degree of automation in the generation of data for filing of returns."
+  },
+  {
+   "title": "Monitor data accuracy",
+   "plain": "Measure data accuracy and have escalation and action plans to fix any drop in quality.",
+   "paras": [
+    "17"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "The ARC should measure and monitor the accuracy of data and develop appropriate escalation channels and action plans to rectify any deterioration in data quality."
+  },
+  {
+   "title": "File returns online",
+   "plain": "Submit all returns online in the set formats; paper or email copies don't count unless allowed.",
+   "paras": [
+    "18"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The ARC shall submit all the returns through online mode in the formats and in the manner as communicated to them, unless specified otherwise."
+  },
+  {
+   "title": "Refile online after an outage",
+   "plain": "If a return was sent by email during a portal outage, file it online once the portal is back.",
+   "paras": [
+    "18"
+   ],
+   "due": "When the portal is back",
+   "priority": "Medium",
+   "quote": "However, the ARC shall re-submit the return through online mode as soon as the online portal becomes available."
+  },
+  {
+   "title": "Report overseas operations too",
+   "plain": "Report data on both domestic and overseas operations.",
+   "paras": [
+    "20"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The ARC shall report data on its domestic and overseas operations, wherever applicable."
+  },
+  {
+   "title": "File accurate returns on time",
+   "plain": "File the applicable returns with accurate, complete data strictly on time.",
+   "paras": [
+    "21"
+   ],
+   "due": "As per the return schedule",
+   "priority": "High",
+   "quote": "The ARC shall submit the applicable returns with accurate and complete data, strictly within the prescribed timelines"
+  },
+  {
+   "title": "File quarterly and yearly returns within 21 days",
+   "plain": "Quarterly and yearly returns are due within 21 days of the reference date.",
+   "paras": [
+    "22"
+   ],
+   "due": "Within 21 days",
+   "priority": "High",
+   "quote": "The timelines for submission of returns will depend on the frequency at which the return is to be submitted, unless mentioned otherwise."
+  },
+  {
+   "title": "File audited returns within five working days",
+   "plain": "File audited returns within five working days of the auditor signing the report.",
+   "paras": [
+    "22"
+   ],
+   "due": "Within 5 working days of audit sign-off",
+   "priority": "High",
+   "quote": "All audited returns, wherever applicable, shall be filed within five working days from the date of signing of the Auditor’s report"
+  },
+  {
+   "title": "Meet RBI deadlines for ad hoc data",
+   "plain": "Submit ad hoc returns or data by the dates in RBI's request.",
+   "paras": [
+    "22"
+   ],
+   "due": "As RBI specifies",
+   "priority": "Medium",
+   "quote": "All ad-hoc returns / data must be submitted within the timelines as indicated in the communication issued by RBI."
+  },
+  {
+   "title": "Give true and correct information",
+   "plain": "Returns must hold true and correct information and be filed on time.",
+   "paras": [
+    "24"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The ARC shall furnish true and correct information in the returns prescribed in these Directions, within the stipulated timelines."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "If an ARC breaks these directions, the RBI may take action, including a penalty or fine under the SARFAESI Act, 2002.",
+   "paras": [
+    "24"
+   ]
+  },
+  {
+   "text": "Returns sent on paper or by email are treated as not filed, unless that format is allowed.",
+   "paras": [
+    "18"
+   ]
+  },
+  {
+   "text": "Penalties and proceedings for breaches of the repealed instructions still stand.",
+   "paras": [
+    "28"
+   ]
+  }
+ ]
+}

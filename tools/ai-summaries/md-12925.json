@@ -1,0 +1,566 @@
+{
+ "code": "md-12925",
+ "summary": [
+  "These rules set how credit information companies manage risk when they outsource material IT services, in force from November 28, 2025.",
+  "Existing IT outsourcing contracts must comply at renewal or by April 10, 2026, whichever is earlier.",
+  "The Board stays fully responsible, approves the IT outsourcing policy and guards against conflicts of interest.",
+  "Do due diligence, sign a binding contract with audit, data and RBI inspection rights, and keep data in India where required.",
+  "Vendors must report cyber incidents so the CIC can tell the RBI within six hours, and data leaks go to the RBI immediately.",
+  "Monitor and audit vendors, keep an inventory, and have tested continuity plans and a clear exit strategy.",
+  "Extra controls apply to group, offshore, SOC and cloud outsourcing, including keys held by the CIC.",
+  "The CIC stays responsible for customer complaints about outsourced services."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Bring existing IT contracts in line",
+   "plain": "Existing IT outsourcing contracts must comply at renewal or by April 10, 2026, whichever is earlier.",
+   "paras": [
+    "2"
+   ],
+   "due": "By April 10, 2026 or at renewal",
+   "priority": "High",
+   "quote": "shall comply with the provisions of these Directions either at the time of renewal or by April 10, 2026, whichever is earlier."
+  },
+  {
+   "title": "New IT contracts comply from day one",
+   "plain": "New IT outsourcing contracts must comply from the date of the agreement.",
+   "paras": [
+    "2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "shall comply with the provisions of these Directions from the date of agreement itself."
+  },
+  {
+   "title": "Board stays responsible",
+   "plain": "Outsourcing does not reduce the obligations of the CIC, its Board or senior management.",
+   "paras": [
+    "8",
+    "11"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The outsourcing of any IT service by a CIC does not diminish its obligations, and those of its Board and Senior Management, who have the ultimate responsibility for the outsourced service."
+  },
+  {
+   "title": "Have a Board-approved IT outsourcing policy",
+   "plain": "Put in place a Board-approved IT outsourcing policy covering roles, selection, materiality, continuity, monitoring and exit.",
+   "paras": [
+    "9",
+    "15"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A CIC intending to outsource its IT services shall put in place a comprehensive Board-approved IT outsourcing policy, the coverage of which is indicated in paragraph 15."
+  },
+  {
+   "title": "Board sets the approval framework",
+   "plain": "The Board sets up an approval framework based on risk and materiality, and approves risk policies.",
+   "paras": [
+    "10"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "putting in place a framework for approval of outsourcing services depending on risks and materiality"
+  },
+  {
+   "title": "Board checks conflicts of interest",
+   "plain": "The Board or its committee makes sure third-party engagements carry no conflict of interest.",
+   "paras": [
+    "10"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "ensuring either by itself or through its Committee that there is no conflict of interest arising out of third-party engagements"
+  },
+  {
+   "title": "Same standard of care from vendors",
+   "plain": "The vendor must take the same care the CIC would take in-house.",
+   "paras": [
+    "12"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "the service provider employs the same high standard of care in performing the services as would be employed by the CIC, if the services were conducted within the CIC and not outsourced"
+  },
+  {
+   "title": "Don't hurt reputation or oversight",
+   "plain": "Don't use a vendor that harms reputation, weakens the CIC's oversight, or impedes RBI supervision.",
+   "paras": [
+    "12"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "outsourcing does not impede the RBI in carrying out its supervisory functions and objectives"
+  },
+  {
+   "title": "No vendors owned by insiders",
+   "plain": "A non-group vendor must not be owned or controlled by a director, KMP, the approver or their relatives, unless the Board approves an exception.",
+   "paras": [
+    "12"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "the service provider, if not a group company, is not owned or controlled by any director, or key managerial personnel, or approver of the outsourcing arrangement of the CIC, or their relatives."
+  },
+  {
+   "title": "Assess the need before outsourcing",
+   "plain": "Weigh benefits, risks, materiality, expected outcomes and costs before outsourcing.",
+   "paras": [
+    "13"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A CIC shall evaluate the need for outsourcing of IT services based on a comprehensive assessment of attendant benefits, risks and availability of commensurate processes to manage those risks."
+  },
+  {
+   "title": "Report vendor cyber incidents within six hours",
+   "plain": "Vendors report cyber incidents promptly so the CIC can tell the RBI within six hours of detection.",
+   "paras": [
+    "14"
+   ],
+   "due": "Within 6 hours of detection",
+   "priority": "High",
+   "quote": "A CIC shall ensure that cyber incidents are reported to it by the service provider without undue delay, so that an incident is reported by the CIC to the RBI within six hours of detection by the service provider."
+  },
+  {
+   "title": "Senior management runs vendor risk",
+   "plain": "Senior management evaluates arrangements before and during use, reports risks to the Board and tests continuity plans.",
+   "paras": [
+    "16"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "identifying IT outsourcing risks as they arise, monitoring, mitigating, managing and reporting of such risks to the Board or a Committee of the Board in a timely manner"
+  },
+  {
+   "title": "Get independent periodic reviews",
+   "plain": "Have independent reviews and audits of compliance, reported to the Board.",
+   "paras": [
+    "16"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "ensuring an independent review and audit on a periodic basis for compliance with the legislations, regulations, Board-approved policy and performance standards and reporting the same to Board or a Committee of the Board"
+  },
+  {
+   "title": "Build in-house oversight skills",
+   "plain": "Create enough skilled capacity in-house to oversee outsourced services.",
+   "paras": [
+    "16"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "creating essential capacity with required skillsets within the CIC for proper oversight of outsourced services."
+  },
+  {
+   "title": "Keep a central database of IT outsourcing",
+   "plain": "The IT function keeps a central database of all IT outsourcing arrangements, open to reviewers.",
+   "paras": [
+    "17"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "ensuring that a central database of all IT outsourcing arrangements is maintained and is accessible for review by Board, Senior Management, auditors and supervisors"
+  },
+  {
+   "title": "IT function monitors vendors",
+   "plain": "The IT function monitors vendor performance, coordinates due diligence and classifies vendors by risk.",
+   "paras": [
+    "17"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "putting in place necessary documentation required for contractual agreements including service level management, monitoring of vendor operations, key risk indicators and classifying the vendors as per the determined risk."
+  },
+  {
+   "title": "Have an outsourcing risk framework",
+   "plain": "Have a framework to identify, measure, mitigate, manage and report outsourcing risks.",
+   "paras": [
+    "18"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A CIC shall put in place a risk management framework that comprehensively deals with the processes and responsibilities for identification, measurement, mitigation, management, and reporting of risks associated with such IT outsourcing arrangements."
+  },
+  {
+   "title": "Document risk assessments",
+   "plain": "Document risk assessments with approvals and have them quality-checked periodically.",
+   "paras": [
+    "19"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "subject the same to internal and external quality assurance on a periodic basis as determined by the Board-approved policy."
+  },
+  {
+   "title": "Assess concentration risk",
+   "plain": "Assess risk from relying on one vendor or a few vendors for critical work.",
+   "paras": [
+    "20"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A CIC shall effectively assess the impact of concentration risk posed by multiple outsourcing arrangements to the same service provider, and the concentration risk posed by outsourcing critical or material functions to a limited number of service providers."
+  },
+  {
+   "title": "Protect customer data at vendors",
+   "plain": "The CIC is responsible for the confidentiality of customer data held by vendors, with need-to-know access.",
+   "paras": [
+    "21",
+    "22",
+    "23"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A CIC shall be responsible for the confidentiality and integrity of data and information pertaining to its customers that are available to the service provider."
+  },
+  {
+   "title": "Monitor all vendors in a chain",
+   "plain": "Where vendors work together, understand and monitor the controls of every one with access.",
+   "paras": [
+    "24"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "the CIC remains responsible for understanding and monitoring the control environment of all service providers that have access to its data, systems, records or resources."
+  },
+  {
+   "title": "Keep data separate at shared vendors",
+   "plain": "Make sure a vendor serving several entities does not mix their data.",
+   "paras": [
+    "25"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "the CIC shall take care to build adequate safeguards so that there is no combining of information, documents, records and assets."
+  },
+  {
+   "title": "Review vendor security regularly",
+   "plain": "Review vendor security practices regularly and require them to disclose breaches.",
+   "paras": [
+    "26"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A CIC shall review and monitor the security practices and control processes of its service providers on a regular basis and require the service provider to disclose security breaches."
+  },
+  {
+   "title": "Tell the RBI of data leaks at once",
+   "plain": "Notify the RBI immediately of a security breach or leak of confidential customer data.",
+   "paras": [
+    "27"
+   ],
+   "due": "Immediately",
+   "priority": "High",
+   "quote": "A CIC shall immediately notify RBI in the event of breach of security and leakage of confidential customer-related information."
+  },
+  {
+   "title": "Do due diligence on vendors",
+   "plain": "Do risk-based due diligence before signing or renewing, covering finances, reputation, security and more.",
+   "paras": [
+    "28",
+    "29",
+    "30"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A CIC shall perform appropriate due diligence while considering or renewing an outsourcing arrangement, to assess the capability of the service provider to comply with obligations in the outsourcing agreement on an ongoing basis."
+  },
+  {
+   "title": "Have a binding written agreement",
+   "plain": "Set out rights and obligations in a legally binding written agreement vetted by legal counsel.",
+   "paras": [
+    "32",
+    "33"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A CIC shall ensure that its rights and obligations and those of each service provider are clearly defined and set out in a legally binding written agreement."
+  },
+  {
+   "title": "Include the minimum contract terms",
+   "plain": "The agreement must cover service standards, data access, SLAs, confidentiality, audit rights, exit and more.",
+   "paras": [
+    "34"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The agreement at a minimum shall include (as applicable to the scope of these Directions) the following aspects"
+  },
+  {
+   "title": "Keep data in India where required",
+   "plain": "Contracts must require data to be stored only in India where rules require.",
+   "paras": [
+    "34"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "storage of data only in India (as applicable) as per extant regulatory requirements"
+  },
+  {
+   "title": "Give RBI inspection rights in contracts",
+   "plain": "Contracts must recognise the RBI's right to inspect the vendor and its sub-contractors.",
+   "paras": [
+    "34"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "recognising the authority of RBI or person(s) authorised by it to perform inspection of the service provider and any of its sub-contractors."
+  },
+  {
+   "title": "Approve sub-contractors",
+   "plain": "Vendors need the CIC's prior approval to use sub-contractors.",
+   "paras": [
+    "34"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "clauses requiring prior approval or consent, as applicable, of the CIC for the use of subcontractors by the service provider for all or part of an outsourced service"
+  },
+  {
+   "title": "Monitor outsourced services",
+   "plain": "Have a structure to monitor performance, uptime, SLA adherence and incident response.",
+   "paras": [
+    "35"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A CIC shall have in place a management structure to monitor and control its outsourced services."
+  },
+  {
+   "title": "Audit vendors regularly",
+   "plain": "Audit vendors and sub-contractors regularly, at a frequency based on risk.",
+   "paras": [
+    "36",
+    "38"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A CIC shall conduct regular audits (as applicable to the scope of these Directions) of service providers (including sub-contractors) with regard to the service outsourced by it."
+  },
+  {
+   "title": "Escalate adverse findings to the Board",
+   "plain": "Senior management reviews monitoring reports and puts any adverse development to the Board.",
+   "paras": [
+    "38"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Reports on the monitoring and control activities shall be reviewed periodically by the Senior Management, and in case of any adverse development, the same shall be put up to the Board for information."
+  },
+  {
+   "title": "Review vendor health periodically",
+   "plain": "Review vendors' financial and operational condition on a risk-based schedule.",
+   "paras": [
+    "40"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A CIC shall periodically review the financial and operational condition of the service provider to assess its ability to continue to meet its obligations."
+  },
+  {
+   "title": "Get full access to vendor data and premises",
+   "plain": "Vendors must give the CIC, its auditors and the RBI unrestricted access to data and premises.",
+   "paras": [
+    "41"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A CIC shall ensure that the service provider grants unrestricted and effective access to (a) data related to the outsourced services"
+  },
+  {
+   "title": "Keep an inventory of outsourced services",
+   "plain": "List all outsourced IT services, including supply chains, and map third-party dependencies.",
+   "paras": [
+    "42"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A CIC shall create an inventory of IT services outsourced to service providers (including key entities involved in their supply chains)."
+  },
+  {
+   "title": "Vendors keep tested BCP and DR plans",
+   "plain": "Require vendors to document and test business continuity and disaster recovery plans.",
+   "paras": [
+    "43"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A CIC shall require its service providers to develop and establish a robust framework for documenting, maintaining, and testing Business Continuity Plan (BCP), and Disaster Recovery Plan (DRP) commensurate with the nature, and scope of the outsourced service"
+  },
+  {
+   "title": "Plan for vendor failure",
+   "plain": "Plan for alternative vendors or bringing work back in-house, and keep the right to intervene.",
+   "paras": [
+    "44",
+    "45"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "a CIC shall retain an appropriate level of control over its outsourcing arrangement along with the right to intervene with appropriate measures to continue its business operations."
+  },
+  {
+   "title": "Vendors must isolate CIC data",
+   "plain": "Vendors must be able to isolate and return or destroy the CIC's records on termination.",
+   "paras": [
+    "46"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A CIC shall ensure that its service providers are able to isolate the CIC’s information, documents, and records, and other assets"
+  },
+  {
+   "title": "Have a clear exit strategy",
+   "plain": "The policy must include an exit strategy with scenarios, timelines and alternatives.",
+   "paras": [
+    "47",
+    "48",
+    "49"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The IT outsourcing policy shall contain a clear exit strategy with regard to outsourced IT services, for ensuring business continuity during and after exit."
+  },
+  {
+   "title": "Protect data during transition",
+   "plain": "Contracts must cover safe data removal and bar vendors from changing data during transition.",
+   "paras": [
+    "51",
+    "52"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The outsourcing agreement shall ensure that the service provider is prohibited from erasing, purging, revoking, altering or changing any data during the transition period, unless specifically advised by the RBI or the concerned CIC."
+  },
+  {
+   "title": "Publicise contract terminations",
+   "plain": "When a customer-facing vendor is dropped, publicise it so customers stop dealing with the vendor.",
+   "paras": [
+    "53"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "the same shall be given due publicity by the CIC so as to ensure that the customers stop dealing with the concerned service provider."
+  },
+  {
+   "title": "Treat group vendors at arm's length",
+   "plain": "Group outsourcing needs a Board policy and SLAs, with the same risk practices as for outsiders.",
+   "paras": [
+    "54",
+    "55",
+    "56"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A CIC, at all times, shall maintain an arm's length relationship in dealings with its group entities."
+  },
+  {
+   "title": "Manage offshore vendor risk",
+   "plain": "For foreign vendors, monitor country risk, set governing law, and keep RBI audit and records access.",
+   "paras": [
+    "57",
+    "58"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "ensure the right of the CIC, and RBI to direct, and conduct audit or inspection of the service provider based in a foreign jurisdiction"
+  },
+  {
+   "title": "Extra controls for outsourced SOC",
+   "plain": "For an outsourced SOC, own the rules and logs, assess the facility, and link it to incident response.",
+   "paras": [
+    "59"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "integrate the outsourced SOC reporting, and escalation process with the CIC’s incident response process"
+  },
+  {
+   "title": "Assess before moving to cloud",
+   "plain": "Assess business strategy, costs and risks before adopting cloud services.",
+   "paras": [
+    "61"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "undertake a comprehensive assessment of its business strategy, and goals adopted to the existing IT applications’ footprint, and associated costs."
+  },
+  {
+   "title": "Have a cloud adoption policy",
+   "plain": "Adopt a documented cloud policy covering which services move, protections, compliance and CSP monitoring.",
+   "paras": [
+    "61"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "put in place strong cloud governance by adopting and demonstrating a well-established and documented cloud adoption policy."
+  },
+  {
+   "title": "Keep encryption keys in CIC control",
+   "plain": "Cloud architecture must keep encryption keys and HSMs under the CIC's control.",
+   "paras": [
+    "61"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "provide for a secure container-based data management, where encryption keys, and Hardware Security Modules are under the control of the CIC"
+  },
+  {
+   "title": "Use MFA for cloud apps",
+   "plain": "Apply role-based access, least privilege and multi-factor authentication to cloud apps.",
+   "paras": [
+    "61"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "implement multi-factor authentication for access to cloud applications."
+  },
+  {
+   "title": "Feed cloud logs into the SOC",
+   "plain": "Integrate cloud provider logs into the CIC's SOC and keep logs for incidents.",
+   "paras": [
+    "61"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "ensure appropriate integration of logs and events from the CSP into the CIC’s SOC, wherever applicable"
+  },
+  {
+   "title": "Plan cloud exit",
+   "plain": "Develop a cloud exit strategy covering data return, portability, purge and liabilities.",
+   "paras": [
+    "61"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "secure purge of CIC’s information from the CSP’s environment, smooth transition of services"
+  },
+  {
+   "title": "Keep responsibility for grievances",
+   "plain": "The CIC stays responsible for redressing complaints about outsourced services.",
+   "paras": [
+    "62",
+    "63"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "responsibility for redressal of customers’ grievances related to outsourced services shall rest with the CIC."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under section 11 of the Credit Information Companies (Regulation) Act, 2005, so failing to follow them can lead to action under that Act. They do not set out a separate penalty.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "Penalties and proceedings for breaches of the repealed instructions still stand.",
+   "paras": [
+    "65"
+   ]
+  }
+ ]
+}

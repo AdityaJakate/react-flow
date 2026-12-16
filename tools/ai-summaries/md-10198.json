@@ -1,0 +1,413 @@
+{
+ "code": "md-10198",
+ "summary": [
+  "This direction covers foreign currency accounts that residents may hold in India and abroad, and the rupee and foreign currency accounts that people living abroad may hold in India.",
+  "Residents may keep foreign earnings in EEFC, RFC, RFC(D) and DDA accounts, and some firms, project offices, conference organisers and SEZ units may hold special foreign currency accounts.",
+  "NRIs and PIOs may hold NRE, FCNR(B) and NRO accounts, and anyone living abroad may hold an SNRR account, each with set rules on credits, debits, loans, joint holders and repatriation.",
+  "Accounts for people and firms from Pakistan, and in some cases Bangladesh, need RBI approval, and NRO accounts for Long-Term Visa holders are reported to the Home Ministry every quarter.",
+  "AD banks must watch rupee Vostro accounts of overseas banks for speculation and keep overdrafts to them within INR 500 lakhs in total."
+ ],
+ "whatChanged": "Updated on September 02, 2026: the rules on rupee Vostro accounts of non-resident banks, earlier in the Master Direction on Risk Management and Inter-Bank Dealings, were moved into a new Part III, with references to Special Rupee Vostro Accounts and exchange house accounts.",
+ "obligations": [
+  {
+   "title": "Convert EEFC balances into rupees each month",
+   "plain": "Each month's accruals in EEFC, RFC(D) and DDA accounts must be converted into rupees by the end of the next month, after approved uses.",
+   "paras": [
+    "I.3.1",
+    "I.3.3",
+    "I.3.4"
+   ],
+   "due": "End of the following month",
+   "priority": "High",
+   "quote": "The sum total of the accruals in the account during a calendar month should be converted into Rupees on or before the last day of the succeeding calendar month after adjusting for utilization of the balances for approved purposes or forward commitments."
+  },
+  {
+   "title": "Keep EEFC accounts interest free",
+   "plain": "EEFC accounts are non-interest bearing.",
+   "paras": [
+    "I.3.1"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The account will be in the form of a non-interest bearing account."
+  },
+  {
+   "title": "Do not lend against EEFC balances",
+   "plain": "No fund based or non-fund based credit may be given against EEFC balances.",
+   "paras": [
+    "I.3.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Fund-based/ non-fund based credit facilities should not be granted against the balances held in EEFC Accounts."
+  },
+  {
+   "title": "Keep ECGC rupee claims out of EEFC accounts",
+   "plain": "Insurance claims paid in rupees are not export proceeds and cannot be credited to an EEFC account.",
+   "paras": [
+    "I.3.1"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "the claim amount will not be an eligible credit to the EEFC account."
+  },
+  {
+   "title": "Stop RFC joint holders operating during the holder's life",
+   "plain": "A resident relative who is a joint holder of an RFC account cannot operate it while the main holder is alive.",
+   "paras": [
+    "I.3.2"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "However, such resident Indian relative joint account holder cannot operate the account during the life time of the resident account holder."
+  },
+  {
+   "title": "Keep ship manning accounts free of credit facilities",
+   "plain": "No credit may be given against funds in ship manning agency accounts, and reserve requirements apply.",
+   "paras": [
+    "I.3.6"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "No credit facility (fund-based or non-fund based) should be granted against security of funds held in the account."
+  },
+  {
+   "title": "Allow one foreign currency account per project",
+   "plain": "Each project office may hold only one foreign currency account, closed when the project ends.",
+   "paras": [
+    "I.3.7"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Each Project has only one Foreign Currency Account."
+  },
+  {
+   "title": "Close project accounts when the project ends",
+   "plain": "The project's foreign currency account must be closed when the project is completed.",
+   "paras": [
+    "I.3.7"
+   ],
+   "due": "At project completion",
+   "priority": "Medium",
+   "quote": "The Foreign Currency account should be closed at the completion of the Project."
+  },
+  {
+   "title": "Get RBI permission for transfers between projects",
+   "plain": "Moving funds between projects needs prior permission from the RBI Regional Office.",
+   "paras": [
+    "I.3.7"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Inter-project transfer of funds will be permitted with the prior permission of the Regional Office of the Reserve Bank under whose jurisdiction the project office is situated."
+  },
+  {
+   "title": "Close conference accounts right after the event",
+   "plain": "Temporary accounts for international conferences must be closed as soon as the event is over.",
+   "paras": [
+    "I.3.8"
+   ],
+   "due": "Right after the event",
+   "priority": "Medium",
+   "quote": "The account should be closed immediately, after the conference/event is over."
+  },
+  {
+   "title": "Keep rupee bought forex out of SEZ accounts",
+   "plain": "SEZ units cannot credit foreign exchange bought with rupees in India without RBI permission.",
+   "paras": [
+    "I.3.10"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Foreign exchange purchased in India against rupees cannot be credited to the account without prior permission from the Reserve Bank."
+  },
+  {
+   "title": "Close FDI company accounts within six months",
+   "plain": "A company receiving FDI may hold a foreign currency account for coming expenses, closed when done or within six months, whichever is earlier.",
+   "paras": [
+    "I.3.11"
+   ],
+   "due": "Within 6 months of opening",
+   "priority": "Medium",
+   "quote": "may open and maintain a foreign currency account with an Authorized Dealer in India provided the Indian investee company has impending foreign currency expenditure and the account is closed immediately after the requirements are completed or within six months from the date of opening of such account, whichever is earlier."
+  },
+  {
+   "title": "Bring trade fair proceeds home within one month",
+   "plain": "Balances in an account opened abroad for an exhibition must come back to India within one month of its close.",
+   "paras": [
+    "I.4.4"
+   ],
+   "due": "Within 1 month of the fair closing",
+   "priority": "Medium",
+   "quote": "The balance should be repatriated to India within one month from the date of closure of the exhibition/ trade fair."
+  },
+  {
+   "title": "Bring startup export balances home on time",
+   "plain": "Balances abroad that come from exports must be brought back within the export realisation period.",
+   "paras": [
+    "I.4.9"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The balances held in such accounts, to the extent they represent exports from India, shall be repatriated to India within the period prescribed for realization of exports, in Foreign Exchange Management (Export of Goods and Services) Regulations, 2015 dated January 12, 2016, as amended from time to time."
+  },
+  {
+   "title": "Use or bring back exporter account funds on time",
+   "plain": "Exporters' accounts abroad must use funds for imports or bring them back by the end of three months for IFSC banks, or the next month elsewhere.",
+   "paras": [
+    "I.4.10"
+   ],
+   "due": "3 months (IFSC) or next month",
+   "priority": "High",
+   "quote": "three months in case of accounts maintained with banks in an International Financial Services Centre"
+  },
+  {
+   "title": "Have resident nominees close accounts abroad",
+   "plain": "A resident nominee of an account held abroad must close it and bring the money back through banks.",
+   "paras": [
+    "I.5.3"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A resident nominee of an account held outside India in accordance with Regulation 5 of Foreign Exchange Management (Foreign Currency Accounts by a person resident in India) Regulations, 2015, dated January 21, 2016, (viz., paragraph 4 of Part I of this Master Direction) has to close the account and bring back the proceeds to India through banking channels."
+  },
+  {
+   "title": "Let resident joint holders of NRE accounts act only under power of attorney",
+   "plain": "A resident relative who is a joint holder can operate an NRE account only as a power of attorney holder while the NRI or PIO is alive.",
+   "paras": [
+    "II.4.3"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "However, during the life time of the NRI/PIO account holder, the resident relative can operate the account only as a Power of Attorney holder."
+  },
+  {
+   "title": "Credit current income to NRE only after tax",
+   "plain": "Rent, dividend, pension or interest may go to an NRE account only if the bank is satisfied it is current income and tax is paid.",
+   "paras": [
+    "II.4.7"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "provided the Authorised Dealer is satisfied that the credit represents current income of the NRI/PIO account holder and income tax thereon has been deducted/ paid/ provided for, as the case may be."
+  },
+  {
+   "title": "Limit the use of loans against NRE deposits",
+   "plain": "Loans against NRE deposits cannot be used for relending, farming or plantations, or real estate business.",
+   "paras": [
+    "II.4.8.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "personal purposes or for carrying on business activities except for the purpose of relending or carrying on agricultural/ plantation activities or for investment in real estate business"
+  },
+  {
+   "title": "Check third party loans carry no foreign exchange benefit",
+   "plain": "When an NRE deposit secures a loan to a third party, the depositor must get no foreign exchange consideration for it.",
+   "paras": [
+    "II.4.8.1"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In case of loans sanctioned to a third party, there should be no direct or indirect foreign exchange consideration for the non-resident depositor agreeing to pledge his deposits to enable the resident individual/ firm/ company to obtain such facilities."
+  },
+  {
+   "title": "Block premature withdrawal of pledged deposits",
+   "plain": "Deposits that secure a loan cannot be withdrawn early.",
+   "paras": [
+    "II.4.8.3"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The facility for premature withdrawal of deposits will not be available where loans against such deposits are availed of."
+  },
+  {
+   "title": "Redesignate NRE accounts when the holder returns",
+   "plain": "NRE accounts become resident accounts, or move to RFC, as soon as the holder returns to India for work or changes status.",
+   "paras": [
+    "II.4.9"
+   ],
+   "due": "On return to India",
+   "priority": "High",
+   "quote": "NRE accounts should be designated as resident accounts or the funds held in these accounts may be transferred to the RFC accounts, at the option of the account holder, immediately upon the return of the account holder to India for taking up employment or on change in the residential status."
+  },
+  {
+   "title": "Send resident nominee remittance requests to RBI",
+   "plain": "A resident nominee's request to send money abroad for the deceased holder's liabilities goes to RBI.",
+   "paras": [
+    "II.4.10"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "However, request from a resident nominee for remittance of funds outside India for meeting the liabilities, if any, of the deceased account holder or for similar other purposes, should be forwarded to the Reserve Bank for consideration."
+  },
+  {
+   "title": "Restrict what a power of attorney holder may do",
+   "plain": "A resident power of attorney holder cannot open an NRE account, repatriate to others, make gifts or transfer to another NRE account.",
+   "paras": [
+    "II.4.11"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The resident Power of Attorney holder is not allowed to (a) open a NRE account; (b) repatriate outside India funds held in the account other than to the account holder himself; (c) make payment by way of gift to a resident on behalf of the account holder; (d) transfer funds from the account to another NRE account."
+  },
+  {
+   "title": "Keep FCNR(B) accounts as fixed deposits only",
+   "plain": "FCNR(B) accounts can only be fixed deposits.",
+   "paras": [
+    "II.5.2"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The accounts can be maintained only in the form of fixed deposit."
+  },
+  {
+   "title": "Get RBI approval for Pakistan accounts",
+   "plain": "Accounts for individuals or entities of Pakistan and entities owned from Bangladesh need RBI's prior approval.",
+   "paras": [
+    "II.6.4"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Opening of accounts by individuals/ entities of Pakistan nationality/ ownership and entities of Bangladesh ownership requires prior approval of the Reserve Bank."
+  },
+  {
+   "title": "Report Long-Term Visa NRO accounts to the Home Ministry quarterly",
+   "plain": "Banks report NRO accounts opened for Long-Term Visa holders to the Ministry of Home Affairs every quarter.",
+   "paras": [
+    "II.6.4"
+   ],
+   "due": "Quarterly",
+   "priority": "High",
+   "quote": "The opening of such NRO accounts will be subject to reporting of the details of accounts opened by the concerned Authorised bank to the Ministry of Home Affairs (MHA) on a quarterly basis."
+  },
+  {
+   "title": "Limit the use of loans against NRO deposits",
+   "plain": "Loans against NRO deposits cannot be used for relending, farming or plantations, or real estate.",
+   "paras": [
+    "II.6.9"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The loan amount shall not be used for relending, carrying on agricultural/plantation activities or investment in real estate."
+  },
+  {
+   "title": "Redesignate accounts as NRO when a resident moves abroad",
+   "plain": "When a resident becomes non-resident, their resident account must be redesignated as an NRO account.",
+   "paras": [
+    "II.6.10"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Likewise, when a resident Indian becomes a person resident outside India, his existing resident account should be designated as NRO account."
+  },
+  {
+   "title": "Close departing foreign nationals' NRO accounts after dues",
+   "plain": "An NRO account for a departed foreign employee's dues must be closed once all dues are received and sent abroad.",
+   "paras": [
+    "II.6.12"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The account should be closed immediately after all the dues have been received and repatriated as per the declaration made by the account holder when the account was designated as an NRO account."
+  },
+  {
+   "title": "Follow tax law on NRO remittances",
+   "plain": "AD banks must meet the tax law requirements on these remittances.",
+   "paras": [
+    "II.6.14"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "It shall be mandatory on the part of Authorised Dealers to comply with the requirement of tax laws, as applicable."
+  },
+  {
+   "title": "Pay no interest on SNRR accounts",
+   "plain": "SNRR accounts must not earn interest.",
+   "paras": [
+    "II.7.2"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The SNRR account shall not earn any interest."
+  },
+  {
+   "title": "Stop SNRR accounts giving forex to residents",
+   "plain": "SNRR operations must not result in the holder giving foreign exchange to residents against rupees.",
+   "paras": [
+    "II.7.6"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The operations in the SNRR account shall not result in the account holder making available foreign exchange to any person resident in India against reimbursement in rupees or in any other manner."
+  },
+  {
+   "title": "Act on SNRR non-resident transfers only with a stated purpose",
+   "plain": "Transfers between non-residents through SNRR accounts need the holder's mandate stating the purpose.",
+   "paras": [
+    "II.7.12"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Transactions between persons resident outside India involving the SNRR accounts, which may not be subject to compliance under the Act, or the Rules and Regulations framed thereunder, are to be effected by the AD bank based on instructions/mandate from the account holder that shall indicate the underlying purpose of the transfer."
+  },
+  {
+   "title": "Do not take repatriable deposits as a company",
+   "plain": "Indian companies, including NBFCs, cannot accept deposits from NRIs or PIOs on repatriation basis, though old ones may be renewed.",
+   "paras": [
+    "II.9"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A company incorporated in India including NBFC registered with the Reserve Bank cannot accept deposits on repatriation basis."
+  },
+  {
+   "title": "Watch Vostro accounts for rupee speculation",
+   "plain": "Banks must monitor rupee Vostro accounts so overseas banks do not speculate on the rupee, and report any case to RBI.",
+   "paras": [
+    "III.1.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Transactions in the accounts should be closely monitored to ensure that overseas banks do not take a speculative view on the Indian Rupee (INR)."
+  },
+  {
+   "title": "Do not offer forward deals or two-way quotes in INR",
+   "plain": "Forward foreign currency deals against INR for funding or repatriation, and two-way INR quotes to non-resident banks, are prohibited.",
+   "paras": [
+    "III.1.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Forward purchase/sale of foreign currencies against INR for repatriation/ funding is prohibited."
+  },
+  {
+   "title": "Cap Vostro overdrafts at Rs.500 lakhs",
+   "plain": "Temporary overdrafts to overseas branches and correspondents must not exceed Rs.500 lakhs in total.",
+   "paras": [
+    "III.1.6"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "AD Category-I banks may permit their overseas branches/ correspondents temporary overdrawals not exceeding Rs.500 lakhs in aggregate, for meeting normal business requirements."
+  },
+  {
+   "title": "Check refunds are not compensatory deals",
+   "plain": "Banks may refund inward rupee remittances only after checking they are not cover for compensatory deals.",
+   "paras": [
+    "III.1.5"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Requests for cancellation or refund of inward remittances may be complied with without reference to Reserve Bank after satisfying themselves that the refunds are not being made in cover of transactions of compensatory nature."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under section 11 of the Foreign Exchange Management Act, 1999, so failing to follow them can lead to action under that Act. They do not set out a separate penalty.",
+   "paras": [
+    "Introduction"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,343 @@
+{
+ "code": "iracp",
+ "summary": [
+  "These directions set how NBFCs classify loans as standard, sub-standard, doubtful or loss, and how much they must provide against each.",
+  "Loan agreements must state due dates and show when an account would become SMA or NPA, and overdue, SMA and NPA status is set in the day-end process.",
+  "An NPA is upgraded only when all arrears on every facility of the borrower are paid.",
+  "Base Layer NPAs move to the 90-day norm by March 31, 2026; Middle and Upper Layer NBFCs already use 90 days, with higher standard asset provisions for each layer.",
+  "Ind AS NBFCs keep these norms as a floor and put any shortfall into an Impairment Reserve.",
+  "Recent changes add provisioning for default loss guarantee portfolios, extra provisions for calamity resolution plans, and rules on income from specified non-financial assets."
+ ],
+ "whatChanged": "Updated as on October 1, 2026: new paragraphs 40C and 40D stop NBFCs from booking old unrealised interest as income when they acquire a specified non-financial asset, and require such income already booked to be reversed by September 30, 2027. Earlier in 2026, paragraphs 36A to 36C on default loss guarantee portfolios, 27A, 27B, 36D to 36F, 40A and 40B on calamity resolution plans were added, and the exclusion now names Type I NBFCs.",
+ "obligations": [
+  {
+   "title": "Spell out due dates and SMA and NPA dates in loan agreements",
+   "plain": "Give the repayment dates, frequency, principal and interest split, and examples of SMA and NPA dates. Older loans comply at renewal or review.",
+   "paras": [
+    "15",
+    "16"
+   ],
+   "due": "At sanction",
+   "priority": "High",
+   "quote": "The exact due dates for repayment of a loan, frequency of repayment, breakup between principal and interest, examples of dates of classification as special mention account (SMA) / non-performing asset (NPA), etc. shall be clearly specified in the loan agreement."
+  },
+  {
+   "title": "Tell borrowers about these terms and any changes",
+   "plain": "Explain them at sanction and whenever the sanction terms change, until the loan is repaid.",
+   "paras": [
+    "15(2)"
+   ],
+   "due": "At sanction",
+   "priority": "Medium",
+   "quote": "The borrower shall be apprised of the same at the time of loan sanction and also at the time of subsequent changes, if any, to the sanction terms / loan agreement till full repayment of the loan."
+  },
+  {
+   "title": "Publish consumer education on overdue, SMA and NPA",
+   "plain": "Explain the concepts with examples on the website, and have front-line staff explain them to borrowers.",
+   "paras": [
+    "17"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "place consumer education literature on its websites, explaining with examples, the concepts of date of overdue, SMA and NPA classification and upgradation, with specific reference to day-end process"
+  },
+  {
+   "title": "Flag overdue, SMA and NPA status in the day-end process",
+   "plain": "The classification date is the calendar date for which the day-end process runs.",
+   "paras": [
+    "18",
+    "19"
+   ],
+   "due": "Daily",
+   "priority": "High",
+   "quote": "An NBFC shall flag a borrower account as overdue, if so, as part of their day-end processes for the due date, irrespective of the time of running such processes."
+  },
+  {
+   "title": "Classify all credit into the four asset classes",
+   "plain": "Classify as standard, sub-standard, doubtful or loss, based on credit weakness and reliance on collateral.",
+   "paras": [
+    "21"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "An NBFC shall, after taking into account the degree of well-defined credit weaknesses and extent of dependence on collateral security for realisation, classify its lease / hire purchase assets, loans and advances and any other forms of credit into the following classes: (i) Standard assets; (ii) Sub-standard assets; (iii) Doubtful assets; and (iv) Loss assets."
+  },
+  {
+   "title": "Do not upgrade an asset just because it was rescheduled",
+   "plain": "Upgrade only when the conditions in the stressed assets directions are met.",
+   "paras": [
+    "22"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "The class of assets referred to in paragraph 21 shall not be upgraded merely as a result of rescheduling"
+  },
+  {
+   "title": "Classify NPAs borrower-wise",
+   "plain": "When one facility or security of a borrower is NPA, treat all of them as NPA or non-performing investment.",
+   "paras": [
+    "23"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "Asset classification shall be borrower-wise and not facility-wise."
+  },
+  {
+   "title": "Upgrade NPAs only after all arrears are paid",
+   "plain": "All interest and principal arrears on every facility of the borrower must be cleared.",
+   "paras": [
+    "24",
+    "25"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "Loan accounts classified as NPAs may be upgraded as 'standard' asset only if entire arrears of interest and principal are paid by the borrower."
+  },
+  {
+   "title": "Show standard asset provisions separately",
+   "plain": "Report them as Contingent Provisions against Standard Assets, not netted from advances.",
+   "paras": [
+    "28"
+   ],
+   "due": "Each balance sheet",
+   "priority": "Medium",
+   "quote": "The provision towards standard assets need not be netted from gross advances but shall be shown separately as 'Contingent Provisions against Standard Assets' in the balance sheet."
+  },
+  {
+   "title": "Hold general provisions on project finance",
+   "plain": "Hold 0.40 to 1.25 per cent of the funded outstanding by phase and sector, for projects without financial closure by October 1, 2025.",
+   "paras": [
+    "30"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "For project finance exposures, an NBFC shall maintain a general provision at the following rates for the funded outstanding on a portfolio basis"
+  },
+  {
+   "title": "Provide 10 per cent on sub-standard assets",
+   "plain": "Make a general provision of ten per cent of the total outstanding.",
+   "paras": [
+    "29",
+    "32(1)"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "Sub-standard assets – A general provision of ten per cent of total outstanding shall be made."
+  },
+  {
+   "title": "Provide on doubtful assets by age",
+   "plain": "Provide 100 per cent of the unsecured part and 20, 30 or 50 per cent of the secured part, depending on how long the asset has been doubtful.",
+   "paras": [
+    "32(2)"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "100 per cent provision to the extent to which the advance is not covered by the realisable value of the security to which the NBFC-BL has a valid recourse shall be made."
+  },
+  {
+   "title": "Write off loss assets",
+   "plain": "Write off the whole asset, or provide 100 per cent if it stays on the books.",
+   "paras": [
+    "32(3)"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "Loss Assets – The entire asset shall be written off."
+  },
+  {
+   "title": "Provide on hire purchase and leased assets",
+   "plain": "Provide on net dues and add 10 to 100 per cent of net book value as overdue months rise, and the whole value 12 months after the last instalment.",
+   "paras": [
+    "33"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "On expiry of a period of 12 months after the due date of the last instalment of hire purchase / leased asset, the entire net book value shall be fully provided for."
+  },
+  {
+   "title": "Keep these norms as a floor alongside Ind AS",
+   "plain": "Ind AS NBFCs still compute classification and provisions under these directions.",
+   "paras": [
+    "34"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "In parallel, the NBFC shall also maintain the asset classification and compute provisions as per these Directions including standard asset provisioning, borrower / beneficiary wise classification, provisioning for standard as well as restructured assets, NPA ageing, etc., which shall act as the prudential floor for provisioning requirements."
+  },
+  {
+   "title": "Move any Ind AS shortfall into an Impairment Reserve",
+   "plain": "It does not count as capital or reduce net NPAs, and withdrawals need prior RBI permission.",
+   "paras": [
+    "35",
+    "36"
+   ],
+   "due": "Each reporting date",
+   "priority": "High",
+   "quote": "Where impairment allowance under Ind AS 109 is lower than the prudential floor, the NBFC shall appropriate the difference from their net profit or loss after tax to a separate 'Impairment Reserve'."
+  },
+  {
+   "title": "Recompute provisions when a default loss guarantee is invoked",
+   "plain": "Each invocation reduces the cover, so recompute expected credit loss across stages.",
+   "paras": [
+    "36A",
+    "36C"
+   ],
+   "due": "On invocation",
+   "priority": "Medium",
+   "quote": "Since upon every event of invocation of DLG, the DLG cover reduces to the extent of invocation, an NBFC shall recompute their ECL provisioning requirements across stages, after duly adjusting for the reduced DLG cover."
+  },
+  {
+   "title": "Add 5 per cent provisions for calamity resolution plans",
+   "plain": "Provide 5 per cent of outstanding debt for each plan or restructuring, capped at 100 per cent; write back after 20 per cent is repaid.",
+   "paras": [
+    "36D",
+    "36E",
+    "36F"
+   ],
+   "due": "On implementation",
+   "priority": "High",
+   "quote": "The additional specific provisions shall be over and above the applicable prudential provisions subject to a ceiling of hundred per cent."
+  },
+  {
+   "title": "Recognise income on NPAs only when received",
+   "plain": "Reverse any income booked before the asset became NPA that is still unpaid.",
+   "paras": [
+    "38"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "Income including interest / discount / hire charges / lease rentals or any other charges on NPA shall be recognised only when it is actually realised."
+  },
+  {
+   "title": "Book interest on repeatedly restructured accounts on cash basis",
+   "plain": "Accounts under a calamity resolution plan otherwise accrue interest.",
+   "paras": [
+    "40A",
+    "40B"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "For accounts specified at paragraph 36E of these Directions, interest income shall be recognized on cash basis."
+  },
+  {
+   "title": "Reverse old unrealised income on acquired non-financial assets",
+   "plain": "Do not book pre-acquisition interest or charges as income, and reverse what was booked by September 30, 2027.",
+   "paras": [
+    "40C"
+   ],
+   "due": "By September 30, 2027",
+   "priority": "High",
+   "quote": "Where such income has been recognised in respect of any SNFA outstanding in the books of a NBFC as on September 30, 2026, it shall be reversed through Profit and Loss account, latest by September 30, 2027, to the extent remaining unrealised as on that date."
+  },
+  {
+   "title": "Book income from acquired non-financial assets as other income",
+   "plain": "Record it in the year it is received, and upkeep costs in the year incurred.",
+   "paras": [
+    "40D"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "Any income received from an SNFA shall be recognised in the income statement as ‘non-interest / other income’, in the financial year in which it is realised."
+  },
+  {
+   "title": "Base Layer: move to the 90-day NPA norm",
+   "plain": "Use more than 90 days overdue from March 31, 2026, after 150 and 120 days in earlier years.",
+   "paras": [
+    "43",
+    "44"
+   ],
+   "due": "From March 31, 2026",
+   "priority": "High",
+   "quote": "The period of more than 180 days for NPA classification as in paragraph 43 stands changed to the overdue period of more than 90 days for applicable NBFCs with the following glide path"
+  },
+  {
+   "title": "Base Layer: treat NPAs over 18 months as doubtful",
+   "plain": "An asset is sub-standard for up to 18 months as NPA, then doubtful.",
+   "paras": [
+    "45",
+    "46"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "Doubtful asset shall mean (i) a term loan, or (ii) a lease asset, or (iii) a hire purchase asset, or (iv) any other asset, which remains a sub-standard asset for a period exceeding 18 months."
+  },
+  {
+   "title": "Base Layer: provide 0.25 per cent on standard assets",
+   "plain": "This provision is not used in arriving at net NPAs.",
+   "paras": [
+    "48"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "An NBFC-BL shall make provision for standard assets at 0.25 per cent of the outstanding, which shall not be reckoned for arriving at net NPAs."
+  },
+  {
+   "title": "Base Layer: keep provisions on renegotiated hire purchase assets",
+   "plain": "Keep them sub-standard or in their earlier class until upgraded.",
+   "paras": [
+    "49"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "Necessary provision shall be made as applicable to such asset till it is upgraded."
+  },
+  {
+   "title": "Middle and Upper Layer: treat NPAs over 12 months as doubtful",
+   "plain": "An asset is sub-standard for up to 12 months as NPA, then doubtful.",
+   "paras": [
+    "52",
+    "53",
+    "56"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "Doubtful asset shall mean (i) a term loan, or (ii) a lease asset, or (iii) a hire purchase asset, or (iv) any other asset, which remains a sub-standard asset for a period exceeding twelve months."
+  },
+  {
+   "title": "Middle Layer: provide 0.40 per cent on standard assets",
+   "plain": "This includes microfinance loans.",
+   "paras": [
+    "55"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "An NBFC-ML shall make provisions for standard assets at 0.40 per cent of the outstanding, which shall not be reckoned for arriving at net NPAs."
+  },
+  {
+   "title": "Upper Layer: provide on standard assets by category",
+   "plain": "Use 0.25 per cent for housing and small business loans, up to 2 per cent for teaser housing loans, 0.75 to 1 per cent for real estate, and 0.40 per cent otherwise.",
+   "paras": [
+    "58"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "An NBFC-UL shall maintain provisions in respect of 'standard' assets at the following rates for the funded amount outstanding"
+  },
+  {
+   "title": "Upper Layer: provide on derivative exposures",
+   "plain": "Provide on gross positive mark-to-market per counterparty as for standard loans.",
+   "paras": [
+    "59",
+    "60"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "Current credit exposures arising on account of the permitted derivative transactions shall also attract provisioning requirement as applicable to the loan assets in the 'standard' category, of the concerned counterparties."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under sections 45JA, 45L and 45M of the Reserve Bank of India Act, 1934 and section 6 of the Factoring Regulation Act, 2011, so failing to follow them can lead to action under those laws. The directions set no separate penalty.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "Penalties already incurred under the repealed instructions still stand and can be imposed as if they had not been repealed.",
+   "paras": [
+    "62"
+   ]
+  }
+ ],
+ "keepSummary": true
+}

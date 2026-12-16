@@ -1,0 +1,263 @@
+{
+ "code": "md-13761",
+ "summary": [
+  "These directions bring the rules on cash withdrawal at ATMs and card machines (PoS) into one place for all payment system providers and participants, and apply from November 27, 2026.",
+  "Savings account holders get five free transactions a month at their own bank's ATMs, and three at other banks' ATMs in the six metro cities or five elsewhere, capped at five overall.",
+  "Cash withdrawal at an ATM is capped at ₹10,000 a time, and failed transactions do not count or attract charges.",
+  "Charges beyond the free transactions follow a Board approved policy and cannot exceed ₹23 a transaction plus taxes.",
+  "ATMs must take EMV chip and PIN cards, warn about lack of cash before a transaction, and show the ATM ID and helpline numbers.",
+  "Card-less cash withdrawal through UPI may be offered at ATMs with no extra charges.",
+  "Cash at card machines is allowed with debit cards, full-KYC prepaid instruments and UPI, up to ₹2,000 a time and ₹10,000 a month, with charges capped at 1%."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Give five free own-ATM transactions",
+   "plain": "Give savings account holders five free transactions a month at your own ATMs, financial and non-financial.",
+   "paras": [
+    "3.1"
+   ],
+   "due": "Every month",
+   "priority": "High",
+   "quote": "Five free transactions (inclusive of financial and non-financial transactions) every month."
+  },
+  {
+   "title": "Give free other-bank ATM transactions",
+   "plain": "Give three free transactions a month at other banks' ATMs in metro centres and five elsewhere, capped at five in total.",
+   "paras": [
+    "3.2(a)"
+   ],
+   "due": "Every month",
+   "priority": "High",
+   "quote": "If the transactions are carried out across both metro and non-metro centres, the total free transactions shall remain capped at five."
+  },
+  {
+   "title": "Cap ATM withdrawals at ₹10,000",
+   "plain": "Limit each ATM cash withdrawal to ₹10,000.",
+   "paras": [
+    "3.2(b)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Cash withdrawals shall be subject to a maximum limit of ₹10,000 per transaction."
+  },
+  {
+   "title": "Do not count or charge failed transactions",
+   "plain": "Failed transactions caused by technical or bank-side reasons are not counted and not charged.",
+   "paras": [
+    "4(a)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Consequently, no charges therefor shall be levied."
+  },
+  {
+   "title": "Follow BSBDA rules for free transactions",
+   "plain": "For basic savings accounts, follow the conduct directions that apply to you on free transactions.",
+   "paras": [
+    "4(c)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "For permitting free transactions in respect of Basic Savings Bank Deposit Accounts (BSBDA), banks shall be guided by the provisions"
+  },
+  {
+   "title": "Show metro or non-metro status at each ATM",
+   "plain": "Show at each ATM whether it is in a metro or non-metro location.",
+   "paras": [
+    "4(d)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "ATM installing banks shall indicate clearly at each ATM location that the ATM is situated in a ‘metro’ or ‘non-metro’ location using appropriate means (message displayed on the ATM / sticker / poster, etc.) to enable the customer to identify the status of the ATM in relation to availability of number of free transactions."
+  },
+  {
+   "title": "Keep ATM location data accurate",
+   "plain": "Keep the location identifiers in your ATM database accurate and up to date.",
+   "paras": [
+    "4(d)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Further, banks shall ensure that the “ATM location identifiers” in their ATM database are accurate and kept up to date at all times so as to minimise disputes, if any, in the matter."
+  },
+  {
+   "title": "Board policy on ATM charges",
+   "plain": "Set a Board approved policy for charges beyond the free transactions, at most ₹23 a transaction plus taxes.",
+   "paras": [
+    "5(a)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Banks shall frame a Board approved policy for levying the charges beyond the mandated number of free transactions, subject to a maximum of ₹23 per transaction plus applicable taxes."
+  },
+  {
+   "title": "Alert customers on free transactions used",
+   "plain": "Tell customers how many free transactions they have used in the month and what later ones may cost.",
+   "paras": [
+    "5(b)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Banks shall put in place suitable mechanism for cautioning/advising/alerting the customers about the number of free transactions already utilised during the month by the customer, and the charges that may be levied on subsequent transactions."
+  },
+  {
+   "title": "Display limits and charges at ATMs",
+   "plain": "Show the cash limit, free transactions and charges at every ATM in English, Hindi and the local language.",
+   "paras": [
+    "5(c)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Adequate notices regarding maximum cash withdrawal limit, number of free transactions and customer charges should be displayed in English/Hindi/Local language at all ATMs."
+  },
+  {
+   "title": "Enable ATMs for EMV chip and PIN",
+   "plain": "Enable every ATM you install or run to process EMV chip and PIN cards.",
+   "paras": [
+    "6(a)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "All the ATMs installed/operated shall be enabled for processing EMV Chip and PIN cards."
+  },
+  {
+   "title": "Warn about no cash before the transaction",
+   "plain": "Tell customers there is no cash before they start a transaction.",
+   "paras": [
+    "6(b)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The message regarding non-availability of cash in ATMs should be displayed before the transaction is initiated by the customer, either on screen or in some other way."
+  },
+  {
+   "title": "Set time-outs on ATM screens",
+   "plain": "Enable time-outs on every ATM screen and stage, with no long extensions.",
+   "paras": [
+    "6(c)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Time out sessions should be enabled for all screens / stages of ATM transaction keeping in view the time required for such functions in normal course."
+  },
+  {
+   "title": "Display ATM ID and helplines",
+   "plain": "Show the ATM ID and help desk and toll-free numbers inside the ATM premises, and that complaints go to the customer's own branch.",
+   "paras": [
+    "6(d)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The following information shall be prominently displayed within the ATM premises to enable customers to quote the relevant details while lodging complaints, providing feedback, submitting suggestions or seeking assistance"
+  },
+  {
+   "title": "Follow PPI rules for PPI cash withdrawal",
+   "plain": "Cash withdrawal with full-KYC prepaid instruments follows the prepaid instrument directions.",
+   "paras": [
+    "7(a)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "prepaid payment instruments shall be guided by the provisions"
+  },
+  {
+   "title": "No extra charges on card-less withdrawal",
+   "plain": "Process card-less cash withdrawals with only interchange fee and customer charges.",
+   "paras": [
+    "7(c)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The on-us / off-us ICCW transactions shall be processed without levy of any charges other than Interchange Fee and Customer Charges."
+  },
+  {
+   "title": "Match card-less limits to ATM limits",
+   "plain": "Keep card-less withdrawal limits in line with regular ATM limits.",
+   "paras": [
+    "7(d)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Withdrawal limits for ICCW transactions shall be in-line with the limits for regular on-us / off-us ATM withdrawals."
+  },
+  {
+   "title": "Settle failed ATM disputes through the network",
+   "plain": "Settle disputes on failed ATM transactions between issuing and acquiring banks only through the ATM network.",
+   "paras": [
+    "7(f)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "All disputes regarding ATM failed transactions shall be settled by the issuing bank and the acquiring bank through the ATM Network only."
+  },
+  {
+   "title": "Cap PoS cash withdrawals",
+   "plain": "Limit cash at card machines to ₹2,000 a time and ₹10,000 a month across all locations.",
+   "paras": [
+    "8(b)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The maximum limit of cash withdrawal shall be ₹2000 per transaction with an overall monthly limit of ₹10,000 across all locations (Tier 1 to 6 centres)."
+  },
+  {
+   "title": "Cap PoS cash charges at 1%",
+   "plain": "Charge no more than 1% of the amount for cash at card machines.",
+   "paras": [
+    "8(c)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Customer charges, if any, levied on cash withdrawals shall not exceed 1% of the transaction amount."
+  },
+  {
+   "title": "Board policy for PoS cash",
+   "plain": "Offer cash at card machines under a Board approved policy.",
+   "paras": [
+    "8(d)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Banks shall provide this facility based on their Board approved policy."
+  },
+  {
+   "title": "Check merchants before offering PoS cash",
+   "plain": "Offer cash only at merchants that have passed due diligence.",
+   "paras": [
+    "8(d)(i)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The facility is made available at merchant establishments after a process of due diligence."
+  },
+  {
+   "title": "Show cash separately on receipts",
+   "plain": "Offer cash with or without a purchase, and show the cash amount separately on the receipt.",
+   "paras": [
+    "8(d)(ii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In case the facility is availed along with the purchase of merchandise, the receipt generated shall separately indicate the amount of cash withdrawn."
+  },
+  {
+   "title": "Follow complaint and compensation rules",
+   "plain": "Handle ATM and PoS cash complaints under the Ombudsman Scheme, failed transaction compensation, online dispute resolution and customer liability rules.",
+   "paras": [
+    "9"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "In respect of Cash withdrawal transactions at ATMs and PoS, banks and PPI issuers shall be guided by, inter-alia"
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under section 18 read with section 10(2) of the Payment and Settlement Systems Act, 2007, so failing to follow them can lead to action under that Act. They do not set out a separate penalty.",
+   "paras": [
+    "Introduction"
+   ]
+  }
+ ]
+}

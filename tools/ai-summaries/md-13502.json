@@ -1,0 +1,264 @@
+{
+ "code": "md-13502",
+ "summary": [
+  "These directions set out how an entity gets and keeps RBI authorisation to run a payment system under the Payment and Settlement Systems Act, and apply from June 15, 2026.",
+  "No one can run a payment system without RBI authorisation; applications are taken at any time through RBI's portal.",
+  "An applicant must meet the capital rules for its payment system, back them with a statutory auditor's net worth certificate, and pass RBI's fit and proper checks.",
+  "New investors from FATF non-compliant jurisdictions must stay below 20 per cent of the voting power of a payment system operator.",
+  "New authorisations are perpetual; existing operators get perpetual validity at renewal if they are fully compliant, and one-year renewals otherwise.",
+  "An operator that wants to stop must follow the voluntary surrender process, repay its customers and merchants, and give a no liability certificate.",
+  "RBI may impose a one-year cooling period after a revocation, refusal or surrender."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Get authorised before running a payment system",
+   "plain": "Do not operate a payment system without RBI authorisation under the PSS Act.",
+   "paras": [
+    "3.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "As provided in the PSS Act no person can operate a payment system without an Authorisation issued by RBI in accordance with PSS Act."
+  },
+  {
+   "title": "Apply through RBI's portal",
+   "plain": "Submit the application in the prescribed form through RBI's online portal.",
+   "paras": [
+    "4.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An entity seeking authorisation to operate a payment system shall submit an application in the prescribed form"
+  },
+  {
+   "title": "Meet the capital requirement",
+   "plain": "Meet the capital requirement set in the guidelines for your specific payment system.",
+   "paras": [
+    "4.2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The capital requirement shall be in accordance with the Guidelines/ Directions issued for the specific payment system."
+  },
+  {
+   "title": "Submit an auditor's net worth certificate",
+   "plain": "Give a statutory auditor's certificate of net worth with the application; a new company gives it with a provisional balance sheet.",
+   "paras": [
+    "4.4"
+   ],
+   "due": "With the application",
+   "priority": "High",
+   "quote": "A newly incorporated entity, not having an audited balance sheet shall submit the certificate, along with a provisional balance sheet of a recent date."
+  },
+  {
+   "title": "Meet fit and proper criteria",
+   "plain": "The entity, promoters and promoter group must meet RBI's fit and proper criteria, including sound credentials and integrity.",
+   "paras": [
+    "4.5"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The entity shall have a past record of sound credentials and integrity."
+  },
+  {
+   "title": "Keep directors free of disqualifications",
+   "plain": "Directors of promoter or group companies must have financial integrity and no disqualifications such as convictions or insolvency.",
+   "paras": [
+    "4.5"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Director of a Promoter Company / Group Company shall have a record of financial integrity; good reputation and character; honesty; etc."
+  },
+  {
+   "title": "Keep complete, compliant applications",
+   "plain": "Incomplete applications, or ones that miss the basic criteria or DPSS rules, are returned.",
+   "paras": [
+    "4.7"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Application of an entity not meeting the basic eligibility criteria, such as not meeting the minimum capital requirement, or which is incomplete / not in the prescribed form, will be returned."
+  },
+  {
+   "title": "Limit investment from FATF non-compliant jurisdictions",
+   "plain": "New investment from FATF non-compliant jurisdictions must stay below 20 per cent of voting power, including potential voting power.",
+   "paras": [
+    "5.3"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "In other words, fresh investment (directly or indirectly) from such jurisdictions, in aggregate, should account for less than 20 per cent of the voting power (including potential voting power) of the PSO."
+  },
+  {
+   "title": "Stay compliant to get perpetual validity",
+   "plain": "At renewal, an existing operator gets perpetual validity only with full compliance and no regulatory or supervisory concerns.",
+   "paras": [
+    "6.2"
+   ],
+   "due": "At renewal",
+   "priority": "Medium",
+   "quote": "Full compliance with the terms and conditions subject to which authorisation was granted."
+  },
+  {
+   "title": "Fix gaps during one-year renewals",
+   "plain": "An operator that misses the conditions gets one-year renewals and must comply in a reasonable time.",
+   "paras": [
+    "6.3"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "If a PSO fails to do so in a reasonable time, its authorisation may be withdrawn."
+  },
+  {
+   "title": "Apply to surrender your authorisation",
+   "plain": "To stop operations, apply in writing to DPSS with a board resolution, an auditor's statement of escrow and liabilities, a plan for repaying them, and an undertaking.",
+   "paras": [
+    "7.1",
+    "7.2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A PSO, authorised under PSS Act, intending to discontinue its payment system operations may apply to the Reserve Bank for voluntary surrender of its CoA."
+  },
+  {
+   "title": "Stop operations during surrender",
+   "plain": "Give an undertaking not to run the payment system while the surrender is processed.",
+   "paras": [
+    "7.2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "An undertaking, signed by its authorised signatory, that it would not undertake payment system operations (for which CoA is being surrendered) during the process of voluntary surrender."
+  },
+  {
+   "title": "Tell customers you are closing",
+   "plain": "Inform all stakeholders by SMS, in-app notice and email about closing payment operations.",
+   "paras": [
+    "7.3"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Intimate all stakeholders through digital communication on registered mobile number (SMS, in-app notifications, etc.) and email-id, about its intent to close its payment system operations."
+  },
+  {
+   "title": "Publish public notices of closure",
+   "plain": "Issue public notices in English, Hindi and a local language three times, with the repayment process, nodal officer details and timeline.",
+   "paras": [
+    "7.3"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Issue a public notice in English, Hindi and a vernacular language, in print/visual media, on three different occasions"
+  },
+  {
+   "title": "Report repayment progress monthly",
+   "plain": "Send RBI a monthly report on progress in clearing liabilities.",
+   "paras": [
+    "7.3"
+   ],
+   "due": "Monthly",
+   "priority": "Medium",
+   "quote": "Submit monthly progress report to RBI regarding the progress in extinguishing its liabilities."
+  },
+  {
+   "title": "Give a no liability certificate",
+   "plain": "Once all liabilities are cleared, submit a no liability certificate from the statutory auditor.",
+   "paras": [
+    "7.4"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "the entity would be required to submit a ‘No Liability’ certificate, certified by its Statutory Auditor."
+  },
+  {
+   "title": "Honour claims for three years if unpaid",
+   "plain": "If liabilities remain, do not book the escrow balance as income for three years and honour claims in that time.",
+   "paras": [
+    "7.5"
+   ],
+   "due": "Three years from cancellation",
+   "priority": "High",
+   "quote": "would honour the claims, if any, received from the customers, merchants, agents etc., during the said period of three years."
+  },
+  {
+   "title": "Report the escrow balance after three years",
+   "plain": "Tell RBI the outstanding escrow amount once the three years end.",
+   "paras": [
+    "7.5"
+   ],
+   "due": "After three years",
+   "priority": "Medium",
+   "quote": "The entity shall submit the status of outstanding amount in escrow account to RBI after the completion of said period of three years."
+  },
+  {
+   "title": "Surrender before starting operations",
+   "plain": "An entity that never started operations applies with a board resolution, an auditor's certificate of non-commencement and its latest audited balance sheet.",
+   "paras": [
+    "7.6"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A certificate from its Statutory Auditor in respect of non-commencement of any payment system operations by the entity."
+  },
+  {
+   "title": "Return the original certificate",
+   "plain": "After RBI accepts the surrender, send the original certificate of authorisation to DPSS for cancellation.",
+   "paras": [
+    "7.7"
+   ],
+   "due": "After acceptance",
+   "priority": "Medium",
+   "quote": "the entity shall submit the original CoA to DPSS, CO, RBI, Mumbai for cancellation."
+  },
+  {
+   "title": "Do not apply during a cooling period",
+   "plain": "An entity under a cooling period cannot apply to run any payment system.",
+   "paras": [
+    "8.1",
+    "8.2"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "8.2 During the cooling period the entities shall not be allowed to submit an application for operating any payment system under the PSS Act."
+  },
+  {
+   "title": "Get approval for takeovers or transfers",
+   "plain": "Non-bank operators follow RBI's circular on prior approval for a takeover, change of control or sale of payment activity.",
+   "paras": [
+    "9.2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "for effecting takeover / Acquisition of control, which may / may not result in change of management or sale/transfer of payment activity."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under section 10(2) read with section 18 of the Payment and Settlement Systems Act, 2007, so failing to follow them can lead to action under that Act.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "If an entity breaks any condition of its authorisation, the RBI can act under the PSS Act, including restricting its payment system operations or revoking its certificate of authorisation.",
+   "paras": [
+    "6.4"
+   ]
+  },
+  {
+   "text": "An existing operator that does not meet the renewal conditions in a reasonable time can have its authorisation withdrawn.",
+   "paras": [
+    "6.3"
+   ]
+  },
+  {
+   "text": "After a revocation, non-renewal, surrender or refused application, the RBI can bar the entity and new entities of the same promoters from applying for one year.",
+   "paras": [
+    "8.1",
+    "8.2"
+   ]
+  }
+ ]
+}

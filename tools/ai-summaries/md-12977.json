@@ -1,0 +1,912 @@
+{
+ "code": "md-12977",
+ "summary": [
+  "These directions set how All India Financial Institutions transfer and buy loans, co-lend with other lenders and lend in consortiums.",
+  "Loan transfers need a Board-approved policy, must pass the full economic interest, and allow no credit enhancement, buy-back or recourse.",
+  "Healthy loans can move only after a minimum holding period of three or six months, for cash, with the buyer's own due diligence on each loan.",
+  "Stressed loans move only by assignment or novation, to permitted buyers or asset reconstruction companies, with Swiss Challenge auctions for large exposures.",
+  "Co-lending from January 1, 2026 needs at least a 10% share kept, a blended rate disclosed in the key facts statement, and shares booked within 15 days.",
+  "Lenders in consortium or multiple lending arrangements share borrower information at least quarterly.",
+  "Each loan transfer is reported to a trade reporting platform once RBI notifies it, and a database is kept until then."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Buy loans only from listed lenders",
+   "plain": "Acquire loans only from the lenders named in paragraph 12(4), unless RBI permits otherwise.",
+   "paras": [
+    "7"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "AIFIs, shall acquire loans only from a transferor specified as a lender in paragraph 12(4) unless specifically permitted."
+  },
+  {
+   "title": "Do only permitted loan transfers",
+   "plain": "Do no loan transfers or acquisitions other than those Part A allows, in the way it sets out.",
+   "paras": [
+    "8"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "No AIFI shall undertake any loan transfers or acquisitions other than those permitted under Part A of this direction and in the manner prescribed therein."
+  },
+  {
+   "title": "Pass legal ownership with the economic interest",
+   "plain": "Except in loan participation, transfer legal ownership of the loan to the buyer to the extent of the economic interest sold.",
+   "paras": [
+    "9"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Provided that in cases of loan transfers other than loan participation, legal ownership of the loan shall be mandatorily transferred to the transferee(s) to the extent of economic interest transferred."
+  },
+  {
+   "title": "Keep a Board-approved loan transfer policy",
+   "plain": "Have a Board policy on transferring and acquiring loans, covering due diligence, valuation, IT systems, risk management and Board oversight, with transfer staff separate from origination staff.",
+   "paras": [
+    "13"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The AIFI shall put in place a comprehensive Board approved policy for transfer and acquisition of loan exposures under these guidelines."
+  },
+  {
+   "title": "Do not change loan terms through a transfer",
+   "plain": "A transfer passes economic interest without changing the loan's terms. Any change is checked against the restructuring rules.",
+   "paras": [
+    "14"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Loan transfers should result in transfer of economic interest without being accompanied by any change in underlying terms and conditions of the loan contract."
+  },
+  {
+   "title": "Set out roles in loan participation",
+   "plain": "In a loan participation the seller stays the legal owner, so set each side's roles and duties in the contract.",
+   "paras": [
+    "15"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In such cases, the roles and responsibilities of the transferor and transferee(s) shall be clearly delineated contractually."
+  },
+  {
+   "title": "Give no credit enhancement or liquidity support",
+   "plain": "Do not offer credit enhancement or liquidity facilities in any form in loan transfers.",
+   "paras": [
+    "16"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Lenders referred to in Paragraph 12(4), regardless of whether they are transferors or otherwise, should not offer credit enhancements or liquidity facilities in any form in the case of loan transfers."
+  },
+  {
+   "title": "Do not buy back a loan you sold",
+   "plain": "Do not re-acquire a loan you transferred, except under a resolution plan.",
+   "paras": [
+    "17"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A transferor cannot re-acquire a loan exposure, either fully or partially, that had been transferred by the entity previously"
+  },
+  {
+   "title": "Separate fully from the risks sold",
+   "plain": "The seller is cut off from the risks and rewards sold at once. Any retained share sets out how principal and interest are split and gives no credit enhancement.",
+   "paras": [
+    "18"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A loan transfer should result in immediate separation of the transferor from the risks and rewards associated with loans to the extent that the economic interest has been transferred."
+  },
+  {
+   "title": "Let buyers dispose of loans freely, with no recourse",
+   "plain": "The buyer can sell the loan freely and has no recourse to the seller for losses or expenses beyond what is permitted.",
+   "paras": [
+    "19"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The transferee(s) shall have no recourse to the transferor for any expenses or losses linked to the transferred economic interest except those specifically permitted under these guidelines."
+  },
+  {
+   "title": "Take on no buy-back or funding duty",
+   "plain": "The seller has no duty to re-buy, fund or replace loans except for warranty breaches, and gives the buyer a notice saying so that the buyer acknowledges.",
+   "paras": [
+    "20"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The transferor should be able to demonstrate that a notice to this effect has been given to the transferee(s) and that the transferee(s) have acknowledged the absence of such obligation."
+  },
+  {
+   "title": "Document how security held in trust is invoked",
+   "plain": "Where the seller holds security in trust for buyers, the buyers put a binding, documented way to invoke it in time.",
+   "paras": [
+    "21"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "the transferee(s) shall ensure that a mutually agreed and binding mechanism for timely invocation of such security interest, if the need arises, has been properly documented and put in place."
+  },
+  {
+   "title": "Respect borrowers' rights and get consents",
+   "plain": "Transfers must not override borrowers' rights, and the consents the contracts need must be obtained.",
+   "paras": [
+    "22"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The transfer of loans by transferor(s) must not contravene the rights of underlying obligors and all necessary consents from obligors (including from third parties), where necessary as per the respective contracts, should have been obtained."
+  },
+  {
+   "title": "Tell RBI about replaced loans or damages paid",
+   "plain": "Notify RBI's supervision department each time you replace a transferred loan or pay damages on a warranty.",
+   "paras": [
+    "24"
+   ],
+   "due": "Each time",
+   "priority": "Medium",
+   "quote": "A transferor should notify RBI (Department of Supervision) of all instances where it has replaced loans transferred to a transferee or paid damages arising out of any representation or warranty."
+  },
+  {
+   "title": "As buyer, check the holding period was met",
+   "plain": "On domestic deals, the buyer checks that the seller kept to the minimum holding period.",
+   "paras": [
+    "25"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "For domestic transactions, transferee(s) should ensure that the transferor has strictly adhered to the MHP criteria in respect of loans acquired by them, as prescribed in Chapter III of Part A of these Directions."
+  },
+  {
+   "title": "Follow outsourcing and KYC rules on transfers",
+   "plain": "Apply the outsourcing instructions and the KYC directions to all transfers.",
+   "paras": [
+    "26"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "shall be complied with in all cases."
+  },
+  {
+   "title": "Transfer fraud accounts only under your policy",
+   "plain": "Fraud accounts can be transferred to permitted buyers under your Board policy and the rules for transfers to reconstruction companies.",
+   "paras": [
+    "28"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "AIFIs can transfer such exposures to permitted transferees as per their board approved policies in compliance with Paragraph 77."
+  },
+  {
+   "title": "Service transferred loans only on set terms",
+   "plain": "As servicer, have a written agreement at arm's length, a limited term, no recourse, a buyer's right to change servicer, and pay over only what is collected.",
+   "paras": [
+    "29",
+    "30"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The nature, purpose, extent of the facility and all required standards of performance shall be clearly specified in a written agreement."
+  },
+  {
+   "title": "Hold collections in trust as servicer",
+   "plain": "Hold collections from the loans in trust for the buyers and keep them apart from your own money.",
+   "paras": [
+    "30(8)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The AIFI shall hold in trust, on behalf of the transferee(s), the cash flows arising from the underlying loans and shall avoid co-mingling of these cash flows with its own cash flows."
+  },
+  {
+   "title": "Transfer no loan that is in default under Chapter III",
+   "plain": "Have a Board policy that keeps the gap between due diligence cut-off and transfer small, so no defaulted loan is transferred as a healthy loan.",
+   "paras": [
+    "33"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "AIFIs should formulate a board approved policy to ensure that the gap between time of transfer and due-diligence cut-off date should be minimal and no loans in default is transferred under provisions of this Chapter."
+  },
+  {
+   "title": "Check the loan agreement allows a change of lender",
+   "plain": "Where the lender of record changes, the loan agreement must allow it, including the borrower's consent.",
+   "paras": [
+    "35"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "the transferor and transferee(s) should ensure that the existing loan agreement has suitable enabling provisions including consent by the underlying borrower that allow for such transactions by laying down the required ground rules."
+  },
+  {
+   "title": "Back retained interest with a legal opinion",
+   "plain": "Document any retained share and keep a legal opinion on record that it is valid and does not interfere with the buyer's rights.",
+   "paras": [
+    "36"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Transferor’s retention of economic interest, if any, in the loans transferred should be supported by legally valid documentation."
+  },
+  {
+   "title": "Use the same underwriting for loans sold and kept",
+   "plain": "Apply the same credit criteria and processes to loans you sell as to loans you keep.",
+   "paras": [
+    "37"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "There shall not be any difference in the criteria for credit underwriting applied by the transferor to exposures transferred and those held or retained on their book."
+  },
+  {
+   "title": "Transfer only for cash at an arm's length price",
+   "plain": "Receive the price no later than the transfer, set transparently at arm's length.",
+   "paras": [
+    "38"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The transfer shall be only on cash basis and the consideration shall be received not later than at the time of transfer of loans."
+  },
+  {
+   "title": "Do due diligence yourself on each loan",
+   "plain": "The buyer's own staff do the due diligence with the same rigour as for originating a loan. It cannot be outsourced.",
+   "paras": [
+    "39"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The due diligence in respect of the loans cannot be outsourced by the transferee(s) and should be carried out by its own staff with the same rigour and as per the same policies as would have been done for originating any loan."
+  },
+  {
+   "title": "Seller keeps 10% if the buyer checks only part of a portfolio",
+   "plain": "If the buyer checks at least one-third of a portfolio loan by loan and the rest at portfolio level, the seller keeps at least 10% of the economic interest.",
+   "paras": [
+    "40"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "then due diligence may be performed at the portfolio level for the remaining, and the transferor has to retain at least 10 per cent of economic interest in the transferred loans."
+  },
+  {
+   "title": "Monitor bought loans and stress test them",
+   "plain": "Track bought loans on time, run periodic stress tests and act on the results, with procedures as strict as for your own loans.",
+   "paras": [
+    "41"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "AIFI needs to monitor on an ongoing basis and in a timely manner performance information on the loans acquired, including through conducting periodic stress tests and sensitivity analyses, and take appropriate action required, if any."
+  },
+  {
+   "title": "Keep servicer data and audit reports ready for RBI",
+   "plain": "Have the servicer's data verified by auditors and keep the information and reports available for RBI supervisors.",
+   "paras": [
+    "42"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "All relevant information and audit reports should be available for verification by the supervisors from RBI during the supervision of the transferee(s) and transferor."
+  },
+  {
+   "title": "Hold loans for three or six months before transfer",
+   "plain": "Transfer only after holding loans for three months (tenor up to 2 years) or six months (longer), counted from CERSAI registration or first repayment.",
+   "paras": [
+    "43"
+   ],
+   "due": "3 or 6 months after registration",
+   "priority": "High",
+   "quote": "Three months in case of loans with tenor of up to 2 years"
+  },
+  {
+   "title": "Hold bought loans six months before selling them on",
+   "plain": "Loans bought from others cannot be sold on for six months, and project loans count from start of commercial operations.",
+   "paras": [
+    "43"
+   ],
+   "due": "6 months from booking",
+   "priority": "Medium",
+   "quote": "Provided further that in case of loans acquired from other entities by a transferor, such loans cannot be transferred before completion of six months from the date on which the loan was taken into the books of the transferor."
+  },
+  {
+   "title": "Short factoring receivables need appraisal",
+   "plain": "Factoring receivables are exempt from the holding period only if they have at most 90 days left and the buyer appraises the drawee.",
+   "paras": [
+    "43"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The residual maturity of such receivables, at the time of transfer, should not be more than 90 days"
+  },
+  {
+   "title": "Book realised profit and deduct unrealised profit",
+   "plain": "Book realised profit or loss in the period of transfer. Deduct unrealised profit from CET 1 capital until the loans mature.",
+   "paras": [
+    "45"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "However, unrealised profits, if any, arising out of such transfers, shall be deducted from CET 1 capital for meeting regulatory capital adequacy requirements till the maturity of such loans."
+  },
+  {
+   "title": "Keep borrower-wise accounts for pools",
+   "plain": "For pools, buyers and any seller with a retained share keep accounts for each borrower.",
+   "paras": [
+    "46"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In case of transfer of a pool of loans, the transferee(s), and the transferor(s) in case of retention of economic interest, should maintain borrower-wise accounts."
+  },
+  {
+   "title": "Apply prudential norms borrower by borrower",
+   "plain": "Apply income recognition, classification, provisioning and exposure norms to each borrower, with audited mechanisms for pools.",
+   "paras": [
+    "49",
+    "50"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The transferee(s), as well as transferor(s) shall apply the extant income recognition, asset classification and provisioning as well as exposure norms, on individual obligor basis in all cases to the extent of retained economic interest."
+  },
+  {
+   "title": "Use ratings only after your own due diligence",
+   "plain": "An external rating of a pool can only follow, not replace, the buyer's own due diligence.",
+   "paras": [
+    "48"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "However, such external rating shall be done ex-post the transferee(s)’ due diligence and such rating cannot substitute for the due diligence that the transferee(s) are required to perform."
+  },
+  {
+   "title": "Amortise any premium paid",
+   "plain": "Carry bought loans at cost and amortise any premium over the outstanding principal.",
+   "paras": [
+    "51"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "the premium paid, should be amortised based on straight line method or effective interest rate method, as considered appropriate by the individual permitted transferee."
+  },
+  {
+   "title": "Give warranties only on set terms",
+   "plain": "Give warranties in writing on present verifiable facts, not on future credit quality, or hold capital against them. Replacements happen within 30 days on the same terms.",
+   "paras": [
+    "52"
+   ],
+   "due": "Within 30 days of transfer",
+   "priority": "Medium",
+   "quote": "undertaken within 30 days of the transfer of loans"
+  },
+  {
+   "title": "Transfer stressed loans only by assignment or novation",
+   "plain": "Loan participation is not allowed for stressed loans.",
+   "paras": [
+    "54"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The transfer of stressed loans must be done through assignment or novation only; loan participation is not permitted in the case of stressed loans."
+  },
+  {
+   "title": "Cover stressed loan transfers in the Board policy",
+   "plain": "Set norms, valuation method, delegation, objectives and the risk premium for stressed loans in the Board policy.",
+   "paras": [
+    "55"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Board approved policies of AIFIs on transfer and / or acquisition of stressed loans shall, inter alia, cover the following aspects"
+  },
+  {
+   "title": "Review large NPAs at Board level",
+   "plain": "Head office picks stressed loans above a set value for transfer, and the Board or its committee reviews NPAs above a threshold periodically with documented reasons.",
+   "paras": [
+    "56"
+   ],
+   "due": "Periodically",
+   "priority": "High",
+   "quote": "At a minimum, all loans classified as NPA above a threshold amount decided by the Board/Board Committee shall be reviewed by the Board/Board Committee at periodic intervals and a view, with documented rationale, be taken on transfer or otherwise."
+  },
+  {
+   "title": "Get two external valuations at ₹100 crore or more",
+   "plain": "Set the valuation method and discount rate in policy, and get two external valuation reports for exposures of ₹100 crore or more, at your own cost.",
+   "paras": [
+    "57"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "However, in case the credit exposure being transferred (without netting for provisions), singly, jointly, or severally, is ₹100 crore or more, the transferor shall obtain two external valuation reports."
+  },
+  {
+   "title": "Sell stressed loans only to permitted buyers and reconstruction companies",
+   "plain": "Transfer stressed loans, including by bilateral sale, only to permitted transferees and asset reconstruction companies.",
+   "paras": [
+    "58"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "In general, AIFI shall transfer stressed loans, including through bilateral sales, only to permitted transferees and ARCs."
+  },
+  {
+   "title": "Run a Swiss Challenge auction at ₹100 crore or more",
+   "plain": "A bilateral deal must be followed by a Swiss Challenge auction when lenders' total exposure to the borrower is ₹100 crore or more.",
+   "paras": [
+    "59",
+    "60"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "However, when negotiated on a bilateral basis, such negotiations must necessarily be followed by an auction through Swiss Challenge method if the aggregate exposure (including investment exposure) of lenders to the borrower/s whose loan is being transferred is ₹100 crore or more."
+  },
+  {
+   "title": "Take no risk after selling a stressed loan, and wait 12 months",
+   "plain": "Keep no risk or funding commitment after the sale, and wait at least 12 months before lending to the borrower again.",
+   "paras": [
+    "61"
+   ],
+   "due": "At least 12 months",
+   "priority": "High",
+   "quote": "Subsequently, fresh exposure may be taken on the borrower after a cooling period laid down in the respective Board approved policy of the transferor, which in any case, shall not be less than 12 months from the date of such transfer."
+  },
+  {
+   "title": "Meet extra conditions for other buyers under a resolution plan",
+   "plain": "For other buyers under a resolution plan where all lenders exit, the buyer is Indian or regulated, not an NPA, and not funded by lenders. Lenders keep away from the borrower for three years, except working capital.",
+   "paras": [
+    "62"
+   ],
+   "due": "At least three years",
+   "priority": "High",
+   "quote": "The transferee(s) should not fund the loan acquisition through loans from lenders specified at Paragraph 12(4)."
+  },
+  {
+   "title": "Give buyers enough time for due diligence",
+   "plain": "Allow prospective buyers enough time to do due diligence, depending on the loan's size.",
+   "paras": [
+    "63"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The transferor(s) must provide adequate time for due diligence by prospective acquirers, which may vary as per the size of the loan."
+  },
+  {
+   "title": "Make the buyer sign the intercreditor agreement",
+   "plain": "The transfer agreement says the buyer signs any required intercreditor agreement.",
+   "paras": [
+    "64"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "the transferee shall sign the ICA as and when required."
+  },
+  {
+   "title": "Do not sell at a contingent price",
+   "plain": "No stressed loan sale may leave the seller bearing part of a shortfall in the agreed price.",
+   "paras": [
+    "65"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The transferor(s) shall ensure that no transfer of a stressed loan is made at a contingent price whereby in the event of shortfall in the realization of the agreed price, the transferor(s) would have to bear a part of the shortfall."
+  },
+  {
+   "title": "Sell stressed loans for cash and book any shortfall",
+   "plain": "Sales to buyers other than reconstruction companies are for cash received in full by transfer. Debit any shortfall below net book value to profit and loss that year.",
+   "paras": [
+    "66"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "If the transfer to transferee(s) other than ARCs is at a price below the net NBV at the time of transfer, the shortfall shall be debited to the profit and loss account of the year in which transfer has taken place."
+  },
+  {
+   "title": "Report bought stressed loans to credit bureaus",
+   "plain": "A buyer that is a credit institution reports bought stressed loans to credit information companies.",
+   "paras": [
+    "68"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The reporting obligation, if any, to Credit Information Companies in respect of the stressed loans acquired will be with the transferee(s), if the latter is a credit institution as defined in sub-section (f) of Section 2 of the Credit Information Companies (Regulation) Act, 2005."
+  },
+  {
+   "title": "Classify bought stressed loans correctly",
+   "plain": "A bought stressed loan is standard if you had no exposure to the borrower, or takes the borrower's existing classification if you did.",
+   "paras": [
+    "69",
+    "70"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "In case the transferee(s), except ARCs, have existing exposure to the borrower whose stressed loan account is acquired, the asset classification of the acquired exposure shall be the same as the existing asset classification of the borrower with the transferee."
+  },
+  {
+   "title": "Provide for bought stressed loans with a 3% risk premium floor",
+   "plain": "Provide by classification, and for any gap between the price and the present value of expected cash flows, discounted at the contract rate plus a risk premium of at least 3%.",
+   "paras": [
+    "71"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Regardless of the asset classification, if the net present value of the cash flows estimated while acquiring the loan is less than the consideration paid for acquiring the loan, provisions shall be maintained to the extent of the difference."
+  },
+  {
+   "title": "Hold bought stressed loans six months",
+   "plain": "Keep bought stressed loans at least six months before selling to other lenders, and generally do not buy loans sold as stressed in the past six months.",
+   "paras": [
+    "73"
+   ],
+   "due": "At least six months",
+   "priority": "High",
+   "quote": "The AIFI shall hold the acquired stressed loans in its books for a period of at least six months before transferring to other lenders."
+  },
+  {
+   "title": "Keep pursuing staff accountability on NPAs sold",
+   "plain": "Continue staff accountability work on NPAs transferred to other lenders.",
+   "paras": [
+    "74"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The transferor shall continue to pursue the staff accountability aspects as per the existing instructions in respect of the NPAs transferred to other lenders."
+  },
+  {
+   "title": "Recover cost before booking profit on bought NPAs",
+   "plain": "Use cash from bought NPAs to recover the cost first, and give 100% risk weight while they are standard.",
+   "paras": [
+    "75",
+    "76"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The cash flows in excess of the acquisition cost, if any, can be recognised as profit."
+  },
+  {
+   "title": "Pass fraud duties when selling to a reconstruction company",
+   "plain": "Defaulted stressed loans, including frauds, can go to reconstruction companies, with reporting and complaint duties moving too. Staff accountability stays with you.",
+   "paras": [
+    "77"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The transfer of such loan exposures to an ARC, however, does not absolve the transferor from fixing the staff accountability as required under the extant instructions on frauds."
+  },
+  {
+   "title": "Book surplus sharing only when realised",
+   "plain": "Book any share of surplus from a reconstruction company only once it has materialised.",
+   "paras": [
+    "78"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Transferor(s) shall not account for the profit until it has materialised."
+  },
+  {
+   "title": "Account for gains and shortfalls on sale to reconstruction companies",
+   "plain": "Debit any shortfall below net book value that year. Reverse excess provisions only as cash received exceeds net book value.",
+   "paras": [
+    "79",
+    "80"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "When the stressed loan is transferred to ARC at a price below the NBV at the time of transfer, AIFI shall debit the shortfall to the profit and loss account for the year in which the transfer has taken place."
+  },
+  {
+   "title": "Value security receipts at the lower value",
+   "plain": "Value security receipts by the declared net asset value, and your own at the lower of that and net book value, or the notional provision value above a 10% holding.",
+   "paras": [
+    "81",
+    "82"
+   ],
+   "due": "Periodically",
+   "priority": "High",
+   "quote": "Investments by lenders in SRs / PTCs / other securities issued by ARCs shall be valued periodically by reckoning the Net Asset Value (NAV) declared by the ARC based on the recovery ratings received for such instruments."
+  },
+  {
+   "title": "Deduct unrealised gains on government-guaranteed receipts",
+   "plain": "Deduct fair value gains on government-guaranteed security receipts from CET 1 and pay no dividend from them. Value leftovers after the guarantee ends at ₹1.",
+   "paras": [
+    "83"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "However, any unrealized gain recognized in the Profit and Loss Account on account of fair valuation of such investments shall be deducted from CET 1 capital, and no dividends shall be paid out of such unrealized gains."
+  },
+  {
+   "title": "Write off unredeemed receipts at the end of resolution",
+   "plain": "Treat security receipts not redeemed by the end of the resolution period as loss assets, fully provided.",
+   "paras": [
+    "84"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "SRs/PTCs which are not redeemed as at the end of the resolution period (i.e., five years or eight years as the case may be) shall be treated as loss asset in books of the lender and fully provided for."
+  },
+  {
+   "title": "Take over resolved accounts only under policy",
+   "plain": "Standard accounts from reconstruction companies can be taken after the monitoring period under a Board policy. Never buy back your own sold loans.",
+   "paras": [
+    "86"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A AIFI cannot at any point of time acquire from ARCs the loan exposures they have themselves earlier transferred."
+  },
+  {
+   "title": "Set a Swiss Challenge policy with a 5% to 15% mark-up",
+   "plain": "Have a Board policy on when to use the Swiss Challenge method and a minimum mark-up between 5% and 15%.",
+   "paras": [
+    "88"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "which in any case, shall not be less than five per cent and shall not be more than 15 per cent."
+  },
+  {
+   "title": "Keep a list of stressed loans offered for sale",
+   "plain": "Identify stressed loans for sale on an ongoing basis and keep an authenticated list.",
+   "paras": [
+    "90"
+   ],
+   "due": "Ongoing",
+   "priority": "Low",
+   "quote": "On an ongoing basis, the AIFI should identify the stressed loans which will be offered for transfer and an authenticated list of such loans shall be maintained by the lenders."
+  },
+  {
+   "title": "Provide at once if you reject the winning bid",
+   "plain": "If you decide not to sell to the winning bidder, provide right away for the higher of the bid's discount and the normal provision.",
+   "paras": [
+    "91"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "If the AIFI decides not to transfer the loan to winning bidder, the AIFI will be required to make immediate provision on the account"
+  },
+  {
+   "title": "Report each loan transfer to the trade platform",
+   "plain": "Report every transfer to the platform RBI notifies, and keep a transfer database until then.",
+   "paras": [
+    "93"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "In anticipation of the same, AIFI shall maintain a database of loan transfer transactions with adequate MIS concerning each transaction till the reporting platform is notified and the related instructions are issued."
+  },
+  {
+   "title": "Follow co-lending rules for new arrangements from January 1, 2026",
+   "plain": "New co-lending arrangements after the effective date must meet Part B. Older ones follow the earlier rules.",
+   "paras": [
+    "2",
+    "94",
+    "95"
+   ],
+   "due": "From January 1, 2026",
+   "priority": "High",
+   "quote": "Any new CLA entered into after the effective date shall be in compliance with these Directions."
+  },
+  {
+   "title": "Keep at least 10% of each co-lent loan",
+   "plain": "Retain at least 10% of each individual loan under co-lending.",
+   "paras": [
+    "101"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "AIFIs under a CLA shall be required to retain a minimum 10 per cent share of the individual loans in its books."
+  },
+  {
+   "title": "Cover co-lending in the credit policy and agreement",
+   "plain": "Set limits, target segments, partner checks and grievance handling in the credit policy, and full terms in the partner agreement.",
+   "paras": [
+    "102",
+    "103"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The credit policy of AIFIs shall suitably incorporate provisions relating to CLAs, including the internal limit for the proportion of their lending portfolio under CLAs; target borrower segments; due diligence of the partner entities; customer service and grievance redressal mechanism."
+  },
+  {
+   "title": "Tell borrowers who does what",
+   "plain": "The loan agreement names each lender's role and the single point of contact, and borrowers are told before any change.",
+   "paras": [
+    "104",
+    "105"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Any subsequent change in customer interface shall only be done after prior intimation to the borrower."
+  },
+  {
+   "title": "Charge a blended rate and show it in the key facts statement",
+   "plain": "Charge the funding-weighted average of each lender's rate, tell borrowers of changes, and include fees in the annual percentage rate.",
+   "paras": [
+    "106",
+    "107",
+    "108"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Any fees / charges payable by the borrower in addition to the blended interest rate shall be incorporated in computation of annual percentage rate (APR) and disclosed appropriately in the KFS as prescribed in the paragraph 105 of these Directions."
+  },
+  {
+   "title": "Keep lending service fees free of hidden guarantees",
+   "plain": "Set objective criteria for lending service fees, with no credit enhancement or default loss guarantee built in.",
+   "paras": [
+    "109"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Such fees/ charges shall not involve, directly or indirectly, any element of credit enhancement/ default loss guarantee unless permitted otherwise."
+  },
+  {
+   "title": "Book co-lending shares within 15 days",
+   "plain": "Book each lender's share within 15 calendar days of disbursement, or the loan stays with the originator and moves only under Part A.",
+   "paras": [
+    "110",
+    "111",
+    "113"
+   ],
+   "due": "Within 15 calendar days",
+   "priority": "High",
+   "quote": "in any case not later than 15 calendar days from the date of disbursement."
+  },
+  {
+   "title": "Transfer a co-lent loan only to the named partner",
+   "plain": "Transfer the loan only to the partner set out in the agreement and the key facts statement.",
+   "paras": [
+    "112"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Originating AIFI shall also ensure that it transfers the loan under CLA only to the partner RE, as per the ex-ante agreement and as specified in the KFS at the time of sanction of loan."
+  },
+  {
+   "title": "Route co-lending money through an escrow account",
+   "plain": "Keep a separate borrower account for your share, and route all disbursements and repayments through an escrow account.",
+   "paras": [
+    "114",
+    "115"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "All transactions (disbursements / repayments) between the REs, as well as with the borrower, shall be routed through an escrow account maintained with a bank (which could also be one of the REs involved in CLA)."
+  },
+  {
+   "title": "Audit co-lent loans and keep a continuity plan",
+   "plain": "Include co-lent loans in internal and statutory audit, and keep a plan to serve borrowers if the arrangement ends.",
+   "paras": [
+    "116",
+    "117"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "AIFIs shall implement a business continuity plan to ensure uninterrupted service to their borrowers till repayment of the loans, in the event of termination of CLA between the REs."
+  },
+  {
+   "title": "Follow KYC, fair practice and bureau reporting on co-lent loans",
+   "plain": "Follow the KYC directions, the fair practice code and grievance rules, and report your share to credit bureaus.",
+   "paras": [
+    "118",
+    "119",
+    "120"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "AIFIs shall adhere to the extant requirements of reporting to CICs for their share of the loan account, as per the provisions of the Credit Information Companies (Regulation) Act, 2005 and the Rules and Regulations issued by RBI therein, from time to time."
+  },
+  {
+   "title": "Limit default loss guarantee to 5%",
+   "plain": "As originator, give a default loss guarantee of at most 5% of co-lent loans outstanding.",
+   "paras": [
+    "121"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Originating AIFI may provide default loss guarantee up to five per cent of loans outstanding in respect of loans under CLA."
+  },
+  {
+   "title": "Classify co-lent borrowers the same and share data by next working day",
+   "plain": "If either lender marks the borrower SMA or NPA, both apply it, sharing the information by the next working day.",
+   "paras": [
+    "122"
+   ],
+   "due": "By end of next working day",
+   "priority": "High",
+   "quote": "AIFIs shall put in place a robust mechanism for sharing relevant information in this regard on a near-real time basis, and in any case latest by end of the next working day."
+  },
+  {
+   "title": "Transfer co-lent loans only with both partners' consent",
+   "plain": "Later transfers follow Part A, and transfers to third parties need both lenders' consent.",
+   "paras": [
+    "123"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Such transfers to a third party, however, can be done only with the mutual consent of both the originating and partner REs."
+  },
+  {
+   "title": "Disclose co-lending partners and figures",
+   "plain": "List all active co-lending partners on the website, and disclose aggregate details in the notes to accounts every quarter or year.",
+   "paras": [
+    "124",
+    "125"
+   ],
+   "due": "Quarterly or annually",
+   "priority": "Medium",
+   "quote": "AIFIs shall also prominently disclose on their website, a list of all active CLA partners."
+  },
+  {
+   "title": "Get borrowers' declarations of other loans",
+   "plain": "When granting new facilities, and for existing borrowers with limits of ₹5 crore or more, get a declaration of loans from other lenders.",
+   "paras": [
+    "126(1)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "At the time of granting fresh facilities, AIFI shall obtain declaration from the borrowers about the credit facilities already enjoyed by them from other lenders"
+  },
+  {
+   "title": "Share account conduct with other lenders quarterly",
+   "plain": "Exchange information on borrowers' accounts with other lenders in the consortium at least every quarter.",
+   "paras": [
+    "126(2)"
+   ],
+   "due": "At least quarterly",
+   "priority": "Medium",
+   "quote": "at least at quarterly intervals."
+  },
+  {
+   "title": "Get professional compliance certificates",
+   "plain": "Get regular certificates from a company secretary, cost accountant or chartered accountant on borrowers' statutory compliance, and add information sharing clauses to loan agreements.",
+   "paras": [
+    "126(3)",
+    "126(5)"
+   ],
+   "due": "Regularly",
+   "priority": "Low",
+   "quote": "The AIFI shall also incorporate suitable clauses in the loan agreements in future (at the time of next renewal in the case of existing facilities) regarding exchange of credit information so as to address confidentiality issues."
+  },
+  {
+   "title": "Lead on monitoring unhedged currency exposure",
+   "plain": "The consortium leader or largest lender monitors the borrower's unhedged foreign exchange exposure.",
+   "paras": [
+    "127"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Further, the consortium leader / AIFI having the largest exposure shall have the lead role in monitoring the unhedged foreign exchange exposure of entities."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under section 45L of the RBI Act, 1934, so failing to follow them can lead to action under that Act. They do not set out a separate penalty.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "A transfer that does not meet these directions leaves the loan on the seller's books as if never sold, and the buyer holds capital equal to the full exposure acquired.",
+   "paras": [
+    "27"
+   ]
+  },
+  {
+   "text": "A servicer that does not meet the servicing conditions holds capital on the loans as if it still owned them.",
+   "paras": [
+    "30"
+   ]
+  },
+  {
+   "text": "Penalties and proceedings for breaches of the repealed instructions still stand.",
+   "paras": [
+    "129"
+   ]
+  }
+ ]
+}

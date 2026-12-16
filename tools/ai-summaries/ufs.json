@@ -1,0 +1,411 @@
+{
+ "code": "ufs",
+ "summary": [
+  "These directions set what an NBFC must do before it invests in AIFs, invests overseas, enters insurance, distributes mutual funds or offers other financial services.",
+  "An NBFC may put no more than 10 per cent of an AIF scheme's corpus, and all regulated entities together no more than 20 per cent.",
+  "Overseas subsidiaries, joint ventures and investments need RBI's prior approval, must stay within 100 per cent of net owned funds and need a yearly auditor certificate.",
+  "An insurance joint venture with risk needs ₹500 crore owned funds, 15 per cent CRAR, net NPAs of 5 per cent or less and three years of profit; the NBFC may hold no more than 50 per cent.",
+  "Insurance agency and mutual fund distribution need no RBI approval but must be voluntary for customers, with no linkage to loans and premiums paid straight to the insurer.",
+  "Base Layer NBFCs may not offer NPS Point of Presence services; others may after PFRDA registration and must deposit collections the same day.",
+  "NBFCs in a scheduled bank's group must also follow the bank's financial services directions where both run the same business."
+ ],
+ "whatChanged": "Updated as on December 07, 2026: paragraph 60A, added from December 5, 2025, makes NBFCs in a scheduled bank's group also follow the bank's financial services directions. Paragraphs 13 and 14 were deleted from January 1, 2026, and the applicability wording was substituted from July 1, 2026 to cover Type I NBFCs.",
+ "obligations": [
+  {
+   "title": "Cover AIF investments in the investment policy",
+   "plain": "The Board approved investment policy must govern investments in AIF schemes.",
+   "paras": [
+    "7"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "An NBFC's investment policy shall have suitable provisions governing its investments in an AIF Scheme, compliant with extant law and regulations."
+  },
+  {
+   "title": "Keep each AIF contribution within 10 per cent of the scheme",
+   "plain": "Do not put more than 10 per cent of any AIF scheme's corpus.",
+   "paras": [
+    "8"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "An NBFC shall not individually contribute more than 10 percent of the corpus of an AIF Scheme."
+  },
+  {
+   "title": "Check the 20 per cent limit for all regulated entities in an AIF",
+   "plain": "All regulated entities together may hold no more than 20 per cent of an AIF scheme.",
+   "paras": [
+    "9"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "The aggregate contribution by all regulated entities (REs) in any AIF Scheme shall not be more than 20 percent of the corpus of that scheme."
+  },
+  {
+   "title": "Provide 100 per cent where an AIF invests in your debtor",
+   "plain": "Above 5 per cent of an AIF that invests in a debtor company, provide fully for the proportionate exposure, capped at your direct exposure.",
+   "paras": [
+    "10"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "Where an NBFC contributes more than five percent of the corpus of an AIF Scheme that has downstream investment (excluding equity instruments) in a debtor company of the NBFC, the NBFC shall be required to make 100 percent provision to the extent of its proportionate investment in the debtor company through the AIF Scheme, subject to a cap equivalent to NBFC's direct loan and / or investment exposure to the said debtor company."
+  },
+  {
+   "title": "Deduct subordinated AIF units from capital",
+   "plain": "Subordinated units are deducted from Tier 1 and Tier 2 capital in proportion.",
+   "paras": [
+    "11"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "where an NBFC's contribution is in the form of subordinated units, it shall deduct the entire investment from its capital funds–proportionately from both Tier-1 and Tier-2 capital (wherever applicable)."
+  },
+  {
+   "title": "Get RBI approval before investing abroad",
+   "plain": "Opening an overseas subsidiary or joint venture or investing abroad needs RBI's prior approval.",
+   "paras": [
+    "16"
+   ],
+   "due": "Before investing",
+   "priority": "High",
+   "quote": "An NBFC shall obtain prior approval of the RBI for opening of subsidiary / joint venture or undertaking investment abroad."
+  },
+  {
+   "title": "Keep overseas investment within 100 per cent of net owned funds",
+   "plain": "Total overseas investment may not exceed the NBFC's net owned funds.",
+   "paras": [
+    "17(4)"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The aggregate overseas investment shall not exceed 100 percent of the NBFC's Net Owned Fund (NOF)."
+  },
+  {
+   "title": "Send a yearly auditor certificate on overseas investment",
+   "plain": "The statutory auditor certifies compliance with the overseas investment conditions to RBI's Regional Office.",
+   "paras": [
+    "17(14)"
+   ],
+   "due": "Annually",
+   "priority": "Medium",
+   "quote": "An NBFC shall submit annual certificate from the statutory to the Regional Office of Department of Supervision of the RBI where it is registered, certifying that it has fully complied with all the conditions stipulated under these Directions for overseas investment"
+  },
+  {
+   "title": "Give no guarantee for overseas subsidiaries",
+   "plain": "The parent NBFC may not guarantee, openly or implicitly, its overseas subsidiaries.",
+   "paras": [
+    "18(1)"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The parent NBFC shall not extend implicit or explicit guarantee to or on behalf of such subsidiaries"
+  },
+  {
+   "title": "CICs: get approval for overseas financial sector ventures",
+   "plain": "A CIC needs RBI's prior approval for a joint venture or subsidiary abroad in the financial sector.",
+   "paras": [
+    "20"
+   ],
+   "due": "Before investing",
+   "priority": "High",
+   "quote": "All CICs investing in Joint Venture/Subsidiary overseas in the financial sector shall require prior approval from the Bank."
+  },
+  {
+   "title": "CICs: report other overseas investment within 30 days",
+   "plain": "Report to the Regional Office in the set format within 30 days.",
+   "paras": [
+    "21"
+   ],
+   "due": "Within 30 days",
+   "priority": "Medium",
+   "quote": "However, it shall report to the Regional Office of DoS where it is registered within 30 days of such investment in the stipulated format and at the prescribed periodicity."
+  },
+  {
+   "title": "CICs: keep overseas investment within 400 per cent of owned funds",
+   "plain": "Total overseas investment may not exceed 400 per cent of owned funds.",
+   "paras": [
+    "22(2)"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The total overseas investment shall not exceed 400% of the owned funds of the CIC."
+  },
+  {
+   "title": "CICs: submit the yearly overseas certificate by April 30",
+   "plain": "The certificate as at end March goes in by April 30 each year.",
+   "paras": [
+    "22(2)(d)"
+   ],
+   "due": "April 30 each year",
+   "priority": "Medium",
+   "quote": "The certificate as on end March every year shall be submitted by April 30 each year"
+  },
+  {
+   "title": "Limit activities under automatic route FDI",
+   "plain": "An NBFC with automatic route FDI may only do activities allowed under that route; other activities need FIPB approval.",
+   "paras": [
+    "23",
+    "24"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "An NBFC receiving Foreign Direct Investment (FDI) under the automatic route shall be permitted to undertake only those activities that are permissible under the automatic route."
+  },
+  {
+   "title": "Apply to RBI before entering insurance business",
+   "plain": "Send the application, certified by statutory auditors, through PRAVAAH to RBI's Department of Regulation.",
+   "paras": [
+    "26"
+   ],
+   "due": "Before entry",
+   "priority": "High",
+   "quote": "An NBFC shall make an application for entry into the insurance business, along with necessary particulars duly certified by its statutory auditors"
+  },
+  {
+   "title": "Do not run insurance business departmentally",
+   "plain": "Insurance with risk must be through a separate company.",
+   "paras": [
+    "27"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "An NBFC shall not be allowed to conduct such business departmentally."
+  },
+  {
+   "title": "Hold no more than 50 per cent of an insurance joint venture",
+   "plain": "The group's stakes together count towards the 50 per cent limit.",
+   "paras": [
+    "28(1)",
+    "28(2)"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "An NBFC shall not hold more than 50 percent of the paid-up capital of the JV insurance company."
+  },
+  {
+   "title": "Meet the eligibility tests for an insurance joint venture",
+   "plain": "Owned funds of ₹500 crore, CRAR of 15 per cent, net NPAs of 5 per cent or less and three years of profit.",
+   "paras": [
+    "28(4)"
+   ],
+   "due": "Before entry",
+   "priority": "High",
+   "quote": "The owned fund of the NBFC shall not be less than ₹500 crore"
+  },
+  {
+   "title": "Keep other insurance investments within 10 per cent or ₹50 crore",
+   "plain": "Ineligible NBFCs may invest up to 10 per cent of owned funds or ₹50 crore, whichever is lower, if CRAR, NPA and profit tests are met.",
+   "paras": [
+    "30",
+    "31"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "An NBFC not eligible to participate as JV partner, as above can make investments up to 10 percent of the owned fund of the NBFC or ₹50 crore, whichever is lower, in the insurance company"
+  },
+  {
+   "title": "Get IRDAI permission for insurance agency business",
+   "plain": "Agency on a fee basis needs no RBI approval but needs IRDAI permission as a composite corporate agent.",
+   "paras": [
+    "32(1)"
+   ],
+   "due": "Before starting",
+   "priority": "Medium",
+   "quote": "An NBFC shall obtain requisite permission from IRDAI and comply with the IRDAI regulations for acting as 'composite corporate agent' with insurance companies."
+  },
+  {
+   "title": "Let customers choose their insurer",
+   "plain": "Do not force customers to a particular insurer for financed assets.",
+   "paras": [
+    "32(2)"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "An NBFC shall not adopt any restrictive practice of compelling its customers to opt for a particular insurance company in respect of assets financed by the NBFC."
+  },
+  {
+   "title": "State that insurance is voluntary in all publicity",
+   "plain": "Link no financial service to buying insurance.",
+   "paras": [
+    "32(3)"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "All publicity materials of the NBFC shall prominently disclose that availing insurance products is purely on a voluntary basis."
+  },
+  {
+   "title": "Have premiums paid straight to the insurer",
+   "plain": "Premiums must not pass through the NBFC.",
+   "paras": [
+    "32(4)"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "The premium shall be paid by the insured directly to the insurance company without routing through the NBFC."
+  },
+  {
+   "title": "CICs: get approval before entering insurance",
+   "plain": "A CIC may not act as an insurance agent and needs prior approval to invest or take risk in insurance.",
+   "paras": [
+    "39"
+   ],
+   "due": "Before entry",
+   "priority": "High",
+   "quote": "CICs shall not enter into insurance business as agents."
+  },
+  {
+   "title": "HFCs: get RBI approval for an insurance joint venture or investment",
+   "plain": "An HFC entering insurance as a joint venture partner, investor or with risk needs RBI's prior approval.",
+   "paras": [
+    "44"
+   ],
+   "due": "Before entry",
+   "priority": "High",
+   "quote": "HFCs entering into insurance business as joint venture participant or investor or on risk participation basis will be required to obtain prior approval of the Bank."
+  },
+  {
+   "title": "HFCs: adopt a Board policy on insurance distribution",
+   "plain": "The policy covers customer suitability and grievance redressal.",
+   "paras": [
+    "45(1)"
+   ],
+   "due": "Before starting",
+   "priority": "Medium",
+   "quote": "A comprehensive Board approved policy regarding undertaking insurance distribution, whether under the agency or the broking model should be formulated, and services should be offered to customers in accordance with this policy."
+  },
+  {
+   "title": "HFCs: assess customer needs before selling complex insurance",
+   "plain": "Products with an investment part need a needs assessment before sale.",
+   "paras": [
+    "47(2)"
+   ],
+   "due": "Before each sale",
+   "priority": "Medium",
+   "quote": "More complex products with investment components will require the HFC to necessarily undertake a customer need assessment prior to sale."
+  },
+  {
+   "title": "HFCs: disclose insurance fees in the accounts",
+   "plain": "Show fees and brokerage from insurance business in the Notes to Accounts.",
+   "paras": [
+    "49(2)"
+   ],
+   "due": "Annually",
+   "priority": "Medium",
+   "quote": "Further, the details of fees/ brokerage received in respect of insurance broking/ agency business undertaken by them should be disclosed in the 'Notes to Accounts' to their Balance Sheet."
+  },
+  {
+   "title": "Follow SEBI rules when distributing mutual funds",
+   "plain": "Comply with SEBI's guidelines and code of conduct for distributors.",
+   "paras": [
+    "50(1)(i)"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "An NBFC shall comply with the SEBI guidelines / regulations, including its code of conduct, for distribution of mutual fund products"
+  },
+  {
+   "title": "Act only as the customer's agent for mutual fund units",
+   "plain": "Forward applications and payments; give no assured return.",
+   "paras": [
+    "50(1)(iv)"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "An NBFC shall only act as an agent of its customers, forwarding their applications for purchase / sale of MF units together with the payment instruments, to the Mutual Fund / the Registrars / the transfer agents."
+  },
+  {
+   "title": "Do not buy or buy back mutual fund units for customers",
+   "plain": "No secondary market purchases for sale to customers and no buy backs.",
+   "paras": [
+    "50(1)(v)"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "An NBFC shall neither acquire units of mutual funds from the secondary market for sale to its customers, nor shall it buy back units of mutual funds from its customers"
+  },
+  {
+   "title": "Adopt a Board policy on mutual fund distribution",
+   "plain": "Cover suitability and grievance redressal, and follow KYC and PMLA rules.",
+   "paras": [
+    "50(2)"
+   ],
+   "due": "Before starting",
+   "priority": "Medium",
+   "quote": "An NBFC shall put in place a comprehensive Board approved policy regarding undertaking mutual funds distribution, customer appropriateness and suitability as well as grievance redressal mechanism."
+  },
+  {
+   "title": "Deposit takers: do not act as money transfer sub-agents",
+   "plain": "Only non-deposit NBFCs may be sub-agents under MTSS, without prior approval.",
+   "paras": [
+    "52"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "Deposit accepting NBFC shall not undertake such activity."
+  },
+  {
+   "title": "Base Layer NBFCs: do not offer NPS Point of Presence services",
+   "plain": "Other NBFCs need the prescribed CRAR, a profit last year and PFRDA registration.",
+   "paras": [
+    "53",
+    "54"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "An NBFC in the Base Layer shall not undertake Point of Presence (PoP) services for National Pension System (NPS) under Pension Fund Regulatory and Development Authority."
+  },
+  {
+   "title": "Deposit NPS collections in the trustee bank the same day",
+   "plain": "Collections go into the designated trustee bank account on a T+0 basis.",
+   "paras": [
+    "55"
+   ],
+   "due": "Same day",
+   "priority": "High",
+   "quote": "An eligible NBFC extending such services shall deposit the NPS subscription collected by them from the public on the day of collection itself (T+0 basis; where T is the date of receipt of clear funds, either by cash or any other mode) into the designated Trustee Bank account, opened for this purpose under the regulations framed by PFRDA for NPS."
+  },
+  {
+   "title": "Get RBI approval to sponsor an IDF mutual fund",
+   "plain": "Sponsors need ₹300 crore net owned funds, 15 per cent CRAR, net NPAs under 3 per cent, five years of existence and three years of profit.",
+   "paras": [
+    "59",
+    "60"
+   ],
+   "due": "Before sponsoring",
+   "priority": "Medium",
+   "quote": "An NBFC that fulfils the eligibility criteria as above shall approach the Department of Regulation of the RBI, for prior approval to sponsor IDF-MFs."
+  },
+  {
+   "title": "Scheduled bank group NBFCs: also follow the bank's directions",
+   "plain": "Where the NBFC and its parent bank run the same business, the bank's financial services directions also apply.",
+   "paras": [
+    "60A"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "In addition to the above directions, those NBFCs which are group entities of a Scheduled Commercial Bank should adhere to the applicable provisions"
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under sections 45JA, 45K, 45L and 45M of the Reserve Bank of India Act, 1934, section 3 read with section 31A and section 6 of the Factoring Regulation Act, 2011, and sections 30, 30A, 32 and 33 of the National Housing Bank Act, 1987, so failing to follow them can lead to action under those laws.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "Breaking the NPS Point of Presence rules invites supervisory action, which can include cancelling the permission to offer those services.",
+   "paras": [
+    "57"
+   ]
+  },
+  {
+   "text": "Penalties already incurred under the repealed instructions still stand and can be imposed as if they had not been repealed.",
+   "paras": [
+    "62"
+   ]
+  }
+ ],
+ "keepSummary": true
+}

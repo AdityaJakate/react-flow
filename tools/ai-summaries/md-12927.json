@@ -1,0 +1,873 @@
+{
+ "code": "md-12927",
+ "summary": [
+  "These directions set the Know Your Customer and anti-money laundering rules for Asset Reconstruction Companies under the PML Act and Rules.",
+  "A Board-approved KYC policy must cover customer acceptance, risk management, customer identification and transaction monitoring.",
+  "Customers are put in low, medium or high risk groups, reviewed every six months, with KYC updated every 2, 8 or 10 years by risk.",
+  "Identity is checked through Aadhaar, officially valid documents, digital KYC, video KYC or the central KYC registry, with PAN verified.",
+  "Companies, firms, trusts and other entities need set documents, and their beneficial owners must be identified.",
+  "Records are kept for at least five years, KYC records go to the central registry within 10 days, and suspicious transactions go to FIU-IND.",
+  "Sanctions lists under UAPA and the WMD Act must be checked daily, with matches reported and assets frozen when ordered.",
+  "From December 29, 2025, an ARC relying on KYC records from the central registry need not re-verify identity and address."
+ ],
+ "whatChanged": "From December 29, 2025, an explanation was added to paragraph 59: an ARC relying on current KYC records downloaded from the central KYC registry need not re-verify the customer's identity and address.",
+ "obligations": [
+  {
+   "title": "Have a KYC policy",
+   "plain": "Have a KYC policy.",
+   "paras": [
+    "5"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The ARC shall have a KYC policy."
+  },
+  {
+   "title": "Have a policy on mobile number changes",
+   "plain": "Have a Board policy with strong checks for requests to change the mobile number on accounts opened without meeting the customer.",
+   "paras": [
+    "5"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Furthermore, the ARC shall have the policies approved by the Board detailing a robust due diligence process for managing requests to change the registered Mobile Number for Accounts opened in non-face-to-face mode."
+  },
+  {
+   "title": "Run group-wide AML programmes",
+   "plain": "If part of a group, run group-wide anti-money laundering programmes with safeguards on sharing information and against tipping off.",
+   "paras": [
+    "7"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "every ARC which is part of a group, shall implement group-wide programmes against money laundering and terror financing"
+  },
+  {
+   "title": "Assess money laundering risk regularly",
+   "plain": "Carry out money laundering and terrorist financing risk assessments across clients, regions, products and channels.",
+   "paras": [
+    "9"
+   ],
+   "due": "Periodically",
+   "priority": "High",
+   "quote": "The ARC shall carry out ‘Money Laundering (ML) and Terrorist Financing (TF) Risk Assessment’ exercises periodically to identify, assess and take effective measures to mitigate its money laundering and terrorist financing risk for clients, countries or geographic areas, products, services, transactions or delivery channels, etc."
+  },
+  {
+   "title": "Review the risk assessment at least yearly",
+   "plain": "Document the risk assessment and review it at least once a year.",
+   "paras": [
+    "9"
+   ],
+   "due": "At least annually",
+   "priority": "High",
+   "quote": "However, the ARC shall review it at least annually."
+  },
+  {
+   "title": "Report the risk assessment to the Board",
+   "plain": "Present the outcome to the Board or a delegated committee and make it available to authorities.",
+   "paras": [
+    "9"
+   ],
+   "due": "After each exercise",
+   "priority": "Medium",
+   "quote": "The ARC shall present the outcome of the exercise to the Board or any committee of the Board to which the power has been delegated in this regard."
+  },
+  {
+   "title": "Use a risk-based approach",
+   "plain": "Manage money laundering risks with a risk-based approach and Board-approved policies and controls.",
+   "paras": [
+    "10"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The ARC shall apply a Risk Based Approach (RBA) for mitigation and management of the risks (identified on its own or through national risk assessment) and shall have Board-approved policies, controls and procedures in this regard."
+  },
+  {
+   "title": "Send quarterly KYC audit notes",
+   "plain": "Submit quarterly audit notes and compliance to the Audit Committee.",
+   "paras": [
+    "11"
+   ],
+   "due": "Quarterly",
+   "priority": "Medium",
+   "quote": "submission of quarterly audit notes and compliance to the Audit Committee."
+  },
+  {
+   "title": "Audit KYC compliance",
+   "plain": "Have a concurrent or internal audit to check compliance with KYC and AML policies.",
+   "paras": [
+    "11"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "concurrent / internal audit system to verify compliance with KYC / AML policies and procedures."
+  },
+  {
+   "title": "Don't outsource KYC decisions",
+   "plain": "Do not outsource decisions on whether KYC rules are met.",
+   "paras": [
+    "12"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The ARC shall ensure that it does not outsource the decision-making functions of determining compliance with KYC norms."
+  },
+  {
+   "title": "Name a Designated Director",
+   "plain": "Tell FIU-IND and the RBI the Designated Director's name and contact details; this person can't be the Principal Officer.",
+   "paras": [
+    "13"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The ARC shall communicate the name, designation, address, and contact details of the Designated Director to the FIU-IND and RBI."
+  },
+  {
+   "title": "Keep the Principal Officer separate",
+   "plain": "Do not appoint the Principal Officer as Designated Director.",
+   "paras": [
+    "13"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The ARC shall not nominate the Principal Officer as the 'Designated Director'."
+  },
+  {
+   "title": "Name a Principal Officer",
+   "plain": "Tell FIU-IND and the RBI the Principal Officer's name and contact details.",
+   "paras": [
+    "14"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The ARC shall communicate the name, designation, address, and contact details of the Principal Officer to the FIU-IND and RBI."
+  },
+  {
+   "title": "Have a customer acceptance policy",
+   "plain": "Frame a customer acceptance policy.",
+   "paras": [
+    "15"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The ARC shall frame a Customer Acceptance Policy."
+  },
+  {
+   "title": "No anonymous accounts or assets with pending KYC",
+   "plain": "Open no anonymous or benami accounts, and don't acquire assets where the seller's KYC is still pending.",
+   "paras": [
+    "16"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "not open any account in an anonymous or fictitious / benami name."
+  },
+  {
+   "title": "Don't open accounts without due diligence",
+   "plain": "Open no account where due diligence can't be done, and consider a suspicious transaction report.",
+   "paras": [
+    "16"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The ARC shall consider filing an STR, if necessary, when it is unable to comply with the relevant CDD measures in relation to the customer."
+  },
+  {
+   "title": "Do due diligence at customer level",
+   "plain": "Apply due diligence at the unique customer code level, so existing KYC customers need no fresh check for new products.",
+   "paras": [
+    "16"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Thus, if an existing KYC-compliant customer of an ARC desires to open another account or avail of any other product or service from the same ARC, there shall be no need for a fresh CDD exercise as far as identification of the customer is concerned."
+  },
+  {
+   "title": "Check all joint holders",
+   "plain": "Do due diligence on every joint account holder.",
+   "paras": [
+    "16"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "follow the CDD Procedure for all the joint account holders, while opening a joint account."
+  },
+  {
+   "title": "Screen against sanctions lists",
+   "plain": "Have a system to check customers against the sanctions lists.",
+   "paras": [
+    "16"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "put in place a suitable system to ensure that the identity of the customer does not match with any person or entity, whose name appears in the sanctions lists indicated in Chapter IX of these Directions"
+  },
+  {
+   "title": "Verify PAN and GST numbers",
+   "plain": "Verify PAN and GST numbers with the issuing authority's verification facility.",
+   "paras": [
+    "16"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "verify the Permanent Account Number (PAN) (if obtained) from the verification facility of the issuing authority."
+  },
+  {
+   "title": "Record reasons for rejection",
+   "plain": "Do not reject an onboarding or KYC update application without thinking it through, and record the reasons.",
+   "paras": [
+    "17"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The ARC shall not reject an application for onboarding or periodic updation of KYC without application of mind."
+  },
+  {
+   "title": "File an STR instead of tipping off",
+   "plain": "If due diligence would tip off a suspect customer, stop and file a suspicious transaction report.",
+   "paras": [
+    "18"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Where the ARC forms a suspicion of money laundering or terrorist financing, and it reasonably believes that performing the CDD process will tip off the customer, it shall not pursue the CDD process and instead file an STR with FIU-IND."
+  },
+  {
+   "title": "Put customers in risk groups",
+   "plain": "Group customers as low, medium or high risk.",
+   "paras": [
+    "19"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The ARC shall categorise customers into low, medium, and high-risk categories, based on its assessment and risk perception."
+  },
+  {
+   "title": "Keep risk ratings confidential",
+   "plain": "Do not tell customers their risk rating or the reasons for it.",
+   "paras": [
+    "19"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The ARC shall keep the risk categorisation of a customer and the specific reasons for such categorisation confidential and shall not reveal this information to the customer to avoid tipping off."
+  },
+  {
+   "title": "Identify customers in set cases",
+   "plain": "Identify customers when a relationship starts, when data is doubtful, and for walk-in deals of 50,000 rupees or more.",
+   "paras": [
+    "20"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Carrying out transactions for a non-account-based customer, i.e., a walk-in customer, where the amount involved is equal to or exceeds ₹50,000 whether conducted as a single transaction or several transactions that appear to be connected."
+  },
+  {
+   "title": "Watch for structured transactions",
+   "plain": "Identify customers who seem to split transactions to stay under 50,000 rupees.",
+   "paras": [
+    "20"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "When the ARC has reason to believe that a customer (account-based or walk-in) is intentionally structuring a transaction into a series of transactions below the threshold of ₹50,000."
+  },
+  {
+   "title": "Don't ask for introductions",
+   "plain": "Do not ask for introductions when opening accounts.",
+   "paras": [
+    "20"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The ARC shall ensure it does not seek introductions while opening accounts."
+  },
+  {
+   "title": "Stay responsible when relying on others",
+   "plain": "When relying on a third party's due diligence, the ARC stays ultimately responsible; the third party must be regulated and not in a high-risk country.",
+   "paras": [
+    "21"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The ARC will have the ultimate responsibility for customer due diligence and undertaking enhanced due diligence measures, as applicable."
+  },
+  {
+   "title": "Get PAN or Form 60 from individuals",
+   "plain": "Collect the PAN, its e-document or Form 60 from individuals during due diligence.",
+   "paras": [
+    "22"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "the PAN or the equivalent e-document thereof or Form No. 60 as defined in Income-tax Rules, 1962"
+  },
+  {
+   "title": "Record exceptions in a central database",
+   "plain": "Record cases where e-KYC couldn't be done due to illness or age in a central exception database open to audit.",
+   "paras": [
+    "22"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The ARC shall ensure to duly record the cases of exception handling in a centralised exception database."
+  },
+  {
+   "title": "Have Aadhaar numbers masked",
+   "plain": "Make sure customers black out their Aadhaar number where authentication isn't needed.",
+   "paras": [
+    "22"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The ARC shall, where its customer submits a proof of possession of Aadhaar Number containing Aadhaar Number, ensure that such customer redacts or blacks out his Aadhaar number through appropriate means where the authentication of Aadhaar number is not required as per proviso (i) above."
+  },
+  {
+   "title": "Use a secure digital KYC app",
+   "plain": "Build a digital KYC app and do KYC only through it, with access controlled by login or OTP.",
+   "paras": [
+    "23"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The ARC shall develop an application for digital KYC process and make it available at customer touch points for undertaking KYC of its customers and shall undertake the KYC process only through this authenticated application."
+  },
+  {
+   "title": "Watermark live photos",
+   "plain": "The officer must take a live photo of the customer, watermarked with form number, location, officer and time.",
+   "paras": [
+    "23"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The ARC shall ensure that the authorised officer takes a Live photograph of the customer and embeds the same photograph in the Customer Application Form (CAF)."
+  },
+  {
+   "title": "Never use the officer's mobile for the customer OTP",
+   "plain": "The customer's OTP signature must not go to the officer's registered mobile number.",
+   "paras": [
+    "23"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "In any case, the ARC shall not use the mobile number of authorised officer registered with the ARC for the customer signature."
+  },
+  {
+   "title": "Limit OTP e-KYC accounts",
+   "plain": "Accounts opened by Aadhaar OTP without meeting need customer consent, alerts only to the Aadhaar mobile, and a declaration of no other such account.",
+   "paras": [
+    "24"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The ARC shall obtain declaration from the customer to the effect that no other account has been opened nor will be opened using OTP based KYC in non-face-to-face mode with any other RE."
+  },
+  {
+   "title": "Monitor OTP e-KYC conditions",
+   "plain": "Have strict monitoring with alerts for breaches of these conditions.",
+   "paras": [
+    "24"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The ARC shall have strict monitoring procedures including systems to generate alerts in case of any non-compliance / violation, to ensure compliance with the above-mentioned conditions."
+  },
+  {
+   "title": "Keep video KYC infrastructure in-house",
+   "plain": "Host video KYC technology on the ARC's own premises and network, and keep all data with the ARC.",
+   "paras": [
+    "26"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The ARC shall house the technology infrastructure in its own premises and the V-CIP connection and interaction shall necessarily originate from its own secured network domain."
+  },
+  {
+   "title": "Encrypt video KYC end to end",
+   "plain": "Encrypt data end to end and record customer consent so it can't be altered.",
+   "paras": [
+    "26"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The ARC shall ensure end-to-end encryption of data between customer device and the hosting point of the V-CIP application, as per appropriate encryption standards."
+  },
+  {
+   "title": "Block foreign and spoofed IPs",
+   "plain": "The video KYC system must block connections from outside India or spoofed addresses.",
+   "paras": [
+    "26"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The V-CIP infrastructure / application shall be capable of preventing connection from IP addresses outside India or from spoofed IP addresses."
+  },
+  {
+   "title": "Test video KYC security",
+   "plain": "Have CERT-In empanelled auditors test the video KYC setup and fix critical gaps before launch.",
+   "paras": [
+    "26"
+   ],
+   "due": "Before launch and periodically",
+   "priority": "High",
+   "quote": "The ARC shall mitigate any critical gap reported under this process before rolling out its implementation."
+  },
+  {
+   "title": "Report forged identity cases",
+   "plain": "Report any forged identity found through video KYC as a cyber event.",
+   "paras": [
+    "26"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The ARC shall report any detected case of forged identity through V-CIP as a cyber event under extant regulatory guidelines."
+  },
+  {
+   "title": "Run video KYC by trained staff",
+   "plain": "Have a clear procedure, run by specially trained officials.",
+   "paras": [
+    "26"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Each ARC shall formulate a clear workflow and standard operating procedure for V-CIP and ensure adherence to it."
+  },
+  {
+   "title": "Reject if the customer is prompted",
+   "plain": "Reject the account opening if anyone is prompting the customer.",
+   "paras": [
+    "26"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The ARC shall reject the account opening process if it observes any prompting at the customer end."
+  },
+  {
+   "title": "Audit video KYC accounts before use",
+   "plain": "Make video KYC accounts work only after a concurrent audit.",
+   "paras": [
+    "26"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The ARC shall make all accounts opened through V-CIP operational only after subjecting them to concurrent audit to ensure the integrity of process and its acceptability of its outcome."
+  },
+  {
+   "title": "Store video KYC data in India",
+   "plain": "Store all video KYC data and recordings in India, securely and time-stamped.",
+   "paras": [
+    "26"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The ARC shall store the entire data and recordings of V-CIP in a system / systems located in India."
+  },
+  {
+   "title": "Get two business proofs for proprietors",
+   "plain": "For a sole proprietary firm, do due diligence on the owner and get two proofs of business.",
+   "paras": [
+    "28",
+    "29"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "For opening an account in the name of a sole proprietary firm, the ARC shall carry out the CDD of the individual (proprietor)."
+  },
+  {
+   "title": "Identify beneficial owners",
+   "plain": "For entities, identify beneficial owners and take reasonable steps to verify them.",
+   "paras": [
+    "36"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "For opening an account of a Legal Person who is not a natural person, the ARC shall identify the beneficial owner(s)"
+  },
+  {
+   "title": "Do ongoing due diligence",
+   "plain": "Check that customers' transactions fit what is known about them, their business and source of funds.",
+   "paras": [
+    "37"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The ARC shall undertake ongoing due diligence of customers to ensure that their transactions are consistent with their knowledge about the customers, customers’ business and risk profile, the source of funds / wealth."
+  },
+  {
+   "title": "Monitor unusual transactions",
+   "plain": "Watch large or complex deals with no clear purpose, threshold breaches and high turnover.",
+   "paras": [
+    "38"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Large and complex transactions including RTGS transactions, and those with unusual patterns, inconsistent with the normal and expected activity of the customer, which have no apparent economic rationale or legitimate purpose."
+  },
+  {
+   "title": "Review risk ratings every six months",
+   "plain": "Review customers' risk ratings at least every six months.",
+   "paras": [
+    "40"
+   ],
+   "due": "Every six months",
+   "priority": "High",
+   "quote": "The ARC shall put in place a system of periodic review of risk categorisation of accounts, with such periodicity being at least once in every six months"
+  },
+  {
+   "title": "Update KYC every 2, 8 or 10 years",
+   "plain": "Update KYC at least every 2 years for high risk, 8 for medium and 10 for low risk customers.",
+   "paras": [
+    "41"
+   ],
+   "due": "Every 2, 8 or 10 years by risk",
+   "priority": "High",
+   "quote": "However, the ARC shall carry out periodic updation at least once in every two years for high-risk customers, once in every eight years for medium risk customers and once in every 10 years for low-risk customers from the date of opening of the account / last KYC updation."
+  },
+  {
+   "title": "Give low-risk customers more time",
+   "plain": "Let low-risk individuals keep transacting and update KYC within a year of the due date or by June 30, 2026, whichever is later.",
+   "paras": [
+    "41"
+   ],
+   "due": "By June 30, 2026 or later",
+   "priority": "Medium",
+   "quote": "the ARC shall allow all transactions and ensure the updation of KYC within one year of its falling due for KYC or up to June 30, 2026, whichever is later."
+  },
+  {
+   "title": "Verify a changed address within two months",
+   "plain": "When an individual declares a new address, confirm it within two months.",
+   "paras": [
+    "41"
+   ],
+   "due": "Within two months",
+   "priority": "Medium",
+   "quote": "and shall verify the declared address through positive confirmation within two months"
+  },
+  {
+   "title": "Acknowledge KYC update documents",
+   "plain": "Acknowledge documents received for KYC updates with the date, update promptly and tell the customer.",
+   "paras": [
+    "41"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The ARC provides an acknowledgment to the customer mentioning the date of receipt of the relevant document(s), including self-declaration from the customer, for carrying out updation / periodic updation."
+  },
+  {
+   "title": "Send three notices before and after KYC is due",
+   "plain": "Give at least three advance notices, one by letter, and three reminders after the due date, and record them.",
+   "paras": [
+    "41"
+   ],
+   "due": "From January 1, 2026",
+   "priority": "High",
+   "quote": "Prior to the due date of periodic updation of KYC, the ARC shall give at least three advance intimations, including at least one intimation by letter, at appropriate intervals to its customers through available communication options / channels for complying with the requirement of periodic updation of KYC."
+  },
+  {
+   "title": "Get PAN from existing customers",
+   "plain": "Get PAN or Form 60 from existing customers by the government's date, after notice and a hearing.",
+   "paras": [
+    "42"
+   ],
+   "due": "By the notified date",
+   "priority": "High",
+   "quote": "Provided that before temporarily ceasing operations for an account, the ARC shall give the customer an accessible notice and a reasonable opportunity to be heard."
+  },
+  {
+   "title": "Offer video KYC first for remote onboarding",
+   "plain": "If video KYC is available, offer it first for remote onboarding.",
+   "paras": [
+    "43"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "If the ARC has introduced the process of V-CIP, it shall provide the same as the first option to the customer for remote onboarding."
+  },
+  {
+   "title": "Confirm address before operations",
+   "plain": "For remote onboarding, confirm the current address before allowing account operations.",
+   "paras": [
+    "43"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Apart from obtaining the current address proof, the ARC shall verify the current address through positive confirmation before allowing operations in the account."
+  },
+  {
+   "title": "Treat remote customers as high risk",
+   "plain": "Treat customers onboarded remotely as high risk until verified in person or by video.",
+   "paras": [
+    "43"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The ARC shall categorise such customers as high-risk customers and shall subject accounts opened in non-face-to-face mode to enhanced monitoring until the identity of the customer is verified in face-to-face manner or through V-CIP."
+  },
+  {
+   "title": "Get senior approval for PEPs",
+   "plain": "Get senior management approval to open or continue an account for a politically exposed person.",
+   "paras": [
+    "44"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "the ARC shall obtain approval to open an account for a PEP from the senior management"
+  },
+  {
+   "title": "Monitor PEP accounts closely",
+   "plain": "Keep all accounts of politically exposed persons, their families and close associates under enhanced monitoring.",
+   "paras": [
+    "44"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "the ARC subjects all such accounts to enhanced monitoring on an on-going basis"
+  },
+  {
+   "title": "Keep transaction records five years",
+   "plain": "Keep records of all transactions for at least five years.",
+   "paras": [
+    "45"
+   ],
+   "due": "At least 5 years",
+   "priority": "High",
+   "quote": "maintain all necessary records of transactions between the ARC and the customer, both domestic and international, for at least five years from the date of transaction"
+  },
+  {
+   "title": "Keep identity records five years after closure",
+   "plain": "Keep customer identity and address records for at least five years after the relationship ends.",
+   "paras": [
+    "45"
+   ],
+   "due": "5 years after the relationship ends",
+   "priority": "High",
+   "quote": "preserve the records pertaining to the identification of the customers and their addresses, obtained while opening the account and during the course of business relationship, for at least five years after the business relationship has ended"
+  },
+  {
+   "title": "Register non-profit customers on DARPAN",
+   "plain": "Make sure non-profit customers are registered on the DARPAN portal and keep the records five years.",
+   "paras": [
+    "46"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The ARC shall ensure that in case of customers who are non-profit organisations, the details of such customers are registered on the DARPAN Portal of NITI Aayog."
+  },
+  {
+   "title": "Report to FIU-IND",
+   "plain": "Send FIU-IND the information required under Rule 3 of the PML Rules, as Rule 7 sets out.",
+   "paras": [
+    "47"
+   ],
+   "due": "As the Rules require",
+   "priority": "High",
+   "quote": "The ARC shall furnish to the Director, Financial Intelligence Unit-India (FIU - IND), the information referred to in Rule 3 of the PML (Maintenance of Records) Rules, 2005 in accordance with Rule 7 thereof."
+  },
+  {
+   "title": "Don't freeze accounts just for an STR",
+   "plain": "Don't restrict an account only because a suspicious transaction report was filed, and keep reporting confidential.",
+   "paras": [
+    "49"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The ARC shall not put any restriction on operations in the accounts merely on the basis of the STR filed."
+  },
+  {
+   "title": "Use alert software",
+   "plain": "Use strong software that flags transactions that don't fit the customer's risk profile.",
+   "paras": [
+    "50"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "To identify and report suspicious transactions effectively, the ARC shall implement robust software that generates alerts when transactions are inconsistent with a customer's risk categorisation and updated profile."
+  },
+  {
+   "title": "Hold no accounts of listed terrorists",
+   "plain": "Hold no account for anyone on the UN Security Council terror lists.",
+   "paras": [
+    "51"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "it does not have any account in the name of individuals / entities appearing in the lists of individuals and entities, suspected of having terrorist links, which are approved by and periodically circulated by the United Nations Security Council (UNSC)."
+  },
+  {
+   "title": "Check sanctions lists daily",
+   "plain": "Check the UN lists and the 2007 Order schedules every day and apply changes.",
+   "paras": [
+    "51"
+   ],
+   "due": "Daily",
+   "priority": "High",
+   "quote": "The ARC shall verify the aforementioned lists, i.e., UNSC Sanctions Lists and lists as available in the Schedules to the Prevention and Suppression of Terrorism (Implementation of Security Council Resolutions) Order, 2007, as amended from time to time, on a daily basis"
+  },
+  {
+   "title": "Report matches and freeze assets",
+   "plain": "Report matching accounts to FIU-IND and the Home Ministry, and follow the UAPA freezing procedure.",
+   "paras": [
+    "51"
+   ],
+   "due": "On a match",
+   "priority": "High",
+   "quote": "The ARC shall report the details of accounts resembling any of the individuals / entities in the lists to FIU-IND in addition to advising the Ministry of Home Affairs (MHA) as required under UAPA notification dated February 2, 2021"
+  },
+  {
+   "title": "Block WMD-listed transactions",
+   "plain": "Do not carry out transactions for anyone on the WMD Act designated list.",
+   "paras": [
+    "52"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "In accordance with paragraph 3 of the aforementioned Order, the ARC shall ensure not to carry out transactions in case the particulars of the individual / entity match with the particulars in the designated list."
+  },
+  {
+   "title": "Report WMD matches at once",
+   "plain": "Tell the Central Nodal Officer at once of any match, copying the state officer and the RBI.",
+   "paras": [
+    "52"
+   ],
+   "due": "Immediately",
+   "priority": "High",
+   "quote": "In case of a match in the above cases, the ARC shall immediately inform the transaction details with full particulars of the funds, financial assets or economic resources involved to the Central Nodal Officer (CNO), designated as the authority to exercise powers under section 12A of the WMD Act, 2005."
+  },
+  {
+   "title": "Forward unfreezing requests in two days",
+   "plain": "Send unfreezing applications to the Central Nodal Officer within two working days.",
+   "paras": [
+    "52"
+   ],
+   "due": "Within 2 working days",
+   "priority": "Medium",
+   "quote": "Accordingly, the ARC shall forward a copy of application received from an individual / entity regarding unfreezing, along with full details of the asset frozen, as given by the applicant, to the CNO by email, FAX and by post, within two working days."
+  },
+  {
+   "title": "Apply extra checks for FATF high-risk countries",
+   "plain": "Apply enhanced due diligence to dealings with countries the FATF flags.",
+   "paras": [
+    "56"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The ARC shall apply enhanced due diligence measures, which are effective and proportionate to the risks, to business relationships and transactions with natural and legal persons (including financial institutions) from countries for which this is called for by the FATF."
+  },
+  {
+   "title": "Keep customer information secret",
+   "plain": "Keep customer information confidential and don't use it for cross-selling without consent.",
+   "paras": [
+    "58"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The ARC shall treat information collected from customers for the purpose of opening of account as confidential and shall not divulge details thereof for the purpose of cross-selling, or for any other purpose without the express permission of the customer."
+  },
+  {
+   "title": "Upload KYC to the registry in 10 days",
+   "plain": "Upload customers' KYC records to the central registry within 10 days of starting the relationship.",
+   "paras": [
+    "59"
+   ],
+   "due": "Within 10 days",
+   "priority": "High",
+   "quote": "In terms of provision of Rule 9(1A) of the PML Rules, the ARC shall capture customer’s KYC records and upload onto CKYCR within 10 days of commencement of an account-based relationship with the customer."
+  },
+  {
+   "title": "Send KYC updates to the registry in 7 days",
+   "plain": "Send updated customer information to the central registry within seven days.",
+   "paras": [
+    "59"
+   ],
+   "due": "Within 7 days",
+   "priority": "Medium",
+   "quote": "the ARC shall within seven days or within such period as may be notified by the Central Government, furnish the updated information to CKYCR"
+  },
+  {
+   "title": "Don't ask for documents already in the registry",
+   "plain": "Use the KYC identifier to fetch records and don't ask for the same documents again unless an exception applies.",
+   "paras": [
+    "59"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Once KYC Identifier is generated by CKYCR, the ARC shall ensure that the same is communicated to the individual / LE as the case may be."
+  },
+  {
+   "title": "Rely on current registry records",
+   "plain": "An ARC relying on current registry records need not re-verify identity and address, but stays responsible for the rest of due diligence.",
+   "paras": [
+    "59"
+   ],
+   "due": "From December 29, 2025",
+   "priority": "Medium",
+   "quote": "Accordingly, any ARC downloading and relying on such records from the CKCYR shall not be required to re-verify the authenticity of the customer’s identity and / or address, provided the KYC records downloaded from CKYCR are current and compliant with the PML Act, 2002 / PML Rules, 2005."
+  },
+  {
+   "title": "Meet FATCA and CRS reporting",
+   "plain": "Check whether the ARC is a reporting financial institution and, if so, register and report under the Income Tax Rules.",
+   "paras": [
+    "60"
+   ],
+   "due": "As the tax rules require",
+   "priority": "Medium",
+   "quote": "Constitute a ‘High-Level Monitoring Committee’ under the Designated Director or any other equivalent functionary to ensure compliance."
+  },
+  {
+   "title": "Give every individual a unique customer code",
+   "plain": "Allot a unique customer code to all new and existing individual customers.",
+   "paras": [
+    "61"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The ARC shall allot UCIC while entering into new relationships with individual customers as also the existing individual customers."
+  },
+  {
+   "title": "Assess risks of new products and technology",
+   "plain": "Assess money laundering risks before launching new products, practices or technology.",
+   "paras": [
+    "62"
+   ],
+   "due": "Before launch",
+   "priority": "High",
+   "quote": "to undertake the ML / TF risk assessments prior to the launch or use of such products, practices, services, technologies"
+  },
+  {
+   "title": "Screen and train staff",
+   "plain": "Screen new hires and run ongoing KYC and AML training.",
+   "paras": [
+    "64"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "The ARC shall put in place an on-going employee training programme so that the members of staff are adequately trained in KYC / AML / CFT policy."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under the SARFAESI Act, 2002, the RBI Act, 1934, the Payment and Settlement Systems Act, 2007, FEMA, 1999 and the PML Rules, 2005, so failing to follow them can lead to action under those laws.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "Each day of delay in reporting a transaction, or in correcting a misreported one, to FIU-IND counts as a separate violation.",
+   "paras": [
+    "49"
+   ]
+  },
+  {
+   "text": "If an existing customer doesn't give PAN or Form 60 by the notified date, operations in the account are temporarily stopped, and the account is closed if they refuse in writing.",
+   "paras": [
+    "42"
+   ]
+  },
+  {
+   "text": "Penalties and proceedings for breaches of the repealed instructions still stand.",
+   "paras": [
+    "66"
+   ]
+  }
+ ]
+}

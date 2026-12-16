@@ -1,0 +1,505 @@
+{
+ "code": "md-10395",
+ "summary": [
+  "This direction tells AD Category I banks how to handle export of goods, software and services from India under FEMA and the Foreign Trade Policy.",
+  "Exporters must bring the full export value back to India within nine months of export, or fifteen months for goods sent to an overseas warehouse.",
+  "Every export needs an export declaration form, which the bank tracks in EDPMS until the money comes in, with deadlines for submitting documents.",
+  "Banks may accept export advances, allow extensions, reductions in invoice value and write-offs within set limits, and need RBI approval beyond them.",
+  "It covers EEFC accounts, third party payments, set-off of exports against imports, export factoring, project exports and Special Rupee Vostro Accounts.",
+  "Exporters who do not realise their export money can be put on RBI's caution list, after which banks handle their shipments only against advance payment or a letter of credit."
+ ],
+ "whatChanged": "Updated on July 17, 2026: the rules on Special Rupee Vostro Accounts were rewritten. Earlier in 2026 RBI changed the export realisation rules by notification (June 05) and moved guarantees to the Foreign Exchange Management (Guarantees) Regulations, 2026 (January 12).",
+ "obligations": [
+  {
+   "title": "Route references to RBI through the compliance head",
+   "plain": "Any reference to RBI on export matters should go through the bank's compliance head.",
+   "paras": [
+    "A.1(vi)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Such references should be routed through the Compliance Head of the AD bank."
+  },
+  {
+   "title": "Make sure exporters bring the full export value to India",
+   "plain": "Exporters must realise and bring back the full value of goods, software or services within the set period.",
+   "paras": [
+    "A.2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "It is obligatory on the part of the exporter to realise and repatriate the full value of goods / software / services to India within a stipulated period from the date of export"
+  },
+  {
+   "title": "Realise warehouse exports within fifteen months",
+   "plain": "For goods sent to a warehouse outside India, the money must come in within fifteen months of shipment.",
+   "paras": [
+    "A.2(iii)"
+   ],
+   "due": "Within 15 months of shipment",
+   "priority": "High",
+   "quote": "For goods exported to a warehouse established outside India, the proceeds shall be realised within fifteen months from the date of shipment of goods."
+  },
+  {
+   "title": "Receive export value only through an AD bank",
+   "plain": "The full export value must be received through an AD bank in the permitted way.",
+   "paras": [
+    "A.3(i)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The amount representing the full export value of the goods exported shall be received through an AD Bank"
+  },
+  {
+   "title": "Consider FATF statements for third party payments",
+   "plain": "Before handling a third party payment for exports, the bank should take account of FATF statements.",
+   "paras": [
+    "A.3(v)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "AD bank should consider the FATF statements while handling such transaction."
+  },
+  {
+   "title": "Route third party export payments through banks only",
+   "plain": "Payments from a third party for an export must come through the banking channel.",
+   "paras": [
+    "A.3(v)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Third party payment should be routed through the banking channel only"
+  },
+  {
+   "title": "Bring back trade fair account balances within a month",
+   "plain": "Money left in an account opened for an overseas exhibition must come back within one month of its close.",
+   "paras": [
+    "A.4(i)"
+   ],
+   "due": "Within 1 month of the fair closing",
+   "priority": "Medium",
+   "quote": "provided that the balance in the account is repatriated to India through normal banking channels within a period of one month from the date of closure of the exhibition/trade fair and full details are submitted to the AD Category – I banks concerned."
+  },
+  {
+   "title": "Keep EEFC accounts as current accounts with no credit against them",
+   "plain": "EEFC accounts must be non-interest current accounts, and no loans may be given against their balances.",
+   "paras": [
+    "A.6(iii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "This account shall be maintained only in the form of non-interest bearing current account. No credit facilities, either fund-based or non-fund based, shall be permitted against the security of balances held in EEFC accounts by the AD Category – I banks."
+  },
+  {
+   "title": "Convert monthly EEFC accruals to rupees in time",
+   "plain": "A month's EEFC credits must be converted to rupees by the end of the next month, after approved uses.",
+   "paras": [
+    "A.6(iv)"
+   ],
+   "due": "By the last day of the next month",
+   "priority": "Medium",
+   "quote": "The sum total of the accruals in the account during a calendar month should be converted into Rupees on or before the last day of the succeeding calendar month after adjusting for utilization of the balances for approved purposes or forward commitments."
+  },
+  {
+   "title": "Make sure the export factor does KYC and avoids over-financing",
+   "plain": "Under export factoring, the factor must do KYC on the exporter and make sure the client is not over-financed.",
+   "paras": [
+    "A.13"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "KYC and due diligence on the exporter shall be ensured by the Export Factor."
+  },
+  {
+   "title": "Monitor project exports you approved",
+   "plain": "The bank or Exim Bank must monitor the projects it gave post-award approval for.",
+   "paras": [
+    "A.14(ii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The respective AD bank / Exim Bank should monitor the projects for which post-award approval has been granted by them."
+  },
+  {
+   "title": "Get RBI approval for exporting machinery on lease",
+   "plain": "Exporting machinery or equipment on lease or hire, with later re-import, needs RBI's prior approval.",
+   "paras": [
+    "A.15"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Prior approval of the Reserve Bank is required for export of machinery, equipment, etc., on lease, hire basis under agreement with the overseas lessee against collection of lease rentals/hire charges and ultimate re-import."
+  },
+  {
+   "title": "Collect export documents within 21 days of export",
+   "plain": "Exporters must give the bank the EDF copy and shipping documents within 21 days of export.",
+   "paras": [
+    "B.1(iv)"
+   ],
+   "due": "Within 21 days of export",
+   "priority": "High",
+   "quote": "Within 21 days from the date of export, exporter shall lodge the duplicate copy together with relative shipping documents and an extra copy of the invoice to the AD named in the EDF."
+  },
+  {
+   "title": "Report export documents in EDPMS",
+   "plain": "Once documents are negotiated or sent for collection, the bank reports them in EDPMS and keeps them.",
+   "paras": [
+    "B.1(v)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "After the documents have been negotiated / sent for collection, the AD shall report the transaction through Export Data Processing and Monitoring System (EDPMS) to the Reserve Bank and retain the documents at their end."
+  },
+  {
+   "title": "Countersign EDF for postal exports",
+   "plain": "For exports by post, the bank countersigns the EDF after checking the parcel is addressed to its branch or correspondent.",
+   "paras": [
+    "B.3(i)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "AD shall countersign EDF after ensuring that the parcel has been addressed to their branch or correspondent bank in the country of import and return the original copy to the exporter, who shall then submit the EDF to the post office with the parcel."
+  },
+  {
+   "title": "Raise the last software invoice within 15 days of completion",
+   "plain": "For software exports, the last invoice must be raised within 15 days of the contract ending.",
+   "paras": [
+    "B.5(iv)"
+   ],
+   "due": "Within 15 days of contract completion",
+   "priority": "Medium",
+   "quote": "the last invoice / bill should be raised not later than 15 days from the date of completion of the contract."
+  },
+  {
+   "title": "Check write-offs and reductions by random audit",
+   "plain": "Internal or concurrent auditors must randomly check that write-offs and short realisations are within the bank's powers.",
+   "paras": [
+    "B.9"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In all the above procedures, AD Category – I bank should ensure, by random check of the relevant duplicate forms by their internal / concurrent auditors, that non-realization or short realization allowed, if any, is within the powers delegated to them or has been duly approved by the Reserve Bank, wherever necessary."
+  },
+  {
+   "title": "Ship against advances within three years",
+   "plain": "An exporter who takes an advance must ship the goods within three years of receiving it.",
+   "paras": [
+    "C.2(1)"
+   ],
+   "due": "Within 3 years of the advance",
+   "priority": "High",
+   "quote": "the exporter shall be under an obligation to ensure that the shipment of goods is made within three years"
+  },
+  {
+   "title": "Report all export inward remittances in EDPMS",
+   "plain": "Banks must report every inward remittance for exports, including advances and old ones, in EDPMS.",
+   "paras": [
+    "C.2(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "AD Category – I banks will have to report all the inward remittances including advance as well as old outstanding inward remittances received for export of goods/ software to EDPMS."
+  },
+  {
+   "title": "Route long-term export advance documents through one bank",
+   "plain": "For long-term export advances, the documents must go through one AD bank only.",
+   "paras": [
+    "C.2(2)(vi)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The documents should be routed through one Authorized Dealer bank only."
+  },
+  {
+   "title": "Do not use export advances to repay NPA loans",
+   "plain": "Long-term export advances cannot be used to pay off rupee loans classed as NPA.",
+   "paras": [
+    "C.2(2)(viii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Such export advances shall not be permitted to be used to liquidate Rupee loans classified as NPA."
+  },
+  {
+   "title": "Report export advances of USD 100 million or more at once",
+   "plain": "An advance of USD 100 million or more must be reported straight away to RBI's Trade Division.",
+   "paras": [
+    "C.2(2)(x)"
+   ],
+   "due": "Immediately on receipt",
+   "priority": "High",
+   "quote": "Receipt of such advance of USD 100 million or more should be immediately reported to the Trade Division, Foreign Exchange Department, Reserve Bank of India, Central Office, Mumbai."
+  },
+  {
+   "title": "Issue guarantees for export advances two years at a time",
+   "plain": "Guarantees or standby LCs for long-term advances run up to two years, with two-year rollovers if export performance is good.",
+   "paras": [
+    "C.2(2)(xi)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "BG / SBLC may be issued for a term not exceeding two years at a time and further rollover of not more than two years at a time may be allowed subject to satisfaction with relative export performance as per the contract."
+  },
+  {
+   "title": "Use EEFC balances before buying forex for refunds",
+   "plain": "To refund an advance credited to EEFC, banks allow market purchase only after the exporter's EEFC balances are used up.",
+   "paras": [
+    "C.2(2)(xii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "AD Category – I banks may allow the purchase of foreign exchange from the market for refunding advance payment credited to EEFC account only after utilizing the entire balances held in the exporter’s EEFC accounts maintained at different branches/banks."
+  },
+  {
+   "title": "Get RBI approval before refunding unused advances",
+   "plain": "If the exporter cannot ship, no refund of the unused advance or interest may go without RBI approval.",
+   "paras": [
+    "C.2(3)(viii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "In the event of the exporter's inability to make the shipment, partly or fully, no remittance towards refund of unutilized portion of advance payment or towards payment of interest should be made without the prior approval of the Reserve Bank."
+  },
+  {
+   "title": "Send chronic defaulters to the ED and report each quarter",
+   "plain": "Doubtful cases and chronic defaulters may go to the Enforcement Directorate, with a quarterly statement to RBI within 21 days.",
+   "paras": [
+    "C.2(4)(ii)"
+   ],
+   "due": "Within 21 days of each quarter end",
+   "priority": "Medium",
+   "quote": "Doubtful cases as also instances of chronic defaulters may be referred to Directorate of Enforcement (DoE) for further investigation. A quarterly statement indicating details of such cases may be forwarded to the concerned Regional Offices of RBI within 21 days from the end of each quarter."
+  },
+  {
+   "title": "Get the bill of entry for re-imported unsold goods",
+   "plain": "For goods sent for sale abroad that come back unsold, the exporter must give the bill of entry within a month.",
+   "paras": [
+    "C.3(i)"
+   ],
+   "due": "Within 1 month of re-import",
+   "priority": "Medium",
+   "quote": "The exporter shall produce relative Bill of Entry within one month of re-import into India of the unsold items."
+  },
+  {
+   "title": "Audit all approved re-import cases fully",
+   "plain": "Re-import cases approved by the bank are subject to full audit by its internal inspectors.",
+   "paras": [
+    "C.3(iii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Such transactions approved by the AD Category – I banks will be subject to 100 per cent audit by their internal inspectors/auditors."
+  },
+  {
+   "title": "Let exporters present documents late if the reason is sound",
+   "plain": "Banks may accept export documents after 21 days without RBI approval if satisfied with the reasons.",
+   "paras": [
+    "C.7"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "In cases where exporters’ present documents pertaining to exports after the prescribed period of 21 days from date of export, AD Category – I banks may handle them without prior approval of the Reserve Bank, provided they are satisfied with the reasons for the delay."
+  },
+  {
+   "title": "Do not return export documents except to fix errors",
+   "plain": "Once submitted, EDF and shipping documents should not go back to exporters except to correct errors.",
+   "paras": [
+    "C.8"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The duplicate copies of EDF and shipping documents, once submitted to the AD Category – I banks for negotiation, collection, etc., should not ordinarily be returned to exporters, except for rectification of errors and resubmission."
+  },
+  {
+   "title": "Consider an STR in doubtful cases",
+   "plain": "Where the bank has doubts about a transaction, it may consider filing a Suspicious Transaction Report.",
+   "paras": [
+    "C.10(iii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In case of doubt, the AD Category – I bank may consider filing Suspicious Transaction Report (STR) with FIU_IND (Financial Intelligence Unit in India)."
+  },
+  {
+   "title": "Allow undrawn balances only up to 10 percent",
+   "plain": "An undrawn balance is allowed only if normal for that trade, up to 10 percent of the full export value.",
+   "paras": [
+    "C.11(i)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The amount of undrawn balance is considered normal in the particular line of export trade, subject to a maximum of 10 per cent of the full export value."
+  },
+  {
+   "title": "Keep a record of approvals for delayed realisation",
+   "plain": "Banks granting such permissions must keep proper records of them.",
+   "paras": [
+    "C.13(1)(vi)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "AD Category – I banks granting such permission/approvals should maintain a proper record of the approvals granted."
+  },
+  {
+   "title": "Keep an export bills register aligned with EDPMS",
+   "plain": "Banks must keep an Export Bills Register, physical or electronic, in line with EDPMS.",
+   "paras": [
+    "C.14"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "AD Category – I banks should maintain Export Bills Register, in physical or electronic form aligned with Export Data Processing and Monitoring System (EDPMS)."
+  },
+  {
+   "title": "Hold EDF copies until the money is in",
+   "plain": "The bank keeps the duplicate EDF or SOFTEX copies until full proceeds are realised.",
+   "paras": [
+    "C.15(ii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The duplicate copies of EDF/SOFTEX Forms should, continue to be held by AD Category – I banks until the full proceeds are realised, except in case of undrawn balances."
+  },
+  {
+   "title": "Follow up outstanding exports firmly",
+   "plain": "Banks must chase outstanding exports systematically so action against defaulters is not delayed.",
+   "paras": [
+    "C.15(iii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "AD Category – I banks should follow up export outstanding with exporters systematically and vigorously so that action against defaulting exporters does not get delayed."
+  },
+  {
+   "title": "Allow invoice reductions only up to 25 percent",
+   "plain": "Banks may approve a cut in invoice value only if it is no more than 25 percent.",
+   "paras": [
+    "C.17(i)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The reduction does not exceed 25 per cent of invoice value"
+  },
+  {
+   "title": "Refer cases outside the rules for extension to RBI",
+   "plain": "Extensions for realisation not covered by the rules need prior approval from RBI's regional office.",
+   "paras": [
+    "C.20(ii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Cases which are not covered by the above instructions would require prior approval from the concerned Regional Office of the Reserve Bank."
+  },
+  {
+   "title": "Make sure insurance claims are made for lost shipments",
+   "plain": "When unpaid shipments are lost in transit, the bank must make sure an insurance claim is made at once.",
+   "paras": [
+    "C.21(i)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "When shipments from India for which payment has not been received either by negotiation of bills under letters of credit or otherwise are lost in transit, the AD Category – I banks must ensure that insurance claim is made as soon as the loss is known."
+  },
+  {
+   "title": "Remit export claims only when proceeds are in",
+   "plain": "Export claims may be paid out only if the export money is realised and the exporter is not on the caution list.",
+   "paras": [
+    "C.22(i)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "AD Category – I banks may remit export claims on application, provided the relative export proceeds have already been realised and repatriated to India and the exporter is not on the caution list of the Reserve Bank."
+  },
+  {
+   "title": "Check export incentives are given up before write-off",
+   "plain": "Before a write-off, the exporter must show it has surrendered the matching export incentives.",
+   "paras": [
+    "C.23.5"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The AD Category-1 banks shall ensure that the exporter seeking write-off has submitted documentary evidence towards surrendering of proportionate export incentives if any, availed of in respect of the relative export bill."
+  },
+  {
+   "title": "Report write-offs in EDPMS and check them by audit",
+   "plain": "Write-offs must be reported in EDPMS and randomly checked by internal or external auditors.",
+   "paras": [
+    "C.23.8",
+    "C.23.9"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "AD Category – 1 banks shall report write-off of export bills in Export Data Processing and Monitoring System (EDPMS)."
+  },
+  {
+   "title": "Run export-import set-off through one bank",
+   "plain": "Setting off export receivables against import payables must be run through one AD bank, with each leg reported separately.",
+   "paras": [
+    "C.26"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Each of the export and import transaction shall be reported separately (gross basis) in FETERS/EDPMS/IDPMS, as applicable."
+  },
+  {
+   "title": "Get RBI approval for guarantees for caution-listed exporters",
+   "plain": "Banks need RBI's prior approval to issue guarantees for exporters on the caution list.",
+   "paras": [
+    "C.28"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "AD Category – I banks should obtain prior approval of the Reserve Bank for issuing guarantees for caution-listed exporters."
+  },
+  {
+   "title": "Generate eBRCs only from EDPMS data",
+   "plain": "Banks must update EDPMS as money comes in and generate eBRCs only from EDPMS data.",
+   "paras": [
+    "C.30"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "AD Category-I banks are required to update the EDPMS with data of export proceeds on “as and when realised basis” and, with effect from October 16, 2017, they are required to generate Electronic Bank Realisation Certificate (eBRC) only from the data available in EDPMS, to ensure consistency of data in EDPMS and consolidated eBRC."
+  },
+  {
+   "title": "Levy no penal charges for delays",
+   "plain": "Banks may not charge penalties for delays in following regulatory guidelines.",
+   "paras": [
+    "C.31"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "AD banks shall not levy any penal charges (penalty) for delays in adherence to any regulatory guidelines."
+  },
+  {
+   "title": "Get a re-import undertaking when refunding export proceeds",
+   "plain": "For refunds of export proceeds, banks follow normal import rules and get an undertaking to re-import within three months.",
+   "paras": [
+    "D.2.1"
+   ],
+   "due": "Re-import within 3 months of refund",
+   "priority": "Medium",
+   "quote": "In all other cases AD banks shall ensure that procedures as applicable to normal imports are adhered to and that an undertaking from the exporter, to re-import the goods within three months from the date of refund of export proceeds, shall be obtained."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under sections 10(4) and 11(1) of the Foreign Exchange Management Act, 1999, so failing to follow them can lead to action under that Act.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "RBI views any slackness by AD banks in following up export proceeds seriously, and it can lead to penal action under FEMA, 1999.",
+   "paras": [
+    "C.15(iii)"
+   ]
+  },
+  {
+   "text": "Exporters who do not realise export proceeds can be put on RBI's caution list, after which banks handle their shipments only against advance payment or an irrevocable letter of credit.",
+   "paras": [
+    "C.28"
+   ]
+  }
+ ]
+}

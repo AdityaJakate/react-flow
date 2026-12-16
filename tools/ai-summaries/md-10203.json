@@ -1,0 +1,188 @@
+{
+ "code": "md-10203",
+ "summary": [
+  "This direction collects foreign exchange instructions that do not fit in any other master direction, for AD Category I banks and authorised banks.",
+  "Banks must follow the tax laws when sending money to non-residents, since RBI will not clarify tax issues under FEMA.",
+  "Residents who came back to India can freely use assets and income they held abroad, and investors can keep and reinvest income from LRS investments.",
+  "Residents may add an NRI close relative as a joint holder of a resident account on an either or survivor basis, with a signed declaration and set conditions.",
+  "Indian companies and their banks may not back overseas group borrowings or route the money into India outside the rules, or they face penal action under FEMA.",
+  "It also covers sharing information with the Special Investigation Team, converting inoperative foreign currency deposits to rupees after three years, IFSC units and assets declared under the Black Money Act."
+ ],
+ "whatChanged": "Updated on May 13, 2026: the operating framework for outward remittance services by non-bank entities through AD banks was removed from this direction.",
+ "obligations": [
+  {
+   "title": "Follow the tax laws on remittances to non-residents",
+   "plain": "When sending money to non-residents, banks must meet the tax law rules, as RBI will not give tax guidance under FEMA.",
+   "paras": [
+    "1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Authorised Dealers are required to comply with the requirement of the tax laws, as applicable."
+  },
+  {
+   "title": "Satisfy yourself of the need before adding an NRI joint holder",
+   "plain": "Before adding an NRI close relative to a resident account, the bank must be sure the facility is needed.",
+   "paras": [
+    "3"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "While extending this facility the AD bank should satisfy itself about the actual need for such a facility"
+  },
+  {
+   "title": "Get the signed declaration from the NRI joint holder",
+   "plain": "The NRI joint holder must sign a declaration that the account will not be used against FEMA.",
+   "paras": [
+    "3"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "I hereby undertake that I shall not use the proceeds lying in the above account for any transaction in contravention of the provisions of the Foreign Exchange Management Act (FEMA) 1999, Rules/Regulations made thereunder and the related circulars/instructions issued by the Reserve Bank from time to time."
+  },
+  {
+   "title": "Treat the joint account as a resident account",
+   "plain": "The joint account is a resident account for all purposes, and every resident account rule applies.",
+   "paras": [
+    "3"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Such account will be treated as resident bank account for all purposes and all regulations applicable to a resident bank account shall be applicable."
+  },
+  {
+   "title": "Do not credit the NRI relative's money to the joint account",
+   "plain": "Cheques, cash, card or other proceeds belonging to the NRI relative cannot go into the account.",
+   "paras": [
+    "3"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Cheques, instruments, remittances, cash, card or any other proceeds belonging to the NRI close relative shall not be eligible for credit to this account."
+  },
+  {
+   "title": "Let the NRI relative operate only for the resident",
+   "plain": "The NRI relative may use the account only on the resident's behalf for domestic payments.",
+   "paras": [
+    "3"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The NRI close relative shall operate such account only for and on behalf of the resident for domestic payment and not for creating any beneficial interest for himself."
+  },
+  {
+   "title": "Make the NRI a close relative of every resident holder",
+   "plain": "Where there is more than one resident holder, the NRI must be a close relative of all of them.",
+   "paras": [
+    "3"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Where the NRI close relative becomes a joint holder with more than one resident in such account, such NRI close relative should be the close relative of all the resident bank account holders."
+  },
+  {
+   "title": "Turn the account into an NRO account if the NRI survives",
+   "plain": "If the non-resident becomes the survivor, the account is treated as an NRO account under the usual rules.",
+   "paras": [
+    "3"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Where due to any eventuality, the non-resident account holder becomes the survivor of such an account, it shall be categorized as Non-Resident Ordinary Rupee (NRO) account as per the extant regulations."
+  },
+  {
+   "title": "Give no guarantee for overseas group borrowings outside the rules",
+   "plain": "Indian companies and their banks cannot guarantee or secure borrowings by overseas group companies except where the regulations allow.",
+   "paras": [
+    "5(a)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Indian companies or their AD Category – I banks are not allowed to issue any direct or indirect guarantee or create any contingent liability or offer any security in any form for such borrowings by their overseas holding/ associate/ subsidiary/ group companies except for the purposes explicitly permitted in the relevant Regulations."
+  },
+  {
+   "title": "Do not bring such funds into India without permission",
+   "plain": "Money raised abroad with such support cannot be used in India unless the regulations permit it.",
+   "paras": [
+    "5(b)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Further, funds raised abroad by overseas holding/ associate/ subsidiary/ group companies of Indian companies with support of the Indian companies or their AD Category – I banks as mentioned at (i) above cannot be used in India unless it conforms to the general or specific permission granted under the relevant Regulations."
+  },
+  {
+   "title": "Give the Special Investigation Team what it asks for",
+   "plain": "All authorised persons must make information and documents available to the SIT when required.",
+   "paras": [
+    "6"
+   ],
+   "due": "As and when required",
+   "priority": "High",
+   "quote": "All Authorised Persons are advised to ensure that information/ documents required by the SIT are made available, as and when required."
+  },
+  {
+   "title": "Convert inoperative fixed foreign currency deposits to rupees after three years",
+   "plain": "A fixed deposit left inoperative for three years after maturity must be converted to rupees at that day's rate.",
+   "paras": [
+    "7(a)"
+   ],
+   "due": "At the end of 3 years after maturity",
+   "priority": "Medium",
+   "quote": "In case a foreign currency denominated deposit with a fixed maturity date remains inoperative for a period of three years from the date of maturity of the deposit, at the end of the third year, the authorised bank shall convert the balances lying in the foreign currency denominated deposit into Indian Rupee at the exchange rate prevailing as on that date."
+  },
+  {
+   "title": "Give three months' notice before converting other inoperative deposits",
+   "plain": "For deposits with no fixed maturity left inoperative for three years, the bank gives three months' notice and then converts to rupees.",
+   "paras": [
+    "7(b)"
+   ],
+   "due": "After a 3 month notice",
+   "priority": "Medium",
+   "quote": "In case of foreign currency denominated deposit with no fixed maturity period, if the deposit remains inoperative for a period of three years (debit of bank charges not to be reckoned as operation), the authorised bank shall, after giving a three month notice to the depositor at his last known address as available with it, convert the deposit from the foreign currency in which it is denominated to Indian Rupee at the end of the notice period at the prevailing exchange rate."
+  },
+  {
+   "title": "Treat IFSC units as non-residents",
+   "plain": "Deals between residents and financial institutions in an IFSC follow FEMA rules for resident and non-resident transactions.",
+   "paras": [
+    "8"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Therefore, their transaction with a person resident in India will be treated as a transaction between a resident and non- resident and shall be subject to the provisions of Foreign Exchange Management Act, 1999 and the Rules/ Regulations/ Directions issued thereunder."
+  },
+  {
+   "title": "Bring back proceeds of declared foreign assets within 180 days",
+   "plain": "Assets declared under the Black Money Act can be sold and the money brought back within 180 days without FEMA permission.",
+   "paras": [
+    "9(b)"
+   ],
+   "due": "Within 180 days of declaration",
+   "priority": "Medium",
+   "quote": "No permission under FEMA will be required to dispose of the asset so declared and bring back the proceeds to India through banking channels within 180 days from the date of declaration."
+  },
+  {
+   "title": "Apply to RBI within 180 days to keep a declared asset",
+   "plain": "A declarant who wants to keep the asset must apply to RBI within 180 days, and sell it within 180 days if refused.",
+   "paras": [
+    "9(c)"
+   ],
+   "due": "Within 180 days of declaration",
+   "priority": "Medium",
+   "quote": "In case the declarant wishes to hold the asset so declared, she/ he may apply to the Reserve Bank of India within 180 days from the date of declaration if such permission is necessary as on date of application."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under section 11 of the Foreign Exchange Management Act, 1999, so failing to follow them can lead to action under that Act.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "Indian companies or their banks that use or set up structures to back overseas group borrowings or route the funds into India against these rules are liable to penal action under FEMA, 1999.",
+   "paras": [
+    "5(c)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "code": "md-11500",
+ "summary": [
+  "These directions ban market abuse in markets that RBI regulates: government securities, money market, foreign exchange and derivatives, but not trades on SEBI recognised stock exchanges.",
+  "Market abuse covers market manipulation, benchmark manipulation and misuse of information.",
+  "Participants must not move prices artificially, try to influence a benchmark or reference rate, or disrupt an electronic trading platform.",
+  "Participants must not use non-public price-sensitive information or a customer's price-sensitive information for gain, and must not spread false information.",
+  "Any market abuse found must be reported to RBI promptly, and an abuser can be barred from markets for up to one month at a time."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Do not manipulate the market",
+   "plain": "Do not engage, or try to engage, in any transaction or act that gives a false or misleading picture of the price, supply or demand of a financial instrument, or that creates an artificial price.",
+   "paras": [
+    "3(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Market participants shall not engage in, or attempt to engage in, market manipulation."
+  },
+  {
+   "title": "Do not disrupt electronic trading platforms",
+   "plain": "Do not place transactions on an electronic trading platform that may disrupt or delay how it works.",
+   "paras": [
+    "3(2)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Market participants shall not undertake transactions on an ETP that may disrupt or delay its functioning."
+  },
+  {
+   "title": "Do not manipulate benchmark calculations",
+   "plain": "Alone or with others, do not take any action meant to manipulate how a benchmark rate or reference rate is calculated.",
+   "paras": [
+    "4(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Market participants, either acting independently or in collusion, shall not undertake any action, with the intention to manipulate the calculation of a benchmark rate or a reference rate."
+  },
+  {
+   "title": "Do not trade to influence a benchmark",
+   "plain": "Do not carry out a transaction mainly to influence a benchmark rate or reference rate, such as those published by FBIL.",
+   "paras": [
+    "4(2)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "No market participant shall carry out a transaction or initiate any action with the sole or dominant intention of influencing a benchmark rate or a reference rate."
+  },
+  {
+   "title": "Do not use non-public price-sensitive information",
+   "plain": "If you hold information that is not public and could move prices, do not use it to benefit yourself or anyone else.",
+   "paras": [
+    "5(1)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A market participant that is in possession of ‘Non-public price-sensitive information’ shall not use it for any material benefit to itself or to others."
+  },
+  {
+   "title": "Protect customers' price-sensitive information",
+   "plain": "Do not trade on your own account using a customer's price-sensitive information in a way that hurts that customer, and keep that information confidential.",
+   "paras": [
+    "5(2)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "They shall maintain confidentiality of price-sensitive customer information."
+  },
+  {
+   "title": "Check information before you pass it on",
+   "plain": "Do not create or spread false information, or hold back information that must be reported or made public, where it could move prices. Spreading false information counts as intentional if you did not check it first.",
+   "paras": [
+    "5(3)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Transmission of false or inaccurate information shall be deemed to have been done intentionally by a market participant if it had not exercised due diligence as to the veracity of the information before transmitting."
+  },
+  {
+   "title": "Report market abuse to RBI promptly",
+   "plain": "Report to RBI promptly any market abuse, or attempt at it, that you detect.",
+   "paras": [
+    "6(1)"
+   ],
+   "due": "Promptly",
+   "priority": "High",
+   "quote": "Market participants shall report any instance of market abuse or attempted market abuse detected by them to the Bank promptly."
+  },
+  {
+   "title": "Give RBI the data it asks for",
+   "plain": "Provide any data or information RBI asks for, in the format and time it sets.",
+   "paras": [
+    "6(2)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Market participants shall provide any data and/or information as required by the Bank in the format and within the time frame prescribed."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under section 45W read with section 45U of the RBI Act, 1934, so failing to follow them can lead to action under that Act.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "A participant found committing market abuse can be barred from markets in one or more instruments for up to one month at a time, after being given a fair chance to defend itself. RBI makes every such action public.",
+   "paras": [
+    "7"
+   ]
+  }
+ ]
+}

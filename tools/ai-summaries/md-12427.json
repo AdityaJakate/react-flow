@@ -1,0 +1,182 @@
+{
+ "code": "md-12427",
+ "summary": [
+  "These directions tell authorised dealer banks how to let resident businesses hedge commodity price risk and freight risk in overseas markets.",
+  "Any resident other than an individual can hedge, using futures, forwards, options, swaps and, for some, structured products.",
+  "Direct exposures can cover all commodities except gems and precious stones, while gold can be hedged only in IFSC.",
+  "Indirect exposures can cover only aluminium, copper, lead, zinc, nickel and tin.",
+  "Before allowing a hedge the bank checks the exposure, the hedge size and tenor, and the customer's Board policy and risk controls.",
+  "Banks route payments through a special account, get a yearly auditor's certificate, and send RBI a quarterly report by the 15th."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Check the customer has a real exposure",
+   "plain": "Allow a hedge only after confirming the customer has a contracted or expected commodity or freight exposure.",
+   "paras": [
+    "7(i)(a)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The entity has exposure to commodity price risk or freight risk, contracted or anticipated."
+  },
+  {
+   "title": "Match the hedge to the exposure",
+   "plain": "Make sure the quantity and tenor of the hedge are in line with the exposure.",
+   "paras": [
+    "7(i)(b)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The quantity proposed to be hedged and the tenor of the hedge are in line with the exposure."
+  },
+  {
+   "title": "Justify OTC hedges",
+   "plain": "For OTC derivatives, confirm the need for an OTC hedge is justified.",
+   "paras": [
+    "7(i)(c)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In case of OTC derivatives, the requirement to undertake OTC hedges is justified."
+  },
+  {
+   "title": "Justify hedges on a different benchmark",
+   "plain": "If the hedge uses another commodity's price, confirm that choice is justified.",
+   "paras": [
+    "7(i)(d)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "In case of hedging using a benchmark price other than that of the commodity exposed to, the requirement to undertake such hedges is justified."
+  },
+  {
+   "title": "Check the customer's Board approved hedging policy",
+   "plain": "Confirm the hedging is done by management under a policy approved by the Board or a similar forum.",
+   "paras": [
+    "7(i)(e)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Such hedging is taken up by the management of the entity under a policy approved by the Board of Directors of a company or equivalent forum for other."
+  },
+  {
+   "title": "Check the customer has risk policies",
+   "plain": "Confirm the customer has the risk management policies it needs.",
+   "paras": [
+    "7(i)(f)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The entity has the necessary risk management policies in place."
+  },
+  {
+   "title": "Check the customer understands the products",
+   "plain": "Confirm the customer understands what the hedging products do and their likely risks.",
+   "paras": [
+    "7(i)(g)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The entity has reasonable understanding of the utility and likely risks associated with the products proposed to be used for hedging."
+  },
+  {
+   "title": "Hedge gold only in IFSC",
+   "plain": "Customers can hedge gold price risk only in the International Financial Services Centre.",
+   "paras": [
+    "5(ii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Eligible entities having exposure to price risk of gold may hedge such exposure in the International Financial Services Centre (IFSC), subject to the stipulations set out in this Master Direction."
+  },
+  {
+   "title": "Book OTC contracts only with permitted counterparties",
+   "plain": "Book OTC contracts only with banks or regulated non-bank dealers in jurisdictions on FEDAI's list.",
+   "paras": [
+    "7(ii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "OTC contracts shall be booked with a bank or with non-bank entities which are permitted to offer such derivatives by their regulators."
+  },
+  {
+   "title": "Offer structured products only to eligible customers",
+   "plain": "Offer structured products only to listed entities, their fully owned subsidiaries, or unlisted entities worth over ₹200 crore, and only for hedging.",
+   "paras": [
+    "7(iii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Structured products may be permitted to eligible entities who are (a) listed on recognized domestic stock exchanges or (b) fully owned subsidiaries of such entities or (c) unlisted entities whose net worth is higher than INR 200 crore, subject to the condition that such product are used for the purpose of hedging as defined under these directions."
+  },
+  {
+   "title": "Route hedge payments through a special account",
+   "plain": "Send all hedge payments and receipts through a special account at the bank.",
+   "paras": [
+    "7(iv)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "All payments/receipts related to hedging of exposure to commodity price risk and freight risk shall be routed through a special account with the bank for this purpose."
+  },
+  {
+   "title": "Keep full records of hedges and remittances",
+   "plain": "Keep full details of every hedge and related remittance on record.",
+   "paras": [
+    "7(v)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Banks shall keep on their records full details of all hedge transactions and related remittances made by the entity."
+  },
+  {
+   "title": "Get a yearly auditor's certificate",
+   "plain": "Get a certificate each year from the customer's statutory auditor that hedges and margins match the exposure.",
+   "paras": [
+    "7(vi)"
+   ],
+   "due": "Every year",
+   "priority": "High",
+   "quote": "Banks shall obtain an annual certificate from the statutory auditors of the entity confirming that the hedge transactions and the margin remittances are in line with the exposure of the entity."
+  },
+  {
+   "title": "Act at once on misuse and report it",
+   "plain": "Correct any irregularity or misuse straight away and report it to RBI's Financial Markets Regulation Department.",
+   "paras": [
+    "7(vii)"
+   ],
+   "due": "Immediately",
+   "priority": "High",
+   "quote": "Banks shall undertake immediate corrective action in case of any irregularity or misuse of these Directions."
+  },
+  {
+   "title": "Limit standby letters of credit to one year",
+   "plain": "Standby letters of credit or guarantees given in place of margin money can run for at most one year and must be used as intended.",
+   "paras": [
+    "8"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Banks should ensure that these SBLCs / Guarantees are used by their clients for the intended purposes."
+  },
+  {
+   "title": "File the quarterly report, even if nil",
+   "plain": "Report quarterly to RBI through CIMS by the 15th of the next month, and file a nil report if there were no deals.",
+   "paras": [
+    "10"
+   ],
+   "due": "By the 15th of the month after each quarter",
+   "priority": "High",
+   "quote": "In case of no transactions, a “Nil” report shall be submitted by the bank."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under sections 10(4) and 11(1) of the Foreign Exchange Management Act, 1999, so failing to follow them can lead to action under that Act. They do not set out a separate penalty.",
+   "paras": [
+    "Introduction"
+   ]
+  }
+ ]
+}

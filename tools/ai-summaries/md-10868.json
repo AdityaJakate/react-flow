@@ -1,0 +1,286 @@
+{
+ "code": "md-10868",
+ "summary": [
+  "The Money Transfer Service Scheme lets Indian Agents pay out personal remittances sent from abroad by overseas money transfer companies, called Overseas Principals.",
+  "Only inward personal remittances to individuals are allowed, such as family maintenance and money for foreign tourists, and nothing may be sent out of India.",
+  "Each remittance is capped at USD 2,500, cash payouts at ₹50,000, and a beneficiary can get 30 remittances a calendar year.",
+  "An Indian Agent needs RBI permission and Net Owned Funds of at least ₹50 lakh, and the Overseas Principal keeps collateral with a bank in India.",
+  "Indian Agents can appoint sub-agents but must check them, audit them every month, inspect them every year and report new ones to RBI every quarter.",
+  "Permission is given for one year at first and renewed for one to three years, and the renewal application is due at least a month before expiry.",
+  "KYC, AML and CFT rules apply to Indian Agents and their sub-agents, including when money is credited straight to a bank account."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Pay out only inward personal remittances",
+   "plain": "Handle only cross-border personal remittances such as family maintenance and money for foreign tourists, not donations, trade, property, investment or NRE credits.",
+   "paras": [
+    "3.4(a)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "a. Only cross-border personal remittances, such as, remittances towards family maintenance and remittances favouring foreign tourists visiting India shall be allowed under this arrangement."
+  },
+  {
+   "title": "Do not remit money abroad",
+   "plain": "Do not make any outward remittance from India, and never remit any amount to the Overseas Principal.",
+   "paras": [
+    "1.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Indian Agent is not allowed to remit any amount to the Overseas Principal."
+  },
+  {
+   "title": "Keep net owned funds of ₹50 lakh",
+   "plain": "Keep minimum Net Owned Funds of ₹50 lakh.",
+   "paras": [
+    "3.1(ii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "(ii) The applicant should have minimum Net Owned Funds of Rs.50 lakh."
+  },
+  {
+   "title": "Review collateral every quarter",
+   "plain": "Review whether the Overseas Principal's collateral is enough every quarter, based on the last three months' remittances.",
+   "paras": [
+    "3.3"
+   ],
+   "due": "Every quarter",
+   "priority": "Medium",
+   "quote": "The adequacy of collateral should be reviewed by Indian Agents at quarterly intervals on the basis of remittances received during the past three months."
+  },
+  {
+   "title": "Pay large amounts only by cheque or account credit",
+   "plain": "Pay up to ₹50,000 in cash, and pay any larger amount by account payee cheque, draft or direct credit to the beneficiary's bank account.",
+   "paras": [
+    "3.4(b)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Any amount exceeding this limit shall be paid by means of account payee cheque/ demand draft/ payment order, etc., or credited directly to the beneficiary's bank account only."
+  },
+  {
+   "title": "Keep records of large cash payouts to tourists",
+   "plain": "Keep full details of any higher cash payouts made to foreign tourists for auditors and inspectors.",
+   "paras": [
+    "3.4(b)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Full details of such transactions should be kept on record for scrutiny by the auditors/ inspectors."
+  },
+  {
+   "title": "Allow at most 30 remittances a year per person",
+   "plain": "Let a single beneficiary receive no more than 30 remittances in a calendar year.",
+   "paras": [
+    "3.4(c)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "c. Only 30 remittances can be received by a single individual beneficiary under the scheme during a calendar year."
+  },
+  {
+   "title": "Start operations within six months",
+   "plain": "Start money transfer operations within six months of getting permission, and tell the RBI regional office.",
+   "paras": [
+    "3.5(ii)"
+   ],
+   "due": "Within six months of permission",
+   "priority": "Medium",
+   "quote": "(ii) The Indian Agent should commence its money transfer operations under the scheme within a period of six months from the date of issuance of permission (authorization) and inform the regional office concerned of the Foreign Exchange Department of the Reserve Bank."
+  },
+  {
+   "title": "Check the Overseas Principal is authorised",
+   "plain": "Make sure the Overseas Principal has authorisation under the Payment and Settlement Systems Act, 2007.",
+   "paras": [
+    "4"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Overseas Principal should obtain necessary authorisation from the Department of Payment and Settlement Systems, Reserve Bank of India under the provisions of the Payment and Settlement Systems Act (PSS Act), 2007 to commence/ operate a payment system."
+  },
+  {
+   "title": "Audit and inspect sub-agents",
+   "plain": "Audit each sub-agent at least once a month and inspect its premises and records at least once a year.",
+   "paras": [
+    "5.2"
+   ],
+   "due": "Monthly audit, yearly inspection",
+   "priority": "High",
+   "quote": "The audit and on-site inspection of premises and records of the Sub Agents by the Indian Agent to be conducted at least once in a month and in a year respectively."
+  },
+  {
+   "title": "Report new sub-agents every quarter",
+   "plain": "Send RBI details of sub-agents appointed in a quarter within 15 days of the quarter's end.",
+   "paras": [
+    "5.3"
+   ],
+   "due": "Within 15 days after each quarter",
+   "priority": "High",
+   "quote": "Indian Agents should submit on a quarterly basis necessary information in the prescribed format in soft copy form pertaining to their Sub Agents appointed during a quarter within 15 days from the end of the quarter"
+  },
+  {
+   "title": "End a sub-agency if the Home Ministry objects",
+   "plain": "End a sub-agency arrangement at once if the Ministry of Home Affairs objects to it.",
+   "paras": [
+    "5.3"
+   ],
+   "due": "Immediately",
+   "priority": "High",
+   "quote": "In case of any objection by the MHA, the Sub Agency arrangement concerned should be terminated immediately."
+  },
+  {
+   "title": "Certify sub-agents meet the norms",
+   "plain": "Certify that sub-agents meet the eligibility norms and that due diligence was done on them.",
+   "paras": [
+    "5.3"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Indian Agents should also furnish certificates that the Sub Agents appointed by them comply with the eligibility norms and also they have done due diligence, wherever applicable, in respect of their Sub Agents."
+  },
+  {
+   "title": "Do due diligence on sub-agents every year",
+   "plain": "Check each sub-agent's business, licences, location and background at least once a year, and visit the site.",
+   "paras": [
+    "5.4"
+   ],
+   "due": "At least once a year",
+   "priority": "High",
+   "quote": "The above checks should be done on a regular basis, at least once in a year."
+  },
+  {
+   "title": "Avoid sub-agents with pending cases",
+   "plain": "Do not appoint people or entities as sub-agents if law enforcement cases are pending against them.",
+   "paras": [
+    "5.4"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "the Indian Agents must take due care to avoid appointing individuals/ entities as Sub Agents who have cases / proceedings initiated / pending against them by any law enforcing agencies."
+  },
+  {
+   "title": "Tell RBI the centres you operate in",
+   "plain": "Tell RBI the centres chosen for running the scheme.",
+   "paras": [
+    "5.5"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "However, this may be advised to the Reserve Bank."
+  },
+  {
+   "title": "Train sub-agents",
+   "plain": "Train sub-agents on operations and record keeping.",
+   "paras": [
+    "5.6"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The Indian Agents would be expected to impart training to the Sub Agents as regards operations and maintenance of records."
+  },
+  {
+   "title": "Run monthly spot audits with mystery customers",
+   "plain": "Run spot audits of all sub-agent locations at least monthly, using a dedicated team and mystery customers.",
+   "paras": [
+    "5.7"
+   ],
+   "due": "At least monthly",
+   "priority": "Medium",
+   "quote": "Regular spot audits of all locations of Sub Agents, at least on a monthly basis, should be conducted by Indian Agents."
+  },
+  {
+   "title": "Apply for renewal a month before expiry",
+   "plain": "Apply to renew the permission at least one month before it expires, since no renewal can be made after expiry.",
+   "paras": [
+    "6"
+   ],
+   "due": "One month before the permission expires",
+   "priority": "High",
+   "quote": "An application for the renewal of permission under MTSS shall be made not later than one month, or such other period as the Reserve Bank may prescribe, before the expiry of the permission."
+  },
+  {
+   "title": "Follow KYC, AML and CFT rules",
+   "plain": "Apply RBI's KYC, AML and CFT instructions to the Indian Agent and all its sub-agents.",
+   "paras": [
+    "8(i)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "be applicable to all Authorised Persons (APs), who are Indian agents under MTSS and to their Sub-agents."
+  },
+  {
+   "title": "Mark direct-to-account remittances",
+   "plain": "As the Partner Bank, mark direct-to-account remittances so the Recipient Bank knows they are foreign inward remittances.",
+   "paras": [
+    "8(ii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The Partner Bank shall appropriately mark the direct-to-account remittances to indicate to the Recipient Bank that it is a foreign inward remittance."
+  },
+  {
+   "title": "Credit only KYC compliant accounts",
+   "plain": "As the Recipient Bank, credit these remittances only to KYC compliant accounts, and do KYC first on any account that is not.",
+   "paras": [
+    "8(ii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The Recipient Bank will credit the amount transferred by the Partner bank only to KYC compliant bank accounts."
+  },
+  {
+   "title": "Send audited accounts every year",
+   "plain": "Send RBI the annual audited balance sheet with an auditor's certificate on Net Owned Funds.",
+   "paras": [
+    "9"
+   ],
+   "due": "Every year",
+   "priority": "Medium",
+   "quote": "Similarly, all Indian Agents are required to submit their annual audited balance sheet along with a certificate from their Statutory Auditors on Net Owned Funds to the regional offices concerned of the Foreign Exchange Department of the Reserve Bank."
+  },
+  {
+   "title": "Tell RBI at once if funds fall short",
+   "plain": "If Net Owned Funds fall below the minimum, tell RBI at once with a plan to restore them.",
+   "paras": [
+    "9"
+   ],
+   "due": "Immediately",
+   "priority": "High",
+   "quote": "they are required to bring it to the notice of the Reserve Bank immediately along with a detailed plan of restoring the Net Worth/ Net Owned Funds to the minimum required level, if there is any reduction in their Net Worth/ Net Owned Funds below the minimum level."
+  },
+  {
+   "title": "Follow the election cash movement procedure",
+   "plain": "Non-bank Indian Agents must follow the election-time procedure for moving cash and tell their sub-agents about it.",
+   "paras": [
+    "10"
+   ],
+   "due": "During elections",
+   "priority": "Medium",
+   "quote": "is to be followed by all non-bank APs who are Indian Agents under MTSS and they are also required to bring the contents of the SOP to the notice of their Sub-Agents/ constituents concerned."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "RBI gives permission to act as an Indian Agent under section 10(1) of the Foreign Exchange Management Act, 1999, and can inspect Indian Agents under section 12(1), so failing to follow these directions can lead to action under that Act.",
+   "paras": [
+    "Introduction",
+    "7"
+   ]
+  },
+  {
+   "text": "Any irregularity found in a sub-agent's work can lead RBI to cancel the Indian Agent's permission.",
+   "paras": [
+    "5.7"
+   ]
+  },
+  {
+   "text": "A renewal cannot be applied for after the permission has expired, so a late application ends the permission.",
+   "paras": [
+    "6"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,602 @@
+{
+ "code": "rbc",
+ "summary": [
+  "These directions set how NBFCs must treat borrowers and customers: fair practices, clear disclosure, fair charges and fair recovery.",
+  "They apply in every layer to deposit-taking NBFCs, investment and credit companies, factors, microfinance institutions, infrastructure finance companies, IDF-NBFCs and housing finance companies. Peer-to-peer lenders follow only the rules on agents.",
+  "Borrowers get a Key Facts Statement, a copy of the loan agreement, notice of any change in terms, and only the charges disclosed to them.",
+  "Penal charges replace penal interest, and floating rate loans to individuals for non-business purposes carry no pre-payment charges.",
+  "Property documents must be returned within 30 days and pledged gold or silver within seven working days, with ₹5,000 a day paid for delays the NBFC causes.",
+  "Gold and silver loans, microfinance loans and recovery agents each have their own conduct rules."
+ ],
+ "whatChanged": "Updated as on July 1, 2026: a new paragraph 105A lets an NBFC waive or reduce fees and charges for customers in areas where a calamity has been declared, for up to one year. Paragraph 42 was deleted from April 1, 2026.",
+ "obligations": [
+  {
+   "title": "Have Board-approved conduct policies",
+   "plain": "Keep Board-approved policies on fair practices, grievances, interest and charges, gold loans, microfinance, rate resets and recovery agents.",
+   "paras": [
+    "7"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "An NBFC shall have Board approved policies and review mechanisms in place to ensure responsible business conduct."
+  },
+  {
+   "title": "Report Fair Practices Code reviews to the Board",
+   "plain": "Review compliance with the Fair Practices Code and the grievance mechanism, and send a consolidated report to the Board regularly.",
+   "paras": [
+    "8"
+   ],
+   "due": "Periodically",
+   "priority": "Medium",
+   "quote": "A consolidated report of such reviews shall be submitted to the Board at regular intervals."
+  },
+  {
+   "title": "Communicate with borrowers in a language they understand",
+   "plain": "Write to borrowers in the local language or one they understand.",
+   "paras": [
+    "10"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "All communications to the borrower shall be in the vernacular language or a language as understood by the borrower."
+  },
+  {
+   "title": "Acknowledge every loan application",
+   "plain": "Give an acknowledgement for each loan application, preferably with the time it will take to decide.",
+   "paras": [
+    "12"
+   ],
+   "due": "At application",
+   "priority": "Low",
+   "quote": "An NBFC shall devise a system of giving acknowledgement for receipt of all loan applications."
+  },
+  {
+   "title": "Show late payment penalties in bold in the loan agreement",
+   "plain": "Put the sanction terms in writing and print the penalties for late repayment in bold in the loan agreement.",
+   "paras": [
+    "13"
+   ],
+   "due": "At sanction",
+   "priority": "High",
+   "quote": "an NBFC shall mention the penalties charged for late repayment in bold in the loan agreement."
+  },
+  {
+   "title": "Give every borrower a copy of the loan agreement",
+   "plain": "Hand over the loan agreement and all its enclosures at sanction or disbursement.",
+   "paras": [
+    "14",
+    "27"
+   ],
+   "due": "At sanction",
+   "priority": "High",
+   "quote": "An NBFC shall invariably furnish a copy of the loan agreement along with a copy each of all enclosures quoted in the loan agreement to all the borrowers at the time of sanction / disbursement of loans"
+  },
+  {
+   "title": "Change interest rates and charges only for the future",
+   "plain": "Give notice of any change in terms, and apply changes in interest and charges only prospectively.",
+   "paras": [
+    "15"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The NBFC shall also ensure that changes in interest rates and charges are effected only prospectively."
+  },
+  {
+   "title": "Release securities once all dues are paid",
+   "plain": "Release all securities on repayment, and give notice with details if any are kept for another claim.",
+   "paras": [
+    "17"
+   ],
+   "due": "On repayment",
+   "priority": "Medium",
+   "quote": "An NBFC shall release all securities on repayment of all dues or on realisation of the outstanding amount of loan subject to any legitimate right or lien for any other claim they may have against borrower."
+  },
+  {
+   "title": "Answer loan transfer requests within 21 days",
+   "plain": "Tell the borrower within 21 days whether the NBFC agrees or objects to moving the loan account.",
+   "paras": [
+    "19"
+   ],
+   "due": "Within 21 days",
+   "priority": "Medium",
+   "quote": "In case of receipt of request from the borrower for transfer of borrowal account, the consent or otherwise i.e., objection of the NBFC, if any, shall be conveyed within 21 days from the date of receipt of request."
+  },
+  {
+   "title": "Do not harass borrowers during recovery",
+   "plain": "No calls at odd hours or use of force, and train staff to deal with customers properly.",
+   "paras": [
+    "20"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "In the matter of recovery of loans, an NBFC shall not resort to undue harassment viz., persistently bothering the borrowers at odd hours, use muscle power for recovery of loans, etc."
+  },
+  {
+   "title": "Publish the Fair Practices Code on the website",
+   "plain": "Put the Fair Practices Code on the NBFC's website.",
+   "paras": [
+    "21"
+   ],
+   "due": "Ongoing",
+   "priority": "Low",
+   "quote": "The same shall be put up on its website for the information of various stakeholders."
+  },
+  {
+   "title": "Publish interest rates and risk gradation on the website",
+   "plain": "Show rates and the risk gradation approach on the website or in newspapers, and update them when rates change.",
+   "paras": [
+    "23",
+    "24"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "The rates of interest and the approach for gradation of risks shall also be made available on the website of the companies or published in the relevant newspapers."
+  },
+  {
+   "title": "Include a repossession clause in vehicle loan agreements",
+   "plain": "Set out the notice period, the repossession procedure, a final chance to repay and the sale procedure.",
+   "paras": [
+    "26"
+   ],
+   "due": "At sanction",
+   "priority": "Medium",
+   "quote": "An NBFC must have a built-in re-possession clause in the contract / loan agreement with the borrower which must be legally enforceable."
+  },
+  {
+   "title": "Do not discriminate against applicants with disabilities",
+   "plain": "Offer products to physically or visually challenged applicants on equal terms and train staff on disability rights.",
+   "paras": [
+    "28"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "An NBFC shall not discriminate in extending products and facilities, including loan facilities, to physically / visually challenged applicants on grounds of disability."
+  },
+  {
+   "title": "Keep the Key Facts Statement valid for at least three working days",
+   "plain": "For loans of seven days or more the KFS stays valid for three working days, and for shorter loans one working day.",
+   "paras": [
+    "29(2)"
+   ],
+   "due": "At sanction",
+   "priority": "Medium",
+   "quote": "The KFS shall be provided with a unique proposal number and shall have a validity period of at least three working days for loans having tenor of seven days or more, and a validity period of one working day for loans having tenor of less than seven days."
+  },
+  {
+   "title": "Do not charge fees missing from the Key Facts Statement",
+   "plain": "Any fee not in the KFS needs the borrower's explicit consent.",
+   "paras": [
+    "29(5)"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "Any fees, charges, etc. which are not mentioned in the KFS cannot be charged by the NBFC to the borrower at any stage during the term of the loan without explicit consent of the borrower."
+  },
+  {
+   "title": "Charge penal charges, not penal interest",
+   "plain": "Levy penalties as separate charges, not added to the interest rate, and never charge interest on them.",
+   "paras": [
+    "30(1)"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "Penalty, if charged, for non-compliance of material terms and conditions of loan contract by the borrower shall be treated as ‘penal charges’ and shall not be levied in the form of ‘penal interest’ that is added to the rate of interest charged on the advances."
+  },
+  {
+   "title": "Have a Board-approved policy on penal charges",
+   "plain": "Set penal charges that are reasonable and non-discriminatory within each product.",
+   "paras": [
+    "30(3)",
+    "30(4)"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "The NBFC shall formulate a Board approved policy on penal charges or similar charges on loans, by whatever name called."
+  },
+  {
+   "title": "Keep penal charges for individuals no higher than for others",
+   "plain": "Penal charges on non-business loans to individuals cannot exceed those for non-individual borrowers.",
+   "paras": [
+    "30(5)"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "The penal charges in case of loans sanctioned to ‘individual borrowers, for purposes other than business’, shall not be higher than the penal charges applicable to non-individual borrowers for similar non-compliance of material terms and conditions."
+  },
+  {
+   "title": "Disclose penal charges upfront and in reminders",
+   "plain": "Show penal charges in the loan agreement, KFS and website, and mention them in every reminder and each time they are levied.",
+   "paras": [
+    "30(6)",
+    "30(7)"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "Whenever reminders for non-compliance of material terms and conditions of loan are sent to borrowers, the applicable penal charges shall be communicated."
+  },
+  {
+   "title": "Explain how rate resets affect EMI or tenor",
+   "plain": "At sanction, explain how benchmark changes can change the EMI or tenor, and tell the borrower at once of any increase.",
+   "paras": [
+    "31(1)"
+   ],
+   "due": "At sanction",
+   "priority": "Medium",
+   "quote": "At the time of sanction, an NBFC shall clearly communicate to the borrowers about the possible impact of change in benchmark interest rate on the loan leading to changes in EMI and / or tenor or both."
+  },
+  {
+   "title": "Avoid negative amortisation when extending tenor",
+   "plain": "Extending a floating rate loan's tenor must not leave the borrower owing more.",
+   "paras": [
+    "31(5)"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "An NBFC shall ensure that the elongation of tenor in case of floating rate loan does not result in negative amortisation."
+  },
+  {
+   "title": "Send borrowers a quarterly loan statement",
+   "plain": "Each quarter, share a simple statement of principal and interest paid, EMI, EMIs left and the annual rate.",
+   "paras": [
+    "31(6)"
+   ],
+   "due": "Quarterly",
+   "priority": "Medium",
+   "quote": "An NBFC shall share / make accessible to the borrowers, through appropriate channels, a statement at the end of each quarter which shall at the minimum, enumerate the principal and interest recovered till date, EMI amount, number of EMIs left and annualized rate of interest / APR for the entire tenor of the loan."
+  },
+  {
+   "title": "Charge no pre-payment fee on floating rate loans to individuals",
+   "plain": "No pre-payment charges on floating rate loans to individuals for non-business purposes.",
+   "paras": [
+    "33",
+    "34(1)"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "For all floating rate loans granted for purposes other than business to individuals, with or without co-obligant(s), an NBFC shall not levy pre-payment charges."
+  },
+  {
+   "title": "Limit pre-payment charges on business loans to individuals and small firms",
+   "plain": "On floating rate business loans to individuals and MSEs, Upper Layer NBFCs charge nothing and Middle Layer NBFCs charge nothing up to ₹50 lakh.",
+   "paras": [
+    "34(2)"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "an NBFC-Middle Layer shall not levy any pre-payment charges on loans with sanctioned amount/ limit up to ₹50 lakh."
+  },
+  {
+   "title": "Disclose pre-payment charges in the sanction letter and KFS",
+   "plain": "Charge no pre-payment fee that was not disclosed, and none at the NBFC's own instance.",
+   "paras": [
+    "34(7)",
+    "34(8)"
+   ],
+   "due": "At sanction",
+   "priority": "Medium",
+   "quote": "No pre-payment charges which have not been disclosed as specified herein shall be charged by the NBFC."
+  },
+  {
+   "title": "Return property documents within 30 days of repayment",
+   "plain": "Release original documents and remove registered charges within 30 days of full repayment or settlement.",
+   "paras": [
+    "35",
+    "37"
+   ],
+   "due": "Within 30 days",
+   "priority": "High",
+   "quote": "An NBFC shall release all the original movable / immovable property documents and remove charges registered with any registry within a period of 30 days after full repayment/ settlement of the loan account."
+  },
+  {
+   "title": "Have a procedure to return documents to legal heirs",
+   "plain": "Publish a procedure for returning property documents if the borrower dies.",
+   "paras": [
+    "38"
+   ],
+   "due": "Ongoing",
+   "priority": "Low",
+   "quote": "In order to address the contingent event of demise of the sole borrower or joint borrowers, an NBFC shall have a well laid out procedure for return of original movable / immovable property documents to the legal heirs."
+  },
+  {
+   "title": "Pay Rs 5,000 a day for delays in returning property documents",
+   "plain": "Explain any delay beyond 30 days, and pay ₹5,000 a day where the NBFC is at fault.",
+   "paras": [
+    "39",
+    "40"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "In case where the delay is attributable to the NBFC, it shall compensate the borrower at the rate of ₹5,000 for each day of delay."
+  },
+  {
+   "title": "Use one assaying procedure across all branches",
+   "plain": "Assay gold and silver the same way in every branch, and publish how weight and value are worked out.",
+   "paras": [
+    "44",
+    "45"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "This procedure shall be adopted uniformly across all its branches for all assaying procedures."
+  },
+  {
+   "title": "Assay gold and silver in the borrower's presence",
+   "plain": "Assay the collateral with the borrower present and explain any deductions.",
+   "paras": [
+    "46"
+   ],
+   "due": "At sanction",
+   "priority": "Medium",
+   "quote": "An NBFC shall ensure presence of the borrower(s) while assaying the collateral at the time of sanctioning the loan."
+  },
+  {
+   "title": "Give the borrower an assay certificate",
+   "plain": "Prepare a certificate of purity, weight and value in duplicate and hand one copy to the borrower.",
+   "paras": [
+    "50"
+   ],
+   "due": "At sanction",
+   "priority": "Medium",
+   "quote": "One copy of the certificate or e-certificate shall be kept as part of the loan documents and the other copy shall be given to the borrower under her / his acknowledgement."
+  },
+  {
+   "title": "Store gold and silver only in branches with safe vaults",
+   "plain": "Handle collateral only in the NBFC's own staffed branches with proper vaults.",
+   "paras": [
+    "53",
+    "54"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "An NBFC shall store the collateral only in its branches which are manned by its employees and having safe deposit vaults fit for storing gold and silver."
+  },
+  {
+   "title": "Carry out surprise checks on pledged gold and silver",
+   "plain": "Make periodic surprise checks part of internal audit and keep a record.",
+   "paras": [
+    "57"
+   ],
+   "due": "Periodically",
+   "priority": "Medium",
+   "quote": "As part of internal audit, an NBFC shall carry out periodic surprise verification of the gold and silver collateral pledged with it and shall maintain a record thereof."
+  },
+  {
+   "title": "Return pledged gold and silver within seven working days",
+   "plain": "Release collateral the same day if possible, and in any case within seven working days of full repayment.",
+   "paras": [
+    "58"
+   ],
+   "due": "Within seven working days",
+   "priority": "High",
+   "quote": "An NBFC shall release or return the pledged eligible collateral held as security to the borrower(s)/ legal heir(s) on the same day but in any case, not exceeding a maximum period of seven working days upon full repayment or settlement of the loan."
+  },
+  {
+   "title": "Give notice before auctioning gold or silver",
+   "plain": "Give the borrower adequate notice to repay, and advertise the auction in two newspapers.",
+   "paras": [
+    "60",
+    "61"
+   ],
+   "due": "Before auction",
+   "priority": "High",
+   "quote": "An NBFC shall give adequate notice to the borrower(s)/ legal heir(s), as applicable, through available means of communication to repay or settle the loan dues prior to initiating the auction procedure."
+  },
+  {
+   "title": "Set the auction reserve price at no less than 90 per cent of value",
+   "plain": "Use a reserve of at least 90 per cent of current value, or 85 per cent after two failed auctions.",
+   "paras": [
+    "63"
+   ],
+   "due": "At auction",
+   "priority": "High",
+   "quote": "An NBFC shall declare a reserve price for the gold and silver collateral at the time of auction, which shall not be less than 90 per cent of its current value."
+  },
+  {
+   "title": "Do not bid in the NBFC's own gold auctions",
+   "plain": "Neither the NBFC nor its related parties may take part in its auctions.",
+   "paras": [
+    "65"
+   ],
+   "due": "At auction",
+   "priority": "Medium",
+   "quote": "As a matter of policy, an NBFC or its related parties shall not participate in the auctions to ensure that there is no potential conflict of interest."
+  },
+  {
+   "title": "Refund auction surplus within seven working days",
+   "plain": "Give the borrower full auction details and refund any surplus within seven working days.",
+   "paras": [
+    "66"
+   ],
+   "due": "Within seven working days",
+   "priority": "High",
+   "quote": "The surplus, if any, from the auction of the gold or silver collateral, shall be refunded to the borrower(s) / legal heir(s) within a maximum period of seven working days from the date of receipt of the full auction proceeds."
+  },
+  {
+   "title": "Pay for damage to or loss of pledged gold and silver",
+   "plain": "Bear repair costs, compensate for loss, and pay ₹5,000 a day for late release caused by the NBFC.",
+   "paras": [
+    "67",
+    "68",
+    "69"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "In case of any damage to the pledged eligible collateral by an NBFC during the tenor of loan, the cost of repair shall be borne by the NBFC."
+  },
+  {
+   "title": "Report unclaimed gold and silver every six months",
+   "plain": "Treat collateral unclaimed two years after repayment as unclaimed, trace the borrowers, and report to the Board or Customer Service Committee half-yearly.",
+   "paras": [
+    "71",
+    "72"
+   ],
+   "due": "Half-yearly",
+   "priority": "Medium",
+   "quote": "A report on unclaimed gold and /or silver collateral shall be put up to the Customer Service Committee or the Board, as the case may be, at half-yearly intervals for a review."
+  },
+  {
+   "title": "Have a Board-approved Fair Practices Code for microfinance loans",
+   "plain": "Display it in branches and online, in a language borrowers understand.",
+   "paras": [
+    "76"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "A Fair Practices Code (FPC) for microfinance loans based on these directions shall be put in place by an NBFC with the approval of its Board."
+  },
+  {
+   "title": "Give microfinance borrowers a loan card",
+   "plain": "The card shows the borrower's details, pricing, terms, repayments and the grievance contact, in their language.",
+   "paras": [
+    "78",
+    "79"
+   ],
+   "due": "At disbursal",
+   "priority": "Medium",
+   "quote": "An NBFC shall provide a loan card to the borrower"
+  },
+  {
+   "title": "Charge no pre-payment fee on microfinance loans",
+   "plain": "Apply delayed payment charges only to the overdue amount.",
+   "paras": [
+    "81"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "There shall be no pre-payment charge levied on microfinance loans."
+  },
+  {
+   "title": "Display microfinance interest rates",
+   "plain": "Show the minimum, maximum and average rates in offices, leaflets and on the website.",
+   "paras": [
+    "82"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "An NBFC shall prominently display the minimum, maximum and average interest rates charged on microfinance loans in all its offices, in the literature (information booklets/ pamphlets) issued by it and details on its website."
+  },
+  {
+   "title": "Avoid harsh recovery of microfinance loans",
+   "plain": "No threats, abuse, calls before 9 am or after 6 pm, harassing relatives or publishing names.",
+   "paras": [
+    "89",
+    "91"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "An NBFC or its agent shall not engage in any harsh methods towards recovery."
+  },
+  {
+   "title": "Check the background of recovery agents",
+   "plain": "Make sure recovery agencies verify their staff, including police verification.",
+   "paras": [
+    "94"
+   ],
+   "due": "Periodically",
+   "priority": "Medium",
+   "quote": "The NBFC shall ensure that the recovery agents engaged by them carry out verification of the antecedents of its employees, which shall include police verification."
+  },
+  {
+   "title": "Tell borrowers which recovery agent will contact them",
+   "plain": "Share the agent's details at the start of recovery and list current agencies on the website.",
+   "paras": [
+    "95",
+    "96",
+    "97"
+   ],
+   "due": "Before recovery",
+   "priority": "Medium",
+   "quote": "To ensure due notice and appropriate authorisation, an NBFC shall provide the details of recovery agents to the borrower while initiating the process of recovery."
+  },
+  {
+   "title": "Do not intimidate or harass anyone while collecting debts",
+   "plain": "No threats, public humiliation, or calls before 8 am or after 7 pm, by the NBFC or its agents.",
+   "paras": [
+    "98",
+    "99",
+    "100"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "The NBFC shall strictly ensure that it or its agents do not resort to intimidation or harassment of any kind, either verbal or physical, against any person in their debt collection efforts"
+  },
+  {
+   "title": "Use only registered telemarketers",
+   "plain": "Engage only telemarketers registered with DoT and give TRAI their list and numbers.",
+   "paras": [
+    "101(1)"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "not engage telemarketers (DSAs / DMAs) who do not have any valid registration certificate from DoT, Government of India, as telemarketers"
+  },
+  {
+   "title": "Give three months' notice before closing a branch",
+   "plain": "Publish the notice in a national and a local newspaper.",
+   "paras": [
+    "102"
+   ],
+   "due": "Three months before closure",
+   "priority": "Medium",
+   "quote": "An NBFC shall give at least three months public notice prior to the date of closure of any of its branches / offices in, at least, one leading national newspaper and a leading local (covering the place of branch / office) vernacular newspaper indicating therein the purpose and arrangements being made to service the depositors, etc."
+  },
+  {
+   "title": "Round transactions to the nearest rupee",
+   "plain": "Round 50 paise and above up and ignore smaller fractions.",
+   "paras": [
+    "103"
+   ],
+   "due": "Ongoing",
+   "priority": "Low",
+   "quote": "All transactions of the NBFC, including payment of interest on deposits / charging of interest on advances, shall be rounded off to the nearest rupee"
+  },
+  {
+   "title": "Tell locker customers that RBI does not regulate lockers",
+   "plain": "Disclose that safe deposit lockers are not regulated by RBI.",
+   "paras": [
+    "104"
+   ],
+   "due": "Ongoing",
+   "priority": "Low",
+   "quote": "NBFCs offering safe deposit locker facility or intending to offer it, shall disclose to their customers that the activity is not regulated by the Reserve Bank."
+  },
+  {
+   "title": "Comply with the Supreme Court order of April 30, 2025",
+   "plain": "Take steps to follow the order in the Pragya Prasun and Amar Jain cases, as it applies.",
+   "paras": [
+    "105"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "The NBFC shall undertake appropriate measures to ensure compliance with the above Supreme Court Order, as applicable."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under sections 45JA, 45L and 45M of the Reserve Bank of India Act, 1934, so failing to follow them can lead to action under that Act. Apart from the compensation to borrowers below, they do not set out a separate penalty.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "If the NBFC is at fault for a delay in returning property documents or filing charge satisfaction beyond 30 days, it must pay the borrower ₹5,000 for each day of delay, and bear the cost of duplicates if documents are lost.",
+   "paras": [
+    "39",
+    "40"
+   ]
+  },
+  {
+   "text": "If the NBFC is at fault for a delay in returning pledged gold or silver beyond seven working days, it must pay the borrower ₹5,000 for each day of delay.",
+   "paras": [
+    "69"
+   ]
+  },
+  {
+   "text": "Penalties already incurred under the repealed instructions still stand and can be imposed as if they had not been repealed.",
+   "paras": [
+    "107"
+   ]
+  }
+ ],
+ "keepSummary": true
+}

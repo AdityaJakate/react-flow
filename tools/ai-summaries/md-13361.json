@@ -1,0 +1,374 @@
+{
+ "code": "md-13361",
+ "summary": [
+  "Banks must check every note received at the counter, back office or currency chest by machine, and never credit, return or destroy a counterfeit note.",
+  "Counterfeit notes are stamped, impounded, entered in a register, and the tenderer gets a numbered receipt.",
+  "Up to four pieces in one transaction go to the police in a monthly consolidated report; five or more go at once with a request for an FIR.",
+  "Each bank names a Nodal Bank Officer in every district and runs a Forged Note Vigilance Cell at its head office.",
+  "The cell reports to RBI every month by the 7th, reports half-yearly within a fortnight, and confirms its address details by April 15 each year; cash transactions with counterfeit notes go to FIU-IND by the 15th.",
+  "Notes of ₹100 and above must be machine-checked before they go back into circulation or into ATMs.",
+  "Notes returned by the police are kept for three years, checked half-yearly, then sent to RBI.",
+  "Failing to impound, or paying out counterfeit notes, draws the penalties in RBI's currency penalties direction and can lead to police action and suspension of a chest."
+ ],
+ "whatChanged": "Updated on September 1, 2026: a new paragraph 14 requires personal data collected under these directions to be handled under the DPDP Act, 2023.",
+ "obligations": [
+  {
+   "title": "Machine-check notes at the counter",
+   "plain": "Check every note tendered over the counter by machine, and do the same for bulk tenders at the back office or chest.",
+   "paras": [
+    "2.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Banknotes tendered over the counter shall be examined for authenticity through machines. Similarly, banknotes received directly at the back office/ Currency Chest (CC) through bulk tenders shall also be examined through machines."
+  },
+  {
+   "title": "No credit for counterfeit notes",
+   "plain": "Do not give the customer credit for any counterfeit note found in a tender.",
+   "paras": [
+    "2.2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "No credit to customer’s account shall be given for Counterfeit Notes, if any, detected in the tender received over the counter or at the back-office/ CC."
+  },
+  {
+   "title": "Never return or destroy counterfeit notes",
+   "plain": "Impound every counterfeit note found; never return it to the tenderer or destroy it.",
+   "paras": [
+    "2.3"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "In no case, the Counterfeit Notes shall be returned to the tenderer or destroyed by the bank branches."
+  },
+  {
+   "title": "Record impounded notes",
+   "plain": "Stamp each counterfeit note as impounded and record it in a separate register under authentication.",
+   "paras": [
+    "3"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Each such impounded note shall be recorded under authentication, in a separate register."
+  },
+  {
+   "title": "Give the tenderer a numbered receipt",
+   "plain": "Issue a receipt in running serial number, signed by the cashier and tenderer, even if the tenderer will not sign.",
+   "paras": [
+    "4"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The receipt, in running serial number, shall be authenticated by the cashier and tenderer."
+  },
+  {
+   "title": "Issue the receipt even without a signature",
+   "plain": "Issue the receipt even when the tenderer refuses to countersign it.",
+   "paras": [
+    "4"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The receipt shall be issued even in cases where the tenderer is unwilling to countersign it."
+  },
+  {
+   "title": "Display the receipt notice",
+   "plain": "Put up a notice at branches telling the public about the receipt.",
+   "paras": [
+    "4"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Notice to this effect shall be displayed prominently at the offices/ branches for information of the public."
+  },
+  {
+   "title": "Report small cases to police monthly",
+   "plain": "For up to four pieces in one transaction, the Nodal Bank Officer sends a consolidated monthly report and the notes to the police at month end.",
+   "paras": [
+    "5.1"
+   ],
+   "due": "End of each month",
+   "priority": "High",
+   "quote": "For cases of detection of Counterfeit Notes up to four (04) pieces in a single transaction, a consolidated report in the prescribed format"
+  },
+  {
+   "title": "File an FIR for five or more pieces",
+   "plain": "For five or more pieces in one transaction, send the notes to the police at once and request an FIR.",
+   "paras": [
+    "5.2"
+   ],
+   "due": "Immediately",
+   "priority": "High",
+   "quote": "For cases of detection of Counterfeit Notes of five (05) or more pieces in a single transaction, the Counterfeit Notes shall be forwarded immediately by the Nodal Bank Officer to the local police authorities or the Nodal Police Station for investigation by filing FIR in the prescribed format"
+  },
+  {
+   "title": "Copy reports to the vigilance cell",
+   "plain": "Send a copy of each monthly report or FIR to the bank's Forged Note Vigilance Cell at head office.",
+   "paras": [
+    "5.3"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A copy of the monthly consolidated report/ FIR shall be sent by the bank branches/ CCs to the Forged Note Vigilance (FNV) Cell constituted at the Head Office of the bank."
+  },
+  {
+   "title": "Get police acknowledgement",
+   "plain": "Get and keep the police acknowledgement for every note sent, including notes sent by insured post.",
+   "paras": [
+    "5.4"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Acknowledgement of the police authorities concerned has to be obtained for note/s forwarded to them (both for consolidated monthly statement and for filing of FIR)."
+  },
+  {
+   "title": "Keep CCTV on counters",
+   "plain": "Cover the banking hall and counters with CCTV and keep recordings as internal policy says.",
+   "paras": [
+    "5.5"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "banks are advised to cover the banking hall/ area and counters under CCTV surveillance and preserve the recording as per their internal policy."
+  },
+  {
+   "title": "Watch detection trends",
+   "plain": "Monitor detection patterns and report suspicious trends to RBI or the police at once.",
+   "paras": [
+    "5.6"
+   ],
+   "due": "Immediately",
+   "priority": "Medium",
+   "quote": "Banks shall also monitor the patterns/ trends of such detection and suspicious trends/ patterns and bring them to the notice of RBI/ police authorities immediately."
+  },
+  {
+   "title": "Name a Nodal Bank Officer per district",
+   "plain": "Designate a Nodal Bank Officer in each district and tell RBI and the police; route all police reporting through this officer.",
+   "paras": [
+    "6"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Each bank shall designate a Nodal Bank Officer, district-wise, to serve as the contact point for all Counterfeit Note detection related activities and notify the same to the concerned Issue Office of the RBI and police authorities."
+  },
+  {
+   "title": "Machine-process notes before reissue",
+   "plain": "Do not recirculate notes of ₹100 and above until they are machine-checked, at every branch whatever its cash volume.",
+   "paras": [
+    "7.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The banks shall re-align their cash management in such a manner so as to ensure that banknotes in the denominations of ₹100 and above are not put into re-circulation without the notes being machine processed for authenticity."
+  },
+  {
+   "title": "Check notes before loading ATMs",
+   "plain": "Put safeguards in place before loading ATMs so no counterfeit note is dispensed.",
+   "paras": [
+    "7.2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "it is imperative to put in place adequate safeguards/ checks before loading ATMs with notes."
+  },
+  {
+   "title": "Equip branches with detection devices",
+   "plain": "Equip branches and back offices with UV lamps or sorting machines, and chests with verification and sorting machines used to full capacity.",
+   "paras": [
+    "8.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "all bank branches/ identified back offices shall be equipped with ultra-violet lamps/ Note Sorting/ Authentication Machines."
+  },
+  {
+   "title": "Keep a daily sorting machine record",
+   "plain": "Keep a daily record of notes processed through sorting machines, including counterfeits found.",
+   "paras": [
+    "8.2"
+   ],
+   "due": "Daily",
+   "priority": "Medium",
+   "quote": "The banks shall maintain a daily record of the notes processed through the Note Sorting Machines, including the number of counterfeits detected."
+  },
+  {
+   "title": "Give the public counting machines",
+   "plain": "Provide note counting machines with dual display at counters for public use.",
+   "paras": [
+    "8.3"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The banks shall also provide note counting machines (with dual display facility) for public use at the counters."
+  },
+  {
+   "title": "Set up a Forged Note Vigilance Cell",
+   "plain": "Set up a vigilance cell at head office to spread instructions, compile data, report and follow up with police.",
+   "paras": [
+    "9.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Each bank shall establish at its Head Office, a Forged Note Vigilance (FNV) Cell"
+  },
+  {
+   "title": "Share data with the CVO",
+   "plain": "The cell shares its data with the Chief Vigilance Officer and reports all counter acceptance or issue of counterfeit notes.",
+   "paras": [
+    "9.1"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "ii. Sharing of the information thus compiled with bank’s Chief Vigilance Officer (CVO) and report to him/ her all cases of acceptance/ issue of Counterfeit Notes over the counters."
+  },
+  {
+   "title": "Run surprise checks at chests",
+   "plain": "The cell makes surprise checks at chests where shortages or counterfeit notes are found.",
+   "paras": [
+    "9.1"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "iii. Conducting periodic surprise checks at CCs where shortages/ defective/ Counterfeit Notes, etc., are detected."
+  },
+  {
+   "title": "Feed only checked notes to ATMs",
+   "plain": "The cell makes sure only sorted, machine-checked notes go into ATMs or over the counter.",
+   "paras": [
+    "9.1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "v. Ensuring that only properly sorted and machine examined banknotes are fed into the ATMs/ issued over the counters by putting in place adequate safeguards, including surprise checks, both during the processing and transit of notes."
+  },
+  {
+   "title": "Send the half-yearly cell report",
+   "plain": "Email a status report for each half year ending March and September to the RBI Issue Office within a fortnight.",
+   "paras": [
+    "9.2"
+   ],
+   "due": "Within 15 days of end of March and September",
+   "priority": "High",
+   "quote": "FNV Cell shall submit a status report on a half-yearly basis (as at the end of March and September every year), as prescribed in format"
+  },
+  {
+   "title": "Update cell address details yearly",
+   "plain": "Email the cell's particulars to the RBI Issue Office by April 15 each year.",
+   "paras": [
+    "9.3"
+   ],
+   "due": "By April 15 each year",
+   "priority": "Medium",
+   "quote": "In order to update the record of the addresses of the FNV Cells, the bank shall furnish the particulars, in the prescribed format"
+  },
+  {
+   "title": "Report monthly data to RBI",
+   "plain": "The cell compiles counterfeit data from all branches and chests and reports it to RBI by the 7th of the next month, sending a nil report when none.",
+   "paras": [
+    "10.1"
+   ],
+   "due": "By the 7th of the following month",
+   "priority": "High",
+   "quote": "Data on Counterfeit Notes detected by all branches and CCs of the bank shall be compiled and reported by FNV Cell of the concerned bank to the Issue Office of RBI under whose jurisdiction the FNV Cell is functional."
+  },
+  {
+   "title": "Send a nil report",
+   "plain": "Send a nil report for any month with no counterfeit notes found.",
+   "paras": [
+    "10.1"
+   ],
+   "due": "By the 7th of the following month",
+   "priority": "Medium",
+   "quote": "In case, no Counterfeit Note has been detected during the month, a “Nil” report shall be sent."
+  },
+  {
+   "title": "Report to FIU-IND and NCRB",
+   "plain": "The Principal Officer reports cash transactions with counterfeit notes to FIU-IND by the 15th of next month, and data is uploaded to NCRB.",
+   "paras": [
+    "10.2"
+   ],
+   "due": "By the 15th of the following month",
+   "priority": "High",
+   "quote": "Principal Officers of banks shall report information on cash transactions where Counterfeit Notes have been detected to FIU-IND, by the 15th day of the succeeding month, by uploading the information on the FINnet Portal."
+  },
+  {
+   "title": "Keep notes returned by police safe",
+   "plain": "Keep counterfeit notes returned by police or courts in safe custody, with branch and head office records.",
+   "paras": [
+    "12.1"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Counterfeit Notes received back from the police authorities/ courts shall be carefully preserved in the safe custody of the bank and a record thereof be maintained by the branch/ CC concerned."
+  },
+  {
+   "title": "Verify and keep them for three years",
+   "plain": "Verify these notes every half year and keep them three years, or three years after a court case ends.",
+   "paras": [
+    "12.2",
+    "12.3"
+   ],
+   "due": "Half-yearly on March 31 and September 30",
+   "priority": "Medium",
+   "quote": "They shall be preserved for a period of three years from the date of receipt from the police authorities."
+  },
+  {
+   "title": "Send them to RBI afterwards",
+   "plain": "After the keeping period, send the notes to the RBI Issue Office with full case details.",
+   "paras": [
+    "12.4"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "After the preservation period, such notes shall be sent to the concerned Issue Office of RBI under whose jurisdiction the branch/ CC is functioning, with full details of the case."
+  },
+  {
+   "title": "Train cash staff",
+   "plain": "Train all cash handling staff on banknote security features and on detecting, impounding and reporting counterfeits.",
+   "paras": [
+    "13.1",
+    "13.3"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "These trainings shall cover detection, impounding and reporting of Counterfeit Notes."
+  },
+  {
+   "title": "Protect personal data",
+   "plain": "Handle personal data collected under these directions as the DPDP Act, 2023 and its rules require.",
+   "paras": [
+    "14.2"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "banks shall ensure that such data is processed in accordance with the applicable provisions of the DPDP Act, 2023, and the rules framed thereunder."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "Failing to impound a counterfeit note found at the bank is treated as wilful involvement in circulating counterfeit notes, and a penalty is imposed.",
+   "paras": [
+    "2.3"
+   ]
+  },
+  {
+   "text": "Counterfeit notes dispensed from an ATM are treated as an attempt by the bank to circulate them. This also applies to White Label ATM operators.",
+   "paras": [
+    "7.2"
+   ]
+  },
+  {
+   "text": "Counterfeit notes found in chest remittances can be treated as wilful involvement of the chest branch and may lead to a police investigation and suspension of the chest.",
+   "paras": [
+    "7.3"
+   ]
+  },
+  {
+   "text": "Counterfeit notes found in soiled note remittances or chest balances during RBI inspection or audit, in ATM payouts or at the counter, or not impounded, attract the penalties in RBI's Master Direction on incentives and penalties for currency distribution, exchange and chest reporting.",
+   "paras": [
+    "11"
+   ]
+  }
+ ]
+}

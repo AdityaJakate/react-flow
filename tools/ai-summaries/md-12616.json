@@ -1,0 +1,194 @@
+{
+ "code": "md-12616",
+ "summary": [
+  "These directions set the rules for Bharat Bill Payment System (BBPS), the shared platform for paying bills, from April 01, 2024.",
+  "NPCI Bharat BillPay Limited (NBBL) runs BBPS, sets its rules and standards, and guarantees settlement of transactions routed through it.",
+  "Banks and authorised non-bank payment aggregators can join as operating units without separate authorisation, but must tell RBI first.",
+  "Biller operating units onboard billers with due diligence, and customer operating units give customers access to every biller and a way to raise disputes.",
+  "Non-bank operating units must keep a separate escrow account for BBPS money, and all participants must use NBBL's central complaint system.",
+  "Anyone other than a biller running a bill payment system outside BBPS needs its own authorisation under the PSS Act."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Get authorisation for bill payment systems outside BBPS",
+   "plain": "A non-biller running a bill payment system outside BBPS needs authorisation under the PSS Act.",
+   "paras": [
+    "3(ii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Any entity, other than a biller, operating a system for payment of bills outside the scope of BBPS is a ‘payment system’ under Section 2(1)(i) of PSS Act 2007 and will require authorisation as per Chapter III of the Act to undertake the activity."
+  },
+  {
+   "title": "Tell RBI before starting as an operating unit",
+   "plain": "Banks and non-bank payment aggregators must inform RBI's payments department before they start.",
+   "paras": [
+    "5(b)"
+   ],
+   "due": "Before starting operations",
+   "priority": "High",
+   "quote": "They shall intimate DPSS, RBI, Central Office before commencing operations."
+  },
+  {
+   "title": "Set participation rules and technical standards",
+   "plain": "NBBL sets the rules for joining and running BBPS and its technical standards.",
+   "paras": [
+    "6(a)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Setting the rules and regulations governing participation criteria and system operations"
+  },
+  {
+   "title": "Guarantee settlement of BBPS transactions",
+   "plain": "NBBL must guarantee settlement of every transaction routed through it.",
+   "paras": [
+    "6(a)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Providing guaranteed settlement of all transactions routed through NBBL"
+  },
+  {
+   "title": "Give every transaction a BBPS reference number",
+   "plain": "NBBL must make sure each transaction carries a BBPS reference number from the start.",
+   "paras": [
+    "6(a)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Ensuring that all transactions have BBPS reference number from the payment initiation stage"
+  },
+  {
+   "title": "Keep money out of technology providers",
+   "plain": "NBBL must make sure no BBPS money passes through a technology service provider.",
+   "paras": [
+    "6(a)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Ensuring no funds in the system flow through any TSP"
+  },
+  {
+   "title": "Apply NBBL's extra checks for some billers",
+   "plain": "Biller operating units must follow any extra due diligence NBBL sets for certain biller types.",
+   "paras": [
+    "6(b)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Ensuring compliance to additional due diligence requirements which may be prescribed by NBBL for specific biller categories"
+  },
+  {
+   "title": "Check billers onboarded through aggregators",
+   "plain": "Biller operating units must do due diligence on billers that come through biller aggregators.",
+   "paras": [
+    "6(b)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Ensuring due diligence of the billers onboarded through biller aggregators."
+  },
+  {
+   "title": "Give customers access to all billers",
+   "plain": "Customer operating units must let customers, including those of their agents, pay any biller on BBPS.",
+   "paras": [
+    "6(c)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Ensuring customers (including customers of their agent institutions) have access to all billers onboarded on BBPS"
+  },
+  {
+   "title": "Give customers a way to raise disputes",
+   "plain": "Customer operating units must provide a system for raising disputes.",
+   "paras": [
+    "6(c)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Providing a system for raising disputes"
+  },
+  {
+   "title": "Take responsibility for agent institutions",
+   "plain": "Customer operating units answer for what their agent institutions do under their agreements.",
+   "paras": [
+    "6(c)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Taking responsibility for the activities of its agent institutions, for which they have entered into agreement with the COU."
+  },
+  {
+   "title": "Open a separate BBPS escrow account",
+   "plain": "Non-bank operating units must open an escrow account with a scheduled bank only for BBPS transactions.",
+   "paras": [
+    "7(i)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A non-bank BBPOU shall open an escrow account with a Scheduled Commercial Bank exclusively for BBPS transactions."
+  },
+  {
+   "title": "Follow escrow rules for BBPS",
+   "plain": "Allow only the listed credits and debits in the escrow account and follow the payment aggregator escrow rules.",
+   "paras": [
+    "7(iii)",
+    "7(iv)",
+    "7(v)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "shall be applicable for BBPS Escrow Account."
+  },
+  {
+   "title": "Set up a central dispute framework",
+   "plain": "NBBL must run a central end-to-end complaint system in line with RBI's online dispute resolution rules.",
+   "paras": [
+    "8(i)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "NBBL shall put in place a dispute resolution framework for centralised end-to-end complaint management"
+  },
+  {
+   "title": "Join NBBL's central complaint system",
+   "plain": "All operating units must connect to the central system so customers and billers can raise and resolve disputes.",
+   "paras": [
+    "8(ii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "All participating COUs and BOUs shall be integrated to the centralised system and enable the customers and billers to raise and resolve disputes in accordance with the dispute resolution framework of NBBL."
+  },
+  {
+   "title": "Use the BBPS reference number for disputes",
+   "plain": "Track each dispute with the BBPS reference number made when the payment started.",
+   "paras": [
+    "8(ii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "BBPS reference number generated while initiating the transaction shall be used for this purpose."
+  },
+  {
+   "title": "Handle failed transactions on time",
+   "plain": "Resolve failed transactions within RBI's turnaround times and pay compensation where due.",
+   "paras": [
+    "8(iii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "COUs and BOUs shall ensure that failed transactions are dealt with in accordance with the timelines"
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under section 18 read with section 10(2) of the Payment and Settlement Systems Act, 2007, so failing to follow them can lead to action under that Act. They do not set out a separate penalty.",
+   "paras": [
+    "Introduction"
+   ]
+  }
+ ]
+}

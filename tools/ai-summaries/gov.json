@@ -1,0 +1,284 @@
+{
+ "code": "gov",
+ "summary": [
+  "These directions set governance rules for NBFCs: who sits on the Board, which committees they need, and how senior staff are appointed and paid.",
+  "Base Layer NBFCs follow Chapter III, Middle Layer NBFCs Chapters II to IV, and Upper Layer NBFCs Chapters II to V.",
+  "Every NBFC needs a director with bank or NBFC experience and a Risk Management Committee, and needs RBI's prior permission before more than 30 per cent of its directors change.",
+  "Middle and Upper Layer NBFCs check that directors are fit and proper, form audit and nomination committees, appoint a Chief Compliance Officer, and set a compensation policy with malus and clawback.",
+  "NBFCs with assets over ₹5,000 crore appoint an independent Chief Risk Officer.",
+  "Upper Layer NBFCs must list within three years of being placed in that layer, unless fully owned and controlled by Government."
+ ],
+ "whatChanged": "Updated as on June 24, 2026: the rule that Upper Layer NBFCs must list within three years no longer applies to those fully owned and controlled by Government.",
+ "obligations": [
+  {
+   "title": "Have Board-approved governance policies",
+   "plain": "Middle and Upper Layer NBFCs keep policies on fit and proper directors, the compliance officer's role, compensation and Board reviews.",
+   "paras": [
+    "7(3)"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "a compensation policy to address issues arising out of excessive risk taking caused by misaligned compensation packages, as detailed in paragraph 29 of these Directions"
+  },
+  {
+   "title": "Have a director with bank or NBFC experience",
+   "plain": "At least one director must have worked in a bank or an NBFC.",
+   "paras": [
+    "8"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "At least one of the directors of an NBFC shall have relevant experience of having worked in a bank or an NBFC."
+  },
+  {
+   "title": "Get RBI approval before a major change in directors",
+   "plain": "Seek RBI's prior written permission through the PRAVAAH portal if more than 30 per cent of directors, other than independent directors, would change.",
+   "paras": [
+    "10",
+    "11"
+   ],
+   "due": "Before the change",
+   "priority": "High",
+   "quote": "An NBFC shall obtain prior written permission of RBI for any change in the management of the NBFC, which would result in change in more than 30 percent of the directors, excluding independent directors."
+  },
+  {
+   "title": "Inform RBI of every change in directors or management",
+   "plain": "Keep RBI, or NHB for housing finance companies, informed of all director and management changes.",
+   "paras": [
+    "10"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "NBFCs shall continue to inform RBI (NHB in case of HFCs) regarding any change in their directors / management."
+  },
+  {
+   "title": "Have a fit and proper policy for directors",
+   "plain": "Check directors at appointment and on a continuing basis, with ongoing due diligence.",
+   "paras": [
+    "12"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "An NBFC shall put in place a policy with the approval of its Board of Directors for ascertaining the 'fit and proper' status of the directors at the time of appointment, and on a continuing basis."
+  },
+  {
+   "title": "Collect director declarations and deeds of covenant",
+   "plain": "Get a declaration before appointment, have the nomination committee review it, take a yearly update as on March 31, and have directors sign the deed of covenants.",
+   "paras": [
+    "13"
+   ],
+   "due": "Annually",
+   "priority": "High",
+   "quote": "obtain annually, as on March 31, a simple declaration from the Directors that the information already provided has not undergone change and where there is any change, ensure that requisite details are furnished by them forthwith"
+  },
+  {
+   "title": "Send RBI a quarterly statement on director changes",
+   "plain": "File within 15 days of each quarter with the MD or CEO's fit and proper certificate, and have the March statement certified by auditors.",
+   "paras": [
+    "14"
+   ],
+   "due": "Quarterly",
+   "priority": "High",
+   "quote": "the statement reaches the Regional Office of the Department of Supervision of RBI (NHB in case of HFCs) where the company is registered, within 15 days of the close of the respective quarter"
+  },
+  {
+   "title": "Report risk management and governance progress to the Board",
+   "plain": "Present progress on risk management and corporate governance at intervals the Board sets.",
+   "paras": [
+    "15"
+   ],
+   "due": "Periodically",
+   "priority": "Medium",
+   "quote": "progress made in putting in place a progressive risk management system and risk management policy and strategy followed by the NBFC"
+  },
+  {
+   "title": "Form an Audit Committee of at least three directors",
+   "plain": "The committee has the powers of section 177 of the Companies Act, 2013.",
+   "paras": [
+    "17(1)"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "An NBFC shall constitute an Audit Committee, consisting of not less than three members of its Board of Directors."
+  },
+  {
+   "title": "Have the Audit Committee run an information systems audit",
+   "plain": "The audit follows the periodicity in the outsourcing directions.",
+   "paras": [
+    "17(2)"
+   ],
+   "due": "Periodically",
+   "priority": "Medium",
+   "quote": "to assess operational risks faced by the NBFC."
+  },
+  {
+   "title": "Form a Nomination and Remuneration Committee",
+   "plain": "Government-owned NBFCs form a Nomination Committee instead.",
+   "paras": [
+    "18"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "An NBFC shall form a Nomination and Remuneration Committee (NRC) which shall have the constitution, powers, functions and duties as laid down in Section 178 of the Companies Act, 2013."
+  },
+  {
+   "title": "Appoint a Chief Risk Officer if assets exceed Rs 5,000 crore",
+   "plain": "The officer must be senior and qualified in risk management.",
+   "paras": [
+    "19",
+    "20"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "An NBFC with an asset size of more than ₹5,000 crore shall appoint a Chief Risk Officer (CRO) with clearly specified role and responsibilities."
+  },
+  {
+   "title": "Keep the Chief Risk Officer independent",
+   "plain": "Direct reporting to the MD and CEO or risk committee, quarterly meetings without the MD and CEO, no business targets and no other role.",
+   "paras": [
+    "21"
+   ],
+   "due": "Quarterly",
+   "priority": "High",
+   "quote": "in case the CRO reports to the MD&CEO, the RMC / Board shall meet the CRO without the presence of the MD&CEO, at least on a quarterly basis"
+  },
+  {
+   "title": "Appoint the Chief Risk Officer for a fixed tenure",
+   "plain": "Remove or transfer the officer early only with Board approval, and report it to RBI and, if listed, to the stock exchanges.",
+   "paras": [
+    "22"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "The CRO of an NBFC shall be appointed for a fixed tenure with the approval of the Board and may be transferred / removed from their post before completion of the tenure only with the approval of the Board."
+  },
+  {
+   "title": "Have the Chief Risk Officer vet all credit products",
+   "plain": "The officer only advises on credit proposals unless part of a sanction committee with voting power.",
+   "paras": [
+    "23",
+    "24"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "All credit products (retail or wholesale) of an NBFC shall be vetted by its CRO from the angle of inherent and control risks."
+  },
+  {
+   "title": "Set a Board policy on the Chief Compliance Officer's role",
+   "plain": "Write down the role and responsibilities of the compliance officer.",
+   "paras": [
+    "25(2)"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "put in place a Board approved policy laying down the role and responsibilities of the CCO with the objective of promoting better compliance culture in the organization."
+  },
+  {
+   "title": "Stop key managers holding office in other mid or upper layer NBFCs",
+   "plain": "Directorships in subsidiaries and Base Layer NBFCs are allowed.",
+   "paras": [
+    "26"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "Except for directorship in a subsidiary, Key Managerial Personnel (KMP) of an NBFC shall not hold any office (including directorships) in any other NBFC-ML or NBFC-UL."
+  },
+  {
+   "title": "Limit independent directors to three mid or upper layer NBFC boards",
+   "plain": "Make sure their other board seats cause no conflict.",
+   "paras": [
+    "27",
+    "28"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "an independent director shall not be on the Board of more than three NBFCs (NBFCs-ML or NBFCs-UL) at the same time."
+  },
+  {
+   "title": "Adopt a compensation policy with malus and clawback",
+   "plain": "Cover fixed and variable pay and have the nomination committee oversee it. Government-owned NBFCs are exempt.",
+   "paras": [
+    "29",
+    "30"
+   ],
+   "due": "Ongoing",
+   "priority": "High",
+   "quote": "An NBFC shall put in place and adhere to a Board-approved compensation policy to address issues arising out of excessive risk taking caused by misaligned compensation packages."
+  },
+  {
+   "title": "Set up a whistle blower mechanism",
+   "plain": "Let directors and employees report genuine concerns.",
+   "paras": [
+    "38"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "An NBFC shall formulate a whistle blower mechanism for its directors and employees to report genuine concerns."
+  },
+  {
+   "title": "Ensure good governance in subsidiaries",
+   "plain": "The Board oversees governance practices in subsidiaries.",
+   "paras": [
+    "39"
+   ],
+   "due": "Ongoing",
+   "priority": "Low",
+   "quote": "The Board of an NBFC shall ensure good corporate governance practices in the subsidiaries of the NBFC."
+  },
+  {
+   "title": "Publish internal corporate governance guidelines",
+   "plain": "Frame Board-approved guidelines and put them on the website.",
+   "paras": [
+    "40"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "An NBFC shall frame internal guidelines on corporate governance with the approval of its Board of Directors, enhancing the scope of these Directions but without sacrificing the spirit underlying the provisions of this Chapter and it shall be published on the company's website, if any, for the information of various stakeholders."
+  },
+  {
+   "title": "Keep the right mix of skills on an Upper Layer Board",
+   "plain": "Upper Layer NBFCs need varied qualifications and expertise suited to their business.",
+   "paras": [
+    "41"
+   ],
+   "due": "Ongoing",
+   "priority": "Medium",
+   "quote": "Specific expertise of Board members shall be a prerequisite, depending on the type of business pursued by the NBFC."
+  },
+  {
+   "title": "Report early exit of an independent director",
+   "plain": "Upper Layer NBFCs tell the supervisors if an independent director is removed or resigns early.",
+   "paras": [
+    "42"
+   ],
+   "due": "Immediately",
+   "priority": "Medium",
+   "quote": "An NBFC shall be required to report to the supervisors in case any Independent Director is removed / resigns before completion of his normal tenure."
+  },
+  {
+   "title": "List within three years of entering the Upper Layer",
+   "plain": "Follow listed-company disclosures even before listing. Fully Government-owned NBFCs are exempt.",
+   "paras": [
+    "43"
+   ],
+   "due": "Within three years",
+   "priority": "High",
+   "quote": "An NBFC-UL shall be mandatorily listed within three years of its identification by RBI in the Upper Layer."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "These directions are issued under sections 45JA, 45K, 45L and 45M of the Reserve Bank of India Act, 1934, the National Housing Bank Act, 1987 and the Factoring Regulation Act, 2011, so failing to follow them can lead to action under those laws. They do not set out a separate penalty.",
+   "paras": [
+    "Introduction"
+   ]
+  },
+  {
+   "text": "Penalties already incurred under the repealed instructions still stand and can be imposed as if they had not been repealed.",
+   "paras": [
+    "45"
+   ]
+  }
+ ],
+ "keepSummary": true
+}

@@ -1,0 +1,337 @@
+{
+ "code": "md-13443",
+ "summary": [
+  "These directions cover how agency banks are appointed to handle Central and State Government business, how RBI pays them agency commission, and how RBI oversees that work. They came into force on April 30, 2026.",
+  "A bank becomes an agency bank only after an agreement with RBI, and must not be under Prompt Corrective Action or a moratorium when it applies.",
+  "Commission is paid on government receipts and most payments, at ₹40 per physical receipt, ₹12 per e-mode receipt, ₹80 per pension payment and 7 paise per ₹100 for other payments.",
+  "Prefunded schemes, the bank's own taxes, bank guarantees, Gold Monetisation Scheme and other listed items earn no commission.",
+  "Claims must be accurate, in the set format with certificates, and filed within 60 days of the quarter end; one challan counts as one transaction.",
+  "Tax luggage files must be uploaded to RBI by 6 PM on all days except global holidays.",
+  "Wrong commission claims draw penal interest at Bank Rate plus 2 per cent, and RBI inspects government business, with major findings to be answered within 30 days."
+ ],
+ "whatChanged": null,
+ "obligations": [
+  {
+   "title": "Sign an agreement to become an agency bank",
+   "plain": "An eligible bank handles government business only after being appointed under an agreement with RBI.",
+   "paras": [
+    "7"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Any eligible bank which intends to handle Government business will be appointed as an AB upon execution of an agreement with RBI."
+  },
+  {
+   "title": "Not be under PCA or moratorium when applying",
+   "plain": "Approval needs the bank to be outside the PCA framework and any moratorium when it applies or signs.",
+   "paras": [
+    "7.3"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "the applicant bank is placed under neither Prompt Corrective Action (PCA) framework nor moratorium at the time of making the application/signing of the agreement with RBI."
+  },
+  {
+   "title": "Follow government instructions directly",
+   "plain": "Comply with government instructions without waiting for RBI, and raise queries with the government or RBI as relevant.",
+   "paras": [
+    "11"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "All ABs shall scrupulously comply with the instructions issued by Government (Central as well as States), without waiting for any further instructions from RBI."
+  },
+  {
+   "title": "Claim commission on stamp duty only without charges",
+   "plain": "Claim commission on stamp duty collection only if you charge the public nothing and get no state remuneration.",
+   "paras": [
+    "13",
+    "14"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "provided the ABs do not collect any charges from the public or receive remuneration from the SG for conduct of this work."
+  },
+  {
+   "title": "Do not claim on ineligible items",
+   "plain": "Do not claim commission on items such as your own taxes, bank guarantees, prefunded schemes or Gold Monetisation Scheme.",
+   "paras": [
+    "15",
+    "16"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "ABs shall meticulously follow the instructions issued by RBI from time-to-time regarding transactions which are not eligible for agency commission."
+  },
+  {
+   "title": "Show own tax payments separately",
+   "plain": "Show the bank's own tax payments separately in the scrolls.",
+   "paras": [
+    "15(i)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "should indicate the same separately in the scrolls"
+  },
+  {
+   "title": "Report small savings transactions daily to CAS",
+   "plain": "Report all small savings scheme transactions directly to CAS every day and follow each scheme's rules.",
+   "paras": [
+    "17"
+   ],
+   "due": "Daily",
+   "priority": "High",
+   "quote": "The ABs shall observe the rules and regulations of the respective schemes."
+  },
+  {
+   "title": "Upload tax luggage files by 6 PM",
+   "plain": "Upload GST, customs and direct tax luggage files to RBI by 1800 hours on all days except global holidays.",
+   "paras": [
+    "18"
+   ],
+   "due": "Daily by 6 PM",
+   "priority": "High",
+   "quote": "No extension in cut-off time beyond 1800 hours will be allowed for uploading of these luggage files in QPX/ e-Kuber."
+  },
+  {
+   "title": "Report late state transactions separately",
+   "plain": "State transactions reported after the 4th of the next month go in a separate statement confirmed by the state.",
+   "paras": [
+    "19"
+   ],
+   "due": "By the 4th of next month",
+   "priority": "Medium",
+   "quote": "The date of monthly balance transfer for SG transactions is fifth of the succeeding month."
+  },
+  {
+   "title": "Get approval for central transactions over 90 days old",
+   "plain": "For central transactions reported more than 90 days late, get the ministry's prior approval and submit it to RBI.",
+   "paras": [
+    "20"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "ABs must obtain prior approval from the respective Ministry/Department and submit the same to RBI separately at the time of reporting such transactions for settlement."
+  },
+  {
+   "title": "Report Gold Monetisation transactions daily",
+   "plain": "Report Gold Monetisation Scheme transactions daily through the CAS government account.",
+   "paras": [
+    "21"
+   ],
+   "due": "Daily",
+   "priority": "Medium",
+   "quote": "ABs shall report the GMS transactions, i.e., receipt, payment, penalty, interest, commission for mobilisation, handling charges, etc., directly through the Government account maintained for the purpose at CAS, on a daily basis"
+  },
+  {
+   "title": "Pay MLTGD interest on due dates",
+   "plain": "Pay interest to medium and long term government deposit holders on due dates, then claim from government through CAS.",
+   "paras": [
+    "21"
+   ],
+   "due": "On due dates",
+   "priority": "Medium",
+   "quote": "Accordingly, banks shall make payment of interest to the depositors on the respective due dates and thereafter raise claim to Government through CAS."
+  },
+  {
+   "title": "Count one challan as one transaction",
+   "plain": "Treat a single challan, including a GST CPIN, as one transaction even if it credits several account heads.",
+   "paras": [
+    "24",
+    "25"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Therefore, records clubbed under a single challan processed successfully must be treated as a single transaction for the purpose of claiming agency commission."
+  },
+  {
+   "title": "Send claims to the right office",
+   "plain": "Submit central claims to CAS, state claims to the RBI regional office, and GST, TIN 2.0 and ICEGATE claims to Mumbai.",
+   "paras": [
+    "26"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Accordingly, all authorized ABs shall submit their agency commission claims pertaining to these receipt transactions to Mumbai RO."
+  },
+  {
+   "title": "File claims within 60 days of quarter end",
+   "plain": "File agency commission claims within 60 calendar days of the quarter's end, and explain any delay.",
+   "paras": [
+    "27"
+   ],
+   "due": "Within 60 days of quarter end",
+   "priority": "High",
+   "quote": "ABs shall furnish their claims for agency commission to RBI within 60 calendar days, from the end of the quarter in which the transactions were conducted."
+  },
+  {
+   "title": "Claim Special Deposit Scheme commission quarterly",
+   "plain": "Submit SDS commission claims to CAS every quarter.",
+   "paras": [
+    "28"
+   ],
+   "due": "Quarterly",
+   "priority": "Medium",
+   "quote": "All ABs shall submit agency commission claims related to Special Deposit Scheme (SDS) transactions to CAS on a quarterly basis."
+  },
+  {
+   "title": "Keep claims accurate and in format",
+   "plain": "Make sure each claim is accurate and in the prescribed format.",
+   "paras": [
+    "29"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "ABs shall ensure that agency commission claims are submitted in prescribed format and are accurate."
+  },
+  {
+   "title": "Attach the required certificates",
+   "plain": "Attach the bank official's and the chartered or cost accountant's certificates, plus the senior executive's no pension arrears certificate.",
+   "paras": [
+    "30",
+    "Annex 2A",
+    "Annex 2B"
+   ],
+   "due": "With each claim",
+   "priority": "High",
+   "quote": "These certificates are in addition to the usual certificate from Executive Director (ED) / Chief General Manager (CGM)-in-charge of Government business"
+  },
+  {
+   "title": "Have internal audit verify claims",
+   "plain": "Internal auditors must verify branch commission claims and confirm they are accurate.",
+   "paras": [
+    "31"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "ABs shall ensure that their internal inspectors/ auditors, during the course of their inspection/ audit, verify the agency commission claims submitted by their branches and confirm their accuracy."
+  },
+  {
+   "title": "Include GST in claims",
+   "plain": "Submit claims with applicable GST at the set rates.",
+   "paras": [
+    "32"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "ABs shall submit the agency commission claims, including applicable GST amount, as per prescribed agency commission rates, to respective ROs/ CAS as per extant instructions of RBI."
+  },
+  {
+   "title": "Claim the pension rate only for full pension work",
+   "plain": "Claim the pension rate only when the bank does all pension work, including calculation.",
+   "paras": [
+    "33"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "ABs would be eligible to claim agency commission for pension transactions at the rate prescribed for pension payment transactions only when the entire work related to disbursement of pension, including pension calculation, is attended to by them."
+  },
+  {
+   "title": "Limit pension claims to 14 a year",
+   "plain": "Claim no more than 14 commission transactions per pensioner per financial year.",
+   "paras": [
+    "34"
+   ],
+   "due": "Per financial year",
+   "priority": "High",
+   "quote": "The number of transactions eligible for agency commission should not exceed 14 per pensioner per Financial Year."
+  },
+  {
+   "title": "Share commission 75:25 when work is shared",
+   "plain": "Where two banks share the work, split the commission 75 per cent and 25 per cent.",
+   "paras": [
+    "35"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "However, wherever the work is shared between two banks the agency commission is shared between the banks in the proportion of 75%:25%."
+  },
+  {
+   "title": "Settle directly with the RBI regional office",
+   "plain": "Settle funds and commission directly with the RBI regional office, not through an aggregator bank.",
+   "paras": [
+    "36"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "All ABs should settle their agency transactions for both funds and agency commission directly with the respective RO of RBI instead of routing them through any other AB that acts as an aggregator in certain cases."
+  },
+  {
+   "title": "Claim e-stamp collections at the e-mode rate",
+   "plain": "Do not claim the physical rate for e-stamp, e-court or e-registration collections.",
+   "paras": [
+    "37"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "ABs should not claim commission for such transactions, as applicable for physical receipts, on the basis that mandate to transfer the amount to Government was submitted physically."
+  },
+  {
+   "title": "Answer major inspection points in 30 days",
+   "plain": "Send comments on major RBI inspection findings to the regional office within 30 days.",
+   "paras": [
+    "39(b)"
+   ],
+   "due": "Within 30 days",
+   "priority": "High",
+   "quote": "Comments in respect of action points marked as ‘Major’ should be submitted to the ROs of RBI, under which the branch/ office falls, within 30 days from the date of communication of the action points"
+  },
+  {
+   "title": "Fix other inspection points yourself",
+   "plain": "Fix other inspection points yourself and have internal audit check that the fixes hold.",
+   "paras": [
+    "39(c)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "For ‘Other’ action points, necessary rectification should be ensured by the bank itself."
+  },
+  {
+   "title": "Send offsite returns on government business",
+   "plain": "Report government business data in the Annex 3 and 4 formats to DGBA by email, copied to the regional office.",
+   "paras": [
+    "39(d)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "As a part of offsite monitoring of Government business, ABs should report details of their Government business"
+  },
+  {
+   "title": "Audit government business at branches",
+   "plain": "Internal or concurrent audit must check that government business follows the rules, using a checklist with at least the Annex 6 items.",
+   "paras": [
+    "40",
+    "Annex 6"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "ABs shall ensure that internal/ concurrent audit at bank branches verifies whether Government business is being conducted as per rules and regulations prescribed by Government/ RBI"
+  }
+ ],
+ "penalties": [
+  {
+   "text": "Under the agency agreement, breaking government or RBI instructions attracts a penalty, and a bank must pay penal interest at Bank Rate plus 2 per cent on any wrong agency commission claim already settled.",
+   "paras": [
+    "38"
+   ]
+  },
+  {
+   "text": "Breaking the rules of small savings schemes leads to penal action, and the bank bears any money loss that results.",
+   "paras": [
+    "17"
+   ]
+  },
+  {
+   "text": "The government can withdraw a bank's permission to handle government business after reviewing its performance.",
+   "paras": [
+    "9"
+   ]
+  },
+  {
+   "text": "Penalties and proceedings for breaches of the repealed instructions still stand.",
+   "paras": [
+    "42"
+   ]
+  }
+ ]
+}
