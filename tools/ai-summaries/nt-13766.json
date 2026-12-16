@@ -1,0 +1,136 @@
+{
+ "code": "nt-13766",
+ "summary": [
+  "RBI has amended the KYC Directions for this class of bank to set a standard procedure for handling highly suspicious transactions and accounts, such as money mule accounts and accounts linked to cyber fraud or terrorist financing.",
+  "The changes take effect on July 1, 2027, or earlier if a bank chooses to start the procedure sooner.",
+  "New definitions cover debit hold, highly suspicious accounts and transactions, money mule accounts, the Jurisdictional Police Authority and the national cybercrime reporting system (NCRP-CFCFRMS).",
+  "Banks may place a debit hold on a suspicious amount or account, must tell the customer quickly, and must decide on the customer's explanation within seven calendar days.",
+  "If the hold continues, the case goes to the police, the bank runs enhanced due diligence, and the hold is lifted on day 31 if no direction to continue arrives and the bank is satisfied.",
+  "Banks must name nodal officers for complaints, resolve them within 30 days, and keep debit hold records for five years."
+ ],
+ "whatChanged": "Replaces the money mule paragraph with a full procedure for debit holds on highly suspicious transactions and accounts, adds new definitions, and adds a five-year record-keeping rule.",
+ "obligations": [
+  {
+   "title": "Set up systems to flag highly suspicious transactions and accounts",
+   "plain": "Put in place technology or other tools that flag highly suspicious transactions and accounts using objective parameters, while keeping genuine customers from being flagged by mistake.",
+   "paras": [
+    "67(1)",
+    "4(6)"
+   ],
+   "due": "July 1, 2027",
+   "priority": "High",
+   "quote": "shall put in place suitable technological and/or other solutions to identify highly suspicious transactions and accounts, based on objective parameters, while mitigating the risk of erroneously identifying genuine transactions / accounts as highly suspicious transaction / account."
+  },
+  {
+   "title": "Place a debit hold only on a high degree of suspicion",
+   "plain": "Use a debit hold only when there is a high degree of suspicion of fraud, a scheduled offence or terrorist financing, approved at a higher level, and avoid placing holds on whole accounts mechanically.",
+   "paras": [
+    "67(2)",
+    "4(6)"
+   ],
+   "due": "July 1, 2027",
+   "priority": "High",
+   "quote": "ensure that the debit hold shall be applied based on a high degree of suspicion that the transaction or account (as the case may be), is related to an offence specified in the Schedule to the Act, or of a financial fraud, or terrorist financing, with approval at an appropriately higher level and mechanical application of hold at account level shall be avoided."
+  },
+  {
+   "title": "Tell the customer promptly when a debit hold is placed",
+   "plain": "Notify the account holder at once by digital mode, or otherwise by end of the next working day, with the reasons, how to get it removed, a contact officer, and a request for an explanation within seven calendar days.",
+   "paras": [
+    "67(3)",
+    "4(6)"
+   ],
+   "due": "July 1, 2027",
+   "priority": "High",
+   "quote": "Upon placing the debit hold, the bank shall promptly notify the account holder, if communicating through digital mode (if mobile number / email address is on record), otherwise by the End of Day (EOD) of the next working day."
+  },
+  {
+   "title": "Decide on the customer's explanation within seven days",
+   "plain": "Review the customer's explanation and either remove the hold or keep it and report to the Jurisdictional Police Authority within seven calendar days. If no explanation comes in seven days, keep the hold and report.",
+   "paras": [
+    "67(4)",
+    "4(6)"
+   ],
+   "due": "July 1, 2027",
+   "priority": "High",
+   "quote": "take a decision promptly and, in any case, not later than seven calendar days from the date of receipt of such explanation"
+  },
+  {
+   "title": "Tell the customer the decision on the debit hold",
+   "plain": "Inform the account holder whether the hold is removed or continued, at once by digital mode or otherwise by end of the next working day.",
+   "paras": [
+    "67(5)",
+    "4(6)"
+   ],
+   "due": "July 1, 2027",
+   "priority": "Medium",
+   "quote": "The bank shall promptly notify the account holder of the decision taken by it, i.e., removal of the debit hold, or the continuation of the same, if communicating through digital mode, otherwise by EOD of the next working day."
+  },
+  {
+   "title": "Carry out enhanced due diligence after reporting to police",
+   "plain": "Once a case is reported to the Jurisdictional Police Authority, run enhanced due diligence on the account.",
+   "paras": [
+    "67(6)",
+    "4(6)"
+   ],
+   "due": "July 1, 2027",
+   "priority": "High",
+   "quote": "On reporting to the Jurisdictional Police Authority, the bank shall conduct an enhanced due diligence (EDD) of the account."
+  },
+  {
+   "title": "Follow police or court directions on the account",
+   "plain": "Comply with any lawful direction from the police, a court, a tribunal or another competent authority about the account, and tell the customer what was done.",
+   "paras": [
+    "67(7)",
+    "4(6)"
+   ],
+   "due": "July 1, 2027",
+   "priority": "High",
+   "quote": "the bank shall ensure compliance to such direction(s)."
+  },
+  {
+   "title": "Lift the hold after 30 days if no direction comes",
+   "plain": "If no lawful direction to continue the hold arrives within 30 calendar days of the report, remove the hold on the 31st day when satisfied with the enhanced due diligence; otherwise keep it and apply the inoperative account rules.",
+   "paras": [
+    "67(8)",
+    "4(6)"
+   ],
+   "due": "July 1, 2027",
+   "priority": "High",
+   "quote": "Where no direction / instruction (duly issued under the relevant / appropriate statutory provisions), specifically requiring continuation of the debit hold is received from the jurisdictional police authority (or any other competent authority), within 30 calendar days from the date of reference such authority"
+  },
+  {
+   "title": "Appoint and publish nodal officers for debit hold complaints",
+   "plain": "Name nodal officers at regional, zonal or head office level for these cases and complaints, and show their name, phone, address and email on the website and in all branches.",
+   "paras": [
+    "67(9)",
+    "4(6)"
+   ],
+   "due": "July 1, 2027",
+   "priority": "Medium",
+   "quote": "Nodal Officer details (name, contact number, address, e-mail) shall be displayed prominently on the bank's website and at all branches."
+  },
+  {
+   "title": "Resolve debit hold complaints within 30 days and track them",
+   "plain": "Acknowledge complaints about action taken under the procedure on receipt, resolve them within 30 calendar days, and log and track them in an MIS.",
+   "paras": [
+    "67(9)",
+    "4(6)"
+   ],
+   "due": "July 1, 2027",
+   "priority": "Medium",
+   "quote": "Complaints shall be acknowledged on receipt and resolved within 30 calendar days."
+  },
+  {
+   "title": "Keep debit hold records for five years",
+   "plain": "Record each debit hold, including dates placed and released, reasons, and correspondence with the customer and police, and keep these records for five years from the date the hold was placed.",
+   "paras": [
+    "49(1A)",
+    "4(5)"
+   ],
+   "due": "July 1, 2027",
+   "priority": "Medium",
+   "quote": "maintain all necessary information with respect to the amounts and accounts put on debit hold, including the date of placing debit hold (on own accord or on directions of an authority competent by law to do so) and its release, reasons for the same, details of correspondence with account holder and the jurisdictional police authority for a period of five years from the date of placing the debit hold"
+  }
+ ],
+ "penalties": []
+}

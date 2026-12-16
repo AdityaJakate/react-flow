@@ -1,0 +1,68 @@
+{
+ "code": "nt-13750",
+ "summary": [
+  "RBI has amended the FEMA Export and Import of Goods and Services Regulations, 2026, with effect from October 1, 2026.",
+  "A new term, resident individual, means a person resident in India who is a natural person.",
+  "A resident individual exporting services is treated as having filed the Export Declaration Form (EDF) once they give their AD bank the payment details needed to credit their account.",
+  "Other service exporters get the same treatment when the inward remittance for the service is ₹10 lakh or less.",
+  "AD banks now enter import of services in IDPMS only where the importer is not a resident individual and the invoice or contract value is above ₹10 lakh, within five working days of receiving the details."
+ ],
+ "whatChanged": "Simplifies EDF filing for service exports by individuals and small remittances, and limits IDPMS entries for service imports to larger, non-individual cases, from October 1, 2026.",
+ "obligations": [
+  {
+   "title": "Treat a resident individual's payment details as the EDF",
+   "plain": "When a resident individual exporting services gives the AD bank the payment details to credit their account, treat the EDF as filed.",
+   "paras": [
+    "3(2)(a)",
+    "3.1"
+   ],
+   "due": "October 1, 2026",
+   "priority": "High",
+   "quote": "the exporter of services shall be deemed to have submitted the EDF when such exporter, being a resident individual, provides information required in relation to the receipt of payment for such services to the Authorised Dealer for crediting the account of the exporter."
+  },
+  {
+   "title": "Treat small service export remittances the same way",
+   "plain": "For other service exporters, treat the EDF as filed on receipt of payment details if the inward remittance is ₹10 lakh or less.",
+   "paras": [
+    "3(2)(b)",
+    "3.1"
+   ],
+   "due": "October 1, 2026",
+   "priority": "High",
+   "quote": "the exporter of services shall be deemed to have submitted the EDF when such exporter, being a person other than a resident individual, provides information required in relation to the receipt of payment for such services to the Authorised Dealer for crediting the account of the exporter if the value of the inward remittance for such service is not more than ₹10 Lakh (or its equivalent in foreign currency)."
+  },
+  {
+   "title": "Enter only larger non-individual service imports in IDPMS",
+   "plain": "AD banks enter import of services in IDPMS only for importers that are not resident individuals and where the invoice or contract value is above ₹10 lakh, within five working days.",
+   "paras": [
+    "18(1)(d)",
+    "4"
+   ],
+   "due": "October 1, 2026",
+   "priority": "High",
+   "quote": "shall enter details of import of service in IDPMS, as furnished by the importer who is a person other than a resident individual and where the invoice or the contract value is more than ₹10 Lakh (or its equivalent in foreign currency), within five working days of receipt of details"
+  },
+  {
+   "title": "Use the new definition of resident individual",
+   "plain": "Apply the new definition when deciding which relaxations apply.",
+   "paras": [
+    "2(1)(da)",
+    "2"
+   ],
+   "due": "October 1, 2026",
+   "priority": "Medium",
+   "quote": "“resident individual” means a person resident in India who is a natural person."
+  },
+  {
+   "title": "Apply the changes from October 1, 2026",
+   "plain": "The amendments apply from October 1, 2026.",
+   "paras": [
+    "1(2)"
+   ],
+   "due": "October 1, 2026",
+   "priority": "Medium",
+   "quote": "These regulations shall come into force from October 01, 2026."
+  }
+ ],
+ "penalties": []
+}
