@@ -1,0 +1,35 @@
+{
+ "code": "nt-13735",
+ "summary": [
+  "RBI has amended the capital adequacy Directions for All India Financial Institutions (AIFIs) to align with international standards.",
+  "An AIFI that is a clearing member of a qualifying central counterparty (QCCP) for its own purposes applies a 2 per cent risk weight to its trade exposure to the QCCP for OTC derivatives, exchange traded derivatives and securities financing transactions.",
+  "When the AIFI clears for clients, the same 2 per cent applies to exposure where it must reimburse a client's losses if the QCCP defaults.",
+  "The change applies from the date of issue, October 7, 2026."
+ ],
+ "whatChanged": "Sub-paragraph (a) of paragraph 77(6)(i) on clearing member exposure to a QCCP is replaced.",
+ "obligations": [
+  {
+   "title": "Apply a 2 per cent risk weight to trade exposure to a QCCP",
+   "plain": "As a clearing member of a QCCP for its own purposes, apply a 2 per cent risk weight to trade exposure for OTC derivatives, exchange traded derivatives and SFTs.",
+   "paras": [
+    "77(6)",
+    "4.1"
+   ],
+   "due": "October 7, 2026",
+   "priority": "High",
+   "quote": "Where an AIFI acts as a clearing member of a QCCP for its own purposes, a risk weight of 2 per cent shall be applied to the AIFI’s trade exposure to the QCCP in respect of OTC derivatives transactions, exchange traded derivatives transactions, and SFTs."
+  },
+  {
+   "title": "Apply 2 per cent to client clearing exposure to the QCCP",
+   "plain": "When clearing for clients, also apply 2 per cent where the AIFI must reimburse a client's losses if the QCCP defaults.",
+   "paras": [
+    "77(6)",
+    "4.1"
+   ],
+   "due": "October 7, 2026",
+   "priority": "High",
+   "quote": "Where the clearing member (AIFI) offers clearing services to clients, the 2 per cent risk weight also applies to the clearing member's (AIFI) trade exposure to the QCCP in cases where the clearing member (AIFI) is obligated to reimburse the client for any losses on such transactions in the event that the QCCP defaults."
+  }
+ ],
+ "penalties": []
+}

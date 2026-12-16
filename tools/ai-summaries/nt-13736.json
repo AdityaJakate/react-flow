@@ -1,0 +1,33 @@
+{
+ "code": "nt-13736",
+ "summary": [
+  "Scheduled banks must keep their average daily cash reserve ratio (CRR) over each reporting fortnight at or above the level RBI prescribes.",
+  "Until now, the CRR held on any single day could fall to 90 per cent of the requirement.",
+  "Because of current liquidity conditions, the daily minimum rises to 99 per cent of the requirement.",
+  "The change applies from the fortnight beginning October 16, 2026."
+ ],
+ "whatChanged": "The minimum daily CRR balance rises from 90 per cent to 99 per cent of the requirement, from the fortnight beginning October 16, 2026.",
+ "obligations": [
+  {
+   "title": "Hold at least 99 per cent of required CRR every day",
+   "plain": "From the fortnight beginning October 16, 2026, keep daily CRR balances at no less than 99 per cent of the requirement.",
+   "paras": [
+    "2"
+   ],
+   "due": "October 16, 2026",
+   "priority": "High",
+   "quote": "On a review of the current liquidity conditions, it has been decided to increase the minimum daily maintenance of the CRR from 90 per cent of the requirement to 99 per cent effective from the fortnight beginning October 16, 2026."
+  },
+  {
+   "title": "Keep the fortnightly average at or above the prescribed CRR",
+   "plain": "The average of CRR maintained daily over the reporting fortnight must not fall below the CRR RBI prescribes.",
+   "paras": [
+    "1"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "in such a manner that the average of CRR maintained daily shall not be less than the CRR prescribed by the Reserve Bank."
+  }
+ ],
+ "penalties": []
+}

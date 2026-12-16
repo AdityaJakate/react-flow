@@ -1,0 +1,55 @@
+{
+ "code": "nt-13746",
+ "summary": [
+  "The Delhi government has re-organised its districts: three new districts, Old Delhi, Central North and Outer North, have been formed, and Shahdara district no longer exists.",
+  "Canara Bank is the Lead Bank for Old Delhi, State Bank of India for Central North and Punjab National Bank for Outer North.",
+  "State Bank of India takes over as Lead Bank for Central district from Canara Bank, and Union Bank of India for Northwest district from Punjab National Bank.",
+  "Bank of Baroda's Lead Bank role for Shahdara district is revoked, as the district has ceased to exist.",
+  "Lead Banks in every other Delhi district stay the same."
+ ],
+ "whatChanged": "Lead Bank roles are assigned for three new Delhi districts, reassigned for Central and Northwest districts, and revoked for Shahdara.",
+ "obligations": [
+  {
+   "title": "Take up Lead Bank role in the new Delhi districts",
+   "plain": "Canara Bank (Old Delhi), State Bank of India (Central North) and Punjab National Bank (Outer North) take on Lead Bank responsibilities for these new districts.",
+   "paras": [
+    "2"
+   ],
+   "due": "October 26, 2026",
+   "priority": "High",
+   "quote": "Lead Bank responsibilities in the newly created districts have been assigned"
+  },
+  {
+   "title": "Hand over Lead Bank role in Central and Northwest districts",
+   "plain": "State Bank of India takes over Central district from Canara Bank, and Union Bank of India takes over Northwest district from Punjab National Bank.",
+   "paras": [
+    "3"
+   ],
+   "due": "October 26, 2026",
+   "priority": "High",
+   "quote": "Lead Bank responsibilities of some of the existing districts in the NCT of Delhi have been reviewed, consequent upon re-organisation and stand modified"
+  },
+  {
+   "title": "Note that Shahdara district no longer exists",
+   "plain": "Shahdara district has ceased to exist, so Bank of Baroda's Lead Bank responsibility there is revoked.",
+   "paras": [
+    "1",
+    "4"
+   ],
+   "due": "October 26, 2026",
+   "priority": "Medium",
+   "quote": "three new districts, viz., Old Delhi, Central North and Outer North have been formed and Shahdara district has ceased to exist."
+  },
+  {
+   "title": "Keep Lead Bank roles in other districts",
+   "plain": "Lead Banks in the remaining Delhi districts continue unchanged until RBI says otherwise.",
+   "paras": [
+    "5"
+   ],
+   "due": "October 26, 2026",
+   "priority": "Low",
+   "quote": "In the remaining districts, the existing Lead Banks shall remain unchanged, till further communication."
+  }
+ ],
+ "penalties": []
+}

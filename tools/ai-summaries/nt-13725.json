@@ -1,0 +1,76 @@
+{
+ "code": "nt-13725",
+ "summary": [
+  "Banks with non-resident deposit accounts send RBI a monthly Non-Resident Deposits Comprehensive Single Return (NRD-CSR), return code R012.",
+  "The return has moved from the XBRL platform to RBI's CIMS Sankalan portal, and this circular replaces A.P. (DIR Series) Circular No. 19 of August 7, 2013.",
+  "Banks can submit through system-to-system integration, by uploading a file, or by a screen-based web form.",
+  "The revised format, maturity codes, record types and validation checks are in the circular's Annex, and the templates are on the portal (version 11.0.3).",
+  "Screen-based submission takes at most 2000 records; larger returns go as an .xml file.",
+  "The return is due by the 10th of the month after the month the data relates to.",
+  "Each bank's admin users create the portal users who submit the return."
+ ],
+ "whatChanged": "NRD-CSR reporting now runs on the CIMS Sankalan portal with a rationalised bank-wise consolidated format, replacing the 2013 XBRL instructions.",
+ "obligations": [
+  {
+   "title": "File the NRD-CSR return by the 10th of each month",
+   "plain": "Submit the monthly NRD-CSR return (R012) on CIMS by the 10th of the month after the month the data relates to.",
+   "paras": [
+    "5"
+   ],
+   "due": "October 1, 2026",
+   "priority": "High",
+   "quote": "The NRD-CSR report may be submitted on or before 10th of the month following the month to which the NRD data pertains."
+  },
+  {
+   "title": "Prepare the return in RBI's prescribed .xml format",
+   "plain": "For file upload or system-to-system reporting, prepare the NRD-CSR .xml file as RBI prescribes and upload it on the CIMS portal.",
+   "paras": [
+    "4"
+   ],
+   "due": "October 1, 2026",
+   "priority": "High",
+   "quote": "Banks are required to prepare NRD-CSR .xml file for data submission as prescribed by RBI and upload the same on RBI’s CIMS portal."
+  },
+  {
+   "title": "Use a reporting channel RBI offers",
+   "plain": "Submit through one of the three CIMS channels: system-to-system integration, file upload, or the screen-based web form.",
+   "paras": [
+    "3"
+   ],
+   "due": "October 1, 2026",
+   "priority": "Medium",
+   "quote": "Screen based web form on Data Collection Portal: Reporting entities can login to CIMS data collection portal and key in return specific information in the web form created for the return."
+  },
+  {
+   "title": "Keep screen-based returns within 2000 records",
+   "plain": "Use the screen-based form only for returns of up to 2000 records; use file upload for larger ones.",
+   "paras": [
+    "4"
+   ],
+   "due": "October 1, 2026",
+   "priority": "Medium",
+   "quote": "NRD-CSR return Screen based submission is currently limited to a maximum of 2000 records."
+  },
+  {
+   "title": "Set up portal users through the bank's admin users",
+   "plain": "The bank's admin users create the users who submit the return and give them access on the Sankalan portal.",
+   "paras": [
+    "2"
+   ],
+   "due": "October 1, 2026",
+   "priority": "Medium",
+   "quote": "The creation of users to submit the return and access to various options available on the Sankalan portal will be managed by the admin-users of the banks."
+  },
+  {
+   "title": "Use the CIMS helpdesk for help",
+   "plain": "Contact the CIMS helpdesk through the Support menu on the portal home page for any help.",
+   "paras": [
+    "5"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Banks may contact CIMS helpdesk (‘Support’ menu in the homepage) for any further assistance."
+  }
+ ],
+ "penalties": []
+}

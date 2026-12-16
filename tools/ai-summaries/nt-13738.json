@@ -1,0 +1,75 @@
+{
+ "code": "nt-13738",
+ "summary": [
+  "RBI has introduced a Foreign Exchange Risk Reserve (FERR) that authorised dealers must keep for rupee forex derivative contracts with users, from October 10, 2026.",
+  "It applies to each rupee forex derivative contract above USD two million notional that hedges a current account transaction where the user buys foreign currency against rupees.",
+  "The reserve is 20 per cent of the rupee equivalent of the contract's notional amount.",
+  "It must be kept as cash with RBI in India, maintained daily, until the contract ends.",
+  "Splitting deals across one or more dealers to stay under the threshold counts as a violation.",
+  "Dealers must report the reserve daily through RBI's CIMS portal, and the rules apply only to contracts undertaken after October 10, 2026."
+ ],
+ "whatChanged": "A new 20 per cent cash reserve with RBI now applies to large rupee forex derivative contracts that hedge foreign currency purchases for current account transactions, with daily CIMS reporting.",
+ "obligations": [
+  {
+   "title": "Maintain the Foreign Exchange Risk Reserve",
+   "plain": "Keep a Foreign Exchange Risk Reserve for rupee forex derivative contracts undertaken with users.",
+   "paras": [
+    "2(i)"
+   ],
+   "due": "October 10, 2026",
+   "priority": "High",
+   "quote": "Authorised Dealers shall be required to maintain a Foreign Exchange Risk Reserve (FERR) for foreign exchange derivative contracts involving INR undertaken with users"
+  },
+  {
+   "title": "Apply the reserve to contracts above USD two million",
+   "plain": "The reserve covers contracts above USD two million notional that hedge current account transactions where the user buys foreign currency against rupees.",
+   "paras": [
+    "2(ii)"
+   ],
+   "due": "October 10, 2026",
+   "priority": "High",
+   "quote": "The Reserve shall be applicable to all foreign exchange derivative contracts involving INR of notional value exceeding USD two million equivalent undertaken for the purpose of hedging current account transactions where the user is purchasing foreign currency against INR"
+  },
+  {
+   "title": "Set the reserve at 20 per cent of notional",
+   "plain": "Size the reserve at 20 per cent of the rupee equivalent of each contract's notional amount.",
+   "paras": [
+    "2(iii)"
+   ],
+   "due": "October 10, 2026",
+   "priority": "High",
+   "quote": "This Reserve shall be equal to 20 per cent of the INR equivalent of the notional amount of each derivative contract"
+  },
+  {
+   "title": "Keep the reserve as cash with RBI until the contract ends",
+   "plain": "Deposit and maintain the reserve in cash with RBI in India every day until the contract terminates.",
+   "paras": [
+    "2(iv)"
+   ],
+   "due": "October 10, 2026",
+   "priority": "High",
+   "quote": "This Reserve shall be deposited and maintained by way of cash in India with the Reserve Bank on a daily basis and shall be maintained until the termination of the contract."
+  },
+  {
+   "title": "Report the reserve daily on CIMS",
+   "plain": "Report the reserve maintained each day through RBI's Centralised Information Management System.",
+   "paras": [
+    "4"
+   ],
+   "due": "October 10, 2026",
+   "priority": "High",
+   "quote": "Authorised Dealers shall report the details of the FERR maintained on a daily basis through Centralised Information Management System (CIMS) of the Reserve Bank."
+  },
+  {
+   "title": "Apply the reserve to new contracts only",
+   "plain": "The rules cover forex derivative contracts undertaken after these directions were issued.",
+   "paras": [
+    "5"
+   ],
+   "due": "October 10, 2026",
+   "priority": "Medium",
+   "quote": "These Directions shall be applicable to foreign exchange derivative contracts undertaken after the issuance of these Directions."
+  }
+ ],
+ "penalties": []
+}

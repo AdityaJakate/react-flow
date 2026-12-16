@@ -1,0 +1,147 @@
+{
+ "code": "nt-13743",
+ "summary": [
+  "RBI has rewritten the leverage ratio chapter of the Capital Adequacy Directions for scheduled banks to match the Basel Committee's 2017 leverage ratio standard, from April 1, 2027.",
+  "The minimum leverage ratio stays at 4 per cent for D-SIBs and 3.5 per cent for other banks; branches of G-SIBs in India must hold 3.5 per cent plus their G-SIB leverage ratio buffer.",
+  "A G-SIB branch that misses its leverage ratio buffer faces limits on paying out earnings, set out in a table.",
+  "The exposure measure is rewritten in detail: general rules, on-balance sheet items (including unsettled trades and cash pooling), derivatives under SA-CCR (new paragraph 267A), securities financing transactions and off-balance sheet items.",
+  "Banks must not net collateral or guarantees against exposures unless allowed, and must watch for deals built to hide leverage.",
+  "Banks must disclose the leverage ratio quarterly on a standalone and consolidated basis, report it to RBI's Department of Supervision each quarter, and use Templates LR1 and LR2 in Pillar 3.",
+  "Paragraph 271 is deleted and paragraph 4 of the Pillar 3 annex is replaced."
+ ],
+ "whatChanged": "Paragraphs 262, 263(1), 265 to 270 are substituted, paragraph 267A is inserted for banks on SA-CCR, paragraph 271 is deleted and the Pillar 3 leverage ratio disclosures are replaced, all from April 1, 2027.",
+ "obligations": [
+  {
+   "title": "Meet the minimum leverage ratio",
+   "plain": "Keep the leverage ratio at or above 4 per cent if you are a D-SIB, or 3.5 per cent otherwise.",
+   "paras": [
+    "262(2)",
+    "4(1)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "The minimum leverage ratio for a domestic systemically important bank (D-SIB) shall be 4 per cent and 3.5 per cent for other banks."
+  },
+  {
+   "title": "Add the G-SIB buffer for G-SIB branches",
+   "plain": "A branch of a G-SIB in India must hold 3.5 per cent plus its G-SIB leverage ratio buffer, including any extra buffer set by its home regulator.",
+   "paras": [
+    "262(2)",
+    "4(1)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "Branch of a global systemically important bank (G-SIB) in India (hereinafter referred to as 'G-SIB branch') shall maintain a leverage ratio of 3.5 per cent plus the leverage ratio buffer applicable to it as a G-SIB (including any additional leverage ratio buffer prescribed by the home regulator)."
+  },
+  {
+   "title": "Expect payout limits if a G-SIB branch misses its buffer",
+   "plain": "A G-SIB branch below its leverage ratio buffer faces capital distribution limits based on its CET1 ratio and leverage ratio.",
+   "paras": [
+    "262(3)",
+    "4(1)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "Capital distribution constraints will be imposed on a G-SIB branch which does not meet its leverage ratio buffer requirement."
+  },
+  {
+   "title": "Calculate the ratio at each quarter end",
+   "plain": "Compute both the capital and exposure measures on a quarter-end basis, unless RBI approves more frequent averaging used consistently.",
+   "paras": [
+    "262(5)",
+    "4(1)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "Both the capital measure and the exposure measure are to be calculated on a quarter-end basis."
+  },
+  {
+   "title": "Meet the leverage ratio at all times",
+   "plain": "Stay at or above the minimum leverage ratio every day, not only at quarter end.",
+   "paras": [
+    "262(6)",
+    "4(1)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "A bank shall meet the minimum leverage ratio requirement at all times."
+  },
+  {
+   "title": "Do not net collateral or guarantees against exposures",
+   "plain": "Unless the rules allow it, do not use collateral, guarantees or other credit risk mitigation to cut the exposure measure, and do not net assets and liabilities.",
+   "paras": [
+    "265(2)",
+    "4(3)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "Unless specified differently below, a bank shall not (i) take account of physical or financial collateral, guarantees or other credit risk mitigation techniques to reduce the leverage ratio exposure measure; and (ii) net assets and liabilities."
+  },
+  {
+   "title": "Watch for deals that hide leverage",
+   "plain": "Look out for transactions and structures that understate your sources of leverage.",
+   "paras": [
+    "265(6)",
+    "4(3)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "A bank shall be particularly vigilant to transactions and structures that have the result of inadequately capturing its sources of leverage."
+  },
+  {
+   "title": "Measure derivatives at 1.4 times RC plus PFE under SA-CCR",
+   "plain": "If you use SA-CCR, include derivative exposures at alpha 1.4 times replacement cost plus potential future exposure.",
+   "paras": [
+    "267A(2)",
+    "4(5)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "A bank shall calculate its exposures associated with all derivative transactions, including where the bank sells protection using a credit derivative, as a scalar multiplier alpha set at 1.4 times the sum of the RC and the PFE, as described in paragraph 267A(3)."
+  },
+  {
+   "title": "Disclose the leverage ratio every quarter",
+   "plain": "Publish the quarterly leverage ratio on both a standalone and a consolidated basis.",
+   "paras": [
+    "270(1)",
+    "4(7)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "A bank shall publicly disclose its quarterly Basel III leverage ratio both on a standalone and consolidated basis"
+  },
+  {
+   "title": "Report the leverage ratio to RBI each quarter",
+   "plain": "Send the leverage ratio with detailed capital and exposure calculations to RBI's Department of Supervision every quarter.",
+   "paras": [
+    "270(2)",
+    "4(7)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "A bank shall also report its leverage ratio to the Reserve Bank (Department of Supervision) along with detailed calculations of capital and exposure measures on a quarterly basis"
+  },
+  {
+   "title": "Use Templates LR1 and LR2 in Pillar 3",
+   "plain": "Make the leverage ratio disclosures in Templates LR1 and LR2 of the Pillar 3 annex.",
+   "paras": [
+    "270(3)",
+    "4(7)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "A bank shall also make disclosures in Template LR1 and Template LR2 of Annex III: Pillar 3 disclosure requirements."
+  },
+  {
+   "title": "Drop paragraph 271",
+   "plain": "Paragraph 271 no longer applies.",
+   "paras": [
+    "4(8)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Low",
+   "quote": "Paragraph 271 shall stand deleted."
+  }
+ ],
+ "penalties": []
+}

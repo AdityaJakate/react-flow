@@ -1,0 +1,112 @@
+{
+ "code": "nt-13730",
+ "summary": [
+  "RBI has replaced the counterparty credit risk capital rules for banks of this class with the standardised approach for counterparty credit risk (SA-CCR), to align with international standards.",
+  "The change applies from April 1, 2027 to banks with an international presence or derivatives of ₹25,000 crore or more, measured group-wide. Other banks may choose either the Current Exposure Method or SA-CCR.",
+  "New definitions cover central counterparties, clearing members, netting sets, margins and related terms.",
+  "Capital is needed for over-the-counter and exchange-traded derivatives, securities financing and long settlement transactions, with caps for sold options and some credit default swaps.",
+  "Replacement cost and potential future exposure are calculated separately for margined and unmargined netting sets, and netting counts only with enforceable agreements and reasoned legal reviews.",
+  "Two new annexes with worked examples are added, and the old annex becomes Annex 1."
+ ],
+ "whatChanged": "Paragraphs 7 to 21 of the Forthcoming Instructions Directions, 2025 are replaced by new paragraphs 6A to 21 setting out SA-CCR, and Annexes 2 and 3 are inserted.",
+ "obligations": [
+  {
+   "title": "Move to SA-CCR for counterparty credit risk if in scope",
+   "plain": "Banks of this class with an international presence or derivatives of ₹25,000 crore or more (book value, group-wide) must use the standardised approach for counterparty credit risk (SA-CCR) from April 1, 2027.",
+   "paras": [
+    "3(iii)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "These Amendment Directions shall be applicable to commercial banks with an international presence or with book value of derivative outstanding of ₹ 25,000 crore and above as on the reporting date, on a consolidated group wide basis."
+  },
+  {
+   "title": "Choose CEM or SA-CCR if not in scope",
+   "plain": "Other banks of this class may use either the Current Exposure Method or SA-CCR as set out in these Directions.",
+   "paras": [
+    "3(iii)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "However, remaining commercial banks may choose to adopt either the Current Exposure Method (CEM) or the Standardised Approach for Counterparty Credit Risk (SA-CCR) as per these Directions."
+  },
+  {
+   "title": "Hold capital for every counterparty credit risk exposure",
+   "plain": "Calculate a counterparty credit risk charge for all exposures that create counterparty credit risk, apart from the listed exemptions.",
+   "paras": [
+    "6B(1)",
+    "4(ii)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "A bank shall calculate counterparty credit risk charge for all exposures that give rise to counterparty credit risk, with the exception of those transactions listed in paragraph 6B(2) of these Directions below."
+  },
+  {
+   "title": "Limit premium deferral on sold options to the contract term",
+   "plain": "If premium on options sold to users is deferred, it cannot run beyond the original maturity date and must be paid at least quarterly.",
+   "paras": [
+    "6B(2)",
+    "4(ii)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "the deferment of premium shall not extend beyond the maturity date of the original contract"
+  },
+  {
+   "title": "Include deferred option premium in replacement cost",
+   "plain": "Add deferred premium on options to the replacement cost when calculating counterparty credit risk exposure.",
+   "paras": [
+    "6B(2)",
+    "4(ii)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "A bank shall include the amount of premium deferred on options, as per sub-para (a) above, in the Replacement Cost (RC) for calculation of CCR exposure."
+  },
+  {
+   "title": "Use the central counterparty method for cleared trades",
+   "plain": "For exposures cleared through a central counterparty (CCP), apply the CCP methodology in the Directions.",
+   "paras": [
+    "6C(3)",
+    "4(ii)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "For exposures that are cleared through a CCP, a bank shall apply the methodology as provided in paragraphs 15 to 20 of these Directions."
+  },
+  {
+   "title": "Calculate risk weighted assets for counterparty credit risk",
+   "plain": "Multiply the applicable risk weight by the counterparty exposure amount to get risk weighted assets.",
+   "paras": [
+    "9",
+    "4(ii)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "A bank shall calculate the risk weighted assets for counterparty credit risk by multiplying the applicable risk weight and the exposure amount for the counterparty."
+  },
+  {
+   "title": "Cap margined netting set exposure",
+   "plain": "The exposure of a margined netting set cannot exceed the same netting set's exposure calculated as unmargined.",
+   "paras": [
+    "10(2)",
+    "4(ii)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "A bank shall cap the exposure for a margined netting set at the exposure of the same netting set calculated on an unmargined basis."
+  },
+  {
+   "title": "Check that netting agreements are legally enforceable",
+   "plain": "Review whether existing netting agreements are legally enforceable and whether their legal opinions are still valid before relying on netting.",
+   "paras": [
+    "10(3)",
+    "4(ii)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "A bank shall assess whether existing agreements qualify as legally enforceable netting arrangements and whether the related legal opinions remain valid."
+  }
+ ],
+ "penalties": []
+}

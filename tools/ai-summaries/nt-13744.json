@@ -1,0 +1,102 @@
+{
+ "code": "nt-13744",
+ "summary": [
+  "RBI has confirmed that the new operational risk capital rules (Chapter IV of the Forthcoming Instructions Directions for scheduled banks) start on April 1, 2027, with some changes.",
+  "Table 8, which describes the business indicator (BI) components, now has a column mapping each item to schedules of the bank's financial statements, and RBI will issue a fuller mapping later.",
+  "Where the financial statements treatment differs, banks must compute operational risk capital as the Directions describe, not as the accounts show.",
+  "Interest rate derivative assets that affect interest income must be counted in interest earning assets at positive fair value.",
+  "The internal loss multiplier uses a loss component of 15 times average annual operational risk losses, net of recoveries, based on 10 years of loss data, or five years or more when a bank first becomes subject to it.",
+  "A new explanation sets how to measure losses when an asset is damaged or destroyed: not replaced, fully replaced or repaired, or partly repaired."
+ ],
+ "whatChanged": "Paragraphs 29, 31 and 32 and Table 8 of the operational risk chapter are revised, an explanation on asset damage losses is inserted, and the chapter takes effect on April 1, 2027.",
+ "obligations": [
+  {
+   "title": "Start the operational risk capital rules on April 1, 2027",
+   "plain": "Apply Chapter IV on minimum capital for operational risk, with these amendments, from April 1, 2027.",
+   "paras": [
+    "3(ii)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "on Minimum Capital Requirements for Operational Risk, along with amendments set out at Para 4 below, shall come into effect from April 1, 2027."
+  },
+  {
+   "title": "Map the business indicator to your financial statements",
+   "plain": "Use the descriptions and schedule references in Table VIII to build the business indicator components (ILDC, SC and FC).",
+   "paras": [
+    "29",
+    "4(i)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "The description for each of these constituents of the BI (i.e., ILDC, SC, and FC) along with the schedules of the prescribed financial statements format is provided in Table VIII."
+  },
+  {
+   "title": "Watch for RBI's fuller BI mapping",
+   "plain": "RBI will later issue an indicative mapping of BI items to schedules and line items of the financial statements.",
+   "paras": [
+    "29",
+    "4(i)"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "An indicative mapping of BI items with schedules and line items of the prescribed financial statements format shall be given in due course."
+  },
+  {
+   "title": "Use the loss component in the internal loss multiplier",
+   "plain": "Calculate the internal loss multiplier with a loss component equal to 15 times average annual operational risk losses, net of recoveries.",
+   "paras": [
+    "31",
+    "4(iii)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "Where the Loss Component (LC) is equal to 15 times average annual operational risk losses (net of recoveries) as mentioned in paragraph 32."
+  },
+  {
+   "title": "Base the loss component on 10 years of loss data",
+   "plain": "Use 10 years of high-quality operational risk loss data, or five years or more when you first become subject to the multiplier.",
+   "paras": [
+    "32",
+    "4(iv)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "The calculation of average losses in the LC shall be based on 10 years of high-quality operational risk annual loss data."
+  },
+  {
+   "title": "Record losses on assets not replaced",
+   "plain": "If a damaged or destroyed asset is not replaced or repaired, record the fall in book value plus clean-up or disposal costs as the loss.",
+   "paras": [
+    "39(2)(ii)(b)(ii)",
+    "4(v)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "In cases where an asset of the bank is damaged or destroyed and the bank does not replace or repair it, the operational loss amount corresponds to the reduction in the book value of the asset plus any residual clean-up or disposal costs."
+  },
+  {
+   "title": "Record losses on assets fully replaced or repaired",
+   "plain": "If the asset is fully replaced or repaired, record the replacement or repair cost plus clean-up or disposal costs as the loss.",
+   "paras": [
+    "39(2)(ii)(b)(ii)",
+    "4(v)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "In cases where an asset of the bank is damaged or destroyed and the bank decides to replace it or repair it fully, then the operational loss amount is the cost of replacing or repairing the asset plus any residual clean-up or disposal costs."
+  },
+  {
+   "title": "Record losses on assets partly repaired",
+   "plain": "If the asset is only partly repaired, record the repair cost plus the lost book value plus clean-up or disposal costs as the loss.",
+   "paras": [
+    "39(2)(ii)(b)(ii)",
+    "4(v)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "In cases where an asset of the bank is damaged and the bank decides to repair it partially (i.e., the asset has less book value after repair than prior to the operational loss event), then the operational loss amount is the cost of repairing the asset plus the loss of book value of the asset after the repair relative to its pre-operational loss event book value plus any residual clean-up or disposal costs."
+  }
+ ],
+ "penalties": []
+}

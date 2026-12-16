@@ -1,0 +1,75 @@
+{
+ "code": "nt-13737",
+ "summary": [
+  "RBI has tightened the rules for foreign exchange derivative contracts involving the rupee, with immediate effect from October 10, 2026.",
+  "Users can no longer rebook a rupee forex derivative contract, deliverable or non-deliverable, once it has been cancelled with any authorised dealer.",
+  "Rollovers on maturity are still allowed under the Master Direction on Risk Management and Inter-Bank Dealings.",
+  "The limit for taking positions without proving an underlying exposure falls from USD 100 million to USD 5 million (notional, outstanding at any time), both for OTC hedging and for exchange-traded currency derivatives.",
+  "Authorised dealers must get an undertaking from the user that the same exposure has not been hedged with another dealer, with amounts booked elsewhere if hedged in parts.",
+  "Authorised dealers must keep supporting documents for at least two years."
+ ],
+ "whatChanged": "Cancelled rupee forex derivative contracts can no longer be rebooked, the no-underlying-proof threshold drops from USD 100 million to USD 5 million, and a no-double-hedging undertaking is now required.",
+ "obligations": [
+  {
+   "title": "Stop rebooking cancelled rupee forex derivative contracts",
+   "plain": "Do not let users rebook any rupee forex derivative contract that has been cancelled with any authorised dealer.",
+   "paras": [
+    "2(a)"
+   ],
+   "due": "October 10, 2026",
+   "priority": "High",
+   "quote": "An Authorised Dealer shall not permit users to rebook any foreign exchange derivative contract involving the INR, whether deliverable or non-deliverable, which has been cancelled with any of the Authorised Dealers, after the issuance of these Directions."
+  },
+  {
+   "title": "Allow rollovers only as the Master Direction permits",
+   "plain": "Users may still roll over forex derivative contracts on maturity, subject to the Master Direction.",
+   "paras": [
+    "2(b)"
+   ],
+   "due": "October 10, 2026",
+   "priority": "Medium",
+   "quote": "An Authorised Dealer may, however, continue to permit users to rollover foreign exchange derivative contracts on maturity, subject to compliance with the provisions of the Master Direction ibid."
+  },
+  {
+   "title": "Apply the USD 5 million limit for positions without proof of underlying",
+   "plain": "Allow positions without establishing an underlying exposure only up to USD 5 million notional outstanding, for both OTC hedging and exchange-traded positions.",
+   "paras": [
+    "2(c)"
+   ],
+   "due": "October 10, 2026",
+   "priority": "High",
+   "quote": "The threshold for each of the above facilities shall, henceforth, be USD 5 million equivalent of notional value (outstanding at any point of time)."
+  },
+  {
+   "title": "Get a no-double-hedging undertaking from each user",
+   "plain": "When offering a rupee forex derivative to hedge a contracted exposure, obtain and keep the user's undertaking that the exposure is not hedged with another dealer.",
+   "paras": [
+    "2(d)"
+   ],
+   "due": "October 10, 2026",
+   "priority": "High",
+   "quote": "An Authorised Dealer shall, at the time of offering a foreign exchange derivative contract involving INR to a user to hedge a contracted exposure, obtain and retain an undertaking from the user that the same underlying exposure has not been hedged with any other Authorised Dealer."
+  },
+  {
+   "title": "Record hedges split across dealers in the undertaking",
+   "plain": "If the same exposure is hedged in parts with several dealers, the undertaking must show the amounts already booked elsewhere.",
+   "paras": [
+    "2(d)"
+   ],
+   "due": "October 10, 2026",
+   "priority": "Medium",
+   "quote": "Where the same exposure is being hedged in parts with more than one Authorised Dealer, the details of amounts already booked with other Authorised Dealer/s should be clearly indicated in the undertaking."
+  },
+  {
+   "title": "Keep documents proving compliance for two years",
+   "plain": "Ensure compliance, including the existence of underlying exposure, and keep the supporting documents for at least two years.",
+   "paras": [
+    "3"
+   ],
+   "due": "October 10, 2026",
+   "priority": "High",
+   "quote": "It shall be the responsibility of an Authorised Dealer to ensure compliance of these directions including the existence of underlying exposure, for which it will take necessary documents and retain them for a period not less than two years."
+  }
+ ],
+ "penalties": []
+}

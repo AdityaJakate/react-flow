@@ -1,0 +1,91 @@
+{
+ "code": "nt-13732",
+ "summary": [
+  "RBI has amended the capital adequacy Directions for banks of this class to align with international standards.",
+  "A bank that is a clearing member of a qualifying central counterparty (QCCP) applies a 2 per cent risk weight to its trade exposure to the QCCP for OTC derivatives, exchange traded derivatives and securities financing transactions.",
+  "The same 2 per cent applies to exposure where the bank, clearing for clients, must reimburse a client's losses if the QCCP defaults.",
+  "For exposure at default, the incurred CVA loss is the amount the bank recognised as a write-down in its financial statements, without offsetting debit valuation adjustments deducted from capital.",
+  "Banks must document the CVA treated as an incurred write-down and reconcile it to the financial statements, and three old sub-clauses on CVA are deleted.",
+  "The changes apply from the date of issue, October 7, 2026."
+ ],
+ "whatChanged": "The clearing member risk weight rule in paragraph 85(6)(i)(a) and the incurred CVA loss rule in paragraph 213(2)(iv)(b)(i) are replaced, and paragraph 213(2)(iv)(c) to (e) are deleted.",
+ "obligations": [
+  {
+   "title": "Apply a 2 per cent risk weight to trade exposure to a QCCP",
+   "plain": "As a clearing member of a QCCP for its own purposes, apply a 2 per cent risk weight to trade exposure for OTC derivatives, exchange traded derivatives and SFTs.",
+   "paras": [
+    "85(6)",
+    "4.1"
+   ],
+   "due": "October 7, 2026",
+   "priority": "High",
+   "quote": "Where a bank acts as a clearing member of a QCCP for its own purposes, a risk weight of 2 per cent shall be applied to the bank’s trade exposure to the QCCP in respect of OTC derivatives transactions, exchange traded derivatives transactions, and SFTs."
+  },
+  {
+   "title": "Apply 2 per cent to client clearing exposure to the QCCP",
+   "plain": "When clearing for clients, also apply 2 per cent where the bank must reimburse a client's losses if the QCCP defaults.",
+   "paras": [
+    "85(6)",
+    "4.1"
+   ],
+   "due": "October 7, 2026",
+   "priority": "High",
+   "quote": "Where the clearing member (bank) offers clearing services to clients, the 2 per cent risk weight also applies to the clearing member’s (bank) trade exposure to the QCCP that arises in cases where the clearing member (bank) is obligated to reimburse the client for any losses on such transactions in the event that the QCCP defaults."
+  },
+  {
+   "title": "Use the CVA write-down in the financial statements",
+   "plain": "Take incurred CVA loss as the amount recognised in the financial statements under the bank's accounting and valuation policies.",
+   "paras": [
+    "213(2)",
+    "4.2"
+   ],
+   "due": "October 7, 2026",
+   "priority": "High",
+   "quote": "Accordingly, a bank shall use the amount recognised in its financial statements in accordance with its applicable accounting and valuation policies."
+  },
+  {
+   "title": "Ignore debit valuation adjustments when reducing EAD",
+   "plain": "Reduce exposure at default for incurred CVA loss without offsetting debit valuation adjustments already deducted from capital.",
+   "paras": [
+    "213(2)",
+    "4.2"
+   ],
+   "due": "October 7, 2026",
+   "priority": "Medium",
+   "quote": "The reduction in EAD on account of incurred CVA loss shall be calculated without taking into account any offsetting debit valuation adjustments that have been deducted from capital."
+  },
+  {
+   "title": "Do not reduce EAD for the CVA risk capital charge",
+   "plain": "The EAD reduction for incurred CVA loss does not apply when working out the CVA risk capital requirement.",
+   "paras": [
+    "213(2)",
+    "4.2"
+   ],
+   "due": "October 7, 2026",
+   "priority": "Medium",
+   "quote": "Such reduction in EAD shall not apply for the purpose of determining the CVA risk capital requirement."
+  },
+  {
+   "title": "Document incurred CVA and reconcile it",
+   "plain": "Keep records showing the CVA treated as an incurred write-down and its reconciliation to the financial statements.",
+   "paras": [
+    "213(2)",
+    "4.2"
+   ],
+   "due": "October 7, 2026",
+   "priority": "High",
+   "quote": "The bank shall maintain adequate documentation to demonstrate the amount of CVA included as an incurred write-down and its reconciliation to the financial statements."
+  },
+  {
+   "title": "Stop applying the deleted CVA sub-clauses",
+   "plain": "The old sub-clauses (c), (d) and (e) of paragraph 213(2)(iv) no longer apply.",
+   "paras": [
+    "4.3"
+   ],
+   "due": "October 7, 2026",
+   "priority": "Low",
+   "quote": "Paragraph 213 (2) (iv) (c), (d), and (e) shall be deleted."
+  }
+ ],
+ "penalties": []
+}
