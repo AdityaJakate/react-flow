@@ -1,0 +1,44 @@
+{
+ "code": "nt-13653",
+ "summary": [
+  "This changes where banks of this class find the liquidity disclosure templates, following the new Pillar 3 rules in the capital adequacy directions issued on July 30, 2026.",
+  "From April 1, 2027, the LCR disclosure template and its instructions come from the Financial Statements: Presentation and Disclosures Directions. So do the NSFR template and its instructions.",
+  "Nothing else in the Asset Liability Management Directions changes."
+ ],
+ "whatChanged": "Substitutes paragraph 197 and paragraph 243 of the Asset Liability Management Directions for banks of this class so that the LCR and NSFR disclosure templates are taken from the Financial Statements: Presentation and Disclosures Directions.",
+ "obligations": [
+  {
+   "title": "Apply the new liquidity disclosure references from April 1, 2027",
+   "plain": "Follow the changed references for liquidity disclosure templates from April 1, 2027.",
+   "paras": [
+    "5"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "5. The above amendments shall come into force from April 1, 2027."
+  },
+  {
+   "title": "Take the LCR disclosure template from the Financial Statements Directions",
+   "plain": "Use the Financial Statements: Presentation and Disclosures Directions for the LCR disclosure template and its instructions.",
+   "paras": [
+    "197",
+    "4(1)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "For LCR disclosure template and related instructions, a bank shall refer to relevant instructions in Reserve Bank of India (Small Finance Banks – Financial Statements: Presentation and Disclosures) Directions, 2025"
+  },
+  {
+   "title": "Take the NSFR disclosure template from the Financial Statements Directions",
+   "plain": "Use the Financial Statements: Presentation and Disclosures Directions for the NSFR disclosure template and its instructions.",
+   "paras": [
+    "243",
+    "4(2)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "For NSFR disclosure template and related instructions a bank shall refer to relevant instructions in Reserve Bank of India (Small Finance Banks – Financial Statements: Presentation and Disclosures) Directions, 2025"
+  }
+ ],
+ "penalties": []
+}

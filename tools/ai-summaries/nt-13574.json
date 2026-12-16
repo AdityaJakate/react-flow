@@ -1,0 +1,68 @@
+{
+ "code": "nt-13574",
+ "summary": [
+  "This adds income recognition rules for specified non-financial assets (SNFAs), the immovable assets a bank takes in settlement of a borrower's dues, from October 1, 2026.",
+  "It follows the new SNFA rules added to the Resolution of Stressed Assets Directions on July 16, 2026.",
+  "Accrued but unpaid interest and charges on the settled exposure must not be booked as income when the SNFA is acquired.",
+  "Such income already booked on SNFAs held on September 30, 2026 must be reversed through profit and loss by September 30, 2027, to the extent still unpaid.",
+  "Income from an SNFA counts as non-interest or other income in the year it is received, and upkeep costs are expensed in the year they are incurred."
+ ],
+ "whatChanged": "Inserts paragraphs 133C and 133D on income recognition for SNFAs into Chapter V of the Income Recognition, Asset Classification and Provisioning Directions for banks of this class.",
+ "obligations": [
+  {
+   "title": "Apply the SNFA income rules from October 1, 2026",
+   "plain": "Follow the new income recognition rules for specified non-financial assets from October 1, 2026.",
+   "paras": [
+    "4"
+   ],
+   "due": "October 1, 2026",
+   "priority": "High",
+   "quote": "4. The above amendment would come into force with effect from October 01, 2026."
+  },
+  {
+   "title": "Do not book unpaid interest when taking an SNFA",
+   "plain": "Do not recognise accrued but unpaid interest or charges on the settled exposure as income when you acquire the SNFA.",
+   "paras": [
+    "133C",
+    "3(i)"
+   ],
+   "due": "October 1, 2026",
+   "priority": "High",
+   "quote": "133C. Any accrued but unrealised interest and / or charges from the extinguished exposure pertaining to periods prior to acquisition of a Specified Non-Financial Asset (SNFA), shall not be recognised as income upon acquisition of the SNFA."
+  },
+  {
+   "title": "Reverse such income on legacy SNFAs by September 30, 2027",
+   "plain": "Where such income was booked on SNFAs held on September 30, 2026, reverse the unpaid part through profit and loss by September 30, 2027.",
+   "paras": [
+    "133C",
+    "3(i)"
+   ],
+   "due": "September 30, 2027",
+   "priority": "High",
+   "quote": "Where such income has been recognised in respect of any SNFA outstanding in the books of a bank as on September 30, 2026, it shall be reversed through Profit and Loss account, latest by September 30, 2027, to the extent remaining unrealised as on that date."
+  },
+  {
+   "title": "Book SNFA income as other income when received",
+   "plain": "Show income from an SNFA as non-interest or other income in the year it is actually received.",
+   "paras": [
+    "133D",
+    "3(i)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "133D. Any income received from an SNFA shall be recognised in the income statement as ‘non-interest / other income’, in the financial year in which it is realised."
+  },
+  {
+   "title": "Expense SNFA upkeep costs in the year incurred",
+   "plain": "Charge the cost of maintaining an SNFA to the income statement in the year you incur it.",
+   "paras": [
+    "133D",
+    "3(i)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Similarly, any expense incurred towards upkeep of an SNFA shall be accounted for in the income statement in the financial year in which it is incurred."
+  }
+ ],
+ "penalties": []
+}

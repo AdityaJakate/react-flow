@@ -1,0 +1,168 @@
+{
+ "code": "nt-13565",
+ "summary": [
+  "This adds rules for specified non-financial assets (SNFAs), the immovable assets a bank takes in full or part settlement of a borrower's dues, including non-banking assets, from October 1, 2026.",
+  "The bank's policy must cover acquiring and selling SNFAs, with a limit as a share of total assets and a disposal period of no more than seven years.",
+  "An SNFA may be taken only when the exposure is non-performing and title passes to the lender, and a partial settlement is treated as restructuring.",
+  "SNFAs are recorded at the lower of net book value and the distress sale value from two independent valuers, then carried at revised net book value.",
+  "They must be sold by public auction under SARFAESI auction principles and never sold back to the borrower or its related parties.",
+  "SNFAs are kept out of NPA figures, shown as non-banking assets acquired in satisfaction of claims and reported in CIMS, and SNFAs held on September 30, 2026 must comply by September 30, 2027."
+ ],
+ "whatChanged": "Adds a definition of SNFA (6(15A)), a policy paragraph (13B) and a new Chapter VII-A on prudential norms for SNFAs (140A to 140O) to the Resolution of Stressed Assets Directions for scheduled banks.",
+ "obligations": [
+  {
+   "title": "Apply the SNFA rules from October 1, 2026",
+   "plain": "Follow the new rules on specified non-financial assets from October 1, 2026.",
+   "paras": [
+    "6"
+   ],
+   "due": "October 1, 2026",
+   "priority": "High",
+   "quote": "6. These Directions shall come into force with effect from October 1, 2026."
+  },
+  {
+   "title": "Cover SNFAs in your policy",
+   "plain": "Put clauses on acquiring and disposing of SNFAs into your bank's policy.",
+   "paras": [
+    "13B",
+    "4(ii)"
+   ],
+   "due": "October 1, 2026",
+   "priority": "High",
+   "quote": "13B. A bank’s policy shall incorporate suitable clauses for acquisition of an SNFA and disposal thereof."
+  },
+  {
+   "title": "Set SNFA limits and a disposal period in the policy",
+   "plain": "The policy must set a limit on SNFAs as a share of total assets, eligibility criteria, a delegation matrix, recovery efforts before acquisition and a disposal period of no more than seven years.",
+   "paras": [
+    "13B",
+    "4(ii)"
+   ],
+   "due": "October 1, 2026",
+   "priority": "High",
+   "quote": "Such provisions shall specify inter-alia the limit on SNFAs as a share of total assets, eligibility criteria, delegation matrix, recovery efforts to be explored before acquisition and maximum period for disposal not exceeding seven years."
+  },
+  {
+   "title": "Bring legacy SNFAs into line by September 30, 2027",
+   "plain": "For SNFAs held on September 30, 2026, comply with these rules by September 30, 2027.",
+   "paras": [
+    "140B",
+    "4(iii)"
+   ],
+   "due": "September 30, 2027",
+   "priority": "High",
+   "quote": "140B. In respect of any SNFA outstanding in the books of a bank as on September 30, 2026 (‘Legacy SNFAs’), compliance with these Directions shall be achieved latest by September 30, 2027."
+  },
+  {
+   "title": "Count an SNFA as acquired only with title",
+   "plain": "Treat an asset as acquired only when title is in your bank's name and you can deal with it on your own.",
+   "paras": [
+    "140C",
+    "4(iii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "140C. An SNFA shall be deemed to have been acquired only if the title of the asset is transferred in the name of the bank, and the bank is in a clear position to deal with the asset on its own."
+  },
+  {
+   "title": "Acquire SNFAs only for non-performing exposures",
+   "plain": "Take an SNFA only where the exposure to that borrower is classified as non-performing.",
+   "paras": [
+    "140D",
+    "4(iii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "140D. SNFA shall be acquired only in cases where a bank’s exposures to a borrower is classified as non-performing."
+  },
+  {
+   "title": "Treat partial extinguishment as restructuring",
+   "plain": "Where an SNFA only partly settles the exposure, treat it as restructuring and apply restructuring norms to the rest.",
+   "paras": [
+    "140F",
+    "4(iii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "140F. Partial extinguishment of exposure shall be treated as restructuring and the residual exposure to the borrower shall attract the prudential treatment applicable to restructuring as contained in these Directions."
+  },
+  {
+   "title": "Value SNFAs with two independent valuers",
+   "plain": "On acquisition, record the SNFA at the lower of the net book value of the settled exposure and the distress sale value from at least two independent external valuers.",
+   "paras": [
+    "140G",
+    "4(iii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "140G. Upon acquisition, SNFA shall be recorded in the balance sheet at the lower of the net book value (NBV) of the extinguished exposure or the distress sale value of the SNFA arrived by at least two independent external valuers."
+  },
+  {
+   "title": "Carry SNFAs at revised NBV",
+   "plain": "At each reporting date, carry the SNFA at the revised NBV, net of the provisions the exposure would have needed.",
+   "paras": [
+    "140I",
+    "4(iii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "140I. At each subsequent reporting date, the SNFA shall be carried on the balance sheet at the revised NBV."
+  },
+  {
+   "title": "Dispose of SNFAs within seven years",
+   "plain": "Sell the SNFA within your policy's disposal period, which can be no more than seven years.",
+   "paras": [
+    "140J",
+    "4(iii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "140J. A bank shall dispose of the SNFA within the maximum period of disposal as envisaged in the bank’s policy, subject to a maximum period of seven years."
+  },
+  {
+   "title": "Sell SNFAs by public auction",
+   "plain": "Try to sell the SNFA as early as possible through a public auction that follows the SARFAESI auction principles.",
+   "paras": [
+    "140K",
+    "4(iii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "140K. A bank shall make all efforts to dispose of the SNFA at the earliest through a public auction. For the purpose of public auction, a bank shall adhere with the principles of auction enshrined in the SARFAESI Act, 2002."
+  },
+  {
+   "title": "Never sell an SNFA back to the borrower",
+   "plain": "Do not sell an SNFA to the borrower or its related parties, as defined in the Insolvency and Bankruptcy Code, even after it stops being an SNFA.",
+   "paras": [
+    "140L",
+    "4(iii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "140L. A SNFA shall not be sold back to the borrower or its related parties."
+  },
+  {
+   "title": "Reclassify SNFAs put to own use",
+   "plain": "Move an SNFA you start using yourself to fixed assets or another relevant head from that date.",
+   "paras": [
+    "140M",
+    "4(iii)"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "140M. A SNFA put to the bank’s own use shall cease to be classified as an SNFA from the date of being put to use and shall be recorded under the accounting head ‘Fixed assets’ or under any other relevant accounting head."
+  },
+  {
+   "title": "Keep SNFAs out of NPA figures",
+   "plain": "Leave SNFAs out of NPA, stressed exposure and provisioning coverage figures, and show them as non-banking assets acquired in satisfaction of claims.",
+   "paras": [
+    "140N",
+    "4(iii)"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "140N. SNFAs shall not be included in the total stock of residual exposure / Gross NPA / Net NPA / Stressed exposures / Provisioning Coverage Ratio."
+  }
+ ],
+ "penalties": []
+}
