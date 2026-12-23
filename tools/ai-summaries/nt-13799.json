@@ -1,0 +1,379 @@
+{
+ "code": "nt-13799",
+ "summary": [
+  "RBI has amended the Governance Directions, 2025 for this class of bank, with effect from April 1, 2027, adding a Risk Management Committee of the Board and a new Chapter V on control functions.",
+  "Banks with assets of ₹5,000 crore or more must run Risk Management, Compliance and Internal Audit as independent functions headed by a Chief Risk Officer (CRO), Chief Compliance Officer (CCO) and Head of Internal Audit (HIA); smaller banks are expected to set them up under Board policy.",
+  "The CRO, CCO and HIA must be senior employees no more than two levels below the Chairman, appointed by the Board for at least three years, and can be moved early only with Board approval.",
+  "They report to the Board or its committee, meet it at least once a quarter without senior management, and their pay may not depend on business results.",
+  "Each bank must set up a Risk Management Committee of the Board with a majority of non-executive directors, meeting at least once a quarter.",
+  "Internal audit must follow a risk-based approach and cover all significant activities at least once every three years.",
+  "NABARD must be told at least five working days before any change of CRO, CCO or HIA, with the candidate's profile and a fit and proper confirmation."
+ ],
+ "whatChanged": "Deletes paragraph 4(1), adds definitions of compliance risk, control functions and internal control system in paragraph 4, renames Chapter IV-B, replaces paragraph 20 with paragraphs 20A to 20D on a Risk Management Committee of the Board, renames the RMC as the RMCB in paragraphs 21 to 25, and inserts a new Chapter V on control functions with paragraphs 26A to 26L.",
+ "obligations": [
+  {
+   "title": "Set up a Board risk committee",
+   "plain": "Have the Board set up a Risk Management Committee of the Board with a majority of non-executive directors.",
+   "paras": [
+    "20A",
+    "3(3)(6)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "The Board of an RRB shall constitute a Risk Management Committee of the Board (RMCB) with a majority of NEDs."
+  },
+  {
+   "title": "Hold risk committee meetings every quarter",
+   "plain": "Have the risk committee meet at least once each quarter with a quorum of three, at least half of them non-executive directors and one a risk expert.",
+   "paras": [
+    "20C",
+    "3(3)(6)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "The RMCB shall meet at least once in each quarter with a quorum of three members."
+  },
+  {
+   "title": "Choose a suitable chair for the risk committee",
+   "plain": "Have risk committee meetings chaired by a director who is not an RBI or NABARD officer or nominee and who chairs neither the Board nor another Board committee.",
+   "paras": [
+    "20D",
+    "3(3)(6)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "Meetings of the RMCB shall be chaired by a director who is not an officer or nominee of the RBI / NABARD and who shall not be a Chair of the Board or any other committee of the Board."
+  },
+  {
+   "title": "Set up the three control functions if large",
+   "plain": "Banks with assets of ₹5,000 crore or more must set up Risk Management, Compliance and Internal Audit functions headed by a CRO, a CCO and an HIA; smaller banks are expected to set them up under Board policy.",
+   "paras": [
+    "26A",
+    "3(3)(9)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "shall establish Risk Management, Compliance and Internal Audit functions, commensurate with its size, complexity and risk / business profile, headed by a Chief Risk Officer (CRO), Chief Compliance Officer (CCO) and Head of Internal Audit (HIA), respectively."
+  },
+  {
+   "title": "Adopt Board policies for each control function",
+   "plain": "Have the Board approve a policy for each control function setting out its objectives, roles and responsibilities, and review it periodically.",
+   "paras": [
+    "26B",
+    "3(3)(9)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "The bank shall have policies for each of the three control functions, viz., Risk Management, Compliance and Internal Audit, clearly articulating the objectives, roles and responsibilities of each function."
+  },
+  {
+   "title": "Keep control functions independent of business",
+   "plain": "Keep the control functions separate from business lines and targets, with no role in earning revenue.",
+   "paras": [
+    "26C",
+    "3(3)(9)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "be independent of the business lines, free from conflicts of interest and business targets and shall not be involved in revenue generation"
+  },
+  {
+   "title": "Keep control staff pay apart from business results",
+   "plain": "Do not link the pay of control function heads or staff to any business area or the bank's financial results.",
+   "paras": [
+    "26C",
+    "3(3)(9)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "not have the remuneration of their heads and staff linked to any business area or financial performance of the bank"
+  },
+  {
+   "title": "Give control functions full access to records",
+   "plain": "Give the control functions full, unconditional access to records, data, systems, property and the minutes of decision-making bodies.",
+   "paras": [
+    "26C",
+    "3(3)(9)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "have full and unconditional access to any records, file data and physical properties of the bank"
+  },
+  {
+   "title": "Do not outsource control functions",
+   "plain": "Keep the control functions in house; outside experts may only support specific tasks under the CRO, CCO or HIA.",
+   "paras": [
+    "26C",
+    "3(3)(9)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "not be outsourced, being core activities."
+  },
+  {
+   "title": "Have the Board review control functions",
+   "plain": "Have the Board oversee the control functions, resource them properly and, with the risk or audit committee, review them on an ongoing basis.",
+   "paras": [
+    "26D",
+    "3(3)(9)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "the Board or RMCB/ACB, as applicable, shall review control functions on an ongoing basis to ensure their continued relevance and effectiveness."
+  },
+  {
+   "title": "Fix internal control weaknesses promptly",
+   "plain": "Have senior management correct breaches of risk limits, compliance failures and audit findings promptly and keep the Board informed.",
+   "paras": [
+    "26E",
+    "3(3)(9)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "Senior management shall take necessary corrective action promptly to address weakness in internal control system including breaches in risk limits, non-compliance with bank’s compliance policy and audit findings and shall keep the Board informed of material matters."
+  },
+  {
+   "title": "Appoint senior CRO, CCO and HIA with Board approval",
+   "plain": "Appoint as CRO, CCO and HIA senior employees no more than two levels below the Chairman, with the Board's approval.",
+   "paras": [
+    "26F",
+    "3(3)(9)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "The bank shall appoint / designate suitably senior employees, not more than two levels below the Chairman, as CRO, CCO and HIA with the approval of the Board."
+  },
+  {
+   "title": "Give CRO, CCO and HIA a three-year tenure",
+   "plain": "Appoint the CRO, CCO and HIA for a fixed tenure of at least three years, with reappointment allowed.",
+   "paras": [
+    "26F",
+    "3(3)(9)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "CRO, CCO and HIA shall ordinarily be appointed / designated for a fixed tenure of not less than three years and shall be eligible for reappointment."
+  },
+  {
+   "title": "Get Board approval to move them early",
+   "plain": "Get the Board's approval before transferring or removing the CRO, CCO or HIA before their tenure ends.",
+   "paras": [
+    "26F",
+    "3(3)(9)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "Any transfer or removal of CRO, CCO and HIA prior to the completion of the stipulated tenure shall be subject to the approval of the Board."
+  },
+  {
+   "title": "Appoint only employees to these roles",
+   "plain": "Appoint only people on the bank's rolls or under an employment contract with it as CRO, CCO or HIA.",
+   "paras": [
+    "26F",
+    "3(3)(9)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "individuals who are neither on the rolls of the bank nor have any contractual employer-employee relationship with the bank shall not be appointed/designated as CRO, CCO or HIA."
+  },
+  {
+   "title": "Set reporting lines to the Board",
+   "plain": "Have the CRO, CCO and HIA report functionally to the Board or its committee and administratively to the Chairman.",
+   "paras": [
+    "26G",
+    "3(3)(9)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "functionally report to the Board or the respective Board Committee and administratively report to Chairman"
+  },
+  {
+   "title": "Hold quarterly meetings without management",
+   "plain": "Have the CRO, CCO and HIA meet the Board or its committee at least once a quarter without senior management, including the Chairman.",
+   "paras": [
+    "26G",
+    "3(3)(9)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "meet the Board or the respective Board Committee at least once in a quarter, without the presence of the Senior Management (including the Chairman)."
+  },
+  {
+   "title": "Have the Board review their performance",
+   "plain": "Have the Board or its committee carry out the performance review of the CRO, CCO and HIA.",
+   "paras": [
+    "26G",
+    "3(3)(9)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "have their performance review carried out by the Board or the respective Board Committee."
+  },
+  {
+   "title": "Set risk limits from the risk appetite",
+   "plain": "Have risk management run a bank-wide risk strategy with clear limits allocated to business units, in line with the Board's risk appetite.",
+   "paras": [
+    "26H",
+    "3(3)(9)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "implement a bank-wide risk strategy aligned with the Board-approved risk appetite, including clear risk limits and structured allocation of risk parameters to business units and risk takers"
+  },
+  {
+   "title": "Keep the CRO as adviser only on credit",
+   "plain": "Keep risk management out of credit sanction; the CRO may advise, with recorded reasons, but may not vote on a credit committee.",
+   "paras": [
+    "26H",
+    "3(3)(9)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "Any association of CRO or any official of the Risk Management Function (RMF) with the credit sanction process shall only be as an advisor."
+  },
+  {
+   "title": "Report loans made against the CRO's advice",
+   "plain": "Report to the Board or risk committee every case where risk was taken on against the CRO's advice.",
+   "paras": [
+    "26H",
+    "3(3)(9)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "all such cases shall be reported to the Board / RMCB."
+  },
+  {
+   "title": "Run an annual compliance programme",
+   "plain": "Keep a compliance programme backed by an annual compliance risk assessment placed before the Board or audit committee, and test compliance against it.",
+   "paras": [
+    "26I",
+    "3(3)(9)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "prepare and maintain a compliance programme that sets out its planned activities, supported by an annual compliance risk assessment placed before the Board or the ACB"
+  },
+  {
+   "title": "Have compliance vet internal policies",
+   "plain": "Have the compliance function check internal policies and communications against laws and regulations.",
+   "paras": [
+    "26I",
+    "3(3)(9)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "vet internal policies and communications to confirm they are consistent with statutes and regulations"
+  },
+  {
+   "title": "Make the CCO the contact point for RBI and NABARD",
+   "plain": "Make the CCO the bank's nodal point of contact with RBI and NABARD and its reference point on regulatory questions.",
+   "paras": [
+    "26I",
+    "3(3)(9)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "The CCO shall be the nodal point of contact between the bank and RBI/NABARD."
+  },
+  {
+   "title": "Keep internal audit staff for three years",
+   "plain": "Fix the tenure of internal audit staff at ordinarily not less than three years.",
+   "paras": [
+    "26J",
+    "3(3)(9)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Low",
+   "quote": "ordinarily have the tenure of its staff fixed at not less than three years"
+  },
+  {
+   "title": "Audit everything within three years",
+   "plain": "Audit all significant activities at least once in a cycle of up to three years, and high-risk areas more often, using risk-based internal audit.",
+   "paras": [
+    "26J",
+    "3(3)(9)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "audit all significant activities over a defined cycle (ordinarily not exceeding three years), with high-risk areas reviewed more frequently using a Risk-based Internal Audit (RBIA) approach"
+  },
+  {
+   "title": "Adopt a risk-based internal audit policy",
+   "plain": "Adopt a policy on risk-based internal audit that sets the roles of risk and audit, the risk assessment method and the longest gap between audits.",
+   "paras": [
+    "26K",
+    "3(3)(9)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "A bank is expected to adopt a clear internal policy on RBIA that defines the respective roles of the Risk Management and Internal Audit Functions"
+  },
+  {
+   "title": "Prepare a risk matrix for each activity",
+   "plain": "Prepare a risk exposure matrix of inherent and control risk for each business activity to set audit priorities.",
+   "paras": [
+    "26K",
+    "3(3)(9)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "The Risk Exposure Matrix should be prepared separately for each business activity."
+  },
+  {
+   "title": "Cover all material risks in the audit plan",
+   "plain": "Build an audit plan covering all material risk areas, with high-risk areas audited more often and in more depth.",
+   "paras": [
+    "26K",
+    "3(3)(9)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "The audit plan shall cover all material risk areas, with frequency and intensity of coverage determined by the level and trend of risk."
+  },
+  {
+   "title": "Escalate serious audit findings quickly",
+   "plain": "Have internal audit escalate findings with significant risk to the Board, audit committee or senior management in good time.",
+   "paras": [
+    "26K",
+    "3(3)(9)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "issues with significant risk implications should be escalated by the Internal Audit Function to the Board / ACB, or Senior Management in a timely manner."
+  },
+  {
+   "title": "Tell NABARD five working days before changes",
+   "plain": "Tell NABARD at least five working days before appointing, reappointing or removing a CRO, CCO or HIA, or changing their tenure.",
+   "paras": [
+    "26L",
+    "3(3)(9)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "High",
+   "quote": "prior intimation of at least five working days shall be provided to NABARD."
+  },
+  {
+   "title": "Send the candidate's profile to RBI",
+   "plain": "Send the candidate's profile and a fit and proper confirmation with each intimation to NABARD.",
+   "paras": [
+    "26L",
+    "3(3)(9)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "Such intimation shall be accompanied by the candidate’s profile and a confirmation from the competent authority stating that the candidate is ‘fit and proper’."
+  },
+  {
+   "title": "Wait five working days before confirming",
+   "plain": "Tell the candidate of the appointment only after five working days from NABARD's receipt of the intimation, if NABARD has not objected.",
+   "paras": [
+    "26L",
+    "3(3)(9)"
+   ],
+   "due": "April 1, 2027",
+   "priority": "Medium",
+   "quote": "The appointment may be communicated to the candidate by the bank only after the lapse of five working days from the date of receipt of intimation by NABARD"
+  }
+ ],
+ "penalties": []
+}

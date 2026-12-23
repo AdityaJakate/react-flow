@@ -1,0 +1,319 @@
+{
+ "code": "md-13794",
+ "summary": [
+  "RBI has issued new Directions on secondary market transactions in Government securities, in force from December 21, 2026, bringing its rules on outright, When Issued and short sale trades into one document.",
+  "Trades in the over-the-counter market not done on NDS-OM must be reported to NDS-OM by both sides within 15 minutes, and all trades settle on a T+1, delivery versus payment basis through CCIL.",
+  "When Issued trades happen only on NDS-OM, within position limits of 25 per cent of the notified amount for scheduled banks and standalone primary dealers and 10 per cent for others; individuals may only buy.",
+  "Only scheduled banks, standalone primary dealers and other entities RBI permits may short sell Central Government securities, within set limits, and must deliver on settlement and cover within three months.",
+  "Short sales must be tagged on NDS-OM, held in a Securities Short Sold account, kept in the held-for-trading book and audited concurrently.",
+  "Failed settlements count as SGL bouncing, and RBI may bar anyone who breaks these Directions from the market for up to a month at a time.",
+  "The circulars listed in Annex I are repealed."
+ ],
+ "whatChanged": "New Master Direction. It consolidates RBI's instructions on outright, When Issued and short sale transactions in Government securities, adds rules on reporting, settlement, accounting and conduct, and repeals the circulars listed in Annex I.",
+ "obligations": [
+  {
+   "title": "Give constituents access to the NDS-OM web module",
+   "plain": "Direct members of NDS-OM must give their non-individual gilt account holders access to the web-based NDS-OM module unless they opt out in writing.",
+   "paras": [
+    "8"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A direct member of NDS-OM shall provide access to the web-based NDS-OM module to its constituent gilt account holders (excluding individuals) for undertaking transactions in Government securities."
+  },
+  {
+   "title": "Give individuals web access on request",
+   "plain": "Direct members must give individual gilt account holders, and depository participant banks their demat holders, NDS-OM web access when asked.",
+   "paras": [
+    "9"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A direct member of NDS-OM shall provide access to the web-based NDS-OM module to its constituent individual gilt account holders on specific request."
+  },
+  {
+   "title": "Trade in lots of ₹10,000 face value",
+   "plain": "Trade Government securities on price or yield basis in a minimum of ₹10,000 face value and multiples of ₹10,000.",
+   "paras": [
+    "10"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Such transactions shall be undertaken for a minimum amount of ₹10,000 (Face Value) and in multiples of ₹10,000 thereafter"
+  },
+  {
+   "title": "Trade only during market hours",
+   "plain": "Trade over the counter between 9 AM and 5 PM on Mumbai working days, or as RBI specifies.",
+   "paras": [
+    "11"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "The market timings for transactions in Government securities shall be from 9:00 AM to 5:00 PM on a Mumbai working day"
+  },
+  {
+   "title": "Sell contracted securities only under the set conditions",
+   "plain": "Sell securities you have contracted to buy, repurchase or borrow only if the contract came first, is with RBI or guaranteed by CCIL, and settles no later than the sale.",
+   "paras": [
+    "12"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "the contract is with the Reserve Bank or the transaction is guaranteed for settlement by the Clearing Corporation of India Limited (CCIL)"
+  },
+  {
+   "title": "Report off-platform trades within 15 minutes",
+   "plain": "Have both counterparties report every trade not done on NDS-OM to NDS-OM within 15 minutes of agreeing the price.",
+   "paras": [
+    "14"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Transactions in Government securities, other than transactions undertaken on NDS-OM (including using the NDS-OM web module), shall be reported to NDS-OM by both counterparties within 15 minutes of execution (the time when the price is agreed)."
+  },
+  {
+   "title": "Exchange trade confirmations",
+   "plain": "Exchange counterparty confirmations for every trade that was not matched on NDS-OM.",
+   "paras": [
+    "15"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Eligible participants shall exchange counterparty confirmation for all transactions in Government securities, other than those matched on NDS-OM."
+  },
+  {
+   "title": "Settle trades on T+1",
+   "plain": "Settle all Government securities trades on a T+1 basis unless RBI permits otherwise.",
+   "paras": [
+    "16"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "All transactions in Government securities shall be settled on a T+1 basis."
+  },
+  {
+   "title": "Settle on delivery versus payment through CCIL",
+   "plain": "Settle all trades on a delivery versus payment basis through CCIL or another clearing agency RBI approves.",
+   "paras": [
+    "16"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "All transactions in Government securities shall be settled on a DvP basis through CCIL or any other clearing agency approved by the Reserve Bank for the purpose."
+  },
+  {
+   "title": "Take responsibility for constituents' settlement",
+   "plain": "Direct members of NDS-OM are responsible for settling the trades of their gilt and demat account holders.",
+   "paras": [
+    "16"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A direct member of NDS-OM shall be responsible for the settlement of transactions of its gilt account holders and demat account holders, in terms of these Directions."
+  },
+  {
+   "title": "Send exchange trade data to RBI",
+   "plain": "Stock exchanges must give RBI the returns, documents and information it asks for on Government securities trades.",
+   "paras": [
+    "18"
+   ],
+   "due": null,
+   "priority": "Low",
+   "quote": "Recognised stock exchanges shall furnish returns, documents and other information relating to secondary market transactions in Government securities to the Reserve Bank"
+  },
+  {
+   "title": "Keep individuals to long When Issued positions",
+   "plain": "Let resident individuals, HUFs, NRIs and OCIs take only long positions in the When Issued market.",
+   "paras": [
+    "21"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Resident individuals, Hindu Undivided Families, Non-Resident Indians, and Overseas Citizens of India may undertake only long positions in the ‘When Issued’ market."
+  },
+  {
+   "title": "Close short When Issued positions by the auction",
+   "plain": "Other entities must close any short net When Issued position by the close of When Issued trading on the auction date.",
+   "paras": [
+    "23"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "All other entities may undertake both long and short positions in the ‘When Issued’ market but shall close their short ‘net position’, if any, by the close of ‘When Issued’ trading on the date of auction."
+  },
+  {
+   "title": "Stay within When Issued position limits",
+   "plain": "Keep When Issued positions within 25 per cent of the notified amount, long or short, for scheduled banks and standalone primary dealers, and 10 per cent for others.",
+   "paras": [
+    "24"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "The open position limits in the ‘When Issued’ market for an eligible entity shall be as set out"
+  },
+  {
+   "title": "Trade When Issued only on NDS-OM",
+   "plain": "Do When Issued trades only on NDS-OM; a position may be closed bilaterally if reported within 15 minutes.",
+   "paras": [
+    "27"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "‘When Issued’ transactions shall be undertaken only on NDS-OM."
+  },
+  {
+   "title": "Audit When Issued trades concurrently",
+   "plain": "Put every When Issued trade under concurrent audit and report any breach to RBI's Financial Markets Regulation Department at once.",
+   "paras": [
+    "33"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "All ‘When Issued’ transactions shall be subject to concurrent audit to ensure compliance with regulatory requirements."
+  },
+  {
+   "title": "Short sell only if eligible",
+   "plain": "Short sell Central Government securities, other than Treasury Bills, only if you are a scheduled bank, a standalone primary dealer, a permitted primary co-operative bank or another entity RBI permits.",
+   "paras": [
+    "35"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "The following entities shall be eligible to undertake short sale transactions"
+  },
+  {
+   "title": "Stay within short sale limits",
+   "plain": "Short sell no more than 2 per cent of a liquid security's outstanding stock or ₹500 crore, whichever is higher, and 1 per cent or ₹250 crore for other securities.",
+   "paras": [
+    "37"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Liquid Government security: Two per cent of the outstanding stock of the Government security, or ₹500 crore, whichever is higher."
+  },
+  {
+   "title": "Deliver short sold securities on settlement",
+   "plain": "Always deliver short sold securities on the settlement date, using an outright purchase, repo or securities borrowing.",
+   "paras": [
+    "40"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Eligible Government securities that are short sold, including notional short sales, shall be invariably delivered on the settlement date."
+  },
+  {
+   "title": "Do not deliver short sales from RBI liquidity",
+   "plain": "Never use securities acquired under RBI's Liquidity Adjustment Facility or other liquidity facilities to deliver against short sales.",
+   "paras": [
+    "40"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Government securities acquired under the Reserve Bank’s Liquidity Adjustment Facility or any other liquidity facility shall not be used for delivery against short sales."
+  },
+  {
+   "title": "Cover short sales within three months",
+   "plain": "Cover every short sale within three months by buying the same security outright, in the market or at auction.",
+   "paras": [
+    "41"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "Short sales, including ‘notional’ short sales, shall be covered within a period of three months from the date of transaction (inclusive of the date) by outright purchase of an equivalent amount (face value) of the same Government security"
+  },
+  {
+   "title": "Audit short sales concurrently",
+   "plain": "Put every short sale under concurrent audit and report any breach to RBI's Financial Markets Regulation Department at once.",
+   "paras": [
+    "42"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "All short sale transactions shall be subject to concurrent audit to ensure compliance with regulatory requirements."
+  },
+  {
+   "title": "Tag short sales on NDS-OM",
+   "plain": "Tag short sales and their cover trades on NDS-OM.",
+   "paras": [
+    "43"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An eligible entity undertaking short sale transactions and related cover transactions shall tag such transactions on NDS-OM."
+  },
+  {
+   "title": "Report bilateral short sales within 15 minutes",
+   "plain": "Report any short sale done bilaterally to NDS-OM within 15 minutes of the trade.",
+   "paras": [
+    "44"
+   ],
+   "due": null,
+   "priority": "High",
+   "quote": "A short sale transaction executed bilaterally shall be reported to NDS-OM within 15 minutes of execution of the trade."
+  },
+  {
+   "title": "Record short sales in a separate account",
+   "plain": "Record short sales in a Securities Short Sold account created for the purpose.",
+   "paras": [
+    "47"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A short sale transaction shall be reflected in a Securities Short Sold (SSS) Account, specifically created for this purpose."
+  },
+  {
+   "title": "Mark short sales to market daily",
+   "plain": "Hold short sales and cover trades in the held-for-trading book and mark them to market every day.",
+   "paras": [
+    "48"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A short sale transaction and related cover transaction shall be accounted in the Held For Trading (HFT) category of the investment portfolio and marked to market on a daily basis."
+  },
+  {
+   "title": "Book own-portfolio deliveries as internal borrowing",
+   "plain": "Banks delivering their own securities against a notional short sale must book it as internal borrowing and return the securities at the same book value.",
+   "paras": [
+    "49"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "A bank delivering eligible Government securities out of its own portfolio to cover a ‘notional’ short sale shall account for the transaction as an internal borrowing"
+  },
+  {
+   "title": "Give RBI the information it asks for",
+   "plain": "Send RBI any information, statement or clarification it asks for on your Government securities trades, in the time and form it sets.",
+   "paras": [
+    "50"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "Such eligible participants shall furnish such information, statement, or clarification within such time, and in the manner, as specified by the Reserve Bank, from time to time."
+  },
+  {
+   "title": "Follow the FIMMDA code of conduct",
+   "plain": "Follow FIMMDA's code of conduct when trading Government securities, and comply with RBI's market abuse directions.",
+   "paras": [
+    "55"
+   ],
+   "due": null,
+   "priority": "Medium",
+   "quote": "An eligible participant shall adhere to the code of conduct published by FIMMDA for transacting in Government securities."
+  }
+ ],
+ "penalties": [
+  {
+   "text": "A settlement that fails because the buyer's current account or the seller's SGL or CSGL account at RBI is short counts as SGL bouncing and attracts the penalties in RBI's July 14, 2010 circular.",
+   "paras": [
+    "52"
+   ]
+  },
+  {
+   "text": "RBI may bar a person or entity that breaks these Directions from secondary market trading in Government securities for up to one month at a time, on top of any other penal action, after giving them a hearing, and will make the action public.",
+   "paras": [
+    "56"
+   ]
+  }
+ ]
+}
