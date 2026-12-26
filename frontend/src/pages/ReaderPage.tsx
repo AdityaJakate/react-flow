@@ -4,11 +4,11 @@ import { useQuery } from '@tanstack/react-query';
 import { api } from '../api/client';
 import { fmtDate, lakh } from '../api/format';
 import type { DocumentDetail, Link as DocLink } from '../api/types';
-import { AppliesBadge, RbiButton, TypeBadge, ViewButton } from '../components/DocBits';
+import { AppliesBadge, READER_TABS, RbiButton, TypeBadge, ViewButton } from '../components/DocBits';
 import { Badge, Card, Collapse, EmptyState, ErrorState, Icon, LinkButton, Loading, Segmented, Tabs, priorityTone } from '../components/ui';
 import { useProfile } from '../features/profile/profile';
 
-type Tab = 'full' | 'summary' | 'obligations' | 'penalties' | 'linked' | 'compare';
+type Tab = keyof typeof READER_TABS;
 
 export function ReaderPage() {
   const { code = '' } = useParams();
@@ -23,12 +23,12 @@ export function ReaderPage() {
   const doc = d.document;
 
   const tabs = [
-    { id: 'full', label: 'Full document', icon: 'docs' as const },
-    { id: 'summary', label: 'Summary', icon: 'sparkle' as const },
-    { id: 'obligations', label: 'Obligations', icon: 'check' as const, count: d.obligations.length },
-    { id: 'penalties', label: 'Penalties', icon: 'scale' as const, count: d.penalties.length + (d.penaltyNotes?.length ?? 0) },
-    { id: 'linked', label: 'Linked documents', icon: 'link' as const, count: d.links.length },
-    { id: 'compare', label: 'Compare versions', icon: 'diff' as const },
+    { id: 'full', label: READER_TABS.full, icon: 'docs' as const },
+    { id: 'summary', label: READER_TABS.summary, icon: 'sparkle' as const },
+    { id: 'obligations', label: READER_TABS.obligations, icon: 'check' as const, count: d.obligations.length },
+    { id: 'penalties', label: READER_TABS.penalties, icon: 'scale' as const, count: d.penalties.length + (d.penaltyNotes?.length ?? 0) },
+    { id: 'linked', label: READER_TABS.linked, icon: 'link' as const, count: d.links.length },
+    { id: 'compare', label: READER_TABS.compare, icon: 'diff' as const },
   ];
 
   return (
@@ -44,7 +44,7 @@ export function ReaderPage() {
         <div className="page-actions"><RbiButton url={doc.sourceUrl} label="Open on RBI's website" /></div>
       </div>
       {profile?.entityType && doc.reason && (
-        <div className={`banner ${doc.applies ? 'banner-ok' : ''}`}><strong>{doc.applies ? 'Why it applies to you. ' : 'Why it doesn\'t apply to you. '}</strong>{doc.reason}</div>
+        <div className={`callout ${doc.applies ? 'callout-blue' : ''}`}><strong className="callout-title">{doc.applies ? 'Why it applies to you' : 'Why it doesn\'t apply to you'}</strong>{doc.reason}</div>
       )}
       <Tabs items={tabs} active={tab} onChange={(t) => setParams({ tab: t }, { replace: true })} />
       <div className="tab-body">
@@ -69,11 +69,11 @@ function FullText({ d }: { d: DocumentDetail }) {
     </Card>
   );
   return (
-    <div className="stack">
+    <div className="chapters">
       {d.preamble && <p className="muted">{d.preamble}</p>}
       {d.chapters.map((c) => (
         <Collapse key={c.code} title={c.name} count={c.paragraphs.length} actions={c.ruleLabel && <Badge>{c.ruleLabel}</Badge>}>
-          <div className="paras">
+          <div>
             {c.paragraphs.map((p, i) => (
               <article key={`${p.no}-${i}`} className="para" id={p.no ? `para-${p.no}` : undefined}>
                 <header><span className="para-no">{p.no}</span><h3>{p.heading}</h3>{p.changeLabel && <Badge tone="purple">{p.changeLabel}</Badge>}</header>
@@ -152,7 +152,7 @@ function Penalties({ d }: { d: DocumentDetail }) {
       {d.penalties.length > 0 && notes.length > 0 && <h3 className="sub">Penalties RBI has imposed</h3>}
       {d.penalties.map((p) => (
         <Card key={p.code} title={`${p.entityName}: ${lakh(p.amountLakh)}`}
-              actions={<>{p.pressUrl && <LinkButton to={p.pressUrl} size="sm" variant="ghost" icon="external">Press release</LinkButton>}</>}>
+              actions={<>{p.pressUrl && <LinkButton to={p.pressUrl} size="sm" icon="external">Press release</LinkButton>}</>}>
           <p className="muted">Order of {fmtDate(p.orderDate)}{p.para ? `, under paragraph ${p.para}` : ''}</p>
           <p>{p.finding}</p>
           {p.steps.length > 0 && <><h3 className="sub">How to avoid it</h3><ol>{p.steps.map((s) => <li key={s}>{s}</li>)}</ol></>}
@@ -183,30 +183,49 @@ function Linked({ d }: { d: DocumentDetail }) {
   );
 }
 
-function short(s: string, n = 34) { return s.length > n ? s.slice(0, n - 1) + '…' : s; }
+/** Splits a title into at most two lines of about n characters, ending in … when it is longer. */
+function twoLines(s: string, n: number): string[] {
+  if (s.length <= n) return [s];
+  const cut = s.lastIndexOf(' ', n);
+  const first = s.slice(0, cut > 0 ? cut : n);
+  const rest = s.slice(first.length).trim();
+  return [first, rest.length > n ? rest.slice(0, n - 1) + '…' : rest];
+}
+
+function DiagramBox({ x, y, width, type, title, center }: { x: number; y: number; width: number; type: string; title: string; center?: boolean }) {
+  return (
+    <>
+      <title>{title}</title>
+      <rect x={x} y={y} width={width} height={BOX_H} rx={10} className={`diagram-node ${center ? 'is-center' : ''}`} />
+      <text x={x + 14} y={y + 21} className="diagram-type">{type}</text>
+      {twoLines(title, Math.floor((width - 28) / 7.4)).map((t, i) => <text key={i} x={x + 14} y={y + 40 + i * 17} className="diagram-label">{t}</text>)}
+    </>
+  );
+}
+
+const BOX_H = 68;
 
 export function LinkDiagram({ center, links }: { center: string; links: DocLink[] }) {
-  const w = 760, rowH = 64, h = Math.max(180, links.length * rowH + 40);
-  const cy = h / 2;
+  // On a phone the links hang below the document, because side by side the text would be too small to read.
+  const narrow = window.matchMedia?.('(max-width: 760px)').matches ?? false;
+  const w = narrow ? 326 : 920, rowH = narrow ? 104 : 88;
+  const boxX = narrow ? 24 : 500, boxW = w - boxX - 1;
+  const h = narrow ? BOX_H + links.length * rowH + 1 : Math.max(120, links.length * rowH);
+  const centerY = narrow ? 1 : (h - BOX_H) / 2;
   return (
-    <svg className="diagram" viewBox={`0 0 ${w} ${h}`} role="img" aria-label="Diagram of linked documents">
+    <svg className="diagram" viewBox={`0 0 ${w} ${h}`} role="group" aria-label="Diagram of linked documents">
       {links.map((l, i) => {
-        const y = 40 + i * rowH + 12;
+        const y = narrow ? BOX_H + i * rowH + 35 : (h - links.length * rowH) / 2 + i * rowH + 10;
+        const mid = y + BOX_H / 2, from = centerY + BOX_H / 2;
         return (
           <g key={l.relation + l.code}>
-            <path d={`M250 ${cy} C 330 ${cy}, 330 ${y}, 410 ${y}`} className="diagram-edge" fill="none" />
-            <text x={330} y={(cy + y) / 2 - 6} className="diagram-rel" textAnchor="middle">{l.relation}</text>
-            <a href={`/documents/${l.code}`}>
-              <rect x={410} y={y - 22} width={330} height={44} rx={8} className="diagram-node" />
-              <text x={424} y={y - 4} className="diagram-type">{l.type}</text>
-              <text x={424} y={y + 13} className="diagram-label">{short(l.title, 46)}</text>
-            </a>
+            <path d={narrow ? `M10 ${BOX_H} V ${mid} H ${boxX}` : `M320 ${from} C 410 ${from}, 410 ${mid}, ${boxX} ${mid}`} className="diagram-edge" />
+            <text x={narrow ? boxX : 410} y={narrow ? y - 9 : (from + mid) / 2 + 4} className="diagram-rel" textAnchor={narrow ? 'start' : 'middle'}>{l.relation}</text>
+            <a href={`/documents/${l.code}`}><DiagramBox x={boxX} y={y} width={boxW} type={l.type} title={l.title} /></a>
           </g>
         );
       })}
-      <rect x={20} y={cy - 30} width={230} height={60} rx={10} className="diagram-node is-center" />
-      <text x={34} y={cy - 6} className="diagram-type">This document</text>
-      <text x={34} y={cy + 13} className="diagram-label">{short(center, 30)}</text>
+      <g><DiagramBox x={1} y={centerY} width={narrow ? w - 2 : 319} type="This document" title={center} center /></g>
     </svg>
   );
 }
@@ -227,8 +246,8 @@ function Compare({ d }: { d: DocumentDetail }) {
               <tr key={r.para} className={`kind-${r.kind.toLowerCase()}`}>
                 <td>{r.para}</td>
                 <td><Badge tone={r.kind === 'Added' ? 'green' : r.kind === 'Removed' ? 'red' : r.kind === 'Rewritten' ? 'amber' : 'neutral'}>{r.kind}</Badge></td>
-                <td className="old">{r.oldText}</td>
-                <td className="new">{r.newText}{r.note && <div className="cell-sub">{r.note}</div>}</td>
+                <td className="old" data-label={c.oldLabel}>{r.oldText}</td>
+                <td className="new" data-label={c.newLabel}>{r.newText}{r.note && <div className="cell-sub">{r.note}</div>}</td>
               </tr>
             ))}
           </tbody>

@@ -9,11 +9,11 @@ export function PenaltiesPage() {
   const [pick, setPick] = useState<Penalty>();
 
   const columns: Column<Penalty>[] = [
-    { key: 'date', header: 'Order date', width: '120px', render: (p) => fmtDate(p.orderDate), sortValue: (p) => p.orderDate },
-    { key: 'who', header: 'Entity', width: '230px', render: (p) => <span className="cell-title">{p.entityName}</span>, sortValue: (p) => p.entityName },
-    { key: 'amt', header: 'Penalty', width: '120px', align: 'right', render: (p) => lakh(p.amountLakh), sortValue: (p) => p.amountLakh },
-    { key: 'found', header: 'What RBI found', render: (p) => <span className="cell-sub">{p.finding}</span> },
-    { key: 'rule', header: 'Rule', width: '190px', render: (p) => <span className="cell-sub">{p.documentTitle ? `${p.documentTitle}${p.para ? ` · ${p.para}` : ''}` : 'Paragraph not mapped'}</span> },
+    { key: 'date', header: 'Order date', width: '140px', render: (p) => <span className="nowrap">{fmtDate(p.orderDate)}</span>, sortValue: (p) => p.orderDate },
+    { key: 'who', narrow: 'title', header: 'Entity', width: '230px', render: (p) => <span className="cell-title">{p.entityName}</span>, sortValue: (p) => p.entityName },
+    { key: 'amt', header: 'Penalty', width: '130px', align: 'right', render: (p) => <span className="cell-title">{lakh(p.amountLakh)}</span>, sortValue: (p) => p.amountLakh },
+    { key: 'found', narrow: 'full', header: 'What RBI found', render: (p) => <span className="cell-sub">{p.finding}</span> },
+    { key: 'rule', narrow: 'full', header: 'Rule', width: '190px', render: (p) => <span className="cell-sub">{p.documentTitle ? `${p.documentTitle}${p.para ? ` · ${p.para}` : ''}` : 'Paragraph not mapped'}</span> },
   ];
 
   if (view.isLoading) return <Loading />;

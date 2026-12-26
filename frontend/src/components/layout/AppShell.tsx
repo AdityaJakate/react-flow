@@ -32,27 +32,34 @@ export function AppShell() {
   const [q, setQ] = useState('');
   const submit = (e: FormEvent) => { e.preventDefault(); if (q.trim()) navigate(`/search?q=${encodeURIComponent(q.trim())}`); };
 
+  // On a phone these two sit in the top bar, because the bottom menu only has room for five labelled items.
+  const tools = (
+    <>
+      <button type="button" className="rail-item" onClick={() => setDark(!dark)} aria-label={dark ? 'Light mode' : 'Dark mode'}>
+        <Icon name={dark ? 'sun' : 'moon'} size={18} />
+        <span className="rail-tip" role="tooltip">{dark ? 'Light mode' : 'Dark mode'}</span>
+      </button>
+      <NavLink to="/admin" className={({ isActive }) => `rail-item ${isActive ? 'is-active' : ''}`} aria-label="Editors">
+        <Icon name="settings" size={18} />
+        <span className="rail-tip" role="tooltip">Editors</span>
+      </NavLink>
+    </>
+  );
+
   return (
     <div className="shell">
       <nav className="rail" aria-label="Main">
         <NavLink to="/overview" className="rail-logo" aria-label="RBI Simplify home">
-          <img src="/eqomply-logo.jpeg" alt="" width={30} height={30} />
+          <img src="/eqomply-logo.jpeg" alt="" width={36} height={36} />
         </NavLink>
         {NAV.map((n) => (
-          <NavLink key={n.to} to={n.to} className={({ isActive }) => `rail-item ${isActive ? 'is-active' : ''}`} aria-label={n.label}>
+          <NavLink key={n.to} to={n.to} className={({ isActive }) => `rail-item ${isActive ? 'is-active' : ''} ${n.to === '/setup' ? 'rail-wide' : ''}`} aria-label={n.label}>
             <Icon name={n.icon} size={18} />
             <span className="rail-tip" role="tooltip">{n.label}</span>
           </NavLink>
         ))}
         <div className="rail-spacer" />
-        <button type="button" className="rail-item" onClick={() => setDark(!dark)} aria-label={dark ? 'Light mode' : 'Dark mode'}>
-          <Icon name={dark ? 'sun' : 'moon'} size={18} />
-          <span className="rail-tip" role="tooltip">{dark ? 'Light mode' : 'Dark mode'}</span>
-        </button>
-        <NavLink to="/admin" className={({ isActive }) => `rail-item ${isActive ? 'is-active' : ''}`} aria-label="Editors">
-          <Icon name="settings" size={18} />
-          <span className="rail-tip" role="tooltip">Editors</span>
-        </NavLink>
+        <div className="rail-wide">{tools}</div>
       </nav>
       <div className="main">
         <header className="topbar">
@@ -63,8 +70,11 @@ export function AppShell() {
           </form>
           <NavLink to="/setup" className="profile-chip" title="Change your entity">
             <Icon name="user" size={14} />
-            <span>{typeName ? `${typeName}${profile?.layer ? ` · ${profile.layer}` : ''}` : 'Choose your entity type'}</span>
+            {typeName
+              ? <span><span className="wide-only">{typeName}</span><span className="narrow-only">{profile?.entityType}</span>{profile?.layer ? ` · ${profile.layer}` : ''}</span>
+              : <span><span className="wide-only">Choose your entity type</span><span className="narrow-only">Your entity</span></span>}
           </NavLink>
+          <div className="top-tools">{tools}</div>
         </header>
         <main className="content"><Outlet /></main>
         <footer className="foot">

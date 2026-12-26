@@ -17,7 +17,7 @@ function RbiImportCard() {
       {q.isLoading ? <Loading /> : q.error ? <ErrorState error={q.error} /> : s && (
         <>
           <p className="muted small">Each night the server reads the text of every RBI document here, splits it into chapters and paragraphs, and adds new notifications. It waits a few seconds between pages.</p>
-          <div className="cell-actions">{Object.entries(s.documents).map(([k, v]) => <Badge key={k} tone={k === 'Loaded' ? 'green' : k === 'Failed' ? 'red' : 'neutral'}>{k}: {v}</Badge>)}</div>
+          <div className="badges">{Object.entries(s.documents).map(([k, v]) => <Badge key={k} tone={k === 'Loaded' ? 'green' : k === 'Failed' ? 'red' : 'neutral'}>{k}: {v}</Badge>)}</div>
           <p className="muted small">Next notification id to check: {s.nextNotificationId}</p>
         </>
       )}
@@ -40,7 +40,7 @@ function AiCard() {
           {!s.keySet
             ? <p className="muted small">Off. Set ANTHROPIC_API_KEY on the server to turn it on. Each document costs API credits.</p>
             : <p className="muted small">Each night {s.model} reads documents whose full text is in, newest first, and writes a plain summary, what it changes, its obligations and any penalties the text states. Each point cites RBI's paragraph. Pressing the button costs API credits.</p>}
-          <div className="cell-actions">{Object.entries(s.documents).map(([k, v]) => <Badge key={k} tone={k === 'Done' ? 'green' : k === 'Failed' ? 'red' : 'neutral'}>{k}: {v}</Badge>)}</div>
+          <div className="badges">{Object.entries(s.documents).map(([k, v]) => <Badge key={k} tone={k === 'Done' ? 'green' : k === 'Failed' ? 'red' : 'neutral'}>{k}: {v}</Badge>)}</div>
           {last?.finishedAt && <p className="muted small">Last run: {Object.entries(last.outcomes ?? {}).map(([k, v]) => `${k} ${v}`).join(', ') || 'nothing to do'} · {(last.inputTokens ?? 0).toLocaleString()} tokens in, {(last.outputTokens ?? 0).toLocaleString()} out{last.error ? ` · ${last.error}` : ''}</p>}
         </>
       )}
@@ -56,13 +56,13 @@ export function AdminInboxPage() {
   const ignore = useMutation({ mutationFn: (id: number) => adminApi.setInboxStatus(id, 'IGNORED'), onSuccess: () => qc.invalidateQueries({ queryKey: ['inbox'] }) });
 
   const columns: Column<InboxRow>[] = [
-    { key: 'date', header: 'Published', width: '120px', render: (i) => fmtDate(i.publishedAt), sortValue: (i) => i.publishedAt },
+    { key: 'date', header: 'Published', width: '140px', render: (i) => <span className="nowrap">{fmtDate(i.publishedAt)}</span>, sortValue: (i) => i.publishedAt },
     { key: 'feed', header: 'Feed', width: '150px', render: (i) => <span className="cell-sub">{i.feed}</span>, sortValue: (i) => i.feed },
-    { key: 'title', header: 'Title', render: (i) => <span className="cell-title">{i.title}</span> },
+    { key: 'title', narrow: 'title', header: 'Title', render: (i) => <span className="cell-title">{i.title}</span> },
     { key: 'status', header: 'Status', width: '100px', render: (i) => <Badge tone={i.status === 'NEW' ? 'blue' : 'neutral'}>{i.status.toLowerCase()}</Badge> },
     { key: 'act', header: '', width: '260px', align: 'right', render: (i) => (
       <div className="cell-actions">
-        {i.link && <LinkButton to={i.link} size="sm" variant="ghost" icon="external">RBI</LinkButton>}
+        {i.link && <LinkButton to={i.link} size="sm" icon="external">RBI</LinkButton>}
         {i.status === 'NEW' && <>
           <Button size="sm" onClick={() => ignore.mutate(i.id)}>Ignore</Button>
           <LinkButton size="sm" variant="primary" icon="plus"

@@ -11,13 +11,13 @@ export function ObligationsPage() {
   const [pick, setPick] = useState<Obligation>();
 
   const columns: Column<Obligation>[] = [
-    { key: 'prio', header: 'Priority', width: '100px', render: (o) => <Badge tone={priorityTone(o.priority)}>{o.priority}</Badge>,
+    { key: 'prio', header: 'Priority', width: '120px', render: (o) => <Badge tone={priorityTone(o.priority)}>{o.priority}</Badge>,
       sortValue: (o) => PRIORITY_ORDER[o.priority] ?? 9 },
-    { key: 'title', header: 'What to do', render: (o) => <div><div className="cell-title">{o.title}</div><div className="cell-sub">{o.plain}</div></div>,
+    { key: 'title', narrow: 'title', header: 'What to do', render: (o) => <div><div className="cell-title">{o.title}</div><div className="cell-sub">{o.plain}</div></div>,
       sortValue: (o) => o.title.toLowerCase() },
-    { key: 'from', header: 'From', width: '220px', render: (o) => <span className="cell-sub">{o.documentTitle}{o.para ? ` · para ${o.para}` : ''}</span>,
+    { key: 'from', header: 'From', width: '260px', narrow: 'full', render: (o) => <span className="cell-sub">{o.documentTitle}{o.para ? ` · para ${o.para}` : ''}</span>,
       sortValue: (o) => o.documentTitle },
-    { key: 'due', header: 'Due', width: '110px', render: (o) => (o.dueOn ? fmtDate(o.dueOn) : <span className="muted">Ongoing</span>),
+    { key: 'due', header: 'Due', width: '130px', render: (o) => (o.dueOn ? <span className="nowrap">{fmtDate(o.dueOn)}</span> : <span className="muted">Ongoing</span>),
       sortValue: (o) => o.dueOn ?? '9999' },
   ];
 

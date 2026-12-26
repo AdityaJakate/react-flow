@@ -21,15 +21,15 @@ export function DocumentsPage() {
     && (source === 'All' || d.source === source));
 
   const columns: Column<DocumentSummary>[] = [
-    { key: 'type', header: 'Type', width: '130px', render: (d) => <TypeBadge type={d.type} />, sortValue: (d) => d.type },
-    { key: 'title', header: 'Document', render: (d) => (
+    { key: 'type', header: 'Type', width: '150px', render: (d) => <TypeBadge type={d.type} />, sortValue: (d) => d.type },
+    { key: 'title', header: 'Document', narrow: 'title', render: (d) => (
         <div><div className="cell-title">{d.shortTitle ?? d.title}</div><div className="cell-sub">{d.refNo ?? d.source}</div></div>),
       sortValue: (d) => (d.shortTitle ?? d.title).toLowerCase() },
-    { key: 'issued', header: 'Issued', width: '110px', render: (d) => fmtDate(d.issuedOn), sortValue: (d) => d.issuedOn },
+    { key: 'issued', header: 'Issued', width: '130px', render: (d) => <span className="nowrap">{fmtDate(d.issuedOn)}</span>, sortValue: (d) => d.issuedOn },
     { key: 'status', header: 'Status', width: '170px', render: (d) => <span className="cell-sub">{d.status}</span>, sortValue: (d) => d.status },
-    ...(hasProfile ? [{ key: 'applies', header: 'For you', width: '120px', render: (d: DocumentSummary) => <AppliesBadge doc={d} />,
+    ...(hasProfile ? [{ key: 'applies', header: 'For you', width: '140px', render: (d: DocumentSummary) => <AppliesBadge doc={d} />,
       sortValue: (d: DocumentSummary) => (d.applies ? 0 : 1) }] : []),
-    { key: 'actions', header: '', width: '190px', align: 'right', render: (d) => (
+    { key: 'actions', header: '', width: '210px', align: 'right', render: (d) => (
         <div className="cell-actions"><RbiButton url={d.sourceUrl} label="RBI" /><ViewButton code={d.code} /></div>) },
   ];
 

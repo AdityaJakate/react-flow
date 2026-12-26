@@ -9,6 +9,8 @@ export type Column<T> = {
   sortValue?: (row: T) => string | number | undefined;
   width?: string;
   align?: 'left' | 'right' | 'center';
+  /** On a phone each row is a card: 'title' heads the card, 'full' takes its whole width. Others sit two to a line. */
+  narrow?: 'title' | 'full';
 };
 
 export type DataTableProps<T> = {
@@ -71,7 +73,7 @@ export function DataTable<T>({ rows, columns, rowKey, searchText, searchPlacehol
               <input value={q} onChange={(e) => { setQ(e.target.value); setPage(0); }} placeholder={searchPlaceholder} aria-label={searchPlaceholder} />
             </label>
           )}
-          <div className="dt-tools">{toolbar}</div>
+          {toolbar && <div className="dt-tools">{toolbar}</div>}
         </div>
       )}
       <div className="dt-scroll">
@@ -82,7 +84,7 @@ export function DataTable<T>({ rows, columns, rowKey, searchText, searchPlacehol
               {columns.map((c) => {
                 const active = sort?.key === c.key;
                 return (
-                  <th key={c.key} style={{ width: c.width, textAlign: c.align }}
+                  <th key={c.key} style={{ width: c.width }} className={c.align && `is-${c.align}`}
                       aria-sort={active ? (sort!.dir === 'asc' ? 'ascending' : 'descending') : undefined}>
                     {c.sortValue ? (
                       <button type="button" className={`th-sort ${active ? 'is-active' : ''}`} onClick={() => toggleSort(c)}>
@@ -101,8 +103,11 @@ export function DataTable<T>({ rows, columns, rowKey, searchText, searchPlacehol
             )}
             {shown.map((r) => (
               <tr key={rowKey(r)} className={[onRowClick ? 'is-clickable' : '', rowClassName?.(r) ?? ''].join(' ').trim() || undefined}
-                  onClick={onRowClick ? () => onRowClick(r) : undefined}>
-                {columns.map((c) => <td key={c.key} style={{ textAlign: c.align }}>{c.render(r)}</td>)}
+                  onClick={onRowClick ? () => onRowClick(r) : undefined} tabIndex={onRowClick ? 0 : undefined}
+                  onKeyDown={onRowClick ? (e) => { if (e.key === 'Enter') onRowClick(r); } : undefined}>
+                {columns.map((c) => (
+                  <td key={c.key} data-label={c.header} className={[c.align && `is-${c.align}`, c.narrow && `dt-${c.narrow}`].filter(Boolean).join(' ') || undefined}>{c.render(r)}</td>
+                ))}
               </tr>
             ))}
           </tbody>
