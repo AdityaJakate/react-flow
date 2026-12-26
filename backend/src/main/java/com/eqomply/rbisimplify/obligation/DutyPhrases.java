@@ -1,4 +1,4 @@
-package com.eqomply.rbisimplify.impact;
+package com.eqomply.rbisimplify.obligation;
 
 import java.util.List;
 import java.util.Optional;
@@ -6,11 +6,12 @@ import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
 /**
- * Our reading of whether a duty needs the Board's approval or a report to RBI, from its own words. Each finder returns
- * the words that matched, so a reader can see why. This is a word match, not RBI's determination.
+ * The one set of phrases that say a duty needs the Board's approval or a report to RBI, shared by the impact note
+ * and {@link DutyClassifier}. Each finder returns the words that matched, so a reader can see why. This is a word
+ * match, not RBI's determination.
  */
-public final class ImpactSignals {
-    private ImpactSignals() {}
+public final class DutyPhrases {
+    private DutyPhrases() {}
 
     private static final String RBI = "(?:the\\s+)?(?:Reserve\\s+Bank(?:\\s+of\\s+India)?|RBI)";
 
@@ -30,7 +31,10 @@ public final class ImpactSignals {
     private static final List<Pattern> TO_RBI = List.of(
             Pattern.compile("\\breport(?:s|ed|ing)?\\b[^.;]{0,80}?\\bto\\s+" + RBI + "\\b", CI),
             Pattern.compile("\\bsubmit\\w*\\b[^.;]*?\\bto\\s+" + RBI + "\\b", CI),
-            Pattern.compile("\\b(?:inform|intimate|notify)\\w*\\s+" + RBI + "\\b", CI));
+            Pattern.compile("\\b(?:inform|intimate|notify)\\w*\\s+" + RBI + "\\b", CI),
+            // "Send RBI the details", not "Send RBI's regional office ..." (that names where, and is read below).
+            Pattern.compile("\\b(?:send|sends|give|gives|furnish\\w*|forward\\w*)\\s+" + RBI + "\\b(?!['’]s)", CI),
+            Pattern.compile("\\b(?:send|furnish|forward)\\w*\\b[^.;]{0,80}?\\bto\\s+" + RBI + "\\b", CI));
     /** Filing a return without naming who gets it: read as RBI's unless the duty names only another regulator. */
     private static final Pattern FILE_RETURN = Pattern.compile("\\b(?:file|submit|furnish|send)\\w*\\b[^.;]*?\\breturns?\\b", CI);
     /** A return (the noun) to RBI; "Return the licence to RBI" is handing something back, not a report. */
@@ -60,12 +64,12 @@ public final class ImpactSignals {
         return anyFinds(OTHER_REGULATOR, texts) && !anyFinds(RBI_NAMED, texts);
     }
 
-    private static boolean anyFinds(Pattern p, String... texts) {
+    static boolean anyFinds(Pattern p, String... texts) {
         for (String t : texts) if (t != null && p.matcher(t).find()) return true;
         return false;
     }
 
-    private static Optional<String> first(List<Pattern> patterns, String... texts) {
+    static Optional<String> first(List<Pattern> patterns, String... texts) {
         for (Pattern p : patterns)
             for (String t : texts) {
                 if (t == null) continue;

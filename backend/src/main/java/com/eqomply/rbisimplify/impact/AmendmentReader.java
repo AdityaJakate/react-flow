@@ -9,8 +9,6 @@ import com.eqomply.rbisimplify.obligation.SourceTag;
 import org.springframework.stereotype.Component;
 
 import java.util.*;
-import java.util.stream.Collectors;
-import java.util.stream.Stream;
 
 /**
  * What a document amends and the stored text comparisons that show it. Comparisons are kept on the amended document
@@ -25,7 +23,7 @@ public class AmendmentReader {
     /** Comparison rows are written by editors: they paraphrase the text, so they are not tagged as RBI's words. */
     static final SourceTagView EDITOR_TAG = new SourceTagView(SourceTag.Kind.REVIEWED.name(), null, null);
 
-    /** A document this one amends, and how. */
+    /** A document this one amends (or that amends this one), and how, from the changer's side. */
     public record Target(Document document, String relation) {}
 
     private final DocumentLinkRepository links;
@@ -66,34 +64,57 @@ public class AmendmentReader {
         for (Target t : targets) {
             if (!CHANGES.equals(t.relation())) continue;
             comparisons.findByDocument(t.document()).ifPresent(c -> {
-                List<TextChangeRow> rows = rowsOf(d, c, ownText, otherChangersText(d, t.document()));
+                Map<String, String> words = new LinkedHashMap<>();
+                words.put(d.code, ownText);
+                changers(t.document()).stream()
+                        .filter(x -> CHANGES.equals(x.relation()) && !x.document().code.equals(d.code))
+                        .forEach(x -> words.put(x.document().code, wordsOf(x.document())));
+                List<TextChangeRow> rows = rowsOf(d, c, words);
                 if (!rows.isEmpty()) out.add(view(c, rows));
             });
         }
         return out;
     }
 
-    private static List<TextChangeRow> rowsOf(Document d, Comparison c, String ownText, List<String> othersText) {
-        if (othersText.isEmpty()) return c.rows.stream().map(r -> row(r, true)).toList();
+    /** The rows this document owns, and the rows no changer can be tied to (kept, not attributed). */
+    private static List<TextChangeRow> rowsOf(Document d, Comparison c, Map<String, String> wordsByChanger) {
         List<TextChangeRow> rows = new ArrayList<>();
         for (ComparisonRow r : c.rows) {
-            if (ParaMentions.mentionedIn(r.para, ownText)) rows.add(row(r, true));
-            else if (othersText.stream().noneMatch(t -> ParaMentions.mentionedIn(r.para, t))) rows.add(row(r, false));
+            List<String> owners = owners(r.para, wordsByChanger);
+            if (owners.contains(d.code)) rows.add(row(r, true));
+            else if (owners.isEmpty()) rows.add(row(r, false));
         }
         return rows;
     }
 
-    /** The words of every other published document that changes the target. */
-    private List<String> otherChangersText(Document self, Document target) {
-        Stream<Document> in = links.findByTo(target).stream().filter(l -> CHANGES.equals(l.relation)).map(l -> l.from);
-        Stream<Document> out = links.findByFromOrderBySortOrder(target).stream().filter(l -> "Changed by".equals(l.relation)).map(l -> l.to);
-        return Stream.concat(in, out).filter(o -> o.published && !o.code.equals(self.code))
-                .collect(Collectors.toMap(o -> o.code, o -> o, (a, b) -> a, LinkedHashMap::new)).values().stream()
-                .map(AmendmentReader::wordsOf).toList();
+    /**
+     * The changers a comparison row belongs to: the only changer, else every changer whose words name the row's
+     * paragraphs. Empty when several change the document and none names it.
+     */
+    public static <K> List<K> owners(String rowPara, Map<K, String> wordsByChanger) {
+        if (wordsByChanger.size() == 1) return List.copyOf(wordsByChanger.keySet());
+        List<K> out = new ArrayList<>();
+        wordsByChanger.forEach((k, words) -> { if (ParaMentions.mentionedIn(rowPara, words)) out.add(k); });
+        return out;
+    }
+
+    /**
+     * The published documents that change or repeal this one, from either side of the link, each once, with the
+     * relation from the changer's side (Changes or Repeals).
+     */
+    public List<Target> changers(Document target) {
+        Map<String, Target> out = new LinkedHashMap<>();
+        for (DocumentLink l : links.findByTo(target))
+            if (CHANGES.equals(l.relation) || REPEALS.equals(l.relation)) add(out, l.from, l.relation);
+        for (DocumentLink l : links.findByFromOrderBySortOrder(target)) {
+            if ("Changed by".equals(l.relation)) add(out, l.to, CHANGES);
+            else if ("Repealed by".equals(l.relation)) add(out, l.to, REPEALS);
+        }
+        return List.copyOf(out.values());
     }
 
     /** A document's words, without its obligations: enough to see which paragraphs it names. */
-    static String wordsOf(Document d) {
+    public static String wordsOf(Document d) {
         StringBuilder sb = new StringBuilder();
         append(sb, d.title);
         if (d.summary != null) d.summary.forEach(s -> append(sb, s));

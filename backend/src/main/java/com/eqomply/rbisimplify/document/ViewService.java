@@ -9,6 +9,7 @@ import com.eqomply.rbisimplify.document.DocumentStatusService.Statuses;
 import com.eqomply.rbisimplify.document.Dtos.*;
 import com.eqomply.rbisimplify.entitytype.EntityType;
 import com.eqomply.rbisimplify.entitytype.EntityTypeRepository;
+import com.eqomply.rbisimplify.impact.ParagraphNotices;
 import com.eqomply.rbisimplify.obligation.Obligation;
 import com.eqomply.rbisimplify.obligation.ObligationChange;
 import com.eqomply.rbisimplify.obligation.ObligationChangeRepository;
@@ -37,14 +38,15 @@ public class ViewService {
     private final MatchService matches;
     private final DocumentStatusService statuses;
     private final TextReadDates textReadDates;
+    private final ParagraphNotices notices;
 
     public ViewService(DocumentRepository documents, DocumentLinkRepository links, ComparisonRepository comparisons,
                        ObligationRepository obligations, ObligationChangeRepository changes, PenaltyRepository penalties,
                        EntityTypeRepository entityTypes, MatchService matches, DocumentStatusService statuses,
-                       TextReadDates textReadDates) {
+                       TextReadDates textReadDates, ParagraphNotices notices) {
         this.documents = documents; this.links = links; this.comparisons = comparisons; this.obligations = obligations;
         this.changes = changes; this.penalties = penalties; this.entityTypes = entityTypes; this.matches = matches;
-        this.statuses = statuses; this.textReadDates = textReadDates;
+        this.statuses = statuses; this.textReadDates = textReadDates; this.notices = notices;
     }
 
     public View view(Map<String, Object> profile) {
@@ -116,8 +118,7 @@ public class ViewService {
         return new DocumentDetail(
                 DtoMapper.summary(d, own, match, m), d.preamble, d.summary, d.summaryKind, d.todos,
                 d.versions.stream().map(v -> new VersionView(v.label, v.dated, v.note, v.current)).toList(),
-                d.chapters.stream().map(c -> new ChapterView(c.code, c.name, c.ruleLabel, c.paragraphs.stream()
-                        .map(p -> new ParagraphView(p.no, p.heading, p.body, p.plain, p.note, p.history, p.refs, p.changeLabel)).toList())).toList(),
+                chapters(d, notices.of(d, status)),
                 linkViews, cmp,
                 current.stream()
                         .filter(o -> match == null || (applies && match.matches(o.applicability)))
@@ -125,6 +126,12 @@ public class ViewService {
                 penalties.findByDocumentOrderByOrderDateDesc(d).stream().map(this::penalty).toList(),
                 d.aiChanges, penaltyNotes(d), "Done".equals(d.aiStatus) ? d.aiModel : null, changes(d),
                 textReadDates.of(d));
+    }
+
+    private static List<ChapterView> chapters(Document d, Map<Long, List<ParagraphNotice>> noticesByParagraph) {
+        return d.chapters.stream().map(c -> new ChapterView(c.code, c.name, c.ruleLabel, c.paragraphs.stream()
+                .map(p -> new ParagraphView(p.no, p.heading, p.body, p.plain, p.note, p.history, p.refs, p.changeLabel,
+                        noticesByParagraph.get(p.id))).toList())).toList();
     }
 
     /** A published document by code, or 404. */

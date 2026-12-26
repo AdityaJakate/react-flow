@@ -1,4 +1,4 @@
-package com.eqomply.rbisimplify.impact;
+package com.eqomply.rbisimplify.obligation;
 
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.params.ParameterizedTest;
@@ -6,7 +6,7 @@ import org.junit.jupiter.params.provider.CsvSource;
 
 import static org.assertj.core.api.Assertions.assertThat;
 
-class ImpactSignalsTest {
+class DutyPhrasesTest {
     @ParameterizedTest(name = "board: {0}")
     @CsvSource(delimiter = '|', nullValues = "null", value = {
             "Put in place a Board approved policy on advertising | Board approved",
@@ -21,7 +21,7 @@ class ImpactSignalsTest {
             "Keep the loan file for eight years | null"
     })
     void boardApproval(String text, String words) {
-        assertThat(ImpactSignals.boardApproval(text).orElse(null)).isEqualTo(words);
+        assertThat(DutyPhrases.boardApproval(text).orElse(null)).isEqualTo(words);
     }
 
     @ParameterizedTest(name = "reporting: {0}")
@@ -31,6 +31,9 @@ class ImpactSignalsTest {
             "Submit the annual statement to the Reserve Bank of India | Submit the annual statement to the Reserve Bank of India",
             "Inform RBI before opening a branch | Inform RBI",
             "Intimate the RBI of any change in control | Intimate the RBI",
+            "Send RBI the IO's details within five working days | Send RBI",
+            "Give RBI the undertaking and auditor certificate | Give RBI",
+            "Forward the details to the Reserve Bank within a month | Forward the details to the Reserve Bank",
             "File the quarterly return on the XBRL portal | File the quarterly return",
             "Send returns with RBI's regional office | Send returns",
             "Returns go to the RBI each month | Returns go to the RBI",
@@ -42,20 +45,20 @@ class ImpactSignalsTest {
             "Send NABARD the quarterly agenda return | null"
     })
     void reportingToRbi(String text, String words) {
-        assertThat(ImpactSignals.reportingToRbi(text).orElse(null)).isEqualTo(words);
+        assertThat(DutyPhrases.reportingToRbi(text).orElse(null)).isEqualTo(words);
     }
 
     @Test
     void looksAtEveryTextAndSkipsMissingOnes() {
-        assertThat(ImpactSignals.boardApproval(null, "plain words", "a Board approved policy")).contains("Board approved");
-        assertThat(ImpactSignals.reportingToRbi((String) null)).isEmpty();
+        assertThat(DutyPhrases.boardApproval(null, "plain words", "a Board approved policy")).contains("Board approved");
+        assertThat(DutyPhrases.reportingToRbi((String) null)).isEmpty();
     }
 
     @Test
     void aReturnWhoseOtherTextNamesOnlyNabardIsNotReadAsReportingToRbi() {
-        assertThat(ImpactSignals.reportingToRbi("File the CMA-1 return quarterly",
+        assertThat(DutyPhrases.reportingToRbi("File the CMA-1 return quarterly",
                 "Submit the CMA-1 return on NABARD's ENSURE portal within 15 days")).isEmpty();
-        assertThat(ImpactSignals.reportingToRbi("File annual capital return",
+        assertThat(DutyPhrases.reportingToRbi("File annual capital return",
                 "Send RBI's Regional Office the annual return, and copy NABARD")).contains("File annual capital return");
     }
 }

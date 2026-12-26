@@ -5,7 +5,9 @@ import com.eqomply.rbisimplify.ingest.rbi.RbiImportProperties;
 import com.eqomply.rbisimplify.ingest.rbi.RbiImportService;
 import com.eqomply.rbisimplify.ingest.rbi.RbiPageParser;
 import com.eqomply.rbisimplify.obligation.Obligation;
+import com.eqomply.rbisimplify.obligation.ClassifiedBy;
 import com.eqomply.rbisimplify.obligation.DueKind;
+import com.eqomply.rbisimplify.obligation.DutyType;
 import com.eqomply.rbisimplify.obligation.ObligationChangeLog;
 import com.eqomply.rbisimplify.obligation.ObligationRepository;
 import org.junit.jupiter.api.Test;
@@ -60,7 +62,7 @@ class AiSimplifyServiceTest {
 
     /** A service whose obligations are saved to a mock, with the change log mocked too. */
     private static AiSimplifyService service(ObligationRepository repo) {
-        return new AiSimplifyService(null, new AiObligationSync(repo, mock(ObligationChangeLog.class), CLOCK), null, new AiProperties(), null, null);
+        return new AiSimplifyService(null, new AiObligationSync(repo, mock(ObligationChangeLog.class), CLOCK), null, new AiProperties(), null, null, null);
     }
 
     @Test
@@ -71,9 +73,9 @@ class AiSimplifyServiceTest {
         AiResult r = new AiResult(
                 List.of("This direction sets how banks calculate capital for credit valuation adjustment risk.", " "),
                 "",
-                List.of(new AiResult.Duty("Calculate CVA capital using an approved approach", "Plain words.", List.of("3", "99"), "from April 1, 2027", "High"),
-                        new AiResult.Duty("Made-up duty", "No paragraph says this.", List.of("99"), "", "High"),
-                        new AiResult.Duty("Keep records", "Plain.", List.of("Para 5."), "", "Urgent")),
+                List.of(new AiResult.Duty("Calculate CVA capital using an approved approach", "Plain words.", List.of("3", "99"), "from April 1, 2027", "process", List.of("credit")),
+                        new AiResult.Duty("Made-up duty", "No paragraph says this.", List.of("99"), "", "process", List.of()),
+                        new AiResult.Duty("Keep records", "Plain.", List.of("Para 5."), "", "Urgent", List.of("cco"))),
                 List.of(new AiResult.Consequence("Penalty under section 47A of the Banking Regulation Act.", List.of("Intro")),
                         new AiResult.Consequence("Invented penalty.", List.of())));
 
@@ -91,7 +93,9 @@ class AiSimplifyServiceTest {
         assertEquals("ai-md-13729-1", first.code);
         assertEquals("3", first.para, "a paragraph that doesn't exist is dropped from the citation");
         assertEquals("ai", first.source);
-        assertEquals("High", first.priority);
+        assertEquals(DutyType.PROCESS, first.dutyType, "the AI's own sorting is kept when every value is known");
+        assertEquals(List.of("credit"), first.functions);
+        assertEquals(ClassifiedBy.AI, first.classifiedBy);
         assertEquals(List.of(), first.steps, "the due wording is no longer kept as a step");
         assertEquals(DueKind.ONGOING, first.dueKind, "a start date is not a deadline");
         assertEquals(java.time.LocalDate.of(2027, 4, 1), first.effectiveFrom);
@@ -100,7 +104,9 @@ class AiSimplifyServiceTest {
                 first.quote, "the quote is RBI's own wording");
         assertTrue(first.quoteVerified);
         assertEquals("5", second.para);
-        assertEquals("Medium", second.priority, "an unknown priority falls back to Medium");
+        assertEquals(DutyType.RECORDS, second.dutyType, "an unknown duty type falls back to our keyword rules");
+        assertEquals(List.of(), second.functions, "the rules' functions replace the AI's, not just its type");
+        assertEquals(ClassifiedBy.RULES, second.classifiedBy);
         assertEquals(DueKind.UNDATED, second.dueKind);
     }
 
@@ -126,7 +132,7 @@ class AiSimplifyServiceTest {
     void statusSaysWhichProviderAndWhyItIsOff() {
         var jdbc = mock(org.springframework.jdbc.core.JdbcTemplate.class);
         var off = new AiConfig.Off("gemini", "gemini-3.8-flash", "AI_PROVIDER is gemini, but GEMINI_API_KEY is empty.");
-        var status = new AiSimplifyService(null, null, off, new AiProperties(), null, jdbc).status();
+        var status = new AiSimplifyService(null, null, off, new AiProperties(), null, jdbc, null).status();
         assertEquals("gemini", status.get("provider"));
         assertEquals("gemini-3.8-flash", status.get("model"));
         assertEquals(false, status.get("keySet"));

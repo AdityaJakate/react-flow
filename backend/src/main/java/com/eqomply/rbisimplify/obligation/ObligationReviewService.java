@@ -33,10 +33,13 @@ public class ObligationReviewService {
 
     /** One row of the review queue. */
     public record ReviewRow(String code, String documentCode, String documentTitle, String para, String title, String source,
-                            String reviewState, String reviewedBy, Instant reviewedAt, boolean quoteVerified, String dueKind) {
+                            String reviewState, String reviewedBy, Instant reviewedAt, boolean quoteVerified, String dueKind,
+                            String dutyType, List<String> functions, String classifiedBy, boolean penalisedTheme) {
         static ReviewRow of(Obligation o) {
             return new ReviewRow(o.code, o.document.code, DtoMapper.shortTitle(o.document), o.para, o.title, o.source,
-                    o.reviewState.dbValue(), o.reviewedBy, o.reviewedAt, o.quoteVerified, o.dueKind == null ? null : o.dueKind.dbValue());
+                    o.reviewState.dbValue(), o.reviewedBy, o.reviewedAt, o.quoteVerified, DtoMapper.dbValue(o.dueKind),
+                    DtoMapper.dbValue(o.dutyType), o.functions, DtoMapper.dbValue(o.classifiedBy),
+                    o.penalisedTheme);
         }
     }
 
@@ -47,10 +50,8 @@ public class ObligationReviewService {
         Obligation o = obligations.findByCode(code).orElseThrow(() -> new NotFoundException("Obligation " + code));
         o.markReviewed(reviewed, actor, clock.instant());
         changeLog.reviewed(o, actor, reviewed);
-        AuditLog a = new AuditLog();
-        a.actor = actor; a.action = reviewed ? "review" : "unreview"; a.entity = "obligation"; a.entityId = code;
-        a.detail = json.createObjectNode().put("title", o.title).put("document", o.document.code);
-        audit.save(a);
+        audit.save(AuditLog.of(actor, reviewed ? "review" : "unreview", "obligation", code,
+                json.createObjectNode().put("title", o.title).put("document", o.document.code)));
         return ReviewRow.of(o);
     }
 
