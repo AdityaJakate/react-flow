@@ -3,12 +3,31 @@ package com.eqomply.rbisimplify.ai;
 import org.springframework.boot.context.properties.ConfigurationProperties;
 import org.springframework.stereotype.Component;
 
+import java.util.List;
+
 /** Settings for AI simplification. Nothing is sent anywhere until an API key is set. See application.yml. */
 @Component
 @ConfigurationProperties(prefix = "app.ai")
 public class AiProperties {
+    /**
+     * A provider with an OpenAI-style chat API. Claude is not one of these: it keeps its own settings above.
+     * outputLimitField is the request field that caps the answer's length, which differs between providers.
+     */
+    public record Provider(String name, String apiKey, String baseUrl, String model, String outputLimitField) {
+        public Provider {
+            name = clean(name); apiKey = clean(apiKey); baseUrl = clean(baseUrl); model = clean(model);
+            outputLimitField = clean(outputLimitField).isEmpty() ? "max_tokens" : clean(outputLimitField);
+        }
+
+        /** Key, address and model are all filled in. */
+        public boolean ready() { return !apiKey.isEmpty() && !baseUrl.isEmpty() && !model.isEmpty(); }
+
+        private static String clean(String v) { return v == null ? "" : v.trim(); }
+    }
+
     /** Run on its schedule when an API key is set. The admin button works either way. */
     private boolean enabled = true;
+    /** Claude's key. The settings from here to effort apply to Claude only. */
     private String apiKey = "";
     /** Leave empty for Anthropic's API. Set only to go through a proxy or gateway. */
     private String baseUrl = "";
@@ -21,6 +40,10 @@ public class AiProperties {
     /** Documents whose text is longer than this many characters are skipped and marked "Too long". */
     private int maxInputChars = 1_200_000;
     private long maxOutputTokens = 16000;
+    /** Empty means the first provider with a key, Claude first. Otherwise claude or a name from the list below. */
+    private String provider = "";
+    /** Every provider other than Claude, in the order they are tried. */
+    private List<Provider> providers = List.of();
 
     public boolean isEnabled() { return enabled; }
     public void setEnabled(boolean v) { enabled = v; }
@@ -40,4 +63,8 @@ public class AiProperties {
     public void setMaxInputChars(int v) { maxInputChars = v; }
     public long getMaxOutputTokens() { return maxOutputTokens; }
     public void setMaxOutputTokens(long v) { maxOutputTokens = v; }
+    public String getProvider() { return provider; }
+    public void setProvider(String v) { provider = v == null ? "" : v; }
+    public List<Provider> getProviders() { return providers; }
+    public void setProviders(List<Provider> v) { providers = v == null ? List.of() : List.copyOf(v); }
 }

@@ -23,8 +23,8 @@ import java.util.concurrent.atomic.AtomicBoolean;
 
 /**
  * Simplifies each RBI document with AI once its full text is in the database: a plain summary, what it changes,
- * the obligations it sets and the penalties it states. Every obligation and penalty must point to a paragraph that
- * exists in the text, or it is dropped; each obligation carries that paragraph's own RBI wording beside the plain one.
+ * the obligations it sets and the penalties it states, using whichever provider {@link AiConfig} picked. Every
+ * obligation and penalty must point to a paragraph that exists in the text, or it is dropped; each obligation carries that paragraph's own RBI wording beside the plain one.
  * Documents an editor already wrote up are left alone.
  */
 @Service
@@ -97,7 +97,7 @@ public class AiSimplifyService {
                         a = simplifier.simplify(SYSTEM, prompt);
                     } catch (RuntimeException e) {
                         log.warn("AI simplification failed for document {}: {}", id, e.toString());
-                        a = new Simplifier.Answer(null, "Failed: " + e.getClass().getSimpleName() + " " + Objects.toString(e.getMessage(), ""), props.getModel(), 0, 0);
+                        a = new Simplifier.Answer(null, "Failed: " + e.getClass().getSimpleName() + " " + Objects.toString(e.getMessage(), ""), simplifier.model(), 0, 0);
                     }
                 }
                 Simplifier.Answer answer = a;
@@ -126,7 +126,9 @@ public class AiSimplifyService {
         s.put("running", running.get());
         s.put("enabled", props.isEnabled());
         s.put("keySet", simplifier.available());
-        s.put("model", props.getModel());
+        s.put("provider", simplifier.provider());
+        s.put("model", simplifier.model());
+        if (!simplifier.available()) s.put("problem", Objects.requireNonNullElse(simplifier.problem(), "No API key is set."));
         Map<String, Long> counts = new LinkedHashMap<>();
         jdbc.query("select coalesce(ai_status, 'Not done yet') s, count(*) n from document where text_status = 'Loaded' group by 1 order by 1",
                 rs -> { counts.put(rs.getString("s"), rs.getLong("n")); });
@@ -164,7 +166,8 @@ public class AiSimplifyService {
     /** Saves an answer, keeping only obligations and penalties that cite paragraphs found in the text. */
     String store(Document d, Simplifier.Answer a) {
         d.aiAt = Instant.now();
-        d.aiModel = a.model();
+        // The column holds 60 characters, and a custom model's name can be longer.
+        d.aiModel = a.model() == null || a.model().length() <= 60 ? a.model() : a.model().substring(0, 60);
         String outcome = a.outcome().startsWith("Failed") ? "Failed" : a.outcome();
         d.aiStatus = outcome;
         d.aiError = outcome.equals(a.outcome()) ? null : trim(a.outcome().substring("Failed: ".length()), 300);

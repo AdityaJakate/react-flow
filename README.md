@@ -83,9 +83,13 @@ All settings are environment variables, listed in `deploy/.env.example`.
 | `RBI_IMPORT_DELAY_MS` | `3000` | Wait between RBI pages, to be polite to RBI's site |
 | `RBI_NOTIFICATIONS_FROM_ID` | `12600` | First RBI notification id to look at (about January 2024) |
 | `COOKIE_SECURE` | `false` | Set `true` behind HTTPS |
-| `ANTHROPIC_API_KEY` | none | Claude API key for AI summaries. Empty means the AI step is off |
+| `ANTHROPIC_API_KEY` | none | Claude API key for AI summaries |
+| `OPENAI_API_KEY`, `GEMINI_API_KEY`, `DEEPSEEK_API_KEY`, `QWEN_API_KEY` | none | Keys for ChatGPT, Gemini, DeepSeek or Qwen. Set one key, and the matching AI is used. With no key at all, the AI step is off |
+| `OPENAI_MODEL`, `GEMINI_MODEL`, `DEEPSEEK_MODEL`, `QWEN_MODEL` | `gpt-6.3-astra`, `gemini-3.8-flash`, `deepseek-flash`, `qwen3.8-max` | Model used for each provider. Each also has a `_BASE_URL` setting; Qwen's default address is Singapore's |
+| `CUSTOM_AI_API_KEY`, `CUSTOM_AI_BASE_URL`, `CUSTOM_AI_MODEL` | none | Any other service with an OpenAI-style API, such as Kimi, GLM or a model you host. All three are needed |
+| `AI_PROVIDER` | none | `claude`, `openai`, `gemini`, `deepseek`, `qwen` or `custom`. Without it, the first provider with a key is used, in that order |
 | `AI_SIMPLIFY_ENABLED`, `AI_SIMPLIFY_CRON` | `true`, 03:30 IST nightly | Runs the AI step after the text import |
-| `AI_MODEL`, `AI_EFFORT` | `claude-opus-5-5`, `medium` | Claude model and effort level used |
+| `AI_MODEL`, `AI_EFFORT` | `claude-opus-5-5`, `medium` | Claude model and effort level used. Claude only |
 | `AI_MAX_DOCS` | `100` | Most documents simplified in one run, to cap spend |
 | `AI_MAX_INPUT_CHARS` | `1200000` | Documents longer than this are marked Too long and skipped |
 
@@ -123,7 +127,7 @@ Progress is in the `text_status` column and on the admin page. A page that fails
 
 ### AI summaries, obligations and penalties
 
-`AiSimplifyService` sends each document whose text has been read to Claude, once, and stores what comes back. It runs nightly at `AI_SIMPLIFY_CRON` or from the admin page's "Simplify now" button, and only when `ANTHROPIC_API_KEY` is set. For every Master Direction, master circular, amendment and notification it writes:
+`AiSimplifyService` sends each document whose text has been read to the AI provider in use, once, and stores what comes back. It runs nightly at `AI_SIMPLIFY_CRON` or from the admin page's "Simplify now" button, and only when a provider's key is set: Claude, ChatGPT, Gemini, DeepSeek, Qwen, or another OpenAI-style service (see Settings). The admin page shows which provider and model are in use, or why the step is off. Every provider gets the same prompt and the same checks. Keys stay on the server in `deploy/.env`; they never appear in the website, the API's replies or the logs. For every Master Direction, master circular, amendment and notification it writes:
 
 - a plain-language summary of three to six sentences, which replaces the extract summary;
 - for an amendment or notification, what it changes;
@@ -132,7 +136,7 @@ Progress is in the `text_status` column and on the admin page. A page that fails
 
 Every obligation and penalty must cite the numbered RBI paragraph it comes from. Anything that cites a paragraph the document doesn't have is dropped. The reader marks this text as written by AI and shows RBI's own wording of each cited paragraph beside it. Documents an editor has written up are left alone, and AI obligations are stored apart from editor ones (`obligation.source = 'ai'`), so a re-run replaces only its own.
 
-Cost: each document is one Claude API call, billed to the key's Claude Console account. Long Master Directions cost more than short notifications. `AI_MAX_DOCS` limits how many are done per night, so the first full pass is spread over several nights. Token counts for the last run are on the admin page. Get a key at platform.claude.com. Progress is in the `ai_status` column (`Done`, `Declined`, `Skipped`, `Too long`, `Failed`); failed documents are tried again on the next run.
+Cost: each document is one API call, billed to the account the key belongs to (for Claude, the Claude Console account). Long Master Directions cost more than short notifications. `AI_MAX_DOCS` limits how many are done per night, so the first full pass is spread over several nights. Token counts for the last run are on the admin page. Get a Claude key at platform.claude.com. Progress is in the `ai_status` column (`Done`, `Declined`, `Skipped`, `Too long`, `Failed`); failed documents are tried again on the next run.
 
 ### Summaries written in advance (no API key needed)
 

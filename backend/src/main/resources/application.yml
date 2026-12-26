@@ -55,9 +55,12 @@ app:
     max-notification-pages-per-run: ${RBI_IMPORT_MAX_PAGES:1500}
     stop-after-misses: ${RBI_IMPORT_STOP_AFTER_MISSES:40}
   ai:
-    # Plain-language summaries, obligations and penalties written by Claude from each document's text.
-    # Nothing is sent until ANTHROPIC_API_KEY is set. Each document costs API credits.
+    # Plain-language summaries, obligations and penalties written by AI from each document's text.
+    # Nothing is sent until one provider's key is set. Each document costs API credits.
+    # The first provider with a key is used: Claude, then the list below in order. AI_PROVIDER picks one instead.
     enabled: ${AI_SIMPLIFY_ENABLED:true}
+    provider: ${AI_PROVIDER:}
+    # Claude's own settings. AI_MODEL and AI_EFFORT apply to Claude only.
     api-key: ${ANTHROPIC_API_KEY:}
     base-url: ${ANTHROPIC_BASE_URL:}
     model: ${AI_MODEL:claude-opus-5-5}
@@ -65,3 +68,32 @@ app:
     cron: ${AI_SIMPLIFY_CRON:0 30 3 * * *}
     max-documents-per-run: ${AI_MAX_DOCS:100}
     max-input-chars: ${AI_MAX_INPUT_CHARS:1200000}
+    # Providers with an OpenAI-style chat API. Adding one is five lines here and no Java.
+    providers:
+      - name: openai
+        api-key: ${OPENAI_API_KEY:}
+        base-url: ${OPENAI_BASE_URL:https://api.openai.com/v1}
+        model: ${OPENAI_MODEL:gpt-6.3-astra}
+        output-limit-field: max_completion_tokens
+      - name: gemini
+        api-key: ${GEMINI_API_KEY:}
+        base-url: ${GEMINI_BASE_URL:https://generativelanguage.googleapis.com/v1beta/openai}
+        model: ${GEMINI_MODEL:gemini-3.8-flash}
+        output-limit-field: max_tokens
+      - name: deepseek
+        api-key: ${DEEPSEEK_API_KEY:}
+        base-url: ${DEEPSEEK_BASE_URL:https://api.deepseek.com}
+        model: ${DEEPSEEK_MODEL:deepseek-flash}
+        output-limit-field: max_tokens
+      - name: qwen
+        # Qwen keys work only in their own region. This address is Singapore's.
+        api-key: ${QWEN_API_KEY:}
+        base-url: ${QWEN_BASE_URL:https://dashscope-intl.aliyuncs.com/compatible-mode/v1}
+        model: ${QWEN_MODEL:qwen3.8-max}
+        output-limit-field: max_tokens
+      - name: custom
+        # Any other OpenAI-style service, such as Kimi, GLM or a model you host yourself.
+        api-key: ${CUSTOM_AI_API_KEY:}
+        base-url: ${CUSTOM_AI_BASE_URL:}
+        model: ${CUSTOM_AI_MODEL:}
+        output-limit-field: max_tokens
