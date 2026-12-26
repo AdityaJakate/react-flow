@@ -26,7 +26,17 @@ public final class Dtos {
                                   String action, Deadline deadline, boolean applies, String reason,
                                   String source, String sourceListUrl,
                                   String statusKind, String statusNote, LocalDate effectiveOn, LocalDate endedOn, DocRef endedBy,
-                                  String endedNote, String endedSourceUrl, LocalDate updatedAsOn, boolean live) {}
+                                  String endedNote, String endedSourceUrl, LocalDate updatedAsOn, boolean live,
+                                  String match, List<MatchReason> matchReasons) {}
+
+    /**
+     * One condition of an applicability rule, worded for readers: the setup question, the reader's answer and what the
+     * rule needs. {@code scope}: document, chapter or obligation (whose rule it is).
+     */
+    public record MatchReason(String attr, String question, String yourAnswer, String ruleNeeds, boolean met, String scope) {}
+
+    /** A profile answer as a reader gave it, with its question. {@code answer} null means not answered. */
+    public record ProfileAnswer(String attr, String question, String answer) {}
 
     /** When an obligation is due. {@code kind} and {@code frequency} are the database spellings ("fixed", "half_yearly"). */
     public record DueRuleView(String kind, String frequency, Integer withinDays, String event, LocalDate dueOn,
@@ -81,7 +91,8 @@ public final class Dtos {
     public record DocumentDetail(DocumentSummary document, String preamble, List<String> summary, String summaryKind, List<String> todos,
                                  List<VersionView> versions, List<ChapterView> chapters, List<LinkView> links,
                                  ComparisonView comparison, List<ObligationView> obligations, List<PenaltyView> penalties,
-                                 String whatChanged, List<PenaltyNote> penaltyNotes, String aiModel, List<ChangeView> changes) {}
+                                 String whatChanged, List<PenaltyNote> penaltyNotes, String aiModel, List<ChangeView> changes,
+                                 LocalDate textReadOn) {}
 
     public record SearchHit(String documentCode, String documentTitle, String para, String heading, String snippet, double rank) {}
 }

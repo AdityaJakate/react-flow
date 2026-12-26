@@ -1,6 +1,9 @@
 package com.eqomply.rbisimplify.document;
 
-import com.eqomply.rbisimplify.applicability.ApplicabilityEngine;
+import com.eqomply.rbisimplify.match.DocumentMatch;
+import com.eqomply.rbisimplify.match.MatchService;
+import com.eqomply.rbisimplify.match.ProfileMatch;
+import com.fasterxml.jackson.databind.JsonNode;
 import com.eqomply.rbisimplify.common.NotFoundException;
 import com.eqomply.rbisimplify.document.DocumentStatusService.Statuses;
 import com.eqomply.rbisimplify.document.Dtos.*;
@@ -22,7 +25,6 @@ import java.util.stream.Collectors;
 @Service
 @Transactional(readOnly = true)
 public class ViewService {
-    private static final String NOT_COVERED = "It does not cover the entity type you chose.";
     static final String TAKES_EFFECT = "Takes effect";
 
     private final DocumentRepository documents;
@@ -32,15 +34,17 @@ public class ViewService {
     private final ObligationChangeRepository changes;
     private final PenaltyRepository penalties;
     private final EntityTypeRepository entityTypes;
-    private final ApplicabilityEngine engine;
+    private final MatchService matches;
     private final DocumentStatusService statuses;
+    private final TextReadDates textReadDates;
 
     public ViewService(DocumentRepository documents, DocumentLinkRepository links, ComparisonRepository comparisons,
                        ObligationRepository obligations, ObligationChangeRepository changes, PenaltyRepository penalties,
-                       EntityTypeRepository entityTypes, ApplicabilityEngine engine, DocumentStatusService statuses) {
+                       EntityTypeRepository entityTypes, MatchService matches, DocumentStatusService statuses,
+                       TextReadDates textReadDates) {
         this.documents = documents; this.links = links; this.comparisons = comparisons; this.obligations = obligations;
-        this.changes = changes; this.penalties = penalties; this.entityTypes = entityTypes; this.engine = engine;
-        this.statuses = statuses;
+        this.changes = changes; this.penalties = penalties; this.entityTypes = entityTypes; this.matches = matches;
+        this.statuses = statuses; this.textReadDates = textReadDates;
     }
 
     public View view(Map<String, Object> profile) {
@@ -54,24 +58,26 @@ public class ViewService {
     public View view(Map<String, Object> profile, boolean archive) {
         String typeCode = Objects.toString(profile.get("entityType"), null);
         EntityType type = typeCode == null ? null : entityTypes.findByCode(typeCode).orElse(null);
-        boolean hasProfile = type != null;
+        ProfileMatch match = type == null ? null : matches.forProfile(profile).orElse(null);
         Statuses status = statuses.all();
-        List<Document> docs = documents.findByPublishedTrueOrderByIssuedOnDesc();
+        List<Obligation> all = obligations.findAllByOrderBySortOrder();
+        Map<Long, List<JsonNode>> obligationRules = match == null ? Map.of() : currentRulesByDocument(all);
         Set<String> applying = new HashSet<>();
         List<DocumentSummary> out = new ArrayList<>();
         List<TakesEffectEvent> events = new ArrayList<>();
-        for (Document d : docs) {
-            boolean applies = hasProfile && engine.matches(d.applicability, profile);
+        for (Document d : documents.findByPublishedTrueOrderByIssuedOnDesc()) {
+            DocumentMatch m = match == null ? null : match.match(d, obligationRules.getOrDefault(d.id, List.of()));
+            boolean applies = m != null && m.applies();
             if (applies) applying.add(d.code);
             ComputedStatus s = status.of(d);
-            out.add(DtoMapper.summary(d, s, applies, hasProfile ? reason(d, applies) : null));
-            if ((!hasProfile || applies) && s.kind() == DocumentStatus.IN_FORCE_FROM)
+            out.add(DtoMapper.summary(d, s, match, m));
+            if ((match == null || applies) && s.kind() == DocumentStatus.IN_FORCE_FROM)
                 events.add(new TakesEffectEvent(d.code, DtoMapper.shortTitle(d), null, TAKES_EFFECT, d.effectiveOn));
         }
         List<ObligationView> obl = new ArrayList<>();
-        for (Obligation o : obligations.findAllByOrderBySortOrder()) {
+        for (Obligation o : all) {
             if (!o.document.published) continue;
-            if (hasProfile && !(applying.contains(o.document.code) && engine.matches(o.applicability, profile))) continue;
+            if (match != null && !(applying.contains(o.document.code) && match.matches(o.applicability))) continue;
             boolean live = status.live(o.document);
             if (archive || Register.counts(o, live)) obl.add(DtoMapper.obligation(o, live));
             if (Register.takesEffectEvent(o, live)) events.add(new TakesEffectEvent(o.document.code, DtoMapper.shortTitle(o.document),
@@ -84,9 +90,11 @@ public class ViewService {
     }
 
     public DocumentDetail detail(String code, Map<String, Object> profile) {
-        Document d = documents.findByCode(code).filter(x -> x.published).orElseThrow(() -> new NotFoundException("Document " + code));
-        boolean hasProfile = profile.get("entityType") != null;
-        boolean applies = hasProfile && engine.matches(d.applicability, profile);
+        Document d = published(code);
+        ProfileMatch match = matches.forProfile(profile).orElse(null);
+        List<Obligation> current = currentObligations(d);
+        DocumentMatch m = match == null ? null : match.match(d, rules(current));
+        boolean applies = m != null && m.applies();
         Statuses status = statuses.all();
         ComputedStatus own = status.of(d);
         List<LinkView> linkViews = new ArrayList<>();
@@ -103,26 +111,46 @@ public class ViewService {
         ComparisonView cmp = comparisons.findByDocument(d).map(c -> new ComparisonView(c.oldLabel, c.newLabel, c.line,
                 c.rows.stream().map(r -> new ComparisonRowView(r.para, r.kind, r.oldText, r.newText, r.note)).toList())).orElse(null);
         return new DocumentDetail(
-                DtoMapper.summary(d, own, applies, hasProfile ? reason(d, applies) : null), d.preamble, d.summary, d.summaryKind, d.todos,
+                DtoMapper.summary(d, own, match, m), d.preamble, d.summary, d.summaryKind, d.todos,
                 d.versions.stream().map(v -> new VersionView(v.label, v.dated, v.note, v.current)).toList(),
                 d.chapters.stream().map(c -> new ChapterView(c.code, c.name, c.ruleLabel, c.paragraphs.stream()
                         .map(p -> new ParagraphView(p.no, p.heading, p.body, p.plain, p.note, p.history, p.refs, p.changeLabel)).toList())).toList(),
                 linkViews, cmp,
-                obligations.findByDocumentOrderBySortOrder(d).stream()
-                        .filter(o -> !o.retired())
-                        .filter(o -> !hasProfile || (applies && engine.matches(o.applicability, profile)))
+                current.stream()
+                        .filter(o -> match == null || (applies && match.matches(o.applicability)))
                         .map(o -> DtoMapper.obligation(o, own.live())).toList(),
                 penalties.findByDocumentOrderByOrderDateDesc(d).stream().map(this::penalty).toList(),
-                d.aiChanges, penaltyNotes(d), "Done".equals(d.aiStatus) ? d.aiModel : null, changes(d));
+                d.aiChanges, penaltyNotes(d), "Done".equals(d.aiStatus) ? d.aiModel : null, changes(d),
+                textReadDates.of(d));
+    }
+
+    /** A published document by code, or 404. */
+    public Document published(String code) {
+        return documents.findByCode(code).filter(x -> x.published).orElseThrow(() -> new NotFoundException("Document " + code));
+    }
+
+    /** The document's obligations that are not retired, in register order. */
+    public List<Obligation> currentObligations(Document d) {
+        return obligations.findByDocumentOrderBySortOrder(d).stream().filter(o -> !o.retired()).toList();
+    }
+
+    public static List<JsonNode> rules(Collection<Obligation> obligations) {
+        return obligations.stream().map(o -> o.applicability).filter(Objects::nonNull).toList();
+    }
+
+    private static Map<Long, List<JsonNode>> currentRulesByDocument(List<Obligation> all) {
+        Map<Long, List<JsonNode>> out = new HashMap<>();
+        for (Obligation o : all)
+            if (!o.retired() && o.applicability != null) out.computeIfAbsent(o.document.id, k -> new ArrayList<>()).add(o.applicability);
+        return out;
     }
 
     /** Changes to the register that this document caused, newest first. */
     public List<ChangeView> changes(String code) {
-        Document d = documents.findByCode(code).filter(x -> x.published).orElseThrow(() -> new NotFoundException("Document " + code));
-        return changes(d);
+        return changes(published(code));
     }
 
-    private List<ChangeView> changes(Document d) {
+    public List<ChangeView> changes(Document d) {
         return changes.findByDocumentNewestFirst(d).stream().map(ViewService::change).toList();
     }
 
@@ -160,11 +188,6 @@ public class ViewService {
             case "Updated by" -> "Updates";
             default -> "Linked from: " + relation;
         };
-    }
-
-    private static String reason(Document d, boolean applies) {
-        if (applies) return d.reason;
-        return d.notReason != null ? d.notReason : NOT_COVERED;
     }
 
     private PenaltyView penalty(Penalty p) {
