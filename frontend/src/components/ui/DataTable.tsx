@@ -104,7 +104,7 @@ export function DataTable<T>({ rows, columns, rowKey, searchText, searchPlacehol
             {shown.map((r) => (
               <tr key={rowKey(r)} className={[onRowClick ? 'is-clickable' : '', rowClassName?.(r) ?? ''].join(' ').trim() || undefined}
                   onClick={onRowClick ? () => onRowClick(r) : undefined} tabIndex={onRowClick ? 0 : undefined}
-                  onKeyDown={onRowClick ? (e) => { if (e.key === 'Enter') onRowClick(r); } : undefined}>
+                  onKeyDown={onRowClick ? (e) => { if (e.key === 'Enter' && e.target === e.currentTarget) { e.preventDefault(); onRowClick(r); } } : undefined}>
                 {columns.map((c) => (
                   <td key={c.key} data-label={c.header} className={[c.align && `is-${c.align}`, c.narrow && `dt-${c.narrow}`].filter(Boolean).join(' ') || undefined}>{c.render(r)}</td>
                 ))}

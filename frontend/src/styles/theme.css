@@ -1,6 +1,7 @@
 /* The whole look of the site: change a colour, font or shadow here and every screen follows.
    Dark mode only changes values. A new name needs a value in both blocks, unless both modes share it. */
 :root {
+  color-scheme: light;
   --bg: #f6f7f9; --surface: #ffffff; --surface-2: #f9fafb; --neutral-soft: #f3f4f6;
   --border: #e5e7eb; --border-strong: #d1d5db;
   --text: #111827; --text-2: #4b5563; --muted: #5b6472;
@@ -17,6 +18,7 @@
   --radius: 8px; --radius-lg: 12px; --rail: 56px; --top: 52px;
 }
 [data-theme='dark'] {
+  color-scheme: dark; /* also darkens scrollbars, date pickers and dropdown lists */
   --bg: #0f141b; --surface: #161d27; --surface-2: #1c2531; --neutral-soft: #222c38;
   --border: #263140; --border-strong: #34414f;
   --text: #e6ebf2; --text-2: #b3bdca; --muted: #97a3b3;
