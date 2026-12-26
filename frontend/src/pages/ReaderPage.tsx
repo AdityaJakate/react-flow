@@ -92,7 +92,7 @@ function FullText({ d }: { d: DocumentDetail }) {
         <Collapse key={c.code} title={c.name} count={c.paragraphs.length} actions={c.ruleLabel && <Badge>{c.ruleLabel}</Badge>}>
           <div>
             {c.paragraphs.map((p, i) => (
-              <article key={`${p.no}-${i}`} className="para" id={p.no ? `para-${p.no}` : undefined}>
+              <article key={`${p.no}-${i}`} className="para" id={p.no ? `para-${p.no}` : undefined} tabIndex={p.no ? -1 : undefined}>
                 <header><span className="para-no">{p.no}</span><h3>{p.heading}</h3>{p.changeLabel && <Badge tone="purple">{p.changeLabel}</Badge>}</header>
                 {p.text && p.text.split('\n\n').map((t, j) => <p key={j} className="para-text">{t}</p>)}
                 {p.plain && <p><strong>In plain words: </strong>{p.plain}</p>}

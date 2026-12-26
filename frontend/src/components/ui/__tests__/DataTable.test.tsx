@@ -29,6 +29,19 @@ describe('DataTable', () => {
     expect(bodyRows()[0]).toHaveTextContent('Item 24');
   });
 
+  it('works out each sort value once per row, and puts empty values last both ways', () => {
+    const value = vi.fn((r: Row) => (r.n % 5 === 0 ? undefined : r.n));
+    const counted: Column<Row>[] = [{ key: 'n', header: 'Number', render: (r) => r.n, sortValue: value }];
+    render(<DataTable rows={rows} columns={counted} rowKey={(r) => r.id} pageSize={25} initialSort={{ key: 'n', dir: 'asc' }} />);
+    expect(value).toHaveBeenCalledTimes(rows.length);
+    expect(bodyRows()[0]).toHaveTextContent('1');
+    expect(bodyRows()[24]).toHaveTextContent('20');
+    fireEvent.click(screen.getByRole('button', { name: /Number/ }));
+    expect(bodyRows()[0]).toHaveTextContent('24');
+    expect(bodyRows()[19]).toHaveTextContent('1');
+    expect(bodyRows()[20]).toHaveTextContent('0');
+  });
+
   it('shows the empty text', () => {
     render(<DataTable rows={[]} columns={columns} rowKey={(r) => r.id} emptyText="Nothing here" />);
     expect(screen.getByText('Nothing here')).toBeInTheDocument();

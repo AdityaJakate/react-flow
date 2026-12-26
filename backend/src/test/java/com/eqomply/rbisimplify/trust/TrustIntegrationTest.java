@@ -225,5 +225,17 @@ class TrustIntegrationTest {
                 .andExpect(jsonPath("$.quotesNotInText.length()").value(0));
         mvc.perform(post("/api/admin/obligations/o8/review").contentType(MediaType.APPLICATION_JSON).content("{\"reviewed\": true}"))
                 .andExpect(status().is4xxClientError());
+        mvc.perform(post("/api/admin/obligations/o8/review").with(user("editor1"))
+                        .contentType(MediaType.APPLICATION_JSON).content("{\"reviewed\": true}"))
+                .andExpect(status().isForbidden());
+        mvc.perform(post("/api/admin/obligations/o8/review").with(user("editor1")).with(csrf())
+                        .contentType(MediaType.APPLICATION_JSON).content("{}"))
+                .andExpect(status().isBadRequest());
+        mvc.perform(get("/api/admin/obligations").param("state", "nonsense").with(user("editor1")))
+                .andExpect(status().isBadRequest());
+        mvc.perform(get("/api/admin/trust")).andExpect(status().is4xxClientError());
+        mvc.perform(post("/api/admin/obligations/o8/review").with(csrf())
+                        .contentType(MediaType.APPLICATION_JSON).content("{\"reviewed\": true}"))
+                .andExpect(status().is4xxClientError());
     }
 }

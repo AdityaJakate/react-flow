@@ -20,11 +20,13 @@ public class AdminTrustController {
         this.reviews = reviews; this.gate = gate;
     }
 
-    public record ReviewRequest(boolean reviewed) {}
+    /** {@code reviewed} is required: a body without it must not quietly take a review mark back. */
+    public record ReviewRequest(Boolean reviewed) {}
 
     /** Marks an obligation as checked against RBI's text (reviewed: true), or takes the mark back. */
     @PostMapping("/obligations/{code}/review")
     public ReviewRow review(@PathVariable String code, @RequestBody ReviewRequest body, Authentication a) {
+        if (body.reviewed() == null) throw new IllegalArgumentException("Say whether the obligation is reviewed: true or false.");
         return reviews.review(code, body.reviewed(), a.getName());
     }
 

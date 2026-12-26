@@ -21,6 +21,11 @@ public record DueRule(DueKind kind, DueFrequency frequency, Integer withinDays, 
         return new DueRule(DueKind.RECURRING, frequency, null, event, null, null, null, null, null);
     }
 
+    /** A duty that repeats and has a time limit each time, such as a quarterly return due within 15 days. */
+    public static DueRule recurringWithin(DueFrequency frequency, Integer withinDays, String event) {
+        return new DueRule(DueKind.RECURRING, frequency, withinDays, event, null, null, null, null, null);
+    }
+
     public static DueRule event(Integer withinDays, String event) {
         return new DueRule(DueKind.EVENT, null, withinDays, event, null, null, null, null, null);
     }

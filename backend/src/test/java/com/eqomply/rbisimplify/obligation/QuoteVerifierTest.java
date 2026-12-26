@@ -29,6 +29,7 @@ class QuoteVerifierTest {
         assertEquals(VERIFIED, QuoteVerifier.verify("\"…periodic review of risk categorisation of accounts, with such periodicity being at least once in every six months…\"", List.of(text)));
         assertEquals(VERIFIED, QuoteVerifier.verify("periodic review of risk categorisation … at least once in every six months", List.of(text)));
         assertEquals(NOT_FOUND, QuoteVerifier.verify("at least once in every six months … periodic review", List.of(text)), "pieces must be in order");
+        assertEquals(NOT_FOUND, QuoteVerifier.verify("The NBFC shall … not", List.of(text)), "a short piece must be found too");
     }
 
     @Test

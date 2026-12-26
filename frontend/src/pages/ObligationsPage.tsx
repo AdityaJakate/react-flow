@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { dueRuleOf, dueSortKey, dueText, firstPara, fmtDate, PRIORITY_ORDER } from '../api/format';
 import type { Obligation, TakesEffectEvent } from '../api/types';
@@ -17,7 +17,8 @@ export function ObligationsPage() {
   const [showEvents, setShowEvents] = useState(false);
   const ai = useUncheckedAiFilter(view.data?.obligations ?? []);
 
-  const columns: Column<Obligation>[] = [
+  // Kept stable across renders so the table doesn't re-sort ~19k rows when the panel opens or the switch moves.
+  const columns = useMemo<Column<Obligation>[]>(() => [
     { key: 'source', header: 'Source', width: '170px', render: (o) => <SourceTag tag={o.sourceTag} />,
       sortValue: (o) => (o.sourceTag ? sourceTagText(o.sourceTag) : undefined) },
     { key: 'title', narrow: 'title', header: 'What to do', render: (o) => (
@@ -28,7 +29,7 @@ export function ObligationsPage() {
     { key: 'due', header: 'Due', width: '190px', render: (o) => <DueLabel rule={dueRuleOf(o)} />, sortValue: (o) => dueSortKey(dueRuleOf(o)) },
     { key: 'prio', header: 'Priority', width: '110px', render: (o) => <Badge tone={priorityTone(o.priority)}>{o.priority}</Badge>,
       sortValue: (o) => PRIORITY_ORDER[o.priority] ?? 9 },
-  ];
+  ], []);
 
   if (view.isLoading) return <Loading />;
   if (view.error) return <ErrorState error={view.error} />;
@@ -48,7 +49,7 @@ export function ObligationsPage() {
       <Card padded={false}>
         <DataTable rows={ai.shown} columns={columns} rowKey={(o) => o.code} onRowClick={setPick} className="dt-register"
                    rowClassName={uncheckedAiClass} initialSort={{ key: 'due', dir: 'asc' }}
-                   searchText={(o) => `${o.title} ${o.plain ?? ''} ${o.documentTitle}`} searchPlaceholder="Search obligations"
+                   searchText={obligationSearchText} searchPlaceholder="Search obligations"
                    toolbar={ai.unchecked > 0 && <HideUncheckedAiToggle hide={ai.hide} setHide={ai.setHide} />}
                    notice={ai.unchecked > 0 && <UncheckedAiNote />}
                    emptyText={ai.hidden > 0 && ai.shown.length === 0 ? <AllHiddenState onShow={show} /> : 'No obligations for your profile.'} />
@@ -59,6 +60,8 @@ export function ObligationsPage() {
   );
 }
 
+const obligationSearchText = (o: Obligation) => `${o.title} ${o.plain ?? ''} ${o.documentTitle}`;
+
 function ObligationPanel({ o, onClose }: { o?: Obligation; onClose: () => void }) {
   const rule = o && dueRuleOf(o);
   const para = firstPara(o?.para);
@@ -66,8 +69,8 @@ function ObligationPanel({ o, onClose }: { o?: Obligation; onClose: () => void }
   return (
     <SidePanel open={!!o} title={o?.title ?? ''} onClose={onClose}
                actions={o && <>
-                 {para && <LinkButton to={`/documents/${o.documentCode}?tab=full#para-${encodeURIComponent(para)}`} variant="primary" icon="docs">Open the paragraph</LinkButton>}
-                 <LinkButton to={`/documents/${o.documentCode}?tab=obligations#ob-${encodeURIComponent(o.code)}`} variant={para ? 'secondary' : 'primary'} icon="eye">Open document</LinkButton>
+                 {para && o.quote && <LinkButton to={`/documents/${o.documentCode}?tab=full#para-${encodeURIComponent(para)}`} variant="primary" icon="docs">Open the paragraph</LinkButton>}
+                 <LinkButton to={`/documents/${o.documentCode}?tab=obligations#ob-${encodeURIComponent(o.code)}`} variant={para && o.quote ? 'secondary' : 'primary'} icon="eye">Open document</LinkButton>
                </>}>
       {o && rule && (
         <dl className="facts">

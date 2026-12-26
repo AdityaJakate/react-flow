@@ -56,7 +56,8 @@ public class Obligation {
 
     /** Set when a new AI reading of its document no longer finds this duty. */
     @Column(name = "retired_at") public Instant retiredAt;
-    @ManyToOne @JoinColumn(name = "retired_by_doc_id") public Document retiredBy;
+    /** The document whose ending retired this one. Written only, never read through here, so lazy: /api/view loads every obligation. */
+    @ManyToOne(fetch = FetchType.LAZY) @JoinColumn(name = "retired_by_doc_id") public Document retiredBy;
 
     public DueRule dueRule() {
         if (dueKind == null) return null;

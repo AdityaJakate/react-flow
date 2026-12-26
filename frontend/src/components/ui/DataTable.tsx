@@ -33,6 +33,16 @@ export type DataTableProps<T> = {
   className?: string;
 };
 
+type SortValue = string | number | undefined;
+
+/** Empty values go last whichever way the column is sorted. */
+function compareSortValues(x: SortValue, y: SortValue, dir: 1 | -1): number {
+  if (x == null && y == null) return 0;
+  if (x == null) return 1;
+  if (y == null) return -1;
+  return (x < y ? -1 : x > y ? 1 : 0) * dir;
+}
+
 /** Clicks on these inside a row do their own job and don't also open the row. */
 const INTERACTIVE = 'a, button, input, select, textarea, label';
 
@@ -54,13 +64,10 @@ export function DataTable<T>({ rows, columns, rowKey, searchText, searchPlacehol
     const col = sort && columns.find((c) => c.key === sort.key);
     if (col?.sortValue) {
       const dir = sort!.dir === 'asc' ? 1 : -1;
-      out = [...out].sort((a, b) => {
-        const x = col.sortValue!(a), y = col.sortValue!(b);
-        if (x == null && y == null) return 0;
-        if (x == null) return 1;
-        if (y == null) return -1;
-        return (x < y ? -1 : x > y ? 1 : 0) * dir;
-      });
+      // Work out each row's sort value once, not on every comparison: some lists have ~20k rows.
+      out = out.map((row) => ({ row, key: col.sortValue!(row) }))
+        .sort((a, b) => compareSortValues(a.key, b.key, dir))
+        .map((x) => x.row);
     }
     return out;
   }, [rows, q, sort, columns, searchText]);

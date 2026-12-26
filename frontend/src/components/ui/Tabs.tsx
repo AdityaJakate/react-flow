@@ -36,7 +36,9 @@ export function Tabs({ id, items, active, onChange, right, label }:
   const list = (
     <div className="tabs" role="tablist" aria-label={label}>
       {items.map((t, i) => (
-        <button key={t.id} role="tab" type="button" id={tabId(id, t.id)} aria-controls={panelId(id, t.id)} aria-selected={t.id === active}
+        <button key={t.id} role="tab" type="button" id={tabId(id, t.id)} aria-selected={t.id === active}
+                // Only the active tab's panel is on the page, so only that tab points at one.
+                aria-controls={t.id === active ? panelId(id, t.id) : undefined}
                 className={`tab ${t.id === active ? 'is-active' : ''}`} onClick={() => onChange(t.id)} {...roving(i)}>
           {t.icon && <Icon name={t.icon} size={14} />}
           <span>{t.label}</span>

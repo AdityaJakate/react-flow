@@ -36,8 +36,10 @@ public class PublicController {
         return Map.of("regulators", regs, "entityTypes", types);
     }
 
-    /** Everything the overview, documents, obligations and penalties pages need for one profile. */
-    /** With archive=true, every obligation, including those of documents that no longer apply. */
+    /**
+     * Everything the overview, documents, obligations and penalties pages need for one profile.
+     * With archive=true, every obligation, including those of documents that no longer apply.
+     */
     @GetMapping("/view")
     public View view(@RequestParam(required = false) String profile, @RequestParam(defaultValue = "false") boolean archive) {
         return views.view(profiles.parse(profile), archive);

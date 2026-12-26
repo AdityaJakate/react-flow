@@ -8,6 +8,7 @@ import org.springframework.stereotype.Service;
 import java.time.Clock;
 import java.time.LocalDate;
 import java.util.Map;
+import java.util.Set;
 
 /** The only writer of the register's change log. Callers run inside their own transaction. */
 @Service
@@ -50,9 +51,10 @@ public class ObligationChangeLog {
      */
     public int retireForEndedDocument(Document ended, String actor) {
         if (ended.endedBy == null) return 0;
+        Set<Long> done = changes.obligationIdsWith(ended.endedBy, ObligationChange.Kind.RETIRED);
         int n = 0;
         for (Obligation o : obligations.findByDocumentOrderBySortOrder(ended)) {
-            if (changes.existsByObligationAndDocumentAndKind(o, ended.endedBy, ObligationChange.Kind.RETIRED)) continue;
+            if (done.contains(o.id)) continue;
             o.retiredBy = ended.endedBy;
             ObjectNode detail = json.createObjectNode();
             if (ended.endKind != null) detail.put("endKind", ended.endKind.dbValue());

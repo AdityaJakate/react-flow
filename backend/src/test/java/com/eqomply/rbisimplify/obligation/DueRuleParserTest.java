@@ -32,6 +32,8 @@ class DueRuleParserTest {
             Within 30 calendar days                 | Resolve the complaint                  | event        | -           | 30     | -                                       | -          | -
             Within seven days of the written request | Give the copy                         | event        | -           | 7      | the written request                     | -          | -
             Within a fortnight                      | Inform RBI                             | event        | -           | 14     | -                                       | -          | -
+            Within a week of detection              | Report the incident                    | event        | -           | 7      | detection                               | -          | -
+            Within a day                            | Freeze the account                     | event        | -           | 1      | -                                       | -          | -
             Within two weeks of the change          | Update the register                    | event        | -           | 14     | the change                              | -          | -
             Within three working days               | Credit the account                     | event        | -           | -      | Within three working days               | -          | -
             Within one month of year end            | Send the certificate                   | event        | -           | -      | Within one month of year end            | -          | -
@@ -43,6 +45,7 @@ class DueRuleParserTest {
             Monthly                                 | Submit the return                      | recurring    | monthly     | -      | -                                       | -          | -
             'Monthly, by the 5th'                   | Submit the statement                   | recurring    | monthly     | -      | by the 5th                              | -          | -
             'Quarterly, by the 7th of the following month' | File the return                 | recurring    | quarterly   | -      | by the 7th of the following month       | -          | -
+            'Quarterly, within 15 days of quarter end' | File the return                    | recurring    | quarterly   | 15     | within 15 days of quarter end           | -          | -
             By the 15th of the month after each quarter | Submit the return                  | recurring    | quarterly   | -      | By the 15th of the month after each quarter | -      | -
             Annually                                | Review the policy                      | recurring    | annual      | -      | -                                       | -          | -
             Every year                              | Renew the approval                     | recurring    | annual      | -      | -                                       | -          | -

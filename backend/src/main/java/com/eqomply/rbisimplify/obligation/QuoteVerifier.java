@@ -26,7 +26,7 @@ public final class QuoteVerifier {
     private static final Pattern SPACES = Pattern.compile("\\s+");
     private static final Pattern EDGE_QUOTES = Pattern.compile("^[\"'\\s]+|[\"'\\s]+$");
     private static final Pattern LEADING_NUMBER = Pattern.compile("^\\(?\\d+[A-Z]?(?:\\.\\d+)*[.)]?\\s+|^\\([a-z]{1,4}\\)\\s+");
-    /** Shorter pieces than this between "…" are too common to prove anything and are skipped. */
+    /** A quote must hold at least one piece this long: shorter ones are too common to prove anything on their own. */
     private static final int MIN_PIECE = 4;
 
     public static Result verify(String quote, List<String> sources) {
@@ -60,12 +60,13 @@ public final class QuoteVerifier {
     }
 
     private static boolean foundInOrder(String quote, String text) {
+        // Every piece between "…" must be found, short ones too: dropping a short piece such as "not" changes the meaning.
         List<String> pieces = new ArrayList<>();
         for (String p : quote.split(Pattern.quote(ELLIPSIS))) {
             String piece = EDGE_QUOTES.matcher(p).replaceAll("").strip();
-            if (piece.length() >= MIN_PIECE) pieces.add(piece);
+            if (!piece.isEmpty()) pieces.add(piece);
         }
-        if (pieces.isEmpty()) return false;
+        if (pieces.stream().noneMatch(p -> p.length() >= MIN_PIECE)) return false;
         int from = 0;
         for (String piece : pieces) {
             int at = text.indexOf(piece, from);

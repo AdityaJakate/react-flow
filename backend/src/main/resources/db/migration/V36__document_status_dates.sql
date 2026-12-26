@@ -33,7 +33,7 @@ update document
 
 -- Two repeal notices take effect later than they were issued. Checked on RBI's own pages on 26 Dec 2026:
 -- nt-13396 (RBI/DOR/2026-27/36, 27 Apr 2026) and nt-13785 (RBI/2026-27/330, 10 Dec 2026) both say the repeal
--- takes effect "with effect from April 01, 2027" / "April 1, 2027".
+-- applies "with effect from April 01, 2027" / "with effect from April 1, 2027".
 -- Without this the Directions they repeal would read as repealed three months early.
 update document d set effective_on = v.starts
   from (values ('nt-13396', date '2027-04-01'), ('nt-13785', date '2027-04-01')) v(code, starts)

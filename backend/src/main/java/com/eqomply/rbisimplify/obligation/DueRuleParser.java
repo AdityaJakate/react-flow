@@ -28,7 +28,7 @@ public final class DueRuleParser {
     private static final Pattern STARTS_FROM = Pattern.compile("^(?:from|with effect from|w\\.e\\.f\\.?|effective(?: from)?|starting|in force from)\\b", I);
     private static final Pattern RULES_TAKE_EFFECT = Pattern.compile("^(?:apply (?:the|these|this)|follow the)\\b", I);
     private static final Pattern WITHIN = Pattern.compile(
-            "\\bwithin\\s+(?:a\\s+)?" + NUMBER + "?\\s*(calendar\\s+|working\\s+|business\\s+)?(days?|weeks?|fortnight|months?|years?|hours?|minutes?)\\b"
+            "\\bwithin\\s+" + NUMBER + "?\\s*(calendar\\s+|working\\s+|business\\s+)?(days?|weeks?|fortnight|months?|years?|hours?|minutes?)\\b"
                     + "(?:\\s+(?:of|from|after)\\s+(.+))?", I);
     private static final Pattern REFERENCE_DATE = Pattern.compile(
             "\\bas (?:on|at)\\s+((?:the\\s+)?(?:\\d{1,2}(?:st|nd|rd|th)?\\s+" + MONTH + "|" + MONTH + "\\s+\\d{1,2}(?:st|nd|rd|th)?)(?:,?\\s+\\d{4})?)", I);
@@ -151,7 +151,19 @@ public final class DueRuleParser {
         if (unit.equals("fortnight")) days = 14;
         else if (n != null && calendar && unit.startsWith("day")) days = n;
         else if (n != null && calendar && unit.startsWith("week")) days = n * 7;
+        DueFrequency every = leadingFrequency(c.text());
+        if (every != null) return DueRule.recurringWithin(every, days, trim(c.text().substring(m.start()), 200));
         return days != null ? DueRule.event(days, trim(after, 200)) : DueRule.event(null, trim(c.text(), 200));
+    }
+
+    /** The frequency a wording opens with, as in "Quarterly, within 15 days of quarter end", or null. */
+    private static DueFrequency leadingFrequency(String text) {
+        String t = LEADING_FILLER.matcher(text).replaceFirst("");
+        for (Frequency f : FREQUENCIES) {
+            Matcher m = f.anywhere().matcher(t);
+            if (m.find() && m.start() == 0) return f.value();
+        }
+        return null;
     }
 
     private static DueRule frequency(Context c) {
