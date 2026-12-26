@@ -1,10 +1,10 @@
-import { useRef, useState, type FormEvent } from 'react';
+import { useEffect, useRef, useState, type FormEvent } from 'react';
 import { useMutation, useQuery } from '@tanstack/react-query';
 import { api } from '../../api/client';
 import { failureText } from '../../api/errors';
 import type { Profile } from '../../api/types';
 import { Button, Card, TextButton, TextField } from '../../components/ui';
-import { gateUnmet } from '../trust/gate';
+import { gateText, gateUnmet } from '../trust/gate';
 import { EMAIL_MAX, answersText, emailError, privacyNote } from './digest';
 import { useDigestAvailability } from './useDigest';
 
@@ -21,10 +21,11 @@ export function WeeklyEmailCard({ profile }: { profile?: Profile }) {
   const meta = useQuery({ queryKey: ['meta'], queryFn: api.meta, staleTime: 3600_000 });
   if (!profile?.entityType || !digest.data?.available) return null;
   const type = meta.data?.entityTypes.find((t) => t.code === profile.entityType);
+  const { gate } = digest.data;
   return (
     <Card id={WEEKLY_EMAIL_ID} title="Weekly email">
       <p>On Mondays: new and changed documents that match your answers, and duties due in the next 30 days. No email in a week with nothing new.</p>
-      {gateUnmet(digest.data.gate) && <p className="note">Emails start once this register has finished its checks. You can sign up now.</p>}
+      {gateUnmet(gate) && <p className="note">{gateText(gate)} Emails start once this register has finished its checks. You can sign up now.</p>}
       <SignUp profile={profile} answers={answersText(profile, type)} />
     </Card>
   );
@@ -34,7 +35,10 @@ function SignUp({ profile, answers }: { profile: Profile; answers: string }) {
   const [email, setEmail] = useState('');
   const [invalid, setInvalid] = useState<string>();
   const input = useRef<HTMLInputElement>(null);
+  const sent = useRef<HTMLParagraphElement>(null);
   const send = useMutation({ mutationFn: (address: string) => api.subscribe(address, profile) });
+  // The form goes away on success, so the keyboard moves to what replaced it rather than to the page's top.
+  useEffect(() => { if (send.isSuccess) sent.current?.focus(); }, [send.isSuccess]);
 
   const submit = (e: FormEvent) => {
     e.preventDefault();
@@ -53,7 +57,7 @@ function SignUp({ profile, answers }: { profile: Profile; answers: string }) {
   if (send.isSuccess) {
     return (
       <div className="stack">
-        <p role="status" className="callout callout-blue">
+        <p ref={sent} tabIndex={-1} role="status" className="callout callout-blue">
           Check your inbox. If {send.variables} is right, a confirm link is on its way. Nothing is sent until you click it.
         </p>
         <TextButton onClick={again}>Use a different address</TextButton>

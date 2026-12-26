@@ -44,6 +44,9 @@ app:
     password: ${MAIL_PASSWORD:}
     starttls: ${MAIL_STARTTLS:true}
     from: ${MAIL_FROM:}
+  gate:
+    # Work the trust gate out in the background at start-up, so the first download or Overview visit doesn't wait for it.
+    warm-on-start: true
   digest:
     # The weekly email also needs MAIL_HOST, MAIL_FROM and PUBLIC_BASE_URL. It never sends while the trust gate is unmet.
     enabled: ${DIGEST_ENABLED:false}

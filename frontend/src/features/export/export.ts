@@ -36,6 +36,8 @@ export function exportErrorText(error: unknown): string {
     : "Couldn't make the file. Try again.";
 }
 
+const REVOKE_AFTER_MS = 30_000;
+
 /** Hands a downloaded file to the browser to save. */
 export function saveFile(blob: Blob, filename: string) {
   const url = URL.createObjectURL(blob);
@@ -45,5 +47,6 @@ export function saveFile(blob: Blob, filename: string) {
   document.body.appendChild(a);
   a.click();
   a.remove();
-  setTimeout(() => URL.revokeObjectURL(url), 0);
+  // Some browsers (Safari) read the blob after click() returns, so it is let go a little later.
+  setTimeout(() => URL.revokeObjectURL(url), REVOKE_AFTER_MS);
 }

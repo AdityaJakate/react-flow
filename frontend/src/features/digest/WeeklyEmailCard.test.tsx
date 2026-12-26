@@ -25,12 +25,18 @@ it('hides itself where mail is not set up, or without answers', async () => {
 });
 
 it('says what it sends and exactly what is kept', async () => {
-  show(true, { met: false, reasons: [], line: 'x' });
+  show(true, { met: false, reasons: [], line: 'This register is still being checked: 55.7% of duties have no due date yet.' });
   expect(await screen.findByRole('region', { name: 'Weekly email' })).toBeInTheDocument();
   expect(screen.getByText(/On Mondays: new and changed documents/)).toBeInTheDocument();
   expect(await screen.findByText(/We keep only your email address and your answers \(NBFC, Middle Layer\)/)).toBeInTheDocument();
-  expect(screen.getByText('Emails start once this register has finished its checks. You can sign up now.')).toBeInTheDocument();
+  expect(screen.getByText('This register is still being checked: 55.7% of duties have no due date yet. Emails start once this register has finished its checks. You can sign up now.')).toBeInTheDocument();
   expect(screen.getByLabelText('Email address')).toHaveAttribute('autocomplete', 'email');
+});
+
+it('says nothing about the checks once they are met, or when the server does not say', async () => {
+  show(true, { met: true, reasons: [], line: 'Every check on this register is met.' });
+  await screen.findByRole('region', { name: 'Weekly email' });
+  expect(screen.queryByText(/Emails start once/)).not.toBeInTheDocument();
 });
 
 it('ties a bad address to the field and keeps the keyboard there', async () => {
@@ -47,9 +53,13 @@ it('sends the address with the answers, then says to check the inbox', async () 
   show();
   fireEvent.change(await screen.findByLabelText('Email address'), { target: { value: ' me@example.com ' } });
   fireEvent.click(screen.getByRole('button', { name: 'Send me a confirm link' }));
-  expect(await screen.findByText(/^Check your inbox\. If me@example\.com is right, a confirm link is on its way\./)).toHaveAttribute('role', 'status');
+  const status = await screen.findByText(/^Check your inbox\. If me@example\.com is right, a confirm link is on its way\./);
+  expect(status).toHaveAttribute('role', 'status');
+  expect(status).toHaveFocus();
   expect(subscribe).toHaveBeenCalledWith('me@example.com', profile);
-  expect(localStorage.getItem('rbi.profile')).toBeNull();
+  // The address goes to the server only.
+  const stored = Object.keys(localStorage).map((k) => localStorage.getItem(k)).join(' ') + document.cookie;
+  expect(stored).not.toContain('me@example.com');
   fireEvent.click(screen.getByRole('button', { name: 'Use a different address' }));
   expect(screen.getByLabelText('Email address')).toHaveValue('');
 });

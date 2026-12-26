@@ -36,6 +36,7 @@ it('links two duties, counts the rest, and says when none were found', async () 
   expect(within(first).getByRole('link', { name: 'Submit return a' })).toHaveAttribute('href', '/documents/md-1?tab=obligations#ob-a');
   fireEvent.click(within(first).getByRole('button', { name: 'and 2 more' }));
   expect(within(first).getAllByRole('link')).toHaveLength(4);
+  expect(within(first).getAllByRole('link')[2]).toHaveFocus();
   const second = screen.getByText('Statement of short-term dynamic liquidity').closest('tr')!;
   expect(within(second).getByText('None found here')).toBeInTheDocument();
   expect(within(second).getByText('RBI: Master Directions will be issued soon.')).toBeInTheDocument();

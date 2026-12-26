@@ -1,6 +1,7 @@
 package com.eqomply.rbisimplify.review;
 
 import com.eqomply.rbisimplify.digest.DigestJob;
+import com.eqomply.rbisimplify.digest.DigestMailer;
 import com.eqomply.rbisimplify.digest.FakeMailSender;
 import com.eqomply.rbisimplify.export.CsvWriter;
 import com.eqomply.rbisimplify.obligation.GateState;
@@ -80,14 +81,21 @@ class HabitIntegrationTest {
     @Autowired JdbcTemplate jdbc;
     @Autowired JavaMailSender mail;
     @Autowired DigestJob job;
+    @Autowired DigestMailer mailer;
     @Autowired ObjectMapper json;
     @MockitoSpyBean TrustGate gate;
 
     FakeMailSender fake() { return (FakeMailSender) mail; }
 
+    /** What was sent, once the background sign-up emails queued so far are done. */
+    List<MimeMessage> sent() {
+        assertTrue(mailer.awaitIdle(java.time.Duration.ofSeconds(10)), "background mail done");
+        return fake().drain();
+    }
+
     @BeforeEach
     void clean() {
-        fake().drain();
+        sent();
         fake().fail = false;
         reset(gate);
     }
@@ -177,7 +185,9 @@ class HabitIntegrationTest {
     @Test
     void signUpConfirmSendAndStopWithTheFakeMailSender() throws Exception {
         jdbc.update("delete from digest_subscription");
-        mvc.perform(get("/api/digest")).andExpect(jsonPath("$.available").value(true));
+        mvc.perform(get("/api/digest")).andExpect(jsonPath("$.available").value(true))
+                .andExpect(jsonPath("$.gate.met").isBoolean()).andExpect(jsonPath("$.gate.line").isString())
+                .andExpect(jsonPath("$.gate.reasons").isArray());
         mvc.perform(subscribe("not-an-address", NBFC)).andExpect(status().isBadRequest())
                 .andExpect(jsonPath("$.error").value("Enter an email address such as name@example.com."));
         mvc.perform(subscribe("asha@example.com", "{\"layer\":\"Base Layer\"}")).andExpect(status().isBadRequest());
@@ -185,25 +195,36 @@ class HabitIntegrationTest {
                 .content("{\"email\":\"asha@example.com\",\"profile\":" + NBFC + "}")).andExpect(status().isForbidden()); // no CSRF
 
         mvc.perform(subscribe("Asha@Example.com", NBFC)).andExpect(status().isAccepted());
-        List<MimeMessage> confirm = fake().drain();
+        List<MimeMessage> confirm = sent();
         assertEquals(1, confirm.size());
         assertEquals("Confirm your weekly RBI Simplify email", confirm.get(0).getSubject());
         assertEquals("weekly@rbi.example.com", confirm.get(0).getFrom()[0].toString());
         String text = text(confirm.get(0));
-        Matcher m = Pattern.compile("https://rbi\\.example\\.com/api/digest/confirm\\?token=([A-Za-z0-9_-]{43})").matcher(text);
+        Matcher m = Pattern.compile("https://rbi\\.example\\.com/digest/confirm\\?token=([A-Za-z0-9_-]{43})").matcher(text);
         assertTrue(m.find(), text);
         String token = m.group(1);
         assertEquals("pending", stateOf("asha@example.com"));
         assertEquals(1, jdbc.queryForObject("select count(*) from digest_subscription", Integer.class), "one row only");
 
         mvc.perform(subscribe("asha@example.com", NBFC)).andExpect(status().isAccepted());
-        assertTrue(fake().drain().isEmpty(), "a second sign-up within 10 minutes sends nothing, and says nothing");
+        assertTrue(sent().isEmpty(), "a second sign-up within 10 minutes sends nothing, and says nothing");
 
-        mvc.perform(get("/api/digest/confirm").param("token", "x".repeat(43)))
-                .andExpect(status().isSeeOther()).andExpect(header().string("Location", "/digest/confirmed?status=invalid"));
+        // A mail scanner opening the link (or an old email's API link) changes nothing: it lands on the confirm page.
         mvc.perform(get("/api/digest/confirm").param("token", token))
-                .andExpect(status().isSeeOther()).andExpect(header().string("Location", "/digest/confirmed"));
-        mvc.perform(get("/api/digest/confirm").param("token", token)).andExpect(header().string("Location", "/digest/confirmed"));
+                .andExpect(status().isSeeOther()).andExpect(header().string("Location", "/digest/confirm?token=" + token));
+        mvc.perform(get("/api/digest/confirm").param("token", "not a token"))
+                .andExpect(status().isSeeOther()).andExpect(header().string("Location", "/digest/confirm"));
+        assertEquals("pending", stateOf("asha@example.com"), "a GET confirms nothing");
+
+        // The page's Confirm button.
+        mvc.perform(post("/api/digest/confirm").param("token", token)).andExpect(status().isForbidden()); // no CSRF
+        mvc.perform(post("/api/digest/confirm").with(csrf()).param("token", "x".repeat(43)))
+                .andExpect(status().isOk()).andExpect(jsonPath("$.status").value("invalid"));
+        mvc.perform(post("/api/digest/confirm").with(csrf()))
+                .andExpect(status().isOk()).andExpect(jsonPath("$.status").value("invalid"));
+        mvc.perform(post("/api/digest/confirm").with(csrf()).param("token", token))
+                .andExpect(status().isOk()).andExpect(jsonPath("$.status").value("confirmed"));
+        mvc.perform(post("/api/digest/confirm").with(csrf()).param("token", token)).andExpect(jsonPath("$.status").value("confirmed"));
         assertEquals("active", stateOf("asha@example.com"));
 
         // Gate not met (the seed is mostly undated): nothing is sent, and the admin says why.
@@ -212,7 +233,7 @@ class HabitIntegrationTest {
         DigestJob.RunReport held = job.runNow();
         assertEquals("gate_unmet", held.outcome());
         assertEquals(0, held.sent());
-        assertTrue(fake().drain().isEmpty());
+        assertTrue(sent().isEmpty());
         mvc.perform(get("/api/admin/digest").with(user("editor")))
                 .andExpect(status().isOk())
                 .andExpect(jsonPath("$.available").value(true))
@@ -228,7 +249,7 @@ class HabitIntegrationTest {
         DigestJob.RunReport ran = job.runNow();
         assertEquals("sent", ran.outcome());
         assertEquals(1, ran.sent());
-        List<MimeMessage> weekly = fake().drain();
+        List<MimeMessage> weekly = sent();
         assertEquals(1, weekly.size());
         MimeMessage w = weekly.get(0);
         assertEquals("Asha@example.com", w.getAllRecipients()[0].toString(), "the part before the @ as typed");
@@ -239,23 +260,28 @@ class HabitIntegrationTest {
         String body = text(w);
         assertTrue(body.contains("What changed since your last email"));
         assertTrue(body.contains("Independent site, not affiliated with RBI."));
+        assertTrue(Pattern.compile("Stop these emails: https://rbi\\.example\\.com/digest/stop\\?token=[A-Za-z0-9_-]{43}").matcher(body).find(), body);
+        assertFalse(body.contains("/api/digest/"), "readers' links open the site's pages");
         assertNotNull(jdbc.queryForObject("select last_sent_at from digest_subscription", Object.class));
 
         // Nothing changed and no duty came into the 30-day window since: no email.
         DigestJob.RunReport again = job.runNow();
         assertEquals(0, again.sent());
         assertEquals(1, again.nothingNew());
-        assertTrue(fake().drain().isEmpty());
+        assertTrue(sent().isEmpty());
 
-        // One click, as a mail app does it: a POST without cookies or CSRF.
+        // Opening the stop address (a scanner, or a browser) only lands on the stop page.
         String unsubToken = unsubscribe.substring(unsubscribe.indexOf("token=") + 6, unsubscribe.length() - 1);
+        mvc.perform(get("/api/digest/unsubscribe").param("token", unsubToken))
+                .andExpect(status().isSeeOther()).andExpect(header().string("Location", "/digest/stop?token=" + unsubToken));
+        mvc.perform(get("/api/digest/unsubscribe").param("token", "nope"))
+                .andExpect(header().string("Location", "/digest/stop"));
+        assertEquals("active", stateOf("asha@example.com"), "a GET stops nothing");
+
+        // One click, as a mail app does it (and the stop page's button): a POST without cookies or CSRF.
         mvc.perform(post("/api/digest/unsubscribe").param("token", unsubToken).contentType(MediaType.APPLICATION_FORM_URLENCODED)
                 .content("List-Unsubscribe=One-Click")).andExpect(status().isOk());
         assertEquals("unsubscribed", stateOf("asha@example.com"));
-        mvc.perform(get("/api/digest/unsubscribe").param("token", unsubToken))
-                .andExpect(status().isSeeOther()).andExpect(header().string("Location", "/digest/stopped"));
-        mvc.perform(get("/api/digest/unsubscribe").param("token", "nope"))
-                .andExpect(header().string("Location", "/digest/stopped?status=invalid"));
         mvc.perform(post("/api/digest/unsubscribe").param("token", "nope")).andExpect(status().isOk());
 
         // The next run deletes the stopped row and old pending ones.
@@ -366,6 +392,8 @@ class HabitIntegrationTest {
         mvc.perform(report(code, "too short", null)).andExpect(status().isBadRequest())
                 .andExpect(jsonPath("$.error").value("Tell us a little more: at least 10 characters."));
         mvc.perform(report("nope", "The date in this duty is wrong.", null)).andExpect(status().isBadRequest());
+        mvc.perform(report("x".repeat(500), "The date in this duty is wrong.", null)).andExpect(status().isBadRequest())
+                .andExpect(jsonPath("$.error").value("Choose the duty this report is about.")); // not echoed back
         mvc.perform(report(code, "x".repeat(2001), null)).andExpect(status().isBadRequest());
         mvc.perform(post("/api/reports").contentType(MediaType.APPLICATION_JSON)
                 .content("{\"obligationCode\":\"" + code + "\",\"message\":\"The date in this duty is wrong.\"}"))

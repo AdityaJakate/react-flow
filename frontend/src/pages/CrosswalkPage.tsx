@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { useQuery } from '@tanstack/react-query';
+import { keepPreviousData, useQuery } from '@tanstack/react-query';
 import { api } from '../api/client';
 import { fmtDate } from '../api/format';
 import type { CrosswalkResult, CrosswalkRow } from '../api/types';
@@ -22,8 +22,9 @@ export function CrosswalkPage() {
   const settled = useDebouncedValue(typed.trim(), 300);
   const q = searchable(settled) ? settled : '';
   useEffect(() => set({ q: q || undefined }), [q, set]);
-  // A blank search still says what is loaded and when it was read.
-  const result = useQuery({ queryKey: ['crosswalk', q], queryFn: () => api.crosswalk(q) });
+  // A blank search still says what is loaded and when it was read. The last answer stays up while the next one
+  // comes, so the live count stays in the page and is read out when it changes.
+  const result = useQuery({ queryKey: ['crosswalk', q], queryFn: () => api.crosswalk(q), placeholderData: keepPreviousData });
 
   return (
     <>
@@ -33,7 +34,7 @@ export function CrosswalkPage() {
           <TextField label="Circular number or words from its title" type="search" value={typed} onChange={(e) => setTyped(e.target.value)}
                      help="For example DNBR.PD.CC.No.002 or fair practices code." />
           {result.isLoading ? <Loading /> : result.error ? <ErrorState error={result.error} />
-            : <Results data={result.data!} q={q} />}
+            : <Results data={result.data!} q={result.isPlaceholderData ? result.data!.q : q} />}
         </div>
       </Card>
     </>

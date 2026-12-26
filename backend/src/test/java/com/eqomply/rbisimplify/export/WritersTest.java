@@ -55,6 +55,15 @@ class WritersTest {
     }
 
     @Test
+    void icsDropsControlCharactersATextValueMayNotHold() {
+        assertEquals("Due\\, soon\\nnow\ttab", IcsWriter.escape("Due,\u0000 soon\u0007\nnow\ttab\u001B"));
+        String ics = IcsWriter.write("x", Instant.parse("2026-12-26T06:30:00Z"),
+                List.of(new CalendarEvent("o1-due-20270101@rbi-simplify", java.time.LocalDate.of(2027, 1, 1), "A\u000Bb", "c\u007Fd", null)));
+        assertTrue(ics.contains("SUMMARY:Ab\r\n"));
+        assertTrue(ics.contains("DESCRIPTION:cd\r\n"));
+    }
+
+    @Test
     void foldingNeverSplitsACharacter() {
         StringBuilder out = new StringBuilder();
         IcsWriter.line(out, "DESCRIPTION:" + "₹".repeat(60));

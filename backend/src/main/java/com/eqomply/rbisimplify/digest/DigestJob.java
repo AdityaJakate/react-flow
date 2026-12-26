@@ -1,6 +1,5 @@
 package com.eqomply.rbisimplify.digest;
 
-import com.eqomply.rbisimplify.common.PublicLinks;
 import com.eqomply.rbisimplify.obligation.GateState;
 import com.eqomply.rbisimplify.obligation.TrustGate;
 import org.slf4j.Logger;
@@ -35,13 +34,13 @@ public class DigestJob {
     private final DigestComposer composer;
     private final DigestMailer mailer;
     private final TrustGate gate;
-    private final PublicLinks links;
+    private final DigestLinks links;
     private final TransactionTemplate tx;
     private final Clock clock;
     private final AtomicReference<RunReport> last = new AtomicReference<>();
 
     public DigestJob(DigestSubscriptionRepository subscriptions, DigestSettings settings, DigestComposer composer,
-                     DigestMailer mailer, TrustGate gate, PublicLinks links, TransactionTemplate tx, Clock clock) {
+                     DigestMailer mailer, TrustGate gate, DigestLinks links, TransactionTemplate tx, Clock clock) {
         this.subscriptions = subscriptions; this.settings = settings; this.composer = composer; this.mailer = mailer;
         this.gate = gate; this.links = links; this.tx = tx; this.clock = clock;
     }
@@ -80,7 +79,7 @@ public class DigestJob {
             Digest d = run.compose(s.profile, s.changesSince(), s.lastSentAt);
             if (d.nothingNew()) { nothingNew++; continue; }
             try {
-                mailer.send(DigestEmails.digest(s.email, d, links.withParam("/api/digest/unsubscribe", "token", s.unsubscribeToken)));
+                mailer.send(DigestEmails.digest(s.email, d, links.stopPage(s.unsubscribeToken), links.oneClick(s.unsubscribeToken)));
                 // The run's start, so a change made while it runs goes in next week's email rather than nowhere.
                 tx.executeWithoutResult(t -> subscriptions.markSent(s.id, started));
                 sent++;

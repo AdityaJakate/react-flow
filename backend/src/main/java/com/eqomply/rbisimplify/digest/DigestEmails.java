@@ -19,27 +19,33 @@ public final class DigestEmails {
     static final String KEEP_LINE = "We keep only your email address and your setup answers.";
     static final String CONFIRM_SUBJECT = "Confirm your weekly RBI Simplify email";
 
-    public static OutgoingMail confirm(String to, String entityTypeName, String confirmUrl, LocalDate textReadOn) {
+    /** @param confirmPageUrl the site's confirm page for this sign-up, where the reader presses Confirm */
+    public static OutgoingMail confirm(String to, String entityTypeName, String confirmPageUrl, LocalDate textReadOn) {
         String who = entityTypeName == null ? "" : " for " + entityTypeName;
         List<String> lines = List.of(
                 "Someone, we hope you, asked for a weekly email about RBI rules" + who + ".",
-                "To start it, open this link within 7 days:",
-                confirmUrl,
+                "To start it, open this link within 7 days and press Confirm:",
+                confirmPageUrl,
                 "If you didn't ask for it, ignore this email: nothing more is sent and the address is deleted after 7 days.",
-                KEEP_LINE + " One click in any email stops them.",
+                KEEP_LINE + " Every email has a link that stops them.",
                 IndependenceLine.text(textReadOn));
         StringBuilder html = new StringBuilder(head());
         html.append(p(lines.get(0))).append(p(lines.get(1)))
-            .append("<p><a href=\"").append(attr(confirmUrl)).append("\">Start my weekly email</a></p>")
+            .append("<p><a href=\"").append(attr(confirmPageUrl)).append("\">Start my weekly email</a></p>")
             .append(p(lines.get(3))).append(p(lines.get(4))).append(small(lines.get(5))).append(tail());
         return new OutgoingMail(to, CONFIRM_SUBJECT, String.join("\n\n", lines) + "\n", html.toString(), Map.of());
     }
 
-    public static OutgoingMail digest(String to, Digest d, String unsubscribeUrl) {
+    /**
+     * @param stopPageUrl the site's stop page for this reader (the link in the email: it changes nothing until the
+     *                    reader presses Stop, so a mail scanner opening it stops nothing)
+     * @param oneClickUrl the API's RFC 8058 one-click address, for the List-Unsubscribe header only
+     */
+    public static OutgoingMail digest(String to, Digest d, String stopPageUrl, String oneClickUrl) {
         Map<String, String> headers = new LinkedHashMap<>();
-        headers.put("List-Unsubscribe", "<" + unsubscribeUrl + ">");
+        headers.put("List-Unsubscribe", "<" + oneClickUrl + ">");
         headers.put("List-Unsubscribe-Post", "List-Unsubscribe=One-Click");
-        return new OutgoingMail(to, subject(d), text(d, unsubscribeUrl), html(d, unsubscribeUrl), headers);
+        return new OutgoingMail(to, subject(d), text(d, stopPageUrl), html(d, stopPageUrl), headers);
     }
 
     static String subject(Digest d) {
@@ -69,7 +75,7 @@ public final class DigestEmails {
         return DueText.date(i.on()) + ": " + i.title() + " (" + where + "). " + i.source() + ".";
     }
 
-    private static String text(Digest d, String unsubscribeUrl) {
+    private static String text(Digest d, String stopPageUrl) {
         StringBuilder t = new StringBuilder(heading(d)).append("\n\n");
         t.append("What changed since your last email\n");
         if (d.changes().isEmpty()) t.append("No changes to your register.\n");
@@ -81,12 +87,12 @@ public final class DigestEmails {
         if (d.dueMore() > 0) t.append("And ").append(d.dueMore()).append(" more: ").append(d.siteUrl()).append("/obligations\n");
         t.append("\nCheck the cited paragraph before you rely on a duty marked \"AI, not checked\".\n\n");
         t.append(IndependenceLine.text(d.textReadOn())).append('\n');
-        t.append("Stop these emails with one click: ").append(unsubscribeUrl).append('\n');
+        t.append("Stop these emails: ").append(stopPageUrl).append('\n');
         t.append(KEEP_LINE).append('\n');
         return t.toString();
     }
 
-    private static String html(Digest d, String unsubscribeUrl) {
+    private static String html(Digest d, String stopPageUrl) {
         StringBuilder h = new StringBuilder(head());
         h.append("<h1 style=\"font-size:18px\">").append(esc(heading(d))).append("</h1>");
         h.append("<h2 style=\"font-size:16px\">What changed since your last email</h2>");
@@ -107,7 +113,7 @@ public final class DigestEmails {
         if (d.dueMore() > 0) h.append("<p>").append(link(d.siteUrl() + "/obligations", "And " + d.dueMore() + " more")).append("</p>");
         h.append(p("Check the cited paragraph before you rely on a duty marked \"AI, not checked\"."));
         h.append(small(IndependenceLine.text(d.textReadOn())));
-        h.append("<p style=\"font-size:12px\">").append(link(unsubscribeUrl, "Stop these emails")).append(" (one click). ")
+        h.append("<p style=\"font-size:12px\">").append(link(stopPageUrl, "Stop these emails")).append(". ")
          .append(esc(KEEP_LINE)).append("</p>");
         return h.append(tail()).toString();
     }

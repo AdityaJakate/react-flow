@@ -26,8 +26,9 @@ it('opens a popover with both files, the scope it uses and the gate line', () =>
   saveProfile({ entityType: 'NBFC' });
   open({ gate });
   expect(screen.getByRole('button', { name: 'Export' })).toHaveAttribute('aria-expanded', 'true');
-  expect(screen.getByRole('button', { name: /Excel \(CSV\)/ })).toBeInTheDocument();
-  expect(screen.getByRole('button', { name: /Calendar \(\.ics\)/ })).toBeInTheDocument();
+  // Real links to the files, with the page's settings, so "Save link as" works too.
+  expect(screen.getByRole('link', { name: /Excel \(CSV\)/ }).getAttribute('href')).toMatch(/^\/api\/export\/register\.csv\?profile=.+&scope=mine&includeUncheckedAi=false$/);
+  expect(screen.getByRole('link', { name: /Calendar \(\.ics\)/ })).toHaveAttribute('download');
   expect(screen.getByText("Uses this page's setting: Applies to me.")).toBeInTheDocument();
   expect(screen.getByText(gate.line)).toBeInTheDocument();
   expect(screen.getByRole('checkbox', { name: 'Include duties AI wrote that no one has checked' })).not.toBeChecked();
@@ -38,7 +39,7 @@ it('downloads with the page scope, leaves unchecked AI out by default, closes an
   saveProfile({ entityType: 'NBFC' });
   const download = vi.spyOn(api, 'download').mockResolvedValue({ blob: new Blob(['x']), filename: 'rbi-simplify-register-2026-12-26.csv' });
   open();
-  fireEvent.click(screen.getByRole('button', { name: /Excel \(CSV\)/ }));
+  fireEvent.click(screen.getByRole('link', { name: /Excel \(CSV\)/ }));
   await waitFor(() => expect(screen.getByTestId('live-region')).toHaveTextContent('Excel file downloaded'));
   expect(download.mock.calls[0][0]).toMatch(/^\/api\/export\/register\.csv\?profile=.+&scope=mine&includeUncheckedAi=false$/);
   expect(clicked).toEqual(['rbi-simplify-register-2026-12-26.csv']);
@@ -52,7 +53,7 @@ it('includes unchecked AI only when ticked, and uses All from the address', asyn
   open({}, '/obligations?scope=all');
   expect(screen.getByText("Uses this page's setting: All.")).toBeInTheDocument();
   fireEvent.click(screen.getByRole('checkbox'));
-  fireEvent.click(screen.getByRole('button', { name: /Calendar/ }));
+  fireEvent.click(screen.getByRole('link', { name: /Calendar/ }));
   await waitFor(() => expect(download).toHaveBeenCalledWith('/api/export/calendar.ics?scope=all&includeUncheckedAi=true'));
   // No name from the server: our own.
   await waitFor(() => expect(clicked[0]).toMatch(/^rbi-simplify-dates-\d{4}-\d{2}-\d{2}\.ics$/));
@@ -69,17 +70,20 @@ it('keeps unchecked AI out while Hide unchecked AI is on', () => {
 it('says when there is nothing to export', () => {
   open({ obligations: [obligation({ sourceTag: { kind: 'AI_UNCHECKED' } })] });
   expect(screen.getByText('Nothing to export with these settings.')).toBeInTheDocument();
-  expect(screen.getByRole('button', { name: /Excel/ })).toBeDisabled();
-  expect(screen.getByRole('button', { name: /Calendar/ })).toBeDisabled();
+  const download = vi.spyOn(api, 'download');
+  expect(screen.getByRole('link', { name: /Excel/ })).toHaveAttribute('aria-disabled', 'true');
+  expect(screen.getByRole('link', { name: /Calendar/ })).toHaveAttribute('aria-disabled', 'true');
+  fireEvent.click(screen.getByRole('link', { name: /Excel/ }));
+  expect(download).not.toHaveBeenCalled();
 });
 
 it('shows Preparing while the file is made, and the 429 message when refused', async () => {
   let fail!: (e: unknown) => void;
   vi.spyOn(api, 'download').mockReturnValue(new Promise((_, reject) => { fail = reject; }));
   open();
-  fireEvent.click(screen.getByRole('button', { name: /Excel/ }));
-  expect(screen.getByRole('button', { name: /Preparing/ })).toHaveAttribute('aria-busy', 'true');
-  expect(screen.getByRole('button', { name: /Calendar/ })).toBeDisabled();
+  fireEvent.click(screen.getByRole('link', { name: /Excel/ }));
+  expect(screen.getByRole('link', { name: /Preparing/ })).toHaveAttribute('aria-busy', 'true');
+  expect(screen.getByRole('link', { name: /Calendar/ })).toHaveAttribute('aria-disabled', 'true');
   fail(new ApiError(429, ''));
   expect(await screen.findByRole('alert')).toHaveTextContent('Too many downloads in a short time. Try again in a minute.');
 });

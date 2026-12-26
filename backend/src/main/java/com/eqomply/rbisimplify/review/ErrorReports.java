@@ -52,8 +52,8 @@ public class ErrorReports {
         String c = contact == null || contact.isBlank() ? null : contact.strip();
         if (c != null && c.length() > MAX_CONTACT) throw new IllegalArgumentException("Contact can be at most 320 characters.");
         String code = obligationCode == null ? "" : obligationCode.strip();
-        if (code.isEmpty() || code.length() > MAX_CODE || obligations.findByCode(code).isEmpty())
-            throw new IllegalArgumentException("No duty has the code " + code + ".");
+        if (code.isEmpty() || code.length() > MAX_CODE) throw new IllegalArgumentException("Choose the duty this report is about.");
+        if (obligations.findByCode(code).isEmpty()) throw new IllegalArgumentException("No duty has the code " + code + ".");
         ErrorReport r = new ErrorReport();
         r.obligationCode = code; r.message = m; r.contact = c; r.createdAt = clock.instant();
         reports.save(r);

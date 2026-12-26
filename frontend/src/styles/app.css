@@ -361,8 +361,9 @@ a.para-no:hover { text-decoration: underline; }
 .popover { position: absolute; right: 0; top: calc(100% + 6px); z-index: 30; width: 320px; display: grid; gap: 10px; padding: 14px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); box-shadow: var(--panel-shadow); }
 .popover > p, .popover .banner { margin: 0; }
 .menu-option { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; width: 100%; text-align: left; padding: 10px 12px; border: 1px solid var(--border-strong); border-radius: var(--radius); background: var(--surface); cursor: pointer; }
-.menu-option:hover:not(:disabled) { background: var(--neutral-soft); border-color: var(--brand); }
-.menu-option:disabled { opacity: .55; cursor: not-allowed; }
+.menu-option, .menu-option:hover { color: var(--text); text-decoration: none; }
+.menu-option:hover:not([aria-disabled="true"]) { background: var(--neutral-soft); border-color: var(--brand); }
+.menu-option[aria-disabled="true"] { opacity: .55; cursor: not-allowed; }
 .menu-option-label { font-weight: 600; } .menu-option-sub { font-size: 13px; color: var(--muted); }
 .check-line label { display: flex; gap: 8px; align-items: flex-start; font-size: 14px; cursor: pointer; }
 .check-line input { width: 16px; height: 16px; margin: 3px 0 0; flex: none; accent-color: var(--brand); }

@@ -1,4 +1,4 @@
-import { useCallback, useId, useRef, useState } from 'react';
+import { useCallback, useId, useRef, useState, type MouseEvent } from 'react';
 import { api } from '../../api/client';
 import type { GateState, Obligation } from '../../api/types';
 import { GateLine } from '../../components/GateLine';
@@ -34,6 +34,7 @@ export function ExportMenu({ obligations, hideUncheckedAi, gate, filtered }: Pro
   const [error, setError] = useState<string>();
 
   const includeUncheckedAi = ticked && !hideUncheckedAi;
+  const settings = { profile, scope, includeUncheckedAi };
   const rows = exportRowCount(obligations, includeUncheckedAi);
   const { close } = menu;
   const dismiss = useCallback((how: 'escape' | 'outside') => close(how === 'escape'), [close]);
@@ -43,7 +44,7 @@ export function ExportMenu({ obligations, hideUncheckedAi, gate, filtered }: Pro
     setBusy(kind);
     setError(undefined);
     try {
-      const file = await api.download(exportPath(kind, { profile, scope, includeUncheckedAi }));
+      const file = await api.download(exportPath(kind, settings));
       saveFile(file.blob, file.filename ?? exportFilename(kind));
       close();
       announce(EXPORTS[kind].done);
@@ -61,13 +62,24 @@ export function ExportMenu({ obligations, hideUncheckedAi, gate, filtered }: Pro
         <div id={menu.panelId} className="popover export-menu" role="group" aria-label="Export">
           {gate ? <GateLine gate={gate} onlyUnmet />
             : <p className="small muted">The file ends with a line that says whether this register has finished its checks.</p>}
-          {KINDS.map((kind) => (
-            <button key={kind} type="button" className="menu-option" onClick={() => download(kind)}
-                    disabled={rows === 0 || (!!busy && busy !== kind)} aria-busy={busy === kind || undefined}>
-              <span className="menu-option-label">{busy === kind ? 'Preparing…' : EXPORTS[kind].label}</span>
-              <span className="menu-option-sub">{EXPORTS[kind].sub}</span>
-            </button>
-          ))}
+          {KINDS.map((kind) => {
+            const off = rows === 0 || (!!busy && busy !== kind);
+            // A real link to the file, so "Save link as" and a middle click work; a plain click fetches it here instead,
+            // so the menu can say Preparing and explain a refusal.
+            const onClick = (e: MouseEvent<HTMLAnchorElement>) => {
+              if (off || busy) { e.preventDefault(); return; }
+              if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+              e.preventDefault();
+              download(kind);
+            };
+            return (
+              <a key={kind} className="menu-option" href={exportPath(kind, settings)} download={exportFilename(kind)}
+                 aria-disabled={off || undefined} aria-busy={busy === kind || undefined} onClick={onClick}>
+                <span className="menu-option-label">{busy === kind ? 'Preparing…' : EXPORTS[kind].label}</span>
+                <span className="menu-option-sub">{EXPORTS[kind].sub}</span>
+              </a>
+            );
+          })}
           <p className="small muted">Uses this page's setting: {mine ? 'Applies to me' : 'All'}.</p>
           {filtered && <p className="small muted">The file holds every duty for this setting, not only the ones these filters show.</p>}
           <div className="check-line">

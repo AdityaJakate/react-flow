@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { useQuery } from '@tanstack/react-query';
 import { api } from '../api/client';
@@ -62,11 +62,14 @@ const NONE: RbiReturn[] = [];
 function LinkedDuties({ duties }: { duties: ReturnDuty[] }) {
   const [all, setAll] = useState(false);
   const { shown, more } = useMemo(() => dutiesShown(duties), [duties]);
+  // "and 3 more" goes away when pressed, so the keyboard moves on to the first duty it showed.
+  const firstMore = useRef<HTMLAnchorElement>(null);
+  useEffect(() => { if (all) firstMore.current?.focus(); }, [all]);
   if (duties.length === 0) return <span className="muted">None found here</span>;
   return (
     <ul className="plain-list">
-      {(all ? duties : shown).map((d) => (
-        <li key={d.code}><Link to={dutyLink(d)} title={d.title}>{shortenTitle(d.title)}</Link></li>
+      {(all ? duties : shown).map((d, i) => (
+        <li key={d.code}><Link ref={i === shown.length ? firstMore : undefined} to={dutyLink(d)} title={d.title}>{shortenTitle(d.title)}</Link></li>
       ))}
       {more > 0 && !all && <li><TextButton onClick={() => setAll(true)}>and {more} more</TextButton></li>}
     </ul>

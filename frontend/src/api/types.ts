@@ -267,8 +267,8 @@ export type ImpactNote = {
 export type GateState = { met: boolean; reasons: string[]; line: string };
 
 /**
- * Whether the weekly email can be offered here. `gate` is not sent by the API yet; when it is, the sign-up card and
- * the Export menu show it.
+ * Whether the weekly email can be offered here, and the register's checks (`gate`, sent whether or not mail is set up),
+ * which the sign-up card and the Export menu show. Older servers leave `gate` out.
  */
 export type DigestAvailability = { available: boolean; gate?: GateState };
 export type DigestConfirmResult = { status: 'confirmed' | 'invalid' };

@@ -46,10 +46,13 @@ public final class IcsWriter {
         return out.toString();
     }
 
-    /** A TEXT value: backslash, semicolon and comma escaped, line breaks as \n. */
+    /** Control characters other than tab and line breaks, which RFC 5545 does not allow in a TEXT value. */
+    private static final java.util.regex.Pattern CONTROLS = java.util.regex.Pattern.compile("[\\x00-\\x08\\x0B\\x0C\\x0E-\\x1F\\x7F]");
+
+    /** A TEXT value: backslash, semicolon and comma escaped, line breaks as \n, other control characters dropped. */
     static String escape(String text) {
         if (text == null) return "";
-        return text.replace("\\", "\\\\").replace(";", "\\;").replace(",", "\\,")
+        return CONTROLS.matcher(text).replaceAll("").replace("\\", "\\\\").replace(";", "\\;").replace(",", "\\,")
                 .replace("\r\n", "\\n").replace("\n", "\\n").replace("\r", "\\n");
     }
 

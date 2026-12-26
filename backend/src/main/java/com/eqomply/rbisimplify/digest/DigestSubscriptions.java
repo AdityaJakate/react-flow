@@ -1,22 +1,22 @@
 package com.eqomply.rbisimplify.digest;
 
-import com.eqomply.rbisimplify.common.PublicLinks;
 import com.eqomply.rbisimplify.document.TextReadDates;
 import com.eqomply.rbisimplify.entitytype.EntityType;
 import com.eqomply.rbisimplify.entitytype.EntityTypeRepository;
 import com.eqomply.rbisimplify.match.ProfileQuestions;
 import com.fasterxml.jackson.databind.JsonNode;
-import com.fasterxml.jackson.databind.ObjectMapper;
-import org.slf4j.Logger;
-import org.slf4j.LoggerFactory;
-import org.springframework.mail.MailException;
+import com.fasterxml.jackson.databind.node.ArrayNode;
+import com.fasterxml.jackson.databind.node.JsonNodeFactory;
+import com.fasterxml.jackson.databind.node.ObjectNode;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
 import java.time.Clock;
 import java.time.Duration;
 import java.time.Instant;
+import java.util.HashSet;
 import java.util.List;
+import java.util.Set;
 
 /**
  * Sign-up with double opt-in, and one-click stop. A sign-up never says whether an address is already known: a
@@ -24,8 +24,6 @@ import java.util.List;
  */
 @Service
 public class DigestSubscriptions {
-    private static final Logger log = LoggerFactory.getLogger(DigestSubscriptions.class);
-
     /** A confirm link works for this long; the weekly job deletes pending sign-ups older than this. */
     public static final Duration CONFIRM_WITHIN = Duration.ofDays(7);
     /** No second confirm email to the same address within this time, so the form can't be used to flood an inbox. */
@@ -40,15 +38,14 @@ public class DigestSubscriptions {
     private final EntityTypeRepository entityTypes;
     private final DigestSettings settings;
     private final DigestMailer mailer;
-    private final PublicLinks links;
+    private final DigestLinks links;
     private final TextReadDates readDates;
-    private final ObjectMapper json;
     private final Clock clock;
 
     public DigestSubscriptions(DigestSubscriptionRepository subscriptions, EntityTypeRepository entityTypes, DigestSettings settings,
-                               DigestMailer mailer, PublicLinks links, TextReadDates readDates, ObjectMapper json, Clock clock) {
+                               DigestMailer mailer, DigestLinks links, TextReadDates readDates, Clock clock) {
         this.subscriptions = subscriptions; this.entityTypes = entityTypes; this.settings = settings; this.mailer = mailer;
-        this.links = links; this.readDates = readDates; this.json = json; this.clock = clock;
+        this.links = links; this.readDates = readDates; this.clock = clock;
     }
 
     /**
@@ -60,21 +57,19 @@ public class DigestSubscriptions {
         if (!settings.available()) throw new DigestUnavailableException();
         String email = EmailAddress.normalise(rawEmail);
         EntityType type = checkProfile(profile);
+        ObjectNode answers = answersOnly(profile, type.attributeSchema);
         Instant now = clock.instant();
         List<DigestSubscription> known = subscriptions.findByAddress(email);
-        if (!shouldSend(known, profile, now)) return;
+        if (!shouldSend(known, answers, now)) return;
         DigestSubscription s = new DigestSubscription();
-        s.email = email; s.profile = profile.deepCopy(); s.status = DigestStatus.PENDING; s.createdAt = now;
+        s.email = email; s.profile = answers; s.status = DigestStatus.PENDING; s.createdAt = now;
         s.confirmToken = DigestTokens.generate();
         s.unsubscribeToken = DigestTokens.generate();
         subscriptions.save(s);
-        try {
-            mailer.send(DigestEmails.confirm(email, type.name, links.withParam("/api/digest/confirm", "token", s.confirmToken),
-                    readDates.latest()));
-        } catch (MailException e) {
-            // The reader is told nothing either way; the pending row is deleted after 7 days.
-            log.warn("Weekly email: the confirm email could not be sent: {}", e.getMessage());
-        }
+        // After commit and in the background, so the answer takes as long for a known address as for a new one. A
+        // failure is only logged: the reader is told nothing either way, and the pending row goes after 7 days.
+        mailer.sendAfterCommit(DigestEmails.confirm(email, type.name, links.confirmPage(s.confirmToken), readDates.latest()),
+                "confirm email");
     }
 
     /** Throttled: a sign-up in the last 10 minutes, too many waiting, or the same answers already active. */
@@ -83,6 +78,27 @@ public class DigestSubscriptions {
         boolean recent = known.stream().anyMatch(s -> s.createdAt != null && s.createdAt.isAfter(now.minus(RESEND_AFTER)));
         boolean same = known.stream().anyMatch(s -> s.status == DigestStatus.ACTIVE && profile.equals(s.profile));
         return !recent && !same && pending < MAX_PENDING_PER_ADDRESS;
+    }
+
+    /**
+     * Only the setup answers: the entity type and the type's own questions, each a plain value or a list of plain
+     * values. Anything else sent with them (other keys, nested objects) is dropped, so nothing else about the reader
+     * can be stored. Pure.
+     */
+    static ObjectNode answersOnly(JsonNode profile, JsonNode schema) {
+        Set<String> keys = new HashSet<>(Set.of(ProfileQuestions.ENTITY_TYPE));
+        if (schema != null) for (JsonNode f : schema.path("fields")) if (f.path("key").isTextual()) keys.add(f.path("key").asText());
+        ObjectNode out = JsonNodeFactory.instance.objectNode();
+        profile.fields().forEachRemaining(e -> {
+            JsonNode v = e.getValue();
+            if (!keys.contains(e.getKey())) return;
+            if (v.isValueNode() && !v.isNull()) out.set(e.getKey(), v.deepCopy());
+            else if (v.isArray()) {
+                ArrayNode values = out.putArray(e.getKey());
+                v.forEach(x -> { if (x.isValueNode() && !x.isNull()) values.add(x.deepCopy()); });
+            }
+        });
+        return out;
     }
 
     private EntityType checkProfile(JsonNode profile) {
@@ -95,7 +111,10 @@ public class DigestSubscriptions {
                 .orElseThrow(() -> new IllegalArgumentException("No entity type has the code " + code.asText() + "."));
     }
 
-    /** Opens a confirm link: a pending sign-up under 7 days old becomes active; an active one stays so. */
+    /**
+     * The reader pressed Confirm on the page their confirm link opened: a pending sign-up under 7 days old becomes
+     * active; an active one stays so.
+     */
     @Transactional
     public LinkResult confirm(String token) {
         if (!DigestTokens.wellFormed(token)) return LinkResult.INVALID;
@@ -111,7 +130,7 @@ public class DigestSubscriptions {
                 }).orElse(LinkResult.INVALID);
     }
 
-    /** One click: the subscription stops at once, whatever its state. */
+    /** Stop (the stop page's button, or a mail app's one-click POST): the subscription stops at once, whatever its state. */
     @Transactional
     public LinkResult unsubscribe(String token) {
         if (!DigestTokens.wellFormed(token)) return LinkResult.INVALID;

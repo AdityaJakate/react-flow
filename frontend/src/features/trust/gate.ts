@@ -4,4 +4,4 @@ import type { GateState } from '../../api/types';
 export const gateText = (gate: GateState) => gate.line;
 
 /** The gate is known and not yet met. */
-export const gateUnmet = (gate?: GateState) => !!gate && !gate.met;
+export const gateUnmet = (gate?: GateState): gate is GateState => !!gate && !gate.met;

@@ -157,6 +157,15 @@ it('offers the Export menu and the Returns list from the page', async () => {
   expect(screen.getByRole('link', { name: 'Returns to RBI' })).toHaveAttribute('href', '/returns');
 });
 
+it("shows the register's gate line from GET /api/digest in the Export menu, even where mail isn't set up", async () => {
+  const line = 'This register is still being checked: 55.7% of duties have no due date yet.';
+  vi.mocked(api.digest).mockResolvedValue({ available: false, gate: { met: false, reasons: [], line } });
+  open();
+  await screen.findByText('Dated duty');
+  fireEvent.click(screen.getByRole('button', { name: 'Export' }));
+  expect(await within(screen.getByRole('group', { name: 'Export' })).findByText(line)).toHaveClass('banner');
+});
+
 it('says who a duty covers in the panel, and opens Report an error there', async () => {
   vi.mocked(api.view).mockResolvedValue({ loaded: true, documents: [], penalties: [], events: [],
     obligations: [obligation({ code: 'w', title: 'Covered duty', applicabilityFrom: 'inherited' })] });
