@@ -1,0 +1,8 @@
+# Decisions
+
+Why we made the choices that shape this project. One page each. Add a new record instead of rewriting an old one.
+
+| No. | Decision |
+|---|---|
+| [0001](0001-keep-current-stack-and-structure.md) | Keep the current stack and folder structure |
+| [0002](0002-one-theme-file.md) | Keep the whole look in one theme file |
