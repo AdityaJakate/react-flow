@@ -5,6 +5,7 @@ import { beforeEach, expect, it, vi } from 'vitest';
 import { api } from '../api/client';
 import type { DocumentDetail } from '../api/types';
 import { countClick } from '../features/activity/activity';
+import { ProfileProvider } from '../features/profile/profile';
 import { documentSummary, obligation } from '../test/fixtures';
 import { ReaderPage } from './ReaderPage';
 
@@ -21,9 +22,11 @@ function open(d: DocumentDetail, path = '/documents/md-1') {
   vi.spyOn(api, 'document').mockResolvedValue(d);
   render(
     <QueryClientProvider client={new QueryClient()}>
-      <MemoryRouter initialEntries={[path]}>
-        <Routes><Route path="/documents/:code" element={<ReaderPage />} /></Routes>
-      </MemoryRouter>
+      <ProfileProvider>
+        <MemoryRouter initialEntries={[path]}>
+          <Routes><Route path="/documents/:code" element={<ReaderPage />} /></Routes>
+        </MemoryRouter>
+      </ProfileProvider>
     </QueryClientProvider>,
   );
 }
@@ -78,4 +81,21 @@ it('lists register changes on the summary', async () => {
   expect(await screen.findByRole('heading', { name: /Register changes/ })).toBeInTheDocument();
   expect(screen.getByText('From 1 Apr 2027')).toBeInTheDocument();
   expect(screen.getByRole('link', { name: 'Keep records' })).toHaveAttribute('href', '/documents/md-1?tab=obligations#ob-o1');
+});
+
+it('links to the impact note and says when RBI text was read', async () => {
+  open(detail({ textReadOn: '2026-12-22' }));
+  await screen.findByRole('heading', { name: 'KYC Directions' });
+  expect(screen.getByRole('link', { name: 'Impact note' })).toHaveAttribute('href', '/documents/md-1/impact');
+  expect(screen.getByText('RBI text read on 22 Dec 2026.')).toBeInTheDocument();
+});
+
+it('says why a document may not apply, with the answers behind it', async () => {
+  localStorage.setItem('rbi.profile', JSON.stringify({ entityType: 'NBFC' }));
+  open(detail({ document: documentSummary({ applies: false, match: 'not_matched', reason: "Not matched by your answers. Check RBI's page if you are unsure.",
+    matchReasons: [{ attr: 'layer', question: 'Layer', yourAnswer: 'Base Layer', ruleNeeds: 'Upper Layer', met: false, scope: 'document' }] }) }));
+  expect(await screen.findByText('Why it may not apply to you')).toBeInTheDocument();
+  expect(screen.getByText('Not matched by your answers: check')).toHaveClass('badge-dashed');
+  expect(screen.getByText('Layer: you answered Base Layer. The rule needs Upper Layer.')).toBeInTheDocument();
+  expect(screen.queryByText(/doesn't apply/)).not.toBeInTheDocument();
 });

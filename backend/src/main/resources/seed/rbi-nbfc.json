@@ -101,6 +101,7 @@
       "key": "activities",
       "label": "What you do",
       "type": "multi",
+      "help": "Leave out anything you're not sure of.",
       "options": [
        {
         "value": "securitisation",
@@ -121,6 +122,46 @@
        {
         "value": "holdsSnfa",
         "label": "Hold stressed financial assets bought from others (SNFA)"
+       },
+       {
+        "value": "goldLoan",
+        "label": "Gold loans"
+       },
+       {
+        "value": "coLending",
+        "label": "Co-lending with a bank"
+       },
+       {
+        "value": "digitalLending",
+        "label": "Digital lending"
+       },
+       {
+        "value": "msme",
+        "label": "MSME loans"
+       },
+       {
+        "value": "microfinance",
+        "label": "Microfinance"
+       },
+       {
+        "value": "adFfmc",
+        "label": "Authorised dealer or money changer (AD or FFMC)"
+       },
+       {
+        "value": "outsourcing",
+        "label": "Outsourcing of financial services"
+       },
+       {
+        "value": "residualDeposits",
+        "label": "Holds residual public deposits"
+       },
+       {
+        "value": "cicRegistered",
+        "label": "Registered as a core investment company (CIC)"
+       },
+       {
+        "value": "listedDebt",
+        "label": "Listed debt securities"
        }
       ]
      }
@@ -320,7 +361,7 @@
     "Lets NBFCs under ₹1,000 crore with no public funds and no customer interface be exempt from registration.",
     "The window for such NBFCs to seek deregistration ends on 31 Dec 2026."
    ],
-   "actionLabel": "Not for you",
+   "actionLabel": "Check if it applies",
    "applicability": {
     "all": [
      {
@@ -570,7 +611,7 @@
     "Adds a proviso to paragraph 43 of the Governance Directions.",
     "The proviso says that paragraph does not apply to NBFC-UL fully owned and controlled by Government."
    ],
-   "actionLabel": "Not for you",
+   "actionLabel": "Check if it applies",
    "applicability": {
     "all": [
      {
@@ -2139,7 +2180,7 @@
     "Proposes changes to the rules on public deposits.",
     "Comments by 24 Dec 2026."
    ],
-   "actionLabel": "Not for you",
+   "actionLabel": "Check if it applies",
    "applicability": {
     "all": [
      {

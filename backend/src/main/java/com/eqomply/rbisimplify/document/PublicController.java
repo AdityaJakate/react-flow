@@ -2,10 +2,13 @@ package com.eqomply.rbisimplify.document;
 
 import com.eqomply.rbisimplify.document.Dtos.*;
 import com.eqomply.rbisimplify.entitytype.EntityTypeRepository;
+import com.eqomply.rbisimplify.impact.ImpactNote;
+import com.eqomply.rbisimplify.impact.ImpactNoteService;
 import com.eqomply.rbisimplify.regulator.RegulatorRepository;
 import org.springframework.jdbc.core.JdbcTemplate;
 import org.springframework.web.bind.annotation.*;
 
+import java.time.LocalDate;
 import java.util.*;
 
 @RestController
@@ -16,24 +19,37 @@ public class PublicController {
     private final EntityTypeRepository entityTypes;
     private final RegulatorRepository regulators;
     private final JdbcTemplate jdbc;
+    private final TextReadDates textReadDates;
+    private final ImpactNoteService impactNotes;
 
     public PublicController(ViewService views, ProfileParser profiles, EntityTypeRepository entityTypes,
-                            RegulatorRepository regulators, JdbcTemplate jdbc) {
+                            RegulatorRepository regulators, JdbcTemplate jdbc, TextReadDates textReadDates,
+                            ImpactNoteService impactNotes) {
         this.views = views; this.profiles = profiles; this.entityTypes = entityTypes; this.regulators = regulators; this.jdbc = jdbc;
+        this.textReadDates = textReadDates; this.impactNotes = impactNotes;
     }
 
-    /** Regulators and entity types, with the attribute schema the setup form is built from. */
+    /**
+     * Regulators and entity types, with the attribute schema the setup form is built from and each type's coverage,
+     * and the day RBI's text was last read (left out when never).
+     */
     @GetMapping("/meta")
     public Map<String, Object> meta() {
         List<Map<String, Object>> types = entityTypes.findAllByOrderBySortOrderAsc().stream().map(t -> {
             Map<String, Object> m = new LinkedHashMap<>();
             m.put("code", t.code); m.put("name", t.name); m.put("description", t.description);
             m.put("regulator", t.regulator.code); m.put("loaded", t.loaded); m.put("attributeSchema", t.attributeSchema);
+            m.put("coverage", t.coverage.dbValue());
             return m;
         }).toList();
         List<Map<String, Object>> regs = regulators.findAll().stream()
                 .map(r -> Map.<String, Object>of("code", r.code, "name", r.name, "website", r.website)).toList();
-        return Map.of("regulators", regs, "entityTypes", types);
+        Map<String, Object> meta = new LinkedHashMap<>();
+        meta.put("regulators", regs);
+        meta.put("entityTypes", types);
+        LocalDate readOn = textReadDates.latest();
+        if (readOn != null) meta.put("rbiTextReadOn", readOn);
+        return meta;
     }
 
     /**
@@ -54,6 +70,12 @@ public class PublicController {
     @GetMapping("/documents/{code}/changes")
     public List<ChangeView> changes(@PathVariable String code) {
         return views.changes(code);
+    }
+
+    /** A one-page draft on what this document changes, for the reader's answers. */
+    @GetMapping("/documents/{code}/impact")
+    public ImpactNote impact(@PathVariable String code, @RequestParam(required = false) String profile) {
+        return impactNotes.note(code, profiles.parse(profile));
     }
 
     @GetMapping("/search")

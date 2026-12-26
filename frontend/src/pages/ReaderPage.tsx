@@ -5,11 +5,14 @@ import { api } from '../api/client';
 import { dueRuleOf, fmtDate, lakh } from '../api/format';
 import type { DocumentDetail, Link as DocLink, Obligation } from '../api/types';
 import { AppliesBadge, READER_TABS, RbiButton, TypeBadge, ViewButton } from '../components/DocBits';
+import { MatchCallout } from '../components/AppliesBadge';
+import { CompareTable } from '../components/CompareTable';
 import { DueLabel } from '../components/DueLabel';
+import { readOnText } from '../components/IndependenceLine';
 import { NotInRegisterBanner } from '../components/NotInRegisterBanner';
 import { RbiQuote } from '../components/RbiQuote';
 import { RegisterChanges } from '../components/RegisterChanges';
-import { SourceTag, UncheckedAiNote } from '../components/SourceTag';
+import { SourceTag, UncheckedAiNote, summarySource } from '../components/SourceTag';
 import { StatusBadge, statusNoteShown } from '../components/StatusBadge';
 import { SupersessionTrail } from '../components/SupersessionTrail';
 import { Badge, Card, Collapse, EmptyState, ErrorState, Icon, LinkButton, Loading, Segmented, TabPanel, Tabs, priorityTone } from '../components/ui';
@@ -57,11 +60,15 @@ export function ReaderPage() {
           {doc.refNo && <p className="page-sub">{doc.refNo}</p>}
           {statusNoteShown(doc) && <p className="small muted">Status note: {statusNoteShown(doc)}</p>}
         </div>
-        <div className="page-actions"><RbiButton url={doc.sourceUrl} code={doc.code} label="Open on RBI's website" /></div>
+        <div className="reader-side">
+          <div className="page-actions">
+            <LinkButton to={`/documents/${encodeURIComponent(doc.code)}/impact`} size="sm" icon="list">Impact note</LinkButton>
+            <RbiButton url={doc.sourceUrl} code={doc.code} label="Open on RBI's website" />
+          </div>
+          {d.textReadOn && <p className="small muted read-on">{readOnText(d.textReadOn)}</p>}
+        </div>
       </div>
-      {profile?.entityType && doc.reason && (
-        <div className={`callout ${doc.applies ? 'callout-blue' : ''}`}><strong className="callout-title">{doc.applies ? 'Why it applies to you' : 'Why it doesn\'t apply to you'}</strong>{doc.reason}</div>
-      )}
+      {profile?.entityType && <MatchCallout doc={doc} />}
       <Tabs id="reader" label="Parts of this document" items={tabs} active={tab}
             onChange={(t) => { setParams({ tab: t }, { replace: true }); countClick('OPEN_TAB', doc.code, t); }} />
       <TabPanel tabsId="reader" active={tab}>
@@ -109,13 +116,8 @@ function FullText({ d }: { d: DocumentDetail }) {
   );
 }
 
-const SUMMARY_SOURCE: Record<string, { tag: 'AI_UNCHECKED' | 'RBI_TEXT'; line: string }> = {
-  ai: { tag: 'AI_UNCHECKED', line: "Written by AI from RBI's text, in plain words, and not yet checked by a person. Check the full text before you rely on it." },
-  extract: { tag: 'RBI_TEXT', line: "RBI's own sentences, picked from the text." },
-};
-
 function Summary({ d }: { d: DocumentDetail }) {
-  const source = d.summaryKind ? SUMMARY_SOURCE[d.summaryKind] : undefined;
+  const source = summarySource(d.summaryKind);
   return (
     <div className="split">
       <div className="stack">
@@ -278,21 +280,7 @@ function Compare({ d }: { d: DocumentDetail }) {
   );
   return (
     <Card title={c.line ?? 'Compare versions'} padded={false}>
-      <div className="dt-scroll">
-        <table className="compare">
-          <thead><tr><th style={{ width: '90px' }}>Paragraph</th><th style={{ width: '110px' }}>Change</th><th>{c.oldLabel}</th><th>{c.newLabel}</th></tr></thead>
-          <tbody>
-            {c.rows.map((r) => (
-              <tr key={r.para} className={`kind-${r.kind.toLowerCase()}`}>
-                <td>{r.para}</td>
-                <td><Badge tone={r.kind === 'Added' ? 'green' : r.kind === 'Removed' ? 'red' : r.kind === 'Rewritten' ? 'amber' : 'neutral'}>{r.kind}</Badge></td>
-                <td className="old" data-label={c.oldLabel}>{r.oldText}</td>
-                <td className="new" data-label={c.newLabel}>{r.newText}{r.note && <div className="cell-sub">{r.note}</div>}</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
+      <CompareTable oldLabel={c.oldLabel} newLabel={c.newLabel} rows={c.rows} />
     </Card>
   );
 }

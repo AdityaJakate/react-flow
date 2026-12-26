@@ -1,6 +1,7 @@
 export * from './Badge';
 export * from './Button';
 export * from './Card';
+export * from './CheckChips';
 export * from './Collapse';
 export * from './DataTable';
 export * from './DynamicForm';

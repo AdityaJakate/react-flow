@@ -1,6 +1,8 @@
 package com.eqomply.rbisimplify.document;
 
 import com.eqomply.rbisimplify.document.Dtos.*;
+import com.eqomply.rbisimplify.match.DocumentMatch;
+import com.eqomply.rbisimplify.match.ProfileMatch;
 import com.eqomply.rbisimplify.obligation.DueRule;
 import com.eqomply.rbisimplify.obligation.Obligation;
 import com.eqomply.rbisimplify.obligation.SourceTag;
@@ -10,14 +12,19 @@ public final class DtoMapper {
     private DtoMapper() {}
 
     static final String QUOTE_TAG_RBI_TEXT = "RBI_TEXT";
+    public static final String NOT_MATCHED_REASON = "Not matched by your answers. Check RBI's page if you are unsure.";
 
-    public static DocumentSummary summary(Document d, ComputedStatus status, boolean applies, String reason) {
+    /** Without a profile ({@code profile} null) the summary carries no verdict, reason or match. */
+    public static DocumentSummary summary(Document d, ComputedStatus status, ProfileMatch profile, DocumentMatch match) {
+        boolean applies = match != null && match.applies();
+        String reason = profile == null ? null : applies ? d.reason : d.notReason != null ? d.notReason : NOT_MATCHED_REASON;
         return new DocumentSummary(d.code, d.docType, d.title, d.shortTitle, d.refNo, d.issuedOn, d.effectiveText, status.label(),
                 d.addressee, d.line, d.sourceUrl, d.actionLabel,
                 d.deadlineOn == null ? null : new Deadline(d.deadlineOn, d.deadlineWhat), applies, reason,
                 d.listing == null ? null : d.listing.label(), d.listing == null ? null : d.listing.url,
                 status.kind().name(), d.status, d.effectiveOn, d.endedOn, ref(d.endedBy), d.endedNote, d.endedSourceUrl,
-                d.updatedAsOnDate, status.live());
+                d.updatedAsOnDate, status.live(),
+                match == null ? null : match.kind().apiValue(), match == null ? null : profile.reasons(match));
     }
 
     public static DocRef ref(Document d) {

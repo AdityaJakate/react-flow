@@ -1,4 +1,4 @@
-import type { DocumentDetail, Meta, Profile, SearchHit, View } from './types';
+import type { DocumentDetail, ImpactNote, Meta, Profile, SearchHit, View } from './types';
 
 export class ApiError extends Error {
   constructor(public status: number, message: string) { super(message); }
@@ -61,5 +61,6 @@ export const api = {
   meta: () => request<Meta>('/api/meta'),
   view: (p?: Profile) => request<View>(`/api/view?${profileParam(p)}`),
   document: (code: string, p?: Profile) => request<DocumentDetail>(`/api/documents/${encodeURIComponent(code)}?${profileParam(p)}`),
+  impact: (code: string, p?: Profile) => request<ImpactNote>(`/api/documents/${encodeURIComponent(code)}/impact?${profileParam(p)}`),
   search: (q: string) => request<SearchHit[]>(`/api/search?q=${encodeURIComponent(q)}`),
 };

@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { fmtDate } from '../api/format';
 import type { DocumentSummary } from '../api/types';
+import { matchRank } from '../components/AppliesBadge';
 import { AppliesBadge, RbiButton, TypeBadge, ViewButton } from '../components/DocBits';
 import { STATUS_GROUPS, StatusBadge, statusGroup, statusNoteShown, statusRank, type StatusGroup } from '../components/StatusBadge';
 import { Card, DataTable, ErrorState, Loading, PageHeader, Toggle, type Column } from '../components/ui';
@@ -32,8 +33,8 @@ export function DocumentsPage() {
     { key: 'status', header: 'Status', width: '190px', render: (d) => (
         <div><StatusBadge status={d.status} statusKind={d.statusKind} />{statusNoteShown(d) && <div className="cell-sub clamp-2">{statusNoteShown(d)}</div>}</div>),
       sortValue: (d) => `${statusRank(d.statusKind)}|${d.status}` },
-    ...(hasProfile ? [{ key: 'applies', header: 'For you', width: '140px', render: (d: DocumentSummary) => <AppliesBadge doc={d} />,
-      sortValue: (d: DocumentSummary) => (d.applies ? 0 : 1) }] : []),
+    ...(hasProfile ? [{ key: 'applies', header: 'For you', width: '170px', render: (d: DocumentSummary) => <AppliesBadge doc={d} />,
+      sortValue: matchRank }] : []),
     { key: 'actions', header: '', width: '210px', align: 'right', render: (d) => (
         <div className="cell-actions"><RbiButton url={d.sourceUrl} code={d.code} label="RBI" /><ViewButton code={d.code} /></div>) },
   ];

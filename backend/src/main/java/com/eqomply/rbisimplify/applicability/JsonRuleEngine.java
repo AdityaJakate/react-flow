@@ -3,9 +3,13 @@ package com.eqomply.rbisimplify.applicability;
 import com.fasterxml.jackson.databind.JsonNode;
 import org.springframework.stereotype.Component;
 
+import java.util.ArrayList;
 import java.util.Collection;
+import java.util.LinkedHashSet;
+import java.util.List;
 import java.util.Map;
 import java.util.Objects;
+import java.util.Set;
 
 /**
  * Rules are JSON trees:
@@ -37,6 +41,69 @@ public class JsonRuleEngine implements ApplicabilityEngine {
         if (rule.has("not")) return !matches(rule.get("not"), profile);
         if (rule.has("attr")) return leaf(rule, profile.get(rule.get("attr").asText()));
         throw new IllegalArgumentException("Unknown rule: " + rule);
+    }
+
+    @Override
+    public Explanation explain(JsonNode rule, Map<String, Object> profile) {
+        if (rule == null || rule.isNull() || rule.isMissingNode()) return Explanation.EVERYONE;
+        if (rule.has("all")) {
+            List<Explanation> parts = explainEach(rule.get("all"), profile);
+            boolean all = parts.stream().allMatch(Explanation::matches);
+            return new Explanation(all, conditions(parts.stream().filter(e -> e.matches() == all).toList()));
+        }
+        if (rule.has("any")) {
+            List<Explanation> parts = explainEach(rule.get("any"), profile);
+            return parts.stream().filter(Explanation::matches).findFirst()
+                    .orElseGet(() -> new Explanation(false, conditions(parts)));
+        }
+        if (rule.has("not")) {
+            Explanation inner = explain(rule.get("not"), profile);
+            return new Explanation(!inner.matches(), inner.conditions().stream().map(Condition::flipped).toList());
+        }
+        if (rule.has("attr")) {
+            Condition c = condition(rule, profile.get(rule.get("attr").asText()));
+            return new Explanation(c.met(), List.of(c));
+        }
+        throw new IllegalArgumentException("Unknown rule: " + rule);
+    }
+
+    @Override
+    public Set<String> attributes(JsonNode rule) {
+        Set<String> out = new LinkedHashSet<>();
+        collectAttributes(rule, out);
+        return out;
+    }
+
+    private static void collectAttributes(JsonNode rule, Set<String> out) {
+        if (rule == null || !rule.isContainerNode()) return;
+        if (rule.has("attr")) out.add(rule.get("attr").asText());
+        for (JsonNode child : rule.isArray() ? rule : List.of(rule.path("all"), rule.path("any"), rule.path("not")))
+            collectAttributes(child, out);
+    }
+
+    private List<Explanation> explainEach(JsonNode rules, Map<String, Object> profile) {
+        List<Explanation> out = new ArrayList<>();
+        for (JsonNode r : rules) out.add(explain(r, profile));
+        return out;
+    }
+
+    private static List<Condition> conditions(List<Explanation> parts) {
+        return parts.stream().flatMap(e -> e.conditions().stream()).toList();
+    }
+
+    private Condition condition(JsonNode rule, Object value) {
+        boolean met = leaf(rule, value);
+        String attr = rule.get("attr").asText();
+        if (rule.has("is")) return new Condition(attr, Condition.Op.IS, List.of(rule.get("is").asText()), false, met);
+        if (rule.has("in")) return new Condition(attr, Condition.Op.IN, texts(rule.get("in")), false, met);
+        if (rule.has("notIn")) return new Condition(attr, Condition.Op.NOT_IN, texts(rule.get("notIn")), false, met);
+        return new Condition(attr, Condition.Op.HAS, List.of(rule.get("has").asText()), false, met);
+    }
+
+    private static List<String> texts(JsonNode list) {
+        List<String> out = new ArrayList<>();
+        list.forEach(v -> out.add(v.asText()));
+        return out;
     }
 
     private boolean leaf(JsonNode rule, Object value) {

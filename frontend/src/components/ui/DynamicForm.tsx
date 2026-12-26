@@ -1,8 +1,7 @@
-import type { AttributeSchema, FieldOption, SchemaField } from '../../api/types';
+import type { AttributeSchema, SchemaField } from '../../api/types';
+import { CheckChips, toOption } from './CheckChips';
 
 export type FormValues = Record<string, string | string[]>;
-
-const opt = (o: FieldOption) => (typeof o === 'string' ? { value: o, label: o } : o);
 
 export function defaults(schema: AttributeSchema, current: FormValues = {}): FormValues {
   const out: FormValues = {};
@@ -20,7 +19,7 @@ export function missingRequired(schema: AttributeSchema, values: FormValues): Sc
 }
 
 /**
- * Renders a form from a JSON field schema (select, yes/no, multi-select, text).
+ * Renders a form from a JSON field schema (select, yes/no, multi-select as check chips, text).
  * The same schema format can describe entity profiles, assessments or any other form a compliance module needs.
  */
 export function DynamicForm({ schema, values, onChange }: { schema: AttributeSchema; values: FormValues; onChange: (v: FormValues) => void }) {
@@ -28,17 +27,23 @@ export function DynamicForm({ schema, values, onChange }: { schema: AttributeSch
   return (
     <div className="form-grid">
       {schema.fields.map((f) => {
-        const id = `f-${f.key}`;
         const val = values[f.key];
+        if (f.type === 'multi') return (
+          <div key={f.key} className="field field-wide">
+            <CheckChips legend={f.label} help={f.help} required={f.required} options={f.options ?? []}
+                        value={Array.isArray(val) ? val : []} onChange={(v) => set(f.key, v)} />
+          </div>
+        );
+        const id = `f-${f.key}`;
         return (
-          <div key={f.key} className={`field ${f.type === 'multi' ? 'field-wide' : ''}`}>
-            <label htmlFor={f.type === 'multi' || f.type === 'yesno' ? undefined : id} className="field-label">
+          <div key={f.key} className="field">
+            <label htmlFor={f.type === 'yesno' ? undefined : id} className="field-label">
               {f.label}{f.required && <span className="req" aria-label="required"> *</span>}
             </label>
             {f.type === 'select' && (
               <select id={id} value={(val as string) ?? ''} onChange={(e) => set(f.key, e.target.value)}>
                 <option value="">Choose…</option>
-                {(f.options ?? []).map(opt).map((o) => <option key={o.value} value={o.value}>{o.label}</option>)}
+                {(f.options ?? []).map(toOption).map((o) => <option key={o.value} value={o.value}>{o.label}</option>)}
               </select>
             )}
             {f.type === 'text' && <input id={id} value={(val as string) ?? ''} onChange={(e) => set(f.key, e.target.value)} />}
@@ -48,21 +53,6 @@ export function DynamicForm({ schema, values, onChange }: { schema: AttributeSch
                   <button key={v} type="button" role="radio" aria-checked={val === v} className={val === v ? 'is-active' : ''}
                           onClick={() => set(f.key, v)}>{v === 'yes' ? 'Yes' : 'No'}</button>
                 ))}
-              </div>
-            )}
-            {f.type === 'multi' && (
-              <div className="checks" role="group" aria-label={f.label}>
-                {(f.options ?? []).map(opt).map((o) => {
-                  const list = Array.isArray(val) ? val : [];
-                  const on = list.includes(o.value);
-                  return (
-                    <label key={o.value} className={`check ${on ? 'is-on' : ''}`}>
-                      <input type="checkbox" checked={on}
-                             onChange={() => set(f.key, on ? list.filter((x) => x !== o.value) : [...list, o.value])} />
-                      <span>{o.label}</span>
-                    </label>
-                  );
-                })}
               </div>
             )}
             {f.help && <p className="field-help">{f.help}</p>}
