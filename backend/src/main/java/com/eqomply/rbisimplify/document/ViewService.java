@@ -60,12 +60,15 @@ public class ViewService {
         EntityType type = typeCode == null ? null : entityTypes.findByCode(typeCode).orElse(null);
         ProfileMatch match = type == null ? null : matches.forProfile(profile).orElse(null);
         Statuses status = statuses.all();
+        // Documents before obligations: each obligation's document is fetched eagerly, so loading the documents first
+        // lets those come from the persistence context instead of one select per document.
+        List<Document> docs = documents.findByPublishedTrueOrderByIssuedOnDesc();
         List<Obligation> all = obligations.findAllByOrderBySortOrder();
         Map<Long, List<JsonNode>> obligationRules = match == null ? Map.of() : currentRulesByDocument(all);
         Set<String> applying = new HashSet<>();
         List<DocumentSummary> out = new ArrayList<>();
         List<TakesEffectEvent> events = new ArrayList<>();
-        for (Document d : documents.findByPublishedTrueOrderByIssuedOnDesc()) {
+        for (Document d : docs) {
             DocumentMatch m = match == null ? null : match.match(d, obligationRules.getOrDefault(d.id, List.of()));
             boolean applies = m != null && m.applies();
             if (applies) applying.add(d.code);

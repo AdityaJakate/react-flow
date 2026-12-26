@@ -42,7 +42,8 @@ export const UNATTRIBUTED_NOTE = 'May come from another amendment.';
 export const withAttribution = (row: TextChangeRow): CompareRow =>
   row.attributed ? row : { ...row, note: [row.note, UNATTRIBUTED_NOTE].filter(Boolean).join(' ') };
 
-const isAiWritten = (o: ImpactObligation) => o.obligation.sourceTag.kind === 'AI_UNCHECKED' || o.obligation.sourceTag.kind === 'REVIEWED';
+/** AI read it from the text, checked since or not. A duty a person wrote is tagged REVIEWED too, so the source decides. */
+const isAiWritten = (o: ImpactObligation) => o.obligation.source === 'ai' || o.obligation.sourceTag.kind === 'AI_UNCHECKED';
 
 /** "AI wrote these. 4 of 34 checked by an editor so far.", or with a count when people wrote some. Empty when none is AI. */
 export function aiCheckedLine(all: ImpactObligation[]): string {

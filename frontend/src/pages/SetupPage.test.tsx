@@ -1,6 +1,6 @@
 import { fireEvent, render, screen } from '@testing-library/react';
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
-import { MemoryRouter } from 'react-router-dom';
+import { MemoryRouter, Route, Routes } from 'react-router-dom';
 import { beforeEach, expect, it, vi } from 'vitest';
 import { api } from '../api/client';
 import type { Meta } from '../api/types';
@@ -28,7 +28,11 @@ function open() {
   ] });
   render(
     <QueryClientProvider client={new QueryClient()}>
-      <ProfileProvider><MemoryRouter><SetupPage /></MemoryRouter></ProfileProvider>
+      <ProfileProvider>
+        <MemoryRouter initialEntries={['/setup']}>
+          <Routes><Route path="/setup" element={<SetupPage />} /><Route path="/overview" element={<h1>Overview</h1>} /></Routes>
+        </MemoryRouter>
+      </ProfileProvider>
     </QueryClientProvider>,
   );
 }
@@ -43,7 +47,21 @@ it('shows how much is written up for each entity type', async () => {
   expect(screen.getByText(/Your answers stay in this browser/)).toBeInTheDocument();
 });
 
-it('asks what you do as check chips, saves, and lists what the answers match', async () => {
+const answer = async () => {
+  fireEvent.click(await screen.findByRole('button', { name: /Non-banking financial company/ }));
+  fireEvent.change(screen.getByLabelText(/Layer/), { target: { value: 'Base Layer' } });
+};
+
+it('takes a first-time visitor on to their overview after saving', async () => {
+  open();
+  await answer();
+  fireEvent.click(screen.getByRole('button', { name: 'Show what applies to me' }));
+  expect(JSON.parse(localStorage.getItem('rbi.profile')!)).toEqual({ entityType: 'NBFC', layer: 'Base Layer', activities: [] });
+  expect(await screen.findByRole('heading', { name: 'Overview' })).toBeInTheDocument();
+});
+
+it('asks what you do as check chips, saves changed answers, and lists what they match', async () => {
+  localStorage.setItem('rbi.profile', JSON.stringify({ entityType: 'NBFC', layer: 'Middle Layer' }));
   open();
   fireEvent.click(await screen.findByRole('button', { name: /Non-banking financial company/ }));
   expect(screen.getByRole('group', { name: /What you do/ })).toHaveAccessibleDescription("Leave out anything you're not sure of.");

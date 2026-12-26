@@ -105,6 +105,7 @@ button.stat { cursor: pointer; } button.stat:hover { border-color: var(--brand);
 .badge-pill { border-radius: 999px; gap: 4px; white-space: normal; }
 .badge-pill svg { flex: none; }
 .badge-outline { background: var(--surface); border-color: var(--border-strong); }
+.badge-wrap { white-space: normal; }
 .badges { display: flex; gap: 8px; flex-wrap: wrap; margin: 12px 0; }
 .date-pill { flex: none; width: 108px; text-align: center; background: var(--amber-soft); color: var(--amber); border-radius: var(--radius); padding: 6px 4px; font-size: 14px; font-weight: 600; line-height: 1.4; }
 .date-pill small { display: block; font-size: 12.5px; font-weight: 500; }
@@ -398,16 +399,20 @@ mark { background: var(--amber-soft); color: inherit; padding: 0 2px; border-rad
   .card { box-shadow: none; } .stack > .card { break-inside: avoid; }
   .no-print { display: none !important; }
   .reader-side { align-items: flex-start; }
+  /* Paper keeps the desktop table, so let it show in full instead of clipping a scroll area. */
+  .dt-scroll { overflow: visible; } .dt td { overflow-wrap: anywhere; }
 }
 @page { size: A4; margin: 15mm; }
 /* The impact note on paper: one column, 12pt, the draft label top and bottom, RBI links with their address. */
 @media print {
   .impact-note { font-size: 12pt; }
   .impact-note .card { break-inside: avoid; }
+  /* Long cards may run on to the next page rather than leave a gap; keep each row whole instead. */
+  .impact-note .card:has(.compare), .impact-note .card:has(.impact-group) { break-inside: auto; }
+  .impact-note .compare tr, .impact-note .row { break-inside: avoid; }
   .impact-note .page-head { margin-bottom: 8px; }
   .impact-note .print-head { font-size: 10pt; color: var(--text-2); border-bottom: 1px solid var(--border); padding-bottom: 4px; margin: 0 0 8px; }
   .impact-note .compare th, .impact-note .compare td { padding: 6px 8px; }
-  .impact-note .dt-scroll { overflow: visible; }
   .impact-note a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 10pt; overflow-wrap: anywhere; }
   .impact-note .independence a[href^="http"]::after { content: none; }
   .impact-note .stats { grid-template-columns: repeat(3, 1fr); }

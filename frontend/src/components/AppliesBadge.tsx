@@ -22,7 +22,8 @@ export const MATCH_LOOK: Record<Match, { label: string; tone: Tone; dashed?: boo
 
 export function AppliesBadge({ doc }: { doc: Matchable }) {
   const look = MATCH_LOOK[matchOf(doc)];
-  return <Badge tone={look.tone} dashed={look.dashed} title={doc.reason}>{look.label}</Badge>;
+  // The long "not matched" label may wrap in a narrow table cell rather than spill over the next column.
+  return <Badge tone={look.tone} dashed={look.dashed} title={doc.reason} className="badge-wrap">{look.label}</Badge>;
 }
 
 const SCOPE_NEEDS: Record<MatchReason['scope'], string> = {

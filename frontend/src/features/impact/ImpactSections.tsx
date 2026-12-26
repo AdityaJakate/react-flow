@@ -87,7 +87,7 @@ export function AppliesSection({ note }: Props) {
   return (
     <Card title="Does it apply to you?">
       {!note.applies ? (
-        <p>Choose your entity type to see this. <LinkButton to="/setup" size="sm">Your entity</LinkButton></p>
+        <p>Choose your entity type to see this. <LinkButton to="/setup" size="sm" className="no-print">Your entity</LinkButton></p>
       ) : (
         <>
           <ul className="segmented segmented-display" aria-label="Does it apply to you">
@@ -193,15 +193,25 @@ function ObligationGroup({ kind, label, tone, items }: { kind: 'added' | 'change
 
 /** Board approval and reporting to RBI, as we read them from the duties. */
 export function SignalsSection({ note }: Props) {
+  const documentOf = obligationDocuments(note);
   return (
     <Card title="Board and RBI">
-      <Signal label="Board approval needed" signal={note.boardApproval} documentCode={note.document.code} />
-      <Signal label="Reporting to RBI" signal={note.reportingToRbi} documentCode={note.document.code} />
+      <Signal label="Board approval needed" signal={note.boardApproval} documentOf={documentOf} />
+      <Signal label="Reporting to RBI" signal={note.reportingToRbi} documentOf={documentOf} />
     </Card>
   );
 }
 
-function Signal({ label, signal, documentCode }: { label: string; signal: ImpactSignal; documentCode: string }) {
+/**
+ * Which document holds each duty behind a signal. A duty this note's document changed may sit on the Direction it
+ * amends, so look it up in the register changes before falling back to this document.
+ */
+export function obligationDocuments(note: ImpactNote): (code: string) => string {
+  const byCode = new Map(GROUPS.flatMap((g) => note.obligations[g.key]).map((i) => [i.obligation.code, i.obligation.documentCode]));
+  return (code) => byCode.get(code) ?? note.document.code;
+}
+
+function Signal({ label, signal, documentOf }: { label: string; signal: ImpactSignal; documentOf: (code: string) => string }) {
   return (
     <div className="impact-signal">
       <p className="quote-head"><strong>{label}:</strong> {signal.found ? 'Yes' : 'None found in the text'} <SourceTag tag={signal.tag} /></p>
@@ -209,7 +219,7 @@ function Signal({ label, signal, documentCode }: { label: string; signal: Impact
         <ul className="plain-list">
           {signal.basis.map((b) => (
             <li key={b.code}>
-              <Link to={obligationPath({ code: b.code, documentCode })}>{b.title}</Link>{b.para && <span className="muted">, para {b.para}</span>} <span className="muted">(“{b.matched}”)</span> <SourceTag tag={b.sourceTag} />
+              <Link to={obligationPath({ code: b.code, documentCode: documentOf(b.code) })}>{b.title}</Link>{b.para && <span className="muted">, para {b.para}</span>} <span className="muted">(“{b.matched}”)</span> <SourceTag tag={b.sourceTag} />
             </li>
           ))}
         </ul>

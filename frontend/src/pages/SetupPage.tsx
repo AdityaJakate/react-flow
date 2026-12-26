@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { useNavigate } from 'react-router-dom';
 import { useQuery } from '@tanstack/react-query';
 import { api } from '../api/client';
 import type { EntityType, Profile } from '../api/types';
@@ -25,6 +26,7 @@ export function SetupPage() {
   const [values, setValues] = useState<FormValues>({});
   const [saved, setSaved] = useState(false);
   const [copied, setCopied] = useState(false);
+  const navigate = useNavigate();
 
   useEffect(() => {
     if (type) setValues(defaults(type.attributeSchema, savedAnswers(profile, type)));
@@ -34,7 +36,16 @@ export function SetupPage() {
   if (meta.error) return <ErrorState error={meta.error} />;
 
   const missing = type ? missingRequired(type.attributeSchema, values) : [];
-  const save = () => { if (!type) return; setProfile({ entityType: type.code, ...values }); setSaved(true); };
+  /**
+   * A first visit goes on to the overview, which is what "Show what applies to me" promises. Changing saved
+   * answers stays here and shows what the new answers match, so the effect of each answer can be seen.
+   */
+  const save = () => {
+    if (!type) return;
+    const firstVisit = !profile?.entityType;
+    setProfile({ entityType: type.code, ...values });
+    if (firstVisit) navigate('/overview'); else setSaved(true);
+  };
   const pick = (code: string) => { setTypeCode(code); setSaved(false); };
 
   return (

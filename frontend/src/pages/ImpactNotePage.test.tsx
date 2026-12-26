@@ -41,11 +41,12 @@ const full = impactNote({
   obligations: {
     added: [{ obligation: obligation({ code: 'o1', documentCode: 'n-1', title: 'Get Board approval for the LTV policy', sourceTag: { kind: 'AI_UNCHECKED' }, due: { kind: 'ongoing' } }),
               changedAt: '2026-12-22T00:00:00Z', effectiveFrom: '2027-04-01', appliesToYou: false }],
-    changed: [{ obligation: obligation({ code: 'o2', documentCode: 'n-1', title: 'Report gold loan portfolio', sourceTag: { kind: 'REVIEWED', reviewedBy: 'Priya' } }),
+    changed: [{ obligation: obligation({ code: 'o2', documentCode: 'n-1', title: 'Report gold loan portfolio', source: 'ai', sourceTag: { kind: 'REVIEWED', reviewedBy: 'Priya' } }),
                 changedAt: '2026-12-22T00:00:00Z', fields: { due: { old: 'a', new: 'b' } } }],
     retired: [{ obligation: obligation({ code: 'o3', title: 'Old bullet repayment cap' }), changedAt: '2026-12-22T00:00:00Z' }],
   },
   boardApproval: { found: true, tag: { kind: 'OUR_MAPPING' }, basis: [{ code: 'o1', title: 'Get Board approval for the LTV policy', para: '5', sourceTag: { kind: 'AI_UNCHECKED' }, matched: 'Board' }] },
+  reportingToRbi: { found: true, tag: { kind: 'OUR_MAPPING' }, basis: [{ code: 'o9', title: 'Report LTV breaches to RBI', sourceTag: { kind: 'REVIEWED' }, matched: 'report to RBI' }] },
   aiParts: true, summary: ['Raises the LTV limit.'], summaryKind: 'ai', whatChanged: 'LTV goes up.', textReadOn: '2026-12-23',
 });
 
@@ -103,8 +104,16 @@ it('gives our reading of Board approval and reporting to RBI', async () => {
   open(full);
   const s = (await screen.findByRole('heading', { name: 'Board and RBI' })).closest('section')!;
   expect(within(s).getByText(/Board approval needed:/).closest('p')).toHaveTextContent('Board approval needed: Yes Our mapping');
-  expect(within(s).getByText(/Reporting to RBI:/).closest('p')).toHaveTextContent('Reporting to RBI: None found in the text');
+  expect(within(s).getByText(/Reporting to RBI:/).closest('p')).toHaveTextContent('Reporting to RBI: Yes Our mapping');
   expect(within(s).getByRole('link', { name: 'Get Board approval for the LTV policy' }).closest('li')).toHaveTextContent('para 5');
+});
+
+it('links a duty behind a signal to the document that holds it', async () => {
+  const amended = { ...full.obligations.changed[0], obligation: { ...full.obligations.changed[0].obligation, code: 'o9', documentCode: 'md-gold' } };
+  open({ ...full, obligations: { ...full.obligations, changed: [amended] } });
+  const s = (await screen.findByRole('heading', { name: 'Board and RBI' })).closest('section')!;
+  expect(within(s).getByRole('link', { name: 'Report LTV breaches to RBI' })).toHaveAttribute('href', '/documents/md-gold?tab=obligations#ob-o9');
+  expect(within(s).getByRole('link', { name: 'Get Board approval for the LTV policy' })).toHaveAttribute('href', '/documents/n-1?tab=obligations#ob-o1');
 });
 
 it('marks it as a draft top and bottom, prints, and ends with the independence line', async () => {

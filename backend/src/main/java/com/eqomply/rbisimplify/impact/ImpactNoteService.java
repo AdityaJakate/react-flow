@@ -47,8 +47,9 @@ public class ImpactNoteService {
 
         List<Target> targets = amendments.targets(d);
         List<ComparedText> compared = amendments.compare(d, targets, AmendmentReader.wordsOf(d, current));
-        ObligationChanges changed = obligationChanges(d, status, reader);
-        List<Obligation> scanned = union(current, changedObligations(d));
+        List<ObligationChange> log = changes.findByDocumentNewestFirst(d);
+        ObligationChanges changed = obligationChanges(log, status, reader);
+        List<Obligation> scanned = union(current, changedObligations(log));
         ImpactSignal board = signal(scanned, status, o -> ImpactSignals.boardApproval(texts(o)));
         ImpactSignal reporting = signal(scanned, status, o -> ImpactSignals.reportingToRbi(texts(o)));
         Optional<RbiDepartments.Department> dept = RbiDepartments.fromRefNo(d.refNo);
@@ -102,10 +103,10 @@ public class ImpactNoteService {
         return new EffectiveDates(d.effectiveText, d.effectiveOn, d.endedOn, paras, takesEffect);
     }
 
-    /** The register changes this document caused, newest entry per obligation and kind, in register order. */
-    private ObligationChanges obligationChanges(Document d, Statuses status, ProfileMatch reader) {
+    /** The register changes this document caused (its change log, newest first): newest entry per obligation and kind, in register order. */
+    private static ObligationChanges obligationChanges(List<ObligationChange> log, Statuses status, ProfileMatch reader) {
         Map<ObligationChange.Kind, Map<Long, ObligationChange>> byKind = new EnumMap<>(ObligationChange.Kind.class);
-        for (ObligationChange c : changes.findByDocumentNewestFirst(d))
+        for (ObligationChange c : log)
             byKind.computeIfAbsent(c.kind, k -> new LinkedHashMap<>()).putIfAbsent(c.obligation.id, c);
         Function<ObligationChange.Kind, List<ImpactObligation>> list = kind -> byKind.getOrDefault(kind, Map.of()).values().stream()
                 .sorted(Comparator.comparingInt((ObligationChange c) -> c.obligation.sortOrder).thenComparing(c -> c.obligation.code))
@@ -121,8 +122,8 @@ public class ImpactNoteService {
                 c.detail == null || !c.detail.has("fields") ? null : c.detail.get("fields"));
     }
 
-    private List<Obligation> changedObligations(Document d) {
-        return changes.findByDocumentNewestFirst(d).stream()
+    private static List<Obligation> changedObligations(List<ObligationChange> log) {
+        return log.stream()
                 .filter(c -> c.kind == ObligationChange.Kind.ADDED || c.kind == ObligationChange.Kind.CHANGED)
                 .map(c -> c.obligation).filter(o -> !o.retired()).toList();
     }

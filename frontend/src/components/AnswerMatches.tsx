@@ -15,10 +15,19 @@ export function answerLine(doc: Pick<DocumentSummary, 'applies' | 'match' | 'rea
   return failed ? matchReasonText(failed) : doc.reason ?? '';
 }
 
-/** Documents whose rule reads more than your entity type, applies first: these are what your answers decide. */
+/** Not matched only because it is for another entity type: your other answers don't decide it. */
+const otherEntityType = (reasons: MatchReason[]) =>
+  reasons.some((r) => r.attr === 'entityType' && !r.met) && !reasons.some((r) => r.attr === 'entityType' && r.met);
+
+/**
+ * Documents for your entity type whose rule reads more than the type, applies first: these are what your answers decide.
+ * A document for another type is left out, even when its rule also asks something you answered.
+ */
 export function answerMatches(docs: DocumentSummary[]): DocumentSummary[] {
-  return docs.filter((d) => d.matchReasons?.some((r) => r.attr !== 'entityType'))
-    .sort((a, b) => matchRank(a) - matchRank(b));
+  return docs.filter((d) => {
+    const reasons = d.matchReasons ?? [];
+    return reasons.some((r) => r.attr !== 'entityType') && !otherEntityType(reasons);
+  }).sort((a, b) => matchRank(a) - matchRank(b));
 }
 
 /** After saving the profile: which documents your answers matched, and why the others aren't. */
