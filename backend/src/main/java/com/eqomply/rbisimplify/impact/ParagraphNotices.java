@@ -70,6 +70,6 @@ public class ParagraphNotices {
 
     private static ParagraphNotice notice(Document changer, NoticeKind kind, Statuses status) {
         return new ParagraphNotice(changer.code, DtoMapper.shortTitle(changer), changer.effectiveOn,
-                status.of(changer).kind().name(), kind.label());
+                status.of(changer).kind().name(), kind.label(), InForceOn.on(changer.effectiveOn, status.today()));
     }
 }

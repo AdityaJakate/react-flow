@@ -14,8 +14,16 @@ import java.util.List;
 public final class IcsWriter {
     private IcsWriter() {}
 
-    /** One all-day event. {@code uid} must be stable across exports so calendars update rather than duplicate. */
-    public record CalendarEvent(String uid, LocalDate on, String summary, String description, String url) {}
+    /**
+     * One all-day event. {@code uid} must be stable across exports so calendars update rather than duplicate.
+     * {@code rrule}: an RFC 5545 RRULE value ("FREQ=MONTHLY;BYMONTHDAY=7") for an event that repeats, with {@code on}
+     * its first date; null for a single day.
+     */
+    public record CalendarEvent(String uid, LocalDate on, String summary, String description, String url, String rrule) {
+        public CalendarEvent(String uid, LocalDate on, String summary, String description, String url) {
+            this(uid, on, summary, description, url, null);
+        }
+    }
 
     static final String PRODID = "-//RBI Simplify//Register export//EN";
     private static final int MAX_OCTETS = 75;
@@ -36,6 +44,7 @@ public final class IcsWriter {
             line(out, "DTSTAMP:" + STAMP.format(stamp));
             line(out, "DTSTART;VALUE=DATE:" + DAY.format(e.on()));
             line(out, "DTEND;VALUE=DATE:" + DAY.format(e.on().plusDays(1)));
+            if (e.rrule() != null && !e.rrule().isEmpty()) line(out, "RRULE:" + e.rrule());
             line(out, "SUMMARY:" + escape(e.summary()));
             if (e.description() != null && !e.description().isEmpty()) line(out, "DESCRIPTION:" + escape(e.description()));
             if (e.url() != null && !e.url().isEmpty()) line(out, "URL:" + e.url());

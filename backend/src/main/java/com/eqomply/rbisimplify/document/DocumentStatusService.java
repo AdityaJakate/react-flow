@@ -23,9 +23,14 @@ public class DocumentStatusService {
 
     public LocalDate today() { return LocalDate.now(clock); }
 
-    /** Status by document id. */
+    /** Status by document id, today. */
     public Statuses all() {
-        LocalDate today = today();
+        return all(today());
+    }
+
+    /** Status by document id as on {@code day}: the same rules, with that day in place of today. */
+    public Statuses all(LocalDate day) {
+        LocalDate today = day;
         Map<Long, DocumentFacts> facts = new HashMap<>();
         jdbc.query("""
                 select d.id, d.doc_type, d.effective_on, d.end_kind, d.ended_on, (f.document_id is not null) as future_paras
@@ -40,7 +45,7 @@ public class DocumentStatusService {
         return new Statuses(DocumentStatusCalculator.computeAll(facts, changes, today), today);
     }
 
-    /** The statuses of one day. A document not in the map (just created) is computed from its own fields. */
+    /** The statuses of one day ({@code today} is that day). A document not in the map (just created) is computed from its own fields. */
     public record Statuses(Map<Long, ComputedStatus> byId, LocalDate today) {
         public ComputedStatus of(Document d) {
             ComputedStatus s = d.id == null ? null : byId.get(d.id);
