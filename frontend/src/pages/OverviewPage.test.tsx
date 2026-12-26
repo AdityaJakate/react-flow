@@ -43,6 +43,7 @@ beforeEach(() => {
   vi.setSystemTime(new Date(2026, 11, 26, 12));
   localStorage.setItem('rbi.profile', JSON.stringify({ entityType: 'NBFC', layer: 'Middle Layer' }));
   vi.spyOn(api, 'view').mockResolvedValue(view());
+  vi.spyOn(api, 'digest').mockResolvedValue({ available: false });
   vi.spyOn(api, 'changes').mockResolvedValue([
     { obligationCode: 'x', obligationTitle: 'X', kind: 'added', changedAt: '2026-12-26T08:00:00Z', documentCode: 'new-1', documentTitle: 'Gold Loan Directions' },
     { obligationCode: 'y', obligationTitle: 'Y', kind: 'added', changedAt: '2026-12-26T08:00:00Z', documentCode: 'new-1', documentTitle: 'Gold Loan Directions' },
@@ -149,4 +150,13 @@ it('with All in the address asks for the whole register and keeps All in its lin
   expect(screen.getByText('Everything RBI has issued that is loaded here, for every entity type.')).toBeInTheDocument();
   expect(screen.getByRole('link', { name: /Due in the next 30 days/ })).toHaveAttribute('href', '/obligations?due=30&scope=all');
   expect(screen.getByRole('link', { name: 'Bank rules' })).toHaveAttribute('href', '/documents/other-1?scope=all');
+});
+
+it('ends with the weekly email card where mail is set up', async () => {
+  vi.mocked(api.digest).mockResolvedValue({ available: true });
+  vi.spyOn(api, 'meta').mockResolvedValue({ regulators: [], entityTypes: [] });
+  open();
+  const card = await screen.findByRole('region', { name: 'Weekly email' });
+  expect(card).toHaveAttribute('id', 'weekly-email');
+  expect(within(card).getByText(/We keep only your email address and your answers \(NBFC, Middle Layer\)/)).toBeInTheDocument();
 });

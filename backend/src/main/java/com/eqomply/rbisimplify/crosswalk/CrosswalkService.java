@@ -32,7 +32,7 @@ public class CrosswalkService {
 
     private static final String MATCHES = """
             with q as (select websearch_to_tsquery('english', ?) as tq, ?::text as key)
-            select cw.id, cw.old_ref_no, cw.old_date, cw.old_title, cw.source, cw.source_url, cw.read_on, cw.to_para,
+            select cw.id, cw.old_ref_no, cw.old_date, cw.old_title, cw.old_department, cw.source, cw.source_url, cw.read_on, cw.to_para,
                    coalesce(cw.withdrawn_list_section, l.withdrawn_list_section) as list_section,
                    d.id as doc_id, d.code, d.doc_type, d.title, d.ref_no, d.issued_on,
                    (l.id is not null) as on_list,
@@ -83,7 +83,7 @@ public class CrosswalkService {
         boolean onList = source == CrosswalkSource.WITHDRAWN_LIST || rs.getBoolean("on_list");
         return new Row(rs.getLong("id"), rs.getString("old_ref_no"), date(rs, "old_date"), rs.getString("old_title"),
                 source.dbValue(), source.label(), rs.getString("source_url"), date(rs, "read_on"), to,
-                rs.getString("to_para"), onList, onList ? rs.getString("list_section") : null);
+                rs.getString("to_para"), onList, onList ? rs.getString("list_section") : null, rs.getString("old_department"));
     }
 
     private static Destination destination(ResultSet rs, ComputedStatus status) throws SQLException {

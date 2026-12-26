@@ -3,7 +3,7 @@ import { Segmented } from '../../components/ui';
 import { useScope, type Scope } from './scope';
 
 /** The pages that the scope setting changes. */
-export const SCOPED_PATHS = ['/overview', '/documents', '/obligations'];
+export const SCOPED_PATHS = ['/overview', '/documents', '/obligations', '/returns'];
 
 const OPTIONS: { value: Scope; label: string }[] = [{ value: 'mine', label: 'Applies to me' }, { value: 'all', label: 'All' }];
 

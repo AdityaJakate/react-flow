@@ -4,6 +4,8 @@ import { ErrorState, LinkButton, Loading, PageHeader, StatCard } from '../compon
 import { DueSection, SinceSection, TakesEffectSection, WhatChangedSection } from '../features/overview/OverviewSections';
 import { dueItems, newDocuments, overviewSubtitle, sinceDate, sinceOf, upcomingEvents } from '../features/overview/overview';
 import { useRegisterChanges } from '../features/overview/useRegisterChanges';
+import { WeeklyEmailCard } from '../features/digest/WeeklyEmailCard';
+import { useDigestAvailability } from '../features/digest/useDigest';
 import { useProfile } from '../features/profile/profile';
 import { useView } from '../features/profile/useView';
 import { useScope, useScopedView } from '../features/scope/scope';
@@ -29,7 +31,9 @@ export function OverviewPage() {
   const due = useMemo(() => dueItems(scoped.data?.obligations ?? [], inScope), [scoped.data, inScope]);
   const events = useMemo(() => upcomingEvents(scoped.data?.events ?? []), [scoped.data]);
   const ready = !!view.data && !!scoped.data;
-  useScrollToHash(ready);
+  // The weekly email card shows only once the server says mail is set up, so a link to it waits for that too.
+  const digest = useDigestAvailability();
+  useScrollToHash(ready, digest.isFetched);
 
   if (view.isLoading || scoped.isLoading) return <Loading />;
   if (view.error || scoped.error) return <ErrorState error={view.error ?? scoped.error} />;
@@ -60,6 +64,7 @@ export function OverviewPage() {
       <DueSection window="31-90" items={due['31-90']} />
       <TakesEffectSection events={events} />
       <WhatChangedSection docs={inScope} showApplies={hasProfile} />
+      <WeeklyEmailCard profile={profile} />
     </>
   );
 }

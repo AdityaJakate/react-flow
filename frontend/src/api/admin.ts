@@ -1,4 +1,5 @@
 import { request } from './client';
+import type { ApplicabilityFrom, ClassifiedBy, DueRule, DutyFunction, DutyType, GateState, StatusKind } from './types';
 
 export type EndKind = 'Withdrawn' | 'Superseded' | 'Repealed';
 
@@ -38,6 +39,69 @@ export const adminApi = {
   startAi: () => request<AiStatus>('/api/admin/ai/simplify', { method: 'POST' }),
   setInboxStatus: (id: number, status: string, documentCode?: string) =>
     request<InboxRow>(`/api/admin/inbox/${id}/status`, { method: 'POST', body: JSON.stringify({ status, documentCode }) }),
+  digest: () => request<DigestAdmin>('/api/admin/digest'),
+  reviewQueue: (f: ReviewQueueFilter) => request<ReviewQueuePage>(`/api/admin/review/queue?${queueParams(f)}`),
+  reviewItem: (code: string) => request<ReviewItem>(`/api/admin/review/items/${enc(code)}`),
+  setReviewed: (code: string, reviewed: boolean) =>
+    request<unknown>(`/api/admin/obligations/${enc(code)}/review`, { method: 'POST', body: JSON.stringify({ reviewed }) }),
+  classify: (code: string, dutyType: DutyType, functions: DutyFunction[]) =>
+    request<unknown>(`/api/admin/obligations/${enc(code)}/classification`, { method: 'PUT', body: JSON.stringify({ dutyType, functions }) }),
+  /** `rule` null: everyone the document covers. The server checks the rule and says what is wrong with it. */
+  setApplicability: (code: string, rule: unknown) =>
+    request<ReviewItem>(`/api/admin/obligations/${enc(code)}/applicability`, { method: 'PUT', body: JSON.stringify({ rule }) }),
+  reportsFor: (code: string) => request<ErrorReport[]>(`/api/admin/obligations/${enc(code)}/reports`),
+  setReportStatus: (id: number, status: ErrorReport['status']) =>
+    request<ErrorReport>(`/api/admin/reports/${id}`, { method: 'PUT', body: JSON.stringify({ status }) }),
+};
+
+const enc = encodeURIComponent;
+
+export type ReviewQueueFilter = { state?: 'unchecked' | 'reviewed'; entityType?: string; document?: string; page?: number; size?: number };
+
+/** The queue's query string; empty filters are left out. */
+export function queueParams(f: ReviewQueueFilter): string {
+  const p = new URLSearchParams({ state: f.state ?? 'unchecked', page: String(f.page ?? 0), size: String(f.size ?? 20) });
+  if (f.entityType) p.set('entityType', f.entityType);
+  if (f.document) p.set('document', f.document);
+  return p.toString();
+}
+
+/** A duty as the review screen sees it: the AI's work, RBI's stored paragraphs beside it, and its reports. */
+export type ReviewItem = {
+  code: string; documentCode: string; documentTitle: string; para?: string; title: string;
+  /** "ai" or "editor". */
+  source?: string;
+  reviewState: 'unchecked' | 'reviewed'; reviewedBy?: string; reviewedAt?: string;
+  quoteVerified: boolean; dueKind?: string;
+  dutyType?: DutyType; functions: DutyFunction[]; classifiedBy?: ClassifiedBy; penalisedTheme: boolean;
+  plain?: string; steps: string[];
+  /** The AI's quote, shown to editors even when it isn't matched to RBI's text; `quoteVerified` says which. */
+  storedQuote?: string;
+  due?: DueRule; dueText: string;
+  applicability?: unknown; applicabilityFrom: ApplicabilityFrom; documentApplicability?: unknown;
+  documentSourceUrl?: string; documentStatusKind: StatusKind;
+  /** RBI's stored text of the cited paragraphs; empty when not stored. */
+  paragraphs: { no: string; chapter?: string; text: string }[];
+  textStored: boolean;
+  reportsNew: number; reportsTotal: number;
+};
+export type ReviewQueuePage = { items: ReviewItem[]; page: number; size: number; total: number };
+
+export type ErrorReport = {
+  id: number; obligationCode: string; obligationTitle?: string; message: string; contact?: string;
+  createdAt: string; status: 'new' | 'done';
+};
+
+export type DigestAdmin = {
+  available: boolean; mailConfigured: boolean; enabled: boolean;
+  missing: string[];
+  cron: string; zone: string;
+  counts: { pending: number; active: number; unsubscribed: number };
+  lastRun?: {
+    ranAt: string; outcome: 'sent' | 'gate_unmet' | 'off'; reason?: string;
+    sent: number; nothingNew: number; failed: number; pendingDeleted: number; unsubscribedDeleted: number;
+  };
+  gate: GateState;
 };
 
 export interface RbiImportStatus {

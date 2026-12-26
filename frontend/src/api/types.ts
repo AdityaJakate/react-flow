@@ -108,7 +108,11 @@ export type Obligation = {
   quoteTag?: 'RBI_TEXT';
   due?: DueRule;
   retiredAt?: string;
+  /** Whose rule says who the duty covers: the document's ("inherited") or an editor's own. Older servers leave it out. */
+  applicabilityFrom?: ApplicabilityFrom;
 };
+
+export type ApplicabilityFrom = 'inherited' | 'editor';
 
 /** A date when rules take effect, kept apart from the register. Document events have no obligationCode. */
 export type TakesEffectEvent = { documentCode: string; documentTitle: string; obligationCode?: string; title: string; on?: string };
@@ -117,7 +121,7 @@ export type ChangeKind = 'added' | 'changed' | 'retired' | 'reviewed';
 export type Change = {
   obligationCode: string; obligationTitle: string; kind: ChangeKind;
   effectiveFrom?: string; changedAt: string;
-  /** Only for "changed"; keys among title, plain, quote, para, due, dutyType, functions. */
+  /** Only for "changed"; keys among title, plain, quote, para, due, dutyType, functions, applicability. */
   fields?: Record<string, { old?: string; new?: string }>;
 };
 
@@ -257,4 +261,61 @@ export type ImpactNote = {
   summary: string[]; summaryKind?: string; whatChanged?: string;
   generatedOn: string; textReadOn?: string;
   disclaimer: string;
+};
+
+/** Whether the register has passed its checks. `line` is the one sentence the exports and the admin show. */
+export type GateState = { met: boolean; reasons: string[]; line: string };
+
+/**
+ * Whether the weekly email can be offered here. `gate` is not sent by the API yet; when it is, the sign-up card and
+ * the Export menu show it.
+ */
+export type DigestAvailability = { available: boolean; gate?: GateState };
+export type DigestConfirmResult = { status: 'confirmed' | 'invalid' };
+
+/** How much of one entity type's register an editor has checked. */
+export type ReviewCoverage = {
+  entityType: string; name: string; liveDuties: number; reviewed: number;
+  /** One decimal; 0 when there are no live duties. */
+  percent: number;
+  targetPercent?: number; targetBy?: string; note?: string;
+};
+
+export type ErrorReportRequest = { obligationCode: string; message: string; contact?: string };
+
+export type CrosswalkSource = 'md_annex' | 'withdrawn_list' | 'editor';
+export type CrosswalkDestination = {
+  code: string; type: string; title: string; refNo?: string; issuedOn: string;
+  status: string; statusKind: StatusKind; live: boolean;
+};
+export type CrosswalkRow = {
+  id: number;
+  /** RBI's circular number, as RBI printed it. */
+  oldRefNo?: string; oldDate?: string; oldTitle?: string;
+  source: CrosswalkSource; sourceLabel: string; sourceUrl?: string; readOn?: string;
+  /** Absent for rows only on RBI's withdrawn list, and when the destination is not in our library. */
+  to?: CrosswalkDestination;
+  toPara?: string;
+  onWithdrawnList: boolean; withdrawnListSection?: string;
+  /** The department RBI's withdrawn list names for the circular, when it does. */
+  oldDepartment?: string;
+};
+export type CrosswalkSourceSummary = { source: CrosswalkSource; sourceLabel: string; rows: number; url?: string; readOn?: string };
+export type CrosswalkResult = { q: string; total: number; limit: number; rows: CrosswalkRow[]; sources: CrosswalkSourceSummary[] };
+
+export type ReturnDuty = { code: string; title: string; documentCode: string; documentTitle: string; para?: string };
+/** One row of RBI's List of Returns Submitted to RBI. RBI's list gives no due dates. */
+export type RbiReturn = {
+  id: number; sno: string; code?: string; name: string; frequency?: string; department?: string;
+  filer?: string; mode?: string; entityGroup?: string; footnote?: string;
+  /** Our reading of `filer`, not RBI's. */
+  entityTypes: string[];
+  sourceUrl: string; readOn: string;
+  /** Our mapping. */
+  duties: ReturnDuty[];
+};
+export type ReturnsResult = {
+  entityType?: string; total: number; linkedDuties: number; rows: RbiReturn[];
+  sources: { url: string; readOn: string; rows: number }[];
+  note: string;
 };
