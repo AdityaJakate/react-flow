@@ -1,8 +1,17 @@
 import { request } from './client';
 
+export type EndKind = 'Withdrawn' | 'Superseded' | 'Repealed';
+
 export type DocumentForm = {
   code: string; type: string; title: string; shortTitle?: string; refNo?: string; issuedOn: string;
-  effectiveText?: string; status?: string; addressee?: string; line?: string; sourceUrl?: string;
+  effectiveText?: string;
+  /** Free-text status note; the status itself is worked out from the dates. */
+  status?: string;
+  addressee?: string; line?: string; sourceUrl?: string;
+  /** Left blank, the server works it out from the effective wording or the issue date. */
+  effectiveOn?: string;
+  /** Ignored, with endedOn and endedByCode, when there is no end. */
+  endKind?: EndKind; endedOn?: string; endedByCode?: string;
   summary: string[]; todos: string[]; applicability?: unknown; reason?: string; notReason?: string;
   deadlineOn?: string; deadlineWhat?: string; published: boolean;
 };

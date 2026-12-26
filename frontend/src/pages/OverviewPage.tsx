@@ -27,7 +27,7 @@ export function OverviewPage() {
   const deadlines = useMemo(() => scoped.filter((d) => d.deadline && daysFromToday(d.deadline.on) >= 0)
     .sort((a, b) => a.deadline!.on.localeCompare(b.deadline!.on)), [scoped]);
   const changed = useMemo(() => scoped.filter((d) => period === 'all' || inLastDays(d.issuedOn, Number(period))), [scoped, period]);
-  const drafts = scoped.filter((d) => d.type === 'Draft' && /open/i.test(d.status ?? ''));
+  const drafts = scoped.filter((d) => d.statusKind === 'DRAFT' && /open/i.test(d.statusNote ?? ''));
 
   if (view.isLoading) return <Loading />;
   if (view.error) return <ErrorState error={view.error} />;

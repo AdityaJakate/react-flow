@@ -1,9 +1,9 @@
 import type { ReactNode } from 'react';
 
-export function Card({ title, actions, children, className, padded = true }:
-  { title?: ReactNode; actions?: ReactNode; children: ReactNode; className?: string; padded?: boolean }) {
+export function Card({ title, actions, children, className, padded = true, id }:
+  { title?: ReactNode; actions?: ReactNode; children: ReactNode; className?: string; padded?: boolean; id?: string }) {
   return (
-    <section className={['card', className].filter(Boolean).join(' ')}>
+    <section id={id} tabIndex={id ? -1 : undefined} className={['card', className].filter(Boolean).join(' ')}>
       {(title || actions) && (
         <header className="card-head">
           {title && <h2 className="card-title">{title}</h2>}

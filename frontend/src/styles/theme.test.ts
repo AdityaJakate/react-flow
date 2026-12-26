@@ -32,6 +32,7 @@ const PAIRS = [
   ['--text', '--bg'], ['--text-2', '--neutral-soft'], ['--muted', '--bg'], ['--muted', '--surface-2'], ['--muted', '--neutral-soft'],
   ['--brand', '--bg'], ['--brand', '--brand-soft'], ['--on-brand', '--brand'], ['--on-brand', '--brand-2'],
   ['--green', '--green-soft'], ['--amber', '--amber-soft'], ['--red', '--red-soft'], ['--purple', '--purple-soft'],
+  ['--ai', '--ai-soft'], ['--ai', '--surface'],
 ];
 it.each(PAIRS)('%s on %s is readable in light and dark', (fg, bg) => {
   expect(contrast(light[fg], light[bg])).toBeGreaterThanOrEqual(4.5);

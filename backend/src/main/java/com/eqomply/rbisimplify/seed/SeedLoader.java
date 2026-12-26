@@ -7,8 +7,11 @@ import com.eqomply.rbisimplify.entitytype.EntityType;
 import com.eqomply.rbisimplify.entitytype.EntityTypeRepository;
 import com.eqomply.rbisimplify.ingest.FeedSource;
 import com.eqomply.rbisimplify.ingest.FeedSourceRepository;
+import com.eqomply.rbisimplify.common.RbiDates;
 import com.eqomply.rbisimplify.obligation.Obligation;
+import com.eqomply.rbisimplify.obligation.ObligationChangeLog;
 import com.eqomply.rbisimplify.obligation.ObligationRepository;
+import com.eqomply.rbisimplify.obligation.ReviewState;
 import com.eqomply.rbisimplify.penalty.Penalty;
 import com.eqomply.rbisimplify.penalty.PenaltyRepository;
 import com.eqomply.rbisimplify.regulator.Regulator;
@@ -20,6 +23,7 @@ import org.slf4j.LoggerFactory;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.boot.ApplicationArguments;
 import org.springframework.boot.ApplicationRunner;
+import org.springframework.core.annotation.Order;
 import org.springframework.core.io.Resource;
 import org.springframework.core.io.support.PathMatchingResourcePatternResolver;
 import org.springframework.security.crypto.password.PasswordEncoder;
@@ -36,8 +40,10 @@ import java.util.*;
  * registers the configured RSS feeds and creates the first editor login.
  */
 @Component
+@Order(10)
 public class SeedLoader implements ApplicationRunner {
     private static final Logger log = LoggerFactory.getLogger(SeedLoader.class);
+    static final String SEED_ACTOR = "seed";
 
     private final ObjectMapper mapper;
     private final RegulatorRepository regulators;
@@ -51,6 +57,7 @@ public class SeedLoader implements ApplicationRunner {
     private final AppUserRepository users;
     private final PasswordEncoder encoder;
     private final IngestProperties ingest;
+    private final ObligationChangeLog changeLog;
 
     @Value("${app.seed.enabled:true}") boolean enabled;
     @Value("${app.seed.files}") String files;
@@ -60,10 +67,10 @@ public class SeedLoader implements ApplicationRunner {
     public SeedLoader(ObjectMapper mapper, RegulatorRepository regulators, EntityTypeRepository entityTypes,
                       DocumentRepository documents, DocumentLinkRepository links, ComparisonRepository comparisons,
                       ObligationRepository obligations, PenaltyRepository penalties, FeedSourceRepository feeds,
-                      AppUserRepository users, PasswordEncoder encoder, IngestProperties ingest) {
+                      AppUserRepository users, PasswordEncoder encoder, IngestProperties ingest, ObligationChangeLog changeLog) {
         this.mapper = mapper; this.regulators = regulators; this.entityTypes = entityTypes; this.documents = documents;
         this.links = links; this.comparisons = comparisons; this.obligations = obligations; this.penalties = penalties;
-        this.feeds = feeds; this.users = users; this.encoder = encoder; this.ingest = ingest;
+        this.feeds = feeds; this.users = users; this.encoder = encoder; this.ingest = ingest; this.changeLog = changeLog;
     }
 
     @Override
@@ -138,6 +145,12 @@ public class SeedLoader implements ApplicationRunner {
             d.summary = strings(j.get("summary")); d.todos = strings(j.get("todos"));
             d.applicability = j.hasNonNull("applicability") ? j.get("applicability") : null;
             d.reason = text(j, "reason"); d.notReason = text(j, "notReason");
+            d.effectiveOn = j.hasNonNull("effectiveOn") ? LocalDate.parse(j.get("effectiveOn").asText())
+                    : RbiDates.effectiveOn(d.docType, d.effectiveText, d.issuedOn);
+            d.updatedAsOnDate = RbiDates.updatedAsOn(d.updatedAsOn, d.status);
+            d.endKind = j.hasNonNull("endKind") ? EndKind.fromDb(j.get("endKind").asText()) : null;
+            d.endedOn = j.hasNonNull("endedOn") ? LocalDate.parse(j.get("endedOn").asText()) : null;
+            d.endedNote = text(j, "endedNote"); d.endedSourceUrl = text(j, "endedSourceUrl");
             if (j.hasNonNull("deadline")) {
                 d.deadlineOn = LocalDate.parse(j.get("deadline").get("on").asText());
                 d.deadlineWhat = text(j.get("deadline"), "what");
@@ -170,6 +183,7 @@ public class SeedLoader implements ApplicationRunner {
         }
         for (JsonNode j : pack.path("documents")) {
             Document from = byCode.get(j.get("code").asText());
+            if (j.hasNonNull("endedByCode")) from.endedBy = byCode.get(j.get("endedByCode").asText());
             int ls = 0;
             for (JsonNode l : j.path("links")) {
                 Document to = byCode.get(l.get("targetCode").asText());
@@ -201,8 +215,12 @@ public class SeedLoader implements ApplicationRunner {
             ob.steps = strings(o.get("steps")); ob.priority = Optional.ofNullable(text(o, "priority")).orElse("Medium");
             ob.dueOn = o.hasNonNull("dueOn") ? LocalDate.parse(o.get("dueOn").asText()) : null;
             ob.applicability = o.hasNonNull("applicability") ? o.get("applicability") : null; ob.sortOrder = os++;
+            // A person wrote it, so it counts as reviewed by an editor.
+            ob.reviewState = ReviewState.REVIEWED;
             obligations.save(ob);
+            changeLog.added(ob, ob.document, SEED_ACTOR);
         }
+        for (Document d : byCode.values()) changeLog.retireForEndedDocument(d, SEED_ACTOR);
         for (JsonNode p : pack.path("penalties")) {
             Penalty pe = new Penalty();
             pe.code = p.get("code").asText(); pe.regulator = reg;

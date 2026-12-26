@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { fmtDate, lakh } from '../api/format';
 import type { Penalty } from '../api/types';
-import { Card, DataTable, ErrorState, LinkButton, Loading, PageHeader, SidePanel, type Column } from '../components/ui';
+import { Card, DataTable, ErrorState, LinkButton, Loading, PageHeader, SidePanel, TextButton, type Column } from '../components/ui';
 import { useView } from '../features/profile/useView';
 
 export function PenaltiesPage() {
@@ -10,7 +10,7 @@ export function PenaltiesPage() {
 
   const columns: Column<Penalty>[] = [
     { key: 'date', header: 'Order date', width: '140px', render: (p) => <span className="nowrap">{fmtDate(p.orderDate)}</span>, sortValue: (p) => p.orderDate },
-    { key: 'who', narrow: 'title', header: 'Entity', width: '230px', render: (p) => <span className="cell-title">{p.entityName}</span>, sortValue: (p) => p.entityName },
+    { key: 'who', narrow: 'title', header: 'Entity', width: '230px', render: (p) => <TextButton className="cell-title" onClick={() => setPick(p)}>{p.entityName}</TextButton>, sortValue: (p) => p.entityName },
     { key: 'amt', header: 'Penalty', width: '130px', align: 'right', render: (p) => <span className="cell-title">{lakh(p.amountLakh)}</span>, sortValue: (p) => p.amountLakh },
     { key: 'found', narrow: 'full', header: 'What RBI found', render: (p) => <span className="cell-sub">{p.finding}</span> },
     { key: 'rule', narrow: 'full', header: 'Rule', width: '190px', render: (p) => <span className="cell-sub">{p.documentTitle ? `${p.documentTitle}${p.para ? ` · ${p.para}` : ''}` : 'Paragraph not mapped'}</span> },

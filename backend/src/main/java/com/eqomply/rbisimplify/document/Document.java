@@ -24,7 +24,17 @@ public class Document {
     @Column(name = "ref_no") public String refNo;
     @Column(name = "issued_on") public LocalDate issuedOn;
     @Column(name = "effective_text") public String effectiveText;
+    /** An editor's note on where the document stands. The status shown to readers is computed from the dates below. */
     public String status;
+    /** When it comes into force. Null for drafts. */
+    @Column(name = "effective_on") public LocalDate effectiveOn;
+    /** When it stopped applying; null with an end kind means the date is not known. */
+    @Column(name = "ended_on") public LocalDate endedOn;
+    @Column(name = "end_kind") public EndKind endKind;
+    /** The document that replaced or repealed it, when there is one. Eager: entities here are read through public fields, which a lazy proxy leaves empty. */
+    @ManyToOne @JoinColumn(name = "ended_by_id") public Document endedBy;
+    @Column(name = "ended_note") public String endedNote;
+    @Column(name = "ended_source_url") public String endedSourceUrl;
     public String addressee;
     public String line;
     public String preamble;
@@ -42,6 +52,8 @@ public class Document {
     @Column(name = "external_id") public String externalId;
     @ManyToOne @JoinColumn(name = "listing_id") public SourceListing listing;
     @Column(name = "updated_as_on") public String updatedAsOn;
+    /** RBI's "updated as on" line, read as a date. */
+    @Column(name = "updated_as_on_date") public LocalDate updatedAsOnDate;
     /** Where the full text stands: null (not read yet), "Loaded", "Kept editor text", "No text on page" or "Failed". */
     @Column(name = "text_status") public String textStatus;
     @Column(name = "text_fetched_at") public Instant textFetchedAt;

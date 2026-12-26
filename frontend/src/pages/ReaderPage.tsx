@@ -2,12 +2,21 @@ import { useEffect, useState } from 'react';
 import { useParams, useSearchParams } from 'react-router-dom';
 import { useQuery } from '@tanstack/react-query';
 import { api } from '../api/client';
-import { fmtDate, lakh } from '../api/format';
-import type { DocumentDetail, Link as DocLink } from '../api/types';
+import { dueRuleOf, fmtDate, lakh } from '../api/format';
+import type { DocumentDetail, Link as DocLink, Obligation } from '../api/types';
 import { AppliesBadge, READER_TABS, RbiButton, TypeBadge, ViewButton } from '../components/DocBits';
-import { Badge, Card, Collapse, EmptyState, ErrorState, Icon, LinkButton, Loading, Segmented, Tabs, priorityTone } from '../components/ui';
+import { DueLabel } from '../components/DueLabel';
+import { NotInRegisterBanner } from '../components/NotInRegisterBanner';
+import { RbiQuote } from '../components/RbiQuote';
+import { RegisterChanges } from '../components/RegisterChanges';
+import { SourceTag, UncheckedAiNote } from '../components/SourceTag';
+import { StatusBadge, statusNoteShown } from '../components/StatusBadge';
+import { SupersessionTrail } from '../components/SupersessionTrail';
+import { Badge, Card, Collapse, EmptyState, ErrorState, Icon, LinkButton, Loading, Segmented, TabPanel, Tabs, priorityTone } from '../components/ui';
 import { countClick } from '../features/activity/activity';
 import { useProfile } from '../features/profile/profile';
+import { AllHiddenState, HiddenAiCount, HideUncheckedAiToggle, PrintedWithoutAiNote, uncheckedAiClass, useUncheckedAiFilter } from '../features/trust/uncheckedAi';
+import { useScrollToHash } from '../hooks/useScrollToHash';
 
 type Tab = keyof typeof READER_TABS;
 
@@ -20,6 +29,7 @@ export function ReaderPage() {
 
   const loadedCode = q.data?.document.code;
   useEffect(() => { if (loadedCode) countClick('OPEN_DOCUMENT', loadedCode); }, [loadedCode]);
+  useScrollToHash(tab, loadedCode);
 
   if (q.isLoading) return <Loading />;
   if (q.error) return <ErrorState error={q.error} />;
@@ -40,25 +50,28 @@ export function ReaderPage() {
       <div className="reader-head">
         <LinkButton to="/documents" size="sm" variant="ghost" icon="chevronLeft">Documents</LinkButton>
         <div className="reader-title">
-          <div className="row-meta"><TypeBadge type={doc.type} /><span>Issued {fmtDate(doc.issuedOn)}</span>{doc.effective && <span>Effective {doc.effective}</span>}
-            {profile?.entityType && <AppliesBadge doc={doc} />}</div>
+          <div className="row-meta"><TypeBadge type={doc.type} /><StatusBadge status={doc.status} statusKind={doc.statusKind} />
+            <span>Issued {fmtDate(doc.issuedOn)}</span>{profile?.entityType && <AppliesBadge doc={doc} />}</div>
           <h1>{doc.title}</h1>
+          <SupersessionTrail doc={doc} />
           {doc.refNo && <p className="page-sub">{doc.refNo}</p>}
+          {statusNoteShown(doc) && <p className="small muted">Status note: {statusNoteShown(doc)}</p>}
         </div>
         <div className="page-actions"><RbiButton url={doc.sourceUrl} code={doc.code} label="Open on RBI's website" /></div>
       </div>
       {profile?.entityType && doc.reason && (
         <div className={`callout ${doc.applies ? 'callout-blue' : ''}`}><strong className="callout-title">{doc.applies ? 'Why it applies to you' : 'Why it doesn\'t apply to you'}</strong>{doc.reason}</div>
       )}
-      <Tabs items={tabs} active={tab} onChange={(t) => { setParams({ tab: t }, { replace: true }); countClick('OPEN_TAB', doc.code, t); }} />
-      <div className="tab-body">
+      <Tabs id="reader" label="Parts of this document" items={tabs} active={tab}
+            onChange={(t) => { setParams({ tab: t }, { replace: true }); countClick('OPEN_TAB', doc.code, t); }} />
+      <TabPanel tabsId="reader" active={tab}>
         {tab === 'full' && <FullText d={d} />}
         {tab === 'summary' && <Summary d={d} />}
         {tab === 'obligations' && <Obligations d={d} />}
         {tab === 'penalties' && <Penalties d={d} />}
         {tab === 'linked' && <Linked d={d} />}
         {tab === 'compare' && <Compare d={d} />}
-      </div>
+      </TabPanel>
     </>
   );
 }
@@ -79,7 +92,7 @@ function FullText({ d }: { d: DocumentDetail }) {
         <Collapse key={c.code} title={c.name} count={c.paragraphs.length} actions={c.ruleLabel && <Badge>{c.ruleLabel}</Badge>}>
           <div>
             {c.paragraphs.map((p, i) => (
-              <article key={`${p.no}-${i}`} className="para" id={p.no ? `para-${p.no}` : undefined}>
+              <article key={`${p.no}-${i}`} className="para" id={p.no ? `para-${p.no}` : undefined} tabIndex={p.no ? -1 : undefined}>
                 <header><span className="para-no">{p.no}</span><h3>{p.heading}</h3>{p.changeLabel && <Badge tone="purple">{p.changeLabel}</Badge>}</header>
                 {p.text && p.text.split('\n\n').map((t, j) => <p key={j} className="para-text">{t}</p>)}
                 {p.plain && <p><strong>In plain words: </strong>{p.plain}</p>}
@@ -96,19 +109,24 @@ function FullText({ d }: { d: DocumentDetail }) {
   );
 }
 
+const SUMMARY_SOURCE: Record<string, { tag: 'AI_UNCHECKED' | 'RBI_TEXT'; line: string }> = {
+  ai: { tag: 'AI_UNCHECKED', line: "Written by AI from RBI's text, in plain words, and not yet checked by a person. Check the full text before you rely on it." },
+  extract: { tag: 'RBI_TEXT', line: "RBI's own sentences, picked from the text." },
+};
+
 function Summary({ d }: { d: DocumentDetail }) {
+  const source = d.summaryKind ? SUMMARY_SOURCE[d.summaryKind] : undefined;
   return (
     <div className="split">
-      <Card title={<>In short {d.summaryKind === 'ai' && <Badge tone="blue">AI</Badge>}</>}>
-        {d.summary.length === 0 ? <p className="muted">No summary yet. It is added once RBI's text has been read.</p>
-          : <ul className="bullets">{d.summary.map((s) => <li key={s}>{s}</li>)}</ul>}
-        {d.whatChanged && <><h3 className="sub">What it changes</h3><p>{d.whatChanged}</p></>}
-        <p className="muted small">{d.summaryKind === 'extract'
-          ? "These lines are RBI's own sentences, picked from the text. Read the full text before acting."
-          : d.summaryKind === 'ai'
-            ? "Written by AI from RBI's text, in plain words. It can be wrong: check the full text before acting."
-            : "A plain-language summary. Check the text on RBI's page before acting."}</p>
-      </Card>
+      <div className="stack">
+        <Card title={<>In short {source && <SourceTag tag={{ kind: source.tag }} />}</>}>
+          {d.summary.length === 0 ? <p className="muted">No summary yet. It is added once RBI's text has been read.</p>
+            : <ul className="bullets">{d.summary.map((s) => <li key={s}>{s}</li>)}</ul>}
+          {d.whatChanged && <><h3 className="sub">What it changes</h3><p>{d.whatChanged}</p></>}
+          <p className="muted small">{source?.line ?? 'A plain-language summary of the text on RBI\'s page.'}</p>
+        </Card>
+        <RegisterChanges changes={d.changes ?? []} />
+      </div>
       <Card title="What to check">
         {d.todos.length === 0 ? <p className="muted">Nothing to check.</p> : <ul className="checklist">{d.todos.map((t) => <li key={t}><Icon name="check" size={14} />{t}</li>)}</ul>}
         <h3 className="sub">Versions</h3>
@@ -124,19 +142,36 @@ function Summary({ d }: { d: DocumentDetail }) {
 }
 
 function Obligations({ d }: { d: DocumentDetail }) {
+  const ai = useUncheckedAiFilter(d.obligations);
   if (d.obligations.length === 0) return <EmptyState icon="check" title="No obligations listed for this document" />;
+  const show = () => ai.setHide(false);
   return (
     <div className="stack">
-      {d.obligations.some((o) => o.source === 'ai') && <p className="muted small">Obligations marked AI were read from RBI's text by AI. Each shows RBI's own wording from the paragraph it cites. Check that paragraph before acting.</p>}
-      {d.obligations.map((o) => (
-        <Card key={o.code} title={<><Badge tone={priorityTone(o.priority)}>{o.priority}</Badge> {o.title} {o.source === 'ai' && <Badge tone="blue">AI</Badge>}</>}
-              actions={<span className="muted">{o.dueOn ? `Due ${fmtDate(o.dueOn)}` : 'Ongoing'}{o.para ? ` · para ${o.para}` : ''}</span>}>
-          {o.plain && <p>{o.plain}</p>}
-          {o.quote && <>{o.source === 'ai' && <p className="muted small">RBI's wording</p>}<blockquote>{o.quote}</blockquote></>}
-          {o.steps.length > 0 && <ol>{o.steps.map((s) => <li key={s}>{s}</li>)}</ol>}
-        </Card>
-      ))}
+      <NotInRegisterBanner doc={d.document} />
+      <div className="list-bar">
+        <span className="muted">{d.obligations.length === 1 ? '1 obligation' : `${d.obligations.length} obligations`}</span>
+        {ai.unchecked > 0 && <HideUncheckedAiToggle hide={ai.hide} setHide={ai.setHide} />}
+      </div>
+      {ai.unchecked > 0 && <UncheckedAiNote />}
+      {ai.shown.length === 0 ? <AllHiddenState onShow={show} /> : ai.shown.map((o) => <ObligationCard key={o.code} o={o} />)}
+      <HiddenAiCount hidden={ai.hidden} onShow={show} />
+      <PrintedWithoutAiNote unchecked={ai.unchecked} />
     </div>
+  );
+}
+
+function ObligationCard({ o }: { o: Obligation }) {
+  return (
+    <Card id={`ob-${o.code}`} className={uncheckedAiClass(o)} title={<><Badge tone={priorityTone(o.priority)}>{o.priority}</Badge> {o.title}</>}>
+      <div className="row-meta ob-meta">
+        <SourceTag tag={o.sourceTag} />
+        <DueLabel rule={dueRuleOf(o)} />
+        {o.para && <span>Para {o.para}</span>}
+      </div>
+      {o.plain && <p>{o.plain}</p>}
+      <RbiQuote quote={o.quote} para={o.para} verified={o.quoteTag === 'RBI_TEXT'} />
+      {o.steps.length > 0 && <ol>{o.steps.map((s) => <li key={s}>{s}</li>)}</ol>}
+    </Card>
   );
 }
 
@@ -148,9 +183,9 @@ function Penalties({ d }: { d: DocumentDetail }) {
   return (
     <div className="stack">
       {notes.length > 0 && (
-        <Card title={<>What the text says about non-compliance <Badge tone="blue">AI</Badge></>}>
+        <Card title={<>What the text says about non-compliance <SourceTag tag={{ kind: 'AI_UNCHECKED' }} /></>}>
           <ul className="bullets">{notes.map((n) => <li key={n.text}>{n.text} <span className="muted">(para {n.paras.join(', ')})</span></li>)}</ul>
-          <p className="muted small">Read from RBI's text by AI. Check the paragraphs cited before acting.</p>
+          <UncheckedAiNote />
         </Card>
       )}
       {d.penalties.length > 0 && notes.length > 0 && <h3 className="sub">Penalties RBI has imposed</h3>}
@@ -176,7 +211,8 @@ function Linked({ d }: { d: DocumentDetail }) {
         <ul className="rows">
           {d.links.map((l) => (
             <li key={l.relation + l.code} className="row">
-              <div className="row-main"><div className="row-meta"><Badge tone="blue">{l.relation}</Badge><TypeBadge type={l.type} /><span>{fmtDate(l.issuedOn)}</span></div>
+              <div className="row-main"><div className="row-meta"><Badge tone="blue">{l.relation}</Badge><TypeBadge type={l.type} />
+                {l.statusKind && <StatusBadge status={l.status} statusKind={l.statusKind} />}<span>{fmtDate(l.issuedOn)}</span></div>
                 <div className="row-title">{l.title}</div></div>
               <div className="row-actions"><ViewButton code={l.code} /></div>
             </li>

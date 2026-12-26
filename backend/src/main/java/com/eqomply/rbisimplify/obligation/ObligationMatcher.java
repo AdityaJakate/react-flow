@@ -1,0 +1,92 @@
+package com.eqomply.rbisimplify.obligation;
+
+import java.util.*;
+import java.util.function.Function;
+import java.util.stream.Collectors;
+
+/**
+ * Pairs the obligations a document had with the duties a new AI reading of it found, so a duty keeps its code
+ * across readings. Same title (ignoring case, spacing and punctuation) is a match; otherwise the same cited
+ * paragraphs and at least half the title words in common. Best scores are paired first and each side is used once.
+ * Pure.
+ */
+public final class ObligationMatcher {
+    private ObligationMatcher() {}
+
+    static final double MIN_WORD_OVERLAP = 0.5;
+
+    /** What two obligations are compared on. */
+    public record Key(String title, Set<String> paras) {
+        public static Key of(String title, String paraCitation) {
+            Set<String> paras = paraCitation == null ? Set.of() : Arrays.stream(paraCitation.split(","))
+                    .map(ParagraphIndex::key).filter(s -> !s.isEmpty()).collect(Collectors.toUnmodifiableSet());
+            return new Key(title, paras);
+        }
+    }
+
+    /** One result: both sides matched, an existing one with no new duty (retired), or a new duty (added). */
+    public record Match<E, N>(E existing, N incoming) {
+        public boolean matched() { return existing != null && incoming != null; }
+    }
+
+    public static <E, N> List<Match<E, N>> match(List<E> existing, Function<E, Key> existingKey,
+                                                 List<N> incoming, Function<N, Key> incomingKey) {
+        List<Key> ek = existing.stream().map(existingKey).toList();
+        List<Key> nk = incoming.stream().map(incomingKey).toList();
+        List<int[]> pairs = new ArrayList<>();
+        List<Double> scores = new ArrayList<>();
+        for (int i = 0; i < ek.size(); i++) {
+            for (int j = 0; j < nk.size(); j++) {
+                double s = score(ek.get(i), nk.get(j));
+                if (s > 0) { pairs.add(new int[]{i, j}); scores.add(s); }
+            }
+        }
+        Integer[] order = new Integer[pairs.size()];
+        for (int k = 0; k < order.length; k++) order[k] = k;
+        // Highest score first; ties keep the documents' own order.
+        Arrays.sort(order, Comparator.<Integer>comparingDouble(scores::get).reversed()
+                .thenComparingInt(k -> pairs.get(k)[0]).thenComparingInt(k -> pairs.get(k)[1]));
+
+        Map<Integer, Integer> newToOld = new HashMap<>();
+        Set<Integer> usedOld = new HashSet<>();
+        for (int k : order) {
+            int i = pairs.get(k)[0], j = pairs.get(k)[1];
+            if (usedOld.contains(i) || newToOld.containsKey(j)) continue;
+            usedOld.add(i);
+            newToOld.put(j, i);
+        }
+        List<Match<E, N>> out = new ArrayList<>();
+        for (int j = 0; j < incoming.size(); j++) {
+            Integer i = newToOld.get(j);
+            out.add(new Match<>(i == null ? null : existing.get(i), incoming.get(j)));
+        }
+        for (int i = 0; i < existing.size(); i++) if (!usedOld.contains(i)) out.add(new Match<>(existing.get(i), null));
+        return out;
+    }
+
+    /** 2 for the same title, the word overlap (0.5 to 1) for the same paragraphs, else 0. */
+    static double score(Key a, Key b) {
+        String ta = normalise(a.title()), tb = normalise(b.title());
+        if (!ta.isEmpty() && ta.equals(tb)) return 2;
+        if (a.paras().isEmpty() || !a.paras().equals(b.paras())) return 0;
+        double j = jaccard(words(ta), words(tb));
+        return j >= MIN_WORD_OVERLAP ? j : 0;
+    }
+
+    static String normalise(String title) {
+        return title == null ? "" : title.toLowerCase(Locale.ROOT).replaceAll("[^\\p{L}\\p{N}]+", " ").strip();
+    }
+
+    private static Set<String> words(String normalised) {
+        return normalised.isEmpty() ? Set.of() : new HashSet<>(Arrays.asList(normalised.split(" ")));
+    }
+
+    static double jaccard(Set<String> a, Set<String> b) {
+        if (a.isEmpty() && b.isEmpty()) return 0;
+        Set<String> union = new HashSet<>(a);
+        union.addAll(b);
+        Set<String> both = new HashSet<>(a);
+        both.retainAll(b);
+        return (double) both.size() / union.size();
+    }
+}

@@ -1,10 +1,12 @@
 import { useEffect, useState } from 'react';
 import { useNavigate, useParams, useSearchParams } from 'react-router-dom';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
-import { adminApi, type DocumentForm } from '../../api/admin';
+import { adminApi, type DocumentForm, type EndKind } from '../../api/admin';
 import { Button, Card, ErrorState, Loading } from '../../components/ui';
 
-const TYPES = ['Act', 'Master Direction', 'Amendment', 'Circular', 'Notification', 'Draft', 'Withdrawn'];
+// Withdrawn is an end, not a type: set it under "Ended" instead.
+const TYPES = ['Act', 'Master Direction', 'Amendment', 'Circular', 'Notification', 'Draft'];
+const END_KINDS: EndKind[] = ['Withdrawn', 'Superseded', 'Repealed'];
 const EMPTY: DocumentForm = { code: '', type: 'Circular', title: '', issuedOn: new Date().toISOString().slice(0, 10), summary: [], todos: [], published: false };
 
 export function AdminDocumentEditPage() {
@@ -59,13 +61,30 @@ export function AdminDocumentEditPage() {
         <label className="field"><span className="field-label">Code *</span>
           <input value={f.code} onChange={(e) => set('code', e.target.value)} disabled={!isNew} placeholder="e.g. kycA1" /></label>
         <label className="field"><span className="field-label">Type *</span>
-          <select value={f.type} onChange={(e) => set('type', e.target.value)}>{TYPES.map((t) => <option key={t}>{t}</option>)}</select></label>
+          <select value={f.type} onChange={(e) => set('type', e.target.value)}>
+            {(TYPES.includes(f.type) ? TYPES : [...TYPES, f.type]).map((t) => <option key={t}>{t}</option>)}</select></label>
         <label className="field field-wide"><span className="field-label">Title *</span><input value={f.title} onChange={(e) => set('title', e.target.value)} /></label>
         <label className="field"><span className="field-label">Short title</span><input value={f.shortTitle ?? ''} onChange={(e) => set('shortTitle', e.target.value)} /></label>
         <label className="field"><span className="field-label">Reference number</span><input value={f.refNo ?? ''} onChange={(e) => set('refNo', e.target.value)} /></label>
         <label className="field"><span className="field-label">Issued on *</span><input type="date" value={f.issuedOn} onChange={(e) => set('issuedOn', e.target.value)} /></label>
         <label className="field"><span className="field-label">Effective</span><input value={f.effectiveText ?? ''} onChange={(e) => set('effectiveText', e.target.value)} placeholder="e.g. 1 Jan 2027" /></label>
-        <label className="field"><span className="field-label">Status</span><input value={f.status ?? ''} onChange={(e) => set('status', e.target.value)} placeholder="In force" /></label>
+        <label className="field"><span className="field-label">In force from</span>
+          <input type="date" value={f.effectiveOn ?? ''} onChange={(e) => set('effectiveOn', e.target.value || undefined)} />
+          <span className="field-help">Leave empty to read it from the effective wording, or the issue date.</span></label>
+        <label className="field"><span className="field-label">Status note</span><input value={f.status ?? ''} onChange={(e) => set('status', e.target.value)} placeholder="e.g. Open for comments till 31 Jan 2027" />
+          <span className="field-help">The status itself is worked out from the dates.</span></label>
+        <label className="field"><span className="field-label">Ended</span>
+          <select value={f.endKind ?? ''} onChange={(e) => set('endKind', (e.target.value || undefined) as EndKind | undefined)}>
+            <option value="">No, still current</option>
+            {END_KINDS.map((k) => <option key={k} value={k}>{k}</option>)}
+          </select></label>
+        {f.endKind && <>
+          <label className="field"><span className="field-label">Ended on</span>
+            <input type="date" value={f.endedOn ?? ''} onChange={(e) => set('endedOn', e.target.value || undefined)} />
+            <span className="field-help">Leave empty if RBI doesn't give a date.</span></label>
+          <label className="field"><span className="field-label">Ended by (document code)</span>
+            <input value={f.endedByCode ?? ''} onChange={(e) => set('endedByCode', e.target.value || undefined)} placeholder="e.g. md-13204" /></label>
+        </>}
         <label className="field"><span className="field-label">Addressed to</span><input value={f.addressee ?? ''} onChange={(e) => set('addressee', e.target.value)} /></label>
         <label className="field field-wide"><span className="field-label">RBI page (https)</span><input value={f.sourceUrl ?? ''} onChange={(e) => set('sourceUrl', e.target.value)} /></label>
         <label className="field field-wide"><span className="field-label">One line</span><input value={f.line ?? ''} onChange={(e) => set('line', e.target.value)} /></label>
