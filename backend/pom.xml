@@ -17,6 +17,8 @@
     <java.version>21</java.version>
     <!-- The Anthropic Java SDK needs Jackson 2.19 or later. -->
     <jackson-bom.version>2.19.4</jackson-bom.version>
+    <!-- Spring Boot 3.4.1 brings 1.20.4, which Docker 29 and later refuse (its API version is too old). -->
+    <testcontainers.version>1.21.4</testcontainers.version>
   </properties>
   <dependencies>
     <dependency><groupId>org.springframework.boot</groupId><artifactId>spring-boot-starter-web</artifactId></dependency>
@@ -31,6 +33,10 @@
     <dependency><groupId>org.postgresql</groupId><artifactId>postgresql</artifactId><scope>runtime</scope></dependency>
     <dependency><groupId>org.springframework.boot</groupId><artifactId>spring-boot-starter-test</artifactId><scope>test</scope></dependency>
     <dependency><groupId>org.springframework.security</groupId><artifactId>spring-security-test</artifactId><scope>test</scope></dependency>
+    <!-- A real PostgreSQL for tests whose SQL is PostgreSQL-only. Tests using it are skipped when Docker isn't running. -->
+    <dependency><groupId>org.springframework.boot</groupId><artifactId>spring-boot-testcontainers</artifactId><scope>test</scope></dependency>
+    <dependency><groupId>org.testcontainers</groupId><artifactId>junit-jupiter</artifactId><scope>test</scope></dependency>
+    <dependency><groupId>org.testcontainers</groupId><artifactId>postgresql</artifactId><scope>test</scope></dependency>
   </dependencies>
   <build>
     <plugins>

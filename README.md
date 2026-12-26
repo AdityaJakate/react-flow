@@ -97,8 +97,9 @@ Public, no login:
 - `GET /api/view?profile={json}`: every document marked as applying or not, with obligations, penalties and deadlines
 - `GET /api/documents/{code}?profile={json}`: one document with chapters, versions, links, comparison, obligations and penalties
 - `GET /api/search?q=`: full-text search across documents and paragraphs
+- `POST /api/activity`: adds one to today's total for a document open, a reader tab or a click through to RBI's page. Only daily totals are kept, nothing about the visitor; clicks by signed-in editors aren't counted. Nginx limits it to a short burst per visitor
 
-Admin, behind a session login with CSRF protection: `/api/admin/documents`, `/api/admin/inbox`, `/api/admin/audit`, and `GET`/`POST /api/admin/import/rbi` (status of the RBI text import, and start a run now), and `GET`/`POST /api/admin/ai/simplify` (status of the AI step, and start a run now). Every change is written to an audit log.
+Admin, behind a session login with CSRF protection: `/api/admin/documents`, `/api/admin/inbox`, `/api/admin/audit`, and `GET`/`POST /api/admin/import/rbi` (status of the RBI text import, and start a run now), `GET`/`POST /api/admin/ai/simplify` (status of the AI step, and start a run now), and `GET /api/admin/activity?days=7` (how many people opened each document, and which reader tabs they used, over 1 to 365 days). Every change is written to an audit log.
 
 ## Data and sources
 
