@@ -1,10 +1,12 @@
 import { useCallback, useEffect, useMemo, useRef, useState, type FocusEvent } from 'react';
 import { flushSync } from 'react-dom';
 import { Link, useLocation } from 'react-router-dom';
-import type { DocumentDetail, Paragraph } from '../../api/types';
+import type { DocumentDetail, LinkedFaq, Paragraph } from '../../api/types';
 import { RbiButton } from '../../components/DocBits';
 import { Badge, Button, Card, Collapse, EmptyState, Icon, SidePanel, TextButton } from '../../components/ui';
 import { useCopyLink } from '../../hooks/useCopyLink';
+import { DocumentFaqs, FaqList } from '../faqs/FaqList';
+import { notYetLine } from './asOn';
 import { ChapterContents } from './ChapterContents';
 import { ParagraphNotices } from './ParagraphNotices';
 import { chapterHeadingId, findParagraph, initialOpenChapters, paraFromHash, paraId, paraUrl } from './reader';
@@ -35,13 +37,20 @@ function useOpenAllForPrint(openAll: () => void) {
   }, [openAll]);
 }
 
-function ParagraphView({ p, target, onLeave, copied, onCopy }:
-  { p: Paragraph; target: boolean; onLeave: () => void; copied: boolean; onCopy: (no: string) => void }) {
+type ParagraphProps = {
+  p: Paragraph; target: boolean; onLeave: () => void; copied: boolean; onCopy: (no: string) => void;
+  /** The date a dated reader shows: paragraphs not yet in force on it are dimmed and say so. */
+  onDate?: string;
+  faqs?: LinkedFaq[];
+};
+
+function ParagraphView({ p, target, onLeave, copied, onCopy, onDate, faqs }: ParagraphProps) {
   const { search } = useLocation();
+  const notYet = !!onDate && p.inForceOnDate === false;
   // The highlight stays until the keyboard leaves the paragraph.
   const blur = (e: FocusEvent<HTMLElement>) => { if (!e.currentTarget.contains(e.relatedTarget as Node | null)) onLeave(); };
   return (
-    <article className={`para ${target ? 'is-target' : ''}`} id={p.no ? paraId(p.no) : undefined} tabIndex={p.no ? -1 : undefined}
+    <article className={['para', target && 'is-target', notYet && 'is-not-yet'].filter(Boolean).join(' ')} id={p.no ? paraId(p.no) : undefined} tabIndex={p.no ? -1 : undefined}
              onBlur={target ? blur : undefined} aria-label={p.no ? `Paragraph ${p.no}` : undefined}>
       <header>
         {p.no && <Link className="para-no" to={{ search, hash: `#${paraId(encodeURIComponent(p.no))}` }}>{p.no}</Link>}
@@ -52,13 +61,15 @@ function ParagraphView({ p, target, onLeave, copied, onCopy }:
                   onClick={() => onCopy(p.no)}>{copied ? 'Link copied' : 'Copy link'}</Button>
         )}
       </header>
-      <ParagraphNotices notices={p.notices} />
+      {notYet && <p className="small not-yet-line">{notYetLine(onDate!, p.inForceFrom)}</p>}
+      <ParagraphNotices notices={p.notices} onDate={onDate} />
       {p.text && p.text.split('\n\n').map((t, j) => <p key={j} className="para-text">{t}</p>)}
       {p.plain && <p><strong>In plain words: </strong>{p.plain}</p>}
       {p.note && <p className="para-note"><Icon name="sparkle" size={14} /> {p.note}</p>}
       {(p.history?.length ?? 0) > 0 && (
         <ul className="history">{p.history!.map((h, i) => <li key={i}><span>{h.when}</span>{h.what}</li>)}</ul>
       )}
+      <FaqList faqs={faqs} />
     </article>
   );
 }
@@ -79,6 +90,8 @@ export function FullText({ d }: { d: DocumentDetail }) {
   const codes = useMemo(() => chapters.map((c) => c.code), [chapters]);
   const active = useChapterInView(codes);
   const { copied, message, copy } = useCopyLink();
+  const onDate = d.asOn && !d.asOn.isToday ? d.asOn.date : undefined;
+  const faqs = d.faqs;
 
   const setChapter = (code: string, on: boolean) => setOpen((s) => {
     if (s.has(code) === on) return s;
@@ -116,6 +129,7 @@ export function FullText({ d }: { d: DocumentDetail }) {
   if (chapters.length === 0) return (
     <Card>
       {d.preamble && <p>{d.preamble}</p>}
+      <DocumentFaqs faqs={faqs?.document} />
       <EmptyState title="Paragraphs aren't loaded for this document" action={<RbiButton url={d.document.sourceUrl} code={d.document.code} label="Read it on RBI's website" />}>
         The summary and links are here; the full text is on RBI's page.
       </EmptyState>
@@ -144,6 +158,7 @@ export function FullText({ d }: { d: DocumentDetail }) {
           </div>
         )}
         {d.preamble && <p className="muted">{d.preamble}</p>}
+        <DocumentFaqs faqs={faqs?.document} />
         {chapters.map((c) => (
           <div key={c.code} data-chapter={c.code}>
             <Collapse title={c.name} count={c.paragraphs.length} actions={c.ruleLabel && <Badge>{c.ruleLabel}</Badge>}
@@ -152,7 +167,8 @@ export function FullText({ d }: { d: DocumentDetail }) {
                 {c.paragraphs.map((p, i) => (
                   <ParagraphView key={`${p.no}-${i}`} p={p} target={!!p.no && p.no === target}
                                  onLeave={() => setTarget(undefined)} copied={copied === p.no}
-                                 onCopy={(no) => copy(no, paraUrl(window.location.origin, d.document.code, no), `paragraph ${no}`)} />
+                                 onCopy={(no) => copy(no, paraUrl(window.location.origin, d.document.code, no), `paragraph ${no}`)}
+                                 onDate={onDate} faqs={p.no ? faqs?.byParagraph[p.no] : undefined} />
                 ))}
               </div>
             </Collapse>

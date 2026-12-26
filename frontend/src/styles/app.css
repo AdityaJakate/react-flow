@@ -559,3 +559,54 @@ mark { background: var(--amber-soft); color: inherit; padding: 0 2px; border-rad
   .impact-note .stats { grid-template-columns: repeat(3, 1fr); }
   .impact-note .segmented-display li:not(.is-active) { display: none; }
 }
+
+/* Text as on: the reader's date control, banner and dimmed paragraphs */
+.as-on { display: grid; gap: 6px; justify-items: end; }
+.as-on-field { width: 100%; max-width: 220px; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; justify-content: flex-end; }
+.chip { min-height: 44px; padding: 0 12px; border: 1px solid var(--border-strong); border-radius: 999px; background: var(--surface); color: var(--text-2); font: inherit; font-size: 13px; cursor: pointer; }
+.chip:hover { background: var(--neutral-soft); }
+.chip[aria-pressed="true"] { background: var(--brand-soft); border-color: var(--brand-border); color: var(--brand); font-weight: 600; }
+.as-on-banner p { margin: 0 0 4px; }
+.as-on-amendments { margin-bottom: 16px; }
+/* Worded and muted, never faded: the text stays readable (4.5:1) and the line says why. */
+.para.is-not-yet, .para.is-not-yet .para-text, .para.is-not-yet h3 { color: var(--muted); }
+.not-yet-line { color: var(--text-2); font-weight: 600; }
+.tab-body[aria-busy="true"] { cursor: progress; }
+.state-action { text-align: center; }
+
+/* RBI FAQs under a paragraph */
+.faqs { display: grid; gap: 6px; margin-top: 8px; }
+.faq-head { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; }
+.faq-toggle { min-height: 44px; font-weight: 600; }
+.faq-answer { border-left: 3px solid var(--border-strong); padding: 4px 0 4px 12px; margin: 4px 0 8px; }
+.faq-text { white-space: pre-line; }
+.document-faqs { margin-bottom: 16px; }
+
+/* Following */
+.follow-row { display: flex; flex-wrap: wrap; gap: 4px 14px; align-items: center; margin: 0 0 6px; }
+.follow-text { min-height: 44px; }
+.follow-text[aria-pressed="true"] { font-weight: 600; }
+.follow-text[aria-pressed="true"]::before { content: "✓ "; }
+.followed + .followed { margin-top: 12px; }
+.followed-title { font-size: 15px; margin: 8px 0 0; }
+.following-list .row-actions .btn { min-height: 44px; }
+
+/* Penalties filters and statutory card */
+.filters { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; margin-bottom: 12px; }
+.filters > p { margin: 0; flex-basis: 100%; }
+.power + .power { margin-top: 12px; border-top: 1px solid var(--border); padding-top: 12px; }
+.power p { margin: 0 0 4px; }
+
+/* Returns: the calendar button and the editors' form */
+.calendar-button { display: grid; gap: 4px; justify-items: end; }
+
+@media screen and (max-width: 760px) {
+  .as-on { justify-items: stretch; } .as-on-field { max-width: none; } .chips { justify-content: flex-start; }
+  .filters { flex-direction: column; align-items: stretch; }
+  .following-list .row { flex-direction: column; align-items: stretch; } .following-list .row-actions .btn { width: 100%; }
+}
+@media print {
+  .as-on { display: none !important; }
+  .faq-answer[hidden] { display: none; }
+}

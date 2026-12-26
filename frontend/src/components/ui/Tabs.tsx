@@ -50,10 +50,12 @@ export function Tabs({ id, items, active, onChange, right, label }:
   return right ? <div className="tabs-bar">{list}<div className="tabs-right">{right}</div></div> : list;
 }
 
-export function TabPanel({ tabsId, active, children, className = 'tab-body' }:
-  { tabsId: string; active: string; children: ReactNode; className?: string }) {
+/** `busy`: what the panel shows is being replaced; it stays on the page until the new one arrives. */
+export function TabPanel({ tabsId, active, children, className = 'tab-body', busy }:
+  { tabsId: string; active: string; children: ReactNode; className?: string; busy?: boolean }) {
   return (
-    <div role="tabpanel" id={panelId(tabsId, active)} aria-labelledby={tabId(tabsId, active)} tabIndex={0} className={className}>
+    <div role="tabpanel" id={panelId(tabsId, active)} aria-labelledby={tabId(tabsId, active)} tabIndex={0} className={className}
+         aria-busy={busy || undefined}>
       {children}
     </div>
   );

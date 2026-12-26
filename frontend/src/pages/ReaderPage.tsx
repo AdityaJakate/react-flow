@@ -1,9 +1,9 @@
 import { useEffect } from 'react';
 import { useParams, useSearchParams } from 'react-router-dom';
-import { useQuery } from '@tanstack/react-query';
+import { keepPreviousData, useQuery } from '@tanstack/react-query';
 import { ApiError, api } from '../api/client';
 import { dueRuleOf, fmtDate, lakh } from '../api/format';
-import type { DocumentDetail, Obligation } from '../api/types';
+import type { DocumentDetail, Obligation, PenaltyNote } from '../api/types';
 import { AppliesBadge, READER_TABS, RbiButton, TypeBadge } from '../components/DocBits';
 import { MatchCallout } from '../components/AppliesBadge';
 import { CompareTable } from '../components/CompareTable';
@@ -17,9 +17,14 @@ import { SourceTag, UncheckedAiNote, summarySource } from '../components/SourceT
 import { StatusBadge, statusNoteShown } from '../components/StatusBadge';
 import { SupersessionTrail } from '../components/SupersessionTrail';
 import { WhoItCoversLine } from '../components/WhoItCovers';
-import { Badge, Card, EmptyState, ErrorState, Icon, LinkButton, Loading, TabPanel, Tabs } from '../components/ui';
+import { Badge, Card, EmptyState, ErrorState, Icon, LinkButton, Loading, TabPanel, Tabs, TextButton, useAnnounce } from '../components/ui';
 import { countClick } from '../features/activity/activity';
+import { FollowButton } from '../features/following/FollowButton';
 import { useProfile } from '../features/profile/profile';
+import { AsOnAmendments, AsOnBanner } from '../features/reader/AsOnBanner';
+import { AsOnControl } from '../features/reader/AsOnControl';
+import { TODAY_ONLY_LINE, asOnTitle, nextChangeOn, quickDates, workingOutText } from '../features/reader/asOn';
+import { useAsOn } from '../features/reader/useAsOn';
 import { FullText } from '../features/reader/FullText';
 import { LinkedDocuments } from '../features/reader/LinkedDocuments';
 import { PARA_PREFIX } from '../features/reader/reader';
@@ -46,8 +51,15 @@ export function ReaderPage() {
   const { profile } = useProfile();
   const { link } = useScope();
   const [params, setParams] = useSearchParams();
-  const q = useQuery({ queryKey: ['doc', code, profile], queryFn: () => api.document(code, profile) });
+  const { asOn, setAsOn } = useAsOn();
+  const announce = useAnnounce();
+  // While another date is worked out, the old text stays on the page.
+  const q = useQuery({ queryKey: ['doc', code, profile, asOn], queryFn: () => api.document(code, profile, asOn), placeholderData: keepPreviousData });
   const tab = tabShown(params.get('tab'), q.data);
+  const busy = q.isPlaceholderData && q.isFetching;
+  const dated = q.data?.asOn && !q.data.asOn.isToday ? q.data.asOn : undefined;
+  const shownDate = !q.isPlaceholderData ? dated?.date : undefined;
+  useEffect(() => { if (shownDate) announce(`${asOnTitle(shownDate)}.`); }, [shownDate, announce]);
 
   const loadedCode = q.data?.document.code;
   useEffect(() => { if (loadedCode) countClick('OPEN_DOCUMENT', loadedCode); }, [loadedCode]);
@@ -57,7 +69,10 @@ export function ReaderPage() {
     : q.error instanceof ApiError && q.error.status === 404 ? 'Not found' : undefined);
 
   if (q.isLoading) return <Loading />;
-  if (q.error) return <ErrorState error={q.error} />;
+  if (q.error) return <>
+    <ErrorState error={q.error} />
+    {asOn && <p className="state-action"><TextButton onClick={() => setAsOn(undefined)}>Back to today</TextButton></p>}
+  </>;
   const d = q.data!;
   const doc = d.document;
 
@@ -84,19 +99,27 @@ export function ReaderPage() {
         </div>
         <div className="reader-side">
           <div className="page-actions">
+            <FollowButton kind="doc" value={doc.code} label={doc.shortTitle ?? doc.title} name={shortenTitle(doc.shortTitle ?? doc.title)} />
             <LinkButton to={`/documents/${encodeURIComponent(doc.code)}/impact`} size="sm" icon="list">Impact note</LinkButton>
             <RbiButton url={doc.sourceUrl} code={doc.code} label="Open on RBI's website" />
           </div>
           {d.textReadOn && <p className="small muted read-on">{readOnText(d.textReadOn)}</p>}
+          <AsOnControl value={asOn} onChange={setAsOn} quick={quickDates(new Date(), nextChangeOn(d.links))} />
         </div>
       </div>
+      {busy && asOn && <p className="small muted" role="status">{workingOutText(asOn)}</p>}
+      {dated && <>
+        <AsOnBanner asOn={dated} doc={doc} onToday={() => setAsOn(undefined)} />
+        <AsOnAmendments asOn={dated} />
+      </>}
       {profile?.entityType && <MatchCallout doc={doc} />}
       <Tabs id="reader" label="Parts of this document" items={tabs} active={tab}
             onChange={(t) => { setParams((p) => patchParams(p, { tab: t }), { replace: true }); countClick('OPEN_TAB', doc.code, t); }} />
-      <TabPanel tabsId="reader" active={tab}>
+      <TabPanel tabsId="reader" active={tab} busy={busy}>
         {/* Keyed by document: another document from the cache starts with its own chapters open. */}
         {tab === 'full' && <FullText key={doc.code} d={d} />}
         {tab === 'summary' && <Summary d={d} />}
+        {dated && (tab === 'obligations' || tab === 'penalties') && <p className="small muted">{TODAY_ONLY_LINE}</p>}
         {tab === 'obligations' && <Obligations d={d} />}
         {tab === 'penalties' && <Penalties d={d} />}
         {tab === 'linked' && <LinkedDocuments links={d.links} />}
@@ -173,16 +196,31 @@ function ObligationCard({ o }: { o: Obligation }) {
   );
 }
 
+/** The text's AI notes, as bullets citing their paragraphs. */
+function NoteList({ notes }: { notes: PenaltyNote[] }) {
+  return <ul className="bullets">{notes.map((n) => <li key={n.text}>{n.text} <span className="muted">(para {n.paras.join(', ')})</span></li>)}</ul>;
+}
+
 function Penalties({ d }: { d: DocumentDetail }) {
   const notes = d.penaltyNotes ?? [];
+  // A note on the section the Directions are made under says what the text says, not what RBI fines under.
+  const powers = notes.filter((n) => n.kind === 'direction_power');
+  const consequences = notes.filter((n) => n.kind !== 'direction_power');
   if (d.penalties.length === 0 && notes.length === 0) return <EmptyState icon="scale" title={d.aiModel
     ? "RBI's text doesn't say what happens if an entity doesn't comply, and no RBI penalties are linked to it"
     : 'No RBI penalties linked to this document'} />;
   return (
     <div className="stack">
-      {notes.length > 0 && (
+      {consequences.length > 0 && (
         <Card title={<>What the text says about non-compliance <SourceTag tag={{ kind: 'AI_UNCHECKED' }} /></>}>
-          <ul className="bullets">{notes.map((n) => <li key={n.text}>{n.text} <span className="muted">(para {n.paras.join(', ')})</span></li>)}</ul>
+          <NoteList notes={consequences} />
+          <UncheckedAiNote />
+        </Card>
+      )}
+      {powers.length > 0 && (
+        <Card title={<>What the text says <SourceTag tag={{ kind: 'AI_UNCHECKED' }} /></>}>
+          <NoteList notes={powers} />
+          <p className="muted small">The sections these Directions are made under. They are not the section RBI fines under.</p>
           <UncheckedAiNote />
         </Card>
       )}

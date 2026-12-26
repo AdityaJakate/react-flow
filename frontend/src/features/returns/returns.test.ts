@@ -1,5 +1,5 @@
 import { expect, it } from 'vitest';
-import { dutiesShown, dutyLink, footnoteText, returnsSubtitle } from './returns';
+import { calendarCount, calendarLine, checkedLine, dutiesShown, dutyLink, footnoteText, returnsCalendarFilename, returnsSubtitle } from './returns';
 
 const duty = (code: string) => ({ code, title: `Duty ${code}`, documentCode: 'md 1', documentTitle: 'KYC' });
 
@@ -20,4 +20,13 @@ it('shows two duties and counts the rest', () => {
 it("explains RBI's footnote marks in RBI's words", () => {
   expect(footnoteText('@')).toBe('RBI: Master Directions will be issued soon.');
   expect(footnoteText(undefined)).toBeUndefined();
+});
+
+it('says what the returns calendar holds', () => {
+  expect(calendarLine(6, 46)).toBe("Holds the 6 returns with an editor-checked due date on a set day. The other 40 aren't in it.");
+  expect(calendarLine(2, 2)).toBe('Holds the 2 returns with an editor-checked due date on a set day.');
+  expect(calendarLine(0, 46)).toBe('No return has a checked due date that fits a calendar yet.');
+  expect(calendarCount([{ due: undefined }, { due: { inCalendar: true } as never }, { due: { inCalendar: false } as never }])).toBe(1);
+  expect(returnsCalendarFilename(new Date(2026, 11, 26))).toBe('rbi-simplify-returns-2026-12-26.ics');
+  expect(checkedLine({ para: '12' })).toBe('Checked by an editor, para 12');
 });

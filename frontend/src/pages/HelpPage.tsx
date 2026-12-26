@@ -25,7 +25,7 @@ export function HelpPage() {
             <li>The <strong>Overview</strong> shows what is new since your last visit, what falls due in the next 90 days, when rules take effect, and what changed in the period you choose.</li>
             <li>Use <strong>Documents</strong> to see every document. Open one from its title. The <strong>Show</strong> switch at the top picks what applies to you or everything.</li>
             <li>In a document, the tabs show the full text, a summary, obligations, penalties, linked documents and what changed between versions.</li>
-            <li>Every document has a button to open it on RBI's website. Always check that text before acting.</li>
+            <li>Every document's reader has a button to open it on RBI's website.</li>
           </ol>
         </Card>
         <Card title="Document types">
@@ -39,6 +39,11 @@ export function HelpPage() {
       </Card>
       <div className="split">
         <ReviewCoverageCard />
+        <Card title="Following">
+          <p>Use <strong>Follow</strong> on a document, or on a duty type, a Who or a search in the register. What changes for them since your last visit shows on the Overview.</p>
+          <p>The list is kept in this browser only. Nothing is sent to us, and it won't carry to another browser or device.</p>
+          <p><Link to="/following">See what you follow</Link></p>
+        </Card>
         <Card title="Old circulars">
           <p>RBI has withdrawn many old circulars and moved their rules into Master Directions. Look one up by its number or the words of its title to see where its rules are now.</p>
           <p><Link to="/crosswalk">Where did this circular go?</Link></p>
