@@ -47,6 +47,9 @@ blockquote { margin: 0; padding: 12px 16px; background: var(--surface-2); border
 .content > * { max-width: 1400px; margin-left: auto; margin-right: auto; }
 .content > .card, .content > .split { margin-bottom: 16px; }
 .foot { padding: 8px 24px; border-top: 1px solid var(--border); font-size: 13px; color: var(--muted); background: var(--surface); }
+.independence { margin: 0; overflow-wrap: anywhere; }
+/* The impact note carries the line with its own document's date. */
+.main:has(.impact-note) > .foot { display: none; }
 
 /* Page header */
 .page-head { display: flex; align-items: center; gap: 16px 24px; margin-bottom: 20px; }
@@ -191,6 +194,30 @@ button.stat { cursor: pointer; } button.stat:hover { border-color: var(--brand);
 .register-note { margin: -8px 0 16px; }
 .print-only { display: none; }
 
+/* Reader: the date RBI's text was read, beside the link to RBI */
+.reader-side { display: flex; flex-direction: column; align-items: flex-end; gap: 6px; }
+.read-on { margin: 0; }
+.callout-text { margin: 0; }
+.match-reasons { margin: 8px 0 0; }
+.plain-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.tight { margin: 0 0 6px; }
+
+/* Impact note */
+.impact-note .draft-label { display: inline-block; margin-bottom: 16px; }
+.impact-sections { margin-bottom: 16px; }
+.impact-compare + .impact-compare { border-top: 1px solid var(--border); }
+.impact-compare-head { margin: 0; padding: 14px 20px; }
+.impact-stats { margin-bottom: 12px; }
+.impact-group { margin-top: 16px; }
+.impact-group .rows { margin: 0; }
+.impact-signal + .impact-signal { margin-top: 16px; }
+.impact-signal .quote-head { margin: 0 0 6px; }
+.impact-foot { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; color: var(--text-2); }
+.impact-foot .draft-label { margin: 0; }
+.segmented-display { list-style: none; margin: 0 0 12px; flex-wrap: wrap; }
+.segmented-display li { display: inline-flex; align-items: center; border-radius: 6px; padding: 0 12px; min-height: 30px; font-size: 13px; font-weight: 500; color: var(--text-2); }
+.segmented-display li.is-active { background: var(--surface); color: var(--brand); font-weight: 600; box-shadow: var(--shadow); }
+
 /* Banners, states */
 .banner { background: var(--amber-soft); color: var(--amber); border-radius: var(--radius); padding: 12px 16px; margin-bottom: 16px; }
 .banner.small { margin: 12px 20px; font-size: 13px; }
@@ -230,6 +257,12 @@ button.stat { cursor: pointer; } button.stat:hover { border-color: var(--brand);
 .check { display: inline-flex; gap: 8px; align-items: center; border: 1px solid var(--border-strong); border-radius: var(--radius); padding: 7px 14px; cursor: pointer; background: var(--surface); }
 .check.is-on { border-color: var(--brand); background: var(--brand-soft); }
 .check input, .field .check input { width: 16px; height: 16px; min-height: 0; margin: 0; flex: none; accent-color: var(--brand); }
+/* A group of check chips: the legend reads as the field's label */
+.check-group { border: 0; margin: 0; padding: 0; min-width: 0; display: flex; flex-direction: column; gap: 6px; }
+.check-group > legend { padding: 0; margin-bottom: 0; }
+.check-group > .field-help { margin: 0 0 4px; }
+.legend-hint { font-weight: 400; color: var(--text-2); }
+.type-coverage { color: var(--text-2); margin-top: 6px; }
 .form-actions { display: flex; justify-content: flex-end; align-items: center; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
 .login { max-width: 400px; margin: 40px auto; }
 .login .btn { width: 100%; }
@@ -297,8 +330,8 @@ mark { background: var(--amber-soft); color: inherit; padding: 0 2px; border-rad
   .tabs { flex-wrap: wrap; }
 }
 
-/* Phone: the menu moves to the bottom, tables become cards, and everything stacks */
-@media (max-width: 760px) {
+/* Phone: the menu moves to the bottom, tables become cards, and everything stacks. Screen only: paper keeps the columns. */
+@media screen and (max-width: 760px) {
   .shell { display: flex; flex-direction: column-reverse; height: 100dvh; }
   .main { flex: 1; min-height: 0; height: auto; overflow-y: auto; }
   .rail { flex: none; flex-direction: row; justify-content: space-around; gap: 0; padding: 4px; border-right: 0; border-top: 1px solid var(--border); }
@@ -325,7 +358,7 @@ mark { background: var(--amber-soft); color: inherit; padding: 0 2px; border-rad
   .row { flex-wrap: wrap; align-items: flex-start; gap: 10px; padding: 14px 16px; } .row-main { flex: 1 0 100%; } .row-actions { flex: 1; }
   .date-pill { display: flex; gap: 6px; align-items: baseline; width: auto; padding: 3px 10px; }
 
-  .reader-head { grid-template-columns: minmax(0, 1fr); } .reader-title h1 { font-size: 19px; }
+  .reader-head { grid-template-columns: minmax(0, 1fr); } .reader-title h1 { font-size: 19px; } .reader-side { align-items: flex-start; }
   .tabs { display: grid; grid-template-columns: repeat(3, auto); justify-content: space-between; gap: 0; }
   .tab { flex-wrap: wrap; justify-content: center; align-content: center; gap: 4px; min-height: 42px; padding: 8px 4px; font-size: 13px; } .tab svg { display: none; } .tab .count { padding: 0; background: none !important; }
   .chapters .is-open .card-head { position: static; }
@@ -363,4 +396,20 @@ mark { background: var(--amber-soft); color: inherit; padding: 0 2px; border-rad
   .is-ai-unchecked { display: none !important; }
   .print-only { display: block; }
   .card { box-shadow: none; } .stack > .card { break-inside: avoid; }
+  .no-print { display: none !important; }
+  .reader-side { align-items: flex-start; }
+}
+@page { size: A4; margin: 15mm; }
+/* The impact note on paper: one column, 12pt, the draft label top and bottom, RBI links with their address. */
+@media print {
+  .impact-note { font-size: 12pt; }
+  .impact-note .card { break-inside: avoid; }
+  .impact-note .page-head { margin-bottom: 8px; }
+  .impact-note .print-head { font-size: 10pt; color: var(--text-2); border-bottom: 1px solid var(--border); padding-bottom: 4px; margin: 0 0 8px; }
+  .impact-note .compare th, .impact-note .compare td { padding: 6px 8px; }
+  .impact-note .dt-scroll { overflow: visible; }
+  .impact-note a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 10pt; overflow-wrap: anywhere; }
+  .impact-note .independence a[href^="http"]::after { content: none; }
+  .impact-note .stats { grid-template-columns: repeat(3, 1fr); }
+  .impact-note .segmented-display li:not(.is-active) { display: none; }
 }

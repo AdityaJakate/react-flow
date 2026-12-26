@@ -29,7 +29,8 @@ export function HelpPage() {
         </Card>
       </div>
       <Card title="How we decide what applies to you">
-        <p>Each document carries a rule based on your answers, such as your entity type, layer and activities. When the rule matches, the document shows as applying to you, with the reason. Your answers are used only to work out what applies to you.</p>
+        <p>Each document carries a rule based on your answers, such as your entity type, layer and activities. When the rule matches, the document shows as <strong>Applies to you</strong>, with the answers it matched. <strong>Partly applies</strong> means some of its chapters or duties have rules of their own that your answers don't match.</p>
+        <p>When the rule doesn't match, the document shows as <strong>Not matched by your answers: check</strong>. An answer, or the rule, may be wrong, so check RBI's page if you are unsure. Your answers stay in this browser and are used only to work out what applies to you.</p>
         <p>We count how many times each document is opened. The count doesn't include who opened it.</p>
       </Card>
     </>

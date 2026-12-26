@@ -17,6 +17,10 @@ export type DocumentSummary = {
   statusNote?: string;
   addressee?: string; line?: string; sourceUrl?: string; action?: string;
   deadline?: Deadline; applies: boolean; reason?: string;
+  /** How well your answers match its rule. Older servers send only `applies`. */
+  match?: Match;
+  /** The answers behind `match`, one line per question the rule reads. */
+  matchReasons?: MatchReason[];
   /** The regulator's list this document is catalogued from, e.g. "Regulation · Commercial Banks". */
   source?: string; sourceListUrl?: string;
   effectiveOn?: string;
@@ -29,6 +33,24 @@ export type DocumentSummary = {
   /** In force now or later; false for drafts and ended documents. */
   live: boolean;
 };
+
+export type Match = 'applies' | 'partly' | 'not_matched';
+/** One condition of a rule, worded for readers. */
+export type MatchReason = {
+  /** The rule attribute: "entityType", "layer", "activities"… */
+  attr: string;
+  /** The setup question's label: "Entity type", "What you do". */
+  question: string;
+  /** Your answer as a label; absent when not answered. */
+  yourAnswer?: string;
+  /** "One of: Middle Layer, Upper Layer", "Includes: Distribute insurance"… */
+  ruleNeeds: string;
+  met: boolean;
+  /** Whose rule it is; chapter and obligation rules only explain "partly". */
+  scope: 'document' | 'chapter' | 'obligation';
+};
+/** One answer a rule reads; `answer` absent when not answered. */
+export type ProfileAnswer = { attr: string; question: string; answer?: string };
 
 export type DueKind = 'fixed' | 'recurring' | 'event' | 'ongoing' | 'undated' | 'takes_effect';
 export type DueFrequency = 'daily' | 'weekly' | 'fortnightly' | 'monthly' | 'quarterly' | 'half_yearly' | 'annual';
@@ -102,8 +124,17 @@ export type SchemaField = {
 };
 export type AttributeSchema = { fields: SchemaField[] };
 
-export type EntityType = { code: string; name: string; description?: string; regulator: string; loaded: boolean; attributeSchema: AttributeSchema };
-export type Meta = { regulators: { code: string; name: string; website?: string }[]; entityTypes: EntityType[] };
+/** How much is written up for a type: edited by a person, AI only, or nothing loaded. */
+export type Coverage = 'edited' | 'ai_only' | 'none';
+export type EntityType = {
+  code: string; name: string; description?: string; regulator: string; loaded: boolean; attributeSchema: AttributeSchema;
+  coverage?: Coverage;
+};
+export type Meta = {
+  regulators: { code: string; name: string; website?: string }[]; entityTypes: EntityType[];
+  /** The latest date RBI's text was read, over all published documents. */
+  rbiTextReadOn?: string;
+};
 
 export type Paragraph = {
   no: string; heading?: string; text?: string; plain?: string; note?: string;
@@ -115,7 +146,8 @@ export type Link = {
   /** Computed label, as on DocumentSummary. */
   status: string; statusKind: StatusKind;
 };
-export type Comparison = { oldLabel: string; newLabel: string; line?: string; rows: { para: string; kind: string; oldText?: string; newText?: string; note?: string }[] };
+export type CompareRow = { para: string; kind: string; oldText?: string; newText?: string; note?: string };
+export type Comparison = { oldLabel: string; newLabel: string; line?: string; rows: CompareRow[] };
 
 export type DocumentDetail = {
   document: DocumentSummary; preamble?: string; summary: string[]; summaryKind?: string; todos: string[];
@@ -124,8 +156,72 @@ export type DocumentDetail = {
   whatChanged?: string; penaltyNotes?: PenaltyNote[]; aiModel?: string;
   /** Changes to the register this document caused, newest first. */
   changes: Change[];
+  /** When this document's text was read from RBI's page. */
+  textReadOn?: string;
 };
 
 export type SearchHit = { documentCode: string; documentTitle: string; para?: string; heading?: string; snippet: string; rank: number };
 
 export type Profile = Record<string, string | string[]> & { entityType?: string };
+
+/** A document an impact note's document changes, repeals or updates. */
+export type AmendedDocument = {
+  document: DocRef; type: string; status: string; statusKind: StatusKind;
+  relation: 'Changes' | 'Repeals' | 'Updates' | string;
+  /** Paragraph labels verbatim from the comparison; empty when none is stored. */
+  paragraphs: string[];
+};
+
+export type EffectiveDates = {
+  /** RBI's own wording. */
+  effective?: string; effectiveOn?: string; endedOn?: string;
+  /** Paragraphs whose date differs from the document's. */
+  paragraphs: { para: string; from: string }[];
+  takesEffect: { obligationCode: string; title: string; on?: string }[];
+};
+
+/** `attributed` false: the compared document is changed by several documents and this row can't be tied to this one. */
+export type TextChangeRow = CompareRow & { attributed: boolean };
+export type ComparedText = {
+  document: DocRef; oldLabel?: string; newLabel?: string; line?: string;
+  /** Who wrote the rows: editors paraphrase, so this is not RBI's verbatim text. */
+  sourceTag: SourceTag;
+  rows: TextChangeRow[];
+};
+export type TextChanges = { comparisons: ComparedText[]; reason?: string };
+
+export type ImpactObligation = {
+  obligation: Obligation;
+  /** The obligation's own rule against your answers; absent without a profile. */
+  appliesToYou?: boolean;
+  changedAt: string; effectiveFrom?: string;
+  fields?: Record<string, { old?: string; new?: string }>;
+};
+
+/** Our reading of the text, not RBI's: always tagged OUR_MAPPING. */
+export type ImpactSignal = {
+  found: boolean; tag: SourceTag;
+  basis: { code: string; title: string; para?: string; sourceTag: SourceTag; matched: string }[];
+};
+
+export type ImpactApplies = 'yes' | 'partly' | 'no';
+
+/** A one-page draft of what a notification changes, for printing. */
+export type ImpactNote = {
+  document: DocumentSummary;
+  department?: string; departmentCode?: string;
+  amends: AmendedDocument[];
+  effectiveDates: EffectiveDates;
+  /** Absent when no entity type is chosen. */
+  applies?: ImpactApplies;
+  matchReasons: MatchReason[];
+  answersUsed: ProfileAnswer[];
+  textChanges: TextChanges;
+  obligations: { added: ImpactObligation[]; changed: ImpactObligation[]; retired: ImpactObligation[] };
+  boardApproval: ImpactSignal;
+  reportingToRbi: ImpactSignal;
+  aiParts: boolean;
+  summary: string[]; summaryKind?: string; whatChanged?: string;
+  generatedOn: string; textReadOn?: string;
+  disclaimer: string;
+};

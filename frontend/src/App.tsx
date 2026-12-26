@@ -3,6 +3,7 @@ import { AppShell } from './components/layout/AppShell';
 import { useProfile } from './features/profile/profile';
 import { DocumentsPage } from './pages/DocumentsPage';
 import { HelpPage } from './pages/HelpPage';
+import { ImpactNotePage } from './pages/ImpactNotePage';
 import { ObligationsPage } from './pages/ObligationsPage';
 import { OverviewPage } from './pages/OverviewPage';
 import { PenaltiesPage } from './pages/PenaltiesPage';
@@ -29,6 +30,7 @@ export function App() {
         <Route path="overview" element={<OverviewPage />} />
         <Route path="documents" element={<DocumentsPage />} />
         <Route path="documents/:code" element={<ReaderPage />} />
+        <Route path="documents/:code/impact" element={<ImpactNotePage />} />
         <Route path="obligations" element={<ObligationsPage />} />
         <Route path="penalties" element={<PenaltiesPage />} />
         <Route path="search" element={<SearchPage />} />

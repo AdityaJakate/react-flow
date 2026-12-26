@@ -3,6 +3,7 @@ import { NavLink, Outlet, useNavigate } from 'react-router-dom';
 import { useQuery } from '@tanstack/react-query';
 import { api } from '../../api/client';
 import { useProfile } from '../../features/profile/profile';
+import { IndependenceLine } from '../IndependenceLine';
 import { Icon, type IconName } from '../ui';
 
 const NAV: { to: string; label: string; icon: IconName }[] = [
@@ -77,9 +78,7 @@ export function AppShell() {
           <div className="top-tools">{tools}</div>
         </header>
         <main className="content"><Outlet /></main>
-        <footer className="foot">
-          Built from public RBI pages. Always check the text on <a href="https://www.rbi.org.in" target="_blank" rel="noopener noreferrer">rbi.org.in</a> before acting. Summaries are plain-language aids, not legal advice.
-        </footer>
+        <footer className="foot"><IndependenceLine readOn={meta.data?.rbiTextReadOn} /></footer>
       </div>
     </div>
   );
