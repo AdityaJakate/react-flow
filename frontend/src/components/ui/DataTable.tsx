@@ -23,15 +23,26 @@ export type DataTableProps<T> = {
   pageSize?: number;
   initialSort?: { key: string; dir: 'asc' | 'desc' };
   toolbar?: ReactNode;
+  /** A line under the toolbar that explains something about the rows. */
+  notice?: ReactNode;
   emptyText?: ReactNode;
   onRowClick?: (row: T) => void;
   rowClassName?: (row: T) => string | undefined;
   caption?: string;
+  /** Extra class on the table's wrapper, for page-specific layout. */
+  className?: string;
 };
 
-/** Generic sortable, searchable, paginated table used by every list in the app. */
+/** Clicks on these inside a row do their own job and don't also open the row. */
+const INTERACTIVE = 'a, button, input, select, textarea, label';
+
+/**
+ * Generic sortable, searchable, paginated table used by every list in the app.
+ * With onRowClick, a mouse click anywhere on the row opens it; for keyboards and screen readers,
+ * put a real button or link in the title cell (TextButton) that does the same.
+ */
 export function DataTable<T>({ rows, columns, rowKey, searchText, searchPlaceholder = 'Search', pageSize = 10, initialSort,
-                               toolbar, emptyText = 'Nothing to show.', onRowClick, rowClassName, caption }: DataTableProps<T>) {
+                               toolbar, notice, emptyText = 'Nothing to show.', onRowClick, rowClassName, caption, className }: DataTableProps<T>) {
   const [q, setQ] = useState('');
   const [sort, setSort] = useState(initialSort);
   const [page, setPage] = useState(0);
@@ -64,7 +75,7 @@ export function DataTable<T>({ rows, columns, rowKey, searchText, searchPlacehol
   };
 
   return (
-    <div className="dt">
+    <div className={['dt', className].filter(Boolean).join(' ')}>
       {(searchText || toolbar) && (
         <div className="dt-toolbar">
           {searchText && (
@@ -76,6 +87,7 @@ export function DataTable<T>({ rows, columns, rowKey, searchText, searchPlacehol
           {toolbar && <div className="dt-tools">{toolbar}</div>}
         </div>
       )}
+      {notice && <div className="dt-notice">{notice}</div>}
       <div className="dt-scroll">
         <table>
           {caption && <caption className="sr-only">{caption}</caption>}
@@ -103,8 +115,7 @@ export function DataTable<T>({ rows, columns, rowKey, searchText, searchPlacehol
             )}
             {shown.map((r) => (
               <tr key={rowKey(r)} className={[onRowClick ? 'is-clickable' : '', rowClassName?.(r) ?? ''].join(' ').trim() || undefined}
-                  onClick={onRowClick ? () => onRowClick(r) : undefined} tabIndex={onRowClick ? 0 : undefined}
-                  onKeyDown={onRowClick ? (e) => { if (e.key === 'Enter' && e.target === e.currentTarget) { e.preventDefault(); onRowClick(r); } } : undefined}>
+                  onClick={onRowClick ? (e) => { if (!(e.target as HTMLElement).closest(INTERACTIVE)) onRowClick(r); } : undefined}>
                 {columns.map((c) => (
                   <td key={c.key} data-label={c.header} className={[c.align && `is-${c.align}`, c.narrow && `dt-${c.narrow}`].filter(Boolean).join(' ') || undefined}>{c.render(r)}</td>
                 ))}

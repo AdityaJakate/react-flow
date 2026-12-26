@@ -1,18 +1,84 @@
 export type Deadline = { on: string; what: string };
 
+/** The document's status, worked out from its dates by the server. */
+export type StatusKind = 'ISSUED' | 'IN_FORCE_FROM' | 'IN_FORCE' | 'PARTLY_IN_FORCE' | 'AMENDED'
+  | 'SUPERSEDED' | 'REPEALED' | 'WITHDRAWN' | 'DRAFT';
+
+export type DocRef = { code: string; title: string; issuedOn: string };
+
 export type DocumentSummary = {
   code: string; type: string; title: string; shortTitle?: string; refNo?: string; issuedOn: string;
-  effective?: string; status?: string; addressee?: string; line?: string; sourceUrl?: string; action?: string;
+  /** RBI's own wording for when it takes effect. */
+  effective?: string;
+  /** The computed label, e.g. "In force", "In force from 1 Jan 2027", "Withdrawn". */
+  status: string;
+  statusKind: StatusKind;
+  /** The editors' free-text note that used to be the status. */
+  statusNote?: string;
+  addressee?: string; line?: string; sourceUrl?: string; action?: string;
   deadline?: Deadline; applies: boolean; reason?: string;
   /** The regulator's list this document is catalogued from, e.g. "Regulation · Commercial Banks". */
   source?: string; sourceListUrl?: string;
+  effectiveOn?: string;
+  /** May be missing when the end is known but not its date, or in the future for a document still in force. */
+  endedOn?: string;
+  endedBy?: DocRef;
+  endedNote?: string;
+  endedSourceUrl?: string;
+  updatedAsOn?: string;
+  /** In force now or later; false for drafts and ended documents. */
+  live: boolean;
 };
+
+export type DueKind = 'fixed' | 'recurring' | 'event' | 'ongoing' | 'undated' | 'takes_effect';
+export type DueFrequency = 'daily' | 'weekly' | 'fortnightly' | 'monthly' | 'quarterly' | 'half_yearly' | 'annual';
+
+/** When a duty is due, read from RBI's wording. */
+export type DueRule = {
+  kind: DueKind;
+  frequency?: DueFrequency;
+  /** Only for calendar days or weeks. */
+  withinDays?: number;
+  /** What starts the clock ("classification"), or the whole wording ("At sanction"). */
+  event?: string;
+  dueOn?: string;
+  effectiveFrom?: string;
+  /** "March 31" from "as on March 31": a text, not a date. */
+  referenceDate?: string;
+  /** The wording as written. */
+  text?: string;
+  /** First cited paragraph. */
+  para?: string;
+};
+
+export type SourceKind = 'RBI_TEXT' | 'AI_UNCHECKED' | 'REVIEWED' | 'OUR_MAPPING';
+/** Who wrote a piece of text and whether a person has checked it. REVIEWED with no reviewedBy means an editor. */
+export type SourceTag = { kind: SourceKind; reviewedBy?: string; reviewedAt?: string };
 
 export type Obligation = {
   code: string; documentCode: string; documentTitle: string; para?: string; title: string; plain?: string;
-  quote?: string; steps: string[]; priority: 'High' | 'Medium' | 'Low' | string; dueOn?: string;
+  /** RBI's own words. Only sent once checked against the stored text. */
+  quote?: string;
+  steps: string[]; priority: 'High' | 'Medium' | 'Low' | string; dueOn?: string;
   /** "ai" when the AI read it from the text, "editor" when a person wrote it. */
   source?: string;
+  /** Its document is in force (now or later) and the duty hasn't been dropped. */
+  live: boolean;
+  sourceTag: SourceTag;
+  quoteTag?: 'RBI_TEXT';
+  due?: DueRule;
+  retiredAt?: string;
+};
+
+/** A date when rules take effect, kept apart from the register. Document events have no obligationCode. */
+export type TakesEffectEvent = { documentCode: string; documentTitle: string; obligationCode?: string; title: string; on?: string };
+
+export type ChangeKind = 'added' | 'changed' | 'retired' | 'reviewed';
+export type Change = {
+  obligationCode: string; obligationTitle: string; kind: ChangeKind;
+  effectiveFrom?: string; changedAt: string;
+  /** Only for "changed"; keys among title, plain, quote, para, due. */
+  fields?: Record<string, { old?: string; new?: string }>;
 };
 
 export type PenaltyNote = { text: string; paras: string[] };
@@ -25,6 +91,8 @@ export type Penalty = {
 export type View = {
   entityType?: string; entityTypeName?: string; loaded: boolean;
   documents: DocumentSummary[]; obligations: Obligation[]; penalties: Penalty[];
+  /** Takes-effect dates, sorted by date, past ones included. */
+  events: TakesEffectEvent[];
 };
 
 export type FieldOption = string | { value: string; label: string };
@@ -42,7 +110,11 @@ export type Paragraph = {
   history?: { what: string; when: string }[]; refs?: string[]; changeLabel?: string;
 };
 export type Chapter = { code: string; name: string; ruleLabel?: string; paragraphs: Paragraph[] };
-export type Link = { relation: string; direction: 'in' | 'out'; code: string; type: string; title: string; issuedOn: string; status?: string };
+export type Link = {
+  relation: string; direction: 'in' | 'out'; code: string; type: string; title: string; issuedOn: string;
+  /** Computed label, as on DocumentSummary. */
+  status: string; statusKind: StatusKind;
+};
 export type Comparison = { oldLabel: string; newLabel: string; line?: string; rows: { para: string; kind: string; oldText?: string; newText?: string; note?: string }[] };
 
 export type DocumentDetail = {
@@ -50,6 +122,8 @@ export type DocumentDetail = {
   versions: { label: string; dated: string; note?: string; current: boolean }[];
   chapters: Chapter[]; links: Link[]; comparison?: Comparison; obligations: Obligation[]; penalties: Penalty[];
   whatChanged?: string; penaltyNotes?: PenaltyNote[]; aiModel?: string;
+  /** Changes to the register this document caused, newest first. */
+  changes: Change[];
 };
 
 export type SearchHit = { documentCode: string; documentTitle: string; para?: string; heading?: string; snippet: string; rank: number };

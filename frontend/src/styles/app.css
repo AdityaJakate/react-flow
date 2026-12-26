@@ -97,11 +97,22 @@ button.stat { cursor: pointer; } button.stat:hover { border-color: var(--brand);
 .badge-blue { background: var(--brand-soft); color: var(--brand); } .badge-green { background: var(--green-soft); color: var(--green); }
 .badge-amber { background: var(--amber-soft); color: var(--amber); } .badge-red { background: var(--red-soft); color: var(--red); }
 .badge-purple { background: var(--purple-soft); color: var(--purple); }
+.badge-ai { background: var(--ai-soft); color: var(--ai); border-color: currentColor; }
+.badge-dashed { border: 1px dashed currentColor; } /* no person has checked it; the words always say so too */
+.badge-pill { border-radius: 999px; gap: 4px; white-space: normal; }
+.badge-pill svg { flex: none; }
+.badge-outline { background: var(--surface); border-color: var(--border-strong); }
 .badges { display: flex; gap: 8px; flex-wrap: wrap; margin: 12px 0; }
 .date-pill { flex: none; width: 108px; text-align: center; background: var(--amber-soft); color: var(--amber); border-radius: var(--radius); padding: 6px 4px; font-size: 14px; font-weight: 600; line-height: 1.4; }
 .date-pill small { display: block; font-size: 12.5px; font-weight: 500; }
 
+/* A button that reads as a link */
+.text-btn { background: none; border: 0; padding: 0; font: inherit; color: var(--brand); cursor: pointer; text-align: left; }
+.text-btn:hover { text-decoration: underline; }
+.text-btn.cell-title { color: var(--text); } .text-btn.cell-title:hover { color: var(--brand); }
+
 /* Tabs, segmented, toggle */
+.tabs-bar { display: flex; align-items: center; gap: 8px; } .tabs-bar > .tabs { flex: 1; }
 .tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--border); }
 .tab { display: inline-flex; align-items: center; gap: 7px; background: none; border: 0; border-bottom: 2px solid transparent; margin-bottom: -1px; padding: 12px 14px; cursor: pointer; color: var(--text-2); font-weight: 500; white-space: nowrap; }
 .tab:hover { color: var(--text); }
@@ -136,13 +147,13 @@ button.stat { cursor: pointer; } button.stat:hover { border-color: var(--brand);
 .dt-toolbar .search-box { flex: 0 1 380px; }
 .dt-tools { margin-left: auto; display: flex; gap: 10px; align-items: center; }
 .dt-scroll { overflow-x: auto; }
+.dt-notice { padding: 10px 20px; border-bottom: 1px solid var(--border); }
 .dt table { width: 100%; border-collapse: collapse; }
 .dt th { text-align: left; font-weight: 600; font-size: 13px; color: var(--text-2); text-transform: uppercase; letter-spacing: .04em; padding: 10px 14px; background: var(--surface-2); border-bottom: 1px solid var(--border); white-space: nowrap; }
 .dt td { padding: 14px; border-bottom: 1px solid var(--border); vertical-align: middle; font-variant-numeric: tabular-nums; }
 .dt th:first-child, .dt td:first-child { padding-left: 20px; } .dt th:last-child, .dt td:last-child { padding-right: 20px; }
 .dt .is-right { text-align: right; } .dt .is-center { text-align: center; }
 .dt tr.is-clickable { cursor: pointer; } .dt tbody tr:hover td { background: var(--surface-2); }
-.dt tr.is-clickable:focus-visible { outline-offset: -2px; }
 .th-sort { background: none; border: 0; padding: 0; cursor: pointer; font: inherit; color: inherit; text-transform: inherit; letter-spacing: inherit; display: inline-flex; gap: 6px; align-items: center; }
 .th-sort:hover { color: var(--text); } .th-sort.is-active { color: var(--brand); }
 .sort-arrow { font-size: 12px; }
@@ -166,6 +177,19 @@ button.stat { cursor: pointer; } button.stat:hover { border-color: var(--brand);
 .row-title { font-weight: 600; } .row-line { color: var(--text-2); margin-top: 2px; }
 .row-meta { font-size: 14px; color: var(--muted); display: flex; gap: 4px 10px; align-items: center; flex-wrap: wrap; }
 .row-title + .row-meta, .row-meta + .row-title { margin-top: 6px; }
+.clamp-2 { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; margin-top: 4px; }
+
+/* Trust: status, where a text came from, when a duty is due */
+.trail { margin-top: 6px; } .trail a { color: var(--brand); }
+.due { display: inline-flex; flex-direction: column; align-items: flex-start; gap: 2px; }
+.ob-meta { margin-bottom: 12px; }
+.quote-head { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.card-body > .quote-head { margin: 16px 0 8px; }
+.list-bar { display: flex; align-items: center; justify-content: space-between; gap: 8px 16px; flex-wrap: wrap; }
+.card-note > :not(:empty) { margin: 12px 20px; }
+.hidden-count:empty { margin: 0; }
+.register-note { margin: -8px 0 16px; }
+.print-only { display: none; }
 
 /* Banners, states */
 .banner { background: var(--amber-soft); color: var(--amber); border-radius: var(--radius); padding: 12px 16px; margin-bottom: 16px; }
@@ -326,6 +350,17 @@ mark { background: var(--amber-soft); color: inherit; padding: 0 2px; border-rad
   .compare tr { display: grid; grid-template-columns: auto 1fr; gap: 8px; padding: 14px 16px; border-bottom: 1px solid var(--border); } .compare tr:last-child { border-bottom: 0; }
   .compare td { display: block; border: 0; padding: 0; font-weight: 600; }
   .compare .old, .compare .new { grid-column: 1 / -1; padding: 10px 12px; border-radius: var(--radius); font-weight: 400; } .compare .kind-same .old, .compare .kind-same .new { padding: 0; }
+  .dt-register td.dt-full { order: 1; } /* source and due side by side, then where it comes from */
   .compare [data-label]::before { content: attr(data-label); display: block; font-size: 12px; font-weight: 600; color: var(--text-2); }
 }
 @media (prefers-reduced-motion: reduce) { *, .spinner { transition: none !important; animation-duration: 2s !important; } }
+
+/* Paper: no menus or controls, and never a duty that AI wrote and no person has checked. */
+@media print {
+  .shell, .main { display: block; height: auto; }
+  .content { overflow: visible; padding: 0; }
+  .rail, .topbar, .dt-toolbar, .dt-foot, .toggle, .panel, .panel-backdrop, .tabs, .hidden-count, .page-actions, .reader-head > .btn { display: none !important; }
+  .is-ai-unchecked { display: none !important; }
+  .print-only { display: block; }
+  .card { box-shadow: none; } .stack > .card { break-inside: avoid; }
+}
