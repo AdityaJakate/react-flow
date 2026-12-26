@@ -23,6 +23,7 @@ import org.springframework.security.web.csrf.CsrfTokenRequestAttributeHandler;
 /** Visitors read everything without an account. Only editors sign in, for /api/admin. */
 @Configuration
 public class SecurityConfig {
+    static final String ONE_CLICK_UNSUBSCRIBE = "/api/digest/unsubscribe";
 
     @Bean
     PasswordEncoder passwordEncoder() { return new BCryptPasswordEncoder(); }
@@ -49,12 +50,15 @@ public class SecurityConfig {
     SecurityFilterChain filterChain(HttpSecurity http, SecurityContextRepository repo) throws Exception {
         http
             .csrf(c -> c.csrfTokenRepository(CookieCsrfTokenRepository.withHttpOnlyFalse())
-                        .csrfTokenRequestHandler(new CsrfTokenRequestAttributeHandler()))
+                        .csrfTokenRequestHandler(new CsrfTokenRequestAttributeHandler())
+                        // RFC 8058 one-click unsubscribe: mail apps post without cookies. The link's own token is the proof.
+                        .ignoringRequestMatchers(ONE_CLICK_UNSUBSCRIBE))
             .securityContext(s -> s.securityContextRepository(repo))
             .authorizeHttpRequests(a -> a
                 .requestMatchers("/api/admin/**").authenticated()
                 .requestMatchers(HttpMethod.GET, "/api/**", "/actuator/health").permitAll()
-                .requestMatchers(HttpMethod.POST, "/api/auth/login", "/api/auth/logout", "/api/activity").permitAll()
+                .requestMatchers(HttpMethod.POST, "/api/auth/login", "/api/auth/logout", "/api/activity",
+                        "/api/digest/subscribe", ONE_CLICK_UNSUBSCRIBE, "/api/reports").permitAll()
                 .requestMatchers("/error").permitAll()
                 .anyRequest().denyAll())
             .exceptionHandling(e -> e.authenticationEntryPoint(new HttpStatusEntryPoint(HttpStatus.UNAUTHORIZED)))

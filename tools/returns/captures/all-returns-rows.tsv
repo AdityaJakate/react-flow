@@ -1,0 +1,233 @@
+sno	name	frequency	department	filer	mode
+1	PD's call money transactions with commercial banks (Return from PDs)	Fortnightly	DEPR	Primary Dealers	CIMS
+2	Returns from AIFIs	Fortnightly	DEPR	SIDBI, NABARD, NHB, EXIM BANK, NABFID	CIMS
+3	Form TC	Monthly	DEPR	ADs	Digital
+4	Yen holdings of Government of India	Monthly	DEPR	AD Category - I Banks & Authorised Banks	CIMS
+5	Cards Statistics	Monthly	DPSS	SCBs (including RRBs), UCBs, StCBs, DCCBs, Payment Banks and Small Finance Banks	Digital
+6	WLA Statistics	Monthly	DPSS	WLA Operator	CIMS
+7	Prepaid Payment Instrument (PPI) Statistics	Monthly	DPSS	SCBs (including RRBs), UCBs, StCBs, DCCBs, Payment Banks and Small Finance Banks and non-bank entities authorised to issue pre-paid payment instruments in India	CIMS
+8	PPI customer grievances	Quarterly	DPSS	SCBs (including RRBs), UCBs, StCBs, DCCBs, Payment Banks and Small Finance Banks and non-bank entities authorised to issue pre-paid payment instruments in India	CIMS
+9	Mobile Banking Transactions	Monthly	DPSS	SCBs (including RRBs), UCBs, StCBs, DCCBs, Payment Banks and Small Finance Banks who have been permitted to provide Mobile Banking services in India	CIMS
+10	Basic Statistical Return - 1 (BSR1)	Quarterly for non-RRBs / Annual for RRBs	DSIM	Quarterly-SCBs (excluding RRBs), Annual-SCBs (including RRBs)	CIMS
+11	Basic Statistical Return - 2 (BSR2)	Quarterly for non-RRBs / Annual for RRBs	DSIM	Quarterly-SCBs (excluding RRBs), Annual-SCBs (including RRBs)	CIMS
+12	IBS return	Quarterly	DSIM	Banks which are engaged in international transactions	CIMS
+13	NRD-CSR	Monthly	DSIM	All Banks Authorised to deal in Foreign Exchange	CIMS
+14	Form ECB 1	Before drawdown of ECB.	FED	Borrower through the designated AD Category-I Bank	Digital
+15	Revised Form ECB 1	Within 7 calendar days from the end of month in which changes to ECB parameters was given effect.	FED	Borrower through the designated AD Category-I Bank	Digital
+16	Form ECB 2	Within 7 calendar days from the end of month in which the proceeds were received or debt servicing was undertaken.	FED	Borrower through the designated AD Category-I Bank	Digital
+17	FETERS (R-return)	Fortnightly	DSIM	AD Category - I Banks and IFSC Banking Units (IBUs)**	BoP/ FETERS
+18	BAL statement	Fortnightly	DSIM	AD Category - I Banks and IBUs**	BoP/ FETERS
+19	FLA - Return	Annual	DSIM	All India resident companies which have outstanding FDI and/ or ODI in their balance sheet as the end of the latest financial year.	FLAIR
+20	PIP (formerly CPIS) - Survey Schedule	Half yearly: end-Mar and end-Sep	DSIM	Banks having portfolio investment abroad are required to participate in CPIS for end-Mar and end-Sep round. Mutual fund companies, insurance companies, non-financial companies and other financial companies (including non-banking financial companies) are required to participate in CPIS for end-Sep round.	CIMS
+21	FLA MF - Survey Schedule	Annual	DSIM	All India Resident Mutual Fund Companies which held/acquired foreign assets and/or liabilities as on the end of latest financial year.	SMS
+22	ITES - Survey Schedule	Annual	DSIM	All software / IT / BPO Companies in India	SMS
+23	ITBS - Survey Schedule	Annual	DSIM	All Indian Banks operating abroad and Foreign Banks operating in India	SMS
+24	FCS - Survey Schedule	Biennial	DSIM	All Indian Companies having technical collaboration with foreign entity	SMS
+25	Banking service price index	Quarterly	DSIM	Select SCBs (including SFBs, RRBs and Foreign Banks) and UCBs	CIMS
+26	FII Weekly	Weekly	FED	AD Category - I Banks	CIMS
+27	Details of remittances made by NRO account	Monthly	FED	AD Category - I Banks	CIMS
+28	FLM-8 (Sale and purchase of foreign currency notes)	Monthly	FED	FFMCs/non-bank ADs Category-II	AP-Connect
+29	LEC-FII and LEC-Individual Foreign Investor-IFI	Daily	FED	AD Category - I Banks	Digital
+30	Remittances under RDA (E-statement)	Quarterly	FED	AD Category - I Banks	CIMS
+31	Quantum of remittance received under MTSS	Quarterly	FED	Indian Agents under Money Transfer Service Scheme	CIMS
+32	Issuance of guarantee for Trade Credit	Quarterly	FED	AD Category - I Banks	CIMS
+33	Import of gold by EOUs, units in SEZ/EPZ and nominated agencies	Monthly/ Half Yearly	FED	AD Category - I Banks	CIMS
+34	LO/BO/PO opened and closed during the month	Monthly	FED	AD Category - I Banks	CIMS
+35	KCC	Quarterly	FIDD	All Scheduled Commerical Banks (including Small Finance Banks and excluding Regional Rural Banks)	CIMS
+36	DAY-NRLM	Quarterly	FIDD	Public Sector Banks, Private Sector Banks (including Small Finance Banks).	CIMS
+37	Collateral free loans	Quarterly	FIDD	Public Sector Banks, Private Sector Banks and Foreign Banks	CIMS
+38	Credit to Women	Quarterly	FIDD	Public Sector Banks	CIMS
+39	Priority Sector Advances–Quarterly (QPSA)	Quarterly	FIDD	All Commercial Banks including Regional Rural Banks, Small Finance Banks, Local Area Banks and Primary (Urban) Co-operative Banks other than Salary Earners’ Banks	CIMS
+40	Priority Sector Advances– Annual (APSA)	Annual	FIDD	All Commercial Banks including Regional Rural Banks, Small Finance Banks, Local Area Banks and Primary (Urban) Co-operative Banks other than Salary Earners’ Banks	CIMS
+41	Credit to Minority Community	Half yearly March/Sept	FIDD	All Scheduled Commercial Banks (excluding RRBs and Foreign Banks with less than 20 branches)	CIMS
+42	DRI Advances	Annual	FIDD	Indian Scheduled Commercial Banks (Excluding RRBs)	CIMS
+43	Framework for Revival and Rehabilitation of Micro, Small and Medium Enterprises (MSMEs)	Half yearly (March-Sept)	FIDD	Scheduled Commercial Banks (SCBs)	CIMS
+44	G-Sec ownership pattern	Quarterly	IDMD	Custodians like Banks/PDs/CCIL/Depositories	CIMS
+45	PDR I	Fortnightly	IDMD	7 Standalone Primary Dealers	CIMS
+46	PDR II	Monthly	IDMD	7 Standalone Primary Dealers and 14 Bank Primary Dealers	CIMS
+47	PDR III	Quarterly	DoS	7 Standalone Primary Dealers	CIMS
+48	PDR IV	Quarterly	DoS	7 Standalone Primary Dealers	CIMS
+49	Stress Test	Monthly	DoS	7 Standalone Primary Dealers	CIMS
+50	IRS Test	Monthly	DoS	7 Standalone Primary Dealers	CIMS
+51	Form X -Asset & Liability of RRBs	31 March yearly	DSIM	RRBs	CIMS
+52	Reporting of capital issuances and Equity Capital (Qualified Institutional Placements-QIP, Preferential issue to Promoters, GDR issue) together with copy of document Details of issue of shares and aggregate shareholding	Within 1 week from date of issue As and when shares are issued by Banks	DoR DoR	All Commercial Banks (Excluding Local Area Banks and RRBs) and AIFIs All banking companies (as defined under clause (c) of Section 5 of Banking Regulation Act, 1949), SFBs, PBs and LABs	Hardcopy Digital
+53	Payment of dividend	Within a fortnight after declaration of dividend	DoR	SCBs (excluding RRBs), SFBs, PBs, LABs	CIMS
+54	Form VIII (Sec. 24 of the BR Act, 1949)	Monthly	DoR	Commercial Banks	CIMS
+55	Form IX (Sec. 26 of the BR Act, 1949)	Annual	DoR	Commercial Banks	CIMS
+56	Form-A (Sec.42, RBI Act, 1934)	Fortnightly	DoR	SCBs	CIMS
+57	Balance Sheet of SCBs (Sec. 31 of the BR Act, 1949)	Yearly	DoR	SCBs (excluding RRBs)	CIMS
+58	Form-X – statement of assets and liabilities	Monthly	DSIM	SCBs (excluding RRBs)	CIMS
+59	Copy of Annual Report with audited Statements of accounts	30 June yearly	DoR	Local Area Banks	Hardcopy
+60	RBI note refund rules - statement of defective notes adjudicated at all chest branches	Monthly	DCM	All chest branches	Digital
+61	Particulars of Forged Note Vigilance Cell (FNVC) To RBI	Annually (by 15th of April), As and when (any changes in particulars of FNV Cell)	DCM	All Banks	CIMS
+62	Monthly Report to RBI Issue Offices on Counterfeit Notes	Monthly (by 7th of the following month)	DCM	All Banks	CIMS
+63	Report on activities of FNV Cell - Half Year ended March / September	Half Year ended March / September	DCM	All Banks	CIMS
+64	Form I (SLR of StCB/DCCBs)	Monthly	DoR	StCBs, DCCBs	CIMS
+65	Form II (Unsecured loans and advances)	Monthly	DoR	StCBs, DCCBs	CIMS
+66	Form VIII (unclaimed deposits)	Dec. 31	DoR	StCBs, DCCBs	CIMS
+67	Sectorial Deposits (Deposits held with StCB/DCCBs)	Half yearly June/Dec.	DoR	StCBs, DCCBs	CIMS
+68	Form B (CRR of StCBs)	Fortnightly	DoR	StCBs	CIMS
+69	Form IX (Assets liability of co-operative banks)	Monthly	DoR	StCBs, DCCBs	CIMS
+70	Form - B	Fortnightly	DoS	Scheduled UCBs	CIMS
+71	Form - I	Monthly	DoS	All UCBs	CIMS
+72	Return on Assets and Liabilities (RAL)	Quarterly	DoS	All UCBs	CIMS
+73	Return on Earnings (ROE)	Quarterly	DoS	All UCBs	CIMS
+74	Return on Connected Lending (RCL)	Quarterly	DoS	All UCBs	
+75	Return on Capital Position (RCP)	Quarterly	DoS	All UCBs	
+76	Return on Bank Profile (RBP)	Yearly	DoS	All UCBs	CIMS
+77	Form - IX	Monthly	DoS	All UCBs	CIMS
+78	Return on Priority Sector Advances (PSA)	Quarterly/ Yearly	DoS	All UCBs except salary earners UCBs	CIMS
+79	Form - VIII	Yearly	DoS	All UCBs	CIMS
+80	Advances/Investments	Quarterly	DoS	All UCBs	CIMS
+81	Advances/Investments	Quarterly	DoS	All UCBs	CIMS
+82	Advances/Investments	Quarterly	DoS	All UCBs	CIMS
+83	Form - II	Monthly	DoS	All UCBs	CIMS
+84	Foreign Exchange Turnover (FTD)	Daily	FMRD	Authorised Dealer Category-I Banks and Standalone Primary Dealers authorised as Authorised Dealer Category-III	CIMS
+85	Gaps, Position, and Cash Balances (GPB)	Daily	FMRD	Authorised Dealer Category-I Banks and Standalone Primary Dealers authorised as Authorised Dealer Category-III	CIMS
+86	Exposure in Foreign Exchange and Amount of Exposure Hedged	Quarterly	FMRD	Authorised Dealer Category-I Banks and Standalone Primary Dealers authorised as Authorised Dealer Category-III	CIMS
+87	FCY-Rupee Option Transactions	Weekly	FMRD	Authorised Dealer Category-I Banks and Standalone Primary Dealers authorised as Authorised Dealer Category-III	CIMS
+88	Outstanding Foreign Currency Borrowings (OFCB)	Monthly	FMRD	Authorised Dealer Category-I Banks and Standalone Primary Dealers authorised as Authorised Dealer Category-III	CIMS
+89	Holding of Foreign Currencies	Fortnightly	FMRD	Authorised Dealer Category - I Banks	BoP
+90	Suspicious Transactions undertaken by Non-Resident Importer/Exporter	Quarterly	FMRD	Authorised Dealer Category-I Banks and Standalone Primary Dealers authorised as Authorised Dealer Category-III	CIMS
+91	Return on Asset Liability and Off-Balance Sheet Exposures (ALE)	Monthly and Quaterly - SCBs (excluding RRBs and Payment Banks) Quaterly - LABs	DoS	All SCBs (excluding RRBs and Payment Banks) and LABs	CIMS
+92	Return on Assets, Liabilities and Exposure-PBs	Monthly	DoS	All PBs	CIMS
+93	Return on Capital Adequacy - Basel-I (RCA-1)	Quarterly	DoS	All LABs, SFBs and PBs	CIMS
+94	Return on Capital Adequacy-III (RCA - III)	Quarterly	DoS	All SCBs [excluding SFBs and PBs]	CIMS
+95	Return on Operating Results (ROR)	Quarterly	DoS	All SCBs (excluding RRBs and Payment Banks) and LABs	CIMS
+96	Return on Operating Results (ROR) - PBs	Quarterly	DoS	All PBs	CIMS
+97	Return on Asset Quality (RAQ)	Monthly / Quarterly	DoS	Monthly [Section - 9 only by all SCBs except SFBs and PBs]/Quarterly [all CBs except PBs]	CIMS
+98	Return on Ownership and Control (ROC)	Half-yearly	DoS	All CBs except FBs	CIMS
+99	Risk Based Supervision Return (RBS)	Quarterly	DoS	All SCBs (excluding SFBs, Payment Banks and RRBs) and LABs	CIMS
+100	Liquidity Return (LR)	Fortnightly - SCBs (excluding SFBs, PBs and RRBs) Monthly and Quaterly - SCBs (excluding RRBs)	DoS	All SCBs (excluding RRBs) and Non-Scheduled PBs	CIMS
+101	Return on Interest Rate Sensitivity- (IRS)- Traditional Gap & Duration Gap	Monthly	DoS	All SCBs (excluding RRBs) and Non Scheduled PBs	CIMS
+102	Balance Sheet Analysis (BSA)	Yearly	DoS	All SCBs (excluding RRBs), Non-Scheduled PBs and LABs	CIMS
+103	Return on Large Credits (RLC)	Quarterly	DoS	All SCBs (excluding RRBs), Non-Scheduled PBs and LABs	CIMS
+104	Central Repository of Information on Large Credits (CRILC) – Main	Monthly	DoS	All SCBs (excluding PBs and RRBs), LABs and AIFIs	CIMS
+105	Return on RFA Borrowers	As and when basis	DoS	All SCBs (excluding PBs and RRBs), LABs and AIFIs	CIMS
+106	Return on Subsidiaries/JV/Associates (RoS)	Half-yearly	DoS	All SCBs (excluding PBs and RRBs), Where applicable	CIMS
+107	Consolidated Prudential Return (CPR)	Half-yearly	DoS	All SCBs (excluding PBs and RRBs), Where applicable	CIMS
+108	Return on Asset Liability and Off-Balance Sheet Exposures (ALO)	Quarterly	DoS	All SCBs (excluding PBs,RRBs, FBs) having overseas operations	CIMS
+109	Return on Large Exposures (RLE)	Quarterly	DoS	All SCBs (excluding PBs,RRBs, FBs) having overseas operations	CIMS
+110	Return on Country Exposures and Maturity (CEM)	Quarterly	DoS	All SCBs (excluding PBs,RRBs, FBs) having overseas operations	CIMS
+111	Return on Profitability (ROP)	Quarterly	DoS	All SCBs (excluding PBs,RRBs, FBs) having overseas operations	CIMS
+112	Report on Asset Liability and off-Balance Sheet Exposures (ALE-FI)	Quarterly	DoS	AIFIs	CIMS
+113	Return on Capital Adequacy - Basel-I - (RCA-1)	Quarterly	DoS	AIFIs	CIMS
+114	Return on Operating Results (ROR-FI)	Quarterly	DoS	AIFIs	CIMS
+115	Return on Asset Quality (RAQ-FI)	Quarterly	DoS	AIFIs	CIMS
+116	Return on Large Credits (RLC-FI)	Quarterly	DoS	AIFIs	CIMS
+117	Return on Ownership and Control (ROC-FI)	Quarterly	DoS	AIFIs	CIMS
+118	Return on Connected Lending Financial Institutions Division (RCL)	Quarterly	DoS	AIFIs	CIMS
+119	Equity Investment in Capital Market	Weekly	DoS	AXIS Bank, Bank of Baroda, Bank of India, Canara Bank, HDFC Bank, ICICI Bank, Indian Overseas Bank, J&K Bank, Punjab National Bank, State Bank of India, Union Bank of India only	CIMS
+120	Leverage Ratio Statement (LRS)	Quarterly	DoS	All CBs excluding LABs	CIMS
+121	Basel Liquidity Returns (BLR)	Monthly/Quarterly	DoS	All SCBs (excluding PBs and RRBs)	CIMS
+122	Fraud Monitoring Return (FMR)	As and when	DoS	All SCBs (excluding RRBs),LABs and AIFIs	CIMS
+123	Fraud Update Application (FUA)	As and when	DoS	All SCBs (excluding RRBs),LABs and AIFIs	CIMS
+124	FMR-4 Return on Robbery, Burglaries and Theft etc. (RBR)	Quarterly	DoS	All SCBs (excluding RRBs),LABs and AIFIs	CIMS
+125	Vigilance Monitoring Return -VMR 1	Quarterly	DoS	All PSBs and AIFIs	CIMS
+126	Vigilance Monitoring Return VMR-2	Quarterly	DoS	All PSBs	CIMS
+127	Financial Soundness Indicators (FSI)	Quarterly	DoS	All SCBs (excluding FBs), AIFIs, Scheduled UCBs, Non Scheduled PBs	CIMS
+128	a) Return on Financial Conglomerates - Part I and II b) Return on Financial Conglomerates - Part III c) Return on Financial Conglomerates - Part IV	Quarterly Quarterly Half-yearly	DoS	All Financial Conglomerates	CIMS
+129	Half-Yearly Review of Investment Portfolio	Half-yearly	DoS	All SCBs (excluding RRBs), Non-Scheduled PBs and LABs	CIMS
+130	Return on Defaulted Borrowers (RDB)	Weekly	DoS	All SCBs (excluding PBs and RRBs), LABs and AIFIs	CIMS
+131	Return on Investment Portfolio (RIP)	Quarterly	DoS	All PBs	CIMS
+132	Additional Data on Loan portfolio, Branch Profile and Financial Inclusion (LBFI)	Quarterly	DoS	All SFBs	CIMS
+133	FMR-4 Return on Robbery, Burglaries and Theft etc. (RBR)	Quarterly	DoS	All Primary (Urban) Co-operative Banks	CIMS
+134	Report of Commodity Hedging in Overseas Market (i.e. April 01, 2018)	Quarterly	FMRD	Authorised Dealer Category-I Banks	CIMS
+135	Return on Complaints (RoComp)	Quarterly	DoS	All SFBs and PBs	CIMS
+136	Proforma	As and when	DSIM	Commercial Banks (other than Small Finance Banks, Payment Banks, and Local Area Banks) Small Finance Banks Payments Banks Local Area Banks Regional Rural Banks Urban Co-operative Banks Rural Co-operative Banks	CISBI
+137	Liberalised Remittance Scheme	Daily	FED	AD Category - I Banks	CIMS
+138	Return on Connected Exposure (RCE)	Quarterly	DoS	All CBs	CIMS
+139	Large Exposure Framework Return (LEF)	Quarterly	DoS	All SCBs (excluding PBs,SFBs and RRBs)	CIMS
+140	CRILC UCBs	Quarterly	DoS	UCBs with total assets ₹500 crores and above as on 31st March of the previous financial year	CIMS
+141	Form I	Monthly	DoR	SCBs (including RRBs), Local Area Banks, UCBs, StCBs, DCCBs, SFBs and PBs	eKuber
+142	Proforma for reporting details of profits remitted to Head Office by foreign banks operating in India	Yearly	DOR/DoS	Foreign Banks	Hardcopy/Digital
+143	Form II	Monthly	DoR	SCBs (including RRBs), Local Area Banks, UCBs, StCBs, DCCBs, SFBs and PBs	e-Kuber/Hardcopy/Digital.
+144	Form III	Return is required to be submitted to RBI only when a first claim of the half year is made by the banks	DoR	SCBs (including RRBs), Local Area Banks, UCBs, StCBs, DCCBs, SFBs and PBs	Hardcopy/Digital
+145	Annual Certificate	Annual	DoR	SCBs (including RRBs), Local Area Banks, UCBs, StCBs, DCCBs, SFBs and PBs	Hardcopy/Digital
+146	Cross-border remittances arising out of Rupee interest rate derivatives transactions undertaken by non-residents	Monthly	FMRD	Banks	CIMS
+147	FC-GPR	Within 30 days from the date of issue Indian company	FED	Indian company	FIRMS
+148	FC-TRS	Within 60 days from the date of transfer or date of remittance whichever is earlier	FED	Transferor/Transferee/ Investee indian company with onus on the resident transferor/transferee	FIRMS
+149	LLP-I	Within 30 days from the date of remittance.	FED	LLP	FIRMS
+150	LLP-II	Within 60 days from the date of remittance	FED	Transfereor/transferee/ investee LLP with onus on the resident transferor/transferee	FIRMS
+151	CN	For issue :Within 30 days from the date of issue For transfer: Within 30 days from the date of transfer	FED	For issue: Indian Start-up company For transfer: Resident transferor/transferee	FIRMS
+152	DRR	Within 30 days from date of close of issue.	FED	Domestic custodian	FIRMS
+153	DI	Within 30 days from the date of allotment of equity instruments	FED	Investor Indian company	FIRMS
+154	InVI	Within 30 days from the date of issue of units	FED	Investment Vehicle	FIRMS
+155	Reporting of Long term Advance	Yearly	FED	AD Category - I Banks	Hardcopy
+156	Statement on default in MTT	Half-yearly	FED	AD Category - I Banks	Hardcopy
+157	MCLR (Marginal Cost of funds based Lending Rate) Return (MPD07)	Daily (On every review date of MCLR)	MPD	SCBs (excluding RRBs, SFBs and PBs)	CIMS
+158	Interest Rate Return (erstwhile SMR VIAB) (MPD06) (Special Monthly Return (SMR)-VI-AB on interest rates of commercial banks IN CIMS)	Monthly	MPD	SCBs (excluding RRBs, SFBs and PBs)	CIMS
+159	Sector-wise and industry-wise deployment of bank credit (SIBC)/MPD002	Monthly	MPD	Select SCBs (excluding RRBs)	CIMS
+160	Special Fortnightly Return-II/MPD003	Fortnightly	MPD	SCBs (excluding RRBs)	CIMS
+161	Supplementary return on daily SLR/MPD004	Fortnightly	MPD	SCBs (excluding RRBs)	CIMS
+162	FETERS – Cards Return	Monthly	DSIM	AD Category - I Banks	BoP/ FETERS
+163	Monthly Return on Information related to Stressed MSME Sub-ordinate Debt Scheme	Monthly	DoS	All SCBs (excluding PBs,SFBs and RRBs)	CIMS
+164	DNBS01- Important Financial Parameters - Quarterly	Quarterly	DoS	i. NBFC - Upper Layer (NBFC-UL), [except Core Investment Companies (CICs)] ii. NBFC - Middle Layer (NBFC-ML) (except CICs)	CIMS
+165	DNBS02-Important Financial Parameters - Quarterly	Quarterly	DoS	i. NBFCs-Base Layer (NBFC-BL) [except Peer-to-Peer Lending platform Companies (P2Ps)]	CIMS
+166	DNBS03-Important Prudential Parameters	Quarterly	DoS	i. NBFC-UL (except CICs) ii. NBFC-ML [except CICs and Standalone Primary Dealers (SPDs)]	CIMS
+167	DNBS04A- Short Term Dynamic Liquidity (STDL) - Quarterly	Quarterly	DoS	i. NBFC-UL (except CICs), ii. NBFC-ML (except CICs), and iii. NBFC-BL having asset size of ₹500 crore and above (at sole or group level) which are: a. Investment and Credit Companies (ICCs), b. Micro-Finance Institutions (MFIs), c. Factors	CIMS
+168	DNBS04B-Structural Liquidity & Interest Rate Sensitivity - Monthly	Monthly	DoS	i. NBFC-UL (except CICs), ii. NBFC-ML (except CICs), and iii. NBFC-BL having asset size of ₹500 crore and above (at sole or group level) which are: a. Investment and Credit Companies (ICCs), b. Micro-Finance Institutions (MFIs), c. Factors	CIMS
+169	DNBS07 - ARCs Important Financial Parameters	Quarterly	DoS	ARCs	CIMS
+170	DNBS08-CRILC Main Return- Monthly	Monthly	DoS	i. NBFC-UL (except CICs), ii. NBFC-ML (except CICs), and iii. NBFC-BL having asset size of ₹500 crore and above (at sole or group level) which are: a. Investment and Credit Companies (ICCs), b. Micro-Finance Institutions (MFIs), c. Factors	CIMS
+171	DNBS09-CRILC RDB	Weekly	DoS	i. NBFC-UL (except CICs), ii. NBFC-ML (except CICs), and iii. NBFC-BL having asset size of ₹500 crore and above (at sole or group level) which are: a. Investment and Credit Companies (ICCs), b. Micro-Finance Institutions (MFIs), c. Factors	CIMS
+172	DNBS10-Statutory Auditor Certificate (SAC) Return	Annual	DoS	All NBFCs and ARCs	CIMS
+173	DNBS11-CICs - Important Financial Parameters	Quarterly	DoS	NBFC- Core Investment Companies (CICs)	CIMS
+174	DNBS12-CICs - Important Prudential Parameters	Quarterly	DoS	NBFC- Core Investment Companies (CICs)	CIMS
+175	DNBS13-Overseas Investment Details	Quarterly	DoS	All NBFCs and ARCs	CIMS
+176	DNBS14- P2Ps- Important Financial & Prudential Parameters	Quarterly	DoS	NBFC-P2Ps	CIMS
+177	Fraud Monitoring Return (FMR)	As and when	DoS	All Applicable NBFCs	CIMS
+178	Fraud Update Application (FUA)	As and when	DoS	All Applicable NBFCs	CIMS
+179	Return on Complaints	Quarterly & Annual	CEPD	All Commercial Banks	CIMS
+180	Monitoring Progress of Financial Inclusion (MPFI)- Quantitative Return (Template-I)	Quarterly	FIDD	All Domestic Scheduled Commercial Banks (Including Regional Rural Banks) Small Finance Banks, Payments Banks Primary (Urban) Co-operative Banks [Tier III and IV] All State Co-operative Banks and District Central Co-operative Banks	CIMS
+181	Monitoring Progress of Financial Inclusion (MPFI)- Qualitative Return (Template-II)	Annual	FIDD	All Domestic Scheduled Commercial Banks (Including Regional Rural Banks)	CIMS
+182	Natural Calamity Relief Measures- Quarterly	Quarterly	FIDD	All Scheduled Commercial Banks (including Small Finance Banks and excluding Regional Rural Banks) via SLBCs through Regional Offices	Digital
+183	Natural Calamity Relief Measures	As and When	FIDD	SLBCs on the Natural Calamity Relief Measures Portal	CIMS
+184	MTSS Business	Monthly	DPSS	MTSS Entities	CIMS
+185	Allocation of branches to Statutory Branch Auditors (SBAs) by Public Sector Banks (PSBs)	Annual	DoS	All PSBs	Auditor Allocation System
+186	Form A Certificate	Annual	DoS	All NBFCs	Hard copy/Digital
+187	Fraud Monitoring Return (FMR)	As and when	DoS	All Primary (Urban) Co-operative Banks	CIMS
+188	Fraud Update Application (FUA)	As and when	DoS	All Primary (Urban) Co-operative Banks	CIMS
+189	District QPSA (DQPSA)	Quarterly	FIDD	All Scheduled Commercial Banks (excluding RRBs)	CIMS
+190	Overseas Principal-Indian Agent wise list of sub-agents (MTSS)	Quarterly	FED	Indian Agents under Money Transfer Service Scheme	APConnect for FFMCs / Non-bank AD Category-II. Hardcopy/Digital for others.
+191	Quarterly Reporting of NCDs outstanding and the particulars of default in repayment of NCD	Quarterly	FMRD	Debenture Trustees	CIMS
+192	Extension of time in respect of clean credit for import of rough, cut and polished diamonds	Half-yearly (Format not prescribed)	FED	AD Category I Bank	Hardcopy
+193	Advance remittances made for import of rough diamonds without a bank guarantee or standby letter of credit, where the amount of advance payment is equivalent to or exceeds USD 5,000,000	Half-yearly (as per format annexed to the circular)	FED	AD Category I Bank	Hardcopy
+194	Form FC	As and when	FED	Person resident in India making ODI to submit to AD bank. The bank has to submit to RBI.	OI Portal
+195	Form APR	Annual	FED	Person resident in India which has made ODI to submit to AD bank. The bank has to RBI.	OI Portal
+196	Form OPI	Half- yearly	FED	Person resident in India	
+197	Currency Chest Transactions	Daily	DCM	Currency Chests of the banks	CyM System
+198	FMR-4 Return on Robbery, Burglaries and Theft etc. (RBR)	Quarterly	DOS	All Applicable NBFCs	CIMS
+199	LBS – MIS	Quarterly	FIDD	SLBC/ UTLBC Convenor Banks	Digital
+200	Details of the outstanding Certificates of Deposits (CDs)	Fortnightly	FMRD	Depositories	CIMS
+201	Return on Performance of Digital Banking Units	Monthly	DoS	All SCBs (excluding RRBs, PBs and LABs) having Digital Banking Units	CIMS
+202	MSME working capital and investment credit	Quarterly	FIDD	Public Sector Banks, Private Sector Banks (including Small Finance Banks)	CIMS Portal
+203	Information about New Directors/ Change of Directors of the FFMC / non-bank AD Category – II	As and when necessary	FED	FFMCs/non-bank ADs Category-II	Digital / Hard copy
+204	Any action initiated by Directorate of Enforcement (DoE) / Directorate of Revenue Intelligence (DRI) or any other law enforcing authorities against the FFMCs/ non-bank ADs Category II or its directors	Within one month of such action	FED	FFMCs/non-bank ADs Category-II	Digital / Hard copy
+205	Annual audited balance sheet along with a certificate from statutory auditors regarding the NOF as on the date of the balance sheet	Latest by October 31 of the year concerned	FED	FFMCs/non-bank ADs Category-II	Digital / Hard copy
+206	Annual review note on the vostro accounts of the Exchange Houses maintained under the Rupee/ Foreign Currency Drawing Arrangements (RDAs/ FcyDAs)	Annually	FED	AD Category - I Banks	Digital / Hard copy
+207	Commencement of operations of the company/ new branch of the company	As and when necessary	FED	FFMCs/non-bank ADs Category-II	Digital / Hard copy
+208	Report on transactions in gold derivatives in exchanges	Quarterly	FMRD	Authorised Dealer Category - I Banks	Digital
+209	Report by Entities Authorised to Operate Electronic Trading Platforms by the Reserve Bank	Quarterly	FMRD	Operators of the Electronic Trading Platform	Digital
+210	Granular Priority Sector Advances	Quarterly	FIDD	All Scheduled Commercial Banks (including Small Finance Banks and excluding Regional Rural Banks)	CIMS
+211	Form ESOP	Within 30 days of grant of stock options	FED	Indian company	FIRMS
+212	Details of the outstanding Commercial Papers (CPs) and Non-Convertible Debentures (NCDs)	Fortnightly	FMRD	Depositories	CIMS
+213	Form GRN Issue	On a quarterly basis within 15 calendar days from the end of the respective quarter	FED	The person having the obligation to report the guarantee through AD bank	CIMS
+214	Form GRN Modification	On a quarterly basis within 15 calendar days from the end of the respective quarter	FED	The person having the obligation to report the guarantee through AD bank	CIMS
+215	Form GRN Invocation	On a quarterly basis within 15 calendar days from the end of the respective quarter	FED	The person having the obligation to report the guarantee through AD bank	CIMS
+216	Return on Internet Banking	Monthly	DPSS	SCBs (including RRBs), UCBs, StCBs, DCCBs, Payment Banks and Small Finance Banks who have been permitted to provide Internet Banking services in India	CIMS
+217	Supervisory Return on Gold Metal Loans (GML)	Quarterly	DoS	All Public Sector Banks, Private Sector Banks, Foreign Banks, Small Finance Banks	CIMS
+218	Scrip Level Return on Investment	Quarterly	DoS	All Public Sector Banks, Private Sector Banks, Foreign Banks, Small Finance Banks	CIMS
+219	Payment Aggregator (PA) Statistics	Monthly	DPSS	Non-bank Payment Aggregator (PA)	Digital
+220	List of franchisees	Quarterly	FED	AD Category – I Bank / AD Category - II/ FFMC	Hardcopy
+221	Return on Asset Quality (RAQ-UCB)	Quarterly	DoS	All UCBs	
+222	ALM Returns	Monthly	DoS	Scheduled UCBs	CIMS
+223	ALM Returns	Fortnightly	DoS	Scheduled UCBs	CIMS
+224	ALM Returns	Quarterly	DoS	Non Scheduled UCBs	CIMS
+225	FX- Transactions- Retail platform	Quarterly	FMRD	AD Category – I - Banks	CIMS
+226.1	Report on functioning of the Internal Ombudsman (Commercial Banks)	Quarterly	CEPD	Commercial Banks having 10 or more banking outlets in India	Digital
+226.2	Report on functioning of the Internal Ombudsman (Small Finance Banks)	Quarterly	CEPD	Small Finance Banks having 10 or more banking outlets in India	Digital
+226.3	Report on functioning of the Internal Ombudsman (Payments Banks)	Quarterly	CEPD	Payments Banks having 10 or more banking outlets in India	Digital
+226.4	Report on functioning of the Internal Ombudsman (Non-Banking Financial Companies)	Quarterly	CEPD	a) Deposit-taking NBFCs (NBFCs-D) with 10 or more branches. b) Non-Deposit taking NBFCs (NBFCs-ND) with asset size of Rs.5,000 crore and above and having public customer interface.	Digital
+226.5	Report on functioning of the Internal Ombudsman (Non-bank PPI issuers)	Quarterly	CEPD	Non-Bank PPI issuers with more than one crore outstanding PPIs	Digital
+226.6	Report on functioning of the Internal Ombudsman (Credit Information Companies)	Quarterly	CEPD	All Credit Information Companies	Digital
+227	Report on appointment of Internal Ombudsman and Deputy Internal Ombudsman	As and when new appointments are made	CEPD	All regulated entities under the purview on the Internal Ombudsman Directions	Digital

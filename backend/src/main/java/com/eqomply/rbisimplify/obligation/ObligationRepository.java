@@ -13,5 +13,6 @@ public interface ObligationRepository extends JpaRepository<Obligation, Long> {
     List<Obligation> findByDocumentOrderBySortOrder(Document document);
     List<Obligation> findByDocumentAndSourceOrderBySortOrder(Document document, String source);
     Optional<Obligation> findByCode(String code);
+    List<Obligation> findByCodeIn(java.util.Collection<String> codes);
     Page<Obligation> findByReviewStateAndRetiredAtIsNull(ReviewState state, Pageable page);
 }
