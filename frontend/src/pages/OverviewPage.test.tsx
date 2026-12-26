@@ -43,10 +43,10 @@ beforeEach(() => {
   vi.setSystemTime(new Date(2026, 11, 26, 12));
   localStorage.setItem('rbi.profile', JSON.stringify({ entityType: 'NBFC', layer: 'Middle Layer' }));
   vi.spyOn(api, 'view').mockResolvedValue(view());
-  vi.spyOn(api, 'changes').mockImplementation(async (code) => (code === 'new-1'
-    ? [{ obligationCode: 'x', obligationTitle: 'X', kind: 'added', changedAt: '2026-12-26T08:00:00Z' },
-       { obligationCode: 'y', obligationTitle: 'Y', kind: 'added', changedAt: '2026-12-26T08:00:00Z' }]
-    : []));
+  vi.spyOn(api, 'changes').mockResolvedValue([
+    { obligationCode: 'x', obligationTitle: 'X', kind: 'added', changedAt: '2026-12-26T08:00:00Z', documentCode: 'new-1', documentTitle: 'Gold Loan Directions' },
+    { obligationCode: 'y', obligationTitle: 'Y', kind: 'added', changedAt: '2026-12-26T08:00:00Z', documentCode: 'new-1', documentTitle: 'Gold Loan Directions' },
+  ]);
 });
 afterEach(() => { vi.useRealTimers(); vi.restoreAllMocks(); localStorage.clear(); });
 
@@ -60,6 +60,9 @@ it('on a first visit lists what was issued in the last 30 days that applies, and
   expect(within(since).queryByText('Old Directions')).not.toBeInTheDocument();
   expect(await within(since).findByText('2 added')).toBeInTheDocument();
   expect(within(since).getAllByRole('link', { name: 'Gold Loan Directions' })[1]).toHaveAttribute('href', '/documents/new-1?tab=summary');
+  // One request for the whole site, from 30 days ago, for the visitor's profile.
+  expect(api.changes).toHaveBeenCalledTimes(1);
+  expect(api.changes).toHaveBeenCalledWith(new Date(2026, 10, 26).toISOString(), { entityType: 'NBFC', layer: 'Middle Layer' });
   expect(screen.getByText("What's new and what falls due for an NBFC in the Middle Layer.")).toBeInTheDocument();
 
   // One more was issued for other types; Show them switches the scope.
@@ -70,11 +73,26 @@ it('on a first visit lists what was issued in the last 30 days that applies, and
 
 it('on a later visit lists only what was added since', async () => {
   localStorage.setItem(LAST_VISIT_KEY, '2026-12-26T09:00:00.000Z');
+  vi.mocked(api.changes).mockResolvedValue([]);
   open();
   const since = await screen.findByRole('region', { name: 'Since your last visit' });
   expect(within(since).getByText('Since 26 Dec 2026, your last visit here.')).toBeInTheDocument();
   expect(within(since).getByText('Nothing new since 26 Dec 2026')).toBeInTheDocument();
-  expect(within(since).getByText("Nothing that applies to you was added, and your register hasn't changed.")).toBeInTheDocument();
+  expect(await within(since).findByText("Nothing that applies to you was added, and your register hasn't changed.")).toBeInTheDocument();
+  expect(api.changes).toHaveBeenCalledWith('2026-12-26T09:00:00.000Z', { entityType: 'NBFC', layer: 'Middle Layer' });
+});
+
+it('lists register changes even when no document is new, such as an editor reclassifying a duty', async () => {
+  localStorage.setItem(LAST_VISIT_KEY, '2026-12-26T09:00:00.000Z');
+  vi.mocked(api.changes).mockResolvedValue([
+    { obligationCode: 'o-soon', obligationTitle: 'File the monthly return', kind: 'changed', changedAt: '2026-12-26T10:00:00Z',
+      documentCode: 'old-1', documentTitle: 'Old Directions', fields: { dutyType: { old: 'process', new: 'return' } } },
+  ]);
+  open();
+  const since = await screen.findByRole('region', { name: 'Since your last visit' });
+  expect(await within(since).findByText('1 changed')).toBeInTheDocument();
+  expect(within(since).getByRole('link', { name: 'Old Directions' })).toHaveAttribute('href', '/documents/old-1?tab=summary');
+  expect(within(since).queryByText(/Nothing new since/)).not.toBeInTheDocument();
 });
 
 it('makes every stat card a link, and drops drafts and overdue cards', async () => {
@@ -127,6 +145,7 @@ it('with All in the address asks for the whole register and keeps All in its lin
   open('/overview?scope=all');
   await screen.findByRole('region', { name: 'Since your last visit' });
   expect(api.view).toHaveBeenCalledWith(undefined);
+  expect(api.changes).toHaveBeenCalledWith(expect.any(String), undefined);
   expect(screen.getByText('Everything RBI has issued that is loaded here, for every entity type.')).toBeInTheDocument();
   expect(screen.getByRole('link', { name: /Due in the next 30 days/ })).toHaveAttribute('href', '/obligations?due=30&scope=all');
   expect(screen.getByRole('link', { name: 'Bank rules' })).toHaveAttribute('href', '/documents/other-1?scope=all');

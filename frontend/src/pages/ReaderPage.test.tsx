@@ -128,6 +128,21 @@ it('opens the first chapter and the changed ones, with contents that mark change
   expect(screen.getByText('Closed text')).toBeInTheDocument();
 });
 
+it('opens the right chapters when moving between documents it already has', async () => {
+  const a = detail({ document: documentSummary({ code: 'md-1', title: 'Doc A' }), chapters: [
+    { code: 'a1', name: 'A one', paragraphs: [{ no: '1', text: 'A first', notices: [{ documentCode: 'amd-1', title: 'To B', statusKind: 'IN_FORCE', kind: 'Changed' }] }] },
+  ] });
+  const b = detail({ document: documentSummary({ code: 'amd-1', title: 'Doc B' }), chapters: [
+    { code: 'b1', name: 'B one', paragraphs: [{ no: '1', text: 'B first', notices: [{ documentCode: 'md-1', title: 'Back to A', statusKind: 'IN_FORCE', kind: 'Changed' }] }] },
+  ] });
+  open(a);
+  vi.mocked(api.document).mockImplementation(async (code) => (code === 'amd-1' ? b : a));
+  fireEvent.click(await screen.findByRole('link', { name: 'To B' }));
+  fireEvent.click(await screen.findByRole('link', { name: 'Back to A' }));
+  // Doc A comes from the cache straight away, with its own first chapter open.
+  expect(screen.getByText('A first')).toBeInTheDocument();
+});
+
 it('lands on the paragraph a link names: opens its chapter, focuses and marks it', async () => {
   open(detail({ chapters: chapters() }), '/documents/md-1?tab=full#para-42');
   const para = await screen.findByRole('article', { name: 'Paragraph 42' });

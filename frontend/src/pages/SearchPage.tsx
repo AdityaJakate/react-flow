@@ -3,6 +3,7 @@ import { useQuery } from '@tanstack/react-query';
 import { api } from '../api/client';
 import type { SearchHit } from '../api/types';
 import { Card, EmptyState, ErrorState, Loading, PageHeader } from '../components/ui';
+import { paraUrl } from '../features/reader/reader';
 import { usePageTitle } from '../hooks/usePageTitle';
 
 /** ts_headline marks matches with <b>; render them safely as text segments. */
@@ -13,8 +14,7 @@ function Snippet({ text }: { text: string }) {
 
 /** Where a hit leads: the paragraph itself in the full text, or the document when the hit names none. */
 export function hitPath(h: Pick<SearchHit, 'documentCode' | 'para'>): string {
-  const doc = `/documents/${encodeURIComponent(h.documentCode)}`;
-  return h.para ? `${doc}?tab=full#para-${encodeURIComponent(h.para)}` : doc;
+  return h.para ? paraUrl('', h.documentCode, h.para) : `/documents/${encodeURIComponent(h.documentCode)}`;
 }
 
 export function SearchPage() {

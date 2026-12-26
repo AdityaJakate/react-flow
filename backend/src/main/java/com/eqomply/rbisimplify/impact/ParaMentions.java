@@ -85,10 +85,16 @@ public final class ParaMentions {
     }
 
     private static int compare(Matcher a, Matcher b) {
-        int byNumber = Integer.compare(Integer.parseInt(a.group(1)), Integer.parseInt(b.group(1)));
+        int byNumber = compareDigits(a.group(1), b.group(1));
         if (byNumber != 0) return byNumber;
         int byLength = Integer.compare(a.group(2).length(), b.group(2).length());
         return byLength != 0 ? byLength : a.group(2).compareTo(b.group(2));
+    }
+
+    /** Two runs of digits by value, however long ("2024010100000" in prose must not overflow an int). */
+    private static int compareDigits(String a, String b) {
+        String x = a.replaceFirst("^0+(?=\\d)", ""), y = b.replaceFirst("^0+(?=\\d)", "");
+        return x.length() != y.length() ? Integer.compare(x.length(), y.length()) : x.compareTo(y);
     }
 
     private static String norm(String no) {

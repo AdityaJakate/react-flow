@@ -132,9 +132,10 @@ const eventWhat = (e: TakesEffectEvent) => (e.obligationCode ? e.title : 'Takes 
 
 /** Dates when rules take effect: kept out of the register, listed here on request. */
 function TakesEffectDates({ events }: { events: TakesEffectEvent[] }) {
+  const { link } = useScope();
   const columns: Column<TakesEffectEvent>[] = [
     { key: 'on', header: 'Date', width: '140px', render: (e) => <span className="nowrap">{e.on ? fmtDate(e.on) : 'Date not given'}</span>, sortValue: (e) => e.on },
-    { key: 'doc', header: 'Document', narrow: 'title', render: (e) => <Link className="cell-title" to={`/documents/${e.documentCode}`}>{e.documentTitle}</Link>,
+    { key: 'doc', header: 'Document', narrow: 'title', render: (e) => <Link className="cell-title" to={link(`/documents/${encodeURIComponent(e.documentCode)}`)}>{e.documentTitle}</Link>,
       sortValue: (e) => e.documentTitle },
     { key: 'what', header: 'What takes effect', narrow: 'full', render: (e) => <span className="cell-sub">{eventWhat(e)}</span> },
   ];

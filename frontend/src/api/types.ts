@@ -117,9 +117,12 @@ export type ChangeKind = 'added' | 'changed' | 'retired' | 'reviewed';
 export type Change = {
   obligationCode: string; obligationTitle: string; kind: ChangeKind;
   effectiveFrom?: string; changedAt: string;
-  /** Only for "changed"; keys among title, plain, quote, para, due. */
+  /** Only for "changed"; keys among title, plain, quote, para, due, dutyType, functions. */
   fields?: Record<string, { old?: string; new?: string }>;
 };
+
+/** A register change from the site-wide feed (/api/changes): a Change with the document that caused it. */
+export type SiteChange = Change & { documentCode: string; documentTitle: string };
 
 export type PenaltyNote = { text: string; paras: string[] };
 

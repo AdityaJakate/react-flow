@@ -1,5 +1,5 @@
 import { addDays, daysFromToday, dueDateOf, dueRuleOf, dueText, dueWindowOf, fmtDate, fmtInstant, isoDay, type DueWindow } from '../../api/format';
-import type { Change, DocumentSummary, Obligation, Profile, TakesEffectEvent } from '../../api/types';
+import type { Change, DocumentSummary, Obligation, Profile, SiteChange, TakesEffectEvent } from '../../api/types';
 
 /** With no stored last visit, "new" means issued in this many days. */
 export const FIRST_VISIT_DAYS = 30;
@@ -23,6 +23,9 @@ export const sinceDate = (s: Since) => (s.firstVisit ? fmtDate(s.day) : fmtInsta
 
 /** The instant the period starts, for comparing with server instants. */
 const sinceMs = (s: Since) => (s.firstVisit ? new Date(`${s.day}T00:00:00`).getTime() : Date.parse(s.at));
+
+/** The instant the period starts as ISO-8601 UTC, for asking the server. */
+export const sinceInstant = (s: Since) => new Date(sinceMs(s)).toISOString();
 
 const byNewest = (a: DocumentSummary, b: DocumentSummary) =>
   (b.addedAt ?? '').localeCompare(a.addedAt ?? '') || b.issuedOn.localeCompare(a.issuedOn) || a.code.localeCompare(b.code);
@@ -96,6 +99,24 @@ export function changeCounts(changes: Change[], since: Since): ChangeCounts {
   const counts: ChangeCounts = { added: 0, changed: 0, retired: 0 };
   for (const c of changes) if (c.kind !== 'reviewed' && Date.parse(c.changedAt) > from) counts[c.kind] += 1;
   return counts;
+}
+
+export type DocumentChanges = { code: string; title: string; text: string };
+
+/**
+ * The site-wide change feed as one row per document, in the feed's order (newest change first), with what it did to
+ * the register after the period started: "34 added · 3 changed". Documents with only reviews are left out.
+ * `titleOf` gives a document's short title where the page has it; otherwise the feed's title is used.
+ */
+export function changesByDocument(changes: SiteChange[], since: Since, titleOf: (code: string) => string | undefined = () => undefined): DocumentChanges[] {
+  const byDoc = new Map<string, { title: string; changes: SiteChange[] }>();
+  for (const c of changes) {
+    const entry = byDoc.get(c.documentCode) ?? { title: titleOf(c.documentCode) ?? c.documentTitle, changes: [] };
+    entry.changes.push(c);
+    byDoc.set(c.documentCode, entry);
+  }
+  return [...byDoc].map(([code, e]) => ({ code, title: e.title, text: countsText(changeCounts(e.changes, since)) }))
+    .filter((r) => r.text);
 }
 
 /** "34 added · 3 changed · 7 retired", leaving out the parts that are zero. */

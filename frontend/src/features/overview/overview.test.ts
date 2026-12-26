@@ -1,8 +1,8 @@
 import { expect, it } from 'vitest';
-import type { Change } from '../../api/types';
+import type { Change, SiteChange } from '../../api/types';
 import { documentSummary, obligation } from '../../test/fixtures';
 import {
-  addedLate, changeCounts, commentLine, countsText, dueItems, newDocuments, overviewSubtitle, sinceDate, sinceOf, upcomingEvents, withArticle,
+  addedLate, changeCounts, changesByDocument, commentLine, countsText, dueItems, newDocuments, overviewSubtitle, sinceDate, sinceInstant, sinceOf, upcomingEvents, withArticle,
 } from './overview';
 
 const today = new Date(2026, 11, 26, 12);
@@ -90,4 +90,21 @@ it('words the subtitle for the entity, or for everything', () => {
   expect(overviewSubtitle({ entityType: 'NBFC', layer: 'Middle Layer' }, true)).toBe("What's new and what falls due for an NBFC in the Middle Layer.");
   expect(overviewSubtitle({ entityType: 'SCB' }, true)).toBe("What's new and what falls due for an SCB.");
   expect(overviewSubtitle({ entityType: 'SCB' }, false)).toBe('Everything RBI has issued that is loaded here, for every entity type.');
+});
+
+it('asks the change feed from the start of the period, as a UTC instant', () => {
+  expect(sinceInstant(sinceOf('2026-12-15T09:00:00.000Z', today))).toBe('2026-12-15T09:00:00.000Z');
+  expect(sinceInstant(sinceOf(undefined, today))).toBe(new Date(2026, 10, 26).toISOString());
+});
+
+it('turns the site-wide change feed into one row per document, newest first, without review-only rows', () => {
+  const sc = (documentCode: string, kind: SiteChange['kind'], changedAt = '2026-12-20T00:00:00Z'): SiteChange =>
+    ({ obligationCode: `${documentCode}-${kind}`, obligationTitle: 'X', kind, changedAt, documentCode, documentTitle: `Title of ${documentCode}` });
+  const feed = [sc('b', 'added', '2026-12-22T00:00:00Z'), sc('a', 'changed'), sc('b', 'added'), sc('b', 'retired'),
+    sc('c', 'reviewed'), sc('a', 'added', '2026-12-01T00:00:00Z')];
+  const rows = changesByDocument(feed, sinceOf('2026-12-15T00:00:00Z', today), (code) => (code === 'a' ? 'Short a' : undefined));
+  expect(rows).toEqual([
+    { code: 'b', title: 'Title of b', text: '2 added · 1 retired' },
+    { code: 'a', title: 'Short a', text: '1 changed' },
+  ]);
 });

@@ -99,6 +99,10 @@ public final class Dtos {
     public record ChangeView(String obligationCode, String obligationTitle, String kind, LocalDate effectiveFrom,
                              Instant changedAt, JsonNode fields) {}
 
+    /** A register change from the site-wide feed: a {@link ChangeView} with the document that caused it (short title). */
+    public record SiteChangeView(String obligationCode, String obligationTitle, String kind, LocalDate effectiveFrom,
+                                 Instant changedAt, JsonNode fields, String documentCode, String documentTitle) {}
+
     public record DocumentDetail(DocumentSummary document, String preamble, List<String> summary, String summaryKind, List<String> todos,
                                  List<VersionView> versions, List<ChapterView> chapters, List<LinkView> links,
                                  ComparisonView comparison, List<ObligationView> obligations, List<PenaltyView> penalties,

@@ -28,10 +28,14 @@ public final class DutyClassifier {
     // ---- duty types -------------------------------------------------------------------------------------------------
 
     private static final List<Pattern> PROHIBITION = List.of(
-            Pattern.compile("\\b(?:do|shall|must|should)\\s+not\\b", CI),
-            Pattern.compile("\\b(?:don['’]t|cannot|can\\s+not|never|prohibit\\w*|forbid\\w*|bar|bars|barred)\\b", CI),
+            Pattern.compile("\\b(?:shall|must|should)\\s+not\\b", CI),
+            // "Do not fund ...", but not "customers who do not accept" or "transactions that don't match": a description.
+            Pattern.compile("(?<!\\b(?:who|that|which)\\s)\\b(?:do\\s+not|don['’]t)\\b", CI),
+            Pattern.compile("\\b(?:cannot|can\\s+not|never|prohibit\\w*|forbid\\w*|bar|bars|barred)\\b", CI),
             Pattern.compile("\\bnot\\s+(?:be\\s+)?(?:allowed|permitted)\\b", CI),
-            Pattern.compile("\\b(?:keep|give|take|hold|allow|charge|accept|open|pay|make|grant|offer|levy|use|sell)\\s+no\\b|\\bavoid\\b", CI),
+            Pattern.compile("\\b(?:keep|give|take|hold|allow|charge|accept|open|pay|make|grant|offer|levy|use|sell)\\s+no\\b", CI),
+            // "Avoid window dressing"; not "Keep CRR fully met to avoid penal interest", where avoiding is the purpose.
+            Pattern.compile("(?<!\\bto\\s)\\bavoid\\b", CI),
             // "No oral sanctions", "No charges on dormant accounts"; not "No later than 30 days" or "No objection".
             Pattern.compile("(?:^|[.;:]\\s+)No\\s+(?!(?:later|sooner|earlier|objection|change)\\b)\\w", CI));
 
@@ -109,7 +113,10 @@ public final class DutyClassifier {
                     Pattern.compile("\\bgrievance\\s+redressal\\s+officers?\\b", CI))),
             new FunctionRule(DutyFunction.INTERNAL_AUDIT, List.of(Pattern.compile("\\b(?:internal|concurrent)\\s+audit\\w*", CI))),
             new FunctionRule(DutyFunction.CREDIT, List.of(Pattern.compile(
-                    "\\b(?:credit|credits|loans?|lending|lend|lends|sanction(?:s|ed|ing)?)\\b(?!\\s+(?:list|lists|committee|regime)\\b)", CI))),
+                    "\\b(?:loans?|lending|lend|lends|sanction(?:s|ed|ing)?)\\b(?!\\s+(?:list|lists|committee|regime)\\b)", CI),
+                    // Credit the noun ("consumer credit", "credit to MSMEs"); not the verb ("Credit interest quarterly",
+                    // "credit the amount to the account"), which is about accounts, not lending.
+                    Pattern.compile("\\bcredits?\\b(?!\\s+(?:the|it|them|its|their|interest|amounts?|back|into)\\b)", CI))),
             new FunctionRule(DutyFunction.OPS, List.of(Pattern.compile("\\b(?:customers?|branch|branches|KYC|operations?|operational)\\b", CI))));
 
     // ---- API --------------------------------------------------------------------------------------------------------

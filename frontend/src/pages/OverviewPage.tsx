@@ -3,6 +3,7 @@ import { addDays, fmtDate, isoDay } from '../api/format';
 import { ErrorState, LinkButton, Loading, PageHeader, StatCard } from '../components/ui';
 import { DueSection, SinceSection, TakesEffectSection, WhatChangedSection } from '../features/overview/OverviewSections';
 import { dueItems, newDocuments, overviewSubtitle, sinceDate, sinceOf, upcomingEvents } from '../features/overview/overview';
+import { useRegisterChanges } from '../features/overview/useRegisterChanges';
 import { useProfile } from '../features/profile/profile';
 import { useView } from '../features/profile/useView';
 import { useScope, useScopedView } from '../features/scope/scope';
@@ -21,6 +22,7 @@ export function OverviewPage() {
   const since = useMemo(() => sinceOf(lastVisit), [lastVisit]);
 
   const docs = view.data?.documents;
+  const changes = useRegisterChanges(since, docs);
   const inScope = useMemo(() => (docs ?? []).filter((d) => !mine || d.applies), [docs, mine]);
   const allNew = useMemo(() => newDocuments(docs ?? [], since), [docs, since]);
   const fresh = useMemo(() => (mine ? allNew.filter((d) => d.applies) : allNew), [allNew, mine]);
@@ -52,7 +54,7 @@ export function OverviewPage() {
                   hint={events[0]?.on ? `Next: ${fmtDate(events[0].on)}` : 'In the next 12 months'} />
       </div>
 
-      <SinceSection since={since} docs={fresh} otherTypes={allNew.length - fresh.length} showApplies={hasProfile}
+      <SinceSection since={since} docs={fresh} changes={changes} otherTypes={allNew.length - fresh.length} showApplies={hasProfile}
                     onShowAll={() => setScope('all')} />
       <DueSection window="30" items={due['30']} />
       <DueSection window="31-90" items={due['31-90']} />

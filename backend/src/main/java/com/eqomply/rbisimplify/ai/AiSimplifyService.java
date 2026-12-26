@@ -111,9 +111,8 @@ public class AiSimplifyService {
         } catch (Exception e) {
             log.warn("AI simplification stopped: {}", e.toString());
             result.put("error", Objects.toString(e.getMessage(), e.getClass().getSimpleName()));
-            // New duties and penalty notes: mark the penalised themes now rather than at the next morning's backfill.
-            if (outcomes.containsKey("Done")) classification.refreshPenalisedThemes();
         } finally {
+            refreshPenalisedThemesAfter(outcomes);
             result.put("outcomes", outcomes);
             result.put("inputTokens", in);
             result.put("outputTokens", out);
@@ -122,6 +121,19 @@ public class AiSimplifyService {
             running.set(false);
         }
         return result;
+    }
+
+    /**
+     * New duties and penalty notes: mark the penalised themes now rather than at the next morning's backfill. Runs
+     * whether or not the run stopped early; a failure here is logged and never hides the run's own result.
+     */
+    private void refreshPenalisedThemesAfter(Map<String, Integer> outcomes) {
+        if (!outcomes.containsKey("Done")) return;
+        try {
+            classification.refreshPenalisedThemes();
+        } catch (RuntimeException e) {
+            log.warn("Penalised themes not refreshed after the AI run: {}", e.toString());
+        }
     }
 
     public Map<String, Object> status() {

@@ -47,7 +47,9 @@ class ParaMentionsTest {
             "5(3) | 5(1) | false",
             "3(1) | 3(1) | true",
             "27A | 27 | false",
-            "Ch IIIA | 3 | false"
+            "Ch IIIA | 3 | false",
+            "1 to 20240101000000 | 5 | true",
+            "09 to 12 | 10 | true"
     })
     void labelsCoverParagraphs(String label, String no, boolean expected) {
         assertThat(ParaMentions.covers(label, no)).isEqualTo(expected);

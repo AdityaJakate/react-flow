@@ -129,6 +129,26 @@ class AiSimplifyServiceTest {
     }
 
     @Test
+    @SuppressWarnings("unchecked")
+    void aRunThatStoredAnswersRefreshesThePenalisedThemes() {
+        var documents = mock(com.eqomply.rbisimplify.document.DocumentRepository.class);
+        var simplifier = mock(Simplifier.class);
+        var tx = mock(org.springframework.transaction.support.TransactionTemplate.class);
+        var classification = mock(com.eqomply.rbisimplify.obligation.ClassificationBackfill.class);
+        when(documents.findIdsToSimplify(any())).thenReturn(List.of(1L));
+        when(tx.execute(any(org.springframework.transaction.support.TransactionCallback.class))).thenReturn("the prompt", "Done");
+        when(simplifier.simplify(anyString(), anyString())).thenReturn(new Simplifier.Answer(null, "Done", "m", 1, 1));
+        var s = new AiSimplifyService(documents, null, simplifier, new AiProperties(), tx, null, classification);
+
+        s.run(1);
+        verify(classification).refreshPenalisedThemes();
+
+        when(tx.execute(any(org.springframework.transaction.support.TransactionCallback.class))).thenReturn(null, "Skipped");
+        s.run(1);
+        verifyNoMoreInteractions(classification);
+    }
+
+    @Test
     void statusSaysWhichProviderAndWhyItIsOff() {
         var jdbc = mock(org.springframework.jdbc.core.JdbcTemplate.class);
         var off = new AiConfig.Off("gemini", "gemini-3.8-flash", "AI_PROVIDER is gemini, but GEMINI_API_KEY is empty.");

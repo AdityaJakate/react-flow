@@ -18,13 +18,14 @@ export function DocumentsPage() {
   const [source, setSource] = useState('All');
   const [status, setStatus] = useState<StatusGroup | 'all'>('all');
 
-  const docs = view.data?.documents ?? [];
+  const docs = view.data?.documents ?? NO_DOCS;
   const types = useMemo(() => ['All', ...Array.from(new Set(docs.map((d) => d.type)))], [docs]);
   const sources = useMemo(() => ['All', ...Array.from(new Set(docs.map((d) => d.source).filter((s): s is string => !!s))).sort()], [docs]);
-  const rows = docs.filter((d) => (!mine || d.applies) && (type === 'All' || d.type === type)
-    && (source === 'All' || d.source === source) && (status === 'all' || statusGroup(d.statusKind) === status));
+  // Kept stable between renders, so the table filters and sorts again only when the list or a filter changes.
+  const rows = useMemo(() => docs.filter((d) => (!mine || d.applies) && (type === 'All' || d.type === type)
+    && (source === 'All' || d.source === source) && (status === 'all' || statusGroup(d.statusKind) === status)), [docs, mine, type, source, status]);
 
-  const columns: Column<DocumentSummary>[] = [
+  const columns = useMemo<Column<DocumentSummary>[]>(() => [
     { key: 'type', header: 'Type', width: '150px', render: (d) => <TypeBadge type={d.type} />, sortValue: (d) => d.type },
     { key: 'title', header: 'Document', narrow: 'title', render: (d) => (
         <div><Link className="cell-title" to={link(`/documents/${encodeURIComponent(d.code)}`)}>{d.shortTitle ?? d.title}</Link><div className="cell-sub">{d.refNo ?? d.source}</div></div>),
@@ -37,7 +38,7 @@ export function DocumentsPage() {
       sortValue: matchRank }] : []),
     { key: 'actions', header: '', width: '110px', align: 'right', render: (d) => (
         <div className="cell-actions"><RbiButton url={d.sourceUrl} code={d.code} label="RBI" /></div>) },
-  ];
+  ], [hasProfile, link]);
 
   if (view.isLoading) return <Loading />;
   if (view.error) return <ErrorState error={view.error} />;
@@ -50,7 +51,7 @@ export function DocumentsPage() {
       <Card padded={false}>
         <DataTable rows={rows} columns={columns} rowKey={(d) => d.code} pageSize={10}
                    initialSort={{ key: 'issued', dir: 'desc' }}
-                   searchText={(d) => `${d.title} ${d.shortTitle ?? ''} ${d.refNo ?? ''} ${d.line ?? ''} ${d.source ?? ''}`}
+                   searchText={documentSearchText}
                    searchPlaceholder="Search documents"
                    toolbar={<>
                      <label className="inline-select">Type
@@ -68,3 +69,6 @@ export function DocumentsPage() {
     </>
   );
 }
+
+const NO_DOCS: DocumentSummary[] = [];
+const documentSearchText = (d: DocumentSummary) => `${d.title} ${d.shortTitle ?? ''} ${d.refNo ?? ''} ${d.line ?? ''} ${d.source ?? ''}`;

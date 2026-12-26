@@ -177,6 +177,74 @@ class ClassificationIntegrationTest {
                 .andExpect(jsonPath("$.documents[?(@.code == 'rbc')].addedAt").value(hasSize(1)));
     }
 
+    @Test
+    void theSiteWideChangeFeedListsNewestFirstForTheProfile() throws Exception {
+        mvc.perform(classify("o13", "{\"dutyType\": \"disclosure\", \"functions\": [\"cco\"]}")).andExpect(status().isOk());
+        // The app's clock is fixed in this test while migrations stamp rows with the real time: make this change the newest.
+        jdbc.update("update obligation_change set changed_at = now() + interval '1 hour' where id = (select max(c.id) from obligation_change c "
+                + "join obligation o on o.id = c.obligation_id where o.code = 'o13' and c.kind = 'changed')");
+        String before = jdbc.queryForObject("select max(changed_at) - interval '1 second' from obligation_change", java.sql.Timestamp.class)
+                .toInstant().toString();
+        String twoBefore = jdbc.queryForObject("select max(changed_at) from obligation_change where changed_at < now() "
+                + "and actor <> 'migration'", java.sql.Timestamp.class).toInstant().minusSeconds(1).toString();
+
+        mvc.perform(get("/api/changes").param("since", before)).andExpect(status().isOk())
+                .andExpect(jsonPath("$", hasSize(1)));
+        mvc.perform(get("/api/changes").param("since", twoBefore).param("limit", "3")).andExpect(status().isOk())
+                .andExpect(jsonPath("$", hasSize(3)))
+                .andExpect(jsonPath("$[0].obligationCode").value("o13"))
+                .andExpect(jsonPath("$[0].kind").value("changed"))
+                .andExpect(jsonPath("$[0].fields.dutyType.new").value("disclosure"))
+                .andExpect(jsonPath("$[0].documentCode").value("rbc"))
+                .andExpect(jsonPath("$[0].documentTitle").isString())
+                .andExpect(jsonPath("$[0].changedAt").isString());
+        int all = jdbc.queryForObject("select count(*) from obligation_change c join obligation o on o.id = c.obligation_id "
+                + "join document od on od.id = o.document_id join document cd on cd.id = c.document_id "
+                + "where od.published and cd.published and c.actor <> 'migration' and c.kind <> 'reviewed'", Integer.class);
+        mvc.perform(get("/api/changes").param("since", "2000-01-01T00:00:00Z")).andExpect(status().isOk())
+                .andExpect(jsonPath("$", hasSize(Math.min(all, 100))));
+        mvc.perform(get("/api/changes").param("since", "2099-01-01T00:00:00.000Z")).andExpect(jsonPath("$", empty()));
+
+        // With a profile: only obligations whose document applies to it (applies or partly on /api/view).
+        String nbfc = "{\"entityType\":\"NBFC\",\"layer\":\"Middle Layer\"}";
+        var view = new com.fasterxml.jackson.databind.ObjectMapper().readTree(
+                mvc.perform(get("/api/view").param("profile", nbfc)).andReturn().getResponse().getContentAsString());
+        java.util.Set<String> applying = new java.util.HashSet<>();
+        view.path("documents").forEach(d -> { if (!"not_matched".equals(d.path("match").asText())) applying.add(d.path("code").asText()); });
+        var feed = new com.fasterxml.jackson.databind.ObjectMapper().readTree(mvc.perform(get("/api/changes")
+                .param("since", "2000-01-01T00:00:00Z").param("limit", "200").param("profile", nbfc)).andReturn().getResponse().getContentAsString());
+        assertTrue(feed.size() > 0);
+        for (var c : feed) {
+            String own = jdbc.queryForObject("select d.code from obligation o join document d on d.id = o.document_id where o.code = ?",
+                    String.class, c.path("obligationCode").asText());
+            assertTrue(applying.contains(own), own + " does not apply to an NBFC");
+        }
+        assertTrue(feed.size() < all, "changes under documents that don't apply are left out");
+        mvc.perform(get("/api/changes").param("since", "2000-01-01T00:00:00Z").param("limit", "200").param("profile", "{\"entityType\":\"SFB\"}"))
+                .andExpect(jsonPath("$[*].documentCode").value(not(hasItem("kyc"))));
+        mvc.perform(get("/api/changes").param("since", "2000-01-01T00:00:00Z").param("limit", "200"))
+                .andExpect(jsonPath("$[?(@.kind == 'reviewed')]").value(empty()));
+        jdbc.update("insert into obligation_change(obligation_id, document_id, kind, actor, changed_at) select o.id, o.document_id, "
+                + "'added', 'migration', now() + interval '2 hours' from obligation o where o.code = 'o12'");
+        jdbc.update("insert into obligation_change(obligation_id, document_id, kind, actor, changed_at) select o.id, o.document_id, "
+                + "'reviewed', 'editor1', now() + interval '2 hours' from obligation o where o.code = 'o12'");
+        mvc.perform(get("/api/changes").param("since", before)).andExpect(jsonPath("$[*].obligationCode").value(contains("o13")));
+
+        // A document taken off the site takes its changes with it.
+        jdbc.update("update document set published = false where code = 'rbc'");
+        try {
+            mvc.perform(get("/api/changes").param("since", before)).andExpect(jsonPath("$[?(@.documentCode == 'rbc')]").value(empty()));
+        } finally {
+            jdbc.update("update document set published = true where code = 'rbc'");
+        }
+
+        mvc.perform(get("/api/changes")).andExpect(status().isBadRequest()).andExpect(jsonPath("$.error").value(startsWith("since is required")));
+        mvc.perform(get("/api/changes").param("since", "yesterday")).andExpect(status().isBadRequest());
+        mvc.perform(get("/api/changes").param("since", before).param("limit", "0")).andExpect(status().isBadRequest());
+        mvc.perform(get("/api/changes").param("since", before).param("limit", "201"))
+                .andExpect(status().isBadRequest()).andExpect(jsonPath("$.error").value("limit must be from 1 to 200."));
+    }
+
     private MockHttpServletRequestBuilder classify(String code, String body) {
         return put("/api/admin/obligations/" + code + "/classification").with(user("editor1")).with(csrf())
                 .contentType(MediaType.APPLICATION_JSON).content(body);

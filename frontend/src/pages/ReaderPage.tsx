@@ -92,7 +92,8 @@ export function ReaderPage() {
       <Tabs id="reader" label="Parts of this document" items={tabs} active={tab}
             onChange={(t) => { setParams((p) => patchParams(p, { tab: t }), { replace: true }); countClick('OPEN_TAB', doc.code, t); }} />
       <TabPanel tabsId="reader" active={tab}>
-        {tab === 'full' && <FullText d={d} />}
+        {/* Keyed by document: another document from the cache starts with its own chapters open. */}
+        {tab === 'full' && <FullText key={doc.code} d={d} />}
         {tab === 'summary' && <Summary d={d} />}
         {tab === 'obligations' && <Obligations d={d} />}
         {tab === 'penalties' && <Penalties d={d} />}

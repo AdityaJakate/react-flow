@@ -1,4 +1,4 @@
-import type { Change, DocumentDetail, ImpactNote, Meta, Profile, SearchHit, View } from './types';
+import type { DocumentDetail, ImpactNote, Meta, Profile, SearchHit, SiteChange, View } from './types';
 
 export class ApiError extends Error {
   constructor(public status: number, message: string) { super(message); }
@@ -57,11 +57,19 @@ export async function request<T>(path: string, init: RequestInit = {}, retries =
 
 const profileParam = (p?: Profile) => (p && p.entityType ? `profile=${encodeURIComponent(JSON.stringify(p))}` : '');
 
+/** Most rows the site-wide change feed is asked for. */
+/** The most register changes the server returns in one reply (its limit is 200). */
+export const CHANGES_LIMIT = 200;
+
 export const api = {
   meta: () => request<Meta>('/api/meta'),
   view: (p?: Profile) => request<View>(`/api/view?${profileParam(p)}`),
   document: (code: string, p?: Profile) => request<DocumentDetail>(`/api/documents/${encodeURIComponent(code)}?${profileParam(p)}`),
-  changes: (code: string) => request<Change[]>(`/api/documents/${encodeURIComponent(code)}/changes`),
+  /** Register changes after `since` (an instant), newest first, for the documents that apply to the profile (all without one). */
+  changes: (since: string, p?: Profile, limit = CHANGES_LIMIT) => {
+    const profile = profileParam(p);
+    return request<SiteChange[]>(`/api/changes?since=${encodeURIComponent(since)}&limit=${limit}${profile ? `&${profile}` : ''}`);
+  },
   impact: (code: string, p?: Profile) => request<ImpactNote>(`/api/documents/${encodeURIComponent(code)}/impact?${profileParam(p)}`),
   search: (q: string) => request<SearchHit[]>(`/api/search?q=${encodeURIComponent(q)}`),
 };

@@ -1,7 +1,6 @@
 import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { useQueries } from '@tanstack/react-query';
-import { api } from '../../api/client';
+import { CHANGES_LIMIT } from '../../api/client';
 import { daysFromToday, fmtDate, fmtInstant, inDaysText, inLastDays, type DueWindow } from '../../api/format';
 import type { DocumentSummary, TakesEffectEvent } from '../../api/types';
 import { AppliesBadge, RbiButton, TypeBadge } from '../../components/DocBits';
@@ -10,9 +9,8 @@ import { SourceTag } from '../../components/SourceTag';
 import { StatusBadge } from '../../components/StatusBadge';
 import { Badge, Card, Collapse, EmptyState, Icon, Segmented, TextButton } from '../../components/ui';
 import { useScope } from '../scope/scope';
-import {
-  LIST_CAP, addedLate, changeCounts, commentLine, countsText, sinceDate, type DueItem, type Since,
-} from './overview';
+import { LIST_CAP, addedLate, commentLine, sinceDate, type DueItem, type Since } from './overview';
+import type { RegisterChanges } from './useRegisterChanges';
 
 const docPath = (code: string) => `/documents/${encodeURIComponent(code)}`;
 
@@ -58,42 +56,39 @@ function NewDocumentRow({ d, showApplies, firstVisit }: { d: DocumentSummary; sh
   );
 }
 
-/** Register changes, one row per new document, read from each document's own change list. */
-function RegisterChangeRows({ docs, since }: { docs: DocumentSummary[]; since: Since }) {
+/** Register changes since the period started, one row per document, from the site-wide change feed. */
+function RegisterChangeRows({ changes }: { changes: RegisterChanges }) {
   const { link } = useScope();
-  const results = useQueries({ queries: docs.map((d) => ({ queryKey: ['changes', d.code], queryFn: () => api.changes(d.code), staleTime: 300_000 })) });
-  const loading = results.some((r) => r.isLoading);
-  const rows = docs.map((d, i) => ({ d, text: countsText(changeCounts(results[i].data ?? [], since)) })).filter((r) => r.text);
-  const { shown, more } = useCapped(rows);
-  if (rows.length === 0) return loading ? <p className="small muted" role="status">Checking the register…</p> : null;
+  const { shown, more } = useCapped(changes.rows);
+  if (changes.loading) return <p className="small muted" role="status">Checking the register…</p>;
+  if (changes.failed) return <p className="small muted">Register changes couldn't be loaded. Try again in a minute.</p>;
+  if (changes.rows.length === 0) return null;
   return (
     <>
       <h3 className="sub">Register changes</h3>
       <ul className="rows compact">
-        {shown.map(({ d, text }) => (
-          <li key={d.code} className="row">
+        {shown.map((r) => (
+          <li key={r.code} className="row">
             <div className="row-main">
-              <div className="row-title"><Link to={link(`${docPath(d.code)}?tab=summary`)}>{d.shortTitle ?? d.title}</Link></div>
-              <div className="row-meta"><span>{text}</span></div>
+              <div className="row-title"><Link to={link(`${docPath(r.code)}?tab=summary`)}>{r.title}</Link></div>
+              <div className="row-meta"><span>{r.text}</span></div>
             </div>
           </li>
         ))}
       </ul>
       {more}
+      {changes.truncated && <p className="small muted">Counts cover only the latest {CHANGES_LIMIT.toLocaleString('en-IN')} changes in this period.</p>}
     </>
   );
 }
 
-/** Most documents the register-change counts are read for: each is one request. */
-export const MAX_CHANGE_LOOKUPS = 50;
-
-/** What was added since this browser last opened the overview, and what that did to the register. */
-export function SinceSection({ since, docs, otherTypes, showApplies, onShowAll }:
-  { since: Since; docs: DocumentSummary[]; otherTypes: number; showApplies: boolean; onShowAll?: () => void }) {
+/** What was added since this browser last opened the overview, and what changed in the register. */
+export function SinceSection({ since, docs, changes, otherTypes, showApplies, onShowAll }:
+  { since: Since; docs: DocumentSummary[]; changes: RegisterChanges; otherTypes: number; showApplies: boolean; onShowAll?: () => void }) {
   const { mine } = useScope();
   const date = sinceDate(since);
   const { shown, more } = useCapped(docs);
-  const lookups = useMemo(() => docs.slice(0, MAX_CHANGE_LOOKUPS), [docs]);
+  const nothing = docs.length === 0 && !changes.loading && !changes.failed && changes.rows.length === 0;
   return (
     <Card id="since" title="Since your last visit">
       <p className="muted">
@@ -101,16 +96,18 @@ export function SinceSection({ since, docs, otherTypes, showApplies, onShowAll }
           ? `Since ${date} (30 days ago). From now on this browser remembers when you were last here.`
           : `Since ${date}, your last visit here.`}
       </p>
-      {docs.length === 0 ? (
+      {nothing ? (
         <EmptyState icon="calendar" title={`Nothing new since ${date}`}>
-          {mine ? "Nothing that applies to you was added, and your register hasn't changed." : 'No documents were added.'}
+          {mine ? "Nothing that applies to you was added, and your register hasn't changed." : "No documents were added, and the register hasn't changed."}
         </EmptyState>
       ) : (
         <>
-          <h3 className="sub">New documents</h3>
-          <ul className="rows compact">{shown.map((d) => <NewDocumentRow key={d.code} d={d} showApplies={showApplies} firstVisit={since.firstVisit} />)}</ul>
-          {more}
-          <RegisterChangeRows docs={lookups} since={since} />
+          {docs.length > 0 && <>
+            <h3 className="sub">New documents</h3>
+            <ul className="rows compact">{shown.map((d) => <NewDocumentRow key={d.code} d={d} showApplies={showApplies} firstVisit={since.firstVisit} />)}</ul>
+            {more}
+          </>}
+          <RegisterChangeRows changes={changes} />
         </>
       )}
       {mine && otherTypes > 0 && onShowAll && (
