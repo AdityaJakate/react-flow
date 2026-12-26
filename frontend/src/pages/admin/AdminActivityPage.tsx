@@ -30,7 +30,7 @@ export function AdminActivityPage() {
     <div className="stack">
       <Segmented label="Period" options={PERIODS} value={days} onChange={setDays} />
       {q.isLoading ? <Loading /> : q.error ? <ErrorState error={q.error} /> : <Report report={q.data!} />}
-      <p className="muted small">A person is counted once per document per day on each browser. Editors' own clicks aren't counted.</p>
+      <p className="muted small">A person is counted once per document per day on each browser. Editors' own clicks aren't counted. Tabs count presses only, and Full document opens by itself.</p>
     </div>
   );
 }

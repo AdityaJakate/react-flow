@@ -30,7 +30,7 @@ export function DocumentsPage() {
     ...(hasProfile ? [{ key: 'applies', header: 'For you', width: '140px', render: (d: DocumentSummary) => <AppliesBadge doc={d} />,
       sortValue: (d: DocumentSummary) => (d.applies ? 0 : 1) }] : []),
     { key: 'actions', header: '', width: '210px', align: 'right', render: (d) => (
-        <div className="cell-actions"><RbiButton url={d.sourceUrl} label="RBI" /><ViewButton code={d.code} /></div>) },
+        <div className="cell-actions"><RbiButton url={d.sourceUrl} code={d.code} label="RBI" /><ViewButton code={d.code} /></div>) },
   ];
 
   if (view.isLoading) return <Loading />;

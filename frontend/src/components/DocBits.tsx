@@ -1,4 +1,5 @@
 import type { DocumentSummary } from '../api/types';
+import { countClick } from '../features/activity/activity';
 import { Badge, LinkButton, typeTone } from './ui';
 
 /** The reader's tabs, also named in the editors' click summary. */
@@ -19,7 +20,7 @@ export function ViewButton({ code }: { code: string }) {
   return <LinkButton to={`/documents/${code}`} size="sm" variant="primary" icon="eye" aria-label="View document">View</LinkButton>;
 }
 
-export function RbiButton({ url, label = 'RBI website' }: { url?: string; label?: string }) {
+export function RbiButton({ url, code, label = 'RBI website' }: { url?: string; code: string; label?: string }) {
   if (!url) return null;
-  return <LinkButton to={url} size="sm" icon="external">{label}</LinkButton>;
+  return <LinkButton to={url} size="sm" icon="external" onClick={() => countClick('OPEN_RBI', code)}>{label}</LinkButton>;
 }

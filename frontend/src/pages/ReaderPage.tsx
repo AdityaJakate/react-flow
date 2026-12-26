@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { useParams, useSearchParams } from 'react-router-dom';
 import { useQuery } from '@tanstack/react-query';
 import { api } from '../api/client';
@@ -6,6 +6,7 @@ import { fmtDate, lakh } from '../api/format';
 import type { DocumentDetail, Link as DocLink } from '../api/types';
 import { AppliesBadge, READER_TABS, RbiButton, TypeBadge, ViewButton } from '../components/DocBits';
 import { Badge, Card, Collapse, EmptyState, ErrorState, Icon, LinkButton, Loading, Segmented, Tabs, priorityTone } from '../components/ui';
+import { countClick } from '../features/activity/activity';
 import { useProfile } from '../features/profile/profile';
 
 type Tab = keyof typeof READER_TABS;
@@ -16,6 +17,9 @@ export function ReaderPage() {
   const [params, setParams] = useSearchParams();
   const tab = (params.get('tab') as Tab) || 'full';
   const q = useQuery({ queryKey: ['doc', code, profile], queryFn: () => api.document(code, profile) });
+
+  const loadedCode = q.data?.document.code;
+  useEffect(() => { if (loadedCode) countClick('OPEN_DOCUMENT', loadedCode); }, [loadedCode]);
 
   if (q.isLoading) return <Loading />;
   if (q.error) return <ErrorState error={q.error} />;
@@ -41,12 +45,12 @@ export function ReaderPage() {
           <h1>{doc.title}</h1>
           {doc.refNo && <p className="page-sub">{doc.refNo}</p>}
         </div>
-        <div className="page-actions"><RbiButton url={doc.sourceUrl} label="Open on RBI's website" /></div>
+        <div className="page-actions"><RbiButton url={doc.sourceUrl} code={doc.code} label="Open on RBI's website" /></div>
       </div>
       {profile?.entityType && doc.reason && (
         <div className={`callout ${doc.applies ? 'callout-blue' : ''}`}><strong className="callout-title">{doc.applies ? 'Why it applies to you' : 'Why it doesn\'t apply to you'}</strong>{doc.reason}</div>
       )}
-      <Tabs items={tabs} active={tab} onChange={(t) => setParams({ tab: t }, { replace: true })} />
+      <Tabs items={tabs} active={tab} onChange={(t) => { setParams({ tab: t }, { replace: true }); countClick('OPEN_TAB', doc.code, t); }} />
       <div className="tab-body">
         {tab === 'full' && <FullText d={d} />}
         {tab === 'summary' && <Summary d={d} />}
@@ -63,7 +67,7 @@ function FullText({ d }: { d: DocumentDetail }) {
   if (d.chapters.length === 0) return (
     <Card>
       {d.preamble && <p>{d.preamble}</p>}
-      <EmptyState title="Paragraphs aren't loaded for this document" action={<RbiButton url={d.document.sourceUrl} label="Read it on RBI's website" />}>
+      <EmptyState title="Paragraphs aren't loaded for this document" action={<RbiButton url={d.document.sourceUrl} code={d.document.code} label="Read it on RBI's website" />}>
         The summary and links are here; the full text is on RBI's page.
       </EmptyState>
     </Card>

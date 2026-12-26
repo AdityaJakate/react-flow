@@ -29,7 +29,8 @@ export function HelpPage() {
         </Card>
       </div>
       <Card title="How we decide what applies to you">
-        <p>Each document carries a rule based on your answers, such as your entity type, layer and activities. When the rule matches, the document shows as applying to you, with the reason. Your answers stay in your browser.</p>
+        <p>Each document carries a rule based on your answers, such as your entity type, layer and activities. When the rule matches, the document shows as applying to you, with the reason. Your answers are used only to work out what applies to you.</p>
+        <p>We count how many times each document is opened. The count doesn't include who opened it.</p>
       </Card>
     </>
   );
