@@ -27,15 +27,17 @@ const KINDS = Object.keys(KIND_LABELS) as FollowKind[];
 const isItem = (x: unknown): x is FollowItem => {
   const i = x as FollowItem;
   return !!i && KINDS.includes(i.kind) && typeof i.value === 'string' && !!i.value && typeof i.label === 'string'
-    && typeof i.since === 'string';
+    && typeof i.since === 'string' && !Number.isNaN(Date.parse(i.since));
 };
 
-/** The stored list, leaving out anything that isn't a well-formed item. A broken value is an empty list. */
+/** The stored list, leaving out anything that isn't a well-formed item, and repeats. A broken value is an empty list. */
 export function parseFollowing(raw: string | null | undefined): FollowItem[] {
   if (!raw) return [];
   try {
     const list = JSON.parse(raw);
-    return Array.isArray(list) ? list.filter(isItem).slice(0, FOLLOW_LIMIT) : [];
+    if (!Array.isArray(list)) return [];
+    const items = list.filter(isItem);
+    return items.filter((item, i) => items.findIndex((x) => sameTarget(x, item)) === i).slice(0, FOLLOW_LIMIT);
   } catch {
     return [];
   }

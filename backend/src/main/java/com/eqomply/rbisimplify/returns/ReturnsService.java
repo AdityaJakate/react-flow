@@ -46,7 +46,7 @@ import java.util.*;
  */
 @Service
 public class ReturnsService {
-    public static final String NOTE = "RBI's list gives no due dates. Check the paragraph for when each is due.";
+    public static final String NOTE = "RBI's list gives no due dates. Where an editor has read one from RBI's text, it shows here; otherwise check the paragraph.";
 
     private final JdbcTemplate jdbc;
     private final MatchService matches;

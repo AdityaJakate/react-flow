@@ -1,5 +1,5 @@
 import { fmtDate } from '../../api/format';
-import type { FaqLink, FaqPage, FaqSearchItem, SourceTag } from '../../api/types';
+import type { FaqDocumentLink, FaqLink, FaqPage, FaqSearchItem, SourceTag } from '../../api/types';
 import { paraUrl } from '../reader/reader';
 
 /** FAQs shown under a paragraph before "N more RBI FAQs". */
@@ -17,10 +17,15 @@ export function faqFromLine(page: Pick<FaqPage, 'title' | 'issuedOn' | 'readOn'>
 /** "1 more RBI FAQ", "2 more RBI FAQs" */
 export const moreFaqsText = (n: number) => `${n} more RBI ${n === 1 ? 'FAQ' : 'FAQs'}`;
 
-/** Where a search result leads: the first paragraph it is linked to, else its document, else RBI's FAQ page. */
-export function faqHref(item: Pick<FaqSearchItem, 'links' | 'faq'>): string {
+/**
+ * Where a search result leads: the first paragraph it is linked to, else its document, else RBI's FAQ page. `link` is
+ * the link followed (absent for RBI's page), so the result can say when it was matched by topic.
+ */
+export function faqTarget(item: Pick<FaqSearchItem, 'links' | 'faq'>): { href: string; link?: FaqDocumentLink } {
   const withPara = item.links.find((l) => l.para);
-  if (withPara) return paraUrl('', withPara.documentCode, withPara.para!);
+  if (withPara) return { href: paraUrl('', withPara.documentCode, withPara.para!), link: withPara };
   const doc = item.links[0];
-  return doc ? `/documents/${encodeURIComponent(doc.documentCode)}` : item.faq.url;
+  return doc ? { href: `/documents/${encodeURIComponent(doc.documentCode)}`, link: doc } : { href: item.faq.url };
 }
+
+export const faqHref = (item: Pick<FaqSearchItem, 'links' | 'faq'>) => faqTarget(item).href;

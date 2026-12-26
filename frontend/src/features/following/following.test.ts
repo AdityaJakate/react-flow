@@ -17,6 +17,10 @@ it('reads the stored list, dropping anything malformed', () => {
   expect(parseFollowing(JSON.stringify([item({}), { kind: 'nope', value: 'x', label: 'x', since: 'x' }, { kind: 'doc' }]))).toEqual([item({})]);
 });
 
+it('keeps one of each item and drops a date that is not a date', () => {
+  expect(parseFollowing(JSON.stringify([item({}), item({ label: 'again' }), item({ value: 'md-2', since: 'soon' })]))).toEqual([item({})]);
+});
+
 it('adds to the top once, up to 50, and removes', () => {
   const one = addFollow([], item({}));
   expect(one).toEqual({ list: [item({})], outcome: 'added' });

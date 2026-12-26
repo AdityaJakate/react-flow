@@ -97,6 +97,7 @@ public class FaqImporter implements RbiImportStep {
         result.put("pagesListed", listed.size());
         Map<FaqStore.Outcome, Integer> outcomes = new EnumMap<>(FaqStore.Outcome.class);
         List<Map<String, String>> failed = new ArrayList<>();
+        List<Map<String, Object>> numberGaps = new ArrayList<>();
         int read = 0, withoutQuestions = 0, failures = 0;
         for (FaqIndexEntry entry : listed.subList(0, Math.min(listed.size(), maxPages))) {
             String url = pageUrl(entry.externalId());
@@ -105,6 +106,8 @@ public class FaqImporter implements RbiImportStep {
                 FaqPage page = FaqPageParser.parse(fetcher.fetch(url), url);
                 read++;
                 if (page.items().isEmpty()) { withoutQuestions++; continue; }
+                List<String> gaps = FaqPageParser.numberingGaps(page.items());
+                if (!gaps.isEmpty() && numberGaps.size() < MAX_FAILURES_SHOWN) numberGaps.add(Map.of("url", url, "gaps", gaps));
                 outcomes.merge(store.store(page, entry, today), 1, Integer::sum);
             } catch (InterruptedException e) {
                 throw e;
@@ -128,6 +131,8 @@ public class FaqImporter implements RbiImportStep {
         if (removed < 0) result.put("removalHeld", true);
         if (listed.size() > maxPages) result.put("pagesNotReadOverCap", listed.size() - maxPages);
         if (!failed.isEmpty()) result.put("failed", failed);
+        // A skip in RBI's numbering usually means a question was read into the answer before it: worth a look.
+        if (!numberGaps.isEmpty()) result.put("pagesWithNumberGaps", numberGaps);
         log.info("RBI FAQs read: {} listed, {} read, {} without questions, {} failed, outcomes {}", listed.size(), read,
                 withoutQuestions, failures, outcomes);
     }

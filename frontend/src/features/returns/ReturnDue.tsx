@@ -10,7 +10,8 @@ export function ReturnDueCell({ due }: { due?: ReturnDue }) {
   return (
     <div>
       <DueLabel rule={returnDueRule(due)} words={due.words} />
-      <div className="small muted"><Link to={paraUrl('', due.documentCode, due.para)} title={due.documentTitle}>{checkedLine(due)}</Link></div>
+      <div className="small muted"><Link to={paraUrl('', due.documentCode, due.para)} title={due.documentTitle}>
+        {checkedLine(due)}<span className="sr-only"> of {due.documentTitle}</span></Link></div>
     </div>
   );
 }

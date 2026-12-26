@@ -3,7 +3,7 @@ import { useQuery } from '@tanstack/react-query';
 import { api } from '../api/client';
 import type { FaqSearchItem, SearchHit } from '../api/types';
 import { SourceTag } from '../components/SourceTag';
-import { faqHref, faqSourceTag } from '../features/faqs/faq';
+import { faqTarget } from '../features/faqs/faq';
 import { Card, EmptyState, ErrorState, Loading, PageHeader } from '../components/ui';
 import { paraUrl } from '../features/reader/reader';
 import { usePageTitle } from '../hooks/usePageTitle';
@@ -51,14 +51,17 @@ export function SearchPage() {
   );
 }
 
+const RBI_TEXT = { kind: 'RBI_TEXT' } as const;
+const OUR_MAPPING = { kind: 'OUR_MAPPING' } as const;
+
 /** RBI's FAQs that match: each question leads to the paragraph it is linked to, else its document, else RBI's page. */
 function FaqResults({ items, total }: { items: FaqSearchItem[]; total: number }) {
   return (
     <Card title={`RBI FAQs (${total})`} padded={false}>
       <ul className="rows">
         {items.map((f) => {
-          const to = faqHref(f);
-          const external = /^https?:/.test(to);
+          const { href: to, link } = faqTarget(f);
+          const external = !link;
           return (
             <li key={f.id} className="row">
               <div className="row-main">
@@ -67,7 +70,12 @@ function FaqResults({ items, total }: { items: FaqSearchItem[]; total: number })
                     ? <a href={to} target="_blank" rel="noopener noreferrer">{f.question}<span className="sr-only"> (opens RBI's website)</span></a>
                     : <Link to={to}>{f.question}</Link>}
                 </div>
-                <div className="row-meta"><span>{f.faq.title}</span><SourceTag tag={faqSourceTag({ kind: f.links[0]?.kind ?? 'rbi_cites' })} /></div>
+                <div className="row-meta">
+                  <span>{f.faq.title}</span>
+                  {/* The question and answer are RBI's own words; a topic match is ours, and says so. */}
+                  <SourceTag tag={RBI_TEXT} />
+                  {link?.kind === 'our_mapping' && <><SourceTag tag={OUR_MAPPING} /><span className="sr-only">linked by topic</span></>}
+                </div>
                 {f.snippet && <div className="row-line"><Snippet text={f.snippet} /></div>}
               </div>
             </li>

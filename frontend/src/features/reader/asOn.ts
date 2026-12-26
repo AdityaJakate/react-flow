@@ -8,6 +8,8 @@ export const AS_ON_PARAM = 'asOn';
 export const AS_ON_MIN = '1900-01-01';
 export const AS_ON_MAX = '2100-12-31';
 
+/** What the banner always says, in the server's words; used when an older server sends none. */
+export const AS_ON_NOTE = 'Worked out from the dates we hold; it is not a record of what this site showed on that date.';
 export const AS_ON_ERROR = 'Enter a full date, like 31/03/2026.';
 export const FUTURE_LINE = "Changes RBI hasn't issued yet can't show here.";
 export const TODAY_ONLY_LINE = "This tab shows today's position.";

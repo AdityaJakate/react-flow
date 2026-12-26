@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useId, useRef, useState } from 'react';
 import type { LinkedFaq } from '../../api/types';
 import { SourceTag } from '../../components/SourceTag';
 import { TextButton } from '../../components/ui';
@@ -47,10 +47,11 @@ export function FaqList({ faqs, showMatch = false }: { faqs?: LinkedFaq[]; showM
 
 /** FAQs linked to the document as a whole: RBI names it but no paragraph we hold, or we matched it by topic. */
 export function DocumentFaqs({ faqs }: { faqs?: LinkedFaq[] }) {
+  const headingId = useId();
   if (!faqs?.length) return null;
   return (
-    <section className="document-faqs" aria-labelledby="document-faqs">
-      <h2 className="sub" id="document-faqs">RBI FAQs on this document</h2>
+    <section className="document-faqs" aria-labelledby={headingId}>
+      <h2 className="sub" id={headingId}>RBI FAQs on this document</h2>
       <FaqList faqs={faqs} showMatch />
     </section>
   );

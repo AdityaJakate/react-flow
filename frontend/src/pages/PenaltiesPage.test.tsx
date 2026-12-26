@@ -84,3 +84,8 @@ it("labels our mappings in the panel, and shows the text's notes as what the tex
   expect(within(says).getByText(/In short: review risk categories/)).toBeInTheDocument();
   expect(within(panel).queryByText('The rule')).not.toBeInTheDocument();
 });
+
+it('keeps a theme from an old link shown as chosen, though no penalty has it now', async () => {
+  renderPage(<PenaltiesPage />, { path: '/penalties?theme=doc:gone' });
+  expect(await screen.findByRole('combobox', { name: /Theme/ })).toHaveValue('doc:gone');
+});

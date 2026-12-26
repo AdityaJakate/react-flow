@@ -31,3 +31,11 @@ it('is hidden where the browser keeps no list', () => {
   renderPage(<FollowButton kind="doc" value="md-1" label="KYC" />);
   expect(screen.queryByRole('button')).not.toBeInTheDocument();
 });
+
+it('says so when the browser refuses to save, though it let the site keep a list before', () => {
+  renderPage(<FollowButton kind="doc" value="md-1" label="KYC" />);
+  vi.spyOn(Storage.prototype, 'setItem').mockImplementation(() => { throw new Error('quota'); });
+  fireEvent.click(screen.getByRole('button', { name: 'Follow' }));
+  expect(screen.getByRole('alert')).toHaveTextContent("Your browser isn't letting this site keep a list, so following doesn't work here.");
+  expect(screen.getByRole('button', { name: 'Follow' })).toHaveAttribute('aria-pressed', 'false');
+});

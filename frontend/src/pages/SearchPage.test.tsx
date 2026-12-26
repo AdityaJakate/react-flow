@@ -27,18 +27,26 @@ const faqPage = { externalId: '179', title: 'Asset Reconstruction Companies', ur
 
 it("groups RBI's FAQs that match, each leading to its paragraph or RBI's page", async () => {
   vi.spyOn(api, 'search').mockResolvedValue([]);
-  vi.mocked(api.faqs).mockResolvedValue({ ...NO_FAQS, q: 'kyc', total: 2, items: [
+  vi.mocked(api.faqs).mockResolvedValue({ ...NO_FAQS, q: 'kyc', total: 3, items: [
     { id: 1, question: 'Do ARCs need KYC?', answer: 'Yes.', faq: faqPage, snippet: 'ARCs follow <b>KYC</b>',
       links: [{ documentCode: 'md-12927', documentTitle: 'ARC KYC Directions', para: '4', kind: 'rbi_cites', label: 'RBI text' }] },
     { id: 2, question: 'What is an ARC?', answer: 'A company.', faq: faqPage, links: [] },
+    { id: 3, question: 'Who checks KYC?', answer: 'The bank.', faq: faqPage,
+      links: [{ documentCode: 'md-kyc', documentTitle: 'KYC Directions', kind: 'our_mapping', label: 'Our mapping' }] },
   ] });
   render(<QueryClientProvider client={new QueryClient()}><MemoryRouter initialEntries={['/search?q=kyc']}><SearchPage /></MemoryRouter></QueryClientProvider>);
-  const group = await screen.findByRole('region', { name: 'RBI FAQs (2)' });
+  const group = await screen.findByRole('region', { name: 'RBI FAQs (3)' });
   expect(within(group).getByRole('link', { name: 'Do ARCs need KYC?' })).toHaveAttribute('href', '/documents/md-12927?tab=full#para-4');
   expect(within(group).getByRole('link', { name: /What is an ARC\?/ })).toHaveAttribute('href', faqPage.url);
-  expect(within(group).getAllByText('Asset Reconstruction Companies')).toHaveLength(2);
+  expect(within(group).getAllByText('Asset Reconstruction Companies')).toHaveLength(3);
   expect(within(group).getByText('KYC', { selector: 'mark' })).toBeInTheDocument();
-  expect(within(group).getAllByText('RBI text').length).toBeGreaterThan(0);
+  // RBI's own words are RBI text on every row; only the topic match adds our mapping.
+  expect(within(group).getAllByText('RBI text')).toHaveLength(3);
+  const topic = within(group).getByRole('link', { name: 'Who checks KYC?' }).closest('li')!;
+  expect(topic).toHaveAttribute('class', 'row');
+  expect(within(topic).getByText('Our mapping')).toBeInTheDocument();
+  expect(within(topic).getByText('linked by topic')).toHaveClass('sr-only');
+  expect(within(group).getByRole('link', { name: 'Who checks KYC?' })).toHaveAttribute('href', '/documents/md-kyc');
   expect(api.faqs).toHaveBeenCalledWith('kyc');
 });
 

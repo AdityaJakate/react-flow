@@ -11,7 +11,7 @@ const ret = (r: Partial<RbiReturn>): RbiReturn => ({
 });
 const duty = (code: string, title = `Submit return ${code}`) => ({ code, title, documentCode: 'md-1', documentTitle: 'Returns Directions', para: '4' });
 const result: ReturnsResult = {
-  entityType: 'NBFC', total: 2, linkedDuties: 4, note: "RBI's list gives no due dates. Check the paragraph for when each is due.",
+  entityType: 'NBFC', total: 2, linkedDuties: 4, note: "RBI's list gives no due dates. Where an editor has read one from RBI's text, it shows here; otherwise check the paragraph.",
   sources: [{ url: 'https://rbi.example/returns', readOn: '2026-12-26', rows: 227 }],
   rows: [ret({ id: 1, code: 'DNBS10', duties: [duty('a'), duty('b'), duty('c'), duty('d')] }), ret({ id: 2, name: 'Statement of short-term dynamic liquidity', footnote: '@' })],
 };
@@ -61,7 +61,7 @@ it('shows the editor-checked due date with its paragraph, and "Check the paragra
   renderPage(<ReturnsPage />, { path: '/returns' });
   const row = (await screen.findByText('DNBS01')).closest('tr')!;
   expect(within(row).getByText('Every quarter, by the 15th of the month after each quarter')).toBeInTheDocument();
-  expect(within(row).getByRole('link', { name: 'Checked by an editor, para 12' })).toHaveAttribute('href', '/documents/md-1?tab=full#para-12');
+  expect(within(row).getByRole('link', { name: 'Checked by an editor, para 12 of Returns Directions' })).toHaveAttribute('href', '/documents/md-1?tab=full#para-12');
   expect(within(screen.getByText('DNBS02').closest('tr')!).getByText('Check the paragraph')).toHaveClass('muted');
   expect(screen.getByText("Holds the 1 return with an editor-checked due date on a set day. The other 1 isn't in it.")).toBeInTheDocument();
 });

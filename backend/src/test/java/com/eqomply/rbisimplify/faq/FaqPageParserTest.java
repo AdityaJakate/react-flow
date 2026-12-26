@@ -83,6 +83,19 @@ class FaqPageParserTest {
     }
 
     @Test
+    void aSkipInRbisNumberingIsReportedSoAFoldedQuestionIsSeen() {
+        String html = """
+                <h2>Date : Jan 07, 2026</h2><h2>FAQs</h2>
+                <p>1. What is it?</p><p>A thing.</p><p>2. Who runs it.</p><p>NPCI.</p><p>3. When?</p><p>Daily.</p>
+                <p>A. Next part</p><p>1. Where?</p><p>Here.</p>""";
+        List<ParsedFaqItem> items = FaqPageParser.parse(html, "https://www.rbi.org.in/Scripts/FAQDisplay.aspx?Id=9").items();
+        assertEquals(List.of("1", "3", "1"), items.stream().map(ParsedFaqItem::no).toList(),
+                "set like its answers, the full-stop question 2 is read into answer 1: the known risk");
+        assertEquals(List.of("3 after 1"), FaqPageParser.numberingGaps(items), "a restart at 1 in a new section is no gap");
+        assertEquals(List.of(), FaqPageParser.numberingGaps(FaqFixtures.arcsPage().items()));
+    }
+
+    @Test
     void aPageWithoutQuestionsGivesNone() {
         String html = "<h2>Date : Dec 12, 2019</h2><h2>Senior Citizens Savings Scheme, 2004</h2><p><a href=\"/x.pdf\">PDF</a></p>";
         FaqPage page = FaqPageParser.parse(html, "https://www.rbi.org.in/Scripts/FAQDisplay.aspx?Id=62");

@@ -54,6 +54,8 @@ export function PenaltiesPage() {
         <label className="inline-select">Theme
           <select value={theme ?? ''} onChange={(e) => set({ [THEME_PARAM]: e.target.value || undefined })}>
             <option value="">All themes</option>
+            {/* A theme from an old link that no penalty has now still shows as chosen, so the empty table makes sense. */}
+            {theme && !r.themes.some((t) => t.key === theme) && <option value={theme}>{theme}</option>}
             {r.themes.map((t) => <option key={t.key} value={t.key}>{t.label} ({t.count})</option>)}
           </select></label>
         <SourceTag tag={OUR_MAPPING} />

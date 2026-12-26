@@ -15,13 +15,13 @@ public final class InForceOn {
     }
 
     /**
-     * As {@link #from(LocalDate, LocalDate)}, for a paragraph that an amendment inserted: not before the earliest date
-     * an inserting amendment comes into force ({@code insertedOn}, null when none inserted it or none gives a date).
+     * As {@link #from(LocalDate, LocalDate)}, for a paragraph that an amendment inserted ({@code insertedOn}: the earliest
+     * date an inserting amendment comes into force, null when none inserted it or none gives a date). The paragraph's own
+     * date, when it has one, is the most exact we hold and wins; otherwise it starts no earlier than {@code insertedOn}.
      */
     public static LocalDate from(LocalDate paragraphFrom, LocalDate documentFrom, LocalDate insertedOn) {
-        LocalDate own = from(paragraphFrom, documentFrom);
-        if (insertedOn == null) return own;
-        return own == null || insertedOn.isAfter(own) ? insertedOn : own;
+        if (paragraphFrom != null || insertedOn == null) return from(paragraphFrom, documentFrom);
+        return documentFrom == null || insertedOn.isAfter(documentFrom) ? insertedOn : documentFrom;
     }
 
     /** True when {@code from} is known and on or before {@code day}. An unknown start (a draft) is never in force. */

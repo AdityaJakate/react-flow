@@ -49,6 +49,9 @@ class AsOnDateTest {
         assertEquals(doc, InForceOn.from(null, doc, null));
         assertEquals(LocalDate.of(2027, 6, 1), InForceOn.from(LocalDate.of(2027, 6, 1), doc, inserted), "its own later date wins");
         assertEquals(inserted, InForceOn.from(null, null, inserted));
+        assertEquals(LocalDate.of(2026, 4, 1), InForceOn.from(LocalDate.of(2026, 4, 1), doc, inserted),
+                "its own earlier date wins too: it is the most exact date we hold");
+        assertEquals(doc, InForceOn.from(null, doc, LocalDate.of(2025, 1, 1)), "an insert before the document's start moves nothing");
 
         Dtos.ParagraphNotice insertedBy = new Dtos.ParagraphNotice("a2", "A2", inserted, "IN_FORCE_FROM", "Inserted", false);
         Dtos.ParagraphNotice earlierInsert = new Dtos.ParagraphNotice("a1", "A1", LocalDate.of(2026, 7, 1), "IN_FORCE", "Inserted", true);

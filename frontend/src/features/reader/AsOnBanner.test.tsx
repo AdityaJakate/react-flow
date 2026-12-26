@@ -21,6 +21,11 @@ it('says which date is shown, how it was worked out, and goes back to today', ()
   expect(onToday).toHaveBeenCalled();
 });
 
+it("says how the date was worked out even when an older server sends no note", () => {
+  render(<AsOnBanner asOn={asOn({ note: '' })} doc={{ issuedOn: '2025-11-28' }} onToday={vi.fn()} today={today} />);
+  expect(within(screen.getByRole('region', { name: 'Date shown' })).getByText(NOTE)).toBeInTheDocument();
+});
+
 it('warns for a future date and for a date before the document was issued', () => {
   const { rerender } = render(<AsOnBanner asOn={asOn({ date: '2027-04-01' })} doc={{ issuedOn: '2025-11-28' }} onToday={vi.fn()} today={today} />);
   expect(screen.getByText("Changes RBI hasn't issued yet can't show here.")).toBeInTheDocument();

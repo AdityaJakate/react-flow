@@ -12,6 +12,7 @@ import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.HashSet;
 import java.util.List;
+import java.util.Objects;
 import java.util.Optional;
 import java.util.Set;
 import java.util.regex.Matcher;
@@ -44,6 +45,7 @@ public final class FaqPageParser {
     private static final Pattern ANNEX = Pattern.compile("^(annex(ure)?|appendix)\\b[\\s\\-–:]*([ivx]+|\\d+|[a-z])?\\b.{0,80}$", Pattern.CASE_INSENSITIVE);
     private static final Pattern FOOTER = Pattern.compile("^(Back to previous page|Last Updated On)\\b", Pattern.CASE_INSENSITIVE);
     private static final Pattern ID = Pattern.compile("[?&]id=(\\d+)", Pattern.CASE_INSENSITIVE);
+    private static final Pattern DIGITS = Pattern.compile("\\d+");
 
     public static FaqPage parse(String html, String url) {
         Document doc = Jsoup.parse(html, url);
@@ -89,6 +91,27 @@ public final class FaqPageParser {
         }
         if (current != null) out.add(current.done());
         return out;
+    }
+
+    /**
+     * Where RBI's numbering skips on a page ("Q48 after Q46"): the usual sign that a question ending with a full stop,
+     * set like the answers, was read into the answer before it. Numbering may run on across sections or restart at 1
+     * in a new one. For the import's report, so an editor can look; nothing is guessed or moved.
+     */
+    static List<String> numberingGaps(List<ParsedFaqItem> items) {
+        List<String> gaps = new ArrayList<>();
+        Integer previous = null;
+        String previousNo = null, previousSection = null;
+        for (ParsedFaqItem it : items) {
+            Matcher m = DIGITS.matcher(it.no() == null ? "" : it.no());
+            if (!m.find()) continue;
+            int n = Integer.parseInt(m.group());
+            boolean newSection = previous != null && !Objects.equals(previousSection, it.section());
+            boolean inTurn = previous == null ? n == 1 : n == previous + 1 || (newSection && n == 1);
+            if (!inTurn) gaps.add(previousNo == null ? "starts at " + it.no() : it.no() + " after " + previousNo);
+            previous = n; previousNo = it.no(); previousSection = it.section();
+        }
+        return gaps;
     }
 
     /** The styles of numbered blocks ending in "?" that no plain (unnumbered) paragraph has. */
