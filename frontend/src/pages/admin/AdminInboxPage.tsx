@@ -25,7 +25,11 @@ function RbiImportCard() {
   );
 }
 
-function AiCard() {
+const AI_NAMES: Record<string, string> = {
+  claude: 'Claude', openai: 'ChatGPT', gemini: 'Gemini', deepseek: 'DeepSeek', qwen: 'Qwen', custom: 'Custom model',
+};
+
+export function AiCard() {
   const qc = useQueryClient();
   const q = useQuery({ queryKey: ['ai-simplify'], queryFn: adminApi.aiStatus, refetchInterval: (r) => (r.state.data?.running ? 10_000 : false) });
   const start = useMutation({ mutationFn: adminApi.startAi, onSuccess: () => qc.invalidateQueries({ queryKey: ['ai-simplify'] }) });
@@ -38,8 +42,8 @@ function AiCard() {
       {q.isLoading ? <Loading /> : q.error ? <ErrorState error={q.error} /> : s && (
         <>
           {!s.keySet
-            ? <p className="muted small">Off. Set ANTHROPIC_API_KEY on the server to turn it on. Each document costs API credits.</p>
-            : <p className="muted small">Each night {s.model} reads documents whose full text is in, newest first, and writes a plain summary, what it changes, its obligations and any penalties the text states. Each point cites RBI's paragraph. Pressing the button costs API credits.</p>}
+            ? <p className="muted small">{`Off. ${s.problem ? `${s.problem} ` : ''}Set a key for Claude, ChatGPT, Gemini, DeepSeek, Qwen or another model on the server. Each document costs API credits.`}</p>
+            : <p className="muted small">{`Each night ${AI_NAMES[s.provider] ?? s.provider} (${s.model}) reads documents whose full text is in, newest first, and writes a plain summary, what it changes, its obligations and any penalties the text states. Each point cites RBI's paragraph. Pressing the button costs API credits.`}</p>}
           <div className="badges">{Object.entries(s.documents).map(([k, v]) => <Badge key={k} tone={k === 'Done' ? 'green' : k === 'Failed' ? 'red' : 'neutral'}>{k}: {v}</Badge>)}</div>
           {last?.finishedAt && <p className="muted small">Last run: {Object.entries(last.outcomes ?? {}).map(([k, v]) => `${k} ${v}`).join(', ') || 'nothing to do'} · {(last.inputTokens ?? 0).toLocaleString()} tokens in, {(last.outputTokens ?? 0).toLocaleString()} out{last.error ? ` · ${last.error}` : ''}</p>}
         </>
