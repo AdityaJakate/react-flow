@@ -1,4 +1,4 @@
-import type { AnchorHTMLAttributes, ButtonHTMLAttributes, ReactNode } from 'react';
+import { forwardRef, type AnchorHTMLAttributes, type ButtonHTMLAttributes, type ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 import { Icon, type IconName } from './Icon';
 
@@ -7,16 +7,17 @@ type Common = { variant?: Variant; size?: 'sm' | 'md'; icon?: IconName; iconRigh
 
 const cls = (v: Variant, s: string, extra?: string) => ['btn', `btn-${v}`, `btn-${s}`, extra].filter(Boolean).join(' ');
 
-export function Button({ variant = 'secondary', size = 'md', icon, iconRight, children, className, ...rest }:
-  Common & ButtonHTMLAttributes<HTMLButtonElement>) {
+/** Forwards its ref so a caller can move focus to it. */
+export const Button = forwardRef<HTMLButtonElement, Common & ButtonHTMLAttributes<HTMLButtonElement>>(function Button(
+  { variant = 'secondary', size = 'md', icon, iconRight, children, className, ...rest }, ref) {
   return (
-    <button type="button" className={cls(variant, size, className)} {...rest}>
+    <button ref={ref} type="button" className={cls(variant, size, className)} {...rest}>
       {icon && <Icon name={icon} size={size === 'sm' ? 14 : 16} />}
       {children && <span>{children}</span>}
       {iconRight && <Icon name={iconRight} size={size === 'sm' ? 14 : 16} />}
     </button>
   );
-}
+});
 
 /** A link styled as a button. Internal paths use the router; https links open in a new tab. */
 export function LinkButton({ to, variant = 'secondary', size = 'md', icon, iconRight, children, className, ...rest }:

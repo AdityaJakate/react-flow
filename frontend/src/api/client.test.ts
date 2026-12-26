@@ -34,4 +34,9 @@ describe('request', () => {
     vi.spyOn(globalThis, 'fetch').mockResolvedValue(reply('{"error":"Not found"}', 404));
     await expect(request('/api/documents/x')).rejects.toThrow('Not found');
   });
+
+  it('reads the message of a reply that names the problem in "message"', async () => {
+    vi.spyOn(globalThis, 'fetch').mockResolvedValue(reply('{"message":"It\'s already running."}', 409));
+    await expect(request('/api/admin/jobs/rss-ingest/run', { method: 'POST' })).rejects.toThrow("It's already running.");
+  });
 });

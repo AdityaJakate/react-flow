@@ -1,9 +1,7 @@
 package com.eqomply.rbisimplify.ingest;
 
-import com.eqomply.rbisimplify.seed.IngestProperties;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
-import org.springframework.scheduling.annotation.Scheduled;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.support.TransactionTemplate;
 import org.w3c.dom.Element;
@@ -30,20 +28,15 @@ public class RssIngestService {
 
     private final FeedSourceRepository feeds;
     private final InboxItemRepository inbox;
-    private final IngestProperties props;
     private final TransactionTemplate tx;
     private final HttpClient http = HttpClient.newBuilder().connectTimeout(Duration.ofSeconds(20))
             .followRedirects(HttpClient.Redirect.NORMAL).build();
 
-    public RssIngestService(FeedSourceRepository feeds, InboxItemRepository inbox, IngestProperties props, TransactionTemplate tx) {
-        this.feeds = feeds; this.inbox = inbox; this.props = props; this.tx = tx;
+    public RssIngestService(FeedSourceRepository feeds, InboxItemRepository inbox, TransactionTemplate tx) {
+        this.feeds = feeds; this.inbox = inbox; this.tx = tx;
     }
 
-    @Scheduled(cron = "${app.ingest.cron}", zone = "Asia/Kolkata")
-    public void scheduled() {
-        if (props.isEnabled()) runAll();
-    }
-
+    /** Reads every enabled feed. Callers go through the jobs package, which keeps two runs from overlapping. */
     public Map<String, Object> runAll() {
         Map<String, Object> result = new LinkedHashMap<>();
         for (FeedSource f : feeds.findByEnabledTrue()) {

@@ -2,7 +2,8 @@ import { useState } from 'react';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { adminApi, type InboxRow } from '../../api/admin';
 import { fmtDate } from '../../api/format';
-import { Badge, Button, Card, DataTable, ErrorState, LinkButton, Loading, Segmented, type Column } from '../../components/ui';
+import { Badge, Button, Card, ConfirmButton, DataTable, ErrorState, LinkButton, Loading, Segmented, type Column } from '../../components/ui';
+import { SPEND_CREDITS } from './jobs/jobText';
 
 /** Reading RBI's own pages: full text for each document, and new notifications. Runs nightly on the server. */
 function RbiImportCard() {
@@ -37,8 +38,9 @@ export function AiCard() {
   const last = s?.lastRun;
   return (
     <Card title="AI summaries, obligations and penalties"
-          actions={<Button size="sm" icon="sparkle" onClick={() => start.mutate()} disabled={start.isPending || s?.running || !s?.keySet}>
-            {s?.running ? 'Simplifying' : 'Simplify now'}</Button>}>
+          actions={<ConfirmButton ask blocked={start.isPending || !!s?.running || !s?.keySet} onConfirm={() => start.mutate()}
+                                  {...SPEND_CREDITS} icon="sparkle">
+            {s?.running ? 'Simplifying' : 'Simplify now'}</ConfirmButton>}>
       {q.isLoading ? <Loading /> : q.error ? <ErrorState error={q.error} /> : s && (
         <>
           {!s.keySet

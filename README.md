@@ -17,6 +17,58 @@ Screens: set up your profile, overview (stats, upcoming deadlines, what changed 
 
 The admin area (`/admin`) lets one or more editors add or change documents, write the rule for who a document applies to, and review new items that the RBI RSS feeds bring in every 6 hours.
 
+## Dev mode
+
+Dev mode runs the database, the API and the website on your machine, and picks up code changes as you save. It needs only Docker with Docker Compose 2.24 or later (`docker compose version`): no Java, Maven or Node on your machine.
+
+```bash
+./dev.sh
+```
+
+| What | Where | Runs in |
+| --- | --- | --- |
+| Website | http://localhost:5173 | Vite dev server (`node:22`), website changes show at once |
+| Admin | http://localhost:5173/admin, sign in as `admin` / `dev` | |
+| API | http://localhost:8080 | Spring Boot with devtools (`maven:3.9-eclipse-temurin-21`), restarts by itself when Java changes |
+| Database | `localhost:5432`, database `rbisimplify`, user `rbi`, password `rbi` | `postgres:16-alpine` |
+
+The first start downloads packages and takes a few minutes; later starts take seconds. Set `DEV_DB_PORT`, `DEV_API_PORT` or `DEV_WEB_PORT` to use other ports. The ports are open on this machine only (127.0.0.1), not to your network.
+
+How it differs from production:
+
+- The API runs with the `dev` profile (`backend/src/main/resources/application-dev.yml`).
+- Every schedule is off, so nothing calls RBI's site or spends AI credits by itself.
+- The admin login is `admin` / `dev` unless `dev.env` sets `ADMIN_PASSWORD`, and the bundled data packs are loaded into the empty database.
+- Data lives in a Docker volume, separate from production. Build output and packages stay in volumes too, so `backend/target` and `frontend/node_modules` on your machine are left alone.
+
+| Command | What it does |
+| --- | --- |
+| `./dev.sh` | Start, wait until ready, then follow the logs. Ctrl+C stops following; the stack keeps running |
+| `./dev.sh stop` | Stop everything, data kept |
+| `./dev.sh reset` | Start again with an empty database |
+
+To try a job, open Admin > Scheduled jobs and press Run now. Reading RBI's feeds and pages calls rbi.org.in. The AI job shows "Can't run here" until an AI key is set: put it in a `dev.env` file at the repo root (kept out of git), for example `ANTHROPIC_API_KEY=...`, and run `./dev.sh` again. A change to `backend/pom.xml` restarts the API container, which loads the new packages.
+
+### Without Docker
+
+```bash
+# Database
+docker run -d --name rbi-db -p 5432:5432 -e POSTGRES_DB=rbisimplify -e POSTGRES_USER=rbi -e POSTGRES_PASSWORD=rbi postgres:16-alpine
+
+# API on :8080, with schedules off and admin / dev
+cd backend
+mvn spring-boot:run -Dspring-boot.run.profiles=dev
+
+# Website on :5173, calling the API through the Vite proxy (API_TARGET, default http://localhost:8080)
+cd frontend
+npm install
+npm run dev
+```
+
+### Tests
+
+`mvn test` in `backend/` (tests that need PostgreSQL start one in Docker, and are skipped when Docker isn't running) and `npm test` in `frontend/`.
+
 ## Deploy on a server
 
 You need a Linux server with Docker and Docker Compose v2 (an AWS EC2 t3.small or bigger is enough).
@@ -50,24 +102,6 @@ The `backup` service writes a gzipped `pg_dump` to `deploy/backups/` once a day 
 cd deploy
 ./restore.sh backups/rbisimplify-20261215-0200.sql.gz
 ```
-
-## Run it locally for development
-
-```bash
-# Database
-docker run -d --name rbi-db -p 5432:5432 -e POSTGRES_DB=rbisimplify -e POSTGRES_USER=rbi -e POSTGRES_PASSWORD=rbi postgres:16-alpine
-
-# API on :8080
-cd backend
-ADMIN_PASSWORD=dev-password mvn spring-boot:run
-
-# Website on :5173, calling the API through the Vite proxy
-cd frontend
-npm install
-npm run dev
-```
-
-Tests: `mvn test` in `backend/` and `npm test` in `frontend/`.
 
 ## Settings
 
@@ -104,6 +138,13 @@ Public, no login:
 - `POST /api/activity`: adds one to today's total for a document open, a reader tab or a click through to RBI's page. Only daily totals are kept, nothing about the visitor; clicks by signed-in editors aren't counted. Nginx limits it to a short burst per visitor
 
 Admin, behind a session login with CSRF protection: `/api/admin/documents`, `/api/admin/inbox`, `/api/admin/audit`, and `GET`/`POST /api/admin/import/rbi` (status of the RBI text import, and start a run now), `GET`/`POST /api/admin/ai/simplify` (status of the AI step, and start a run now), and `GET /api/admin/activity?days=7` (how many people opened each document, and which reader tabs they used, over 1 to 365 days). Every change is written to an audit log.
+
+Scheduled jobs, for editors:
+
+- `GET /api/admin/jobs`: every background job (`rss-ingest`, `rbi-import`, `ai-simplify`) with its schedule in words, the next run when its schedule is on, whether it can run on this server, and its last 10 runs since the server started. `scheduledRunsOn` is false when no schedule is on, as in dev mode
+- `POST /api/admin/jobs/{id}/run`: starts a run in the background and answers 202 with the job. 409 when it is already running or can't run on this server (the message says which), 404 for an unknown id. Each run by hand is written to the audit log
+
+The inbox's refresh and the RBI import and AI buttons share the same runs, so a job never runs twice at once.
 
 ## Data and sources
 

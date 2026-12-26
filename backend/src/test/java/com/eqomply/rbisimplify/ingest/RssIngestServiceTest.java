@@ -1,6 +1,5 @@
 package com.eqomply.rbisimplify.ingest;
 
-import com.eqomply.rbisimplify.seed.IngestProperties;
 import org.junit.jupiter.api.Test;
 import org.springframework.transaction.support.TransactionCallback;
 import org.springframework.transaction.support.TransactionTemplate;
@@ -35,7 +34,7 @@ class RssIngestServiceTest {
         when(feeds.findById(1L)).thenReturn(Optional.of(feed));
         TransactionTemplate tx = mock(TransactionTemplate.class);
         when(tx.execute(any())).thenAnswer(inv -> ((TransactionCallback<Object>) inv.getArgument(0)).doInTransaction(null));
-        return new RssIngestService(feeds, inbox, new IngestProperties(), tx);
+        return new RssIngestService(feeds, inbox, tx);
     }
 
     @Test

@@ -29,6 +29,9 @@ export const adminApi = {
   startAi: () => request<AiStatus>('/api/admin/ai/simplify', { method: 'POST' }),
   setInboxStatus: (id: number, status: string, documentCode?: string) =>
     request<InboxRow>(`/api/admin/inbox/${id}/status`, { method: 'POST', body: JSON.stringify({ status, documentCode }) }),
+  jobs: () => request<JobList>('/api/admin/jobs'),
+  /** Starts a run in the background and returns the job as it is now. A 409 means it is already running or can't run here. */
+  runJob: (id: string) => request<Job>(`/api/admin/jobs/${encodeURIComponent(id)}/run`, { method: 'POST' }),
 };
 
 export interface RbiImportStatus {
@@ -50,3 +53,28 @@ export interface AiStatus {
   documents: Record<string, number>;
   lastRun: { outcomes?: Record<string, number>; inputTokens?: number; outputTokens?: number; finishedAt?: string; error?: string };
 }
+
+export type RunTrigger = 'SCHEDULE' | 'MANUAL' | 'STARTUP';
+export type RunOutcome = 'SUCCEEDED' | 'FAILED' | 'SKIPPED';
+
+/** One run of a job. The server keeps these in memory only, so the list starts again when it restarts. */
+export interface JobRun {
+  trigger: RunTrigger; triggeredBy?: string;
+  startedAt: string; finishedAt?: string;
+  outcome?: RunOutcome; summary?: string; error?: string;
+}
+
+export interface Job {
+  id: string; name: string; description: string;
+  cron: string; scheduleText: string;
+  /** Only when this job's schedule is on. */
+  nextRunAt?: string;
+  scheduled: boolean;
+  available: boolean; unavailableReason?: string;
+  costsCredits: boolean;
+  running: boolean; currentRun?: JobRun;
+  /** Newest first, at most 10. */
+  runs: JobRun[];
+}
+
+export interface JobList { scheduledRunsOn: boolean; jobs: Job[] }
