@@ -8,15 +8,14 @@ import com.anthropic.models.beta.messages.BetaStopReason;
 import com.anthropic.models.beta.messages.MessageCreateParams;
 import com.anthropic.models.beta.messages.StructuredMessage;
 import com.anthropic.models.beta.messages.StructuredMessageCreateParams;
-import org.springframework.stereotype.Component;
 
 import java.time.Duration;
 
 /**
  * Calls Claude through the Anthropic Java SDK with structured output, so the answer always fits {@link AiResult}.
  * If a safety check declines a request, the API's default fallback model answers instead.
+ * {@link AiConfig} creates it when Claude is the provider in use.
  */
-@Component
 public class ClaudeSimplifier implements Simplifier {
     private final AiProperties props;
     private volatile AnthropicClient client;
@@ -25,6 +24,12 @@ public class ClaudeSimplifier implements Simplifier {
 
     @Override
     public boolean available() { return !props.getApiKey().isBlank(); }
+
+    @Override
+    public String provider() { return "claude"; }
+
+    @Override
+    public String model() { return props.getModel(); }
 
     private AnthropicClient client() {
         if (client == null) {

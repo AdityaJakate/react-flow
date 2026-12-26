@@ -1,0 +1,84 @@
+package com.eqomply.rbisimplify.activity;
+
+import com.eqomply.rbisimplify.activity.ActivityDtos.ActivityReport;
+import com.eqomply.rbisimplify.admin.AppUserRepository;
+import com.eqomply.rbisimplify.admin.SecurityConfig;
+import org.junit.jupiter.api.Test;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.boot.test.autoconfigure.web.servlet.WebMvcTest;
+import org.springframework.context.annotation.Import;
+import org.springframework.http.MediaType;
+import org.springframework.security.test.context.support.WithMockUser;
+import org.springframework.test.context.bean.override.mockito.MockitoBean;
+import org.springframework.test.web.servlet.MockMvc;
+
+import java.util.List;
+
+import static org.mockito.ArgumentMatchers.any;
+import static org.mockito.Mockito.*;
+import static org.springframework.security.test.web.servlet.request.SecurityMockMvcRequestPostProcessors.csrf;
+import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get;
+import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.post;
+import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
+
+@WebMvcTest(ActivityController.class)
+@Import(SecurityConfig.class)
+class ActivityControllerTest {
+    @Autowired MockMvc mvc;
+    @MockitoBean ActivityService service;
+    @MockitoBean AppUserRepository users;
+
+    private static final String OPEN = """
+            {"action": "OPEN_DOCUMENT", "documentCode": "md-1", "firstToday": true}""";
+
+    private org.springframework.test.web.servlet.ResultActions send(String body) throws Exception {
+        return mvc.perform(post("/api/activity").with(csrf()).contentType(MediaType.APPLICATION_JSON).content(body));
+    }
+
+    @Test
+    void visitorClickIsCounted() throws Exception {
+        send(OPEN).andExpect(status().isNoContent());
+        verify(service).count(any());
+    }
+
+    @Test
+    @WithMockUser
+    void editorClickIsNotCounted() throws Exception {
+        send(OPEN).andExpect(status().isNoContent());
+        verify(service, never()).count(any());
+    }
+
+    @Test
+    void refusesAClickWithoutTheCsrfToken() throws Exception {
+        mvc.perform(post("/api/activity").contentType(MediaType.APPLICATION_JSON).content(OPEN)).andExpect(status().isForbidden());
+        verify(service, never()).count(any());
+    }
+
+    @Test
+    void refusesAnUnknownAction() throws Exception {
+        send("""
+                {"action": "DELETE_ALL", "documentCode": "md-1"}""").andExpect(status().isBadRequest());
+        verify(service, never()).count(any());
+    }
+
+    @Test
+    void refusesAnUnknownTab() throws Exception {
+        send("""
+                {"action": "OPEN_TAB", "documentCode": "md-1", "tab": "x"}""").andExpect(status().isBadRequest());
+        verify(service, never()).count(any());
+    }
+
+    @Test
+    void visitorCannotReadTheReport() throws Exception {
+        mvc.perform(get("/api/admin/activity")).andExpect(status().isUnauthorized());
+        verify(service, never()).report(anyInt());
+    }
+
+    @Test
+    @WithMockUser
+    void editorReadsTheReport() throws Exception {
+        when(service.report(7)).thenReturn(new ActivityReport(List.of(), List.of()));
+        mvc.perform(get("/api/admin/activity")).andExpect(status().isOk());
+        verify(service).report(7);
+    }
+}

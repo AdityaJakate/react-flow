@@ -24,6 +24,7 @@ export const adminApi = {
   refreshInbox: () => request<Record<string, unknown>>('/api/admin/inbox/refresh', { method: 'POST' }),
   rbiImportStatus: () => request<RbiImportStatus>('/api/admin/import/rbi'),
   startRbiImport: () => request<RbiImportStatus>('/api/admin/import/rbi', { method: 'POST' }),
+  activity: (days: number) => request<ActivityReport>(`/api/admin/activity?days=${days}`),
   aiStatus: () => request<AiStatus>('/api/admin/ai/simplify'),
   startAi: () => request<AiStatus>('/api/admin/ai/simplify', { method: 'POST' }),
   setInboxStatus: (id: number, status: string, documentCode?: string) =>
@@ -37,8 +38,15 @@ export interface RbiImportStatus {
   lastRun: Record<string, unknown>;
 }
 
+/** Totals only: the API doesn't store who clicked. */
+export type DocumentClicks = { documentCode: string; title: string; type?: string; people: number; opens: number; rbiClicks: number };
+export type TabClicks = { tab: string; clicks: number };
+export type ActivityReport = { documents: DocumentClicks[]; tabs: TabClicks[] };
+
 export interface AiStatus {
-  running: boolean; enabled: boolean; keySet: boolean; model: string; started?: boolean;
+  running: boolean; enabled: boolean; keySet: boolean; provider: string; model: string; started?: boolean;
+  /** Why the AI step is off, in one sentence. */
+  problem?: string;
   documents: Record<string, number>;
   lastRun: { outcomes?: Record<string, number>; inputTokens?: number; outputTokens?: number; finishedAt?: string; error?: string };
 }

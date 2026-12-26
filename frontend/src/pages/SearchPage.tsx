@@ -25,7 +25,7 @@ export function SearchPage() {
             {res.data.map((h, i) => (
               <li key={i} className="row">
                 <div className="row-main">
-                  <div className="row-title">{h.para ? `Paragraph ${h.para}: ${h.heading ?? ''}` : h.documentTitle}</div>
+                  <div className="row-title">{h.para ? `Paragraph ${h.para}${h.heading ? `: ${h.heading}` : ''}` : h.documentTitle}</div>
                   {h.para && <div className="row-meta"><span>{h.documentTitle}</span></div>}
                   <div className="row-line"><Snippet text={h.snippet} /></div>
                 </div>

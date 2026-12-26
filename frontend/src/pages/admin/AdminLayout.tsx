@@ -14,9 +14,10 @@ export function AdminLayout() {
     <>
       <PageHeader title="Editors" subtitle={`Signed in as ${me.data.username}`}
                   actions={<Button icon="logout" onClick={() => logout.mutate()}>Sign out</Button>} />
-      <nav className="subnav">
+      <nav className="subnav" aria-label="Editors">
         <NavLink to="/admin" end>Documents</NavLink>
         <NavLink to="/admin/inbox">RBI inbox</NavLink>
+        <NavLink to="/admin/activity">What people read</NavLink>
       </nav>
       <Outlet />
     </>

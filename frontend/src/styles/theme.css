@@ -1,0 +1,31 @@
+/* The whole look of the site: change a colour, font or shadow here and every screen follows.
+   Dark mode only changes values. A new name needs a value in both blocks, unless both modes share it. */
+:root {
+  color-scheme: light;
+  --bg: #f6f7f9; --surface: #ffffff; --surface-2: #f9fafb; --neutral-soft: #f3f4f6;
+  --border: #e5e7eb; --border-strong: #d1d5db;
+  --text: #111827; --text-2: #4b5563; --muted: #5b6472;
+  --brand: #1d4ed8; --brand-2: #1e40af; --brand-soft: #eff6ff; --brand-border: #bfdbfe; --on-brand: #ffffff;
+  --green: #065f46; --green-soft: #ecfdf5;
+  --amber: #9a3412; --amber-soft: #ffedd5;
+  --red: #991b1b; --red-soft: #fee2e2;
+  --purple: #5b21b6; --purple-soft: #ede9fe;
+  --shadow: 0 1px 2px rgba(16, 24, 40, .06), 0 1px 3px rgba(16, 24, 40, .06);
+  --backdrop: rgba(10, 15, 25, .35);
+  --panel-shadow: -4px 0 16px rgba(0, 0, 0, .12);
+  --font-body: 'Inter Variable', system-ui, sans-serif;
+  --font-heading: 'Space Grotesk Variable', var(--font-body);
+  --radius: 8px; --radius-lg: 12px; --rail: 56px; --top: 52px;
+}
+[data-theme='dark'] {
+  color-scheme: dark; /* also darkens scrollbars, date pickers and dropdown lists */
+  --bg: #0f141b; --surface: #161d27; --surface-2: #1c2531; --neutral-soft: #222c38;
+  --border: #263140; --border-strong: #34414f;
+  --text: #e6ebf2; --text-2: #b3bdca; --muted: #97a3b3;
+  --brand: #5b9bf0; --brand-2: #7bb0f5; --brand-soft: #1b2d48; --brand-border: #2f5080; --on-brand: #0f141b;
+  --green: #4cc184; --green-soft: #173626;
+  --amber: #e3ab45; --amber-soft: #3a2d14;
+  --red: #ef7a72; --red-soft: #3d1d1b;
+  --purple: #ad8cf0; --purple-soft: #2a2140;
+  --shadow: 0 1px 2px rgba(0, 0, 0, .4);
+}

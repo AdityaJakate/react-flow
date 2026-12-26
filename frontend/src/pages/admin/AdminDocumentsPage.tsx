@@ -7,10 +7,10 @@ import { Badge, Card, DataTable, ErrorState, LinkButton, Loading, type Column } 
 export function AdminDocumentsPage() {
   const q = useQuery({ queryKey: ['admin-docs'], queryFn: adminApi.documents });
   const columns: Column<DocRow>[] = [
-    { key: 'type', header: 'Type', width: '130px', render: (d) => <TypeBadge type={d.type} />, sortValue: (d) => d.type },
-    { key: 'title', header: 'Title', render: (d) => <div><div className="cell-title">{d.title}</div><div className="cell-sub">{d.code}</div></div>, sortValue: (d) => d.title },
-    { key: 'issued', header: 'Issued', width: '110px', render: (d) => fmtDate(d.issuedOn), sortValue: (d) => d.issuedOn },
-    { key: 'pub', header: 'Visible', width: '100px', render: (d) => d.published ? <Badge tone="green">Published</Badge> : <Badge>Hidden</Badge>, sortValue: (d) => (d.published ? 0 : 1) },
+    { key: 'type', header: 'Type', width: '150px', render: (d) => <TypeBadge type={d.type} />, sortValue: (d) => d.type },
+    { key: 'title', narrow: 'title', header: 'Title', render: (d) => <div><div className="cell-title">{d.title}</div><div className="cell-sub">{d.code}</div></div>, sortValue: (d) => d.title },
+    { key: 'issued', header: 'Issued', width: '130px', render: (d) => <span className="nowrap">{fmtDate(d.issuedOn)}</span>, sortValue: (d) => d.issuedOn },
+    { key: 'pub', header: 'Visible', width: '120px', render: (d) => d.published ? <Badge tone="green">Published</Badge> : <Badge>Hidden</Badge>, sortValue: (d) => (d.published ? 0 : 1) },
     { key: 'edit', header: '', width: '90px', align: 'right', render: (d) => <LinkButton to={`/admin/documents/${d.code}`} size="sm" icon="edit">Edit</LinkButton> },
   ];
   if (q.isLoading) return <Loading />;

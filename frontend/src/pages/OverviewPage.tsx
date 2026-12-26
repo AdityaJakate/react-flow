@@ -71,7 +71,7 @@ export function OverviewPage() {
                   <div className="row-title">{d.shortTitle ?? d.title}</div>
                   {d.line && <div className="row-line">{d.line}</div>}
                 </div>
-                <div className="row-actions"><RbiButton url={d.sourceUrl} /><ViewButton code={d.code} /></div>
+                <div className="row-actions"><RbiButton url={d.sourceUrl} code={d.code} /><ViewButton code={d.code} /></div>
               </li>
             ))}
           </ul>

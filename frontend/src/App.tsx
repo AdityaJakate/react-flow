@@ -9,6 +9,7 @@ import { PenaltiesPage } from './pages/PenaltiesPage';
 import { ReaderPage } from './pages/ReaderPage';
 import { SearchPage } from './pages/SearchPage';
 import { SetupPage } from './pages/SetupPage';
+import { AdminActivityPage } from './pages/admin/AdminActivityPage';
 import { AdminDocumentEditPage } from './pages/admin/AdminDocumentEditPage';
 import { AdminDocumentsPage } from './pages/admin/AdminDocumentsPage';
 import { AdminInboxPage } from './pages/admin/AdminInboxPage';
@@ -35,6 +36,7 @@ export function App() {
         <Route path="admin" element={<AdminLayout />}>
           <Route index element={<AdminDocumentsPage />} />
           <Route path="inbox" element={<AdminInboxPage />} />
+          <Route path="activity" element={<AdminActivityPage />} />
           <Route path="documents/:code" element={<AdminDocumentEditPage />} />
         </Route>
         <Route path="*" element={<Navigate to="/" replace />} />

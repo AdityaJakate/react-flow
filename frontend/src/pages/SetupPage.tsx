@@ -29,7 +29,7 @@ export function SetupPage() {
 
   return (
     <>
-      <PageHeader title="Your entity" subtitle="Pick what kind of regulated entity you are. You'll then see only what applies to that type. Nothing leaves your browser." />
+      <PageHeader title="Your entity" subtitle="Pick what kind of regulated entity you are. You'll then see only what applies to that type. Your answers are used only to work out what applies to you." />
       <Card title="1. Entity type">
         <div className="type-grid">
           {meta.data!.entityTypes.map((t) => (

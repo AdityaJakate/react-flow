@@ -96,4 +96,23 @@ class AiSimplifyServiceTest {
         assertEquals("Failed", s.store(d, new Simplifier.Answer(null, "Failed: timeout", "claude-opus-5-5", 0, 0)));
         assertEquals("timeout", d.aiError);
     }
+
+    @Test
+    void shortensALongModelNameToFitTheColumn() throws Exception {
+        Document d = loaded();
+        AiSimplifyService s = new AiSimplifyService(null, mock(ObligationRepository.class), null, new AiProperties(), null, null);
+        s.store(d, new Simplifier.Answer(null, "Declined", "m".repeat(80), 1, 0));
+        assertEquals(60, d.aiModel.length());
+    }
+
+    @Test
+    void statusSaysWhichProviderAndWhyItIsOff() {
+        var jdbc = mock(org.springframework.jdbc.core.JdbcTemplate.class);
+        var off = new AiConfig.Off("gemini", "gemini-3.8-flash", "AI_PROVIDER is gemini, but GEMINI_API_KEY is empty.");
+        var status = new AiSimplifyService(null, null, off, new AiProperties(), null, jdbc).status();
+        assertEquals("gemini", status.get("provider"));
+        assertEquals("gemini-3.8-flash", status.get("model"));
+        assertEquals(false, status.get("keySet"));
+        assertEquals("AI_PROVIDER is gemini, but GEMINI_API_KEY is empty.", status.get("problem"));
+    }
 }
