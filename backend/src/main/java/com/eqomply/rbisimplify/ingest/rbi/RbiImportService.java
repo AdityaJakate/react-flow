@@ -1,5 +1,6 @@
 package com.eqomply.rbisimplify.ingest.rbi;
 
+import com.eqomply.rbisimplify.common.RbiDates;
 import com.eqomply.rbisimplify.document.Chapter;
 import com.eqomply.rbisimplify.document.Document;
 import com.eqomply.rbisimplify.document.DocumentLink;
@@ -200,6 +201,7 @@ public class RbiImportService {
         d.issuedOn = page.issuedOn();
         d.refNo = trim(page.refNo(), 300);
         d.status = "Issued by RBI";
+        d.effectiveOn = RbiDates.effectiveOn(d.docType, null, d.issuedOn);
         d.sourceUrl = url;
         d.applicability = nobody();
         d.applicabilityFrom = "pending";
@@ -213,7 +215,8 @@ public class RbiImportService {
         if (t.startsWith("master circular")) return "Master Circular";
         if (t.contains("draft")) return "Draft";
         if (t.contains("amendment") || t.contains("amended")) return "Amendment";
-        if (t.contains("withdraw") || t.contains("repeal")) return "Withdrawn";
+        // A notice that withdraws or repeals something is still a notification: what it ends is shown on that document.
+        if (t.contains("withdraw") || t.contains("repeal")) return "Notification";
         return "Circular";
     }
 
@@ -224,8 +227,13 @@ public class RbiImportService {
         if (d.addressee == null && page.addressee() != null) d.addressee = trim(page.addressee(), 300);
         if (d.effectiveText == null) {
             String start = RbiTextFacts.startSentence(page);
-            if (start != null) d.effectiveText = trim(start, 200);
+            if (start != null) {
+                d.effectiveText = trim(start, 200);
+                // "These Directions shall come into effect from April 1, 2027." gives the date it comes into force.
+                if (!"Draft".equals(d.docType)) RbiDates.firstDate(start).ifPresent(on -> d.effectiveOn = on);
+            }
         }
+        if (d.effectiveOn == null) d.effectiveOn = RbiDates.effectiveOn(d.docType, d.effectiveText, d.issuedOn);
         if ("pending".equals(d.applicabilityFrom)) setCoverFromText(d, page);
         linkRefs(d, page);
         d.textFetchedAt = Instant.now();

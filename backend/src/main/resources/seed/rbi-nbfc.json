@@ -2184,13 +2184,16 @@
   },
   {
    "code": "old",
-   "type": "Withdrawn",
+   "type": "Master Direction",
    "title": "Master Direction – Reserve Bank of India (Non-Banking Financial Company – Scale Based Regulation) Directions, 2023",
    "shortTitle": "SBR Directions, 2023",
    "refNo": "Dated 19 Oct 2023",
    "issuedOn": "2025-11-28",
    "effectiveText": "Repealed 28 Nov 2025",
    "status": "Repealed",
+   "endKind": "Repealed",
+   "endedOn": "2025-11-28",
+   "endedByCode": "wd",
    "addressee": "NBFCs",
    "line": "SBR Directions, 2023 repealed; rules moved into the 2025 Master Directions.",
    "preamble": "Kept for reference.",
@@ -2248,7 +2251,7 @@
    "para": null,
    "title": "Decide whether to comment on the shareholding draft",
    "plain": "Optional. The draft would add continuous monitoring of shareholders for NBFCs above the Base Layer.",
-   "quote": "News reports give 31 Dec 2026 as the last date for comments. RBI's page shows no date.",
+   "quote": null,
    "steps": [
     "Read the draft",
     "Note the impact on your company's shareholders",
@@ -2280,7 +2283,7 @@
    "para": "Ch IIIA",
    "title": "Check loan journeys for dark patterns and mis-selling",
    "plain": "Apps and websites must not push borrowers with tricks such as false urgency. Consent must be explicit and products must not be forcibly bundled.",
-   "quote": "In short: Chapter IIIA and Annex III define mis-selling, dark patterns, explicit consent and compulsory bundling.",
+   "quote": null,
    "steps": [
     "Review app and web screens against Annex III",
     "Fix consent screens",
@@ -2296,7 +2299,7 @@
    "para": "100D",
    "title": "Update the collection and recovery policy",
    "plain": "The recovery rules move into a new Section J. The policy must cover collection and recovery, including repossession.",
-   "quote": "In short: paragraph 100D asks for a policy on collection and recovery, including possession.",
+   "quote": null,
    "steps": [
     "Compare the policy with Section J",
     "Update recovery agent contracts",
@@ -2327,7 +2330,7 @@
    "para": "32",
    "title": "If your company sells insurance, meet the five conditions",
    "plain": "Insurance can be sold as a corporate agent or broker without RBI approval, but only with IRDAI permission, a fee only model disclosed upfront, and the other conditions.",
-   "quote": "In short: new paragraph 32 sets five conditions for insurance distribution.",
+   "quote": null,
    "steps": [
     "Confirm which company distributes insurance",
     "Check the five conditions",
@@ -2374,7 +2377,7 @@
    "para": "53",
    "title": "Use software that raises alerts on suspicious transactions",
    "plain": "Transaction monitoring must be done by robust software that generates alerts. Three NBFCs were fined for this in 2026.",
-   "quote": "In short: paragraph 53 asks for robust software that generates alerts.",
+   "quote": null,
    "steps": [
     "Check the monitoring rules in use",
     "Test that alerts are raised",
@@ -2390,7 +2393,7 @@
    "para": "54(2)",
    "title": "Check UNSC sanctions lists daily",
    "plain": "No account may be opened for a person on a UN sanctions list, and the lists must be checked every day.",
-   "quote": "In short: paragraph 54(1) bars accounts of listed persons; 54(2) asks for daily verification of the lists.",
+   "quote": null,
    "steps": [
     "Confirm the daily list update job",
     "Apply the Sep 2026 list changes",
@@ -2406,7 +2409,7 @@
    "para": "63(1)",
    "title": "Upload KYC records to CKYCR within 10 days",
    "plain": "KYC records of new customers go to the Central KYC Records Registry within 10 days.",
-   "quote": "In short: paragraph 63(1) sets a 10 day limit for CKYCR upload.",
+   "quote": null,
    "steps": [
     "Check upload delays",
     "Fix any backlog"
@@ -2421,7 +2424,7 @@
    "para": "43",
    "title": "Get PAN or Form 60 from existing customers",
    "plain": "Existing customers must give PAN, an equivalent e-document or Form 60. Fusion Finance was fined in Nov 2026 over PAN or Form 60.",
-   "quote": "In short: paragraph 43 asks existing customers for PAN, an equivalent e-document or Form 60 by the notified date.",
+   "quote": null,
    "steps": [
     "List accounts without PAN or Form 60",
     "Contact those customers"
@@ -2436,7 +2439,7 @@
    "para": "22",
    "title": "Show rate and risk gradation approach in forms and sanction letters",
    "plain": "Borrowers must see the interest rate and how risk affects it. Five Star Business Finance was fined for missing this in Jun 2026.",
-   "quote": "In short: paragraph 22 asks for the rate and the approach for gradation of risk in the application form and sanction letter.",
+   "quote": null,
    "steps": [
     "Check application forms",
     "Check sanction letters"
@@ -2451,7 +2454,7 @@
    "para": "29(1)",
    "title": "Give a Key Facts Statement for retail and MSME term loans",
    "plain": "Every retail and MSME term loan sanctioned since 1 Oct 2024 needs a Key Facts Statement.",
-   "quote": "In short: paragraph 29(1) covers loans sanctioned on or after 1 Oct 2024.",
+   "quote": null,
    "steps": [
     "Sample recent loans",
     "Check a KFS was given"
@@ -2481,7 +2484,7 @@
    "para": "25(1)",
    "title": "Check the Chief Compliance Officer is sufficiently senior",
    "plain": "A Chief Compliance Officer must be appointed and be sufficiently senior.",
-   "quote": "In short: paragraph 25(1) asks for a sufficiently senior Chief Compliance Officer.",
+   "quote": null,
    "steps": [
     "Confirm the appointment",
     "Check reporting lines"
@@ -2496,7 +2499,7 @@
    "para": "51(1)",
    "title": "Tag loans as NPA when interest is overdue more than 90 days",
    "plain": "For a Middle Layer NBFC a loan becomes an NPA once interest is overdue for more than 90 days.",
-   "quote": "In short: paragraph 51(1), Chapter IV.",
+   "quote": null,
    "steps": [
     "Check the NPA tagging rule in the loan system"
    ],
@@ -2510,7 +2513,7 @@
    "para": "40C",
    "title": "Reverse income on SNFA held on 30 Sep 2026",
    "plain": "If your company holds SNFA, income booked on it must be reversed by 30 Sep 2027 at the latest.",
-   "quote": "In short: paragraph 40C, reversal \"latest by September 30, 2027\".",
+   "quote": null,
    "steps": [
     "Check for SNFA",
     "Plan the reversal"
@@ -2525,7 +2528,7 @@
    "para": "26",
    "title": "Move securitisation notes to demat form",
    "plain": "Only if your company has securitisation notes: from 1 Apr 2027 they must be in demat form, with ₹1 crore minimum also on transfer.",
-   "quote": "In short: new paragraphs 26, 27 and 27A.",
+   "quote": null,
    "steps": [
     "List notes issued",
     "Plan demat conversion"
@@ -2540,7 +2543,7 @@
    "para": null,
    "title": "Replace old circular numbers in policies",
    "plain": "9,445 circulars were withdrawn on 28 Nov 2025. Policies should cite the new Master Directions.",
-   "quote": "9,445 circulars were withdrawn and their rules moved into 244 Master Directions.",
+   "quote": null,
    "steps": [
     "Search policies for old numbers",
     "Swap in new paragraphs"

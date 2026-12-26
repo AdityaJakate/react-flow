@@ -23,4 +23,6 @@ public class Paragraph {
     @JdbcTypeCode(SqlTypes.JSON) public List<String> refs = new ArrayList<>();
     @Column(name = "change_label") public String changeLabel;
     @Column(name = "sort_order") public int sortOrder;
+    /** When this paragraph comes into force, if later than its document. */
+    @Column(name = "effective_from") public java.time.LocalDate effectiveFrom;
 }

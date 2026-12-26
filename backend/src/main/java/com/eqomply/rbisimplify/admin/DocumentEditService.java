@@ -3,7 +3,10 @@ package com.eqomply.rbisimplify.admin;
 import com.eqomply.rbisimplify.applicability.ApplicabilityEngine;
 import com.eqomply.rbisimplify.common.NotFoundException;
 import com.eqomply.rbisimplify.document.Document;
+import com.eqomply.rbisimplify.common.RbiDates;
 import com.eqomply.rbisimplify.document.DocumentRepository;
+import com.eqomply.rbisimplify.document.EndKind;
+import com.eqomply.rbisimplify.obligation.ObligationChangeLog;
 import com.eqomply.rbisimplify.events.DocumentPublishedEvent;
 import com.eqomply.rbisimplify.regulator.RegulatorRepository;
 import com.fasterxml.jackson.databind.JsonNode;
@@ -28,24 +31,32 @@ public class DocumentEditService {
     private final AuditLogRepository audit;
     private final ApplicationEventPublisher events;
     private final ObjectMapper mapper;
+    private final ObligationChangeLog changeLog;
 
     public DocumentEditService(DocumentRepository documents, RegulatorRepository regulators, ApplicabilityEngine engine,
-                               AuditLogRepository audit, ApplicationEventPublisher events, ObjectMapper mapper) {
+                               AuditLogRepository audit, ApplicationEventPublisher events, ObjectMapper mapper,
+                               ObligationChangeLog changeLog) {
         this.documents = documents; this.regulators = regulators; this.engine = engine; this.audit = audit;
-        this.events = events; this.mapper = mapper;
+        this.events = events; this.mapper = mapper; this.changeLog = changeLog;
     }
 
-    /** The fields an editor can change. Chapters, links and comparisons come from seed packs for now. */
+    /**
+     * The fields an editor can change. Chapters, links and comparisons come from seed packs for now.
+     * {@code status} is the free-text status note; the status readers see is computed from {@code effectiveOn},
+     * {@code endKind} ("Withdrawn", "Superseded" or "Repealed"), {@code endedOn} and {@code endedByCode}.
+     */
     public record DocumentForm(@NotBlank String code, @NotBlank String type, @NotBlank String title, String shortTitle,
                                String refNo, @NotNull LocalDate issuedOn, String effectiveText, String status,
                                String addressee, String line, String sourceUrl, List<String> summary, List<String> todos,
                                JsonNode applicability, String reason, String notReason, LocalDate deadlineOn,
-                               String deadlineWhat, boolean published) {}
+                               String deadlineWhat, boolean published,
+                               LocalDate effectiveOn, String endKind, LocalDate endedOn, String endedByCode) {}
 
     public static DocumentForm form(Document d) {
         return new DocumentForm(d.code, d.docType, d.title, d.shortTitle, d.refNo, d.issuedOn, d.effectiveText, d.status,
                 d.addressee, d.line, d.sourceUrl, d.summary, d.todos, d.applicability, d.reason, d.notReason,
-                d.deadlineOn, d.deadlineWhat, d.published);
+                d.deadlineOn, d.deadlineWhat, d.published,
+                d.effectiveOn, d.endKind == null ? null : d.endKind.dbValue(), d.endedOn, d.endedBy == null ? null : d.endedBy.code);
     }
 
     @Transactional
@@ -57,6 +68,7 @@ public class DocumentEditService {
         apply(d, f);
         d = documents.save(d);
         log(actor, "create", d);
+        changeLog.retireForEndedDocument(d, actor);
         return d;
     }
 
@@ -65,6 +77,7 @@ public class DocumentEditService {
         Document d = documents.findByCode(code).orElseThrow(() -> new NotFoundException("Document " + code));
         apply(d, f);
         log(actor, "update", d);
+        changeLog.retireForEndedDocument(d, actor);
         return d;
     }
 
@@ -87,6 +100,19 @@ public class DocumentEditService {
         d.applicability = f.applicability() == null || f.applicability().isNull() ? null : f.applicability();
         d.reason = blank(f.reason()); d.notReason = blank(f.notReason());
         d.deadlineOn = f.deadlineOn(); d.deadlineWhat = blank(f.deadlineWhat()); d.published = f.published();
+        d.effectiveOn = f.effectiveOn() != null ? f.effectiveOn() : RbiDates.effectiveOn(d.docType, d.effectiveText, d.issuedOn);
+        d.updatedAsOnDate = RbiDates.updatedAsOn(d.updatedAsOn, d.status);
+        applyEnd(d, f);
+    }
+
+    private void applyEnd(Document d, DocumentForm f) {
+        String kind = blank(f.endKind());
+        d.endKind = kind == null ? null : EndKind.fromDb(kind);
+        d.endedOn = d.endKind == null ? null : f.endedOn();
+        String by = d.endKind == null ? null : blank(f.endedByCode());
+        if (by != null && by.equals(d.code)) throw new IllegalArgumentException("A document cannot end itself");
+        d.endedBy = by == null ? null : documents.findByCode(by)
+                .orElseThrow(() -> new IllegalArgumentException("No document has the code " + by));
     }
 
     private void log(String actor, String action, Document d) {

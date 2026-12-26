@@ -37,14 +37,21 @@ public class PublicController {
     }
 
     /** Everything the overview, documents, obligations and penalties pages need for one profile. */
+    /** With archive=true, every obligation, including those of documents that no longer apply. */
     @GetMapping("/view")
-    public View view(@RequestParam(required = false) String profile) {
-        return views.view(profiles.parse(profile));
+    public View view(@RequestParam(required = false) String profile, @RequestParam(defaultValue = "false") boolean archive) {
+        return views.view(profiles.parse(profile), archive);
     }
 
     @GetMapping("/documents/{code}")
     public DocumentDetail document(@PathVariable String code, @RequestParam(required = false) String profile) {
         return views.detail(code, profiles.parse(profile));
+    }
+
+    /** What this document changed in the register: obligations added, changed or retired, newest first. */
+    @GetMapping("/documents/{code}/changes")
+    public List<ChangeView> changes(@PathVariable String code) {
+        return views.changes(code);
     }
 
     @GetMapping("/search")

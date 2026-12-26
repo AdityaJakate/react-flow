@@ -3,22 +3,48 @@ package com.eqomply.rbisimplify.document;
 import com.fasterxml.jackson.databind.JsonNode;
 
 import java.math.BigDecimal;
+import java.time.Instant;
 import java.time.LocalDate;
 import java.util.List;
 
-/** Read models returned by the public API. */
+/** Read models returned by the public API. Null fields are left out of the JSON. */
 public final class Dtos {
     private Dtos() {}
 
     public record Deadline(LocalDate on, String what) {}
 
+    /** A short pointer to another document. */
+    public record DocRef(String code, String title, LocalDate issuedOn) {}
+
+    /**
+     * {@code status} is the computed label ("In force from 1 Jan 2027"); {@code statusKind} its {@link DocumentStatus}
+     * name; {@code statusNote} the editor's free-text note that used to be the status. {@code live} says whether the
+     * document's obligations count in the register.
+     */
     public record DocumentSummary(String code, String type, String title, String shortTitle, String refNo, LocalDate issuedOn,
                                   String effective, String status, String addressee, String line, String sourceUrl,
                                   String action, Deadline deadline, boolean applies, String reason,
-                                  String source, String sourceListUrl) {}
+                                  String source, String sourceListUrl,
+                                  String statusKind, String statusNote, LocalDate effectiveOn, LocalDate endedOn, DocRef endedBy,
+                                  String endedNote, String endedSourceUrl, LocalDate updatedAsOn, boolean live) {}
 
+    /** When an obligation is due. {@code kind} and {@code frequency} are the database spellings ("fixed", "half_yearly"). */
+    public record DueRuleView(String kind, String frequency, Integer withinDays, String event, LocalDate dueOn,
+                              LocalDate effectiveFrom, String referenceDate, String text, String para) {}
+
+    /** Where an obligation's words come from: RBI_TEXT, AI_UNCHECKED, REVIEWED (with who and when) or OUR_MAPPING. */
+    public record SourceTagView(String kind, String reviewedBy, Instant reviewedAt) {}
+
+    /**
+     * {@code quote} is present only when it was found word for word in the cited paragraphs, and then
+     * {@code quoteTag} is "RBI_TEXT". {@code live} is false when its document no longer applies or it was retired.
+     */
     public record ObligationView(String code, String documentCode, String documentTitle, String para, String title, String plain,
-                                 String quote, List<String> steps, String priority, LocalDate dueOn, String source) {}
+                                 String quote, List<String> steps, String priority, LocalDate dueOn, String source,
+                                 boolean live, SourceTagView sourceTag, String quoteTag, DueRuleView due, Instant retiredAt) {}
+
+    /** A date when rules take effect: an obligation that only says "apply these from ...", or a document starting later. */
+    public record TakesEffectEvent(String documentCode, String documentTitle, String obligationCode, String title, LocalDate on) {}
 
     /** A consequence of not complying, as the document's own text states it, read by AI. */
     public record PenaltyNote(String text, List<String> paras) {}
@@ -28,7 +54,7 @@ public final class Dtos {
                               String ruleNote, List<String> steps) {}
 
     public record View(String entityType, String entityTypeName, boolean loaded, List<DocumentSummary> documents,
-                       List<ObligationView> obligations, List<PenaltyView> penalties) {}
+                       List<ObligationView> obligations, List<PenaltyView> penalties, List<TakesEffectEvent> events) {}
 
     public record VersionView(String label, String dated, String note, boolean current) {}
 
@@ -37,16 +63,25 @@ public final class Dtos {
 
     public record ChapterView(String code, String name, String ruleLabel, List<ParagraphView> paragraphs) {}
 
-    public record LinkView(String relation, String direction, String code, String type, String title, LocalDate issuedOn, String status) {}
+    /** {@code status} is the linked document's computed label, {@code statusKind} its {@link DocumentStatus} name. */
+    public record LinkView(String relation, String direction, String code, String type, String title, LocalDate issuedOn, String status,
+                           String statusKind) {}
 
     public record ComparisonRowView(String para, String kind, String oldText, String newText, String note) {}
 
     public record ComparisonView(String oldLabel, String newLabel, String line, List<ComparisonRowView> rows) {}
 
+    /**
+     * A change to the register that a document caused. {@code kind}: added, changed, retired or reviewed.
+     * {@code fields}: for "changed", {"title": {"old": "...", "new": "..."}, ...}.
+     */
+    public record ChangeView(String obligationCode, String obligationTitle, String kind, LocalDate effectiveFrom,
+                             Instant changedAt, JsonNode fields) {}
+
     public record DocumentDetail(DocumentSummary document, String preamble, List<String> summary, String summaryKind, List<String> todos,
                                  List<VersionView> versions, List<ChapterView> chapters, List<LinkView> links,
                                  ComparisonView comparison, List<ObligationView> obligations, List<PenaltyView> penalties,
-                                 String whatChanged, List<PenaltyNote> penaltyNotes, String aiModel) {}
+                                 String whatChanged, List<PenaltyNote> penaltyNotes, String aiModel, List<ChangeView> changes) {}
 
     public record SearchHit(String documentCode, String documentTitle, String para, String heading, String snippet, double rank) {}
 }
