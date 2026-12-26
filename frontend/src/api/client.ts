@@ -46,10 +46,13 @@ export async function request<T>(path: string, init: RequestInit = {}, retries =
     return request<T>(path, init, retries - 1);
   }
   const text = await res.text();
-  const data = parseJson(text) as { error?: string } | undefined;
+  const data = parseJson(text) as { error?: string; message?: string } | undefined;
   if (!res.ok) {
-    if (UNAVAILABLE.has(res.status)) throw new ApiError(res.status, data?.error ?? SERVER_STARTING);
-    throw new ApiError(res.status, data?.error ?? `Request failed (${res.status})`);
+    // Read either field: the API sends the same text as both "error" (older pages read it) and "message" (newer ones do),
+    // and a body from elsewhere may carry only one.
+    const problem = data?.error ?? data?.message;
+    if (UNAVAILABLE.has(res.status)) throw new ApiError(res.status, problem ?? SERVER_STARTING);
+    throw new ApiError(res.status, problem ?? `Request failed (${res.status})`);
   }
   if (text && data === undefined) throw new ApiError(res.status, 'The server sent a reply that is not data. Try again in a minute.');
   return data as T;

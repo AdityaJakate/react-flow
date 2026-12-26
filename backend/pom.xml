@@ -31,6 +31,8 @@
     <dependency><groupId>org.jsoup</groupId><artifactId>jsoup</artifactId><version>1.18.3</version></dependency>
     <dependency><groupId>com.anthropic</groupId><artifactId>anthropic-java</artifactId><version>3.19.0</version></dependency>
     <dependency><groupId>org.postgresql</groupId><artifactId>postgresql</artifactId><scope>runtime</scope></dependency>
+    <!-- Dev mode only: restarts the app when classes change. Optional, so the packaged jar leaves it out. -->
+    <dependency><groupId>org.springframework.boot</groupId><artifactId>spring-boot-devtools</artifactId><scope>runtime</scope><optional>true</optional></dependency>
     <dependency><groupId>org.springframework.boot</groupId><artifactId>spring-boot-starter-test</artifactId><scope>test</scope></dependency>
     <dependency><groupId>org.springframework.security</groupId><artifactId>spring-security-test</artifactId><scope>test</scope></dependency>
     <!-- A real PostgreSQL for tests whose SQL is PostgreSQL-only. Tests using it are skipped when Docker isn't running. -->

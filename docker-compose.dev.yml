@@ -1,0 +1,95 @@
+# Dev mode: the database, the API and the website, with code changes picked up as you save.
+# Start it with ./dev.sh from this folder. Production uses deploy/docker-compose.yml, which this file doesn't touch.
+# Needs Docker Compose 2.24 or later (env_file with required: false). Ports are open on this machine only.
+name: rbi-simplify-dev
+
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: rbisimplify
+      POSTGRES_USER: rbi
+      POSTGRES_PASSWORD: rbi
+    ports:
+      - "127.0.0.1:${DEV_DB_PORT:-5432}:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U rbi -d rbisimplify"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+
+  api:
+    image: maven:3.9-eclipse-temurin-21
+    working_dir: /app
+    command: ["bash", "dev-run.sh"]
+    # dev-run.sh exits when pom.xml changes, so the container comes back with the new packages.
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    # Your own settings for dev mode, such as an AI key for trying the AI job. Kept out of git.
+    env_file:
+      - path: ./dev.env
+        required: false
+    environment:
+      SPRING_PROFILES_ACTIVE: dev
+      DB_URL: jdbc:postgresql://db:5432/rbisimplify
+      DB_USER: rbi
+      DB_PASSWORD: rbi
+      JAVA_OPTS: -XX:TieredStopAtLevel=1 -Duser.timezone=UTC
+    ports:
+      - "127.0.0.1:${DEV_API_PORT:-8080}:8080"
+    volumes:
+      - ./backend:/app
+      # Build output stays in the container's own volume, so backend/target on your machine is left alone.
+      - api_target:/app/target
+      - m2:/root/.m2
+    # Uses bash only, like the production image's check. The long start period covers the first download.
+    healthcheck:
+      test: ["CMD", "bash", "-c", "exec 3<>/dev/tcp/localhost/8080 && printf 'GET /actuator/health HTTP/1.0\\r\\nHost: localhost\\r\\n\\r\\n' >&3 && grep -q '\"UP\"' <&3"]
+      interval: 5s
+      timeout: 5s
+      retries: 6
+      start_period: 15m
+
+  web:
+    image: node:22-bookworm-slim
+    working_dir: /web
+    # Installs packages only when package-lock.json changed since the last install, then runs Vite.
+    command:
+      - sh
+      - -c
+      - |
+        want=$$(sha256sum package-lock.json | cut -d' ' -f1)
+        if [ "$$want" != "$$(cat node_modules/.dev-lock-sha 2>/dev/null)" ]; then
+          echo "Installing website packages."
+          npm ci --no-audit --no-fund && echo "$$want" > node_modules/.dev-lock-sha
+        fi
+        exec npm run dev -- --host 0.0.0.0 --port 5173 --strictPort
+    restart: unless-stopped
+    depends_on:
+      - api
+    environment:
+      # Read by vite.config.ts only. Not VITE_ prefixed, so it never reaches the browser code.
+      API_TARGET: http://api:8080
+      CHOKIDAR_USEPOLLING: "true"
+    ports:
+      - "127.0.0.1:${DEV_WEB_PORT:-5173}:5173"
+    # Node 22 has fetch built in, so the check needs nothing else in the image. The start period covers npm ci.
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://localhost:5173/').then(r => process.exit(r.ok ? 0 : 1), () => process.exit(1))"]
+      interval: 5s
+      timeout: 5s
+      retries: 6
+      start_period: 15m
+    volumes:
+      - ./frontend:/web
+      - node_modules:/web/node_modules
+
+volumes:
+  pgdata:
+  api_target:
+  m2:
+  node_modules:

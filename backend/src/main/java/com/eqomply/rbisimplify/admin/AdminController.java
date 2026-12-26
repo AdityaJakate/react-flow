@@ -5,17 +5,28 @@ import com.eqomply.rbisimplify.common.NotFoundException;
 import com.eqomply.rbisimplify.document.DocumentRepository;
 import com.eqomply.rbisimplify.ingest.InboxItem;
 import com.eqomply.rbisimplify.ingest.InboxItemRepository;
-import com.eqomply.rbisimplify.ingest.RssIngestService;
 import com.eqomply.rbisimplify.ingest.rbi.RbiImportService;
 import com.eqomply.rbisimplify.ai.AiSimplifyService;
+import com.eqomply.rbisimplify.common.ConflictException;
+import com.eqomply.rbisimplify.common.ServerFailureException;
+import com.eqomply.rbisimplify.jobs.AiSimplifyJob;
+import com.eqomply.rbisimplify.jobs.JobResult;
+import com.eqomply.rbisimplify.jobs.JobResult.Outcome;
+import com.eqomply.rbisimplify.jobs.JobRun.Trigger;
+import com.eqomply.rbisimplify.jobs.JobRunner;
+import com.eqomply.rbisimplify.jobs.JobView;
+import com.eqomply.rbisimplify.jobs.RbiImportJob;
+import com.eqomply.rbisimplify.jobs.RssIngestJob;
 import jakarta.validation.Valid;
 import org.springframework.security.core.Authentication;
 import org.springframework.transaction.annotation.Transactional;
 import org.springframework.web.bind.annotation.*;
 
 import java.time.Instant;
+import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
+import java.util.function.Supplier;
 
 @RestController
 @RequestMapping("/api/admin")
@@ -23,14 +34,14 @@ public class AdminController {
     private final DocumentRepository documents;
     private final DocumentEditService edits;
     private final InboxItemRepository inbox;
-    private final RssIngestService ingest;
+    private final JobRunner jobs;
     private final RbiImportService rbiImport;
     private final AiSimplifyService ai;
     private final AuditLogRepository audit;
 
     public AdminController(DocumentRepository documents, DocumentEditService edits, InboxItemRepository inbox,
-                           RssIngestService ingest, RbiImportService rbiImport, AiSimplifyService ai, AuditLogRepository audit) {
-        this.documents = documents; this.edits = edits; this.inbox = inbox; this.ingest = ingest; this.rbiImport = rbiImport; this.ai = ai; this.audit = audit;
+                           JobRunner jobs, RbiImportService rbiImport, AiSimplifyService ai, AuditLogRepository audit) {
+        this.documents = documents; this.edits = edits; this.inbox = inbox; this.jobs = jobs; this.rbiImport = rbiImport; this.ai = ai; this.audit = audit;
     }
 
     public record DocRow(String code, String type, String title, java.time.LocalDate issuedOn, String status, boolean published, Instant updatedAt) {}
@@ -75,8 +86,18 @@ public class AdminController {
                 i.document == null ? null : i.document.code)).toList();
     }
 
+    /**
+     * Reads the feeds now and answers feed name to new items, or to why that feed failed. 409 while a run of the feeds
+     * is going; 500 when the run failed before any feed was read, such as with the database down.
+     */
     @PostMapping("/inbox/refresh")
-    public Map<String, Object> refresh() { return ingest.runAll(); }
+    public Map<String, Object> refresh(Authentication a) {
+        JobResult result = jobs.runAndWait(RssIngestJob.ID, Trigger.MANUAL, a.getName());
+        if (result.outcome() == Outcome.FAILED && result.details().isEmpty()) {
+            throw new ServerFailureException("Reading the feeds failed: " + result.error());
+        }
+        return result.details();
+    }
 
     /** Where reading RBI's pages stands: documents with text, without, and failed; the next notification id to try. */
     @GetMapping("/import/rbi")
@@ -84,21 +105,31 @@ public class AdminController {
 
     /** Starts reading RBI's pages in the background now, instead of waiting for the nightly run. */
     @PostMapping("/import/rbi")
-    public Map<String, Object> rbiImportStart() {
-        boolean started = rbiImport.startInBackground();
-        Map<String, Object> s = new java.util.LinkedHashMap<>(rbiImport.status());
-        s.put("started", started);
-        return s;
-    }
+    public Map<String, Object> rbiImportStart(Authentication a) { return startWithStatus(RbiImportJob.ID, a, rbiImport::status); }
 
     @GetMapping("/ai/simplify")
     public Map<String, Object> aiStatus() { return ai.status(); }
 
     /** Starts AI simplification of documents that have full text, up to the per-run limit. Costs API credits. */
     @PostMapping("/ai/simplify")
-    public Map<String, Object> aiStart() {
-        boolean started = ai.startInBackground();
-        Map<String, Object> s = new java.util.LinkedHashMap<>(ai.status());
+    public Map<String, Object> aiStart(Authentication a) { return startWithStatus(AiSimplifyJob.ID, a, ai::status); }
+
+    /**
+     * Starts a job by hand through the shared runner and answers as these endpoints always have: the service's
+     * status plus started, false when the job was already running or can't run here. running comes from the runner,
+     * which knows about a run before the service has begun it.
+     */
+    private Map<String, Object> startWithStatus(String jobId, Authentication a, Supplier<Map<String, Object>> status) {
+        boolean started = true;
+        JobView job;
+        try {
+            job = jobs.start(jobId, Trigger.MANUAL, a.getName());
+        } catch (ConflictException busyOrUnavailable) {
+            started = false;
+            job = jobs.view(jobId);
+        }
+        Map<String, Object> s = new LinkedHashMap<>(status.get());
+        s.put("running", job.running());
         s.put("started", started);
         return s;
     }
