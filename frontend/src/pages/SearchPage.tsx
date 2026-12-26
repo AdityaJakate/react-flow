@@ -1,8 +1,9 @@
-import { useSearchParams } from 'react-router-dom';
+import { Link, useSearchParams } from 'react-router-dom';
 import { useQuery } from '@tanstack/react-query';
 import { api } from '../api/client';
-import { ViewButton } from '../components/DocBits';
+import type { SearchHit } from '../api/types';
 import { Card, EmptyState, ErrorState, Loading, PageHeader } from '../components/ui';
+import { usePageTitle } from '../hooks/usePageTitle';
 
 /** ts_headline marks matches with <b>; render them safely as text segments. */
 function Snippet({ text }: { text: string }) {
@@ -10,9 +11,16 @@ function Snippet({ text }: { text: string }) {
   return <span>{parts.map((p, i) => (p.startsWith('<b>') ? <mark key={i}>{p.slice(3, -4)}</mark> : <span key={i}>{p}</span>))}</span>;
 }
 
+/** Where a hit leads: the paragraph itself in the full text, or the document when the hit names none. */
+export function hitPath(h: Pick<SearchHit, 'documentCode' | 'para'>): string {
+  const doc = `/documents/${encodeURIComponent(h.documentCode)}`;
+  return h.para ? `${doc}?tab=full#para-${encodeURIComponent(h.para)}` : doc;
+}
+
 export function SearchPage() {
   const [params] = useSearchParams();
   const q = params.get('q') ?? '';
+  usePageTitle(q ? `Search: ${q}` : 'Search');
   const res = useQuery({ queryKey: ['search', q], queryFn: () => api.search(q), enabled: q.length > 0 });
   return (
     <>
@@ -25,11 +33,10 @@ export function SearchPage() {
             {res.data.map((h, i) => (
               <li key={i} className="row">
                 <div className="row-main">
-                  <div className="row-title">{h.para ? `Paragraph ${h.para}${h.heading ? `: ${h.heading}` : ''}` : h.documentTitle}</div>
+                  <div className="row-title"><Link to={hitPath(h)}>{h.para ? `Paragraph ${h.para}${h.heading ? `: ${h.heading}` : ''}` : h.documentTitle}</Link></div>
                   {h.para && <div className="row-meta"><span>{h.documentTitle}</span></div>}
                   <div className="row-line"><Snippet text={h.snippet} /></div>
                 </div>
-                <div className="row-actions"><ViewButton code={h.documentCode} /></div>
               </li>
             ))}
           </ul>

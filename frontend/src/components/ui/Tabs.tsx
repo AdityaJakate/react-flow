@@ -59,10 +59,11 @@ export function TabPanel({ tabsId, active, children, className = 'tab-body' }:
   );
 }
 
-export function Segmented<T extends string>({ options, value, onChange, label }:
-  { options: { value: T; label: string }[]; value: T; onChange: (v: T) => void; label: string }) {
+/** Radio buttons in a row. With `showLabel` the group's name is also written before it, for sighted readers. */
+export function Segmented<T extends string>({ options, value, onChange, label, showLabel }:
+  { options: { value: T; label: string }[]; value: T; onChange: (v: T) => void; label: string; showLabel?: boolean }) {
   const roving = useRoving(options, options.findIndex((o) => o.value === value), (o) => onChange(o.value), 'both');
-  return (
+  const group = (
     <div className="segmented" role="radiogroup" aria-label={label}>
       {options.map((o, i) => (
         <button key={o.value} type="button" role="radio" aria-checked={o.value === value}
@@ -70,6 +71,7 @@ export function Segmented<T extends string>({ options, value, onChange, label }:
       ))}
     </div>
   );
+  return showLabel ? <div className="segmented-field"><span className="segmented-label" aria-hidden>{label}</span>{group}</div> : group;
 }
 
 export function Toggle({ checked, onChange, label }: { checked: boolean; onChange: (v: boolean) => void; label: string }) {

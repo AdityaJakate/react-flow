@@ -1,6 +1,6 @@
 import { useParams } from 'react-router-dom';
 import { useQuery } from '@tanstack/react-query';
-import { api } from '../api/client';
+import { ApiError, api } from '../api/client';
 import { fmtDate } from '../api/format';
 import type { ImpactNote } from '../api/types';
 import { IndependenceLine } from '../components/IndependenceLine';
@@ -8,6 +8,7 @@ import { Badge, Button, ErrorState, LinkButton, Loading, PageHeader } from '../c
 import { DRAFT_LABEL, isNoteType } from '../features/impact/impact';
 import { AppliesSection, InstrumentSection, ObligationsSection, SignalsSection, SummarySection, TextChangesSection } from '../features/impact/ImpactSections';
 import { useProfile } from '../features/profile/profile';
+import { shortenTitle, usePageTitle } from '../hooks/usePageTitle';
 
 const DraftLabel = () => <Badge tone="amber" className="draft-label">{DRAFT_LABEL}</Badge>;
 
@@ -16,6 +17,9 @@ export function ImpactNotePage() {
   const { code = '' } = useParams();
   const { profile } = useProfile();
   const q = useQuery({ queryKey: ['impact', code, profile], queryFn: () => api.impact(code, profile) });
+  const doc = q.data?.document;
+  usePageTitle(doc ? `Impact note: ${shortenTitle(doc.shortTitle ?? doc.title)}`
+    : q.error instanceof ApiError && q.error.status === 404 ? 'Not found' : undefined);
 
   if (q.isLoading) return <Loading />;
   if (q.error) return <ErrorState error={q.error} />;

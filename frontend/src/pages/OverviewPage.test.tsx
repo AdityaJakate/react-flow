@@ -1,0 +1,133 @@
+import { fireEvent, render, screen, within } from '@testing-library/react';
+import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
+import { MemoryRouter, useLocation } from 'react-router-dom';
+import { afterEach, beforeEach, expect, it, vi } from 'vitest';
+import { api } from '../api/client';
+import type { View } from '../api/types';
+import { ProfileProvider } from '../features/profile/profile';
+import { LAST_VISIT_KEY } from '../hooks/useLastVisit';
+import { documentSummary, obligation } from '../test/fixtures';
+import { OverviewPage } from './OverviewPage';
+
+const view = (v: Partial<View> = {}): View => ({
+  loaded: true, entityType: 'NBFC', entityTypeName: 'Non-banking financial company (NBFC)', penalties: [],
+  documents: [
+    documentSummary({ code: 'new-1', title: 'Gold Loan Directions', issuedOn: '2026-12-22', addedAt: '2026-12-26T08:00:00Z', line: 'New rules on gold loans.' }),
+    documentSummary({ code: 'draft-1', type: 'Draft', title: 'Draft on co-lending', issuedOn: '2026-12-20', addedAt: '2026-12-26T08:00:00Z',
+                      status: 'Draft', statusKind: 'DRAFT', live: false, commentBy: '2027-01-15', deadline: { on: '2027-01-15', what: 'Comments' } }),
+    documentSummary({ code: 'other-1', title: 'Bank rules', issuedOn: '2026-12-21', addedAt: '2026-12-26T08:00:00Z', applies: false, match: 'not_matched' }),
+    documentSummary({ code: 'old-1', title: 'Old Directions', issuedOn: '2025-06-01', addedAt: '2026-12-26T08:00:00Z',
+                      deadline: { on: '2027-02-10', what: 'Board to approve the policy' } }),
+  ],
+  obligations: [
+    obligation({ code: 'o-soon', title: 'File the monthly return', documentCode: 'old-1', documentTitle: 'Old Directions', para: '12',
+                 dutyType: 'return', functions: ['cco'], due: { kind: 'recurring', frequency: 'monthly', text: 'Monthly, by the 7th', event: 'by the 7th' } }),
+    obligation({ code: 'o-undated', title: 'Keep records', due: { kind: 'undated' } }),
+  ],
+  events: [{ documentCode: 'new-1', documentTitle: 'Gold Loan Directions', title: 'Takes effect', on: '2027-04-01' }],
+  ...v,
+});
+
+function Location() { const l = useLocation(); return <p data-testid="where">{l.search}{l.hash}</p>; }
+
+function open(path = '/overview') {
+  render(
+    <QueryClientProvider client={new QueryClient()}>
+      <ProfileProvider><MemoryRouter initialEntries={[path]}><OverviewPage /><Location /></MemoryRouter></ProfileProvider>
+    </QueryClientProvider>,
+  );
+}
+
+beforeEach(() => {
+  vi.useFakeTimers({ toFake: ['Date'] });
+  vi.setSystemTime(new Date(2026, 11, 26, 12));
+  localStorage.setItem('rbi.profile', JSON.stringify({ entityType: 'NBFC', layer: 'Middle Layer' }));
+  vi.spyOn(api, 'view').mockResolvedValue(view());
+  vi.spyOn(api, 'changes').mockImplementation(async (code) => (code === 'new-1'
+    ? [{ obligationCode: 'x', obligationTitle: 'X', kind: 'added', changedAt: '2026-12-26T08:00:00Z' },
+       { obligationCode: 'y', obligationTitle: 'Y', kind: 'added', changedAt: '2026-12-26T08:00:00Z' }]
+    : []));
+});
+afterEach(() => { vi.useRealTimers(); vi.restoreAllMocks(); localStorage.clear(); });
+
+it('on a first visit lists what was issued in the last 30 days that applies, and what it did to the register', async () => {
+  open();
+  const since = await screen.findByRole('region', { name: 'Since your last visit' });
+  expect(within(since).getByText('Since 26 Nov 2026 (30 days ago). From now on this browser remembers when you were last here.')).toBeInTheDocument();
+  expect(within(since).getAllByRole('link', { name: 'Gold Loan Directions' })[0]).toHaveAttribute('href', '/documents/new-1');
+  expect(within(since).getByText('Comments by 15 Jan 2027')).toBeInTheDocument();
+  expect(within(since).queryByText('Bank rules')).not.toBeInTheDocument();
+  expect(within(since).queryByText('Old Directions')).not.toBeInTheDocument();
+  expect(await within(since).findByText('2 added')).toBeInTheDocument();
+  expect(within(since).getAllByRole('link', { name: 'Gold Loan Directions' })[1]).toHaveAttribute('href', '/documents/new-1?tab=summary');
+  expect(screen.getByText("What's new and what falls due for an NBFC in the Middle Layer.")).toBeInTheDocument();
+
+  // One more was issued for other types; Show them switches the scope.
+  expect(within(since).getByText(/1 more issued for other entity types/)).toBeInTheDocument();
+  fireEvent.click(within(since).getByRole('button', { name: 'Show them' }));
+  expect(screen.getByTestId('where')).toHaveTextContent('?scope=all');
+});
+
+it('on a later visit lists only what was added since', async () => {
+  localStorage.setItem(LAST_VISIT_KEY, '2026-12-26T09:00:00.000Z');
+  open();
+  const since = await screen.findByRole('region', { name: 'Since your last visit' });
+  expect(within(since).getByText('Since 26 Dec 2026, your last visit here.')).toBeInTheDocument();
+  expect(within(since).getByText('Nothing new since 26 Dec 2026')).toBeInTheDocument();
+  expect(within(since).getByText("Nothing that applies to you was added, and your register hasn't changed.")).toBeInTheDocument();
+});
+
+it('makes every stat card a link, and drops drafts and overdue cards', async () => {
+  open();
+  await screen.findByRole('region', { name: 'Since your last visit' });
+  expect(screen.getByRole('link', { name: /New since your last visit/ })).toHaveAttribute('href', '/overview#since');
+  const due30 = screen.getByRole('link', { name: /Due in the next 30 days/ });
+  expect(due30).toHaveAttribute('href', '/obligations?due=30');
+  expect(due30).toHaveTextContent('Next: 7 Jan 2027');
+  expect(screen.getByRole('link', { name: /Due in 31 to 90 days/ })).toHaveAttribute('href', '/obligations?due=31-90');
+  expect(screen.getByRole('link', { name: /Due in 31 to 90 days/ })).toHaveTextContent('Through 26 Mar 2027');
+  expect(screen.getByRole('link', { name: /Takes effect/ })).toHaveAttribute('href', '/overview#takes-effect');
+  expect(screen.queryByText(/Drafts open for comment/)).not.toBeInTheDocument();
+  expect(screen.queryByText(/Overdue/)).not.toBeInTheDocument();
+});
+
+it('lists dues in two windows, with the exact next date of a repeating duty and documents\' deadlines', async () => {
+  open();
+  const soon = await screen.findByRole('region', { name: /Due in the next 30 days/ });
+  expect(within(soon).getByRole('link', { name: 'File the monthly return' })).toHaveAttribute('href', '/documents/old-1?tab=obligations#ob-o-soon');
+  expect(within(soon).getByText('Every month, by the 7th')).toBeInTheDocument();
+  expect(within(soon).getByText('Due soon')).toHaveClass('sr-only');
+  expect(within(soon).getByText('Return')).toBeInTheDocument();
+  // The draft's comment date is not a duty.
+  expect(within(soon).queryByText('Comments')).not.toBeInTheDocument();
+  const later = screen.getByRole('region', { name: /Due in 31 to 90 days/ });
+  expect(within(later).getByRole('link', { name: 'Board to approve the policy' })).toBeInTheDocument();
+  expect(within(later).queryByText('Due soon')).not.toBeInTheDocument();
+  expect(within(later).getByText(/Duties with no fixed date/)).toBeInTheDocument();
+});
+
+it('keeps takes-effect dates apart from dues', async () => {
+  open();
+  const te = await screen.findByRole('region', { name: /Takes effect/ });
+  expect(within(te).getByText(/Takes effect 1 Apr 2027/)).toBeInTheDocument();
+  expect(within(te).getByText('The rules in it start on this date. Not a duty by itself.')).toBeInTheDocument();
+});
+
+it('shows 30 days of changes by default, drafts with their comment date', async () => {
+  open();
+  const changed = await screen.findByRole('region', { name: /What changed/ });
+  expect(within(changed).getByRole('radio', { name: '30 days' })).toHaveAttribute('aria-checked', 'true');
+  expect(within(changed).getByText('Comments by 15 Jan 2027')).toBeInTheDocument();
+  expect(within(changed).queryByText('Old Directions')).not.toBeInTheDocument();
+  fireEvent.click(within(changed).getByRole('radio', { name: 'All' }));
+  expect(within(changed).getByRole('link', { name: 'Old Directions' })).toBeInTheDocument();
+});
+
+it('with All in the address asks for the whole register and keeps All in its links', async () => {
+  open('/overview?scope=all');
+  await screen.findByRole('region', { name: 'Since your last visit' });
+  expect(api.view).toHaveBeenCalledWith(undefined);
+  expect(screen.getByText('Everything RBI has issued that is loaded here, for every entity type.')).toBeInTheDocument();
+  expect(screen.getByRole('link', { name: /Due in the next 30 days/ })).toHaveAttribute('href', '/obligations?due=30&scope=all');
+  expect(screen.getByRole('link', { name: 'Bank rules' })).toHaveAttribute('href', '/documents/other-1?scope=all');
+});

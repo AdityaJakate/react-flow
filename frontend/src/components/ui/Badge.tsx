@@ -23,4 +23,3 @@ const TYPE_TONES: Record<string, Tone> = {
   'Master Direction': 'blue', Amendment: 'purple', Circular: 'green', Notification: 'green', Draft: 'amber', Withdrawn: 'neutral', Act: 'blue',
 };
 export const typeTone = (t: string): Tone => TYPE_TONES[t] ?? 'neutral';
-export const priorityTone = (p: string): Tone => (p === 'High' ? 'red' : p === 'Medium' ? 'amber' : 'neutral');

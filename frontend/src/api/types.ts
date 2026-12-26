@@ -32,6 +32,10 @@ export type DocumentSummary = {
   updatedAsOn?: string;
   /** In force now or later; false for drafts and ended documents. */
   live: boolean;
+  /** When the document was added to RBI Simplify (an instant). */
+  addedAt?: string;
+  /** Drafts only: the last day for comments, when known. */
+  commentBy?: string;
 };
 
 export type Match = 'applies' | 'partly' | 'not_matched';
@@ -77,11 +81,25 @@ export type SourceKind = 'RBI_TEXT' | 'AI_UNCHECKED' | 'REVIEWED' | 'OUR_MAPPING
 /** Who wrote a piece of text and whether a person has checked it. REVIEWED with no reviewedBy means an editor. */
 export type SourceTag = { kind: SourceKind; reviewedBy?: string; reviewedAt?: string };
 
+/** What kind of duty it is. 'process' is also the fallback when no rule matched. */
+export type DutyType = 'policy' | 'return' | 'disclosure' | 'board_approval' | 'process' | 'prohibition' | 'records';
+/** Who in the entity the duty names. */
+export type DutyFunction = 'board' | 'acb' | 'rmc' | 'alco' | 'itsc_ciso' | 'cco' | 'principal_officer'
+  | 'nodal_officer' | 'internal_audit' | 'credit' | 'ops';
+/** Who sorted the duty: our keyword rules, the AI (checked as valid), or an editor. */
+export type ClassifiedBy = 'rules' | 'ai' | 'editor';
+
 export type Obligation = {
   code: string; documentCode: string; documentTitle: string; para?: string; title: string; plain?: string;
   /** RBI's own words. Only sent once checked against the stored text. */
   quote?: string;
-  steps: string[]; priority: 'High' | 'Medium' | 'Low' | string; dueOn?: string;
+  steps: string[]; dueOn?: string;
+  /** Older servers may leave these out. */
+  dutyType?: DutyType;
+  functions?: DutyFunction[];
+  classifiedBy?: ClassifiedBy;
+  /** Our mapping, never RBI's words: a penalty or the text's own penalty note touches a paragraph this duty cites. */
+  penalisedTheme?: boolean;
   /** "ai" when the AI read it from the text, "editor" when a person wrote it. */
   source?: string;
   /** Its document is in force (now or later) and the duty hasn't been dropped. */
@@ -136,9 +154,21 @@ export type Meta = {
   rbiTextReadOn?: string;
 };
 
+export type ParagraphNoticeKind = 'Changed' | 'Inserted' | 'Deleted' | 'Repealed';
+/** Another document that changes this paragraph. */
+export type ParagraphNotice = {
+  documentCode: string; title: string;
+  /** When that change is in force; absent when not given. */
+  effectiveOn?: string;
+  statusKind: StatusKind;
+  kind: ParagraphNoticeKind;
+};
+
 export type Paragraph = {
   no: string; heading?: string; text?: string; plain?: string; note?: string;
   history?: { what: string; when: string }[]; refs?: string[]; changeLabel?: string;
+  /** Sorted soonest first, undated last. Absent when there are none. */
+  notices?: ParagraphNotice[];
 };
 export type Chapter = { code: string; name: string; ruleLabel?: string; paragraphs: Paragraph[] };
 export type Link = {

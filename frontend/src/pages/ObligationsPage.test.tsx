@@ -1,40 +1,53 @@
 import { fireEvent, render, screen, within } from '@testing-library/react';
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
-import { MemoryRouter } from 'react-router-dom';
+import { MemoryRouter, useLocation } from 'react-router-dom';
 import { afterEach, beforeEach, expect, it, vi } from 'vitest';
 import { api } from '../api/client';
+import { addDays, isoDay } from '../api/format';
+import { ProfileProvider } from '../features/profile/profile';
 import { obligation } from '../test/fixtures';
 import { ObligationsPage } from './ObligationsPage';
+
+const soon = addDays(isoDay(), 10);
+
+function Location() { const l = useLocation(); return <p data-testid="search">{l.search}</p>; }
+
+function open(path = '/obligations') {
+  render(
+    <QueryClientProvider client={new QueryClient()}>
+      <ProfileProvider><MemoryRouter initialEntries={[path]}><ObligationsPage /><Location /></MemoryRouter></ProfileProvider>
+    </QueryClientProvider>,
+  );
+}
 
 beforeEach(() => {
   vi.spyOn(api, 'view').mockResolvedValue({
     loaded: true, documents: [], penalties: [],
     obligations: [
-      obligation({ code: 'a', title: 'Undated duty', due: { kind: 'undated', para: '9' } }),
-      obligation({ code: 'b', title: 'AI duty', sourceTag: { kind: 'AI_UNCHECKED' }, due: { kind: 'recurring', frequency: 'quarterly' }, para: '4' }),
+      obligation({ code: 'a', title: 'Undated duty', due: { kind: 'undated', para: '9' }, dutyType: 'policy', functions: ['board'] }),
+      obligation({ code: 'b', title: 'AI duty', sourceTag: { kind: 'AI_UNCHECKED' }, due: { kind: 'recurring', frequency: 'quarterly' }, para: '4',
+                   dutyType: 'return', functions: ['cco', 'acb'], classifiedBy: 'ai' }),
       obligation({ code: 'c', title: 'Dated duty', due: { kind: 'fixed', dueOn: '2099-03-31', text: 'By March 31, 2099' }, para: '12, 14',
-                   quote: 'shall keep records', quoteTag: 'RBI_TEXT' }),
+                   quote: 'shall keep records', quoteTag: 'RBI_TEXT', penalisedTheme: true }),
+      obligation({ code: 'd', title: 'Soon duty', due: { kind: 'fixed', dueOn: soon }, dutyType: 'return', functions: ['cco'] }),
     ],
     events: [{ documentCode: 'md-2', documentTitle: 'Governance Directions', title: 'Takes effect', on: '2027-04-01' }],
   });
-  render(
-    <QueryClientProvider client={new QueryClient()}>
-      <MemoryRouter><ObligationsPage /></MemoryRouter>
-    </QueryClientProvider>,
-  );
 });
-afterEach(() => localStorage.clear());
+afterEach(() => { localStorage.clear(); vi.restoreAllMocks(); });
 
 const titles = () => within(screen.getAllByRole('rowgroup')[1]).getAllByRole('row').map((r) => within(r).getAllByRole('button')[0].textContent);
 
 it('sorts fixed dates first and undated duties last', async () => {
+  open();
   await screen.findByText('Dated duty');
-  expect(titles()).toEqual(['Dated duty', 'AI duty', 'Undated duty']);
+  expect(titles()).toEqual(['Soon duty', 'Dated duty', 'AI duty', 'Undated duty']);
   expect(screen.getByText('Undated: check para 9')).toBeInTheDocument();
   expect(screen.getByText('Every quarter')).toBeInTheDocument();
 });
 
 it('hides unchecked AI duties on request, says how many, and brings them back', async () => {
+  open();
   await screen.findByText('AI duty');
   expect(screen.getByText(/AI, not checked: read from RBI's text by AI/)).toBeInTheDocument();
   fireEvent.click(screen.getByRole('switch', { name: 'Hide unchecked AI' }));
@@ -46,12 +59,14 @@ it('hides unchecked AI duties on request, says how many, and brings them back', 
 });
 
 it('marks unchecked AI rows so print leaves them out', async () => {
+  open();
   const row = (await screen.findByText('AI duty')).closest('tr');
   expect(row).toHaveClass('is-ai-unchecked');
   expect(screen.getByText('Dated duty').closest('tr')).not.toHaveClass('is-ai-unchecked');
 });
 
 it('opens a duty from the button in its title, with RBI\'s text and the paragraph', async () => {
+  open();
   fireEvent.click(await screen.findByRole('button', { name: 'Dated duty' }));
   const panel = screen.getByRole('dialog', { name: 'Dated duty' });
   expect(within(panel).getByText("RBI's text, para 12, 14")).toBeInTheDocument();
@@ -60,7 +75,75 @@ it('opens a duty from the button in its title, with RBI\'s text and the paragrap
 });
 
 it('lists the takes-effect dates on request', async () => {
+  open();
   fireEvent.click(await screen.findByRole('button', { name: 'Show takes-effect dates' }));
   expect(screen.getByRole('link', { name: 'Governance Directions' })).toHaveAttribute('href', '/documents/md-2');
   expect(screen.getByText('1 Apr 2027')).toBeInTheDocument();
+});
+
+it('shows duty type and who, with no priority', async () => {
+  open();
+  await screen.findByText('AI duty');
+  expect(screen.getByRole('button', { name: /Duty type/ })).toBeInTheDocument();
+  expect(screen.queryByText('Priority')).not.toBeInTheDocument();
+  const row = screen.getByText('AI duty').closest('tr')!;
+  expect(within(row).getByText('Return')).toBeInTheDocument();
+  expect(within(row).getByText('Chief Compliance Officer')).toBeInTheDocument();
+  const dated = screen.getByText('Dated duty').closest('tr')!;
+  expect(within(dated).getByText('No function named')).toBeInTheDocument();
+  expect(within(dated).getByText(/RBI has penalised this theme/)).toBeInTheDocument();
+});
+
+it('filters by due window, duty type, who and penalised theme, kept in the address', async () => {
+  open('/obligations?type=return');
+  await screen.findByText('AI duty');
+  expect(titles()).toEqual(['Soon duty', 'AI duty']);
+  expect(screen.getByText('2 of 4 obligations')).toBeInTheDocument();
+
+  fireEvent.change(screen.getByLabelText('Who'), { target: { value: 'acb' } });
+  expect(titles()).toEqual(['AI duty']);
+  expect(screen.getByTestId('search')).toHaveTextContent('?type=return&who=acb');
+
+  fireEvent.click(screen.getByRole('button', { name: 'Clear filters' }));
+  expect(titles()).toHaveLength(4);
+  expect(screen.getByTestId('search')).toBeEmptyDOMElement();
+
+  fireEvent.click(screen.getByRole('radio', { name: 'Next 30 days' }));
+  expect(titles()).toEqual(['Soon duty']);
+  fireEvent.click(screen.getByRole('radio', { name: 'Undated' }));
+  expect(titles()).toEqual(['Undated duty']);
+  fireEvent.click(screen.getByRole('radio', { name: 'All' }));
+
+  fireEvent.click(screen.getByRole('switch', { name: 'Themes RBI has penalised' }));
+  expect(titles()).toEqual(['Dated duty']);
+  expect(screen.getByTestId('search')).toHaveTextContent('?penalised=1');
+});
+
+it('says when nothing matches, with a way back', async () => {
+  open('/obligations?type=prohibition');
+  expect(await screen.findByText('No obligations match these filters')).toBeInTheDocument();
+  fireEvent.click(screen.getAllByRole('button', { name: 'Clear filters' })[1]);
+  expect(titles()).toHaveLength(4);
+});
+
+it('shows the duty type, who sorted it, who and the penalties link in the panel', async () => {
+  open();
+  fireEvent.click(await screen.findByRole('button', { name: 'AI duty' }));
+  const panel = screen.getByRole('dialog', { name: 'AI duty' });
+  expect(within(panel).getByText('Return')).toBeInTheDocument();
+  expect(within(panel).getByText('Sorted by AI, not checked')).toBeInTheDocument();
+  expect(within(panel).getByText('Audit Committee of the Board')).toBeInTheDocument();
+  expect(within(panel).queryByText('Penalties')).not.toBeInTheDocument();
+  fireEvent.click(within(panel).getByRole('button', { name: 'Close' }));
+
+  fireEvent.click(screen.getByRole('button', { name: 'Dated duty' }));
+  const dated = screen.getByRole('dialog', { name: 'Dated duty' });
+  expect(within(dated).getByRole('link', { name: 'See penalties on this document' })).toHaveAttribute('href', '/documents/md-1?tab=penalties');
+});
+
+it('asks for the whole register when the scope is All', async () => {
+  localStorage.setItem('rbi.profile', JSON.stringify({ entityType: 'NBFC' }));
+  open('/obligations?scope=all');
+  await screen.findByText('AI duty');
+  expect(api.view).toHaveBeenCalledWith(undefined);
 });

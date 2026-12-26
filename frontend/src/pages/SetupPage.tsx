@@ -8,6 +8,7 @@ import { CoverageLine } from '../components/CoverageLine';
 import { Button, Card, DynamicForm, ErrorState, LinkButton, Loading, PageHeader, defaults, missingRequired, type FormValues } from '../components/ui';
 import { shareLink, useProfile } from '../features/profile/profile';
 import { useView } from '../features/profile/useView';
+import { usePageTitle } from '../hooks/usePageTitle';
 
 export const NOT_LOADED_NOTE = "Documents for this type aren't loaded yet. You'll see the full RBI list, each marked 'Not matched by your answers: check'.";
 
@@ -19,6 +20,7 @@ function savedAnswers(profile: Profile | undefined, type: EntityType): FormValue
 }
 
 export function SetupPage() {
+  usePageTitle('Your entity');
   const meta = useQuery({ queryKey: ['meta'], queryFn: api.meta, staleTime: 3600_000 });
   const { profile, setProfile } = useProfile();
   const [typeCode, setTypeCode] = useState<string | undefined>(profile?.entityType);

@@ -3,8 +3,10 @@ import { NavLink, Outlet } from 'react-router-dom';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { adminApi } from '../../api/admin';
 import { Button, Card, ErrorState, Loading, PageHeader } from '../../components/ui';
+import { usePageTitle } from '../../hooks/usePageTitle';
 
 export function AdminLayout() {
+  usePageTitle('Editors');
   const qc = useQueryClient();
   const me = useQuery({ queryKey: ['me'], queryFn: adminApi.me, retry: false });
   const logout = useMutation({ mutationFn: adminApi.logout, onSuccess: () => qc.invalidateQueries({ queryKey: ['me'] }) });

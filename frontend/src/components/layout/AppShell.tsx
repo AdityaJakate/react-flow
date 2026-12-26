@@ -1,8 +1,10 @@
-import { useEffect, useState, type FormEvent } from 'react';
+import { useEffect, useState, type FormEvent, type MouseEvent } from 'react';
 import { NavLink, Outlet, useNavigate } from 'react-router-dom';
 import { useQuery } from '@tanstack/react-query';
 import { api } from '../../api/client';
 import { useProfile } from '../../features/profile/profile';
+import { ScopeSwitch, SCOPED_PATHS } from '../../features/scope/ScopeSwitch';
+import { useScope } from '../../features/scope/scope';
 import { IndependenceLine } from '../IndependenceLine';
 import { Icon, type IconName } from '../ui';
 
@@ -24,12 +26,21 @@ function useTheme() {
   return [dark, setDark] as const;
 }
 
+/** Moves the keyboard to the page itself without changing the address, which may already point at a paragraph. */
+function skipToContent(e: MouseEvent<HTMLAnchorElement>) {
+  e.preventDefault();
+  document.getElementById('main')?.focus();
+}
+
 export function AppShell() {
   const [dark, setDark] = useTheme();
   const { profile } = useProfile();
   const meta = useQuery({ queryKey: ['meta'], queryFn: api.meta, staleTime: 3600_000 });
   const typeName = meta.data?.entityTypes.find((t) => t.code === profile?.entityType)?.name;
   const navigate = useNavigate();
+  const { link } = useScope();
+  // Links to the pages the scope changes keep it, so All stays All from page to page.
+  const navTo = (to: string) => (SCOPED_PATHS.includes(to) ? link(to) : to);
   const [q, setQ] = useState('');
   const submit = (e: FormEvent) => { e.preventDefault(); if (q.trim()) navigate(`/search?q=${encodeURIComponent(q.trim())}`); };
 
@@ -49,12 +60,13 @@ export function AppShell() {
 
   return (
     <div className="shell">
+      <a href="#main" className="skip-link" onClick={skipToContent}>Skip to content</a>
       <nav className="rail" aria-label="Main">
-        <NavLink to="/overview" className="rail-logo" aria-label="RBI Simplify home">
+        <NavLink to={navTo('/overview')} className="rail-logo" aria-label="RBI Simplify home">
           <img src="/eqomply-logo.jpeg" alt="" width={36} height={36} />
         </NavLink>
         {NAV.map((n) => (
-          <NavLink key={n.to} to={n.to} className={({ isActive }) => `rail-item ${isActive ? 'is-active' : ''} ${n.to === '/setup' ? 'rail-wide' : ''}`} aria-label={n.label}>
+          <NavLink key={n.to} to={navTo(n.to)} className={({ isActive }) => `rail-item ${isActive ? 'is-active' : ''} ${n.to === '/setup' ? 'rail-wide' : ''}`} aria-label={n.label}>
             <Icon name={n.icon} size={18} />
             <span className="rail-tip" role="tooltip">{n.label}</span>
           </NavLink>
@@ -69,6 +81,7 @@ export function AppShell() {
             <Icon name="search" size={14} />
             <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search directions, circulars, paragraphs" aria-label="Search" />
           </form>
+          <ScopeSwitch />
           <NavLink to="/setup" className="profile-chip" title="Change your entity">
             <Icon name="user" size={14} />
             {typeName
@@ -77,7 +90,7 @@ export function AppShell() {
           </NavLink>
           <div className="top-tools">{tools}</div>
         </header>
-        <main className="content"><Outlet /></main>
+        <main className="content" id="main" tabIndex={-1}><Outlet /></main>
         <footer className="foot"><IndependenceLine readOn={meta.data?.rbiTextReadOn} /></footer>
       </div>
     </div>

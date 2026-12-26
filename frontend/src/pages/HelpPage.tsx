@@ -1,5 +1,6 @@
 import { Fragment } from 'react';
 import { Card, PageHeader } from '../components/ui';
+import { usePageTitle } from '../hooks/usePageTitle';
 
 const TYPES: [string, string][] = [
   ['Act', 'A law passed by Parliament, such as the RBI Act, 1934. RBI draws its powers from it.'],
@@ -11,6 +12,7 @@ const TYPES: [string, string][] = [
 ];
 
 export function HelpPage() {
+  usePageTitle('Help');
   return (
     <>
       <PageHeader title="Help" subtitle="How to read RBI Simplify." />
@@ -18,8 +20,8 @@ export function HelpPage() {
         <Card title="Getting started">
           <ol>
             <li>Open <strong>Your entity</strong> and pick your entity type, then answer the few questions shown.</li>
-            <li>The <strong>Overview</strong> shows upcoming deadlines and what changed in the period you choose.</li>
-            <li>Use <strong>Documents</strong> to see every document, with a View button to read one.</li>
+            <li>The <strong>Overview</strong> shows what is new since your last visit, what falls due in the next 90 days, when rules take effect, and what changed in the period you choose.</li>
+            <li>Use <strong>Documents</strong> to see every document. Open one from its title. The <strong>Show</strong> switch at the top picks what applies to you or everything.</li>
             <li>In a document, the tabs show the full text, a summary, obligations, penalties, linked documents and what changed between versions.</li>
             <li>Every document has a button to open it on RBI's website. Always check that text before acting.</li>
           </ol>

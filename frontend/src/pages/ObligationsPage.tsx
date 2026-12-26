@@ -1,47 +1,63 @@
 import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { dueRuleOf, dueSortKey, dueText, firstPara, fmtDate, PRIORITY_ORDER } from '../api/format';
-import type { Obligation, TakesEffectEvent } from '../api/types';
+import { dueRuleOf, dueSortKey, dueText, firstPara, fmtDate } from '../api/format';
+import type { DutyFunction, DutyType, Obligation, TakesEffectEvent } from '../api/types';
 import { DueLabel } from '../components/DueLabel';
+import {
+  ClassifiedBy, DUTY_FUNCTIONS, DUTY_TYPES, DutyTypeBadge, FunctionChips, PenalisedThemeBadge, dutyTypeLabel, functionOptionLabel,
+} from '../components/DutyBadges';
 import { quoteHeading } from '../components/RbiQuote';
 import { SourceTag, sourceTagText, UncheckedAiNote } from '../components/SourceTag';
-import { Badge, Card, DataTable, ErrorState, LinkButton, Loading, PageHeader, SidePanel, TextButton, priorityTone, type Column } from '../components/ui';
-import { useProfile } from '../features/profile/profile';
-import { useView } from '../features/profile/useView';
+import { Card, DataTable, EmptyState, ErrorState, LinkButton, Loading, PageHeader, Segmented, SidePanel, TextButton, Toggle, type Column } from '../components/ui';
+import { DUE_FILTERS, countLine, useRegisterFilters, type DueFilter } from '../features/register/filters';
+import { useScope, useScopedView } from '../features/scope/scope';
 import { AllHiddenState, HiddenAiCount, HideUncheckedAiToggle, PrintedWithoutAiNote, uncheckedAiClass, useUncheckedAiFilter } from '../features/trust/uncheckedAi';
+import { usePageTitle } from '../hooks/usePageTitle';
 
 export function ObligationsPage() {
-  const { profile } = useProfile();
-  const view = useView();
+  usePageTitle('Obligations');
+  const { mine } = useScope();
+  const view = useScopedView();
   const [pick, setPick] = useState<Obligation>();
   const [showEvents, setShowEvents] = useState(false);
-  const ai = useUncheckedAiFilter(view.data?.obligations ?? []);
+  const all = view.data?.obligations ?? EMPTY;
+  const register = useRegisterFilters(all);
+  const ai = useUncheckedAiFilter(register.shown);
+  const { filters, setFilter } = register;
 
-  // Kept stable across renders so the table doesn't re-sort ~19k rows when the panel opens or the switch moves.
+  // Kept stable across renders so the table doesn't re-sort ~19k rows when the panel opens or a switch moves.
   const columns = useMemo<Column<Obligation>[]>(() => [
     { key: 'source', header: 'Source', width: '170px', render: (o) => <SourceTag tag={o.sourceTag} />,
       sortValue: (o) => (o.sourceTag ? sourceTagText(o.sourceTag) : undefined) },
     { key: 'title', narrow: 'title', header: 'What to do', render: (o) => (
-        <div><TextButton className="cell-title" onClick={() => setPick(o)}>{o.title}</TextButton><div className="cell-sub">{o.plain}</div></div>),
+        <div>
+          <TextButton className="cell-title" onClick={() => setPick(o)}>{o.title}</TextButton>
+          <div className="cell-sub">{o.plain}</div>
+          {o.penalisedTheme && <div className="row-meta cell-badges"><PenalisedThemeBadge /></div>}
+        </div>),
       sortValue: (o) => o.title.toLowerCase() },
-    { key: 'from', header: 'From', width: '240px', narrow: 'full', render: (o) => <span className="cell-sub">{o.documentTitle}{o.para ? ` · para ${o.para}` : ''}</span>,
+    { key: 'from', header: 'From', width: '220px', narrow: 'full', render: (o) => <span className="cell-sub">{o.documentTitle}{o.para ? ` · para ${o.para}` : ''}</span>,
       sortValue: (o) => o.documentTitle },
-    { key: 'due', header: 'Due', width: '190px', render: (o) => <DueLabel rule={dueRuleOf(o)} />, sortValue: (o) => dueSortKey(dueRuleOf(o)) },
-    { key: 'prio', header: 'Priority', width: '110px', render: (o) => <Badge tone={priorityTone(o.priority)}>{o.priority}</Badge>,
-      sortValue: (o) => PRIORITY_ORDER[o.priority] ?? 9 },
+    { key: 'due', header: 'Due', width: '180px', render: (o) => <DueLabel rule={dueRuleOf(o)} />, sortValue: (o) => dueSortKey(dueRuleOf(o)) },
+    { key: 'type', header: 'Duty type', width: '130px', render: (o) => <DutyTypeBadge type={o.dutyType} />,
+      sortValue: (o) => (o.dutyType ? dutyTypeLabel(o.dutyType) : undefined) },
+    { key: 'who', header: 'Who', width: '160px', render: (o) => <FunctionChips functions={o.functions} emptyText /> },
   ], []);
 
   if (view.isLoading) return <Loading />;
   if (view.error) return <ErrorState error={view.error} />;
   const events = view.data!.events ?? [];
   const show = () => ai.setHide(false);
+  const empty = register.active && register.shown.length === 0
+    ? <EmptyState icon="check" title="No obligations match these filters" action={<TextButton onClick={register.clear}>Clear filters</TextButton>} />
+    : ai.hidden > 0 && ai.shown.length === 0 ? <AllHiddenState onShow={show} /> : 'No obligations for your profile.';
 
   return (
     <>
       <PageHeader title="Obligations"
-                  subtitle={profile?.entityType ? 'What the documents that apply to you ask you to do.' : 'What the loaded documents ask regulated entities to do. Choose your entity type to narrow this down.'} />
+                  subtitle={mine ? 'What the documents that apply to you ask you to do.' : 'What the loaded documents ask regulated entities to do.'} />
       <p className="note register-note">
-        Shows duties from documents in force for you. Not shown: withdrawn, superseded and draft texts, and dates that only say when rules take effect.
+        Shows duties from documents in force{mine ? ' for you' : ''}. Not shown: withdrawn, superseded and draft texts, and dates that only say when rules take effect.
         {events.length > 0 && <>{' '}<TextButton aria-expanded={showEvents} onClick={() => setShowEvents(!showEvents)}>
           {showEvents ? 'Hide takes-effect dates' : 'Show takes-effect dates'}</TextButton></>}
       </p>
@@ -50,9 +66,28 @@ export function ObligationsPage() {
         <DataTable rows={ai.shown} columns={columns} rowKey={(o) => o.code} onRowClick={setPick} className="dt-register"
                    rowClassName={uncheckedAiClass} initialSort={{ key: 'due', dir: 'asc' }}
                    searchText={obligationSearchText} searchPlaceholder="Search obligations"
-                   toolbar={ai.unchecked > 0 && <HideUncheckedAiToggle hide={ai.hide} setHide={ai.setHide} />}
-                   notice={ai.unchecked > 0 && <UncheckedAiNote />}
-                   emptyText={ai.hidden > 0 && ai.shown.length === 0 ? <AllHiddenState onShow={show} /> : 'No obligations for your profile.'} />
+                   toolbar={<>
+                     <Segmented label="Due" showLabel options={DUE_FILTERS} value={filters.due ?? 'all'}
+                                onChange={(v) => setFilter('due', v === 'all' ? undefined : (v as DueFilter))} />
+                     <label className="inline-select">Duty type
+                       <select value={filters.type ?? ''} onChange={(e) => setFilter('type', e.target.value as DutyType)}>
+                         <option value="">All types</option>
+                         {DUTY_TYPES.map((t) => <option key={t} value={t}>{dutyTypeLabel(t)}</option>)}
+                       </select></label>
+                     <label className="inline-select">Who
+                       <select value={filters.who ?? ''} onChange={(e) => setFilter('who', e.target.value as DutyFunction)}>
+                         <option value="">Anyone</option>
+                         {DUTY_FUNCTIONS.map((f) => <option key={f} value={f}>{functionOptionLabel(f)}</option>)}
+                       </select></label>
+                     <Toggle checked={filters.penalised} onChange={(on) => setFilter('penalised', on ? '1' : undefined)} label="Themes RBI has penalised" />
+                     {ai.unchecked > 0 && <HideUncheckedAiToggle hide={ai.hide} setHide={ai.setHide} />}
+                     {register.active && <TextButton onClick={register.clear}>Clear filters</TextButton>}
+                   </>}
+                   notice={<>
+                     <p className="small count-line" aria-live="polite">{countLine(register.shown.length, all.length)}</p>
+                     {ai.unchecked > 0 && <UncheckedAiNote />}
+                   </>}
+                   emptyText={empty} />
         <div className="card-note"><HiddenAiCount hidden={ai.hidden} onShow={show} /><PrintedWithoutAiNote unchecked={ai.unchecked} /></div>
       </Card>
       <ObligationPanel o={pick} onClose={() => setPick(undefined)} />
@@ -60,27 +95,33 @@ export function ObligationsPage() {
   );
 }
 
+const EMPTY: Obligation[] = [];
 const obligationSearchText = (o: Obligation) => `${o.title} ${o.plain ?? ''} ${o.documentTitle}`;
 
 function ObligationPanel({ o, onClose }: { o?: Obligation; onClose: () => void }) {
+  const { link } = useScope();
   const rule = o && dueRuleOf(o);
   const para = firstPara(o?.para);
   const asWritten = rule?.text && rule.text !== dueText(rule) ? rule.text : undefined;
+  const doc = o && `/documents/${encodeURIComponent(o.documentCode)}`;
   return (
     <SidePanel open={!!o} title={o?.title ?? ''} onClose={onClose}
                actions={o && <>
-                 {para && o.quote && <LinkButton to={`/documents/${o.documentCode}?tab=full#para-${encodeURIComponent(para)}`} variant="primary" icon="docs">Open the paragraph</LinkButton>}
-                 <LinkButton to={`/documents/${o.documentCode}?tab=obligations#ob-${encodeURIComponent(o.code)}`} variant={para && o.quote ? 'secondary' : 'primary'} icon="eye">Open document</LinkButton>
+                 {para && o.quote && <LinkButton to={link(`${doc}?tab=full#para-${encodeURIComponent(para)}`)} variant="primary" icon="docs">Open the paragraph</LinkButton>}
+                 <LinkButton to={link(`${doc}?tab=obligations#ob-${encodeURIComponent(o.code)}`)} variant={para && o.quote ? 'secondary' : 'primary'} icon="eye">Open document</LinkButton>
                </>}>
       {o && rule && (
         <dl className="facts">
           <dt>Source</dt><dd><SourceTag tag={o.sourceTag} /></dd>
           <dt>Due</dt><dd><DueLabel rule={rule} />{asWritten && <div className="small muted">Rule as written: {asWritten}</div>}</dd>
+          {o.dutyType && <><dt>Duty type</dt><dd className="fact-line"><DutyTypeBadge type={o.dutyType} /><ClassifiedBy by={o.classifiedBy} /></dd></>}
+          <dt>Who</dt><dd>{o.functions?.length ? <FunctionChips functions={o.functions} /> : <span className="muted">No function named</span>}</dd>
+          {o.penalisedTheme && <><dt>Penalties</dt><dd className="fact-line">
+            <PenalisedThemeBadge /><Link to={link(`${doc}?tab=penalties`)}>See penalties on this document</Link></dd></>}
           <dt>From</dt><dd>{o.documentTitle}{o.para ? `, paragraph ${o.para}` : ''}</dd>
           {o.plain && <><dt>In plain words</dt><dd>{o.plain}</dd></>}
           {o.quote && <><dt>{quoteHeading(o.para)}</dt><dd><blockquote>{o.quote}</blockquote></dd></>}
           {o.steps.length > 0 && <><dt>Steps</dt><dd><ol>{o.steps.map((s) => <li key={s}>{s}</li>)}</ol></dd></>}
-          <dt>Priority</dt><dd><Badge tone={priorityTone(o.priority)}>{o.priority}</Badge></dd>
         </dl>
       )}
     </SidePanel>
