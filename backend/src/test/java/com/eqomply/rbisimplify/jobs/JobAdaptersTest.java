@@ -1,5 +1,6 @@
 package com.eqomply.rbisimplify.jobs;
 
+import com.eqomply.rbisimplify.ai.AiDutyPassService;
 import com.eqomply.rbisimplify.ai.AiProperties;
 import com.eqomply.rbisimplify.ai.AiSimplifyService;
 import com.eqomply.rbisimplify.ai.Simplifier;
@@ -98,5 +99,41 @@ class JobAdaptersTest {
 
         when(off.available()).thenReturn(true);
         assertEquals(Optional.empty(), job.unavailableReason());
+    }
+
+    @Test
+    void dutyPassRunsOnlyByHandCostsCreditsAndNeedsAProvider() {
+        Simplifier off = mock(Simplifier.class);
+        AiProperties props = new AiProperties();
+        AiDutyPassJob job = new AiDutyPassJob(mock(AiDutyPassService.class), off, props);
+        assertEquals("ai-duty-pass", job.id());
+        assertEquals("Fill in due dates and duty types with AI", job.name());
+        assertFalse(job.scheduled());
+        assertEquals("-", job.cron());
+        assertTrue(job.costsCredits());
+        assertTrue(job.description().contains("Up to 50 documents a run"), job.description());
+        assertEquals(Optional.of("No API key is set."), job.unavailableReason());
+        when(off.available()).thenReturn(true);
+        assertEquals(Optional.empty(), job.unavailableReason());
+    }
+
+    @Test
+    void dutyPassSummarisesWhatItKeptAndWhatWaits() {
+        JobResult r = AiDutyPassJob.toResult(map("documentsDone", 12, "documentsFailed", 0, "documentsLeft", 3, "waitingForText", 7, "dutiesDated", 30,
+                "dutiesSorted", 41, "wordingsNotInText", 1, "inputTokens", 123456L, "outputTokens", 7890L));
+        assertEquals(Outcome.SUCCEEDED, r.outcome());
+        assertEquals("12 documents done: 30 duties dated, 41 sorted, 1 wording not found in the text. "
+                + "3 documents left for the next run. 7 documents waiting for RBI's text. 123,456 tokens in, 7,890 out.", r.summary());
+
+        JobResult quiet = AiDutyPassJob.toResult(map("documentsDone", 0, "waitingForText", 0));
+        assertEquals("No documents done. 0 tokens in, 0 out.", quiet.summary());
+
+        JobResult stopped = AiDutyPassJob.toResult(map("documentsDone", 1, "dutiesDated", 1, "documentsFailed", 5,
+                "stoppedEarly", "5 documents failed in a row"));
+        assertEquals(Outcome.FAILED, stopped.outcome());
+        assertEquals("5 documents failed in a row", stopped.error());
+        assertEquals("1 document done: 1 duty dated, 0 sorted, 0 wordings not found in the text. 5 failed. 0 tokens in, 0 out.",
+                stopped.summary());
+        assertEquals(Outcome.SKIPPED, AiDutyPassJob.toResult(map("skipped", "a run is already going")).outcome());
     }
 }

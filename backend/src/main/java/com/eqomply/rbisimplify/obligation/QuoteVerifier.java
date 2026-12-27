@@ -39,6 +39,16 @@ public final class QuoteVerifier {
         return !withoutNumber.equals(q) && foundInOrder(withoutNumber, text) ? Result.VERIFIED : Result.NOT_FOUND;
     }
 
+    /**
+     * {@link #verify} without regard to letter case, for a short wording such as when a duty is due: "Within 14 days"
+     * copied from "within 14 days" is still RBI's words.
+     */
+    public static Result verifyIgnoringCase(String wording, List<String> sources) {
+        return verify(lower(wording), sources == null ? null : sources.stream().map(QuoteVerifier::lower).toList());
+    }
+
+    private static String lower(String s) { return s == null ? null : s.toLowerCase(java.util.Locale.ROOT); }
+
     /** Spacing, curly quotes, dashes and ellipses made uniform; quote marks and "…" at either end dropped. */
     static String normalise(String s) {
         if (s == null) return "";

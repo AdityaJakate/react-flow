@@ -37,6 +37,11 @@ final class ServiceResults {
         return n == 0 ? "No " + noun + "s" : n == 1 ? "1 " + noun : grouped(n) + " " + noun + "s";
     }
 
+    /** "0 duties", "1 duty", "1,234 duties": a figure inside a sentence, where "No" would read oddly. */
+    static String quantity(long n, String one, String many) {
+        return (n == 1 ? "1 " + one : grouped(n) + " " + many);
+    }
+
     /** 12345 as "12,345". */
     static String grouped(long n) { return String.format(Locale.ENGLISH, "%,d", n); }
 }

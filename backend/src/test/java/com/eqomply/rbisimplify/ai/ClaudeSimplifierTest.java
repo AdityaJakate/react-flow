@@ -18,4 +18,12 @@ class ClaudeSimplifierTest {
         p.setApiKey("  sk-test  ");
         assertTrue(c.available());
     }
+
+    @Test
+    void buildsAStructuredDutyPassRequest() {
+        var params = new ClaudeSimplifier(new AiProperties()).params(DutyPassRules.SYSTEM, "prompt", DutyPassResult.class);
+        String body = params.rawParams()._body().toString();
+        assertTrue(body.contains("dueWording"), body);
+        assertTrue(body.contains("board_approval"), body);
+    }
 }

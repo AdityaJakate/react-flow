@@ -38,11 +38,12 @@ public class TrustBackfill implements ApplicationRunner {
     private final ObjectMapper json;
     private final Clock clock;
     private final PendingRows rows;
+    private final CitedTextReader citedText;
     @Value("${app.trust.backfill-enabled:true}") boolean enabled = true;
     private volatile Report lastRun;
 
-    public TrustBackfill(JdbcTemplate jdbc, TransactionTemplate tx, ObjectMapper json, Clock clock) {
-        this.jdbc = jdbc; this.tx = tx; this.json = json; this.clock = clock;
+    public TrustBackfill(JdbcTemplate jdbc, TransactionTemplate tx, ObjectMapper json, Clock clock, CitedTextReader citedText) {
+        this.jdbc = jdbc; this.tx = tx; this.json = json; this.clock = clock; this.citedText = citedText;
         this.rows = new PendingRows(jdbc, tx);
     }
 
@@ -139,46 +140,20 @@ public class TrustBackfill implements ApplicationRunner {
     }
 
     /**
-     * Checks each stored quote matching {@code where} against the text of the paragraphs it cites, one document at a
-     * time and each document in one transaction. Documents with no stored text at all are reported as NO_SOURCE
-     * without being read.
+     * Checks each stored quote matching {@code where} against the text of the paragraphs it cites ({@link CitedText}),
+     * one document at a time and each document in one transaction. Documents with no stored text at all are reported
+     * as NO_SOURCE without being read.
      */
     private void scanQuotes(String where, BiConsumer<QuoteRow, QuoteVerifier.Result> onResult) {
-        Set<Long> sourced = new HashSet<>(jdbc.queryForList(
-                "select distinct document_id from paragraph union select id from document where coalesce(btrim(preamble), '') <> ''", Long.class));
-        Map<Long, List<Long>> changes = new HashMap<>();
-        jdbc.query("select from_doc_id, to_doc_id from document_link where relation = 'Changes'",
-                rs -> { changes.computeIfAbsent(rs.getLong(1), k -> new ArrayList<>()).add(rs.getLong(2)); });
+        CitedTextReader.Session texts = citedText.open();
         List<Long> docs = jdbc.queryForList(
                 "select distinct document_id from obligation where quote is not null and " + where + " order by 1", Long.class);
-        Map<Long, ParagraphIndex> indexes = new HashMap<>();
         for (Long doc : docs) {
-            List<Long> withText = new ArrayList<>();
-            if (sourced.contains(doc)) withText.add(doc);
-            for (Long t : changes.getOrDefault(doc, List.of())) if (sourced.contains(t)) withText.add(t);
             List<QuoteRow> rows = jdbc.query("select id, code, para, quote from obligation where document_id = ? and quote is not null and "
                     + where, (rs, i) -> new QuoteRow(rs.getLong(1), rs.getString(2), rs.getString(3), rs.getString(4)), doc);
-            List<ParagraphIndex> texts = withText.stream().map(id -> indexes.computeIfAbsent(id, this::index)).toList();
-            tx.executeWithoutResult(s -> rows.forEach(row -> onResult.accept(row, QuoteVerifier.verify(row.quote(), sourcesFor(row, texts)))));
+            CitedText text = texts.of(doc);
+            tx.executeWithoutResult(s -> rows.forEach(row -> onResult.accept(row, QuoteVerifier.verify(row.quote(), text.sourcesFor(row.para())))));
         }
-    }
-
-    /** The document's own paragraphs first; the documents it amends only when its own don't hold the citation. */
-    private static List<String> sourcesFor(QuoteRow row, List<ParagraphIndex> texts) {
-        for (ParagraphIndex index : texts) {
-            List<String> sources = index.sourcesFor(row.para());
-            if (!sources.isEmpty()) return sources;
-        }
-        return List.of();
-    }
-
-    private ParagraphIndex index(long documentId) {
-        List<ParagraphIndex.Para> paras = jdbc.query("""
-                select p.no, c.code, c.name, p.body from paragraph p join chapter c on c.id = p.chapter_id
-                 where p.document_id = ? order by c.sort_order, p.sort_order""",
-                (rs, i) -> new ParagraphIndex.Para(rs.getString(1), rs.getString(2), rs.getString(3), rs.getString(4)), documentId);
-        String preamble = jdbc.queryForObject("select preamble from document where id = ?", String.class, documentId);
-        return new ParagraphIndex(paras, preamble);
     }
 
     private List<String> strings(String jsonArray) {
