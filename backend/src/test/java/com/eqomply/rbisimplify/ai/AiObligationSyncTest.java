@@ -92,6 +92,21 @@ class AiObligationSyncTest {
     }
 
     @Test
+    void aReadingThatSetsTheDueAfreshLetsTheAiDutyPassAskAgain() {
+        List<Duty> duties = List.of(duty("Keep a register of complaints", "7", "NBFCs shall keep a register of complaints.", null));
+        sync.sync(d, duties, TEXT);
+        Obligation o = stored.get(0);
+        o.dueAiCheckedAt = CLOCK.instant();
+        sync.sync(d, duties, TEXT);
+        assertEquals(CLOCK.instant(), o.dueAiCheckedAt, "nothing changed: not asked again");
+
+        o.applyDueRule(DueRuleParser.parse("Annually", o.title, o.plain, o.para)); // what the pass kept
+        sync.sync(d, duties, TEXT);
+        assertEquals(DueKind.UNDATED, o.dueKind, "the new reading sets the due afresh");
+        assertNull(o.dueAiCheckedAt, "so the pass asks about it again");
+    }
+
+    @Test
     void aRetiredNumberIsNeverUsedAgain() {
         sync.sync(d, List.of(duty("Keep a register of complaints", "7", null, null)), TEXT);
         sync.sync(d, List.of(), TEXT);

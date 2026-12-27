@@ -32,6 +32,7 @@ class AiDutyPassServiceTest {
     CitedTextReader.Session session = mock(CitedTextReader.Session.class);
     ObligationRepository obligations = mock(ObligationRepository.class);
     TransactionTemplate tx = mock(TransactionTemplate.class);
+    ObligationChangeLog changeLog = mock(ObligationChangeLog.class);
     List<AiDutyPassService.DocumentDuties> docs = new ArrayList<>();
     AiDutyPassService service;
 
@@ -41,7 +42,7 @@ class AiDutyPassServiceTest {
         when(reader.open()).thenReturn(session);
         doAnswer(i -> { ((Consumer<TransactionStatus>) i.getArgument(0)).accept(null); return null; }).when(tx).executeWithoutResult(any());
         when(obligations.findAllById(any())).thenReturn(List.of());
-        service = new AiDutyPassService(null, tx, obligations, mock(ObligationChangeLog.class), reader, null, simplifier,
+        service = new AiDutyPassService(null, tx, obligations, changeLog, reader, null, simplifier,
                 new AiProperties(), Clock.fixed(Instant.parse("2026-12-26T06:30:00Z"), ZoneOffset.UTC)) {
             @Override List<DocumentDuties> candidates() { return docs; }
         };
@@ -88,6 +89,33 @@ class AiDutyPassServiceTest {
         assertEquals(1, r.get("documentsFailed"));
         assertEquals(1, r.get("documentsDeclined"));
         verify(tx, times(1)).executeWithoutResult(any());
+    }
+
+    @Test
+    void anEditorsReviewDuringTheCallWinsAndAnswersForOtherCodesAreIgnored() {
+        document(1, TEXT);
+        Obligation reviewed = undatedAiDuty(10, "ai-1-1");
+        reviewed.markReviewed(true, "editor1", Instant.parse("2026-12-26T06:31:00Z"));
+        Obligation other = undatedAiDuty(11, "ai-1-2");
+        when(obligations.findAllById(any())).thenReturn(List.of(reviewed, other));
+        when(simplifier.fillDuties(anyString(), anyString())).thenReturn(Reply.done(new DutyPassResult(List.of(
+                new DutyPassResult.Item("ai-1-1", "within 14 days", "return", List.of()),
+                new DutyPassResult.Item("ai-9-9", "within 14 days", "return", List.of()))), "m", 1, 1));
+
+        service.run(50);
+
+        assertEquals(DueKind.UNDATED, reviewed.dueKind, "reviewed while the AI was asked: left alone");
+        assertNull(reviewed.dueAiCheckedAt);
+        assertEquals(DueKind.UNDATED, other.dueKind, "an answer under a code it wasn't given counts for nothing");
+        assertNotNull(other.dueAiCheckedAt, "asked about, so marked");
+        verifyNoInteractions(changeLog);
+    }
+
+    static Obligation undatedAiDuty(long id, String code) {
+        Obligation o = new Obligation();
+        o.id = id; o.code = code; o.source = Obligation.SOURCE_AI; o.para = "1"; o.title = "Report it";
+        o.applyDueRule(DueRule.undated());
+        return o;
     }
 
     @Test
