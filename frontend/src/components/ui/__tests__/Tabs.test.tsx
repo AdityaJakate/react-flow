@@ -1,7 +1,7 @@
 import { fireEvent, render, screen } from '@testing-library/react';
 import { useState } from 'react';
 import { rovingIndex } from '../roving';
-import { Segmented, TabPanel, Tabs } from '../Tabs';
+import { Segmented, TabPanel, Tabs, Toggle } from '../Tabs';
 
 function Reader() {
   const [tab, setTab] = useState('a');
@@ -63,4 +63,11 @@ it('leaves other keys alone', () => {
   expect(rovingIndex('ArrowDown', 0, 3)).toBeUndefined();
   expect(rovingIndex('ArrowDown', 0, 3, 'both')).toBe(1);
   expect(rovingIndex('ArrowRight', 0, 0)).toBeUndefined();
+});
+
+describe('Toggle', () => {
+  it('reads its hint with the switch', () => {
+    render(<Toggle checked={false} onChange={() => {}} label="Only duties with reports" hint="New and done reports both count." />);
+    expect(screen.getByRole('switch', { name: 'Only duties with reports' })).toHaveAccessibleDescription('New and done reports both count.');
+  });
 });

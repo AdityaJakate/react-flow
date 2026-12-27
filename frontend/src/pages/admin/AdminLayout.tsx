@@ -3,6 +3,7 @@ import { NavLink, Outlet } from 'react-router-dom';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { adminApi } from '../../api/admin';
 import { Button, Card, ErrorState, Loading, PageHeader } from '../../components/ui';
+import { ReportsNavLink } from '../../features/reports/ReportsNavLink';
 import { usePageTitle } from '../../hooks/usePageTitle';
 
 export function AdminLayout() {
@@ -19,10 +20,12 @@ export function AdminLayout() {
       <nav className="subnav" aria-label="Editors">
         <NavLink to="/admin" end>Documents</NavLink>
         <NavLink to="/admin/review">Review duties</NavLink>
+        <ReportsNavLink />
         <NavLink to="/admin/returns">Returns due dates</NavLink>
         <NavLink to="/admin/inbox">RBI inbox</NavLink>
         <NavLink to="/admin/activity">What people read</NavLink>
         <NavLink to="/admin/jobs">Scheduled jobs</NavLink>
+        <NavLink to="/admin/how-it-works">How it works</NavLink>
       </nav>
       <Outlet />
     </>

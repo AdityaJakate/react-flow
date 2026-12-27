@@ -1,5 +1,5 @@
 import { expect, it } from 'vitest';
-import { nextAfter, parseRule, queueCountText, rbiTextHeading, reviewSourceTag, ruleText } from './review';
+import { emptyQueueText, nextAfter, parseRule, queueCountText, rbiTextHeading, reportBadge, reviewSourceTag, reviewedLine, reviewedSentence, ruleText } from './review';
 
 it('tags a queue item as the register would', () => {
   expect(reviewSourceTag({ reviewState: 'unchecked', source: 'ai' })).toEqual({ kind: 'AI_UNCHECKED' });
@@ -22,11 +22,35 @@ it('opens the next row after a review, else any other, else none', () => {
   expect(nextAfter(items, 'a')?.code).toBe('b');
   expect(nextAfter(items, 'c')?.code).toBe('a');
   expect(nextAfter([{ code: 'a' }], 'a')).toBeUndefined();
+  expect(nextAfter(items, 'gone')).toBeUndefined();
 });
 
 it('words the headings and counts', () => {
   expect(rbiTextHeading('12')).toBe("RBI's text, para 12");
   expect(rbiTextHeading()).toBe("RBI's text");
-  expect(queueCountText(1214, 'unchecked')).toBe('1,214 unchecked');
-  expect(queueCountText(214, 'unchecked', 3)).toBe('214 unchecked · 3 on this page with reports');
+  expect(queueCountText(1214, 'unchecked')).toBe('1,214 to check');
+  expect(queueCountText(1032, 'reviewed')).toBe('1,032 reviewed');
+  expect(queueCountText(12, 'unchecked', true)).toBe('12 to check with reports');
+  expect(queueCountText(40, 'reviewed', true)).toBe('40 reviewed with reports');
+});
+
+it('says who reviewed a duty and when', () => {
+  const at = '2026-12-12T10:00:00Z';
+  expect(reviewedLine({ reviewedBy: 'asha', reviewedAt: at })).toBe('Reviewed by asha, 12 Dec 2026');
+  expect(reviewedLine({ reviewedAt: at })).toBe('Reviewed 12 Dec 2026');
+  expect(reviewedLine({ source: 'editor' })).toBe('Written by an editor');
+  expect(reviewedSentence({ reviewedBy: 'asha', reviewedAt: at })).toBe('Reviewed by asha on 12 Dec 2026.');
+  expect(reviewedSentence({ reviewedAt: at })).toBe('Reviewed on 12 Dec 2026.');
+});
+
+it('badges new reports, and old ones as all done', () => {
+  expect(reportBadge({ reportsNew: 2, reportsTotal: 3 })).toEqual({ tone: 'amber', text: '2 new reports' });
+  expect(reportBadge({ reportsNew: 0, reportsTotal: 3 })).toEqual({ tone: 'neutral', text: '3 reports, all done' });
+  expect(reportBadge({ reportsNew: 0, reportsTotal: 0 })).toBeUndefined();
+});
+
+it('says what an empty queue means', () => {
+  expect(emptyQueueText('unchecked', false).title).toBe('Nothing left to check with these filters.');
+  expect(emptyQueueText('reviewed', false).title).toBe('No reviewed duties with these filters.');
+  expect(emptyQueueText('reviewed', true)).toEqual({ title: 'No duties with reports with these filters.', body: 'Turn off Only duties with reports to see the rest.' });
 });

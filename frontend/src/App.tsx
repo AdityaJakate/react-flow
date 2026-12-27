@@ -14,9 +14,11 @@ import { SetupPage } from './pages/SetupPage';
 import { AdminActivityPage } from './pages/admin/AdminActivityPage';
 import { AdminDocumentEditPage } from './pages/admin/AdminDocumentEditPage';
 import { AdminDocumentsPage } from './pages/admin/AdminDocumentsPage';
+import { AdminHowItWorksPage } from './pages/admin/AdminHowItWorksPage';
 import { AdminInboxPage } from './pages/admin/AdminInboxPage';
 import { AdminJobsPage } from './pages/admin/AdminJobsPage';
 import { AdminLayout } from './pages/admin/AdminLayout';
+import { AdminReportsPage } from './pages/admin/AdminReportsPage';
 import { AdminReturnsPage } from './pages/admin/AdminReturnsPage';
 import { AdminReviewPage } from './pages/admin/AdminReviewPage';
 import { CrosswalkPage } from './pages/CrosswalkPage';
@@ -54,8 +56,10 @@ export function App() {
           <Route path="inbox" element={<AdminInboxPage />} />
           <Route path="activity" element={<AdminActivityPage />} />
           <Route path="review" element={<AdminReviewPage />} />
+          <Route path="reports" element={<AdminReportsPage />} />
           <Route path="returns" element={<AdminReturnsPage />} />
           <Route path="jobs" element={<AdminJobsPage />} />
+          <Route path="how-it-works" element={<AdminHowItWorksPage />} />
           <Route path="documents/:code" element={<AdminDocumentEditPage />} />
         </Route>
         <Route path="*" element={<Navigate to="/" replace />} />

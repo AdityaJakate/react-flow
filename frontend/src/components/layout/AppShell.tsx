@@ -6,7 +6,7 @@ import { useProfile } from '../../features/profile/profile';
 import { ScopeSwitch, SCOPED_PATHS } from '../../features/scope/ScopeSwitch';
 import { useScope } from '../../features/scope/scope';
 import { IndependenceLine } from '../IndependenceLine';
-import { Icon, LiveRegionProvider, type IconName } from '../ui';
+import { Icon, LiveRegionProvider, Toaster, type IconName } from '../ui';
 
 /** `also`: pages without a rail item of their own that light this one up. */
 const NAV: { to: string; label: string; icon: IconName; also?: string[] }[] = [
@@ -98,6 +98,7 @@ export function AppShell() {
           <footer className="foot"><IndependenceLine readOn={meta.data?.rbiTextReadOn} /></footer>
         </div>
       </div>
+      <Toaster />
     </LiveRegionProvider>
   );
 }

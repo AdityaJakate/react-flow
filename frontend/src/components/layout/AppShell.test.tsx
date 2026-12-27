@@ -62,7 +62,7 @@ it('shows the scope switch on the overview and keeps All in the menu links', () 
 it('has no scope switch on other pages', () => {
   localStorage.setItem('rbi.profile', JSON.stringify({ entityType: 'NBFC' }));
   open(undefined, '/penalties');
-  expect(screen.queryByRole('radiogroup', { name: 'Show' })).not.toBeInTheDocument();
+  expect(screen.queryByRole('radiogroup', { name: 'Which to show' })).not.toBeInTheDocument();
 });
 
 it('keeps Obligations lit on Returns and Documents lit on the crosswalk', async () => {

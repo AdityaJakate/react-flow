@@ -30,11 +30,16 @@ export const adminApi = {
   update: (code: string, f: DocumentForm) =>
     request<DocumentForm>(`/api/admin/documents/${encodeURIComponent(code)}`, { method: 'PUT', body: JSON.stringify(f) }),
   remove: (code: string) => request(`/api/admin/documents/${encodeURIComponent(code)}`, { method: 'DELETE' }),
+  /** What links to the document, and what a delete would remove or leave pointing nowhere. */
+  dependencies: (code: string) => request<DocumentDependencies>(`/api/admin/documents/${encodeURIComponent(code)}/dependencies`),
   inbox: (status = 'NEW') => request<InboxRow[]>(`/api/admin/inbox?status=${status}`),
   refreshInbox: () => request<Record<string, unknown>>('/api/admin/inbox/refresh', { method: 'POST' }),
   rbiImportStatus: () => request<RbiImportStatus>('/api/admin/import/rbi'),
   startRbiImport: () => request<RbiImportStatus>('/api/admin/import/rbi', { method: 'POST' }),
-  activity: (days: number) => request<ActivityReport>(`/api/admin/activity?days=${days}`),
+  /** `days` 0 is all time. `entityType` narrows to visitors of that type; 'none' is visitors who haven't picked one. */
+  activity: (days: number, entityType?: string) =>
+    request<ActivityReport>(`/api/admin/activity?${new URLSearchParams({ days: String(days), ...(entityType ? { entityType } : {}) })}`),
+  activityByEntityType: () => request<EntityTypeActivity>('/api/admin/activity/entity-types'),
   aiStatus: () => request<AiStatus>('/api/admin/ai/simplify'),
   startAi: () => request<AiStatus>('/api/admin/ai/simplify', { method: 'POST' }),
   setInboxStatus: (id: number, status: string, documentCode?: string) =>
@@ -50,6 +55,8 @@ export const adminApi = {
   setApplicability: (code: string, rule: unknown) =>
     request<ReviewItem>(`/api/admin/obligations/${enc(code)}/applicability`, { method: 'PUT', body: JSON.stringify({ rule }) }),
   reportsFor: (code: string) => request<ErrorReport[]>(`/api/admin/obligations/${enc(code)}/reports`),
+  reports: (f: ReportsFilter) =>
+    request<ReportsPage>(`/api/admin/reports?${new URLSearchParams({ status: f.status, page: String(f.page ?? 0), size: String(f.size ?? 50) })}`),
   setReportStatus: (id: number, status: ErrorReport['status']) =>
     request<ErrorReport>(`/api/admin/reports/${id}`, { method: 'PUT', body: JSON.stringify({ status }) }),
   /** Sets when a return is due from RBI's wording; the server reads it with the duties' parser and says what it can't. */
@@ -59,19 +66,28 @@ export const adminApi = {
   jobs: () => request<JobList>('/api/admin/jobs'),
   /** Starts a run in the background and returns the job as it is now. A 409 means it is already running or can't run here. */
   runJob: (id: string) => request<Job>(`/api/admin/jobs/${encodeURIComponent(id)}/run`, { method: 'POST' }),
+  /** The pipeline, the parsing rules and the known limits, as the server's own code describes them. */
+  howItWorks: () => request<HowItWorks>('/api/admin/how-it-works'),
 };
 
 export type ReturnDueRequest = { dueText: string; documentCode: string; para: string };
 
 const enc = encodeURIComponent;
 
-export type ReviewQueueFilter = { state?: 'unchecked' | 'reviewed'; entityType?: string; document?: string; page?: number; size?: number };
+export type ReviewState = 'unchecked' | 'reviewed';
+export type ReviewQueueFilter = {
+  state?: ReviewState; entityType?: string; document?: string;
+  /** Only duties with at least one report, new or done. The server filters, so `total` counts these only. */
+  withReports?: boolean;
+  page?: number; size?: number;
+};
 
 /** The queue's query string; empty filters are left out. */
 export function queueParams(f: ReviewQueueFilter): string {
   const p = new URLSearchParams({ state: f.state ?? 'unchecked', page: String(f.page ?? 0), size: String(f.size ?? 20) });
   if (f.entityType) p.set('entityType', f.entityType);
   if (f.document) p.set('document', f.document);
+  if (f.withReports) p.set('withReports', 'true');
   return p.toString();
 }
 
@@ -80,7 +96,7 @@ export type ReviewItem = {
   code: string; documentCode: string; documentTitle: string; para?: string; title: string;
   /** "ai" or "editor". */
   source?: string;
-  reviewState: 'unchecked' | 'reviewed'; reviewedBy?: string; reviewedAt?: string;
+  reviewState: ReviewState; reviewedBy?: string; reviewedAt?: string;
   quoteVerified: boolean; dueKind?: string;
   dutyType?: DutyType; functions: DutyFunction[]; classifiedBy?: ClassifiedBy; penalisedTheme: boolean;
   plain?: string; steps: string[];
@@ -97,9 +113,59 @@ export type ReviewItem = {
 export type ReviewQueuePage = { items: ReviewItem[]; page: number; size: number; total: number };
 
 export type ErrorReport = {
-  id: number; obligationCode: string; obligationTitle?: string; message: string; contact?: string;
+  id: number; obligationCode: string; obligationTitle?: string | null; message: string; contact?: string | null;
   createdAt: string; status: 'new' | 'done';
 };
+
+export type ReportStatus = ErrorReport['status'];
+export type ReportsFilter = { status: ReportStatus | 'all'; page?: number; size?: number };
+
+/** A reader's report as the Reports tab lists it, with the duty's document. Titles are null when the duty is gone. */
+export type ReportView = {
+  id: number; obligationCode: string; obligationTitle: string | null;
+  documentCode: string | null; documentTitle: string | null;
+  /** The duty is reviewed, so the review screen opens it under Reviewed. */
+  reviewed: boolean;
+  message: string;
+  /** The reader's email or phone; null when they left it empty. The server sends every field, null when empty. */
+  contact: string | null; createdAt: string; status: ReportStatus;
+};
+export type ReportsPage = { items: ReportView[]; page: number; size: number; total: number; counts: Record<ReportStatus, number> };
+
+/** A plain count of one kind of row, such as { key: 'duties', label: 'duties', count: 45 }. Only non-zero counts are sent. */
+export type DependencyCount = { key: string; label: string; count: number };
+export type DocRef = { code: string; title: string };
+export type DocumentLinkRef = DocRef & { relation: string; direction: 'out' | 'in'; type: string };
+export type DocumentDependencies = DocRef & {
+  links: DocumentLinkRef[];
+  endedBy: DocRef | null; ends: DocRef[];
+  /** What a delete removes along with the document. */
+  removedWithIt: DependencyCount[];
+  /** Rows a delete keeps, but that then point to no document. */
+  unlinked: DependencyCount[];
+  /** Rows a delete keeps as they are, such as click totals. */
+  keptCounts: DependencyCount[];
+};
+
+/**
+ * Who or what does a step: a scheduled job, a timer outside the jobs (a morning backfill, the weekly email), an editor,
+ * or readers.
+ */
+export type StepKind = 'job' | 'timer' | 'person' | 'readers';
+
+/** One step from RBI's site to readers. Job steps carry their schedule and runs; the rest are people's steps. */
+export type FlowStep = {
+  id: string; name: string; kind: StepKind; what: string; when: string;
+  cron?: string | null; scheduled: boolean; available: boolean; unavailableReason?: string | null;
+  nextRunAt?: string | null;
+  /** The last finished run since the server started. A step that isn't a job (the weekly email) may give no trigger. */
+  lastRun?: (Omit<JobRun, 'trigger'> & { trigger?: JobRun['trigger'] | null }) | null;
+  /** The Scheduled jobs card for this step; null for a step no job runs. */
+  jobId?: string | null;
+  inputs: string[]; outputs: string[];
+};
+export type ParserPart = { id: string; name: string; usedBy: string; rules: string[]; limits: string[] };
+export type HowItWorks = { steps: FlowStep[]; parsers: ParserPart[]; limits: string[] };
 
 export type DigestAdmin = {
   available: boolean; mailConfigured: boolean; enabled: boolean;
@@ -124,6 +190,11 @@ export interface RbiImportStatus {
 export type DocumentClicks = { documentCode: string; title: string; type?: string; people: number; opens: number; rbiClicks: number };
 export type TabClicks = { tab: string; clicks: number };
 export type ActivityReport = { documents: DocumentClicks[]; tabs: TabClicks[] };
+
+/** One entity type's totals, each list in the order of `periods`. `entityType` null: visitors who haven't picked one. */
+export type EntityTypeClicks = { entityType: string | null; name: string; people: number[]; opens: number[]; rbiClicks: number[] };
+/** `periods` are days, 0 being all time. */
+export type EntityTypeActivity = { periods: number[]; rows: EntityTypeClicks[] };
 
 export interface AiStatus {
   running: boolean; enabled: boolean; keySet: boolean; provider: string; model: string; started?: boolean;

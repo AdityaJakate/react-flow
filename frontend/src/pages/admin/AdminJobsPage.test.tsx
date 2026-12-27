@@ -1,5 +1,6 @@
 import { act, fireEvent, render, screen, waitFor, within } from '@testing-library/react';
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
+import { MemoryRouter } from 'react-router-dom';
 import { adminApi, type Job, type JobList, type JobRun } from '../../api/admin';
 import { ApiError } from '../../api/client';
 import { CONFIRM_ARM_MS } from '../../components/ui';
@@ -23,17 +24,20 @@ const finished = (run: Partial<JobRun>): Job => ({
 });
 const list = (jobs: Job[], scheduledRunsOn = true): JobList => ({ scheduledRunsOn, jobs });
 
-const renderPage = () => render(
+const renderPage = (path = '/admin/jobs') => render(
   <QueryClientProvider client={new QueryClient({ defaultOptions: { queries: { retry: false } } })}>
-    <AdminJobsPage />
+    <MemoryRouter initialEntries={[path]}><AdminJobsPage /></MemoryRouter>
   </QueryClientProvider>,
 );
 
 /** Shows the page; the list reads give these replies in turn, then the last one again. */
 function show(...replies: JobList[]) {
+  return showAt('/admin/jobs', ...replies);
+}
+function showAt(path: string, ...replies: JobList[]) {
   const jobs = vi.spyOn(adminApi, 'jobs');
   replies.forEach((r, i) => (i === replies.length - 1 ? jobs.mockResolvedValue(r) : jobs.mockResolvedValueOnce(r)));
-  renderPage();
+  renderPage(path);
   return jobs;
 }
 const card = (name: string) => screen.getByRole('heading', { name }).closest('section')!;
@@ -46,6 +50,12 @@ const pollWithFakeTimers = () => vi.useFakeTimers({ shouldAdvanceTime: true });
 afterEach(() => { vi.restoreAllMocks(); vi.useRealTimers(); });
 
 describe('AdminJobsPage', () => {
+  it('moves to the job a link names, as How it works links to it', async () => {
+    showAt('/admin/jobs#job-ai-simplify', list([FEEDS, AI]));
+    await waitFor(() => expect(card('AI summaries')).toHaveFocus());
+    expect(card('AI summaries')).toHaveAttribute('id', 'job-ai-simplify');
+  });
+
   it('shows each job with its schedule, last run, next run and recent runs', async () => {
     show(list([FEEDS]));
     const feeds = within(await screen.findByRole('heading', { name: 'RBI feeds' }).then((h) => h.closest('section')!));

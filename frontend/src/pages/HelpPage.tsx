@@ -23,7 +23,7 @@ export function HelpPage() {
           <ol>
             <li>Open <strong>Your entity</strong> and pick your entity type, then answer the few questions shown.</li>
             <li>The <strong>Overview</strong> shows what is new since your last visit, what falls due in the next 90 days, when rules take effect, and what changed in the period you choose.</li>
-            <li>Use <strong>Documents</strong> to see every document. Open one from its title. The <strong>Show</strong> switch at the top picks what applies to you or everything.</li>
+            <li>Use <strong>Documents</strong> to see every document. Open one from its title. The switch at the top, <strong>Applies to me</strong> or <strong>All</strong>, picks what applies to you or everything.</li>
             <li>In a document, the tabs show the full text, a summary, obligations, penalties, linked documents and what changed between versions.</li>
             <li>Every document's reader has a button to open it on RBI's website.</li>
           </ol>

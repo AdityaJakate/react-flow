@@ -1,23 +1,28 @@
-import { useMemo } from 'react';
 import { keepPreviousData, useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { api } from '../../api/client';
-import { adminApi, type ReviewItem } from '../../api/admin';
+import { adminApi, type ReviewItem, type ReviewState } from '../../api/admin';
 import { isSignedOut } from '../../api/errors';
-import { Button, Card, EmptyState, ErrorState, Loading, Toggle, useAnnounce } from '../../components/ui';
+import { Card, EmptyState, ErrorState, Loading, Segmented, ServerPager, Toggle, notify } from '../../components/ui';
+import { invalidateReports } from '../../features/reports/reportKeys';
 import { ReviewDetail } from '../../features/review/ReviewDetail';
 import { ReviewQueueList, queueRowId } from '../../features/review/ReviewQueueList';
-import { nextAfter, queueCountText } from '../../features/review/review';
+import { REVIEW_STATES, emptyQueueText, nextAfter, queueCountText } from '../../features/review/review';
 import { reviewKeys } from '../../features/review/useReviewMutation';
 import { usePageTitle } from '../../hooks/usePageTitle';
+import { useClampPage } from '../../hooks/useClampPage';
 import { useUrlState } from '../../hooks/useUrlState';
 
 const PAGE_SIZE = 20;
-const EMPTY_QUEUE = 'Nothing left to check with these filters';
+const REPORTS_HINT = 'A duty has reports when a reader pressed Report an error on it. New and done reports both count.';
 
-/** The editors' queue of duties AI wrote and no one has checked, with RBI's text beside each. */
+/**
+ * The editors' duties: those AI wrote that no one has checked, or those reviewed, with RBI's text beside each.
+ * `?ob=CODE` opens a duty by its code, whether or not it is on this page of the list.
+ */
 export function AdminReviewPage() {
   usePageTitle('Review duties');
   const { get, set } = useUrlState();
+  const state: ReviewState = get('state') === 'reviewed' ? 'reviewed' : 'unchecked';
   const entityType = get('entityType');
   const document = get('document');
   const withReports = get('reports') === '1';
@@ -27,38 +32,28 @@ export function AdminReviewPage() {
   const meta = useQuery({ queryKey: ['meta'], queryFn: api.meta, staleTime: 3600_000 });
   const docs = useQuery({ queryKey: ['admin-docs'], queryFn: adminApi.documents, staleTime: 600_000 });
   const queue = useQuery({
-    queryKey: [...reviewKeys.queue, { entityType, document, page }],
-    queryFn: () => adminApi.reviewQueue({ entityType, document, page, size: PAGE_SIZE }),
+    queryKey: [...reviewKeys.queue, { state, entityType, document, withReports, page }],
+    queryFn: () => adminApi.reviewQueue({ state, entityType, document, withReports, page, size: PAGE_SIZE }),
     placeholderData: keepPreviousData,
   });
-  const all = queue.data?.items ?? NONE;
-  const items = useMemo(() => (withReports ? all.filter((x) => x.reportsTotal > 0) : all), [all, withReports]);
+  const items = queue.data?.items ?? NONE;
   const total = queue.data?.total ?? 0;
-  const pages = Math.max(1, Math.ceil(total / PAGE_SIZE));
-
-  const qc = useQueryClient();
-  const announce = useAnnounce();
-  const mark = useMutation({
-    mutationFn: (item: ReviewItem) => adminApi.setReviewed(item.code, true),
-    onSuccess: async (_, item) => {
-      const next = nextAfter(items, item.code);
-      set({ ob: next?.code });
-      announce(next ? `Marked reviewed. Next: ${next.title}` : `Marked reviewed. ${EMPTY_QUEUE}`);
-      await qc.invalidateQueries({ queryKey: reviewKeys.queue });
-      qc.invalidateQueries({ queryKey: reviewKeys.item(item.code) });
-    },
-    onError: (e) => { if (isSignedOut(e)) qc.invalidateQueries({ queryKey: ['me'] }); },
-  });
+  const setPage = (p: number) => set({ page: p ? String(p) : undefined });
+  useClampPage({ loaded: queue.isSuccess && !queue.isPlaceholderData, empty: items.length === 0, page, total, size: PAGE_SIZE, onPage: setPage });
+  const review = useSetReviewed(items, (next) => set({ ob: next?.code }));
 
   const filter = (patch: Record<string, string | undefined>) => set({ ...patch, page: undefined });
   const back = () => {
     set({ ob: undefined });
     if (open) setTimeout(() => window.document.getElementById(queueRowId(open))?.focus(), 0);
   };
+  const empty = emptyQueueText(state, withReports);
 
   return (
     <div className="stack">
       <div className="review-filters">
+        <Segmented label="Duties" options={REVIEW_STATES} value={state}
+                   onChange={(v) => set({ state: v === 'reviewed' ? v : undefined, page: undefined, ob: undefined })} />
         <label className="inline-select">Entity type
           <select value={entityType ?? ''} onChange={(e) => filter({ entityType: e.target.value })}>
             <option value="">All types</option>
@@ -69,29 +64,22 @@ export function AdminReviewPage() {
             <option value="">All documents</option>
             {docs.data?.map((d) => <option key={d.code} value={d.code}>{d.title}</option>)}
           </select></label>
-        <Toggle checked={withReports} onChange={(on) => set({ reports: on ? '1' : undefined })} label="Only duties with reports" />
-        <p className="small count-line" aria-live="polite">{queue.data ? queueCountText(total, 'unchecked', withReports ? items.length : undefined) : ''}</p>
+        <Toggle checked={withReports} onChange={(on) => filter({ reports: on ? '1' : undefined })} label="Only duties with reports" hint={REPORTS_HINT} />
+        <p className="small count-line" aria-live="polite">{queue.data ? queueCountText(total, state, withReports) : ''}</p>
       </div>
       {queue.isLoading ? <Loading /> : queue.error ? <ErrorState error={queue.error} /> : (
         <div className={`review-layout ${open ? 'has-detail' : ''}`}>
           <Card className="review-queue" padded={false}>
-            {items.length === 0 ? <EmptyState icon="check" title={EMPTY_QUEUE} /> : (
-              <ReviewQueueList items={items} current={open} onOpen={(code) => { mark.reset(); set({ ob: code }); }} />
+            {state === 'reviewed' && items.length > 0 && <p className="muted small queue-note">Newest review first.</p>}
+            {items.length === 0 ? <EmptyState icon="check" title={empty.title}>{empty.body}</EmptyState> : (
+              <ReviewQueueList items={items} state={state} current={open} onOpen={(code) => { review.reset(); set({ ob: code }); }} />
             )}
-            {pages > 1 && (
-              <div className="dt-foot">
-                <span>Page {page + 1} of {pages}</span>
-                <div className="dt-pager">
-                  <Button size="sm" disabled={page === 0} onClick={() => set({ page: page - 1 ? String(page - 1) : undefined })}>Previous</Button>
-                  <Button size="sm" disabled={page >= pages - 1} onClick={() => set({ page: String(page + 1) })}>Next</Button>
-                </div>
-              </div>
-            )}
+            <ServerPager page={page} total={total} size={PAGE_SIZE} onPage={setPage} />
           </Card>
           {open ? (
             <Card className="review-detail-card">
-              <ReviewDetail code={open} onBack={back} onMarkReviewed={(item) => mark.mutate(item)} marking={mark.isPending}
-                            markError={mark.isError ? "Couldn't mark it reviewed. Try again." : undefined} />
+              <ReviewDetail code={open} onBack={back} onSetReviewed={(item, reviewed) => review.mutate({ item, reviewed })}
+                            saving={review.isPending} saveError={review.isError ? saveErrorText(review.variables?.reviewed) : undefined} />
             </Card>
           ) : <p className="muted review-pick">Pick a duty to check it against RBI's text.</p>}
         </div>
@@ -101,3 +89,28 @@ export function AdminReviewPage() {
 }
 
 const NONE: ReviewItem[] = [];
+
+const saveErrorText = (reviewed?: boolean) => (reviewed === false ? "Couldn't take the review back. Try again." : "Couldn't mark it reviewed. Try again.");
+
+/**
+ * Mark reviewed, or take a review back. Either way the duty leaves this list, so the next one opens, and a toast
+ * says what happened.
+ */
+function useSetReviewed(items: ReviewItem[], openNext: (next?: ReviewItem) => void) {
+  const qc = useQueryClient();
+  return useMutation({
+    mutationFn: ({ item, reviewed }: { item: ReviewItem; reviewed: boolean }) => adminApi.setReviewed(item.code, reviewed),
+    onSuccess: async (_, { item, reviewed }) => {
+      const onPage = items.some((x) => x.code === item.code);
+      const next = nextAfter(items, item.code);
+      openNext(next);
+      // A duty opened from Reports by its code may not be on this page; then the detail just closes.
+      if (reviewed) notify.success('Marked reviewed.', !onPage ? undefined : next ? `Next: ${next.title}` : 'Nothing left to check with these filters.');
+      else notify.success('Review taken back. The duty is under To check again.');
+      await qc.invalidateQueries({ queryKey: reviewKeys.queue });
+      qc.invalidateQueries({ queryKey: reviewKeys.item(item.code) });
+      invalidateReports(qc);
+    },
+    onError: (e) => { if (isSignedOut(e)) qc.invalidateQueries({ queryKey: ['me'] }); },
+  });
+}

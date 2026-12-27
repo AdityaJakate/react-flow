@@ -610,3 +610,66 @@ mark { background: var(--amber-soft); color: inherit; padding: 0 2px; border-rad
   .as-on { display: none !important; }
   .faq-answer[hidden] { display: none; }
 }
+
+/* Subnav counts */
+.subnav a { display: inline-flex; align-items: center; gap: 6px; }
+.subnav a.active .count { background: var(--surface); color: var(--brand); }
+
+/* Toggle with a hint line */
+.toggle-field { display: grid; gap: 2px; }
+.toggle-hint { max-width: 46ch; }
+
+/* Reports tab */
+.report-message-cell:has(details[open]) > .clamp-2 { display: none; }
+.report-message-cell details p { margin: 4px 0 0; white-space: pre-wrap; }
+
+/* Review duties */
+.queue-note { margin: 12px 20px 0; }
+.review-foot > p.muted { margin: 0 auto 0 0; }
+
+/* What people read */
+.activity-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.entity-card .card-head { flex-wrap: wrap; }
+.entity-table th[scope=row] { position: sticky; left: 0; background: var(--surface); text-align: left; font-weight: 400; }
+.entity-table td { font-variant-numeric: tabular-nums; }
+
+/* Dependencies */
+.facts > .facts-row { display: contents; }
+.plain-list.inline { display: flex; flex-wrap: wrap; gap: 4px 14px; }
+.dep-row { display: flex; align-items: baseline; gap: 8px; }
+.dep-row .cell-sub { display: block; }
+
+/* How it works */
+.jump-to { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; }
+.flow { list-style: none; margin: 0; padding: 0; display: grid; gap: 28px; }
+.flow-step { position: relative; }
+.flow-step + .flow-step::before { content: ''; position: absolute; left: 34px; top: -28px; height: 28px; border-left: 2px solid var(--border-strong); }
+.flow-step .card-head { flex-wrap: wrap; } .flow-step .badges { margin: 0; }
+.flow-num { display: inline-grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: var(--brand-soft); color: var(--brand); font-size: 13px; font-weight: 600; }
+.flow-step.is-person .flow-num { background: var(--purple-soft); color: var(--purple); }
+.flow-step.is-ai .flow-num { background: var(--ai-soft); color: var(--ai); } /* AI steps only */
+.flow-step .form-actions { margin-top: 12px; }
+
+/* Toasts. Prefixed with .Toastify so these win over the styles react-toastify adds to the page itself. */
+.Toastify { --toastify-font-family: var(--font-body); --toastify-color-light: var(--surface);
+  --toastify-text-color-light: var(--text); --toastify-color-success: var(--green);
+  --toastify-color-error: var(--red); --toastify-color-info: var(--brand); --toastify-color-warning: var(--amber);
+  --toastify-icon-color-success: var(--green); --toastify-icon-color-error: var(--red); --toastify-icon-color-info: var(--brand);
+  --toastify-toast-width: 380px; --toastify-z-index: 60; }
+.Toastify .Toastify__toast { border: 1px solid var(--border); border-left: 4px solid var(--toast-tone, var(--brand));
+  border-radius: var(--radius-lg); box-shadow: var(--panel-shadow); padding: 12px 14px; font-size: 14px; color: var(--text); background: var(--surface); }
+.Toastify .Toastify__toast--success { --toast-tone: var(--green); } .Toastify .Toastify__toast--error { --toast-tone: var(--red); }
+.Toastify .Toastify__toast-icon { color: var(--toast-tone, var(--brand)); }
+.Toastify .toast-title { font-weight: 600; margin: 0; } .Toastify .toast-body { color: var(--text-2); margin-top: 2px; } .Toastify .toast-body p { margin: 0; }
+.Toastify .toast-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 12px; }
+.Toastify .toast-list { margin: 8px 0 0; padding: 0; list-style: none; display: grid; gap: 4px; font-size: 13px; }
+.Toastify .toast-list dt { font-weight: 600; color: var(--text-2); } .Toastify .toast-list dd { margin: 0; }
+.Toastify .toast-close { align-self: flex-start; background: none; border: 0; padding: 2px; color: var(--muted); cursor: pointer; opacity: 1; }
+.Toastify .toast-close:hover { color: var(--text); }
+/* react-toastify waits for animationend to remove a toast, so the motion is cut short, never switched off. */
+@media (prefers-reduced-motion: reduce) { .Toastify .Toastify__toast { animation-duration: 1ms !important; } }
+@media screen and (max-width: 760px) {
+  .Toastify .Toastify__toast-container { left: 12px; right: 12px; width: auto; bottom: 12px; margin: 0; transform: none; }
+  .Toastify .Toastify__toast { width: 100%; margin-bottom: 8px; }
+  .activity-controls .inline-select { flex: 1 0 100%; }
+}

@@ -43,3 +43,10 @@ it('counts the open but no new person when storage is blocked', async () => {
   await flush();
   expect(sent()[0].firstToday).toBe(false);
 });
+
+it("sends the entity type this browser picked, and nothing else about the visitor", async () => {
+  localStorage.setItem('rbi.profile', JSON.stringify({ entityType: 'NBFC', layer: 'Base Layer', activities: ['gold'] }));
+  countClick('OPEN_RBI', 'md-1');
+  await flush();
+  expect(sent()[0]).toEqual({ action: 'OPEN_RBI', documentCode: 'md-1', firstToday: false, entityType: 'NBFC' });
+});

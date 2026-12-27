@@ -1,4 +1,4 @@
-import { useRef, type KeyboardEvent, type ReactNode } from 'react';
+import { useId, useRef, type KeyboardEvent, type ReactNode } from 'react';
 import type { IconName } from './Icon';
 import { Icon } from './Icon';
 import { rovingIndex, type Orientation } from './roving';
@@ -76,12 +76,16 @@ export function Segmented<T extends string>({ options, value, onChange, label, s
   return showLabel ? <div className="segmented-field"><span className="segmented-label" aria-hidden>{label}</span>{group}</div> : group;
 }
 
-export function Toggle({ checked, onChange, label }: { checked: boolean; onChange: (v: boolean) => void; label: string }) {
-  return (
+/** A switch. With `hint`, a line under it says more, and is read out with the switch. */
+export function Toggle({ checked, onChange, label, hint }: { checked: boolean; onChange: (v: boolean) => void; label: string; hint?: string }) {
+  const hintId = useId();
+  const toggle = (
     <label className="toggle">
-      <input type="checkbox" role="switch" checked={checked} onChange={(e) => onChange(e.target.checked)} />
+      <input type="checkbox" role="switch" checked={checked} onChange={(e) => onChange(e.target.checked)}
+             aria-describedby={hint ? hintId : undefined} />
       <span className="toggle-track" aria-hidden><span className="toggle-thumb" /></span>
       <span>{label}</span>
     </label>
   );
+  return hint ? <div className="toggle-field">{toggle}<span className="toggle-hint small muted" id={hintId}>{hint}</span></div> : toggle;
 }
