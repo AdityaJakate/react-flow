@@ -1,0 +1,25 @@
+# Dev mode, used by ./dev.sh at the repo root. Nothing runs on a schedule, so nothing calls RBI's site or spends
+# AI credits by itself. Every job still runs from Admin > Scheduled jobs > Run now.
+app:
+  admin:
+    password: ${ADMIN_PASSWORD:dev}
+  seed:
+    enabled: true
+  ingest:
+    enabled: false
+  rbi-import:
+    enabled: false
+  ai:
+    enabled: false
+server:
+  servlet:
+    session:
+      cookie:
+        secure: false
+spring:
+  devtools:
+    restart:
+      # backend/dev-run.sh touches this file after each good compile, so the app restarts once, on a whole build.
+      trigger-file: .reloadtrigger
+    livereload:
+      enabled: false

@@ -18,6 +18,7 @@ export function AdminLayout() {
         <NavLink to="/admin" end>Documents</NavLink>
         <NavLink to="/admin/inbox">RBI inbox</NavLink>
         <NavLink to="/admin/activity">What people read</NavLink>
+        <NavLink to="/admin/jobs">Scheduled jobs</NavLink>
       </nav>
       <Outlet />
     </>

@@ -13,7 +13,6 @@ import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.data.domain.PageRequest;
 import org.springframework.jdbc.core.JdbcTemplate;
-import org.springframework.scheduling.annotation.Scheduled;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.support.TransactionTemplate;
 
@@ -65,18 +64,7 @@ public class AiSimplifyService {
         this.props = props; this.tx = tx; this.jdbc = jdbc;
     }
 
-    @Scheduled(cron = "${app.ai.cron:0 30 3 * * *}", zone = "Asia/Kolkata")
-    public void scheduled() {
-        if (props.isEnabled() && simplifier.available()) run(props.getMaxDocumentsPerRun());
-    }
-
-    /** Starts a run in the background unless one is going or no API key is set. */
-    public boolean startInBackground() {
-        if (running.get() || !simplifier.available()) return false;
-        Thread.ofVirtual().name("ai-simplify").start(() -> run(props.getMaxDocumentsPerRun()));
-        return true;
-    }
-
+    /** One run on the calling thread. The schedule and the admin buttons start it through the jobs package. */
     public Map<String, Object> run(int limit) {
         if (!running.compareAndSet(false, true)) return Map.of("skipped", "a run is already going");
         Map<String, Object> result = new LinkedHashMap<>();

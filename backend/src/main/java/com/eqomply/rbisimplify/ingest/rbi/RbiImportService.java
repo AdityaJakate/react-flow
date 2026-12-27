@@ -13,11 +13,8 @@ import com.fasterxml.jackson.databind.node.ArrayNode;
 import com.fasterxml.jackson.databind.node.ObjectNode;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
-import org.springframework.boot.context.event.ApplicationReadyEvent;
-import org.springframework.context.event.EventListener;
 import org.springframework.data.domain.PageRequest;
 import org.springframework.jdbc.core.JdbcTemplate;
-import org.springframework.scheduling.annotation.Scheduled;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.support.TransactionTemplate;
 
@@ -64,28 +61,7 @@ public class RbiImportService {
         this.props = props; this.tx = tx; this.jdbc = jdbc;
     }
 
-    @Scheduled(cron = "${app.rbi-import.cron:0 30 1 * * *}", zone = "Asia/Kolkata")
-    public void scheduled() {
-        if (props.isEnabled()) runAll();
-    }
-
-    /** The first run starts a minute after the app is up, so a new install fills itself without anyone pressing a button. */
-    @EventListener(ApplicationReadyEvent.class)
-    public void onReady() {
-        if (!props.isEnabled()) return;
-        Thread.ofVirtual().name("rbi-import-first-run").start(() -> {
-            try { Thread.sleep(60_000); } catch (InterruptedException e) { return; }
-            runAll();
-        });
-    }
-
-    /** Starts a run in the background unless one is going. Returns false when one is already going. */
-    public boolean startInBackground() {
-        if (running.get()) return false;
-        Thread.ofVirtual().name("rbi-import").start(this::runAll);
-        return true;
-    }
-
+    /** One run on the calling thread. The schedule and the admin buttons start it through the jobs package. */
     public Map<String, Object> runAll() {
         if (!running.compareAndSet(false, true)) return Map.of("skipped", "a run is already going");
         Map<String, Object> result = new LinkedHashMap<>();
