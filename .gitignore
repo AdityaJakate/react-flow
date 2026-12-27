@@ -13,3 +13,5 @@ deploy/backups/
 .vscode/
 *.iml
 .DS_Store
+# Dev mode
+dev.env

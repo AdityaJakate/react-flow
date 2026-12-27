@@ -15,6 +15,7 @@ import { AdminActivityPage } from './pages/admin/AdminActivityPage';
 import { AdminDocumentEditPage } from './pages/admin/AdminDocumentEditPage';
 import { AdminDocumentsPage } from './pages/admin/AdminDocumentsPage';
 import { AdminInboxPage } from './pages/admin/AdminInboxPage';
+import { AdminJobsPage } from './pages/admin/AdminJobsPage';
 import { AdminLayout } from './pages/admin/AdminLayout';
 import { AdminReturnsPage } from './pages/admin/AdminReturnsPage';
 import { AdminReviewPage } from './pages/admin/AdminReviewPage';
@@ -54,6 +55,7 @@ export function App() {
           <Route path="activity" element={<AdminActivityPage />} />
           <Route path="review" element={<AdminReviewPage />} />
           <Route path="returns" element={<AdminReturnsPage />} />
+          <Route path="jobs" element={<AdminJobsPage />} />
           <Route path="documents/:code" element={<AdminDocumentEditPage />} />
         </Route>
         <Route path="*" element={<Navigate to="/" replace />} />
