@@ -43,7 +43,7 @@ class AiObligationSyncTest {
     }
 
     static Duty duty(String title, String para, String quote, String due) {
-        return new Duty(title, "Plain.", para, quote, "Medium", due);
+        return new Duty(title, "Plain.", para, quote, due, "process", List.of());
     }
 
     Obligation byCode(String code) {

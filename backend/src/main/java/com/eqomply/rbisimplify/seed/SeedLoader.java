@@ -212,7 +212,7 @@ public class SeedLoader implements ApplicationRunner {
             ob.code = o.get("code").asText(); ob.document = byCode.get(o.get("documentCode").asText());
             if (ob.document == null) continue;
             ob.para = text(o, "para"); ob.title = o.get("title").asText(); ob.plain = text(o, "plain"); ob.quote = text(o, "quote");
-            ob.steps = strings(o.get("steps")); ob.priority = Optional.ofNullable(text(o, "priority")).orElse("Medium");
+            ob.steps = strings(o.get("steps"));
             ob.dueOn = o.hasNonNull("dueOn") ? LocalDate.parse(o.get("dueOn").asText()) : null;
             ob.applicability = o.hasNonNull("applicability") ? o.get("applicability") : null; ob.sortOrder = os++;
             // A person wrote it, so it counts as reviewed by an editor.

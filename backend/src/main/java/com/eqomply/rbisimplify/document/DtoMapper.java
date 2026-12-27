@@ -1,23 +1,44 @@
 package com.eqomply.rbisimplify.document;
 
+import com.eqomply.rbisimplify.common.DbValued;
 import com.eqomply.rbisimplify.document.Dtos.*;
+import com.eqomply.rbisimplify.match.DocumentMatch;
+import com.eqomply.rbisimplify.match.ProfileMatch;
+import com.eqomply.rbisimplify.obligation.DueFrequency;
+import com.eqomply.rbisimplify.obligation.DueKind;
 import com.eqomply.rbisimplify.obligation.DueRule;
+import com.eqomply.rbisimplify.obligation.DueRuleParser;
 import com.eqomply.rbisimplify.obligation.Obligation;
 import com.eqomply.rbisimplify.obligation.SourceTag;
+
+import java.time.LocalDate;
 
 /** Turns entities into the public API's read models. */
 public final class DtoMapper {
     private DtoMapper() {}
 
     static final String QUOTE_TAG_RBI_TEXT = "RBI_TEXT";
+    public static final String NOT_MATCHED_REASON = "Not matched by your answers. Check RBI's page if you are unsure.";
 
-    public static DocumentSummary summary(Document d, ComputedStatus status, boolean applies, String reason) {
+    /** Without a profile ({@code profile} null) the summary carries no verdict, reason or match. */
+    public static DocumentSummary summary(Document d, ComputedStatus status, ProfileMatch profile, DocumentMatch match) {
+        boolean applies = match != null && match.applies();
+        String reason = profile == null ? null : applies ? d.reason : d.notReason != null ? d.notReason : NOT_MATCHED_REASON;
         return new DocumentSummary(d.code, d.docType, d.title, d.shortTitle, d.refNo, d.issuedOn, d.effectiveText, status.label(),
                 d.addressee, d.line, d.sourceUrl, d.actionLabel,
                 d.deadlineOn == null ? null : new Deadline(d.deadlineOn, d.deadlineWhat), applies, reason,
                 d.listing == null ? null : d.listing.label(), d.listing == null ? null : d.listing.url,
                 status.kind().name(), d.status, d.effectiveOn, d.endedOn, ref(d.endedBy), d.endedNote, d.endedSourceUrl,
-                d.updatedAsOnDate, status.live());
+                d.updatedAsOnDate, status.live(),
+                match == null ? null : match.kind().apiValue(), match == null ? null : profile.reasons(match),
+                d.createdAt, commentBy(d));
+    }
+
+    static final String DRAFT_TYPE = "Draft";
+
+    /** A draft's deadline is the date comments are due by. */
+    static LocalDate commentBy(Document d) {
+        return DRAFT_TYPE.equals(d.docType) ? d.deadlineOn : null;
     }
 
     public static DocRef ref(Document d) {
@@ -33,14 +54,42 @@ public final class DtoMapper {
         boolean showQuote = o.quoteVerified && o.quote != null;
         SourceTag tag = SourceTag.of(o);
         return new ObligationView(o.code, o.document.code, shortTitle(o.document), o.para, o.title, o.plain,
-                showQuote ? o.quote : null, o.steps, o.priority, o.dueOn, o.source,
+                showQuote ? o.quote : null, o.steps, o.dueOn, o.source,
                 documentLive && !o.retired(), new SourceTagView(tag.kind().name(), tag.reviewedBy(), tag.reviewedAt()),
-                showQuote ? QUOTE_TAG_RBI_TEXT : null, due(o.dueRule()), o.retiredAt);
+                showQuote ? QUOTE_TAG_RBI_TEXT : null, due(o.dueRule()), o.retiredAt,
+                dbValue(o.dutyType), o.functions, dbValue(o.classifiedBy), o.penalisedTheme, dbValue(o.applicabilityFrom));
+    }
+
+    public static String dbValue(DbValued v) {
+        return v == null ? null : v.dbValue();
     }
 
     public static DueRuleView due(DueRule r) {
         if (r == null) return null;
         return new DueRuleView(r.kind().dbValue(), r.frequency() == null ? null : r.frequency().dbValue(), r.withinDays(),
                 r.event(), r.dueOn(), r.effectiveFrom(), r.referenceDate(), r.text(), r.para());
+    }
+
+    /** The inverse of {@link #due}: a due rule back from its API form. */
+    public static DueRule rule(DueRuleView v) {
+        if (v == null) return null;
+        return new DueRule(DbValued.fromDb(DueKind.class, v.kind()), DbValued.fromDb(DueFrequency.class, v.frequency()),
+                v.withinDays(), v.event(), v.dueOn(), v.effectiveFrom(), v.referenceDate(), v.text(), v.para());
+    }
+
+    /** A source tag back from its API form. */
+    public static SourceTag tag(SourceTagView v) {
+        return new SourceTag(SourceTag.Kind.valueOf(v.kind()), v.reviewedBy(), v.reviewedAt());
+    }
+
+    /**
+     * The obligation's due rule, or one made from the older fields when it has none (undated at its first cited
+     * paragraph), as the frontend's dueRuleOf does.
+     */
+    public static DueRule dueRuleOf(ObligationView o) {
+        DueRule r = rule(o.due());
+        if (r != null) return r;
+        DueRule base = o.dueOn() != null ? DueRule.fixed(o.dueOn()) : DueRule.undated();
+        return base.withSource(null, DueRuleParser.firstPara(o.para()), null);
     }
 }

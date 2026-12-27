@@ -24,8 +24,17 @@ public record AiResult(
             List<String> paragraphs,
             @JsonPropertyDescription("The deadline or frequency exactly as the text states it, e.g. 'within 14 days', 'every quarter', 'by March 31, 2027'. Empty string when none.")
             String due,
-            @JsonPropertyDescription("High when missing it has a deadline or a stated penalty, Medium for ongoing duties, Low for record keeping and similar.")
-            String priority) {}
+            @JsonPropertyDescription("What kind of duty this is, exactly one of: policy (have or follow a policy, framework or code), "
+                    + "return (send a return, report or information to RBI or another authority), disclosure (publish or disclose, "
+                    + "for example on the website or in the annual report), board_approval (needs the Board's approval), "
+                    + "prohibition (something the entity must not do), records (keep or preserve records), process (anything else).")
+            String dutyType,
+            @JsonPropertyDescription("Who in the entity carries the duty out, any of: board, acb (Audit Committee of the Board), "
+                    + "rmc (Risk Management Committee), alco (Asset Liability Committee), itsc_ciso (IT Strategy Committee or CISO), "
+                    + "cco (Chief Compliance Officer), principal_officer (Principal Officer for anti-money laundering), "
+                    + "nodal_officer (nodal or grievance redressal officer), internal_audit, credit (lending and credit), "
+                    + "ops (customer and branch operations). Only those the text names or clearly means. Empty when none.")
+            List<String> functions) {}
 
     public record Consequence(
             @JsonPropertyDescription("The consequence in plain English, naming the section or provision the text names.")

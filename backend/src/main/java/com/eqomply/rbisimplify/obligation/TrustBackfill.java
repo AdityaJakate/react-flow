@@ -31,18 +31,19 @@ import java.util.function.BiConsumer;
 @Order(20)
 public class TrustBackfill implements ApplicationRunner {
     private static final Logger log = LoggerFactory.getLogger(TrustBackfill.class);
-    static final int BATCH = 1000;
     private static final TypeReference<List<String>> STRINGS = new TypeReference<>() {};
 
     private final JdbcTemplate jdbc;
     private final TransactionTemplate tx;
     private final ObjectMapper json;
     private final Clock clock;
+    private final PendingRows rows;
     @Value("${app.trust.backfill-enabled:true}") boolean enabled = true;
     private volatile Report lastRun;
 
     public TrustBackfill(JdbcTemplate jdbc, TransactionTemplate tx, ObjectMapper json, Clock clock) {
         this.jdbc = jdbc; this.tx = tx; this.json = json; this.clock = clock;
+        this.rows = new PendingRows(jdbc, tx);
     }
 
     /** What one run did. {@code nulledCodes} lists up to 50 obligations whose quote was removed. */
@@ -78,28 +79,25 @@ public class TrustBackfill implements ApplicationRunner {
 
     Map<String, Integer> readDueRules() {
         Map<String, Integer> counts = new TreeMap<>();
-        while (true) {
-            List<DueRow> rows = jdbc.query("select id, steps::text, title, plain, para, due_on, source from obligation "
-                    + "where due_kind is null order by id limit " + BATCH, (rs, i) -> new DueRow(rs.getLong(1), rs.getString(2),
-                    rs.getString(3), rs.getString(4), rs.getString(5), rs.getDate(6), rs.getString(7)));
-            if (rows.isEmpty()) return counts;
-            List<Object[]> updates = new ArrayList<>();
-            for (DueRow row : rows) {
-                DueRuleParser.DueStep step = DueRuleParser.takeDueStep(strings(row.steps()));
-                DueRule rule = Obligation.SOURCE_EDITOR.equals(row.source()) && row.dueOn() != null
-                        ? DueRuleParser.fixed(row.dueOn().toLocalDate(), step.dueText(), row.para())
-                        : DueRuleParser.parse(step.dueText(), row.title(), row.plain(), row.para());
-                counts.merge(rule.kind().dbValue(), 1, Integer::sum);
-                updates.add(new Object[]{rule.kind().dbValue(), rule.frequency() == null ? null : rule.frequency().dbValue(),
-                        rule.withinDays(), rule.event(), rule.text(), rule.para(), sqlDate(rule.effectiveFrom()), rule.referenceDate(),
-                        sqlDate(rule.dueOn()), toJson(step.otherSteps()), row.id()});
-            }
-            tx.executeWithoutResult(s -> jdbc.batchUpdate("""
-                    update obligation set due_kind = ?, due_frequency = ?, due_within_days = ?, due_event = ?, due_text = ?,
-                           due_para = ?, effective_from = ?, reference_date = ?, due_on = ?, steps = ?::jsonb where id = ?""",
-                    updates, new int[]{Types.VARCHAR, Types.VARCHAR, Types.INTEGER, Types.VARCHAR, Types.VARCHAR, Types.VARCHAR,
-                            Types.DATE, Types.VARCHAR, Types.DATE, Types.VARCHAR, Types.BIGINT}));
-        }
+        rows.process("id, steps::text, title, plain, para, due_on, source", "due_kind is null",
+                (rs, i) -> new DueRow(rs.getLong(1), rs.getString(2), rs.getString(3), rs.getString(4), rs.getString(5),
+                        rs.getDate(6), rs.getString(7)), DueRow::id,
+                """
+                update obligation set due_kind = ?, due_frequency = ?, due_within_days = ?, due_event = ?, due_text = ?,
+                       due_para = ?, effective_from = ?, reference_date = ?, due_on = ?, steps = ?::jsonb where id = ?""",
+                new int[]{Types.VARCHAR, Types.VARCHAR, Types.INTEGER, Types.VARCHAR, Types.VARCHAR, Types.VARCHAR,
+                        Types.DATE, Types.VARCHAR, Types.DATE, Types.VARCHAR, Types.BIGINT},
+                row -> {
+                    DueRuleParser.DueStep step = DueRuleParser.takeDueStep(strings(row.steps()));
+                    DueRule rule = Obligation.SOURCE_EDITOR.equals(row.source()) && row.dueOn() != null
+                            ? DueRuleParser.fixed(row.dueOn().toLocalDate(), step.dueText(), row.para())
+                            : DueRuleParser.parse(step.dueText(), row.title(), row.plain(), row.para());
+                    counts.merge(rule.kind().dbValue(), 1, Integer::sum);
+                    return new Object[]{rule.kind().dbValue(), rule.frequency() == null ? null : rule.frequency().dbValue(),
+                            rule.withinDays(), rule.event(), rule.text(), rule.para(), sqlDate(rule.effectiveFrom()), rule.referenceDate(),
+                            sqlDate(rule.dueOn()), toJson(step.otherSteps()), row.id()};
+                });
+        return counts;
     }
 
     // ---- quotes ---------------------------------------------------------------------------------------------------

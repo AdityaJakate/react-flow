@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<!--
+  Part of RBI's list of withdrawn circulars: https://www.rbi.org.in/Scripts/NotificationUserWithdrawnCircular.aspx
+  Read on 2026-12-26 in a cloud browser (accessibility tree and screenshots) and with WebFetch (the page's text without
+  scripts). The rows below are real rows of the three sections, copied unchanged: their cells, link addresses, order
+  and S No. are RBI's. Rows in between were left out, so S No. jumps.
+  What we know of the layout, and kept here: a heading per section ("CIRCULARS WITHDRAWN ..."), three links at the top
+  that show one section at a time (all three sections are in the HTML, the page hides two), one table per section
+  with a header row (RRA 2.0: Date | Subject | Department; Department of Regulation: S No. | Circular Number |
+  Circular Name/Title | Date; Department of Supervision: Sr. No. | Circular Number | Subject | Date), links on the
+  circular number (or on the subject in RRA 2.0), and rows without a link. The exact tags and classes could not be
+  read from this sandbox, so they are a stand-in; the parser goes by header words, not by classes.
+-->
+<html>
+<head><title>Circulars Withdrawn Notification - Reserve Bank of India</title></head>
+<body>
+<div class="nav"><ul><li><a href="NotificationUser.aspx">Notifications</a></li><li>Circulars Withdrawn</li></ul></div>
+<div id="mainsection">
+  <h1>Circulars Withdrawn</h1>
+  <h1><a href="#" onclick="show('rra')">Circulars Withdrawn as per recommendations of RRA 2.0</a></h1>
+  <h1><a href="#" onclick="show('dor')">Circulars Withdrawn by the Department of Regulation</a></h1>
+  <h1><a href="#" onclick="show('dos')">Circulars Withdrawn by the Department of Supervision</a></h1>
+
+  <div id="rra">
+    <h3>CIRCULARS WITHDRAWN AS PER RECOMMENDATIONS OF RRA 2.0</h3>
+    <table class="tablebg" width="100%">
+      <tr><th>Date</th><th>Subject</th><th>Department</th></tr>
+      <tr><td>December 24, 2019</td><td>Introduction of a new type of semi-closed Prepaid Payment Instrument (PPI) – PPIs upto ₹10,000/- with loading only from bank account</td><td>Department of Payment and Settlement Systems</td></tr>
+      <tr><td>August 21, 2019</td><td><a href="https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11667&amp;Mode=0">Real Time Gross Settlement (RTGS) System – Increase in operating hours</a></td><td>Department of Payment and Settlement Systems</td></tr>
+      <tr><td>July 15, 2015</td><td><a href="https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=9949&amp;Mode=0">Concurrent Audit System in Commercial Banks - Revision of RBI's Guidelines</a></td><td>Department of Supervision</td></tr>
+      <tr><td>October 20, 2011.</td><td><a href="https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=6769&amp;Mode=0">Introduction of Credit Default Swaps for Corporate Bonds: Date for Operationalisation Changed</a></td><td>Financial Markets Regulation Department</td></tr>
+    </table>
+  </div>
+
+  <div id="dor" style="display:none">
+    <h3>Circulars Withdrawn by the Department of Regulation</h3>
+    <table class="tablebg" width="100%">
+      <tbody>
+      <tr><td class="tableheader">S No.</td><td class="tableheader">Circular Number</td><td class="tableheader">Circular Name/Title</td><td class="tableheader">Date</td></tr>
+      <tr><td>1.</td><td><a href="https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13297&amp;Mode=0">DOR.CRE.REC.402/07-01-001/2025-26</a></td><td>Reserve Bank of India (Commercial Banks – Credit Facilities) Amendment Directions, 2026</td><td>February 13, 2026</td></tr>
+      <tr><td>10.</td><td><a href="https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13203">RBI/DOR/2025-26/269</a></td><td>Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Guidelines, 2025</td><td>December 04, 2025</td></tr>
+      <tr><td>16.</td><td><a href="https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13037">RBI/DOR/2025-26/269</a></td><td>Reserve Bank of India (Urban Co-operative Banks – Licensing, Scheduling and Regulatory Classification) Guidelines, 2025</td><td>November 28, 2025</td></tr>
+      <tr><td>19.</td><td><a href="https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12919&amp;Mode=0">DOR.MCS.REC.59/01.01.003/2025-26</a></td><td>Reserve Bank of India (Nomination Facility in Deposit Accounts, Safe Deposit Lockers and Articles kept in Safe Custody with the Banks) Directions, 2025</td><td>October 28, 2025</td></tr>
+      <tr><td>53.</td><td><a href="https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12158#MC">DOR.ACC.REC.No.46/21.04.018/2021-22</a></td><td>Master Direction on Financial Statements - Presentation and Disclosures (Updated as on 01-04-2025)</td><td>April 1, 2025</td></tr>
+      <tr><td>94.</td><td><a href="https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=11566">DBR.AML.BC.No.81/14.01.001/2015-16</a></td><td>Master Direction - Know Your Customer (KYC) Direction, 2016 (Updated as on 06-11-2024)</td><td>November 6, 2024</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div id="dos" style="display:none">
+    <h3>Circulars Withdrawn by the Department of Supervision</h3>
+    <table class="tablebg" width="100%">
+      <tr><th>Sr. No.</th><th>Circular Number</th><th>Subject</th><th>Date</th></tr>
+      <tr><td>1.</td><td>DoS.CO.PPG.SEC.1/11.01.005/2026-27</td><td>Fair Practices Code for Lenders - Charging of Interest</td><td>May 21, 2026</td></tr>
+      <tr><td>2.</td><td><a href="https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12769&amp;Mode=0">DoS.CO.PPG/SEC.13/11.01.005/2024-25</a></td><td>Coverage of customers under the nomination facility</td><td>January 17, 2025</td></tr>
+      <tr><td>38.</td><td>DBS.CO/CSITE/5514/31.01.015/2018-19</td><td>Deficiency in Quality of VAPT assessments - Corrective measures</td><td>April 04, 2019</td></tr>
+      <tr><td>65.</td><td><a href="https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=9255&amp;Mode=0#NT25">Notification No.DNBS(PD)278/PCGM.(KKV)-2014</a></td><td>Non-Banking Financial Companies Acceptance of Public Deposits (Reserve Bank) Directions, 1998 (Amendment)</td><td>September 25, 2014</td></tr>
+      <tr><td>157.</td><td><a href="https://www.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=1874">DNBS/PD(SC/RC) No./10.30.000/2008-09</a></td><td>Draft Guidelines on Change in or Take Over of the Management of the Business of the Borrower by Securitisation Companies or Reconstruction Companies (Reserve Bank) Guidelines, 200…</td><td>December 05, 2008</td></tr>
+    </table>
+  </div>
+</div>
+</body>
+</html>

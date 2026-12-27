@@ -3,8 +3,10 @@ import { fmtDate, lakh } from '../api/format';
 import type { Penalty } from '../api/types';
 import { Card, DataTable, ErrorState, LinkButton, Loading, PageHeader, SidePanel, TextButton, type Column } from '../components/ui';
 import { useView } from '../features/profile/useView';
+import { usePageTitle } from '../hooks/usePageTitle';
 
 export function PenaltiesPage() {
+  usePageTitle('Penalties');
   const view = useView();
   const [pick, setPick] = useState<Penalty>();
 

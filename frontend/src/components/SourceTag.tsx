@@ -44,3 +44,11 @@ export function SourceTag({ tag }: { tag?: Tag }) {
     </Badge>
   );
 }
+
+const SUMMARY_SOURCES: Record<string, { tag: 'AI_UNCHECKED' | 'RBI_TEXT'; line: string }> = {
+  ai: { tag: 'AI_UNCHECKED', line: "Written by AI from RBI's text, in plain words, and not yet checked by a person. Check the full text before you rely on it." },
+  extract: { tag: 'RBI_TEXT', line: "RBI's own sentences, picked from the text." },
+};
+
+/** Who wrote a document's summary, from its `summaryKind`: AI, RBI's own sentences, or (undefined) an editor. */
+export const summarySource = (summaryKind?: string) => (summaryKind ? SUMMARY_SOURCES[summaryKind] : undefined);

@@ -1,0 +1,26 @@
+package com.eqomply.rbisimplify.digest;
+
+import java.time.LocalDate;
+import java.util.List;
+
+/**
+ * One week's email for one reader, before it is worded: what changed in their register, and what falls due soon.
+ *
+ * @param changesCut true when there were more changes than the feed returns, so the list is not complete
+ * @param dueMore    how many more duties fall due in the window than are listed
+ * @param dueNew     how many of the duties in the window were not in it when the last email went
+ */
+public record Digest(String entityTypeName, LocalDate today, List<DocumentChanges> changes, boolean changesCut,
+                     List<DueItem> due, int dueMore, int dueNew, LocalDate textReadOn, String siteUrl) {
+
+    /** The register changes one document caused: duties added, changed (in words a reader sees) and retired. */
+    public record DocumentChanges(String documentCode, String documentTitle, String url, int added, int changed, int retired) {}
+
+    /** A duty with an exact date in the window. {@code source}: its source tag in words. */
+    public record DueItem(LocalDate on, String title, String documentTitle, String para, String source, String url) {}
+
+    /** Nothing changed and nothing came into the 30-day window since the last email: no email this week. */
+    public boolean nothingNew() {
+        return changes.isEmpty() && dueNew == 0;
+    }
+}

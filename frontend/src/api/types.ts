@@ -17,6 +17,10 @@ export type DocumentSummary = {
   statusNote?: string;
   addressee?: string; line?: string; sourceUrl?: string; action?: string;
   deadline?: Deadline; applies: boolean; reason?: string;
+  /** How well your answers match its rule. Older servers send only `applies`. */
+  match?: Match;
+  /** The answers behind `match`, one line per question the rule reads. */
+  matchReasons?: MatchReason[];
   /** The regulator's list this document is catalogued from, e.g. "Regulation · Commercial Banks". */
   source?: string; sourceListUrl?: string;
   effectiveOn?: string;
@@ -28,7 +32,29 @@ export type DocumentSummary = {
   updatedAsOn?: string;
   /** In force now or later; false for drafts and ended documents. */
   live: boolean;
+  /** When the document was added to RBI Simplify (an instant). */
+  addedAt?: string;
+  /** Drafts only: the last day for comments, when known. */
+  commentBy?: string;
 };
+
+export type Match = 'applies' | 'partly' | 'not_matched';
+/** One condition of a rule, worded for readers. */
+export type MatchReason = {
+  /** The rule attribute: "entityType", "layer", "activities"… */
+  attr: string;
+  /** The setup question's label: "Entity type", "What you do". */
+  question: string;
+  /** Your answer as a label; absent when not answered. */
+  yourAnswer?: string;
+  /** "One of: Middle Layer, Upper Layer", "Includes: Distribute insurance"… */
+  ruleNeeds: string;
+  met: boolean;
+  /** Whose rule it is; chapter and obligation rules only explain "partly". */
+  scope: 'document' | 'chapter' | 'obligation';
+};
+/** One answer a rule reads; `answer` absent when not answered. */
+export type ProfileAnswer = { attr: string; question: string; answer?: string };
 
 export type DueKind = 'fixed' | 'recurring' | 'event' | 'ongoing' | 'undated' | 'takes_effect';
 export type DueFrequency = 'daily' | 'weekly' | 'fortnightly' | 'monthly' | 'quarterly' | 'half_yearly' | 'annual';
@@ -55,11 +81,25 @@ export type SourceKind = 'RBI_TEXT' | 'AI_UNCHECKED' | 'REVIEWED' | 'OUR_MAPPING
 /** Who wrote a piece of text and whether a person has checked it. REVIEWED with no reviewedBy means an editor. */
 export type SourceTag = { kind: SourceKind; reviewedBy?: string; reviewedAt?: string };
 
+/** What kind of duty it is. 'process' is also the fallback when no rule matched. */
+export type DutyType = 'policy' | 'return' | 'disclosure' | 'board_approval' | 'process' | 'prohibition' | 'records';
+/** Who in the entity the duty names. */
+export type DutyFunction = 'board' | 'acb' | 'rmc' | 'alco' | 'itsc_ciso' | 'cco' | 'principal_officer'
+  | 'nodal_officer' | 'internal_audit' | 'credit' | 'ops';
+/** Who sorted the duty: our keyword rules, the AI (checked as valid), or an editor. */
+export type ClassifiedBy = 'rules' | 'ai' | 'editor';
+
 export type Obligation = {
   code: string; documentCode: string; documentTitle: string; para?: string; title: string; plain?: string;
   /** RBI's own words. Only sent once checked against the stored text. */
   quote?: string;
-  steps: string[]; priority: 'High' | 'Medium' | 'Low' | string; dueOn?: string;
+  steps: string[]; dueOn?: string;
+  /** Older servers may leave these out. */
+  dutyType?: DutyType;
+  functions?: DutyFunction[];
+  classifiedBy?: ClassifiedBy;
+  /** Our mapping, never RBI's words: a penalty or the text's own penalty note touches a paragraph this duty cites. */
+  penalisedTheme?: boolean;
   /** "ai" when the AI read it from the text, "editor" when a person wrote it. */
   source?: string;
   /** Its document is in force (now or later) and the duty hasn't been dropped. */
@@ -68,7 +108,11 @@ export type Obligation = {
   quoteTag?: 'RBI_TEXT';
   due?: DueRule;
   retiredAt?: string;
+  /** Whose rule says who the duty covers: the document's ("inherited") or an editor's own. Older servers leave it out. */
+  applicabilityFrom?: ApplicabilityFrom;
 };
+
+export type ApplicabilityFrom = 'inherited' | 'editor';
 
 /** A date when rules take effect, kept apart from the register. Document events have no obligationCode. */
 export type TakesEffectEvent = { documentCode: string; documentTitle: string; obligationCode?: string; title: string; on?: string };
@@ -77,9 +121,12 @@ export type ChangeKind = 'added' | 'changed' | 'retired' | 'reviewed';
 export type Change = {
   obligationCode: string; obligationTitle: string; kind: ChangeKind;
   effectiveFrom?: string; changedAt: string;
-  /** Only for "changed"; keys among title, plain, quote, para, due. */
+  /** Only for "changed"; keys among title, plain, quote, para, due, dutyType, functions, applicability. */
   fields?: Record<string, { old?: string; new?: string }>;
 };
+
+/** A register change from the site-wide feed (/api/changes): a Change with the document that caused it. */
+export type SiteChange = Change & { documentCode: string; documentTitle: string };
 
 export type PenaltyNote = { text: string; paras: string[] };
 
@@ -102,12 +149,33 @@ export type SchemaField = {
 };
 export type AttributeSchema = { fields: SchemaField[] };
 
-export type EntityType = { code: string; name: string; description?: string; regulator: string; loaded: boolean; attributeSchema: AttributeSchema };
-export type Meta = { regulators: { code: string; name: string; website?: string }[]; entityTypes: EntityType[] };
+/** How much is written up for a type: edited by a person, AI only, or nothing loaded. */
+export type Coverage = 'edited' | 'ai_only' | 'none';
+export type EntityType = {
+  code: string; name: string; description?: string; regulator: string; loaded: boolean; attributeSchema: AttributeSchema;
+  coverage?: Coverage;
+};
+export type Meta = {
+  regulators: { code: string; name: string; website?: string }[]; entityTypes: EntityType[];
+  /** The latest date RBI's text was read, over all published documents. */
+  rbiTextReadOn?: string;
+};
+
+export type ParagraphNoticeKind = 'Changed' | 'Inserted' | 'Deleted' | 'Repealed';
+/** Another document that changes this paragraph. */
+export type ParagraphNotice = {
+  documentCode: string; title: string;
+  /** When that change is in force; absent when not given. */
+  effectiveOn?: string;
+  statusKind: StatusKind;
+  kind: ParagraphNoticeKind;
+};
 
 export type Paragraph = {
   no: string; heading?: string; text?: string; plain?: string; note?: string;
   history?: { what: string; when: string }[]; refs?: string[]; changeLabel?: string;
+  /** Sorted soonest first, undated last. Absent when there are none. */
+  notices?: ParagraphNotice[];
 };
 export type Chapter = { code: string; name: string; ruleLabel?: string; paragraphs: Paragraph[] };
 export type Link = {
@@ -115,7 +183,8 @@ export type Link = {
   /** Computed label, as on DocumentSummary. */
   status: string; statusKind: StatusKind;
 };
-export type Comparison = { oldLabel: string; newLabel: string; line?: string; rows: { para: string; kind: string; oldText?: string; newText?: string; note?: string }[] };
+export type CompareRow = { para: string; kind: string; oldText?: string; newText?: string; note?: string };
+export type Comparison = { oldLabel: string; newLabel: string; line?: string; rows: CompareRow[] };
 
 export type DocumentDetail = {
   document: DocumentSummary; preamble?: string; summary: string[]; summaryKind?: string; todos: string[];
@@ -124,8 +193,129 @@ export type DocumentDetail = {
   whatChanged?: string; penaltyNotes?: PenaltyNote[]; aiModel?: string;
   /** Changes to the register this document caused, newest first. */
   changes: Change[];
+  /** When this document's text was read from RBI's page. */
+  textReadOn?: string;
 };
 
 export type SearchHit = { documentCode: string; documentTitle: string; para?: string; heading?: string; snippet: string; rank: number };
 
 export type Profile = Record<string, string | string[]> & { entityType?: string };
+
+/** A document an impact note's document changes, repeals or updates. */
+export type AmendedDocument = {
+  document: DocRef; type: string; status: string; statusKind: StatusKind;
+  relation: 'Changes' | 'Repeals' | 'Updates' | string;
+  /** Paragraph labels verbatim from the comparison; empty when none is stored. */
+  paragraphs: string[];
+};
+
+export type EffectiveDates = {
+  /** RBI's own wording. */
+  effective?: string; effectiveOn?: string; endedOn?: string;
+  /** Paragraphs whose date differs from the document's. */
+  paragraphs: { para: string; from: string }[];
+  takesEffect: { obligationCode: string; title: string; on?: string }[];
+};
+
+/** `attributed` false: the compared document is changed by several documents and this row can't be tied to this one. */
+export type TextChangeRow = CompareRow & { attributed: boolean };
+export type ComparedText = {
+  document: DocRef; oldLabel?: string; newLabel?: string; line?: string;
+  /** Who wrote the rows: editors paraphrase, so this is not RBI's verbatim text. */
+  sourceTag: SourceTag;
+  rows: TextChangeRow[];
+};
+export type TextChanges = { comparisons: ComparedText[]; reason?: string };
+
+export type ImpactObligation = {
+  obligation: Obligation;
+  /** The obligation's own rule against your answers; absent without a profile. */
+  appliesToYou?: boolean;
+  changedAt: string; effectiveFrom?: string;
+  fields?: Record<string, { old?: string; new?: string }>;
+};
+
+/** Our reading of the text, not RBI's: always tagged OUR_MAPPING. */
+export type ImpactSignal = {
+  found: boolean; tag: SourceTag;
+  basis: { code: string; title: string; para?: string; sourceTag: SourceTag; matched: string }[];
+};
+
+export type ImpactApplies = 'yes' | 'partly' | 'no';
+
+/** A one-page draft of what a notification changes, for printing. */
+export type ImpactNote = {
+  document: DocumentSummary;
+  department?: string; departmentCode?: string;
+  amends: AmendedDocument[];
+  effectiveDates: EffectiveDates;
+  /** Absent when no entity type is chosen. */
+  applies?: ImpactApplies;
+  matchReasons: MatchReason[];
+  answersUsed: ProfileAnswer[];
+  textChanges: TextChanges;
+  obligations: { added: ImpactObligation[]; changed: ImpactObligation[]; retired: ImpactObligation[] };
+  boardApproval: ImpactSignal;
+  reportingToRbi: ImpactSignal;
+  aiParts: boolean;
+  summary: string[]; summaryKind?: string; whatChanged?: string;
+  generatedOn: string; textReadOn?: string;
+  disclaimer: string;
+};
+
+/** Whether the register has passed its checks. `line` is the one sentence the exports and the admin show. */
+export type GateState = { met: boolean; reasons: string[]; line: string };
+
+/**
+ * Whether the weekly email can be offered here, and the register's checks (`gate`, sent whether or not mail is set up),
+ * which the sign-up card and the Export menu show. Older servers leave `gate` out.
+ */
+export type DigestAvailability = { available: boolean; gate?: GateState };
+export type DigestConfirmResult = { status: 'confirmed' | 'invalid' };
+
+/** How much of one entity type's register an editor has checked. */
+export type ReviewCoverage = {
+  entityType: string; name: string; liveDuties: number; reviewed: number;
+  /** One decimal; 0 when there are no live duties. */
+  percent: number;
+  targetPercent?: number; targetBy?: string; note?: string;
+};
+
+export type ErrorReportRequest = { obligationCode: string; message: string; contact?: string };
+
+export type CrosswalkSource = 'md_annex' | 'withdrawn_list' | 'editor';
+export type CrosswalkDestination = {
+  code: string; type: string; title: string; refNo?: string; issuedOn: string;
+  status: string; statusKind: StatusKind; live: boolean;
+};
+export type CrosswalkRow = {
+  id: number;
+  /** RBI's circular number, as RBI printed it. */
+  oldRefNo?: string; oldDate?: string; oldTitle?: string;
+  source: CrosswalkSource; sourceLabel: string; sourceUrl?: string; readOn?: string;
+  /** Absent for rows only on RBI's withdrawn list, and when the destination is not in our library. */
+  to?: CrosswalkDestination;
+  toPara?: string;
+  onWithdrawnList: boolean; withdrawnListSection?: string;
+  /** The department RBI's withdrawn list names for the circular, when it does. */
+  oldDepartment?: string;
+};
+export type CrosswalkSourceSummary = { source: CrosswalkSource; sourceLabel: string; rows: number; url?: string; readOn?: string };
+export type CrosswalkResult = { q: string; total: number; limit: number; rows: CrosswalkRow[]; sources: CrosswalkSourceSummary[] };
+
+export type ReturnDuty = { code: string; title: string; documentCode: string; documentTitle: string; para?: string };
+/** One row of RBI's List of Returns Submitted to RBI. RBI's list gives no due dates. */
+export type RbiReturn = {
+  id: number; sno: string; code?: string; name: string; frequency?: string; department?: string;
+  filer?: string; mode?: string; entityGroup?: string; footnote?: string;
+  /** Our reading of `filer`, not RBI's. */
+  entityTypes: string[];
+  sourceUrl: string; readOn: string;
+  /** Our mapping. */
+  duties: ReturnDuty[];
+};
+export type ReturnsResult = {
+  entityType?: string; total: number; linkedDuties: number; rows: RbiReturn[];
+  sources: { url: string; readOn: string; rows: number }[];
+  note: string;
+};

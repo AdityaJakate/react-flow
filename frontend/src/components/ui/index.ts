@@ -1,6 +1,7 @@
 export * from './Badge';
 export * from './Button';
 export * from './Card';
+export * from './CheckChips';
 export * from './Collapse';
 export * from './DataTable';
 export * from './DynamicForm';
@@ -9,3 +10,5 @@ export * from './PageHeader';
 export * from './SidePanel';
 export * from './States';
 export * from './Tabs';
+export * from './Field';
+export * from './LiveRegion';

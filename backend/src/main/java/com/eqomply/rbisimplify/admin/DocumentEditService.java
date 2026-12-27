@@ -85,9 +85,7 @@ public class DocumentEditService {
     public void delete(String code, String actor) {
         Document d = documents.findByCode(code).orElseThrow(() -> new NotFoundException("Document " + code));
         documents.delete(d);
-        AuditLog a = new AuditLog();
-        a.actor = actor; a.action = "delete"; a.entity = "document"; a.entityId = code;
-        audit.save(a);
+        audit.save(AuditLog.of(actor, "delete", "document", code, null));
     }
 
     private void apply(Document d, DocumentForm f) {
@@ -116,10 +114,8 @@ public class DocumentEditService {
     }
 
     private void log(String actor, String action, Document d) {
-        AuditLog a = new AuditLog();
-        a.actor = actor; a.action = action; a.entity = "document"; a.entityId = d.code;
-        a.detail = mapper.createObjectNode().put("title", d.title).put("published", d.published);
-        audit.save(a);
+        audit.save(AuditLog.of(actor, action, "document", d.code,
+                mapper.createObjectNode().put("title", d.title).put("published", d.published)));
         if (d.published) events.publishEvent(new DocumentPublishedEvent(d.code, action));
     }
 

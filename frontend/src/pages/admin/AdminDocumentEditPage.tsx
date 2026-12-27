@@ -100,7 +100,7 @@ export function AdminDocumentEditPage() {
           {ruleError && <span className="field-error">{ruleError}</span>}</label>
         <label className="field field-wide"><span className="field-label">Why it applies (shown when the rule matches)</span>
           <textarea rows={2} value={f.reason ?? ''} onChange={(e) => set('reason', e.target.value)} /></label>
-        <label className="field field-wide"><span className="field-label">Why it doesn't apply</span>
+        <label className="field field-wide"><span className="field-label">Why it may not apply (shown when the rule isn't matched)</span>
           <textarea rows={2} value={f.notReason ?? ''} onChange={(e) => set('notReason', e.target.value)} /></label>
         <label className="check field-wide"><input type="checkbox" checked={f.published} onChange={(e) => set('published', e.target.checked)} /><span>Visible to visitors</span></label>
       </div>

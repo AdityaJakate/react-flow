@@ -31,9 +31,10 @@ public class Obligation {
     /** RBI's own words from the cited paragraphs. Shown only once {@link #quoteVerified}. */
     public String quote;
     @JdbcTypeCode(SqlTypes.JSON) public List<String> steps = new ArrayList<>();
-    public String priority;
     @Column(name = "due_on") public LocalDate dueOn;
     @JdbcTypeCode(SqlTypes.JSON) public JsonNode applicability;
+    /** Whether {@link #applicability} is the document's own rule or one an editor set for this duty. */
+    @Column(name = "applicability_from") public ApplicabilityFrom applicabilityFrom = ApplicabilityFrom.INHERITED;
     @Column(name = "sort_order") public int sortOrder;
     /** "editor" when a person wrote it, "ai" when the AI read it from the document's text. */
     public String source = SOURCE_EDITOR;
@@ -53,6 +54,14 @@ public class Obligation {
     @Column(name = "due_para") public String duePara;
     @Column(name = "effective_from") public LocalDate effectiveFrom;
     @Column(name = "reference_date") public String referenceDate;
+
+    /** What kind of duty this is and who carries it out; {@link #classifiedBy} says who decided. */
+    @Column(name = "duty_type") public DutyType dutyType;
+    /** {@link DutyFunction} database spellings, in enum order. */
+    @JdbcTypeCode(SqlTypes.JSON) public List<String> functions = new ArrayList<>();
+    @Column(name = "classified_by") public ClassifiedBy classifiedBy;
+    /** Our mapping: RBI has penalised this theme. Kept up to date by {@link ClassificationBackfill}. */
+    @Column(name = "penalised_theme") public boolean penalisedTheme;
 
     /** Set when a new AI reading of its document no longer finds this duty. */
     @Column(name = "retired_at") public Instant retiredAt;
@@ -76,4 +85,21 @@ public class Obligation {
     }
 
     public boolean retired() { return retiredAt != null; }
+
+    /** An editor's rule for who this duty covers; null covers everyone its document covers. */
+    public void setApplicabilityByEditor(JsonNode rule) {
+        applicability = rule == null || rule.isNull() ? null : rule.deepCopy();
+        applicabilityFrom = ApplicabilityFrom.EDITOR;
+    }
+
+    /** The duty type and functions, or null before the backfill has sorted this obligation. */
+    public DutyClassification classification() {
+        return dutyType == null ? null : DutyClassification.parse(dutyType.dbValue(), functions).orElse(null);
+    }
+
+    public void classify(DutyClassification c, ClassifiedBy by) {
+        dutyType = c.type();
+        functions = new ArrayList<>(c.functionValues());
+        classifiedBy = by;
+    }
 }
