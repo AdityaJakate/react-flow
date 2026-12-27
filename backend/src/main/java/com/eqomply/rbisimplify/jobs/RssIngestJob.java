@@ -25,6 +25,8 @@ public class RssIngestJob implements ScheduledJob {
     @Override public String id() { return ID; }
     @Override public String name() { return "Check RBI's feeds"; }
     @Override public String description() { return "Reads RBI's notification and press release RSS feeds and puts new items in the inbox."; }
+    @Override public List<String> inputs() { return List.of("RBI's notification and press release RSS feeds"); }
+    @Override public List<String> outputs() { return List.of("New items in the editors' inbox, each once"); }
     @Override public String cron() { return props.getCron(); }
     @Override public boolean scheduled() { return props.isEnabled(); }
     @Override public JobResult run() { return toResult(service.runAll()); }

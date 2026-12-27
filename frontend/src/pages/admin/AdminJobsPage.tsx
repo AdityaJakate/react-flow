@@ -1,4 +1,5 @@
 import { Card, EmptyState, ErrorState, LiveRegion, Loading } from '../../components/ui';
+import { useScrollToHash } from '../../hooks/useScrollToHash';
 import { JobCard } from './jobs/JobCard';
 import { useJobs } from './jobs/useJobs';
 import { useRunAnnouncements } from './jobs/useRunAnnouncements';
@@ -7,6 +8,8 @@ import { useRunAnnouncements } from './jobs/useRunAnnouncements';
 export function AdminJobsPage() {
   const q = useJobs();
   const announcement = useRunAnnouncements(q.data?.jobs);
+  // A link such as How it works' "Open in Scheduled jobs" names a job's card in the hash.
+  useScrollToHash(!!q.data);
   if (q.isLoading) return <Loading label="Loading jobs" />;
   // A failed poll keeps what the page last read; only a page with nothing to show gives way to the error.
   if (!q.data) return <ErrorState error={q.error} />;

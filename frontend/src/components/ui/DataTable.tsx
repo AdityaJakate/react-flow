@@ -11,6 +11,8 @@ export type Column<T> = {
   align?: 'left' | 'right' | 'center';
   /** On a phone each row is a card: 'title' heads the card, 'full' takes its whole width. Others sit two to a line. */
   narrow?: 'title' | 'full';
+  /** The header is for screen readers only, as for a column of buttons. */
+  hideHeader?: boolean;
 };
 
 export type DataTableProps<T> = {
@@ -112,7 +114,7 @@ export function DataTable<T>({ rows, columns, rowKey, searchText, searchPlacehol
                         {c.header}
                         <span className="sort-arrow">{active ? (sort!.dir === 'asc' ? '▲' : '▼') : '↕'}</span>
                       </button>
-                    ) : c.header}
+                    ) : c.hideHeader ? <span className="sr-only">{c.header}</span> : c.header}
                   </th>
                 );
               })}

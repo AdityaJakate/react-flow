@@ -1,17 +1,18 @@
 import { useRef, useState, type KeyboardEvent } from 'react';
-import type { ReviewItem } from '../../api/admin';
+import type { ReviewItem, ReviewState } from '../../api/admin';
 import { SourceTag } from '../../components/SourceTag';
 import { Badge } from '../../components/ui';
 import { rovingIndex } from '../../components/ui/roving';
-import { reviewSourceTag } from './review';
+import { reportBadge, reviewSourceTag, reviewedLine } from './review';
 
 export const queueRowId = (code: string) => `queue-${code}`;
 
 /**
- * The duties waiting for a check, one button each. One tab stop for the list: the arrow keys move between rows and
+ * The duties to check, or those reviewed, one button each. One tab stop for the list: the arrow keys move between rows and
  * Enter opens one. The open row is marked with aria-current.
  */
-export function ReviewQueueList({ items, current, onOpen }: { items: ReviewItem[]; current?: string; onOpen: (code: string) => void }) {
+export function ReviewQueueList({ items, state, current, onOpen }:
+  { items: ReviewItem[]; state: ReviewState; current?: string; onOpen: (code: string) => void }) {
   const refs = useRef<(HTMLButtonElement | null)[]>([]);
   const [focused, setFocused] = useState<string>();
   const stop = Math.max(0, items.findIndex((x) => x.code === (focused ?? current)));
@@ -24,21 +25,25 @@ export function ReviewQueueList({ items, current, onOpen }: { items: ReviewItem[
     refs.current[n]?.focus();
   };
   return (
-    <ul className="review-queue-list" aria-label="Duties to check">
-      {items.map((x, i) => (
-        <li key={x.code}>
-          <button ref={(el) => { refs.current[i] = el; }} id={queueRowId(x.code)} type="button" className="queue-row"
-                  tabIndex={i === stop ? 0 : -1} aria-current={x.code === current ? 'true' : undefined}
-                  onClick={() => onOpen(x.code)} onKeyDown={(e) => onKeyDown(e, i)} onFocus={() => setFocused(x.code)}>
-            <span className="queue-title">{x.title}</span>
-            <span className="small muted">{x.documentTitle}{x.para ? ` · para ${x.para}` : ''}</span>
-            <span className="row-meta">
-              <SourceTag tag={reviewSourceTag(x)} />
-              {x.reportsTotal > 0 && <Badge tone="amber">{x.reportsTotal === 1 ? '1 report' : `${x.reportsTotal} reports`}</Badge>}
-            </span>
-          </button>
-        </li>
-      ))}
+    <ul className="review-queue-list" aria-label={state === 'reviewed' ? 'Reviewed duties' : 'Duties to check'}>
+      {items.map((x, i) => {
+        const badge = reportBadge(x);
+        return (
+          <li key={x.code}>
+            <button ref={(el) => { refs.current[i] = el; }} id={queueRowId(x.code)} type="button" className="queue-row"
+                    tabIndex={i === stop ? 0 : -1} aria-current={x.code === current ? 'true' : undefined}
+                    onClick={() => onOpen(x.code)} onKeyDown={(e) => onKeyDown(e, i)} onFocus={() => setFocused(x.code)}>
+              <span className="queue-title">{x.title}</span>
+              <span className="small muted">{x.documentTitle}{x.para ? ` · para ${x.para}` : ''}</span>
+              <span className="row-meta">
+                <SourceTag tag={reviewSourceTag(x)} />
+                {badge && <Badge tone={badge.tone}>{badge.text}</Badge>}
+              </span>
+              {state === 'reviewed' && <span className="row-meta">{reviewedLine(x)}</span>}
+            </button>
+          </li>
+        );
+      })}
     </ul>
   );
 }

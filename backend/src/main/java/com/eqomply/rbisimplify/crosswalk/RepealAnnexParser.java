@@ -1,6 +1,9 @@
 package com.eqomply.rbisimplify.crosswalk;
 
 import com.eqomply.rbisimplify.common.RbiDates;
+import com.eqomply.rbisimplify.howitworks.PartDescription;
+import org.springframework.core.annotation.Order;
+import org.springframework.stereotype.Component;
 
 import java.time.LocalDate;
 import java.util.ArrayList;
@@ -144,5 +147,25 @@ public final class RepealAnnexParser {
 
     private static List<String> lines(String body) {
         return body == null ? List.of() : List.of(body.split("\n"));
+    }
+
+    /** What the admin's How it works page says about this class. Keep it true when the rules above change. */
+    @Component
+    @Order(50)
+    public static final class Description extends PartDescription {
+        public Description() {
+            super("repeal-annex-parser", "Repeal lists in Master Directions",
+                    "The morning crosswalk step, for every published document with RBI's text stored.",
+                    List.of(
+                            "A list starts at a heading or line that names circulars repealed, withdrawn, consolidated or superseded.",
+                            "Its rows are the table rows that follow. A header row (Sr. No. | Circular No. | Date | Subject) says which cell is which. Without one, each cell is read by its shape: a whole number is the serial, a date is the date, a cell with a slash or \"No.\" and a digit is the circular number, and the longest other cell is the subject.",
+                            "The list ends at the first line after its rows that is not a table row.",
+                            "A circular is \"named in\" a paragraph when another paragraph of the same Direction quotes its number.",
+                            "A document's rows are replaced whole each run, so a list that changed or went away is followed."),
+                    List.of(
+                            "Only lists kept as table rows are read. A list written as sentences is missed.",
+                            "Rows are kept as RBI wrote them. A circular number is not checked against RBI's list of withdrawn circulars.",
+                            "Which paragraph took a circular's place is known only when another paragraph quotes its number."));
+        }
     }
 }

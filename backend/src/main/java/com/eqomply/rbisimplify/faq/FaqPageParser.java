@@ -4,9 +4,12 @@ import com.eqomply.rbisimplify.common.RbiDates;
 import com.eqomply.rbisimplify.faq.TextBlocks.Block;
 import com.eqomply.rbisimplify.faq.TextBlocks.Kind;
 import com.eqomply.rbisimplify.faq.TextBlocks.Link;
+import com.eqomply.rbisimplify.howitworks.PartDescription;
 import org.jsoup.Jsoup;
 import org.jsoup.nodes.Document;
 import org.jsoup.nodes.Element;
+import org.springframework.core.annotation.Order;
+import org.springframework.stereotype.Component;
 
 import java.time.LocalDate;
 import java.util.ArrayList;
@@ -174,6 +177,28 @@ public final class FaqPageParser {
 
         ParsedFaqItem done() {
             return new ParsedFaqItem(no, section, question, answer.toString(), List.copyOf(citations));
+        }
+    }
+
+    /** What the admin's How it works page says about this class. Keep it true when the rules above change. */
+    @Component
+    @Order(26)
+    public static final class Description extends PartDescription {
+        public Description() {
+            super("faq-page-parser", "RBI FAQ page reader",
+                    "Read RBI's pages: the FAQ step, for each FAQ page.",
+                    List.of(
+                            "The line \"Date : Nov 11, 2026\" gives the FAQ's date, and the next line its title.",
+                            "A question is a block that starts with a number (\"14.\", \"Q12.\", \"Q.3)\") and ends with \"?\". A numbered block that carries the next number in turn and is set like the page's other questions is a question too, because RBI ends some questions with a full stop.",
+                            "A short line such as \"A. Definitions\" that doesn't end like a sentence, or a heading, starts a section.",
+                            "Everything after a question, up to the next question or section, is its answer: paragraphs joined by a blank line, list items on their own line starting with \"• \".",
+                            "Links in a question or answer are kept with where they are in the text.",
+                            "RBI's words are kept. Only spacing is tidied."),
+                    List.of(
+                            "It goes by the text's shape, not by RBI's page code, so an unusual page can read a question into the answer before it. Gaps in the numbering are listed in the import report for an editor to look at. Nothing is guessed or moved.",
+                            "A question without a number is read as part of the answer before it.",
+                            "Reading stops at the first annex or at the page's footer, so annexes are not read.",
+                            "Text before a section's first question, such as a note, belongs to no answer."));
         }
     }
 }

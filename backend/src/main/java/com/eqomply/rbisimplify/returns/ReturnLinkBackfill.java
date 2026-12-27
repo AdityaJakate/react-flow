@@ -35,6 +35,8 @@ import java.util.concurrent.atomic.AtomicReference;
 @Order(26)
 public class ReturnLinkBackfill implements ApplicationRunner {
     private static final Logger log = LoggerFactory.getLogger(ReturnLinkBackfill.class);
+    /** Each morning (app.returns.cron). A placeholder, so the admin's How it works page reads the same schedule. */
+    public static final String CRON = "${app.returns.cron:0 40 5 * * *}";
 
     private final JdbcTemplate jdbc;
     private final TransactionTemplate tx;
@@ -51,7 +53,7 @@ public class ReturnLinkBackfill implements ApplicationRunner {
     @Override
     public void run(ApplicationArguments args) { runNow(); }
 
-    @Scheduled(cron = "${app.returns.cron:0 40 5 * * *}", zone = "Asia/Kolkata")
+    @Scheduled(cron = CRON, zone = "Asia/Kolkata")
     public void scheduled() { runNow(); }
 
     public Report runNow() {

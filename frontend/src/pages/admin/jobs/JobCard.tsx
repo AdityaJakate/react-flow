@@ -1,6 +1,7 @@
 import type { Job } from '../../../api/admin';
 import { fmtDateTime, fmtFromNow, fmtTime } from '../../../api/format';
 import { Badge, Card } from '../../../components/ui';
+import { jobCardId } from '../../../features/howItWorks/howItWorks';
 import { RunNowButton } from './RunNowButton';
 import { RunRow } from './RunRow';
 import { lastFinished, lastRunFailed, runDuration, triggerText } from './jobText';
@@ -12,7 +13,7 @@ export function JobCard({ job }: { job: Job }) {
   const error = runErrorText(start.error);
   const runs = job.currentRun ? [job.currentRun, ...job.runs] : job.runs;
   return (
-    <Card title={job.name} actions={<RunNowButton job={job} pending={start.isPending} onRun={() => start.mutate()} />}>
+    <Card id={jobCardId(job.id)} title={job.name} actions={<RunNowButton job={job} pending={start.isPending} onRun={() => start.mutate()} />}>
       <p className="muted small">{job.description}</p>
       <JobBadges job={job} />
       {!job.available && <p className="small">Can't run on this server. {job.unavailableReason}</p>}

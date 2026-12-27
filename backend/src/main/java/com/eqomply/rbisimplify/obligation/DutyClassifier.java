@@ -1,5 +1,9 @@
 package com.eqomply.rbisimplify.obligation;
 
+import com.eqomply.rbisimplify.howitworks.PartDescription;
+import org.springframework.core.annotation.Order;
+import org.springframework.stereotype.Component;
+
 import java.util.*;
 import java.util.function.Predicate;
 import java.util.regex.Pattern;
@@ -161,5 +165,28 @@ public final class DutyClassifier {
     private static boolean anyFind(List<Pattern> patterns, String text) {
         for (Pattern p : patterns) if (p.matcher(text).find()) return true;
         return false;
+    }
+
+    /** What the admin's How it works page says about this class. Keep it true when the rules above change. */
+    @Component
+    @Order(45)
+    public static final class Description extends PartDescription {
+        public Description() {
+            super("duty-classifier", "Duty types and who carries them out",
+                    "The morning sorting step, and Simplify with AI when the AI's own sorting has unknown values.",
+                    List.of(
+                            "The duty type comes from the title first, then the plain explanation, then RBI's checked quote. The first type whose words match wins, in this order: prohibition, return, disclosure, Board approval, policy, records.",
+                            "Prohibition: words such as \"shall not\", \"must not\", \"do not\", \"never\", \"prohibited\", \"not permitted\", \"avoid\", or a duty that starts with \"No\".",
+                            "Return: reporting or submitting to RBI or to bodies that collect returns (NABARD, CRILC, credit information companies, FIU-IND, NHB, CERT-In, CKYCR), a monthly or quarterly return, filing a report, or a duty starting \"Report\" that doesn't name an internal recipient such as the Board or a committee.",
+                            "Disclosure: disclose, publish, display, website, annual report or notes to accounts. Policy: policy, framework or code of conduct. Records: keeping, preserving or retaining records, registers, logs or documents.",
+                            "Nothing matching means \"process\".",
+                            "Who carries it out: every function named in the title or plain explanation: the Board (not a committee of the Board or another body called a Board), the audit committee, risk committee, ALCO, IT and security, chief compliance officer, principal officer, nodal officer, internal audit, credit, and operations.",
+                            "An editor's sorting is never changed by these rules."),
+                    List.of(
+                            "It is a word match, not RBI's own sorting, so readers see it as \"sorted by our keyword rules\".",
+                            "Only one type is kept: a duty that is both a return and a disclosure gets whichever comes first in the order above.",
+                            "The quote is not used to find functions, because a cited paragraph often names functions the duty is not about.",
+                            "An unchecked quote is never used, because it can be a whole paragraph with other duties in it."));
+        }
     }
 }

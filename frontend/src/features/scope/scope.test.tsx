@@ -44,15 +44,16 @@ it('reads and writes the scope in the address, keeping other params', () => {
 it('shows one switch on the pages it changes, once an entity is chosen', () => {
   withProfile();
   const { unmount } = render(<ScopeSwitch />, { wrapper: wrapper('/documents') });
-  const group = screen.getByRole('radiogroup', { name: 'Show' });
+  const group = screen.getByRole('radiogroup', { name: 'Which to show' });
   expect(screen.getByRole('radio', { name: 'Applies to me' })).toHaveAttribute('aria-checked', 'true');
   fireEvent.click(screen.getByRole('radio', { name: 'All' }));
   expect(screen.getByRole('radio', { name: 'All' })).toHaveAttribute('aria-checked', 'true');
   expect(group).toBeInTheDocument();
+  expect(screen.queryByText('Show')).not.toBeInTheDocument(); // the group's name is for screen readers only
   unmount();
 
   render(<ScopeSwitch />, { wrapper: wrapper('/penalties') });
-  expect(screen.queryByRole('radiogroup', { name: 'Show' })).not.toBeInTheDocument();
+  expect(screen.queryByRole('radiogroup', { name: 'Which to show' })).not.toBeInTheDocument();
 });
 
 it('has no switch without a profile, and its links carry no scope', () => {

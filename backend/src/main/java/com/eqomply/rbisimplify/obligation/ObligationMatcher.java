@@ -1,5 +1,9 @@
 package com.eqomply.rbisimplify.obligation;
 
+import com.eqomply.rbisimplify.howitworks.PartDescription;
+import org.springframework.core.annotation.Order;
+import org.springframework.stereotype.Component;
+
 import java.util.*;
 import java.util.function.Function;
 import java.util.stream.Collectors;
@@ -7,7 +11,8 @@ import java.util.stream.Collectors;
 /**
  * Pairs the obligations a document had with the duties a new AI reading of it found, so a duty keeps its code
  * across readings. Same title (ignoring case, spacing and punctuation) is a match; otherwise the same cited
- * paragraphs and at least half the title words in common. Best scores are paired first and each side is used once.
+ * paragraphs and title words that overlap by Jaccard: at least half of the words in the two titles together are shared.
+ * Best scores are paired first and each side is used once.
  * Pure.
  */
 public final class ObligationMatcher {
@@ -88,5 +93,23 @@ public final class ObligationMatcher {
         Set<String> both = new HashSet<>(a);
         both.retainAll(b);
         return (double) both.size() / union.size();
+    }
+
+    /** What the admin's How it works page says about this class. Keep it true when the rules above change. */
+    @Component
+    @Order(30)
+    public static final class Description extends PartDescription {
+        public Description() {
+            super("obligation-matcher", "Keeping a duty's code when the AI reads a document again",
+                    "Simplify with AI, when a document that already has duties is read again.",
+                    List.of(
+                            "A new duty with the same title as an old one, ignoring case, spacing and punctuation, is the same duty.",
+                            "Otherwise it is the same duty when it cites the same paragraphs and at least half of the words in the two titles together are shared.",
+                            "The closest pairs are matched first, and each duty is matched once at most.",
+                            "A matched duty keeps its code and records what changed. An old duty with no match is retired, not deleted. A new duty gets the next unused code."),
+                    List.of(
+                            "A duty that the AI rewords and moves to another paragraph gets a new code, and the old one is retired.",
+                            "Matching goes by words, not meaning."));
+        }
     }
 }

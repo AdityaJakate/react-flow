@@ -1,5 +1,9 @@
 package com.eqomply.rbisimplify.faq;
 
+import com.eqomply.rbisimplify.howitworks.PartDescription;
+import org.springframework.core.annotation.Order;
+import org.springframework.stereotype.Component;
+
 import java.net.URI;
 import java.util.ArrayList;
 import java.util.Collection;
@@ -303,6 +307,24 @@ public final class FaqLinker {
                 }
             }
             return sb.length() < min ? null : Pattern.compile("\\b" + Pattern.quote(sb.toString()) + "s?\\b");
+        }
+    }
+
+    /** What the admin's How it works page says about this class. Keep it true when the rules above change. */
+    @Component
+    @Order(57)
+    public static final class Description extends PartDescription {
+        public Description() {
+            super("faq-linker", "FAQ links to our documents",
+                    "FAQ links, rebuilt at start-up and after each RBI import, shown beside documents and paragraphs.",
+                    List.of(
+                            "\"RBI text\" link: the question or answer names one of our documents, by a link to its RBI page, its full title or its reference number.",
+                            "When the words just before the name give a paragraph (\"paragraph 52 of the\", \"paras 140 and 141 of the\"), or \"paragraph 57 of the Directions ibid\" follows it, the link is to that paragraph: ours with that number, else its parent (\"65\" for \"65(1)\"), else its first sub-paragraph.",
+                            "\"Our mapping\" link: a Master Direction whose title names an entity and a theme is matched when the question has the theme's words (or its short form, such as KYC) and the FAQ is about that entity."),
+                    List.of(
+                            "\"Our mapping\" links match words in titles, not meaning, and readers see them as our mapping, not RBI's.",
+                            "A question that matches more than 3 documents by title words gets no \"our mapping\" link, because that is too vague to show.",
+                            "A paragraph number we don't hold leaves a link to the document as a whole, which says so."));
         }
     }
 }

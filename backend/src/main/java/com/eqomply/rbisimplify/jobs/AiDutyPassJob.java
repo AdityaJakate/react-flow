@@ -38,6 +38,12 @@ public class AiDutyPassJob implements ScheduledJob {
                 + "word for word from RBI's text, and what kind of duty it is. Up to " + count(props.getDutyPassMaxDocuments(), "document")
                 + " a run; the next run carries on.";
     }
+    @Override public List<String> inputs() {
+        return List.of("AI duties that the rules left undated or could only sort as process", "RBI's text of the paragraphs each one cites");
+    }
+    @Override public List<String> outputs() {
+        return List.of("Due rules whose wording is found word for word in RBI's text", "Duty types and functions");
+    }
     /** No schedule: Spring's "disabled" cron. */
     @Override public String cron() { return Scheduled.CRON_DISABLED; }
     @Override public boolean scheduled() { return false; }

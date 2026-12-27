@@ -1,5 +1,9 @@
 package com.eqomply.rbisimplify.ingest.rbi;
 
+import com.eqomply.rbisimplify.howitworks.PartDescription;
+import org.springframework.core.annotation.Order;
+import org.springframework.stereotype.Component;
+
 import java.util.ArrayList;
 import java.util.LinkedHashMap;
 import java.util.LinkedHashSet;
@@ -154,5 +158,26 @@ public final class RbiTextFacts {
         if (s.length() <= max) return s;
         int cut = s.lastIndexOf(' ', max);
         return s.substring(0, cut < 0 ? max : cut) + " …";
+    }
+
+    /** What the admin's How it works page says about this class. Keep it true when the rules above change. */
+    @Component
+    @Order(15)
+    public static final class Description extends PartDescription {
+        public Description() {
+            super("rbi-text-facts", "Who it covers and when it starts",
+                    "Read RBI's pages, for documents whose cover is still \"pending\".",
+                    List.of(
+                            "Who it covers: the first sentence in a paragraph headed \"Applicability\", or one that says \"shall apply to\". Without one, the line saying who the document is addressed to.",
+                            "The entity types named in that sentence become the document's rule, with the sentence quoted as the reason.",
+                            "Words in brackets, and words after \"other than\", \"excluding\", \"except\" or \"but not\", are left out before the types are read, because they name the entities left out.",
+                            "When it starts: the first sentence that says \"come into effect\", \"come into force\", \"effective from\", \"with immediate effect\" or \"take effect\". Its first date is when the document comes into force, except for drafts.",
+                            "The summary lines quote RBI's own sentences. The only words added are short labels such as \"Who it covers\"."),
+                    List.of(
+                            "Entity types are found by their names and short forms only. A sentence that describes who it covers in other words gives no rule, and the cover stays pending for an editor.",
+                            "Housing finance companies are read as NBFCs, and payment system operators as payment aggregators.",
+                            "Only the first such sentence is read. A later paragraph that widens or narrows who it covers is not.",
+                            "A start date written in a way the date reader doesn't know leaves the document coming into force on its issue date."));
+        }
     }
 }

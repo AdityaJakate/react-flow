@@ -1,5 +1,9 @@
 package com.eqomply.rbisimplify.obligation;
 
+import com.eqomply.rbisimplify.howitworks.PartDescription;
+import org.springframework.core.annotation.Order;
+import org.springframework.stereotype.Component;
+
 import java.util.ArrayList;
 import java.util.List;
 import java.util.regex.Pattern;
@@ -84,5 +88,27 @@ public final class QuoteVerifier {
             from = at + piece.length();
         }
         return true;
+    }
+
+    /** What the admin's How it works page says about this class. Keep it true when the rules above change. */
+    @Component
+    @Order(35)
+    public static final class Description extends PartDescription {
+        public Description() {
+            super("quote-verifier", "Quote check",
+                    "The morning trust check, Simplify with AI and the AI due date pass.",
+                    List.of(
+                            "A quote counts as RBI's words only when it is found in the text of the paragraphs it cites.",
+                            "Spacing, curly quote marks, dashes and \"…\" are made uniform first, and quote marks or \"…\" at either end are dropped.",
+                            "Words left out with \"…\" are allowed, as long as every piece appears in the cited text in the same order.",
+                            "At least one piece must be 4 characters or longer, because shorter ones are too common to prove anything.",
+                            "A paragraph number at the start of the quote, such as \"(a)\" or \"5.\", may be left out.",
+                            "A due wording such as \"Within 14 days\" is checked the same way, ignoring capital letters."),
+                    List.of(
+                            "A quote whose cited paragraphs aren't stored yet can't be checked. It is kept but not shown, and checked again each morning.",
+                            "It checks that the words are RBI's, not that they support the duty.",
+                            "A quote that cites the wrong paragraph fails, even when the words are elsewhere in the document.",
+                            "A quote that isn't found is removed, not corrected."));
+        }
     }
 }

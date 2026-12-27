@@ -1,4 +1,5 @@
 import { request } from '../../api/client';
+import { savedEntityType } from '../profile/profile';
 
 export type ClickAction = 'OPEN_DOCUMENT' | 'OPEN_TAB' | 'OPEN_RBI';
 
@@ -21,9 +22,13 @@ function firstOpenToday(code: string): boolean {
   }
 }
 
-/** Adds one to the editors' totals. Nothing about the visitor is sent. */
+/**
+ * Adds one to the editors' totals. Nothing that identifies the visitor is sent: only the entity type they picked on
+ * this site, if any, so editors can see what each kind of reader reads.
+ */
 export function countClick(action: ClickAction, documentCode: string, tab?: string): void {
   const firstToday = action === 'OPEN_DOCUMENT' && firstOpenToday(documentCode);
-  request('/api/activity', { method: 'POST', body: JSON.stringify({ action, documentCode, tab, firstToday }), keepalive: true })
+  const entityType = savedEntityType();
+  request('/api/activity', { method: 'POST', body: JSON.stringify({ action, documentCode, tab, firstToday, entityType }), keepalive: true })
     .catch(() => { /* A missed count must never disturb someone reading. */ });
 }

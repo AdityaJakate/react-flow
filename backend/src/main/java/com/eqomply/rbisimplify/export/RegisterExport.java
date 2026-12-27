@@ -8,6 +8,7 @@ import com.eqomply.rbisimplify.document.Dtos.TakesEffectEvent;
 import com.eqomply.rbisimplify.document.Dtos.View;
 import com.eqomply.rbisimplify.document.TextReadDates;
 import com.eqomply.rbisimplify.document.ViewService;
+import com.eqomply.rbisimplify.entitytype.EntityTypeRepository;
 import com.eqomply.rbisimplify.obligation.ObligationRepository;
 import com.eqomply.rbisimplify.obligation.SourceTag;
 import com.eqomply.rbisimplify.obligation.RecentGateState;
@@ -62,7 +63,7 @@ public class RegisterExport {
     RegisterSnapshot snapshot(Map<String, Object> profile, ExportScope scope, boolean includeUncheckedAi) {
         View view = views.view(scope == ExportScope.MINE ? profile : Map.of());
         if (scope == ExportScope.MINE && view.entityTypeName() == null)
-            throw new IllegalArgumentException("No entity type has the code " + view.entityType() + ".");
+            throw EntityTypeRepository.unknownCode(view.entityType());
         List<ObligationView> rows = view.obligations().stream()
                 .filter(o -> includeUncheckedAi || !aiUnchecked(o.sourceTag().kind())).toList();
         Map<String, DocumentSummary> docs = view.documents().stream()

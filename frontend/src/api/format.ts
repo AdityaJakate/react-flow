@@ -26,6 +26,9 @@ export function fmtDateTime(iso?: string, { year = true }: { year?: boolean } = 
 
 const plural = (n: number, unit: string) => `${n} ${unit}${n === 1 ? '' : 's'}`;
 
+/** "1 report", "1,032 reports": the number with the word that fits it. */
+export const countOf = (n: number, one: string, many: string) => `${n.toLocaleString('en-IN')} ${n === 1 ? one : many}`;
+
 /** "in 4 hours", "5 minutes ago", "in under a minute". Rounds to the nearest whole unit. */
 export function fmtFromNow(iso: string, now = new Date()): string {
   const ms = new Date(iso).getTime() - now.getTime();

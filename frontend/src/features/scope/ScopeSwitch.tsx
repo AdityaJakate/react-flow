@@ -14,7 +14,8 @@ export function ScopeSwitch() {
   if (!hasProfile || !SCOPED_PATHS.includes(pathname)) return null;
   return (
     <div className="scope-switch">
-      <Segmented label="Show" showLabel options={OPTIONS} value={scope} onChange={setScope} />
+      {/* No visible label: the two options say what they are. Screen readers still hear the group's name. */}
+      <Segmented label="Which to show" options={OPTIONS} value={scope} onChange={setScope} />
     </div>
   );
 }
