@@ -12,6 +12,7 @@ import { WhoItCoversFact } from '../components/WhoItCovers';
 import { Button, Card, DataTable, EmptyState, ErrorState, LinkButton, Loading, PageHeader, Segmented, SidePanel, TextButton, Toggle, type Column } from '../components/ui';
 import { useDigestAvailability } from '../features/digest/useDigest';
 import { ExportMenu } from '../features/export/ExportMenu';
+import { RegisterFollowRow } from '../features/following/RegisterFollowRow';
 import { RegisterSubnav } from '../features/register/RegisterSubnav';
 import { ReportForm } from '../features/reports/ReportForm';
 import { DUE_FILTERS, countLine, useRegisterFilters, type DueFilter } from '../features/register/filters';
@@ -26,6 +27,7 @@ export function ObligationsPage() {
   const view = useScopedView();
   const [pick, setPick] = useState<Obligation>();
   const [showEvents, setShowEvents] = useState(false);
+  const [searched, setSearched] = useState('');
   const all = view.data?.obligations ?? EMPTY;
   const register = useRegisterFilters(all);
   const ai = useUncheckedAiFilter(register.shown);
@@ -74,7 +76,7 @@ export function ObligationsPage() {
       <Card padded={false}>
         <DataTable rows={ai.shown} columns={columns} rowKey={(o) => o.code} onRowClick={setPick} className="dt-register"
                    rowClassName={uncheckedAiClass} initialSort={{ key: 'due', dir: 'asc' }}
-                   searchText={obligationSearchText} searchPlaceholder="Search obligations"
+                   searchText={obligationSearchText} searchPlaceholder="Search obligations" onSearchChange={setSearched}
                    toolbar={<>
                      <Segmented label="Due" showLabel options={DUE_FILTERS} value={filters.due ?? 'all'}
                                 onChange={(v) => setFilter('due', v === 'all' ? undefined : (v as DueFilter))} />
@@ -93,6 +95,7 @@ export function ObligationsPage() {
                      {register.active && <TextButton onClick={register.clear}>Clear filters</TextButton>}
                    </>}
                    notice={<>
+                     <RegisterFollowRow dutyType={filters.type} who={filters.who} term={searched} />
                      <p className="small count-line" aria-live="polite">{countLine(register.shown.length, all.length)}</p>
                      {ai.unchecked > 0 && <UncheckedAiNote />}
                    </>}

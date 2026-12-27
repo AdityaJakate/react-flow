@@ -1,6 +1,6 @@
 import type {
-  CrosswalkResult, DigestAvailability, DigestConfirmResult, DocumentDetail, ErrorReportRequest, ImpactNote, Meta, Profile,
-  ReturnsResult, ReviewCoverage, SearchHit, SiteChange, View,
+  CrosswalkResult, DigestAvailability, DigestConfirmResult, DocumentDetail, EntityGroup, ErrorReportRequest, FaqSearchResult, ImpactNote,
+  Meta, PenaltiesResult, Profile, ReturnsResult, ReviewCoverage, SearchHit, SiteChange, View,
 } from './types';
 
 export class ApiError extends Error {
@@ -84,13 +84,27 @@ export async function download(path: string): Promise<DownloadedFile> {
 
 export const profileParam = (p?: Profile) => (p && p.entityType ? `profile=${encodeURIComponent(JSON.stringify(p))}` : '');
 
+/** A query string from the parts that have a value: `{ a: '1', b: undefined }` → "a=1". */
+export function query(parts: Record<string, string | undefined>): string {
+  return Object.entries(parts).filter(([, v]) => v).map(([k, v]) => `${k}=${encodeURIComponent(v!)}`).join('&');
+}
+
+const withQuery = (path: string, qs: string) => (qs ? `${path}?${qs}` : path);
+
+/** The returns calendar for the profile (every return with one when there is none). */
+export const returnsCalendarPath = (p?: Profile) => `/api/export/returns.ics${p?.entityType ? `?${profileParam(p)}` : ''}`;
+
+export type PenaltyFilter = { entityGroup?: EntityGroup; theme?: string };
+
 /** The most register changes the server returns in one reply (its limit is 200). */
 export const CHANGES_LIMIT = 200;
 
 export const api = {
   meta: () => request<Meta>('/api/meta'),
   view: (p?: Profile) => request<View>(`/api/view?${profileParam(p)}`),
-  document: (code: string, p?: Profile) => request<DocumentDetail>(`/api/documents/${encodeURIComponent(code)}?${profileParam(p)}`),
+  /** `asOn` (YYYY-MM-DD): work the document out as on that day; today when left out. */
+  document: (code: string, p?: Profile, asOn?: string) =>
+    request<DocumentDetail>(withQuery(`/api/documents/${encodeURIComponent(code)}`, [profileParam(p), query({ asOn })].filter(Boolean).join('&'))),
   /** Register changes after `since` (an instant), newest first, for the documents that apply to the profile (all without one). */
   changes: (since: string, p?: Profile, limit = CHANGES_LIMIT) => {
     const profile = profileParam(p);
@@ -108,5 +122,8 @@ export const api = {
   report: (r: ErrorReportRequest) => request<void>('/api/reports', { method: 'POST', body: JSON.stringify(r) }),
   crosswalk: (q: string, limit = 50) => request<CrosswalkResult>(`/api/crosswalk?q=${encodeURIComponent(q)}&limit=${limit}`),
   returns: (p?: Profile) => request<ReturnsResult>(`/api/returns?${profileParam(p)}`),
+  penalties: (f: PenaltyFilter = {}) => request<PenaltiesResult>(withQuery('/api/penalties', query(f))),
+  /** Searches RBI's FAQs. A blank `q` returns no questions. */
+  faqs: (q: string, limit = 20) => request<FaqSearchResult>(`/api/faqs?${query({ q, limit: String(limit) })}`),
   download,
 };

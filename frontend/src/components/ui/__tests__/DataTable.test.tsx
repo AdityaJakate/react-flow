@@ -66,3 +66,10 @@ describe('DataTable', () => {
     expect(screen.getByText('About these rows')).toBeInTheDocument();
   });
 });
+
+it('tells the page what is typed in the search box', () => {
+  const onSearchChange = vi.fn();
+  render(<DataTable rows={rows} columns={columns} rowKey={(r) => r.id} searchText={(r) => r.name} onSearchChange={onSearchChange} />);
+  fireEvent.change(screen.getByRole('textbox', { name: 'Search' }), { target: { value: 'Item 1' } });
+  expect(onSearchChange).toHaveBeenCalledWith('Item 1');
+});

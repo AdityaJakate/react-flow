@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { fmtDate } from '../api/format';
 import type { DocumentSummary } from '../api/types';
 import { matchRank } from '../components/AppliesBadge';
-import { AppliesBadge, RbiButton, TypeBadge } from '../components/DocBits';
+import { AppliesBadge, TypeBadge } from '../components/DocBits';
 import { STATUS_GROUPS, StatusBadge, statusGroup, statusNoteShown, statusRank, type StatusGroup } from '../components/StatusBadge';
 import { Card, DataTable, ErrorState, LinkButton, Loading, PageHeader, type Column } from '../components/ui';
 import { useView } from '../features/profile/useView';
@@ -36,8 +36,6 @@ export function DocumentsPage() {
       sortValue: (d) => `${statusRank(d.statusKind)}|${d.status}` },
     ...(hasProfile ? [{ key: 'applies', header: 'For you', width: '170px', render: (d: DocumentSummary) => <AppliesBadge doc={d} />,
       sortValue: matchRank }] : []),
-    { key: 'actions', header: '', width: '110px', align: 'right', render: (d) => (
-        <div className="cell-actions"><RbiButton url={d.sourceUrl} code={d.code} label="RBI" /></div>) },
   ], [hasProfile, link]);
 
   if (view.isLoading) return <Loading />;

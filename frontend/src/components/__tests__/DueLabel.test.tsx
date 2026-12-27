@@ -26,3 +26,8 @@ it('adds the date figures are measured at', () => {
   expect(screen.getByText('Every year')).toBeInTheDocument();
   expect(screen.getByText('Figures as on 31 March')).toBeInTheDocument();
 });
+
+it("uses the server's words for the rule when it sends them", () => {
+  render(<DueLabel rule={{ kind: 'recurring', frequency: 'quarterly' }} words="Every quarter, by the 15th of the month after each quarter" today={today} />);
+  expect(screen.getByText('Every quarter, by the 15th of the month after each quarter')).toBeInTheDocument();
+});

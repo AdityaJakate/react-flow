@@ -19,6 +19,7 @@ export function AdminLayout() {
       <nav className="subnav" aria-label="Editors">
         <NavLink to="/admin" end>Documents</NavLink>
         <NavLink to="/admin/review">Review duties</NavLink>
+        <NavLink to="/admin/returns">Returns due dates</NavLink>
         <NavLink to="/admin/inbox">RBI inbox</NavLink>
         <NavLink to="/admin/activity">What people read</NavLink>
       </nav>

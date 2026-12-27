@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { CHANGES_LIMIT } from '../../api/client';
 import { daysFromToday, fmtDate, fmtInstant, inDaysText, inLastDays, type DueWindow } from '../../api/format';
 import type { DocumentSummary, TakesEffectEvent } from '../../api/types';
-import { AppliesBadge, RbiButton, TypeBadge } from '../../components/DocBits';
+import { AppliesBadge, TypeBadge } from '../../components/DocBits';
 import { DutyTypeBadge, FunctionChips } from '../../components/DutyBadges';
 import { SourceTag } from '../../components/SourceTag';
 import { StatusBadge } from '../../components/StatusBadge';
@@ -234,7 +234,6 @@ export function WhatChangedSection({ docs, showApplies }: { docs: DocumentSummar
                     {d.line && <div className="row-line">{d.line}</div>}
                     {comment && <div className="row-meta"><span>{comment}</span></div>}
                   </div>
-                  <div className="row-actions"><RbiButton url={d.sourceUrl} code={d.code} /></div>
                 </li>
               );
             })}

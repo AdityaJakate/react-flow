@@ -1,5 +1,6 @@
 package com.eqomply.rbisimplify.document;
 
+import com.eqomply.rbisimplify.faq.FaqDtos;
 import com.fasterxml.jackson.databind.JsonNode;
 
 import java.math.BigDecimal;
@@ -62,8 +63,12 @@ public final class Dtos {
     /** A date when rules take effect: an obligation that only says "apply these from ...", or a document starting later. */
     public record TakesEffectEvent(String documentCode, String documentTitle, String obligationCode, String title, LocalDate on) {}
 
-    /** A consequence of not complying, as the document's own text states it, read by AI. */
-    public record PenaltyNote(String text, List<String> paras) {}
+    /**
+     * A consequence of not complying, as the document's own text states it, read by AI. {@code kind}: "direction_power"
+     * when the note only names the sections the document is issued under (shown as "What the text says", never as the
+     * penalty section), else "consequence".
+     */
+    public record PenaltyNote(String text, List<String> paras, String kind) {}
 
     public record PenaltyView(String code, LocalDate orderDate, LocalDate pressDate, String pressUrl, String entityName,
                               BigDecimal amountLakh, String finding, String documentCode, String documentTitle, String para,
@@ -74,21 +79,38 @@ public final class Dtos {
 
     public record VersionView(String label, String dated, String note, boolean current) {}
 
-    /** {@code notices}: the documents that change this paragraph, soonest first; null (left out) when there are none. */
+    /**
+     * {@code notices}: the documents that change this paragraph, soonest first; null (left out) when there are none.
+     * {@code inForceFrom}: the paragraph's own start, else its document's (null for drafts); {@code inForceOnDate}: that
+     * start is on or before the day the detail was worked out for (see {@link AsOnView}).
+     */
     public record ParagraphView(String no, String heading, String text, String plain, String note, JsonNode history,
-                                List<String> refs, String changeLabel, List<ParagraphNotice> notices) {}
+                                List<String> refs, String changeLabel, List<ParagraphNotice> notices,
+                                LocalDate inForceFrom, boolean inForceOnDate) {}
 
     /**
      * A document that changes a paragraph. {@code kind}: Changed, Inserted, Deleted or Repealed. {@code effectiveOn}: when
      * that change is in force, null when not known. {@code statusKind}: the changing document's computed status.
+     * {@code inForceOnDate}: {@code effectiveOn} is known and on or before the day worked out for.
      */
-    public record ParagraphNotice(String documentCode, String title, LocalDate effectiveOn, String statusKind, String kind) {}
+    public record ParagraphNotice(String documentCode, String title, LocalDate effectiveOn, String statusKind, String kind,
+                                  boolean inForceOnDate) {}
 
     public record ChapterView(String code, String name, String ruleLabel, List<ParagraphView> paragraphs) {}
 
-    /** {@code status} is the linked document's computed label, {@code statusKind} its {@link DocumentStatus} name. */
+    /**
+     * {@code status} is the linked document's computed label, {@code statusKind} its {@link DocumentStatus} name, both as on
+     * the day worked out for. {@code effectiveOn}: the linked document's own effective date.
+     */
     public record LinkView(String relation, String direction, String code, String type, String title, LocalDate issuedOn, String status,
-                           String statusKind) {}
+                           String statusKind, LocalDate effectiveOn) {}
+
+    /**
+     * The day a document's detail was worked out for, and the documents that change it, split by whether they were in
+     * force on that day (effective on or before it) or not yet (later, or no date, as for drafts).
+     */
+    public record AsOnView(LocalDate date, boolean isToday, String note, List<LinkView> amendmentsInForce,
+                           List<LinkView> amendmentsNotYet) {}
 
     public record ComparisonRowView(String para, String kind, String oldText, String newText, String note) {}
 
@@ -109,7 +131,7 @@ public final class Dtos {
                                  List<VersionView> versions, List<ChapterView> chapters, List<LinkView> links,
                                  ComparisonView comparison, List<ObligationView> obligations, List<PenaltyView> penalties,
                                  String whatChanged, List<PenaltyNote> penaltyNotes, String aiModel, List<ChangeView> changes,
-                                 LocalDate textReadOn) {}
+                                 LocalDate textReadOn, AsOnView asOn, FaqDtos.DocumentFaqs faqs) {}
 
     public record SearchHit(String documentCode, String documentTitle, String para, String heading, String snippet, double rank) {}
 }

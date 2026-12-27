@@ -10,7 +10,7 @@ import { Icon, LiveRegionProvider, type IconName } from '../ui';
 
 /** `also`: pages without a rail item of their own that light this one up. */
 const NAV: { to: string; label: string; icon: IconName; also?: string[] }[] = [
-  { to: '/overview', label: 'Overview', icon: 'home' },
+  { to: '/overview', label: 'Overview', icon: 'home', also: ['/following'] },
   { to: '/documents', label: 'Documents', icon: 'docs', also: ['/crosswalk'] },
   { to: '/obligations', label: 'Obligations', icon: 'check', also: ['/returns'] },
   { to: '/penalties', label: 'Penalties', icon: 'scale' },

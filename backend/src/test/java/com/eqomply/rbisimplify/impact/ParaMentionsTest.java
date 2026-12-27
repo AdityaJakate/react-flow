@@ -55,6 +55,14 @@ class ParaMentionsTest {
         assertThat(ParaMentions.covers(label, no)).isEqualTo(expected);
     }
 
+    @org.junit.jupiter.params.ParameterizedTest(name = "{0} covers all of {1}: {2}")
+    @org.junit.jupiter.params.provider.CsvSource(delimiter = '|', value = {
+            "41|41|true", "41|41(1)|true", "41(1)|41|false", "41(1)|41(1)(a)|true", "40 to 45|41(2)|true",
+            "4(ix), 9|9|true", "4(ix), 9|4|false", "101A to 101ZA|101C|true"})
+    void aLabelCoversAWholeParagraphOnlyWhenItNamesItOrWhatItSitsIn(String label, String no, boolean expected) {
+        assertThat(ParaMentions.coversWhole(label, no)).isEqualTo(expected);
+    }
+
     @Test
     void citationsNeedTheWordParagraph() {
         String nt13539 = "Paragraphs 12, 24 and 31 are replaced, paragraph 15(4) and paragraphs 25, 26 and 30 are deleted.";

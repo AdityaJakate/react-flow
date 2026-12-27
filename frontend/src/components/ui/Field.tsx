@@ -1,4 +1,4 @@
-import { forwardRef, useId, type InputHTMLAttributes, type ReactNode, type TextareaHTMLAttributes } from 'react';
+import { forwardRef, useId, type InputHTMLAttributes, type ReactNode, type SelectHTMLAttributes, type TextareaHTMLAttributes } from 'react';
 
 type FieldBits = {
   label: ReactNode;
@@ -50,6 +50,17 @@ export const TextAreaField = forwardRef<HTMLTextAreaElement, FieldBits & Omit<Te
     return (
       <FieldShell label={label} help={help} error={error} after={after} className={className} ids={ids}>
         <textarea ref={ref} id={ids.input} {...area} aria-invalid={error ? true : undefined} aria-describedby={describedBy} />
+      </FieldShell>
+    );
+  });
+
+/** A labelled select whose help and error are read out with it. The options are its children. */
+export const SelectField = forwardRef<HTMLSelectElement, FieldBits & Omit<SelectHTMLAttributes<HTMLSelectElement>, 'className'>>(
+  function SelectField({ label, help, error, after, className, children, ...select }, ref) {
+    const { ids, describedBy } = useDescribedBy(help, error, after);
+    return (
+      <FieldShell label={label} help={help} error={error} after={after} className={className} ids={ids}>
+        <select ref={ref} id={ids.input} {...select} aria-invalid={error ? true : undefined} aria-describedby={describedBy}>{children}</select>
       </FieldShell>
     );
   });

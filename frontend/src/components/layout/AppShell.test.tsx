@@ -75,3 +75,8 @@ it('holds the one polite live region for the whole site', () => {
   open();
   expect(screen.getByTestId('live-region')).toHaveAttribute('aria-live', 'polite');
 });
+
+it('lights Overview on the Following page, which has no rail item of its own', async () => {
+  open(undefined, '/following');
+  expect(screen.getByRole('link', { name: 'Overview' })).toHaveClass('is-active');
+});

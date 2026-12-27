@@ -160,3 +160,51 @@ it('ends with the weekly email card where mail is set up', async () => {
   expect(card).toHaveAttribute('id', 'weekly-email');
   expect(within(card).getByText(/We keep only your email address and your answers \(NBFC, Middle Layer\)/)).toBeInTheDocument();
 });
+
+const follow = (items: object[]) => localStorage.setItem('rbi.following', JSON.stringify(items));
+
+it("shows nothing about following until something is followed", async () => {
+  open();
+  await screen.findByRole('region', { name: 'Since your last visit' });
+  expect(screen.queryByRole('region', { name: /You follow/ })).not.toBeInTheDocument();
+  expect(screen.queryByRole('link', { name: /Following \(/ })).not.toBeInTheDocument();
+});
+
+it('lists what changed for followed documents and themes since the last visit, with a way to manage them', async () => {
+  localStorage.setItem(LAST_VISIT_KEY, '2026-12-15T00:00:00Z');
+  follow([
+    { kind: 'doc', value: 'new-1', label: 'Gold Loan Directions', since: '2026-12-01T00:00:00Z' },
+    { kind: 'dutyType', value: 'return', label: 'Return duties', since: '2026-12-01T00:00:00Z' },
+    { kind: 'term', value: 'nothing here', label: '"nothing here"', since: '2026-12-01T00:00:00Z' },
+  ]);
+  vi.mocked(api.changes).mockResolvedValue([
+    { obligationCode: 'x', obligationTitle: 'Value the gold', kind: 'added', changedAt: '2026-12-26T08:00:00Z', documentCode: 'new-1', documentTitle: 'Gold Loan Directions' },
+    { obligationCode: 'o-soon', obligationTitle: 'File the monthly return', kind: 'changed', changedAt: '2026-12-22T08:00:00Z', documentCode: 'old-1', documentTitle: 'Old Directions' },
+  ]);
+  open();
+  const card = await screen.findByRole('region', { name: /You follow/ });
+  expect(await within(card).findByText('4 changes for 2 things you follow since 15 Dec 2026.')).toBeInTheDocument();
+  expect(within(card).getByRole('link', { name: 'Manage what you follow' })).toHaveAttribute('href', '/following');
+  expect(within(card).getByRole('heading', { name: 'Gold Loan Directions' })).toBeInTheDocument();
+  expect(within(card).getByRole('link', { name: 'Value the gold' })).toHaveAttribute('href', '/documents/new-1?tab=obligations#ob-x');
+  expect(within(card).getByText(/Amended 22 Dec 2026:/)).toBeInTheDocument();
+  expect(within(card).getAllByText('Matched on: duty type Return')).toHaveLength(2);
+  expect(within(card).queryByRole('heading', { name: '"nothing here"' })).not.toBeInTheDocument();
+  expect(screen.getByRole('link', { name: 'Following (3)' })).toHaveAttribute('href', '/following');
+  expect(api.changes).toHaveBeenCalledWith(expect.any(String));
+});
+
+it('says when nothing is new for what is followed', async () => {
+  localStorage.setItem(LAST_VISIT_KEY, '2026-12-15T00:00:00Z');
+  follow([{ kind: 'term', value: 'nothing here', label: '"nothing here"', since: '2026-12-01T00:00:00Z' }]);
+  open();
+  const card = await screen.findByRole('region', { name: /You follow/ });
+  expect(await within(card).findByText('Nothing new for what you follow since 15 Dec 2026.')).toBeInTheDocument();
+});
+
+it('lists what changed with the title as the only link, and no RBI button', async () => {
+  open();
+  const section = await screen.findByRole('region', { name: /What changed/ });
+  expect(within(section).queryByRole('link', { name: /RBI/ })).not.toBeInTheDocument();
+  for (const item of within(section).getAllByRole('listitem')) expect(within(item).getAllByRole('link')).toHaveLength(1);
+});

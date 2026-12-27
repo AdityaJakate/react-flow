@@ -13,7 +13,7 @@ import java.util.*;
  * The change notices on a document's stored paragraphs: which documents change, insert, delete or repeal each one.
  * A comparison row stored on the document gives the kind, tied to its changer as the impact note ties rows; a changer
  * whose own words cite the paragraph ("paragraph 12") gives "Changed" (or "Repealed"). One notice per changer and
- * paragraph, soonest first.
+ * paragraph, soonest first. A row that inserts or deletes only part of a stored paragraph gives that paragraph "Changed".
  */
 @Component
 public class ParagraphNotices {
@@ -59,6 +59,8 @@ public class ParagraphNotices {
         for (ComparisonRow r : rows) {
             NoticeKind kind = NoticeKind.ofRow(r.kind);
             if (kind == null || !ParaMentions.covers(r.para, paragraphNo)) continue;
+            // Inserting or deleting a sub-paragraph ("41(3)") changes paragraph 41; it neither starts nor ends it.
+            if (kind != NoticeKind.CHANGED && !ParaMentions.coversWhole(r.para, paragraphNo)) kind = NoticeKind.CHANGED;
             for (String owner : AmendmentReader.owners(r.para, words)) found.putIfAbsent(owner, kind);
         }
         words.forEach((code, text) -> {
@@ -70,6 +72,6 @@ public class ParagraphNotices {
 
     private static ParagraphNotice notice(Document changer, NoticeKind kind, Statuses status) {
         return new ParagraphNotice(changer.code, DtoMapper.shortTitle(changer), changer.effectiveOn,
-                status.of(changer).kind().name(), kind.label());
+                status.of(changer).kind().name(), kind.label(), InForceOn.on(changer.effectiveOn, status.today()));
     }
 }

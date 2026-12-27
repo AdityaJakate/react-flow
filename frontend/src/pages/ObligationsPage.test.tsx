@@ -180,3 +180,21 @@ it('says who a duty covers in the panel, and opens Report an error there', async
   expect(within(panel).getByLabelText("What's wrong")).toHaveFocus();
   expect(within(panel).getByText('About: Covered duty')).toBeInTheDocument();
 });
+
+it('offers to follow the duty type, Who and search set in the register', async () => {
+  open('/obligations?type=policy&who=board');
+  await screen.findByRole('button', { name: 'Undated duty' });
+  const row = screen.getByText('Follow:').parentElement!;
+  fireEvent.click(within(row).getByRole('button', { name: 'Policy duties' }));
+  expect(within(row).getByRole('button', { name: 'Policy duties' })).toHaveAttribute('aria-pressed', 'true');
+  expect(within(row).getByRole('button', { name: 'Board duties' })).toHaveAttribute('aria-pressed', 'false');
+  expect(JSON.parse(localStorage.getItem('rbi.following')!)[0]).toMatchObject({ kind: 'dutyType', value: 'policy', label: 'Policy duties' });
+  fireEvent.change(screen.getByRole('textbox', { name: 'Search obligations' }), { target: { value: 'outsourcing' } });
+  expect(await within(row).findByRole('button', { name: '"outsourcing"' })).toBeInTheDocument();
+});
+
+it('shows no follow row without a duty type, Who or search', async () => {
+  open();
+  await screen.findByRole('button', { name: 'Undated duty' });
+  expect(screen.queryByText('Follow:')).not.toBeInTheDocument();
+});
