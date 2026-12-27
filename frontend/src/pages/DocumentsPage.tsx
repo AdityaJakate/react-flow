@@ -5,7 +5,7 @@ import type { DocumentSummary } from '../api/types';
 import { matchRank } from '../components/AppliesBadge';
 import { AppliesBadge, RbiButton, TypeBadge } from '../components/DocBits';
 import { STATUS_GROUPS, StatusBadge, statusGroup, statusNoteShown, statusRank, type StatusGroup } from '../components/StatusBadge';
-import { Card, DataTable, ErrorState, Loading, PageHeader, type Column } from '../components/ui';
+import { Card, DataTable, ErrorState, LinkButton, Loading, PageHeader, type Column } from '../components/ui';
 import { useView } from '../features/profile/useView';
 import { useScope } from '../features/scope/scope';
 import { usePageTitle } from '../hooks/usePageTitle';
@@ -47,7 +47,8 @@ export function DocumentsPage() {
     <>
       <PageHeader title="Documents" subtitle={mine
         ? 'Master directions, amendments, circulars, drafts and withdrawn texts that apply to you, newest first.'
-        : 'Master directions, amendments, circulars, drafts and withdrawn texts, newest first.'} />
+        : 'Master directions, amendments, circulars, drafts and withdrawn texts, newest first.'}
+        actions={<LinkButton to="/crosswalk" icon="search">Where did a circular go?</LinkButton>} />
       <Card padded={false}>
         <DataTable rows={rows} columns={columns} rowKey={(d) => d.code} pageSize={10}
                    initialSort={{ key: 'issued', dir: 'desc' }}

@@ -18,6 +18,7 @@ export function AdminLayout() {
                   actions={<Button icon="logout" onClick={() => logout.mutate()}>Sign out</Button>} />
       <nav className="subnav" aria-label="Editors">
         <NavLink to="/admin" end>Documents</NavLink>
+        <NavLink to="/admin/review">Review duties</NavLink>
         <NavLink to="/admin/inbox">RBI inbox</NavLink>
         <NavLink to="/admin/activity">What people read</NavLink>
       </nav>

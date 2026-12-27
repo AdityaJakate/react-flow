@@ -1,5 +1,7 @@
 import { Fragment } from 'react';
+import { Link } from 'react-router-dom';
 import { Card, PageHeader } from '../components/ui';
+import { ReviewCoverageCard } from '../features/review/ReviewCoverage';
 import { usePageTitle } from '../hooks/usePageTitle';
 
 const TYPES: [string, string][] = [
@@ -35,6 +37,13 @@ export function HelpPage() {
         <p>When the rule doesn't match, the document shows as <strong>Not matched by your answers: check</strong>. An answer, or the rule, may be wrong, so check RBI's page if you are unsure. Your answers stay in this browser and are used only to work out what applies to you.</p>
         <p>We count how many times each document is opened. The count doesn't include who opened it.</p>
       </Card>
+      <div className="split">
+        <ReviewCoverageCard />
+        <Card title="Old circulars">
+          <p>RBI has withdrawn many old circulars and moved their rules into Master Directions. Look one up by its number or the words of its title to see where its rules are now.</p>
+          <p><Link to="/crosswalk">Where did this circular go?</Link></p>
+        </Card>
+      </div>
     </>
   );
 }

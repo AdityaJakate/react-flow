@@ -50,12 +50,14 @@ public final class Dtos {
      * {@code quote} is present only when it was found word for word in the cited paragraphs, and then
      * {@code quoteTag} is "RBI_TEXT". {@code live} is false when its document no longer applies or it was retired.
      * {@code dutyType}, {@code functions} and {@code classifiedBy} are database spellings ("board_approval", "itsc_ciso",
-     * "rules"); {@code penalisedTheme} is our mapping that RBI has penalised this theme.
+     * "rules"); {@code penalisedTheme} is our mapping that RBI has penalised this theme. {@code applicabilityFrom}:
+     * "inherited" (the document's rule) or "editor" (set for this duty by an editor).
      */
     public record ObligationView(String code, String documentCode, String documentTitle, String para, String title, String plain,
                                  String quote, List<String> steps, LocalDate dueOn, String source,
                                  boolean live, SourceTagView sourceTag, String quoteTag, DueRuleView due, Instant retiredAt,
-                                 String dutyType, List<String> functions, String classifiedBy, boolean penalisedTheme) {}
+                                 String dutyType, List<String> functions, String classifiedBy, boolean penalisedTheme,
+                                 String applicabilityFrom) {}
 
     /** A date when rules take effect: an obligation that only says "apply these from ...", or a document starting later. */
     public record TakesEffectEvent(String documentCode, String documentTitle, String obligationCode, String title, LocalDate on) {}

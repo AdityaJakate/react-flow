@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState, type ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 import type { DocumentSummary, MatchReason } from '../api/types';
 import { AppliesBadge, matchOf, matchRank, matchReasonText } from './AppliesBadge';
@@ -31,7 +31,7 @@ export function answerMatches(docs: DocumentSummary[]): DocumentSummary[] {
 }
 
 /** After saving the profile: which documents your answers matched, and why the others aren't. */
-export function AnswerMatches({ documents }: { documents: DocumentSummary[] }) {
+export function AnswerMatches({ documents, footer }: { documents: DocumentSummary[]; footer?: ReactNode }) {
   const [all, setAll] = useState(false);
   const rows = answerMatches(documents);
   return (
@@ -50,6 +50,7 @@ export function AnswerMatches({ documents }: { documents: DocumentSummary[] }) {
             ))}
           </ul>}
       {rows.length > FIRST && <p className="small"><TextButton onClick={() => setAll(!all)}>{all ? 'Show fewer' : `Show all ${rows.length}`}</TextButton></p>}
+      {footer}
     </Card>
   );
 }

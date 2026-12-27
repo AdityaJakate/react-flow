@@ -4,7 +4,10 @@ import com.eqomply.rbisimplify.common.DbValued;
 import com.eqomply.rbisimplify.document.Dtos.*;
 import com.eqomply.rbisimplify.match.DocumentMatch;
 import com.eqomply.rbisimplify.match.ProfileMatch;
+import com.eqomply.rbisimplify.obligation.DueFrequency;
+import com.eqomply.rbisimplify.obligation.DueKind;
 import com.eqomply.rbisimplify.obligation.DueRule;
+import com.eqomply.rbisimplify.obligation.DueRuleParser;
 import com.eqomply.rbisimplify.obligation.Obligation;
 import com.eqomply.rbisimplify.obligation.SourceTag;
 
@@ -54,7 +57,7 @@ public final class DtoMapper {
                 showQuote ? o.quote : null, o.steps, o.dueOn, o.source,
                 documentLive && !o.retired(), new SourceTagView(tag.kind().name(), tag.reviewedBy(), tag.reviewedAt()),
                 showQuote ? QUOTE_TAG_RBI_TEXT : null, due(o.dueRule()), o.retiredAt,
-                dbValue(o.dutyType), o.functions, dbValue(o.classifiedBy), o.penalisedTheme);
+                dbValue(o.dutyType), o.functions, dbValue(o.classifiedBy), o.penalisedTheme, dbValue(o.applicabilityFrom));
     }
 
     public static String dbValue(DbValued v) {
@@ -65,5 +68,28 @@ public final class DtoMapper {
         if (r == null) return null;
         return new DueRuleView(r.kind().dbValue(), r.frequency() == null ? null : r.frequency().dbValue(), r.withinDays(),
                 r.event(), r.dueOn(), r.effectiveFrom(), r.referenceDate(), r.text(), r.para());
+    }
+
+    /** The inverse of {@link #due}: a due rule back from its API form. */
+    public static DueRule rule(DueRuleView v) {
+        if (v == null) return null;
+        return new DueRule(DbValued.fromDb(DueKind.class, v.kind()), DbValued.fromDb(DueFrequency.class, v.frequency()),
+                v.withinDays(), v.event(), v.dueOn(), v.effectiveFrom(), v.referenceDate(), v.text(), v.para());
+    }
+
+    /** A source tag back from its API form. */
+    public static SourceTag tag(SourceTagView v) {
+        return new SourceTag(SourceTag.Kind.valueOf(v.kind()), v.reviewedBy(), v.reviewedAt());
+    }
+
+    /**
+     * The obligation's due rule, or one made from the older fields when it has none (undated at its first cited
+     * paragraph), as the frontend's dueRuleOf does.
+     */
+    public static DueRule dueRuleOf(ObligationView o) {
+        DueRule r = rule(o.due());
+        if (r != null) return r;
+        DueRule base = o.dueOn() != null ? DueRule.fixed(o.dueOn()) : DueRule.undated();
+        return base.withSource(null, DueRuleParser.firstPara(o.para()), null);
     }
 }

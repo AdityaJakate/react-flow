@@ -10,7 +10,10 @@ const KINDS: Partial<Record<ChangeKind, { label: string; tone: Tone; order: numb
   retired: { label: 'Retired', tone: 'neutral', order: 2 },
 };
 
-const FIELD_NAMES: Record<string, string> = { title: 'title', plain: 'plain words', quote: "RBI's text", para: 'paragraph', due: 'due rule' };
+const FIELD_NAMES: Record<string, string> = {
+  title: 'title', plain: 'plain words', quote: "RBI's text", para: 'paragraph', due: 'due rule',
+  dutyType: 'duty type', functions: 'who', applicability: 'who it covers',
+};
 
 /** What one change did, in plain words: "From 1 Apr 2027", "Changed: title, due rule", "No longer applies from 1 Apr 2027". */
 export function changeLine(c: Change): string {

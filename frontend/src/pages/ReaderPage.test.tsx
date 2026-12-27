@@ -223,3 +223,17 @@ it('names the tab after the document', async () => {
   await screen.findByRole('heading', { name: 'KYC Directions' });
   expect(document.title).toBe('KYC MD · RBI Simplify');
 });
+
+it('says who each duty covers and lets a reader report an error on it', async () => {
+  open(detail({ obligations: [
+    obligation({ code: 'e', title: 'Editor duty', applicabilityFrom: 'editor' }),
+    obligation({ code: 'i', title: 'Inherited duty', applicabilityFrom: 'inherited' }),
+  ] }), '/documents/md-1?tab=obligations');
+  const editor = (await screen.findByRole('heading', { name: 'Editor duty' })).closest('section')!;
+  expect(within(editor).getByText('Who it covers: set by an editor')).toBeInTheDocument();
+  const inherited = screen.getByRole('heading', { name: 'Inherited duty' }).closest('section')!;
+  expect(within(inherited).getByText('Who it covers: inherited from the document')).toBeInTheDocument();
+  fireEvent.click(within(inherited).getByRole('button', { name: /Report an error/ }));
+  expect(within(inherited).getByText('About: Inherited duty')).toBeInTheDocument();
+  expect(within(inherited).getByLabelText("What's wrong")).toHaveFocus();
+});

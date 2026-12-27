@@ -33,6 +33,8 @@ public class Obligation {
     @JdbcTypeCode(SqlTypes.JSON) public List<String> steps = new ArrayList<>();
     @Column(name = "due_on") public LocalDate dueOn;
     @JdbcTypeCode(SqlTypes.JSON) public JsonNode applicability;
+    /** Whether {@link #applicability} is the document's own rule or one an editor set for this duty. */
+    @Column(name = "applicability_from") public ApplicabilityFrom applicabilityFrom = ApplicabilityFrom.INHERITED;
     @Column(name = "sort_order") public int sortOrder;
     /** "editor" when a person wrote it, "ai" when the AI read it from the document's text. */
     public String source = SOURCE_EDITOR;
@@ -83,6 +85,12 @@ public class Obligation {
     }
 
     public boolean retired() { return retiredAt != null; }
+
+    /** An editor's rule for who this duty covers; null covers everyone its document covers. */
+    public void setApplicabilityByEditor(JsonNode rule) {
+        applicability = rule == null || rule.isNull() ? null : rule.deepCopy();
+        applicabilityFrom = ApplicabilityFrom.EDITOR;
+    }
 
     /** The duty type and functions, or null before the backfill has sorted this obligation. */
     public DutyClassification classification() {

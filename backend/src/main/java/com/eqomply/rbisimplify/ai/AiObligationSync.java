@@ -93,7 +93,8 @@ public class AiObligationSync {
         o.quoteVerified = QuoteVerifier.verify(duty.quote(), index.sourcesFor(duty.para())) == QuoteVerifier.Result.VERIFIED;
         o.steps = new ArrayList<>(DueRuleParser.takeDueStep(o.steps).otherSteps());
         o.applyDueRule(DueRuleParser.parse(duty.dueText(), duty.title(), duty.plain(), duty.para()));
-        o.applicability = d.applicability == null ? null : d.applicability.deepCopy();
+        // An editor's rule for who the duty covers stands until an editor changes it.
+        if (o.applicabilityFrom != ApplicabilityFrom.EDITOR) o.applicability = d.applicability == null ? null : d.applicability.deepCopy();
         o.sortOrder = 1000 + position;
         // An editor's sorting stands until an editor changes it.
         if (o.classifiedBy != ClassifiedBy.EDITOR) {

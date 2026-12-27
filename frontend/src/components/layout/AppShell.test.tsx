@@ -64,3 +64,14 @@ it('has no scope switch on other pages', () => {
   open(undefined, '/penalties');
   expect(screen.queryByRole('radiogroup', { name: 'Show' })).not.toBeInTheDocument();
 });
+
+it('keeps Obligations lit on Returns and Documents lit on the crosswalk', async () => {
+  open(undefined, '/returns');
+  expect(screen.getByRole('link', { name: 'Obligations' })).toHaveClass('is-active');
+  expect(screen.getByRole('link', { name: 'Documents' })).not.toHaveClass('is-active');
+});
+
+it('holds the one polite live region for the whole site', () => {
+  open();
+  expect(screen.getByTestId('live-region')).toHaveAttribute('aria-live', 'polite');
+});

@@ -29,6 +29,11 @@ public class TrustGate {
                           int undatedLive, double undatedPercent, double undatedTargetPercent, boolean undatedOnTarget,
                           Map<String, Integer> dueKindsLive, Optional<TrustBackfill.Report> lastBackfill) {}
 
+    /** The gate the weekly email waits for, from today's {@link #metrics()}. */
+    public GateState state() {
+        return GateState.of(metrics());
+    }
+
     public Metrics metrics() {
         List<ObligationView> register = views.view(Map.of()).obligations();
         int notLive = (int) register.stream().filter(o -> !o.live()).count();

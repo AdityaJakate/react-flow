@@ -21,6 +21,7 @@ function open(path = '/obligations') {
 }
 
 beforeEach(() => {
+  vi.spyOn(api, 'digest').mockResolvedValue({ available: false });
   vi.spyOn(api, 'view').mockResolvedValue({
     loaded: true, documents: [], penalties: [],
     obligations: [
@@ -146,4 +147,36 @@ it('asks for the whole register when the scope is All', async () => {
   open('/obligations?scope=all');
   await screen.findByText('AI duty');
   expect(api.view).toHaveBeenCalledWith(undefined);
+});
+
+it('offers the Export menu and the Returns list from the page', async () => {
+  open();
+  await screen.findByText('Dated duty');
+  expect(screen.getByRole('button', { name: 'Export' })).toHaveAttribute('aria-expanded', 'false');
+  expect(screen.getByRole('navigation', { name: 'Obligations' })).toBeInTheDocument();
+  expect(screen.getByRole('link', { name: 'Returns to RBI' })).toHaveAttribute('href', '/returns');
+});
+
+it("shows the register's gate line from GET /api/digest in the Export menu, even where mail isn't set up", async () => {
+  const line = 'This register is still being checked: 55.7% of duties have no due date yet.';
+  vi.mocked(api.digest).mockResolvedValue({ available: false, gate: { met: false, reasons: [], line } });
+  open();
+  await screen.findByText('Dated duty');
+  fireEvent.click(screen.getByRole('button', { name: 'Export' }));
+  expect(await within(screen.getByRole('group', { name: 'Export' })).findByText(line)).toHaveClass('banner');
+});
+
+it('says who a duty covers in the panel, and opens Report an error there', async () => {
+  vi.mocked(api.view).mockResolvedValue({ loaded: true, documents: [], penalties: [], events: [],
+    obligations: [obligation({ code: 'w', title: 'Covered duty', applicabilityFrom: 'inherited' })] });
+  open();
+  fireEvent.click(await screen.findByRole('button', { name: 'Covered duty' }));
+  const panel = screen.getByRole('dialog', { name: 'Covered duty' });
+  expect(within(panel).getByText('Inherited from the document')).toBeInTheDocument();
+  expect(within(panel).getByRole('link', { name: /See why/ })).toHaveAttribute('href', '/documents/md-1');
+  const report = within(panel).getByRole('button', { name: 'Report an error' });
+  fireEvent.click(report);
+  expect(report).toHaveAttribute('aria-expanded', 'true');
+  expect(within(panel).getByLabelText("What's wrong")).toHaveFocus();
+  expect(within(panel).getByText('About: Covered duty')).toBeInTheDocument();
 });

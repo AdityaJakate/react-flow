@@ -45,3 +45,9 @@ it('shows the first 20 and the rest on request', () => {
   fireEvent.click(screen.getByRole('button', { name: 'Show all 25' }));
   expect(list()).toHaveLength(25);
 });
+
+it('names an editor\'s new rule as who it covers', () => {
+  expect(changeLine({ obligationCode: 'o', obligationTitle: 'O', kind: 'changed', changedAt: '2026-12-26T08:00:00Z',
+    fields: { applicability: { old: 'null', new: '{"attr":"layer"}' }, dutyType: { old: 'process', new: 'return' } } }))
+    .toBe('Changed: who it covers, duty type');
+});

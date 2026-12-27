@@ -16,12 +16,14 @@ import { RegisterChanges } from '../components/RegisterChanges';
 import { SourceTag, UncheckedAiNote, summarySource } from '../components/SourceTag';
 import { StatusBadge, statusNoteShown } from '../components/StatusBadge';
 import { SupersessionTrail } from '../components/SupersessionTrail';
+import { WhoItCoversLine } from '../components/WhoItCovers';
 import { Badge, Card, EmptyState, ErrorState, Icon, LinkButton, Loading, TabPanel, Tabs } from '../components/ui';
 import { countClick } from '../features/activity/activity';
 import { useProfile } from '../features/profile/profile';
 import { FullText } from '../features/reader/FullText';
 import { LinkedDocuments } from '../features/reader/LinkedDocuments';
 import { PARA_PREFIX } from '../features/reader/reader';
+import { ReportErrorToggle } from '../features/reports/ReportError';
 import { useScope } from '../features/scope/scope';
 import { AllHiddenState, HiddenAiCount, HideUncheckedAiToggle, PrintedWithoutAiNote, uncheckedAiClass, useUncheckedAiFilter } from '../features/trust/uncheckedAi';
 import { shortenTitle, usePageTitle } from '../hooks/usePageTitle';
@@ -162,9 +164,11 @@ function ObligationCard({ o }: { o: Obligation }) {
         <PenalisedThemeBadge show={!!o.penalisedTheme} />
       </div>
       {o.dutyType && <p className="ob-sorted"><ClassifiedBy by={o.classifiedBy} /></p>}
+      <WhoItCoversLine from={o.applicabilityFrom} />
       {o.plain && <p>{o.plain}</p>}
       <RbiQuote quote={o.quote} para={o.para} verified={o.quoteTag === 'RBI_TEXT'} />
       {o.steps.length > 0 && <ol>{o.steps.map((s) => <li key={s}>{s}</li>)}</ol>}
+      <ReportErrorToggle obligation={o} />
     </Card>
   );
 }

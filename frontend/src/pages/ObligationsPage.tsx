@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { dueRuleOf, dueSortKey, dueText, firstPara, fmtDate } from '../api/format';
 import type { DutyFunction, DutyType, Obligation, TakesEffectEvent } from '../api/types';
@@ -8,10 +8,16 @@ import {
 } from '../components/DutyBadges';
 import { quoteHeading } from '../components/RbiQuote';
 import { SourceTag, sourceTagText, UncheckedAiNote } from '../components/SourceTag';
-import { Card, DataTable, EmptyState, ErrorState, LinkButton, Loading, PageHeader, Segmented, SidePanel, TextButton, Toggle, type Column } from '../components/ui';
+import { WhoItCoversFact } from '../components/WhoItCovers';
+import { Button, Card, DataTable, EmptyState, ErrorState, LinkButton, Loading, PageHeader, Segmented, SidePanel, TextButton, Toggle, type Column } from '../components/ui';
+import { useDigestAvailability } from '../features/digest/useDigest';
+import { ExportMenu } from '../features/export/ExportMenu';
+import { RegisterSubnav } from '../features/register/RegisterSubnav';
+import { ReportForm } from '../features/reports/ReportForm';
 import { DUE_FILTERS, countLine, useRegisterFilters, type DueFilter } from '../features/register/filters';
 import { useScope, useScopedView } from '../features/scope/scope';
 import { AllHiddenState, HiddenAiCount, HideUncheckedAiToggle, PrintedWithoutAiNote, uncheckedAiClass, useUncheckedAiFilter } from '../features/trust/uncheckedAi';
+import { useDisclosure } from '../hooks/useDisclosure';
 import { usePageTitle } from '../hooks/usePageTitle';
 
 export function ObligationsPage() {
@@ -24,6 +30,7 @@ export function ObligationsPage() {
   const register = useRegisterFilters(all);
   const ai = useUncheckedAiFilter(register.shown);
   const { filters, setFilter } = register;
+  const gate = useDigestAvailability().data?.gate;
 
   // Kept stable across renders so the table doesn't re-sort ~19k rows when the panel opens or a switch moves.
   const columns = useMemo<Column<Obligation>[]>(() => [
@@ -55,7 +62,9 @@ export function ObligationsPage() {
   return (
     <>
       <PageHeader title="Obligations"
-                  subtitle={mine ? 'What the documents that apply to you ask you to do.' : 'What the loaded documents ask regulated entities to do.'} />
+                  subtitle={mine ? 'What the documents that apply to you ask you to do.' : 'What the loaded documents ask regulated entities to do.'}
+                  actions={<ExportMenu obligations={all} hideUncheckedAi={ai.hide} gate={gate} filtered={register.active} />} />
+      <RegisterSubnav />
       <p className="note register-note">
         Shows duties from documents in force{mine ? ' for you' : ''}. Not shown: withdrawn, superseded and draft texts, and dates that only say when rules take effect.
         {events.length > 0 && <>{' '}<TextButton aria-expanded={showEvents} onClick={() => setShowEvents(!showEvents)}>
@@ -104,11 +113,16 @@ function ObligationPanel({ o, onClose }: { o?: Obligation; onClose: () => void }
   const para = firstPara(o?.para);
   const asWritten = rule?.text && rule.text !== dueText(rule) ? rule.text : undefined;
   const doc = o && `/documents/${encodeURIComponent(o.documentCode)}`;
+  const report = useDisclosure();
+  const { setOpen } = report;
+  // Each duty starts with the form shut.
+  useEffect(() => setOpen(false), [o?.code, setOpen]);
   return (
     <SidePanel open={!!o} title={o?.title ?? ''} onClose={onClose}
                actions={o && <>
                  {para && o.quote && <LinkButton to={link(`${doc}?tab=full#para-${encodeURIComponent(para)}`)} variant="primary" icon="docs">Open the paragraph</LinkButton>}
                  <LinkButton to={link(`${doc}?tab=obligations#ob-${encodeURIComponent(o.code)}`)} variant={para && o.quote ? 'secondary' : 'primary'} icon="eye">Open document</LinkButton>
+                 <Button icon="flag" {...report.triggerProps}>Report an error</Button>
                </>}>
       {o && rule && (
         <dl className="facts">
@@ -119,11 +133,13 @@ function ObligationPanel({ o, onClose }: { o?: Obligation; onClose: () => void }
           {o.penalisedTheme && <><dt>Penalties</dt><dd className="fact-line">
             <PenalisedThemeBadge /><Link to={link(`${doc}?tab=penalties`)}>See penalties on this document</Link></dd></>}
           <dt>From</dt><dd>{o.documentTitle}{o.para ? `, paragraph ${o.para}` : ''}</dd>
+          {o.applicabilityFrom && <><dt>Who it covers</dt><dd><WhoItCoversFact from={o.applicabilityFrom} documentLink={link(doc!)} /></dd></>}
           {o.plain && <><dt>In plain words</dt><dd>{o.plain}</dd></>}
           {o.quote && <><dt>{quoteHeading(o.para)}</dt><dd><blockquote>{o.quote}</blockquote></dd></>}
           {o.steps.length > 0 && <><dt>Steps</dt><dd><ol>{o.steps.map((s) => <li key={s}>{s}</li>)}</ol></dd></>}
         </dl>
       )}
+      {o && report.open && <ReportForm id={report.panelId} obligation={o} onCancel={() => report.close()} />}
     </SidePanel>
   );
 }

@@ -35,7 +35,7 @@ public class ObligationReviewService {
     public record ReviewRow(String code, String documentCode, String documentTitle, String para, String title, String source,
                             String reviewState, String reviewedBy, Instant reviewedAt, boolean quoteVerified, String dueKind,
                             String dutyType, List<String> functions, String classifiedBy, boolean penalisedTheme) {
-        static ReviewRow of(Obligation o) {
+        public static ReviewRow of(Obligation o) {
             return new ReviewRow(o.code, o.document.code, DtoMapper.shortTitle(o.document), o.para, o.title, o.source,
                     o.reviewState.dbValue(), o.reviewedBy, o.reviewedAt, o.quoteVerified, DtoMapper.dbValue(o.dueKind),
                     DtoMapper.dbValue(o.dutyType), o.functions, DtoMapper.dbValue(o.classifiedBy),
