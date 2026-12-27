@@ -14,6 +14,7 @@ import com.fasterxml.jackson.databind.node.ArrayNode;
 import com.fasterxml.jackson.databind.node.ObjectNode;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
+import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.context.event.ApplicationReadyEvent;
 import org.springframework.context.event.EventListener;
 import org.springframework.data.domain.PageRequest;
@@ -22,12 +23,6 @@ import org.springframework.scheduling.annotation.Scheduled;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.support.TransactionTemplate;
 
-import java.net.URI;
-import java.net.http.HttpClient;
-import java.net.http.HttpRequest;
-import java.net.http.HttpResponse;
-import java.nio.charset.StandardCharsets;
-import java.time.Duration;
 import java.time.Instant;
 import java.util.ArrayList;
 import java.util.LinkedHashMap;
@@ -56,13 +51,21 @@ public class RbiImportService {
     private final ObjectMapper json = new ObjectMapper();
     private final AtomicBoolean running = new AtomicBoolean();
     private volatile Map<String, Object> lastRun = Map.of();
-    private final HttpClient http = HttpClient.newBuilder().connectTimeout(Duration.ofSeconds(20))
-            .followRedirects(HttpClient.Redirect.NORMAL).build();
+    private final RbiPageFetcher fetcher;
+    private final List<RbiImportStep> steps;
 
+    /** Without extra steps, reading with its own fetcher: for tests that use only the store and address helpers. */
     public RbiImportService(DocumentRepository documents, DocumentLinkRepository links, RegulatorRepository regulators,
                             RbiImportProperties props, TransactionTemplate tx, JdbcTemplate jdbc) {
+        this(documents, links, regulators, props, tx, jdbc, new RbiPageFetcher(props), List.of());
+    }
+
+    @Autowired
+    public RbiImportService(DocumentRepository documents, DocumentLinkRepository links, RegulatorRepository regulators,
+                            RbiImportProperties props, TransactionTemplate tx, JdbcTemplate jdbc,
+                            RbiPageFetcher fetcher, List<RbiImportStep> steps) {
         this.documents = documents; this.links = links; this.regulators = regulators;
-        this.props = props; this.tx = tx; this.jdbc = jdbc;
+        this.props = props; this.tx = tx; this.jdbc = jdbc; this.fetcher = fetcher; this.steps = List.copyOf(steps);
     }
 
     @Scheduled(cron = "${app.rbi-import.cron:0 30 1 * * *}", zone = "Asia/Kolkata")
@@ -97,12 +100,27 @@ public class RbiImportService {
         } catch (Exception e) {
             log.warn("RBI import stopped: {}", e.toString());
             result.put("error", e.getMessage() == null ? e.getClass().getSimpleName() : e.getMessage());
+        }
+        try {
+            runSteps(result);
         } finally {
             result.put("finishedAt", Instant.now().toString());
             lastRun = result;
             running.set(false);
         }
         return result;
+    }
+
+    /** The extra steps after the document pass, each in turn; one that fails never stops the next. */
+    private void runSteps(Map<String, Object> result) {
+        for (RbiImportStep step : steps) {
+            try {
+                result.put(step.key(), step.run());
+            } catch (RuntimeException e) {
+                log.warn("RBI import step {} failed: {}", step.key(), e.toString());
+                result.put(step.key(), Map.of("error", e.getMessage() == null ? e.getClass().getSimpleName() : e.getMessage()));
+            }
+        }
     }
 
     public Map<String, Object> status() {
@@ -116,6 +134,7 @@ public class RbiImportService {
         s.put("documents", counts);
         s.put("nextNotificationId", cursor());
         s.put("lastRun", lastRun);
+        for (RbiImportStep step : steps) s.put(step.key(), step.status());
         return s;
     }
 
@@ -144,7 +163,7 @@ public class RbiImportService {
                     return r;
                 }
             }
-            Thread.sleep(props.getDelayMs());
+            fetcher.pause();
         }
         return counts(ids.size(), loaded, kept, empty, failed);
     }
@@ -164,7 +183,7 @@ public class RbiImportService {
         while (tried < maxPages && misses < props.getStopAfterMisses()) {
             String ext = Long.toString(id);
             if (documents.findByRegulatorAndExternalId(rbi, ext).isPresent()) { lastFound = id; misses = 0; id++; continue; }
-            String url = props.getBaseUrl() + "NotificationUser.aspx?Id=" + id + "&Mode=0";
+            String url = fetcher.pageUrl("NotificationUser.aspx?Id=" + id + "&Mode=0");
             tried++;
             try {
                 RbiPageParser.Page page = RbiPageParser.parse(fetch(url), url);
@@ -184,7 +203,7 @@ public class RbiImportService {
                 misses++;
             }
             id++;
-            Thread.sleep(props.getDelayMs());
+            fetcher.pause();
         }
         setCursor(lastFound + 1);
         return Map.of("tried", tried, "added", added, "nextId", lastFound + 1);
@@ -332,14 +351,7 @@ public class RbiImportService {
         return props.getBaseUrl() + "NotificationUser.aspx?Id=" + id + "&Mode=0";
     }
 
-    String fetch(String url) throws Exception {
-        if (!url.startsWith(props.getBaseUrl())) throw new IllegalArgumentException("Not a page under " + props.getBaseUrl() + ": " + url);
-        HttpRequest req = HttpRequest.newBuilder(URI.create(url)).timeout(Duration.ofSeconds(60))
-                .header("User-Agent", "rbi-simplify/0.1 (reads public RBI pages)").GET().build();
-        HttpResponse<byte[]> res = http.send(req, HttpResponse.BodyHandlers.ofByteArray());
-        if (res.statusCode() != 200) throw new IllegalStateException("HTTP " + res.statusCode() + " from " + url);
-        return new String(res.body(), StandardCharsets.UTF_8);
-    }
+    String fetch(String url) throws Exception { return fetcher.fetch(url); }
 
     private ObjectNode nobody() {
         ObjectNode rule = json.createObjectNode();

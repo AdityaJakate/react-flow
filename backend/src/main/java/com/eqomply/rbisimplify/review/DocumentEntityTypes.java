@@ -1,0 +1,21 @@
+package com.eqomply.rbisimplify.review;
+
+/**
+ * When a document counts for an entity type: its rule names the type under entityType ({"attr": "entityType",
+ * "is": "NBFC"} or "in": [...], anywhere in the rule). The same test as entity_type coverage (V39), as SQL to reuse.
+ */
+final class DocumentEntityTypes {
+    private DocumentEntityTypes() {}
+
+    /** A boolean SQL test on document alias {@code d}: does its rule name the type that {@code typeCode} (SQL) holds. */
+    static String namesType(String typeCode) {
+        return "jsonb_path_exists(d.applicability, '$.** ? (@.attr == \"entityType\" && (@.is == $c || @.in[*] == $c))', "
+                + "jsonb_build_object('c', " + typeCode + "))";
+    }
+
+    /** {@link #namesType} with one JDBC parameter: the type code. */
+    static final String NAMES_TYPE = namesType("?::text");
+
+    /** The obligations that count in the register: not retired and not a bare "rules take effect" line. */
+    static final String IN_REGISTER = "o.retired_at is null and o.due_kind is distinct from 'takes_effect'";
+}

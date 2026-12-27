@@ -1,13 +1,18 @@
 import { useEffect, useState } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import { useQuery } from '@tanstack/react-query';
 import { api } from '../api/client';
 import type { EntityType, Profile } from '../api/types';
 import { AnswerMatches } from '../components/AnswerMatches';
 import { CoverageLine } from '../components/CoverageLine';
+import { WEEKLY_EMAIL_ID } from '../features/digest/WeeklyEmailCard';
+import { useDigestAvailability } from '../features/digest/useDigest';
+import { ReviewCoverageLine } from '../features/review/ReviewCoverage';
+import { useReviewCoverage } from '../features/review/useReviewCoverage';
 import { Button, Card, DynamicForm, ErrorState, LinkButton, Loading, PageHeader, defaults, missingRequired, type FormValues } from '../components/ui';
 import { shareLink, useProfile } from '../features/profile/profile';
 import { useView } from '../features/profile/useView';
+import { usePageTitle } from '../hooks/usePageTitle';
 
 export const NOT_LOADED_NOTE = "Documents for this type aren't loaded yet. You'll see the full RBI list, each marked 'Not matched by your answers: check'.";
 
@@ -19,6 +24,7 @@ function savedAnswers(profile: Profile | undefined, type: EntityType): FormValue
 }
 
 export function SetupPage() {
+  usePageTitle('Your entity');
   const meta = useQuery({ queryKey: ['meta'], queryFn: api.meta, staleTime: 3600_000 });
   const { profile, setProfile } = useProfile();
   const [typeCode, setTypeCode] = useState<string | undefined>(profile?.entityType);
@@ -27,6 +33,7 @@ export function SetupPage() {
   const [saved, setSaved] = useState(false);
   const [copied, setCopied] = useState(false);
   const navigate = useNavigate();
+  const coverage = useReviewCoverage();
 
   useEffect(() => {
     if (type) setValues(defaults(type.attributeSchema, savedAnswers(profile, type)));
@@ -59,6 +66,7 @@ export function SetupPage() {
               <span className="type-name">{t.name}</span>
               <span className="type-desc">{t.description}</span>
               <CoverageLine type={t} />
+              <ReviewCoverageLine row={coverage.byType.get(t.code)} />
             </button>
           ))}
         </div>
@@ -89,5 +97,11 @@ function SavedMatches() {
   const view = useView();
   if (view.isLoading) return <Loading label="Matching your answers" />;
   if (view.error) return <ErrorState error={view.error} />;
-  return <AnswerMatches documents={view.data?.documents ?? []} />;
+  return <AnswerMatches documents={view.data?.documents ?? []} footer={<WeeklyEmailLink />} />;
+}
+
+/** Where the matches can come by email, when mail is set up here. */
+function WeeklyEmailLink() {
+  const digest = useDigestAvailability();
+  return digest.data?.available ? <p className="small"><Link to={`/overview#${WEEKLY_EMAIL_ID}`}>Get these by email weekly</Link></p> : null;
 }

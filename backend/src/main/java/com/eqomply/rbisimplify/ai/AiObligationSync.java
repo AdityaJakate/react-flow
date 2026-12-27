@@ -28,8 +28,11 @@ public class AiObligationSync {
         this.obligations = obligations; this.changeLog = changeLog; this.clock = clock;
     }
 
-    /** One duty from the AI, already checked to cite paragraphs that exist. {@code quote} is the cited paragraph's text. */
-    public record Duty(String title, String plain, String para, String quote, String priority, String dueText) {}
+    /**
+     * One duty from the AI, already checked to cite paragraphs that exist. {@code quote} is the cited paragraph's text;
+     * {@code dutyType} and {@code functions} are the AI's own sorting, kept only when every value is known.
+     */
+    public record Duty(String title, String plain, String para, String quote, String dueText, String dutyType, List<String> functions) {}
 
     /** How many obligations were added, changed, kept as they were and retired. */
     public record Result(int added, int changed, int unchanged, int retired) {}
@@ -88,11 +91,17 @@ public class AiObligationSync {
         o.plain = duty.plain();
         o.quote = duty.quote();
         o.quoteVerified = QuoteVerifier.verify(duty.quote(), index.sourcesFor(duty.para())) == QuoteVerifier.Result.VERIFIED;
-        o.priority = duty.priority();
         o.steps = new ArrayList<>(DueRuleParser.takeDueStep(o.steps).otherSteps());
         o.applyDueRule(DueRuleParser.parse(duty.dueText(), duty.title(), duty.plain(), duty.para()));
-        o.applicability = d.applicability == null ? null : d.applicability.deepCopy();
+        // An editor's rule for who the duty covers stands until an editor changes it.
+        if (o.applicabilityFrom != ApplicabilityFrom.EDITOR) o.applicability = d.applicability == null ? null : d.applicability.deepCopy();
         o.sortOrder = 1000 + position;
+        // An editor's sorting stands until an editor changes it.
+        if (o.classifiedBy != ClassifiedBy.EDITOR) {
+            DutyClassifier.Sorted sorted = DutyClassifier.sortAiDuty(duty.dutyType(), duty.functions(), duty.title(), duty.plain(),
+                    o.quoteVerified ? o.quote : null);
+            o.classify(sorted.classification(), sorted.by());
+        }
     }
 
     /** The highest n in "ai-<document>-n" ever used for this document, retired obligations included. */

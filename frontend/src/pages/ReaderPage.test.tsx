@@ -1,7 +1,7 @@
 import { fireEvent, render, screen, within } from '@testing-library/react';
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { MemoryRouter, Route, Routes } from 'react-router-dom';
-import { beforeEach, expect, it, vi } from 'vitest';
+import { afterEach, beforeEach, expect, it, vi } from 'vitest';
 import { api } from '../api/client';
 import type { DocumentDetail } from '../api/types';
 import { countClick } from '../features/activity/activity';
@@ -32,6 +32,7 @@ function open(d: DocumentDetail, path = '/documents/md-1') {
 }
 
 beforeEach(() => { vi.mocked(countClick).mockClear(); localStorage.clear(); });
+afterEach(() => { vi.restoreAllMocks(); Object.assign(navigator, { clipboard: undefined }); });
 
 it('counts one open, the tab pressed, and the way to RBI', async () => {
   open(detail());
@@ -98,4 +99,141 @@ it('says why a document may not apply, with the answers behind it', async () => 
   expect(screen.getByText('Not matched by your answers: check')).toHaveClass('badge-dashed');
   expect(screen.getByText('Layer: you answered Base Layer. The rule needs Upper Layer.')).toBeInTheDocument();
   expect(screen.queryByText(/doesn't apply/)).not.toBeInTheDocument();
+});
+
+const chapters = (): DocumentDetail['chapters'] => [
+  { code: 'c1', name: 'Chapter I', paragraphs: [{ no: '1', text: 'First text' }] },
+  { code: 'c2', name: 'Chapter II', paragraphs: [{ no: '11A', heading: 'Gold loans', text: 'Loan to value',
+    notices: [{ documentCode: 'amd-1', title: 'Gold Loan Amendment', effectiveOn: '2099-04-01', statusKind: 'IN_FORCE_FROM', kind: 'Changed' }] }] },
+  { code: 'c3', name: 'Chapter III', paragraphs: [{ no: '42', text: 'Closed text' }] },
+];
+
+it('opens the first chapter and the changed ones, with contents that mark changes', async () => {
+  open(detail({ chapters: chapters() }));
+  await screen.findByText('First text');
+  expect(screen.getByText('Loan to value')).toBeInTheDocument();
+  expect(screen.queryByText('Closed text')).not.toBeInTheDocument();
+  expect(screen.getByRole('button', { name: /Chapter III/ })).toHaveAttribute('aria-expanded', 'false');
+  const nav = screen.getAllByRole('navigation', { name: 'Contents' })[0];
+  expect(within(nav).getByRole('link', { name: 'Chapter II (has changes)' })).toBeInTheDocument();
+  expect(within(nav).getByRole('link', { name: 'Chapter I' })).toBeInTheDocument();
+
+  fireEvent.click(within(nav).getByRole('link', { name: 'Chapter III' }));
+  expect(screen.getByText('Closed text')).toBeInTheDocument();
+  expect(document.getElementById('chapter-c3')).toHaveFocus();
+
+  fireEvent.click(screen.getByRole('button', { name: 'Close all' }));
+  expect(screen.queryByText('First text')).not.toBeInTheDocument();
+  fireEvent.click(screen.getByRole('button', { name: 'Open all' }));
+  expect(screen.getByText('Closed text')).toBeInTheDocument();
+});
+
+it('opens the right chapters when moving between documents it already has', async () => {
+  const a = detail({ document: documentSummary({ code: 'md-1', title: 'Doc A' }), chapters: [
+    { code: 'a1', name: 'A one', paragraphs: [{ no: '1', text: 'A first', notices: [{ documentCode: 'amd-1', title: 'To B', statusKind: 'IN_FORCE', kind: 'Changed' }] }] },
+  ] });
+  const b = detail({ document: documentSummary({ code: 'amd-1', title: 'Doc B' }), chapters: [
+    { code: 'b1', name: 'B one', paragraphs: [{ no: '1', text: 'B first', notices: [{ documentCode: 'md-1', title: 'Back to A', statusKind: 'IN_FORCE', kind: 'Changed' }] }] },
+  ] });
+  open(a);
+  vi.mocked(api.document).mockImplementation(async (code) => (code === 'amd-1' ? b : a));
+  fireEvent.click(await screen.findByRole('link', { name: 'To B' }));
+  fireEvent.click(await screen.findByRole('link', { name: 'Back to A' }));
+  // Doc A comes from the cache straight away, with its own first chapter open.
+  expect(screen.getByText('A first')).toBeInTheDocument();
+});
+
+it('lands on the paragraph a link names: opens its chapter, focuses and marks it', async () => {
+  open(detail({ chapters: chapters() }), '/documents/md-1?tab=full#para-42');
+  const para = await screen.findByRole('article', { name: 'Paragraph 42' });
+  expect(para).toHaveFocus();
+  expect(para).toHaveClass('is-target');
+  fireEvent.blur(para, { relatedTarget: document.body });
+  expect(para).not.toHaveClass('is-target');
+});
+
+it('says when the paragraph a link names is not in the stored text', async () => {
+  open(detail({ chapters: chapters() }), '/documents/md-1?tab=full#para-99');
+  expect(await screen.findByText(/Paragraph 99 isn't in the stored text/)).toBeInTheDocument();
+  expect(screen.getByRole('link', { name: "Read it on RBI's website." })).toHaveAttribute('href', 'https://www.rbi.org.in/x');
+});
+
+it('gives each paragraph a link of its own, with a button that copies it', async () => {
+  const writeText = vi.fn().mockResolvedValue(undefined);
+  Object.assign(navigator, { clipboard: { writeText } });
+  open(detail({ chapters: chapters() }));
+  await screen.findByText('Loan to value');
+  expect(screen.getByRole('link', { name: '11A' })).toHaveAttribute('href', '/documents/md-1#para-11A');
+  fireEvent.click(screen.getByRole('button', { name: 'Copy link to paragraph 11A' }));
+  expect(await screen.findByRole('button', { name: 'Link copied to paragraph 11A' })).toHaveTextContent('Link copied');
+  expect(writeText).toHaveBeenCalledWith(`${window.location.origin}/documents/md-1?tab=full#para-11A`);
+  expect(screen.getByText('Link copied to paragraph 11A', { selector: '[aria-live]' })).toBeInTheDocument();
+});
+
+it('says what changes a paragraph, linking to the changing document', async () => {
+  open(detail({ chapters: chapters() }));
+  const notice = await screen.findByText(/Will change on 1 Apr 2099, by/);
+  expect(notice).toHaveTextContent('Will change on 1 Apr 2099, by Gold Loan Amendment.');
+  expect(within(notice).getByRole('link', { name: 'Gold Loan Amendment' })).toHaveAttribute('href', '/documents/amd-1');
+});
+
+it('shows more than three notices on request', async () => {
+  const n = (i: number) => ({ documentCode: `a${i}`, title: `Amendment ${i}`, effectiveOn: '2026-01-0' + i, statusKind: 'IN_FORCE' as const, kind: 'Changed' as const });
+  open(detail({ chapters: [{ code: 'c1', name: 'Chapter I', paragraphs: [{ no: '1', notices: [n(1), n(2), n(3), n(4), n(5)] }] }] }));
+  await screen.findByText('Amendment 1');
+  expect(screen.queryByText('Amendment 4')).not.toBeInTheDocument();
+  fireEvent.click(screen.getByRole('button', { name: '2 more changes' }));
+  expect(screen.getByText('Amendment 5')).toBeInTheDocument();
+});
+
+it('hides the Compare tab without a comparison, and falls back to the full text', async () => {
+  open(detail(), '/documents/md-1?tab=compare');
+  await screen.findByRole('heading', { name: 'KYC Directions' });
+  expect(screen.queryByRole('tab', { name: /Compare/ })).not.toBeInTheDocument();
+  expect(screen.getByRole('tab', { name: /Full document/ })).toHaveAttribute('aria-selected', 'true');
+});
+
+it('groups linked documents, with the title as the one link', async () => {
+  open(detail({ links: [
+    { relation: 'Changes', direction: 'out', code: 'md-9', type: 'Master Direction', title: 'Older Directions', issuedOn: '2020-01-01', status: 'Amended', statusKind: 'AMENDED' },
+    { relation: 'Repealed by', direction: 'in', code: 'n-2', type: 'Notification', title: 'Repealing Notice', issuedOn: '2026-12-01', status: 'In force', statusKind: 'IN_FORCE' },
+  ] }), '/documents/md-1?tab=linked');
+  const changes = (await screen.findByRole('heading', { name: 'What this document changes' })).closest('section')!;
+  expect(within(changes).getByRole('link', { name: 'Older Directions' })).toHaveAttribute('href', '/documents/md-9');
+  expect(within(changes).getByText('Issued 1 Jan 2020')).toBeInTheDocument();
+  expect(within(changes).queryByRole('link', { name: 'View' })).not.toBeInTheDocument();
+  const changedBy = screen.getByRole('heading', { name: 'What changes this document' }).closest('section')!;
+  expect(within(changedBy).getByText('Repealed by')).toBeInTheDocument();
+  expect(screen.queryByRole('radiogroup', { name: 'View' })).not.toBeInTheDocument();
+});
+
+it('shows duty type, who and penalised theme on obligation cards, and no priority', async () => {
+  open(detail({ obligations: [obligation({ code: 'o1', title: 'File the return', dutyType: 'return', functions: ['cco'], classifiedBy: 'editor', penalisedTheme: true })] }),
+       '/documents/md-1?tab=obligations');
+  const card = (await screen.findByRole('heading', { name: 'File the return' })).closest('section')!;
+  expect(within(card).getByText('Return')).toBeInTheDocument();
+  expect(within(card).getByText('Set by an editor')).toBeInTheDocument();
+  expect(within(card).getByText('Chief Compliance Officer')).toBeInTheDocument();
+  expect(within(card).getByText(/RBI has penalised this theme/)).toBeInTheDocument();
+  expect(within(card).queryByText('Medium')).not.toBeInTheDocument();
+});
+
+it('names the tab after the document', async () => {
+  open(detail({ document: documentSummary({ shortTitle: 'KYC MD' }) }));
+  await screen.findByRole('heading', { name: 'KYC Directions' });
+  expect(document.title).toBe('KYC MD · RBI Simplify');
+});
+
+it('says who each duty covers and lets a reader report an error on it', async () => {
+  open(detail({ obligations: [
+    obligation({ code: 'e', title: 'Editor duty', applicabilityFrom: 'editor' }),
+    obligation({ code: 'i', title: 'Inherited duty', applicabilityFrom: 'inherited' }),
+  ] }), '/documents/md-1?tab=obligations');
+  const editor = (await screen.findByRole('heading', { name: 'Editor duty' })).closest('section')!;
+  expect(within(editor).getByText('Who it covers: set by an editor')).toBeInTheDocument();
+  const inherited = screen.getByRole('heading', { name: 'Inherited duty' }).closest('section')!;
+  expect(within(inherited).getByText('Who it covers: inherited from the document')).toBeInTheDocument();
+  fireEvent.click(within(inherited).getByRole('button', { name: /Report an error/ }));
+  expect(within(inherited).getByText('About: Inherited duty')).toBeInTheDocument();
+  expect(within(inherited).getByLabelText("What's wrong")).toHaveFocus();
 });

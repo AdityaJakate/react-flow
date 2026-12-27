@@ -19,7 +19,8 @@ public final class Dtos {
     /**
      * {@code status} is the computed label ("In force from 1 Jan 2027"); {@code statusKind} its {@link DocumentStatus}
      * name; {@code statusNote} the editor's free-text note that used to be the status. {@code live} says whether the
-     * document's obligations count in the register.
+     * document's obligations count in the register. {@code addedAt}: when it was added here. {@code commentBy}: the
+     * comment deadline of a draft, when known.
      */
     public record DocumentSummary(String code, String type, String title, String shortTitle, String refNo, LocalDate issuedOn,
                                   String effective, String status, String addressee, String line, String sourceUrl,
@@ -27,7 +28,7 @@ public final class Dtos {
                                   String source, String sourceListUrl,
                                   String statusKind, String statusNote, LocalDate effectiveOn, LocalDate endedOn, DocRef endedBy,
                                   String endedNote, String endedSourceUrl, LocalDate updatedAsOn, boolean live,
-                                  String match, List<MatchReason> matchReasons) {}
+                                  String match, List<MatchReason> matchReasons, Instant addedAt, LocalDate commentBy) {}
 
     /**
      * One condition of an applicability rule, worded for readers: the setup question, the reader's answer and what the
@@ -48,10 +49,15 @@ public final class Dtos {
     /**
      * {@code quote} is present only when it was found word for word in the cited paragraphs, and then
      * {@code quoteTag} is "RBI_TEXT". {@code live} is false when its document no longer applies or it was retired.
+     * {@code dutyType}, {@code functions} and {@code classifiedBy} are database spellings ("board_approval", "itsc_ciso",
+     * "rules"); {@code penalisedTheme} is our mapping that RBI has penalised this theme. {@code applicabilityFrom}:
+     * "inherited" (the document's rule) or "editor" (set for this duty by an editor).
      */
     public record ObligationView(String code, String documentCode, String documentTitle, String para, String title, String plain,
-                                 String quote, List<String> steps, String priority, LocalDate dueOn, String source,
-                                 boolean live, SourceTagView sourceTag, String quoteTag, DueRuleView due, Instant retiredAt) {}
+                                 String quote, List<String> steps, LocalDate dueOn, String source,
+                                 boolean live, SourceTagView sourceTag, String quoteTag, DueRuleView due, Instant retiredAt,
+                                 String dutyType, List<String> functions, String classifiedBy, boolean penalisedTheme,
+                                 String applicabilityFrom) {}
 
     /** A date when rules take effect: an obligation that only says "apply these from ...", or a document starting later. */
     public record TakesEffectEvent(String documentCode, String documentTitle, String obligationCode, String title, LocalDate on) {}
@@ -68,8 +74,15 @@ public final class Dtos {
 
     public record VersionView(String label, String dated, String note, boolean current) {}
 
+    /** {@code notices}: the documents that change this paragraph, soonest first; null (left out) when there are none. */
     public record ParagraphView(String no, String heading, String text, String plain, String note, JsonNode history,
-                                List<String> refs, String changeLabel) {}
+                                List<String> refs, String changeLabel, List<ParagraphNotice> notices) {}
+
+    /**
+     * A document that changes a paragraph. {@code kind}: Changed, Inserted, Deleted or Repealed. {@code effectiveOn}: when
+     * that change is in force, null when not known. {@code statusKind}: the changing document's computed status.
+     */
+    public record ParagraphNotice(String documentCode, String title, LocalDate effectiveOn, String statusKind, String kind) {}
 
     public record ChapterView(String code, String name, String ruleLabel, List<ParagraphView> paragraphs) {}
 
@@ -87,6 +100,10 @@ public final class Dtos {
      */
     public record ChangeView(String obligationCode, String obligationTitle, String kind, LocalDate effectiveFrom,
                              Instant changedAt, JsonNode fields) {}
+
+    /** A register change from the site-wide feed: a {@link ChangeView} with the document that caused it (short title). */
+    public record SiteChangeView(String obligationCode, String obligationTitle, String kind, LocalDate effectiveFrom,
+                                 Instant changedAt, JsonNode fields, String documentCode, String documentTitle) {}
 
     public record DocumentDetail(DocumentSummary document, String preamble, List<String> summary, String summaryKind, List<String> todos,
                                  List<VersionView> versions, List<ChapterView> chapters, List<LinkView> links,

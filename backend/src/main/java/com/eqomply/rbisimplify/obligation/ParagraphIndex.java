@@ -11,15 +11,15 @@ public final class ParagraphIndex {
     /** One stored paragraph. */
     public record Para(String no, String chapterCode, String chapterName, String body) {}
 
-    private final Map<String, List<String>> byNo = new HashMap<>();
-    private final Map<String, List<String>> byChapter = new HashMap<>();
+    private final Map<String, List<Para>> byNo = new HashMap<>();
+    private final Map<String, List<Para>> byChapter = new HashMap<>();
     private final String preamble;
 
     public ParagraphIndex(Collection<Para> paragraphs, String preamble) {
         for (Para p : paragraphs) {
             if (!isRbiText(p.body())) continue;
-            byNo.computeIfAbsent(key(p.no()), k -> new ArrayList<>()).add(p.body());
-            for (String c : chapterKeys(p)) byChapter.computeIfAbsent(c, k -> new ArrayList<>()).add(p.body());
+            byNo.computeIfAbsent(key(p.no()), k -> new ArrayList<>()).add(p);
+            for (String c : chapterKeys(p)) byChapter.computeIfAbsent(c, k -> new ArrayList<>()).add(p);
         }
         this.preamble = isRbiText(preamble) ? preamble : null;
     }
@@ -37,13 +37,18 @@ public final class ParagraphIndex {
 
     /** The text of every paragraph the citation names; empty when none of them is stored. */
     public List<String> sourcesFor(String citation) {
-        List<String> out = new ArrayList<>();
+        return paragraphsFor(citation).stream().map(Para::body).toList();
+    }
+
+    /** The paragraphs a citation names, the preamble as a paragraph numbered "Intro"; empty when none is stored. */
+    public List<Para> paragraphsFor(String citation) {
+        List<Para> out = new ArrayList<>();
         if (citation == null) return out;
         for (String part : citation.split("[,;]| and ")) {
             String k = key(part);
             if (k.isEmpty()) continue;
             if (k.equals("intro") || k.equals("preamble")) {
-                if (preamble != null) out.add(preamble);
+                if (preamble != null) out.add(new Para("Intro", null, null, preamble));
             } else if (k.startsWith("ch ") || k.startsWith("chapter ")) {
                 out.addAll(byChapter.getOrDefault(k.substring(k.indexOf(' ') + 1).strip(), List.of()));
             } else {

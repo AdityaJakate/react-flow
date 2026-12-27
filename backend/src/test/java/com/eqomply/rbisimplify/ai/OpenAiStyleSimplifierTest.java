@@ -23,7 +23,7 @@ class OpenAiStyleSimplifierTest {
     static final String DOC = "Type: Circular\n<document_text>\n[Para 1]\nBanks shall report frauds within 14 days.\n</document_text>";
     static final String RESULT = """
             {"summary": ["Banks report frauds."], "whatChanged": "",
-             "obligations": [{"title": "Report frauds within 14 days", "plain": "Tell RBI.", "paragraphs": ["1"], "due": "within 14 days", "priority": "High", "extra": 1}],
+             "obligations": [{"title": "Report frauds within 14 days", "plain": "Tell RBI.", "paragraphs": ["1"], "due": "within 14 days", "dutyType": "return", "functions": ["cco"], "extra": 1}],
              "penalties": []}""";
 
     RestClient.Builder builder;
@@ -91,6 +91,8 @@ class OpenAiStyleSimplifierTest {
         assertEquals("Done", a.outcome());
         assertEquals(1, a.result().obligations().size());
         assertEquals("Report frauds within 14 days", a.result().obligations().get(0).title());
+        assertEquals("return", a.result().obligations().get(0).dutyType());
+        assertEquals(List.of("cco"), a.result().obligations().get(0).functions());
         assertEquals("deepseek-model", a.model());
         assertEquals(120, a.inputTokens());
         assertEquals(45, a.outputTokens());

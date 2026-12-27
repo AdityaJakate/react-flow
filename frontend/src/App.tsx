@@ -15,6 +15,10 @@ import { AdminDocumentEditPage } from './pages/admin/AdminDocumentEditPage';
 import { AdminDocumentsPage } from './pages/admin/AdminDocumentsPage';
 import { AdminInboxPage } from './pages/admin/AdminInboxPage';
 import { AdminLayout } from './pages/admin/AdminLayout';
+import { AdminReviewPage } from './pages/admin/AdminReviewPage';
+import { CrosswalkPage } from './pages/CrosswalkPage';
+import { DigestActionPage, DigestResultPage } from './pages/DigestPages';
+import { ReturnsPage } from './pages/ReturnsPage';
 
 function Home() {
   const { profile } = useProfile();
@@ -32,6 +36,12 @@ export function App() {
         <Route path="documents/:code" element={<ReaderPage />} />
         <Route path="documents/:code/impact" element={<ImpactNotePage />} />
         <Route path="obligations" element={<ObligationsPage />} />
+        <Route path="returns" element={<ReturnsPage />} />
+        <Route path="crosswalk" element={<CrosswalkPage />} />
+        <Route path="digest/confirm" element={<DigestActionPage action="confirm" />} />
+        <Route path="digest/stop" element={<DigestActionPage action="stop" />} />
+        <Route path="digest/confirmed" element={<DigestResultPage page="confirmed" />} />
+        <Route path="digest/stopped" element={<DigestResultPage page="stopped" />} />
         <Route path="penalties" element={<PenaltiesPage />} />
         <Route path="search" element={<SearchPage />} />
         <Route path="help" element={<HelpPage />} />
@@ -39,6 +49,7 @@ export function App() {
           <Route index element={<AdminDocumentsPage />} />
           <Route path="inbox" element={<AdminInboxPage />} />
           <Route path="activity" element={<AdminActivityPage />} />
+          <Route path="review" element={<AdminReviewPage />} />
           <Route path="documents/:code" element={<AdminDocumentEditPage />} />
         </Route>
         <Route path="*" element={<Navigate to="/" replace />} />

@@ -1,5 +1,8 @@
 import type { AttributeSchema, SchemaField } from '../../api/types';
 import { CheckChips, toOption } from './CheckChips';
+import { Segmented } from './Tabs';
+
+const YES_NO = [{ value: 'yes', label: 'Yes' }, { value: 'no', label: 'No' }];
 
 export type FormValues = Record<string, string | string[]>;
 
@@ -48,12 +51,7 @@ export function DynamicForm({ schema, values, onChange }: { schema: AttributeSch
             )}
             {f.type === 'text' && <input id={id} value={(val as string) ?? ''} onChange={(e) => set(f.key, e.target.value)} />}
             {f.type === 'yesno' && (
-              <div className="segmented" role="radiogroup" aria-label={f.label}>
-                {['yes', 'no'].map((v) => (
-                  <button key={v} type="button" role="radio" aria-checked={val === v} className={val === v ? 'is-active' : ''}
-                          onClick={() => set(f.key, v)}>{v === 'yes' ? 'Yes' : 'No'}</button>
-                ))}
-              </div>
+              <Segmented<string> label={f.label} options={YES_NO} value={(val as string) ?? ''} onChange={(v) => set(f.key, v)} />
             )}
             {f.help && <p className="field-help">{f.help}</p>}
           </div>

@@ -4,6 +4,7 @@ import { useQuery } from '@tanstack/react-query';
 import { adminApi, type ActivityReport, type DocumentClicks } from '../../api/admin';
 import { READER_TABS, TypeBadge } from '../../components/DocBits';
 import { Card, DataTable, EmptyState, ErrorState, Loading, Segmented, StatCard, type Column } from '../../components/ui';
+import { DigestAdminCard } from '../../features/digest/DigestAdminCard';
 
 const PERIODS = [
   { value: '1', label: 'Today' }, { value: '7', label: '1 week' }, { value: '30', label: '1 month' },
@@ -31,6 +32,7 @@ export function AdminActivityPage() {
       <Segmented label="Period" options={PERIODS} value={days} onChange={setDays} />
       {q.isLoading ? <Loading /> : q.error ? <ErrorState error={q.error} /> : <Report report={q.data!} />}
       <p className="muted small">A person is counted once per document per day on each browser. Editors' own clicks aren't counted. Tabs count presses only, and Full document opens by itself.</p>
+      <DigestAdminCard />
     </div>
   );
 }

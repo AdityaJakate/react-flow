@@ -13,10 +13,6 @@ export function TypeBadge({ type }: { type: string }) {
 
 export { AppliesBadge } from './AppliesBadge';
 
-export function ViewButton({ code }: { code: string }) {
-  return <LinkButton to={`/documents/${code}`} size="sm" variant="primary" icon="eye" aria-label="View document">View</LinkButton>;
-}
-
 export function RbiButton({ url, code, label = 'RBI website' }: { url?: string; code: string; label?: string }) {
   if (!url) return null;
   return <LinkButton to={url} size="sm" icon="external" onClick={() => countClick('OPEN_RBI', code)}>{label}</LinkButton>;

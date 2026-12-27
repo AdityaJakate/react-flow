@@ -24,6 +24,14 @@ public final class ProfileMatch {
         return engine.matches(rule, profile);
     }
 
+    /**
+     * Whether a document with this rule applies at all (applies or partly): its own rule alone decides, as in
+     * {@link DocumentMatcher}, so neither its chapters' nor its obligations' rules are needed.
+     */
+    public boolean applies(JsonNode documentRule) {
+        return engine.matches(documentRule, profile);
+    }
+
     /** @param obligationRules the rules of the document's current obligations */
     public DocumentMatch match(Document d, Collection<JsonNode> obligationRules) {
         return DocumentMatcher.match(engine, profile, d.applicability, chapterRules(d), obligationRules);

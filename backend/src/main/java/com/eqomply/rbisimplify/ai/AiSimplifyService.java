@@ -4,6 +4,7 @@ import com.eqomply.rbisimplify.document.Chapter;
 import com.eqomply.rbisimplify.document.Document;
 import com.eqomply.rbisimplify.document.DocumentRepository;
 import com.eqomply.rbisimplify.document.Paragraph;
+import com.eqomply.rbisimplify.obligation.ClassificationBackfill;
 import com.eqomply.rbisimplify.obligation.ParagraphIndex;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import com.fasterxml.jackson.databind.node.ArrayNode;
@@ -30,7 +31,6 @@ import java.util.concurrent.atomic.AtomicBoolean;
 @Service
 public class AiSimplifyService {
     private static final Logger log = LoggerFactory.getLogger(AiSimplifyService.class);
-    static final Set<String> PRIORITIES = Set.of("High", "Medium", "Low");
     static final int MAX_OBLIGATIONS = 25;
 
     static final String SYSTEM = """
@@ -55,14 +55,15 @@ public class AiSimplifyService {
     private final AiProperties props;
     private final TransactionTemplate tx;
     private final JdbcTemplate jdbc;
+    private final ClassificationBackfill classification;
     private final ObjectMapper json = new ObjectMapper();
     private final AtomicBoolean running = new AtomicBoolean();
     private volatile Map<String, Object> lastRun = Map.of();
 
     public AiSimplifyService(DocumentRepository documents, AiObligationSync sync, Simplifier simplifier,
-                             AiProperties props, TransactionTemplate tx, JdbcTemplate jdbc) {
+                             AiProperties props, TransactionTemplate tx, JdbcTemplate jdbc, ClassificationBackfill classification) {
         this.documents = documents; this.sync = sync; this.simplifier = simplifier;
-        this.props = props; this.tx = tx; this.jdbc = jdbc;
+        this.props = props; this.tx = tx; this.jdbc = jdbc; this.classification = classification;
     }
 
     @Scheduled(cron = "${app.ai.cron:0 30 3 * * *}", zone = "Asia/Kolkata")
@@ -111,6 +112,7 @@ public class AiSimplifyService {
             log.warn("AI simplification stopped: {}", e.toString());
             result.put("error", Objects.toString(e.getMessage(), e.getClass().getSimpleName()));
         } finally {
+            refreshPenalisedThemesAfter(outcomes);
             result.put("outcomes", outcomes);
             result.put("inputTokens", in);
             result.put("outputTokens", out);
@@ -119,6 +121,19 @@ public class AiSimplifyService {
             running.set(false);
         }
         return result;
+    }
+
+    /**
+     * New duties and penalty notes: mark the penalised themes now rather than at the next morning's backfill. Runs
+     * whether or not the run stopped early; a failure here is logged and never hides the run's own result.
+     */
+    private void refreshPenalisedThemesAfter(Map<String, Integer> outcomes) {
+        if (!outcomes.containsKey("Done")) return;
+        try {
+            classification.refreshPenalisedThemes();
+        } catch (RuntimeException e) {
+            log.warn("Penalised themes not refreshed after the AI run: {}", e.toString());
+        }
     }
 
     public Map<String, Object> status() {
@@ -199,8 +214,8 @@ public class AiSimplifyService {
             Paragraph first = byNo.get(ParagraphIndex.key(paras.get(0)));
             String quote = first != null ? trim(Objects.toString(first.body, "").strip(), 1500) : trim(d.preamble.strip(), 1500);
             duties.add(new AiObligationSync.Duty(trim(duty.title().strip(), 400), duty.plain() == null ? null : duty.plain().strip(),
-                    trim(String.join(", ", paras), 60), quote, PRIORITIES.contains(duty.priority()) ? duty.priority() : "Medium",
-                    duty.due() == null || duty.due().isBlank() ? null : duty.due().strip()));
+                    trim(String.join(", ", paras), 60), quote,
+                    duty.due() == null || duty.due().isBlank() ? null : duty.due().strip(), duty.dutyType(), duty.functions()));
         }
         AiObligationSync.Result synced = sync.sync(d, duties, ParagraphIndex.of(d));
         log.info("AI obligations for {}: {} added, {} changed, {} unchanged, {} retired", d.code, synced.added(), synced.changed(),

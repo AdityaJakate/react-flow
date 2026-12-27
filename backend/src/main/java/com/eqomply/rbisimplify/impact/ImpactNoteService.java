@@ -50,8 +50,8 @@ public class ImpactNoteService {
         List<ObligationChange> log = changes.findByDocumentNewestFirst(d);
         ObligationChanges changed = obligationChanges(log, status, reader);
         List<Obligation> scanned = union(current, changedObligations(log));
-        ImpactSignal board = signal(scanned, status, o -> ImpactSignals.boardApproval(texts(o)));
-        ImpactSignal reporting = signal(scanned, status, o -> ImpactSignals.reportingToRbi(texts(o)));
+        ImpactSignal board = signal(scanned, status, o -> DutyPhrases.boardApproval(texts(o)));
+        ImpactSignal reporting = signal(scanned, status, o -> DutyPhrases.reportingToRbi(texts(o)));
         Optional<RbiDepartments.Department> dept = RbiDepartments.fromRefNo(d.refNo);
 
         return new ImpactNote(DtoMapper.summary(d, status.of(d), reader, match),

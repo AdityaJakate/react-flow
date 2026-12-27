@@ -21,12 +21,13 @@ public class PublicController {
     private final JdbcTemplate jdbc;
     private final TextReadDates textReadDates;
     private final ImpactNoteService impactNotes;
+    private final ChangeFeed changeFeed;
 
     public PublicController(ViewService views, ProfileParser profiles, EntityTypeRepository entityTypes,
                             RegulatorRepository regulators, JdbcTemplate jdbc, TextReadDates textReadDates,
-                            ImpactNoteService impactNotes) {
+                            ImpactNoteService impactNotes, ChangeFeed changeFeed) {
         this.views = views; this.profiles = profiles; this.entityTypes = entityTypes; this.regulators = regulators; this.jdbc = jdbc;
-        this.textReadDates = textReadDates; this.impactNotes = impactNotes;
+        this.textReadDates = textReadDates; this.impactNotes = impactNotes; this.changeFeed = changeFeed;
     }
 
     /**
@@ -70,6 +71,17 @@ public class PublicController {
     @GetMapping("/documents/{code}/changes")
     public List<ChangeView> changes(@PathVariable String code) {
         return views.changes(code);
+    }
+
+    /**
+     * Register changes made after {@code since} (an ISO instant), newest first, at most {@code limit} (1 to 200), each
+     * with the document that caused it. With a profile, only obligations whose document applies to it.
+     */
+    @GetMapping("/changes")
+    public List<SiteChangeView> siteChanges(@RequestParam(required = false) String since,
+                                            @RequestParam(defaultValue = "" + ChangeFeed.DEFAULT_LIMIT) int limit,
+                                            @RequestParam(required = false) String profile) {
+        return changeFeed.since(since, limit, profiles.parse(profile));
     }
 
     /** A one-page draft on what this document changes, for the reader's answers. */
