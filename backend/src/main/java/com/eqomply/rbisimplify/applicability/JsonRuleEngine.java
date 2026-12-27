@@ -1,6 +1,8 @@
 package com.eqomply.rbisimplify.applicability;
 
+import com.eqomply.rbisimplify.howitworks.PartDescription;
 import com.fasterxml.jackson.databind.JsonNode;
+import org.springframework.core.annotation.Order;
 import org.springframework.stereotype.Component;
 
 import java.util.ArrayList;
@@ -146,5 +148,25 @@ public class JsonRuleEngine implements ApplicabilityEngine {
             throw new IllegalArgumentException("A condition needs is, in, notIn or has: " + rule);
         if ((rule.has("in") && !rule.get("in").isArray()) || (rule.has("notIn") && !rule.get("notIn").isArray()))
             throw new IllegalArgumentException("in and notIn need a list: " + rule);
+    }
+
+    /** What the admin's How it works page says about this class. Keep it true when the rules above change. */
+    @Component
+    @Order(60)
+    public static final class Description extends PartDescription {
+        public Description() {
+            super("json-rule-engine", "Who a document or duty covers",
+                    "Every reader page that says whether something applies to you, the register, downloads and the weekly email.",
+                    List.of(
+                            "A rule is a small JSON tree: \"all\" (every part matches), \"any\" (at least one matches) and \"not\".",
+                            "A condition names a profile answer (\"attr\") and asks \"is\", \"in\", \"notIn\", or \"has\" for answers that hold a list, such as activities.",
+                            "A document, chapter or duty with no rule covers everyone.",
+                            "Yes and no answers match \"yes\" and \"no\" as well as true and false.",
+                            "An editor's rule is checked before it is saved: every part must be one of these shapes."),
+                    List.of(
+                            "Answers are compared as exact text. There are no ranges, numbers or dates, so a size threshold has to be an answer option.",
+                            "A reader who hasn't answered a question doesn't match a condition on it, except \"notIn\", which they pass.",
+                            "The check before saving doesn't know which questions exist, so a misspelt answer name saves and then matches nobody."));
+        }
     }
 }

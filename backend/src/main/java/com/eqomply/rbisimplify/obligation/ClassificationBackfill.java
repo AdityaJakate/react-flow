@@ -29,13 +29,15 @@ import java.util.*;
 @Order(21)
 public class ClassificationBackfill implements ApplicationRunner {
     private static final Logger log = LoggerFactory.getLogger(ClassificationBackfill.class);
+    /** Each morning, after the trust backfill (app.classification.cron). A placeholder, so the admin's How it works page reads the same schedule. */
+    public static final String CRON = "${app.classification.cron:0 15 5 * * *}";
 
     private final JdbcTemplate jdbc;
     private final TransactionTemplate tx;
     private final ObjectMapper json;
     private final Clock clock;
     private final PendingRows rows;
-    @Value("${app.trust.backfill-enabled:true}") boolean enabled = true;
+    @Value(TrustBackfill.ENABLED) boolean enabled = true;
     private volatile Report lastRun;
 
     public ClassificationBackfill(JdbcTemplate jdbc, TransactionTemplate tx, ObjectMapper json, Clock clock) {
@@ -51,7 +53,7 @@ public class ClassificationBackfill implements ApplicationRunner {
         if (enabled) runNow();
     }
 
-    @Scheduled(cron = "${app.classification.cron:0 15 5 * * *}", zone = "Asia/Kolkata")
+    @Scheduled(cron = CRON, zone = "Asia/Kolkata")
     public void scheduled() {
         if (enabled) runNow();
     }

@@ -1,6 +1,9 @@
 package com.eqomply.rbisimplify.obligation;
 
 import com.eqomply.rbisimplify.common.RbiDates;
+import com.eqomply.rbisimplify.howitworks.PartDescription;
+import org.springframework.core.annotation.Order;
+import org.springframework.stereotype.Component;
 
 import java.time.LocalDate;
 import java.util.*;
@@ -240,5 +243,30 @@ public final class DueRuleParser {
 
     private static String trim(String s, int max) {
         return s == null || s.length() <= max ? s : s.substring(0, max);
+    }
+
+    /** What the admin's How it works page says about this class. Keep it true when the rules above change. */
+    @Component
+    @Order(40)
+    public static final class Description extends PartDescription {
+        public Description() {
+            super("due-rule-parser", "When a duty is due",
+                    "The morning trust check and Simplify with AI for every duty, and the due rule an editor sets for an RBI return.",
+                    List.of(
+                            "The due wording is read first, rule by rule, and the first rule that fits wins.",
+                            "\"By\", \"before\", \"not later than\" or \"on or before\" and a date: a fixed deadline.",
+                            "A date at the start, or after \"from\" or \"with effect from\": in force from that date. When the duty's title starts \"Apply the\" or \"Follow the\", it is only the day the rules take effect.",
+                            "\"Within 14 days of ...\", \"within a fortnight\", \"within two weeks\": due that many days after the event. \"Quarterly, within 15 days of quarter end\" is a recurring duty with that window.",
+                            "Daily, weekly, fortnightly, monthly, quarterly, half-yearly or annual wording, \"every Monday\", or \"every 3 years\": a recurring duty.",
+                            "\"Ongoing\", \"at all times\", \"continuously\": always in force.",
+                            "Wording about an event (\"upon\", \"before\", \"when\", \"as soon as\", \"each time\"), or a time span alone: due on an event, with no day count.",
+                            "When the due wording gives no date, the duty's title and then its plain explanation are read, with only the deadline, \"within\", frequency and \"at all times\" rules, because words like \"monthly\" can describe a thing there.",
+                            "\"As on March 31\" is kept as the reference date."),
+                    List.of(
+                            "\"Within\" counts only calendar days, weeks and fortnights. Working days, business days, months, years and hours are kept as words, with no day count.",
+                            "Only the first date in the wording is read.",
+                            "Dates must be written like \"1 Jan 2027\", \"April 1, 2027\" or \"2026-07-01\".",
+                            "Anything it can't read stays undated, never \"ongoing\"."));
+        }
     }
 }

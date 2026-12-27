@@ -54,18 +54,22 @@ public class ReviewQueue {
 
     public record ReviewQueuePage(List<ReviewItem> items, int page, int size, long total) {}
 
+    /** Which duties a page of the queue holds. */
+    public record Filter(String entityType, String document, boolean withReports) {}
+
     /**
-     * @param state      "unchecked" or "reviewed"
-     * @param entityType only duties of documents whose rule names this type; null for all
-     * @param document   only this document's duties; null for all
+     * @param state  "unchecked" or "reviewed"
+     * @param filter entityType: only duties of documents whose rule names this type; document: only this document's
+     *               duties; withReports: only duties readers sent at least one report about. Nulls and false for all.
+     *               total counts the duties that pass the filter.
      */
-    public ReviewQueuePage page(String state, String entityType, String document, int page, int size) {
+    public ReviewQueuePage page(String state, Filter filter, int page, int size) {
         ReviewState s = DbValued.fromDb(ReviewState.class, state == null ? ReviewState.UNCHECKED.dbValue() : state);
-        if (entityType != null && entityTypes.findByCode(entityType).isEmpty())
-            throw new IllegalArgumentException("No entity type has the code " + entityType + ".");
+        if (filter.entityType() != null && entityTypes.findByCode(filter.entityType()).isEmpty())
+            throw EntityTypeRepository.unknownCode(filter.entityType());
         int n = Math.max(1, Math.min(size, MAX_PAGE));
         int p = Math.max(0, page);
-        List<Long> ids = liveIds(s, entityType, document);
+        List<Long> ids = liveIds(s, filter);
         List<Long> slice = ids.stream().skip((long) p * n).limit(n).toList();
         return new ReviewQueuePage(items(slice), p, n, ids.size());
     }
@@ -76,15 +80,21 @@ public class ReviewQueue {
         return items(List.of(o.id)).get(0);
     }
 
-    /** Register duties in this state, newest documents first, then in register order; documents that are live today only. */
-    private List<Long> liveIds(ReviewState state, String entityType, String document) {
+    /**
+     * Register duties in this state, on documents that are live today only. To check: newest documents first, then in
+     * register order. Reviewed: the latest review first.
+     */
+    private List<Long> liveIds(ReviewState state, Filter filter) {
         StringBuilder sql = new StringBuilder("""
                 select o.id, o.document_id from obligation o join document d on d.id = o.document_id
                  where d.published and %s and o.review_state = ?""".formatted(DocumentEntityTypes.IN_REGISTER));
         List<Object> args = new ArrayList<>(List.of(state.dbValue()));
+        String document = filter.document();
         if (document != null && !document.isBlank()) { sql.append(" and d.code = ?"); args.add(document.strip()); }
-        if (entityType != null) { sql.append(" and ").append(DocumentEntityTypes.NAMES_TYPE); args.add(entityType); }
-        sql.append(" order by d.issued_on desc nulls last, d.id, o.sort_order, o.id");
+        if (filter.entityType() != null) { sql.append(" and ").append(DocumentEntityTypes.NAMES_TYPE); args.add(filter.entityType()); }
+        if (filter.withReports()) sql.append(" and exists (select 1 from error_report r where r.obligation_code = o.code)");
+        sql.append(state == ReviewState.REVIEWED ? " order by o.reviewed_at desc nulls last, o.id desc"
+                : " order by d.issued_on desc nulls last, d.id, o.sort_order, o.id");
         Map<Long, ComputedStatus> status = statuses.all().byId();
         List<Long> out = new ArrayList<>();
         jdbc.query(sql.toString(), rs -> {

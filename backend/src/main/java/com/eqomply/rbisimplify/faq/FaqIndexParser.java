@@ -1,9 +1,12 @@
 package com.eqomply.rbisimplify.faq;
 
 import com.eqomply.rbisimplify.common.RbiDates;
+import com.eqomply.rbisimplify.howitworks.PartDescription;
 import org.jsoup.Jsoup;
 import org.jsoup.nodes.Document;
 import org.jsoup.nodes.Element;
+import org.springframework.core.annotation.Order;
+import org.springframework.stereotype.Component;
 
 import java.time.LocalDate;
 import java.util.ArrayList;
@@ -65,5 +68,23 @@ public final class FaqIndexParser {
             if (after && !link.text().isBlank() && !FAQ_LINK.matcher(link.attr("href")).find()) return link.text().trim();
         }
         return null;
+    }
+
+    /** What the admin's How it works page says about this class. Keep it true when the rules above change. */
+    @Component
+    @Order(25)
+    public static final class Description extends PartDescription {
+        public Description() {
+            super("faq-index-parser", "RBI's list of FAQs",
+                    "Read RBI's pages: the FAQ step.",
+                    List.of(
+                            "Every link to an FAQ page (FAQDisplay.aspx?Id=...) is one FAQ. A date at the start of the link's text is the date RBI listed it.",
+                            "When the FAQ's own link holds only the date, the title is the next link in the same row.",
+                            "Its department is the nearest heading above it. An FAQ listed twice is kept once.",
+                            "The department links of the side menu are not FAQs and are left out."),
+                    List.of(
+                            "An FAQ with no title on its row is skipped.",
+                            "Only dates written like \"Nov 11, 2026\" are read as the date it was listed."));
+        }
     }
 }

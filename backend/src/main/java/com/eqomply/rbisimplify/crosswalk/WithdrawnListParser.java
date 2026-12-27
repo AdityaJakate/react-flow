@@ -1,9 +1,12 @@
 package com.eqomply.rbisimplify.crosswalk;
 
 import com.eqomply.rbisimplify.common.RbiDates;
+import com.eqomply.rbisimplify.howitworks.PartDescription;
 import org.jsoup.Jsoup;
 import org.jsoup.nodes.Document;
 import org.jsoup.nodes.Element;
+import org.springframework.core.annotation.Order;
+import org.springframework.stereotype.Component;
 
 import java.util.ArrayList;
 import java.util.EnumMap;
@@ -174,5 +177,24 @@ public final class WithdrawnListParser {
         if (text == null) return null;
         String t = text.replace('\u00a0', ' ').replaceAll("\\s+", " ").strip();
         return t.isEmpty() ? null : t;
+    }
+
+    /** What the admin's How it works page says about this class. Keep it true when the rules above change. */
+    @Component
+    @Order(20)
+    public static final class Description extends PartDescription {
+        public Description() {
+            super("withdrawn-list-parser", "RBI's list of withdrawn circulars",
+                    "Read RBI's pages: the withdrawn circulars step, which fills where old circulars went.",
+                    List.of(
+                            "Every table whose header row names a title (\"Circular Name/Title\" or \"Subject\") and a \"Date\" is read.",
+                            "Each column is found by its header, so a column that RBI adds or moves doesn't shift the others.",
+                            "A table belongs to the nearest heading before it that starts \"Circulars Withdrawn\". Without one, its columns tell which section it is.",
+                            "For each row it keeps the circular number, title, date, department and the row's first link, as the page shows them."),
+                    List.of(
+                            "A table without both a title column and a date column is skipped.",
+                            "A row with fewer cells than the header needs is skipped.",
+                            "The list says that a circular was withdrawn. It doesn't say which paragraph of which new Direction took its place."));
+        }
     }
 }

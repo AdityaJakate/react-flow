@@ -107,8 +107,7 @@ public class DigestSubscriptions {
             throw new IllegalArgumentException("These answers are too long to store.");
         JsonNode code = profile.get(ProfileQuestions.ENTITY_TYPE);
         if (code == null || !code.isTextual()) throw new IllegalArgumentException("Choose your entity type first.");
-        return entityTypes.findByCode(code.asText())
-                .orElseThrow(() -> new IllegalArgumentException("No entity type has the code " + code.asText() + "."));
+        return entityTypes.findByCode(code.asText()).orElseThrow(() -> EntityTypeRepository.unknownCode(code.asText()));
     }
 
     /**

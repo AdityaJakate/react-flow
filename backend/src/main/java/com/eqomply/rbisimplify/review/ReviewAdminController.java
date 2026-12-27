@@ -26,13 +26,16 @@ public class ReviewAdminController {
         this.queue = queue; this.applicability = applicability; this.coverage = coverage; this.reports = reports;
     }
 
+    /** withReports: only duties readers sent a report about, in either state; total counts those. */
     @GetMapping("/review/queue")
     public ReviewQueuePage queue(@RequestParam(defaultValue = "unchecked") String state,
                                  @RequestParam(required = false) String entityType, @RequestParam(required = false) String document,
+                                 @RequestParam(defaultValue = "false") boolean withReports,
                                  @RequestParam(defaultValue = "0") int page, @RequestParam(defaultValue = "20") int size) {
-        return queue.page(state, blankToNull(entityType), blankToNull(document), page, size);
+        return queue.page(state, new ReviewQueue.Filter(blankToNull(entityType), blankToNull(document), withReports), page, size);
     }
 
+    /** One duty as the review screen shows it, in any review state. */
     @GetMapping("/review/items/{code}")
     public ReviewItem item(@PathVariable String code) {
         return queue.item(code);
@@ -60,6 +63,7 @@ public class ReviewAdminController {
         return ResponseEntity.noContent().build();
     }
 
+    /** status: new, done or all. */
     @GetMapping("/reports")
     public ReportPage reports(@RequestParam(defaultValue = "new") String status, @RequestParam(defaultValue = "0") int page,
                               @RequestParam(defaultValue = "50") int size) {

@@ -2,6 +2,7 @@ package com.eqomply.rbisimplify.activity;
 
 import com.eqomply.rbisimplify.activity.ActivityDtos.ActivityReport;
 import com.eqomply.rbisimplify.activity.ActivityDtos.ActivityRequest;
+import com.eqomply.rbisimplify.activity.ActivityDtos.EntityTypeClicks;
 import jakarta.validation.Valid;
 import org.springframework.http.ResponseEntity;
 import org.springframework.security.core.Authentication;
@@ -25,6 +26,13 @@ public class ActivityController {
         return ResponseEntity.noContent().build();
     }
 
+    /** days 0 is all time. entityType narrows the totals to visitors of that type; "none" to those who haven't picked one. */
     @GetMapping("/api/admin/activity")
-    public ActivityReport report(@RequestParam(defaultValue = "7") int days) { return service.report(days); }
+    public ActivityReport report(@RequestParam(defaultValue = "7") int days, @RequestParam(required = false) String entityType) {
+        return service.report(days, entityType);
+    }
+
+    /** People, opens and clicks to RBI per entity type, today, in 7, 30 and 90 days and all time. */
+    @GetMapping("/api/admin/activity/entity-types")
+    public EntityTypeClicks entityTypes() { return service.byEntityType(); }
 }

@@ -2,7 +2,10 @@ package com.eqomply.rbisimplify.match;
 
 import com.eqomply.rbisimplify.applicability.ApplicabilityEngine;
 import com.eqomply.rbisimplify.applicability.Explanation;
+import com.eqomply.rbisimplify.howitworks.PartDescription;
 import com.fasterxml.jackson.databind.JsonNode;
+import org.springframework.core.annotation.Order;
+import org.springframework.stereotype.Component;
 
 import java.util.*;
 
@@ -35,5 +38,21 @@ public final class DocumentMatcher {
             engine.explain(rule, profile).conditions().forEach(c -> out.add(new ScopedCondition(scope, c)));
         }
         return any;
+    }
+
+    /** What the admin's How it works page says about this class. Keep it true when the rules above change. */
+    @Component
+    @Order(65)
+    public static final class Description extends PartDescription {
+        public Description() {
+            super("document-matcher", "Applies, partly or not",
+                    "The reader pages that list documents for a profile.",
+                    List.of(
+                            "Not matched: the document's own rule fails, and the conditions that failed are the reasons.",
+                            "Partly: the document's rule holds, but a chapter's or a duty's rule fails.",
+                            "Applies: every rule holds, and the conditions it matched on are the reasons."),
+                    List.of(
+                            "\"Partly\" says that some chapter or duty doesn't cover you, not how much of the document does."));
+        }
     }
 }

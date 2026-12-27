@@ -1,9 +1,12 @@
 package com.eqomply.rbisimplify.ingest.rbi;
 
+import com.eqomply.rbisimplify.howitworks.PartDescription;
 import org.jsoup.Jsoup;
 import org.jsoup.nodes.Element;
 import org.jsoup.nodes.Node;
 import org.jsoup.nodes.TextNode;
+import org.springframework.core.annotation.Order;
+import org.springframework.stereotype.Component;
 
 import java.time.LocalDate;
 import java.time.format.DateTimeFormatter;
@@ -272,5 +275,34 @@ public final class RbiPageParser {
     static LocalDate date(String t) {
         try { return LocalDate.parse(t.replaceAll("\\s+", " ").replace(", ", ","), DateTimeFormatter.ofPattern("MMMM d,yyyy", Locale.ENGLISH)); }
         catch (DateTimeParseException e) { return null; }
+    }
+
+    /** What the admin's How it works page says about this class. Keep it true when the rules above change. */
+    @Component
+    @Order(10)
+    public static final class Description extends PartDescription {
+        public Description() {
+            super("rbi-page-parser", "RBI page reader",
+                    "Read RBI's pages: the full text of each document, and each new notification.",
+                    List.of(
+                            "The text is taken from the table cell or block on the page that holds the most paragraphs: that is where RBI puts a document's text.",
+                            "The title is the page's main heading, and the PDF is the first link to a PDF.",
+                            "Before the salutation (\"Madam\", \"Dear Sir\"), a line starting \"RBI/\" is the reference number, a line such as \"April 1, 2026\" is the issue date, and lines starting \"All\", \"The Chairman\" or \"The Chief\" name who it is addressed to.",
+                            "A line such as \"Chapter II: Definitions\" starts a chapter. A short line such as \"A. Scope\" that doesn't end with a full stop becomes the heading of the next paragraph.",
+                            "A line starting with a number and a full stop, such as \"12. ...\", starts a paragraph. Every line after it belongs to it until the next numbered line.",
+                            "Text after a line that says only \"Introduction\", before the first numbered paragraph, is the preamble.",
+                            "Tables are kept as rows of cells joined by \" | \". A table of contents is left out.",
+                            "When the first paragraph has no number and the next one is 2, the first one becomes paragraph 1.",
+                            "Reading stops at the sign-off: \"Yours faithfully\", or a name in brackets followed by an RBI rank.",
+                            "Links to other Master Directions, Master Circulars, notifications and PDFs are kept with the paragraph they are in.",
+                            "RBI's wording is kept as it is. Only spacing is tidied."),
+                    List.of(
+                            "A formula that RBI shows as a picture is replaced by a note saying so. The formula itself is not read.",
+                            "Sub-paragraphs such as (a) or (i) are not split out: they stay inside their numbered paragraph.",
+                            "A line starting \"5.1 ...\" is read as paragraph 5, so a document numbered 5.1, 5.2 gets several paragraphs numbered 5.",
+                            "Text that RBI puts outside the main text block, such as a side box, is not read.",
+                            "A page laid out unlike RBI's usual document pages can come out with no paragraphs. The import then records \"No text on page\".",
+                            "Only dates written like \"April 1, 2026\" are read as the issue date."));
+        }
     }
 }

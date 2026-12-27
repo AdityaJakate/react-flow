@@ -31,6 +31,10 @@ import java.util.function.BiConsumer;
 @Order(20)
 public class TrustBackfill implements ApplicationRunner {
     private static final Logger log = LoggerFactory.getLogger(TrustBackfill.class);
+    /** Each morning, after the night's RBI import (app.trust.cron). A placeholder, so the admin's How it works page reads the same schedule. */
+    public static final String CRON = "${app.trust.cron:0 0 5 * * *}";
+    /** Whether this and the classification backfill run at all, start-up included. */
+    public static final String ENABLED = "${app.trust.backfill-enabled:true}";
     private static final TypeReference<List<String>> STRINGS = new TypeReference<>() {};
 
     private final JdbcTemplate jdbc;
@@ -39,7 +43,7 @@ public class TrustBackfill implements ApplicationRunner {
     private final Clock clock;
     private final PendingRows rows;
     private final CitedTextReader citedText;
-    @Value("${app.trust.backfill-enabled:true}") boolean enabled = true;
+    @Value(ENABLED) boolean enabled = true;
     private volatile Report lastRun;
 
     public TrustBackfill(JdbcTemplate jdbc, TransactionTemplate tx, ObjectMapper json, Clock clock, CitedTextReader citedText) {
@@ -57,7 +61,7 @@ public class TrustBackfill implements ApplicationRunner {
     }
 
     /** Again each morning, after the night's RBI import may have stored the text that unchecked quotes wait for. */
-    @Scheduled(cron = "${app.trust.cron:0 0 5 * * *}", zone = "Asia/Kolkata")
+    @Scheduled(cron = CRON, zone = "Asia/Kolkata")
     public void scheduled() {
         if (enabled) runNow();
     }

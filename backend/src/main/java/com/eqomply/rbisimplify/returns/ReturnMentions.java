@@ -1,6 +1,9 @@
 package com.eqomply.rbisimplify.returns;
 
+import com.eqomply.rbisimplify.howitworks.PartDescription;
 import com.eqomply.rbisimplify.returns.ReturnFilers.Type;
+import org.springframework.core.annotation.Order;
+import org.springframework.stereotype.Component;
 
 import java.util.ArrayList;
 import java.util.Collection;
@@ -133,5 +136,23 @@ public final class ReturnMentions {
             words.add(String.join("[-–—]", pieces));
         }
         return String.join("\\s+", words);
+    }
+
+    /** What the admin's How it works page says about this class. Keep it true when the rules above change. */
+    @Component
+    @Order(55)
+    public static final class Description extends PartDescription {
+        public Description() {
+            super("return-mentions", "Duties that name an RBI return",
+                    "The morning returns step, which links duties to RBI's list of returns.",
+                    List.of(
+                            "A return is named by its code with digits, however it is spaced: DNBS10, \"DNBS-10\", \"DNBS 10\", FMR-4.",
+                            "A letter code such as CRILC, a form such as \"Form VIII\", or the return's full name counts only when the same text also speaks of filing: return, report, statement, submit, file or furnish.",
+                            "Only returns filed by an entity type the duty's document covers count, when both are known.",
+                            "The duty's title, plain words and checked quote are read. Retired duties are not."),
+                    List.of(
+                            "This is our mapping, never RBI's.",
+                            "A return named only by a description, without its code or name, is missed."));
+        }
     }
 }
