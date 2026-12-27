@@ -32,6 +32,7 @@ public class AiConfig {
     record Off(String provider, String model, String problem) implements Simplifier {
         @Override public boolean available() { return false; }
         @Override public Answer simplify(String system, String user) { throw new IllegalStateException(problem); }
+        @Override public Reply<DutyPassResult> fillDuties(String system, String user) { throw new IllegalStateException(problem); }
     }
 
     static Simplifier pick(AiProperties props) {

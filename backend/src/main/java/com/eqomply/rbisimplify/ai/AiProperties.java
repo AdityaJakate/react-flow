@@ -37,6 +37,8 @@ public class AiProperties {
     private String cron = "0 30 3 * * *";
     /** Most documents simplified in one run, to keep each night's cost predictable. */
     private int maxDocumentsPerRun = 100;
+    /** Most documents the due and duty type pass sends in one run (AI_DUTY_PASS_MAX_DOCS). */
+    private int dutyPassMaxDocuments = 50;
     /** Documents whose text is longer than this many characters are skipped and marked "Too long". */
     private int maxInputChars = 1_200_000;
     private long maxOutputTokens = 16000;
@@ -59,6 +61,8 @@ public class AiProperties {
     public void setCron(String v) { cron = v; }
     public int getMaxDocumentsPerRun() { return maxDocumentsPerRun; }
     public void setMaxDocumentsPerRun(int v) { maxDocumentsPerRun = v; }
+    public int getDutyPassMaxDocuments() { return dutyPassMaxDocuments; }
+    public void setDutyPassMaxDocuments(int v) { dutyPassMaxDocuments = v; }
     public int getMaxInputChars() { return maxInputChars; }
     public void setMaxInputChars(int v) { maxInputChars = v; }
     public long getMaxOutputTokens() { return maxOutputTokens; }

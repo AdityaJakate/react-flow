@@ -60,4 +60,13 @@ class QuoteVerifierTest {
         assertEquals(NO_QUOTE, QuoteVerifier.verify(null, List.of(PARA_6)));
         assertEquals(NO_SOURCE, QuoteVerifier.verify(PARA_6, List.of()));
     }
+
+    @Test
+    void aShortWordingMayDifferInLetterCaseOnly() {
+        String text = "Banks shall report the incident within 14 days from the date of detection.";
+        assertEquals(NOT_FOUND, QuoteVerifier.verify("Within 14 days from the date of detection", List.of(text)));
+        assertEquals(VERIFIED, QuoteVerifier.verifyIgnoringCase("Within 14 days from the date of detection", List.of(text)));
+        assertEquals(NOT_FOUND, QuoteVerifier.verifyIgnoringCase("within 7 days", List.of(text)));
+        assertEquals(NO_SOURCE, QuoteVerifier.verifyIgnoringCase("within 14 days", null));
+    }
 }

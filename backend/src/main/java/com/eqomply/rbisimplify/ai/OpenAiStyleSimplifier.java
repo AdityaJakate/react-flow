@@ -31,6 +31,16 @@ public class OpenAiStyleSimplifier implements Simplifier {
             nodal_officer, internal_audit, credit, ops, or [] when the text names none.
             Use [] when there are none.""";
 
+    /** The shape of a due and duty type pass answer ({@link DutyPassResult}). */
+    static final String DUTY_PASS_SHAPE = """
+            Reply with one JSON object and nothing else, in exactly this shape:
+            {"duties": [{"code": "...", "dueWording": "...", "dutyType": "return", "functions": ["cco"]}]}
+            One entry per duty you were given, with its code exactly as given.
+            dueWording: the words in the cited paragraphs that say when the duty is due or how often, copied exactly, or "";
+            dutyType is exactly one of policy, return, disclosure, board_approval, prohibition, records, process (anything else);
+            functions lists who carries the duty out, any of board, acb, rmc, alco, itsc_ciso, cco, principal_officer,
+            nodal_officer, internal_audit, credit, ops, or [] when the text names none.""";
+
     private static final ObjectMapper JSON = new ObjectMapper().configure(DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES, false);
 
     private final AiProperties.Provider provider;
@@ -56,33 +66,39 @@ public class OpenAiStyleSimplifier implements Simplifier {
     @Override
     public String model() { return provider.model(); }
 
-    private record Reply(int status, String body) {}
+    private record Http(int status, String body) {}
 
     @Override
-    public Answer simplify(String system, String user) {
+    public Answer simplify(String system, String user) { return Answer.of(ask(system, user, SHAPE, AiResult.class)); }
+
+    @Override
+    public Reply<DutyPassResult> fillDuties(String system, String user) { return ask(system, user, DUTY_PASS_SHAPE, DutyPassResult.class); }
+
+    /** One chat request whose answer is read as {@code type}, with {@code shape} spelling that type out for the model. */
+    private <T> Reply<T> ask(String system, String user, String shape, Class<T> type) {
         Map<String, Object> body = new LinkedHashMap<>();
         body.put("model", provider.model());
         body.put("messages", List.of(
-                Map.of("role", "system", "content", system + "\n\n" + SHAPE),
+                Map.of("role", "system", "content", system + "\n\n" + shape),
                 Map.of("role", "user", "content", user)));
         body.put("response_format", Map.of("type", "json_object"));
         body.put(provider.outputLimitField(), maxOutputTokens);
 
-        Reply reply = null;
+        Http reply = null;
         for (int attempt = 0; attempt <= waits.size(); attempt++) {
             if (attempt > 0) sleep(waits.get(attempt - 1));
             reply = http.post().uri("/chat/completions").contentType(MediaType.APPLICATION_JSON).body(body)
-                    .exchange((req, res) -> new Reply(res.getStatusCode().value(),
+                    .exchange((req, res) -> new Http(res.getStatusCode().value(),
                             new String(res.getBody().readAllBytes(), StandardCharsets.UTF_8)));
             if (reply.status() != 429 && reply.status() < 500) break;
         }
         // Never pass the provider's error body on: some repeat the key that was sent.
         if (reply.status() == 401 || reply.status() == 403) return failed(provider.name() + " rejected the API key", 0, 0);
         if (reply.status() >= 300) return failed(provider.name() + " answered with error " + reply.status(), 0, 0);
-        return read(reply.body());
+        return read(reply.body(), type);
     }
 
-    private Answer read(String body) {
+    private <T> Reply<T> read(String body, Class<T> type) {
         JsonNode root;
         try { root = JSON.readTree(body); } catch (Exception e) { return failed("the answer was not valid JSON", 0, 0); }
         long in = root.path("usage").path("prompt_tokens").asLong(), out = root.path("usage").path("completion_tokens").asLong();
@@ -90,21 +106,21 @@ public class OpenAiStyleSimplifier implements Simplifier {
         String finish = choice.path("finish_reason").asText("");
         JsonNode message = choice.path("message");
         if (!message.path("refusal").asText("").isBlank() || finish.equals("content_filter"))
-            return new Answer(null, "Declined", provider.model(), in, out);
+            return Reply.declined(provider.model(), in, out);
         if (finish.equals("length")) return failed("the answer was longer than the output limit", in, out);
         String content = message.path("content").asText("").strip();
         if (content.isEmpty()) return failed("no answer came back", in, out);
         // Some models wrap the object in a Markdown code fence even when asked for JSON only.
         content = content.replaceFirst("^```(?:json)?\\s*", "").replaceFirst("\\s*```$", "");
         try {
-            AiResult result = JSON.readValue(content, AiResult.class);
-            return result == null ? failed("no answer came back", in, out) : Answer.done(result, provider.model(), in, out);
+            T result = JSON.readValue(content, type);
+            return result == null ? failed("no answer came back", in, out) : Reply.done(result, provider.model(), in, out);
         } catch (Exception e) {
             return failed("the answer was not valid JSON", in, out);
         }
     }
 
-    private Answer failed(String why, long in, long out) { return new Answer(null, "Failed: " + why, provider.model(), in, out); }
+    private <T> Reply<T> failed(String why, long in, long out) { return Reply.failed(why, provider.model(), in, out); }
 
     private static void sleep(Duration d) {
         try { Thread.sleep(d); } catch (InterruptedException e) { Thread.currentThread().interrupt(); }

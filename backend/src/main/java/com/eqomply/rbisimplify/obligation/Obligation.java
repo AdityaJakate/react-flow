@@ -63,6 +63,9 @@ public class Obligation {
     /** Our mapping: RBI has penalised this theme. Kept up to date by {@link ClassificationBackfill}. */
     @Column(name = "penalised_theme") public boolean penalisedTheme;
 
+    /** When the AI due and duty type pass last asked about this obligation, kept or not; null when never asked. */
+    @Column(name = "due_ai_checked_at") public Instant dueAiCheckedAt;
+
     /** Set when a new AI reading of its document no longer finds this duty. */
     @Column(name = "retired_at") public Instant retiredAt;
     /** The document whose ending retired this one. Written only, never read through here, so lazy: /api/view loads every obligation. */

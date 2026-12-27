@@ -72,7 +72,12 @@ public class AiObligationSync {
     /** True when a reader would see a difference. A reviewed obligation whose words changed needs checking again. */
     private boolean update(Obligation o, Duty duty, Document d, ParagraphIndex index, int position) {
         ObligationText before = ObligationText.of(o);
+        DueRule dueBefore = o.dueRule();
+        DutyClassification sortedBefore = o.classification();
         apply(o, duty, d, index, position);
+        // A new reading that sets the due or the sorting afresh may undo what the AI due and duty type pass kept,
+        // so that pass asks about the duty again.
+        if (!Objects.equals(dueBefore, o.dueRule()) || !Objects.equals(sortedBefore, o.classification())) o.dueAiCheckedAt = null;
         Map<String, ObligationText.FieldChange> diff = before.changesTo(ObligationText.of(o));
         if (diff.isEmpty()) return false;
         if (o.reviewState == ReviewState.REVIEWED) o.markReviewed(false, null, null);

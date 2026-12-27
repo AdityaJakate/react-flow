@@ -88,6 +88,8 @@ app:
     effort: ${AI_EFFORT:medium}
     cron: ${AI_SIMPLIFY_CRON:0 30 3 * * *}
     max-documents-per-run: ${AI_MAX_DOCS:100}
+    # The due and duty type pass, run only by hand from the admin Jobs page: most documents sent in one run.
+    duty-pass-max-documents: ${AI_DUTY_PASS_MAX_DOCS:50}
     max-input-chars: ${AI_MAX_INPUT_CHARS:1200000}
     # Providers with an OpenAI-style chat API. Adding one is five lines here and no Java.
     providers:

@@ -8,7 +8,6 @@ import org.springframework.stereotype.Component;
 
 import java.util.Locale;
 import java.util.Map;
-import java.util.Objects;
 import java.util.Optional;
 import java.util.stream.Collectors;
 
@@ -38,10 +37,7 @@ public class AiSimplifyJob implements ScheduledJob {
     @Override public boolean scheduled() { return props.isEnabled(); }
     @Override public boolean costsCredits() { return true; }
 
-    @Override public Optional<String> unavailableReason() {
-        return simplifier.available() ? Optional.empty()
-                : Optional.of(Objects.requireNonNullElse(simplifier.problem(), "No API key is set."));
-    }
+    @Override public Optional<String> unavailableReason() { return AiJobs.unavailableReason(simplifier); }
 
     @Override public JobResult run() { return toResult(service.run(props.getMaxDocumentsPerRun())); }
 

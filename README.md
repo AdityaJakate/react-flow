@@ -125,6 +125,7 @@ All settings are environment variables, listed in `deploy/.env.example`.
 | `AI_SIMPLIFY_ENABLED`, `AI_SIMPLIFY_CRON` | `true`, 03:30 IST nightly | Runs the AI step after the text import |
 | `AI_MODEL`, `AI_EFFORT` | `claude-opus-5-5`, `medium` | Claude model and effort level used. Claude only |
 | `AI_MAX_DOCS` | `100` | Most documents simplified in one run, to cap spend |
+| `AI_DUTY_PASS_MAX_DOCS` | `50` | Most documents the "Fill in due dates and duty types with AI" job sends in one run (by hand only) |
 | `AI_MAX_INPUT_CHARS` | `1200000` | Documents longer than this are marked Too long and skipped |
 | `PUBLIC_BASE_URL` | none | This site's address (`https://rbi.example.com`), for links in emails and calendar files. Without it calendar events link to RBI's page and the weekly email is off |
 | `MAIL_HOST`, `MAIL_PORT`, `MAIL_USERNAME`, `MAIL_PASSWORD`, `MAIL_STARTTLS` | none, `587`, none, none, `true` | SMTP server for the weekly email. Without `MAIL_HOST` no mail is ever sent |
@@ -150,7 +151,7 @@ Admin, behind a session login with CSRF protection: `/api/admin/documents`, `/ap
 
 Scheduled jobs, for editors:
 
-- `GET /api/admin/jobs`: every background job (`rss-ingest`, `rbi-import`, `ai-simplify`) with its schedule in words, the next run when its schedule is on, whether it can run on this server, and its last 10 runs since the server started. `scheduledRunsOn` is false when no schedule is on, as in dev mode
+- `GET /api/admin/jobs`: every background job (`rss-ingest`, `rbi-import`, `ai-simplify`, `ai-duty-pass`) with its schedule in words, the next run when its schedule is on, whether it can run on this server, and its last 10 runs since the server started. `scheduledRunsOn` is false when no schedule is on, as in dev mode
 - `POST /api/admin/jobs/{id}/run`: starts a run in the background and answers 202 with the job. 409 when it is already running or can't run on this server (the message says which), 404 for an unknown id. Each run by hand is written to the audit log
 
 The inbox's refresh and the RBI import and AI buttons share the same runs, so a job never runs twice at once.
@@ -187,6 +188,16 @@ Progress is in the `text_status` column and on the admin page. A page that fails
 Every obligation and penalty must cite the numbered RBI paragraph it comes from. Anything that cites a paragraph the document doesn't have is dropped. The reader marks this text as written by AI and shows RBI's own wording of each cited paragraph beside it. Documents an editor has written up are left alone, and AI obligations are stored apart from editor ones (`obligation.source = 'ai'`), so a re-run replaces only its own.
 
 Cost: each document is one API call, billed to the account the key belongs to (for Claude, the Claude Console account). Long Master Directions cost more than short notifications. `AI_MAX_DOCS` limits how many are done per night, so the first full pass is spread over several nights. Token counts for the last run are on the admin page. Get a Claude key at platform.claude.com. Progress is in the `ai_status` column (`Done`, `Declined`, `Skipped`, `Too long`, `Failed`); failed documents are tried again on the next run.
+
+### Due dates and duty types with AI (run by hand)
+
+Many AI duties have no due wording the rules can read (they are "Undated") or could only be sorted as "process". The admin Jobs page's "Fill in due dates and duty types with AI" job (`ai-duty-pass`, in `AiDutyPassService`) asks the AI provider in use about them. It has no schedule: it runs only when you press Run now, and each run spends API credits. One request per document holds the duties and the RBI paragraphs they cite, and asks for the due wording copied word for word, plus the duty type and functions from the fixed lists. What it keeps:
+
+- a due wording only when it is found in the cited paragraphs (spacing, quote marks and letter case aside); the due rules (`DueRuleParser`) then decide what kind of due it is, never the AI. A wording not in the text is dropped and counted;
+- a duty type and functions only when every value is one of the known ones (`classified_by = 'ai'`);
+- nothing on duties an editor reviewed or sorted.
+
+Each change is a `changed` row in the register's change log (actor `ai-duty-pass`); review state is left as it is. Every duty asked about gets `due_ai_checked_at`, so the next run carries on with the rest and never pays twice for one duty. Duties whose cited paragraphs aren't stored yet are not sent and wait for RBI's text. `AI_DUTY_PASS_MAX_DOCS` caps the documents per run; a run stops after 5 failures in a row. The run's summary on the Jobs page gives documents done, duties dated and sorted, wordings not found in the text, documents waiting for text, and tokens in and out.
 
 ### Summaries written in advance (no API key needed)
 
