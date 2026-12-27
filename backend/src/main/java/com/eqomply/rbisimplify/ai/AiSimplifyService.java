@@ -4,8 +4,8 @@ import com.eqomply.rbisimplify.document.Chapter;
 import com.eqomply.rbisimplify.document.Document;
 import com.eqomply.rbisimplify.document.DocumentRepository;
 import com.eqomply.rbisimplify.document.Paragraph;
-import com.eqomply.rbisimplify.obligation.Obligation;
-import com.eqomply.rbisimplify.obligation.ObligationRepository;
+import com.eqomply.rbisimplify.obligation.ClassificationBackfill;
+import com.eqomply.rbisimplify.obligation.ParagraphIndex;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import com.fasterxml.jackson.databind.node.ArrayNode;
 import com.fasterxml.jackson.databind.node.ObjectNode;
@@ -24,13 +24,13 @@ import java.util.concurrent.atomic.AtomicBoolean;
  * Simplifies each RBI document with AI once its full text is in the database: a plain summary, what it changes,
  * the obligations it sets and the penalties it states, using whichever provider {@link AiConfig} picked. Every
  * obligation and penalty must point to a paragraph that exists in the text, or it is dropped; each obligation carries that paragraph's own RBI wording beside the plain one.
+ * Reading a document again keeps the codes of the obligations it still finds (see {@link AiObligationSync}).
  * Documents an editor already wrote up are left alone.
  */
 @Service
 public class AiSimplifyService {
     private static final Logger log = LoggerFactory.getLogger(AiSimplifyService.class);
-    static final String SOURCE = "ai";
-    static final Set<String> PRIORITIES = Set.of("High", "Medium", "Low");
+    static final int MAX_OBLIGATIONS = 25;
 
     static final String SYSTEM = """
             You simplify Reserve Bank of India documents (Master Directions, master circulars, circulars, amendments and \
@@ -49,19 +49,20 @@ public class AiSimplifyService {
             empty list.""";
 
     private final DocumentRepository documents;
-    private final ObligationRepository obligations;
+    private final AiObligationSync sync;
     private final Simplifier simplifier;
     private final AiProperties props;
     private final TransactionTemplate tx;
     private final JdbcTemplate jdbc;
+    private final ClassificationBackfill classification;
     private final ObjectMapper json = new ObjectMapper();
     private final AtomicBoolean running = new AtomicBoolean();
     private volatile Map<String, Object> lastRun = Map.of();
 
-    public AiSimplifyService(DocumentRepository documents, ObligationRepository obligations, Simplifier simplifier,
-                             AiProperties props, TransactionTemplate tx, JdbcTemplate jdbc) {
-        this.documents = documents; this.obligations = obligations; this.simplifier = simplifier;
-        this.props = props; this.tx = tx; this.jdbc = jdbc;
+    public AiSimplifyService(DocumentRepository documents, AiObligationSync sync, Simplifier simplifier,
+                             AiProperties props, TransactionTemplate tx, JdbcTemplate jdbc, ClassificationBackfill classification) {
+        this.documents = documents; this.sync = sync; this.simplifier = simplifier;
+        this.props = props; this.tx = tx; this.jdbc = jdbc; this.classification = classification;
     }
 
     /** One run on the calling thread. The schedule and the admin buttons start it through the jobs package. */
@@ -99,6 +100,7 @@ public class AiSimplifyService {
             log.warn("AI simplification stopped: {}", e.toString());
             result.put("error", Objects.toString(e.getMessage(), e.getClass().getSimpleName()));
         } finally {
+            refreshPenalisedThemesAfter(outcomes);
             result.put("outcomes", outcomes);
             result.put("inputTokens", in);
             result.put("outputTokens", out);
@@ -107,6 +109,19 @@ public class AiSimplifyService {
             running.set(false);
         }
         return result;
+    }
+
+    /**
+     * New duties and penalty notes: mark the penalised themes now rather than at the next morning's backfill. Runs
+     * whether or not the run stopped early; a failure here is logged and never hides the run's own result.
+     */
+    private void refreshPenalisedThemesAfter(Map<String, Integer> outcomes) {
+        if (!outcomes.containsKey("Done")) return;
+        try {
+            classification.refreshPenalisedThemes();
+        } catch (RuntimeException e) {
+            log.warn("Penalised themes not refreshed after the AI run: {}", e.toString());
+        }
     }
 
     public Map<String, Object> status() {
@@ -152,7 +167,7 @@ public class AiSimplifyService {
     }
 
     /** Saves an answer, keeping only obligations and penalties that cite paragraphs found in the text. */
-    String store(Document d, Simplifier.Answer a) {
+    public String store(Document d, Simplifier.Answer a) {
         d.aiAt = Instant.now();
         // The column holds 60 characters, and a custom model's name can be longer.
         d.aiModel = a.model() == null || a.model().length() <= 60 ? a.model() : a.model().substring(0, 60);
@@ -162,7 +177,7 @@ public class AiSimplifyService {
         if (a.result() == null) return outcome;
 
         Map<String, Paragraph> byNo = new HashMap<>();
-        for (Chapter c : d.chapters) for (Paragraph p : c.paragraphs) byNo.putIfAbsent(norm(p.no), p);
+        for (Chapter c : d.chapters) for (Paragraph p : c.paragraphs) byNo.putIfAbsent(ParagraphIndex.key(p.no), p);
         boolean hasIntro = d.preamble != null && !d.preamble.isBlank();
 
         AiResult r = a.result();
@@ -180,27 +195,19 @@ public class AiSimplifyService {
         }
         d.aiPenalties = pen;
 
-        obligations.deleteByDocumentAndSource(d, SOURCE);
-        obligations.flush();
-        int n = 0;
+        List<AiObligationSync.Duty> duties = new ArrayList<>();
         for (AiResult.Duty duty : Optional.ofNullable(r.obligations()).orElse(List.of())) {
             List<String> paras = cited(duty.paragraphs(), byNo, hasIntro);
-            if (duty.title() == null || duty.title().isBlank() || paras.isEmpty() || n >= 25) continue;
-            Obligation o = new Obligation();
-            o.code = trim("ai-" + d.code + "-" + (++n), 60);
-            o.document = d;
-            o.source = SOURCE;
-            o.para = trim(String.join(", ", paras), 60);
-            o.title = trim(duty.title().strip(), 400);
-            o.plain = duty.plain() == null ? null : duty.plain().strip();
-            Paragraph first = byNo.get(norm(paras.get(0)));
-            o.quote = first != null ? trim(Objects.toString(first.body, "").strip(), 1500) : trim(d.preamble.strip(), 1500);
-            o.priority = PRIORITIES.contains(duty.priority()) ? duty.priority() : "Medium";
-            o.steps = duty.due() == null || duty.due().isBlank() ? new ArrayList<>() : new ArrayList<>(List.of("Due: " + duty.due().strip()));
-            o.applicability = d.applicability == null ? null : d.applicability.deepCopy();
-            o.sortOrder = 1000 + n;
-            obligations.save(o);
+            if (duty.title() == null || duty.title().isBlank() || paras.isEmpty() || duties.size() >= MAX_OBLIGATIONS) continue;
+            Paragraph first = byNo.get(ParagraphIndex.key(paras.get(0)));
+            String quote = first != null ? trim(Objects.toString(first.body, "").strip(), 1500) : trim(d.preamble.strip(), 1500);
+            duties.add(new AiObligationSync.Duty(trim(duty.title().strip(), 400), duty.plain() == null ? null : duty.plain().strip(),
+                    trim(String.join(", ", paras), 60), quote,
+                    duty.due() == null || duty.due().isBlank() ? null : duty.due().strip(), duty.dutyType(), duty.functions()));
         }
+        AiObligationSync.Result synced = sync.sync(d, duties, ParagraphIndex.of(d));
+        log.info("AI obligations for {}: {} added, {} changed, {} unchanged, {} retired", d.code, synced.added(), synced.changed(),
+                synced.unchanged(), synced.retired());
         return outcome;
     }
 
@@ -208,16 +215,12 @@ public class AiSimplifyService {
         List<String> ok = new ArrayList<>();
         for (String p : Optional.ofNullable(paras).orElse(List.of())) {
             if (p == null) continue;
-            String k = norm(p);
+            String k = ParagraphIndex.key(p);
             String label = k.equals("intro") ? "Intro" : byNo.containsKey(k) ? byNo.get(k).no : null;
             if (label == null || (k.equals("intro") && !hasIntro) || ok.contains(label)) continue;
             ok.add(label);
         }
         return ok;
-    }
-
-    static String norm(String no) {
-        return no == null ? "" : no.toLowerCase(Locale.ROOT).replaceFirst("^(para(graph)?\\.?\\s*)", "").replaceAll("[\\s.]+$", "").strip();
     }
 
     private static List<String> clean(List<String> lines, int max, int len) {

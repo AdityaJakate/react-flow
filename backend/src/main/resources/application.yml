@@ -29,7 +29,28 @@ management:
     web:
       exposure:
         include: health
+  health:
+    # The health check must not depend on the mail server being reachable.
+    mail:
+      enabled: false
 app:
+  # This site's public address, for links in emails and calendar files (https://rbi.example.com).
+  public-base-url: ${PUBLIC_BASE_URL:}
+  # Outgoing mail for the weekly email. Nothing is sent unless MAIL_HOST is set.
+  mail:
+    host: ${MAIL_HOST:}
+    port: ${MAIL_PORT:587}
+    username: ${MAIL_USERNAME:}
+    password: ${MAIL_PASSWORD:}
+    starttls: ${MAIL_STARTTLS:true}
+    from: ${MAIL_FROM:}
+  gate:
+    # Work the trust gate out in the background at start-up, so the first download or Overview visit doesn't wait for it.
+    warm-on-start: true
+  digest:
+    # The weekly email also needs MAIL_HOST, MAIL_FROM and PUBLIC_BASE_URL. It never sends while the trust gate is unmet.
+    enabled: ${DIGEST_ENABLED:false}
+    cron: ${DIGEST_CRON:0 0 8 * * MON}
   seed:
     enabled: ${SEED_ENABLED:true}
     files: ${SEED_FILES:classpath:seed/*.json}
@@ -67,6 +88,8 @@ app:
     effort: ${AI_EFFORT:medium}
     cron: ${AI_SIMPLIFY_CRON:0 30 3 * * *}
     max-documents-per-run: ${AI_MAX_DOCS:100}
+    # The due and duty type pass, run only by hand from the admin Jobs page: most documents sent in one run.
+    duty-pass-max-documents: ${AI_DUTY_PASS_MAX_DOCS:50}
     max-input-chars: ${AI_MAX_INPUT_CHARS:1200000}
     # Providers with an OpenAI-style chat API. Adding one is five lines here and no Java.
     providers:

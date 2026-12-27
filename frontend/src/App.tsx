@@ -2,7 +2,9 @@ import { Navigate, Route, Routes } from 'react-router-dom';
 import { AppShell } from './components/layout/AppShell';
 import { useProfile } from './features/profile/profile';
 import { DocumentsPage } from './pages/DocumentsPage';
+import { FollowingPage } from './pages/FollowingPage';
 import { HelpPage } from './pages/HelpPage';
+import { ImpactNotePage } from './pages/ImpactNotePage';
 import { ObligationsPage } from './pages/ObligationsPage';
 import { OverviewPage } from './pages/OverviewPage';
 import { PenaltiesPage } from './pages/PenaltiesPage';
@@ -12,9 +14,16 @@ import { SetupPage } from './pages/SetupPage';
 import { AdminActivityPage } from './pages/admin/AdminActivityPage';
 import { AdminDocumentEditPage } from './pages/admin/AdminDocumentEditPage';
 import { AdminDocumentsPage } from './pages/admin/AdminDocumentsPage';
+import { AdminHowItWorksPage } from './pages/admin/AdminHowItWorksPage';
 import { AdminInboxPage } from './pages/admin/AdminInboxPage';
 import { AdminJobsPage } from './pages/admin/AdminJobsPage';
 import { AdminLayout } from './pages/admin/AdminLayout';
+import { AdminReportsPage } from './pages/admin/AdminReportsPage';
+import { AdminReturnsPage } from './pages/admin/AdminReturnsPage';
+import { AdminReviewPage } from './pages/admin/AdminReviewPage';
+import { CrosswalkPage } from './pages/CrosswalkPage';
+import { DigestActionPage, DigestResultPage } from './pages/DigestPages';
+import { ReturnsPage } from './pages/ReturnsPage';
 
 function Home() {
   const { profile } = useProfile();
@@ -28,9 +37,17 @@ export function App() {
         <Route index element={<Home />} />
         <Route path="setup" element={<SetupPage />} />
         <Route path="overview" element={<OverviewPage />} />
+        <Route path="following" element={<FollowingPage />} />
         <Route path="documents" element={<DocumentsPage />} />
         <Route path="documents/:code" element={<ReaderPage />} />
+        <Route path="documents/:code/impact" element={<ImpactNotePage />} />
         <Route path="obligations" element={<ObligationsPage />} />
+        <Route path="returns" element={<ReturnsPage />} />
+        <Route path="crosswalk" element={<CrosswalkPage />} />
+        <Route path="digest/confirm" element={<DigestActionPage action="confirm" />} />
+        <Route path="digest/stop" element={<DigestActionPage action="stop" />} />
+        <Route path="digest/confirmed" element={<DigestResultPage page="confirmed" />} />
+        <Route path="digest/stopped" element={<DigestResultPage page="stopped" />} />
         <Route path="penalties" element={<PenaltiesPage />} />
         <Route path="search" element={<SearchPage />} />
         <Route path="help" element={<HelpPage />} />
@@ -38,7 +55,11 @@ export function App() {
           <Route index element={<AdminDocumentsPage />} />
           <Route path="inbox" element={<AdminInboxPage />} />
           <Route path="activity" element={<AdminActivityPage />} />
+          <Route path="review" element={<AdminReviewPage />} />
+          <Route path="reports" element={<AdminReportsPage />} />
+          <Route path="returns" element={<AdminReturnsPage />} />
           <Route path="jobs" element={<AdminJobsPage />} />
+          <Route path="how-it-works" element={<AdminHowItWorksPage />} />
           <Route path="documents/:code" element={<AdminDocumentEditPage />} />
         </Route>
         <Route path="*" element={<Navigate to="/" replace />} />

@@ -23,7 +23,7 @@ class OpenAiStyleSimplifierTest {
     static final String DOC = "Type: Circular\n<document_text>\n[Para 1]\nBanks shall report frauds within 14 days.\n</document_text>";
     static final String RESULT = """
             {"summary": ["Banks report frauds."], "whatChanged": "",
-             "obligations": [{"title": "Report frauds within 14 days", "plain": "Tell RBI.", "paragraphs": ["1"], "due": "within 14 days", "priority": "High", "extra": 1}],
+             "obligations": [{"title": "Report frauds within 14 days", "plain": "Tell RBI.", "paragraphs": ["1"], "due": "within 14 days", "dutyType": "return", "functions": ["cco"], "extra": 1}],
              "penalties": []}""";
 
     RestClient.Builder builder;
@@ -91,6 +91,8 @@ class OpenAiStyleSimplifierTest {
         assertEquals("Done", a.outcome());
         assertEquals(1, a.result().obligations().size());
         assertEquals("Report frauds within 14 days", a.result().obligations().get(0).title());
+        assertEquals("return", a.result().obligations().get(0).dutyType());
+        assertEquals(List.of("cco"), a.result().obligations().get(0).functions());
         assertEquals("deepseek-model", a.model());
         assertEquals(120, a.inputTokens());
         assertEquals(45, a.outputTokens());
@@ -169,5 +171,29 @@ class OpenAiStyleSimplifierTest {
             server.expect(requestTo("https://api.example.com/v1/chat/completions")).andRespond(withStatus(HttpStatus.SERVICE_UNAVAILABLE));
         assertEquals("Failed: deepseek answered with error 503", deepseek().simplify("system", DOC).outcome());
         server.verify();
+    }
+
+    @Test
+    void fillsDutiesInTheirOwnShape() {
+        String duties = """
+                {"duties": [{"code": "ai-kyc-1", "dueWording": "within 14 days", "dutyType": "return", "functions": ["cco"], "extra": 1}]}""";
+        server.expect(requestTo("https://api.example.com/v1/chat/completions"))
+                .andExpect(jsonPath("$.messages[0].content", containsString("dueWording")))
+                .andExpect(jsonPath("$.messages[0].content", containsString(DutyPassRules.SYSTEM.substring(0, 40))))
+                .andRespond(withSuccess(reply(duties, "stop"), MediaType.APPLICATION_JSON));
+        var a = deepseek().fillDuties(DutyPassRules.SYSTEM, "prompt");
+        server.verify();
+        assertEquals("Done", a.outcome());
+        assertEquals("within 14 days", a.result().duties().get(0).dueWording());
+        assertEquals(List.of("cco"), a.result().duties().get(0).functions());
+        assertEquals(120, a.inputTokens());
+    }
+
+    @Test
+    void aDutyAnswerThatIsNotJsonFails() {
+        answers(reply("{\"duties\": [", "stop"));
+        var a = deepseek().fillDuties("system", "prompt");
+        assertTrue(a.isFailed());
+        assertNull(a.result());
     }
 }

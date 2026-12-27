@@ -60,4 +60,55 @@ class JsonRuleEngineTest {
         assertThatThrownBy(() -> engine.validate(rule("{\"attr\":\"layer\",\"in\":\"Base\"}"))).hasMessageContaining("need a list");
         assertThatThrownBy(() -> engine.validate(rule("{\"all\":[]}"))).hasMessageContaining("non-empty");
     }
+
+    @Test
+    void explainGivesTheSameVerdictAsMatches() throws Exception {
+        List<String> rules = List.of(
+                "{\"attr\":\"entityType\",\"is\":\"NBFC\"}",
+                "{\"attr\":\"layer\",\"in\":[\"Upper Layer\"]}",
+                "{\"all\":[{\"attr\":\"entityType\",\"is\":\"NBFC\"},{\"attr\":\"activities\",\"has\":\"goldLoan\"}]}",
+                "{\"any\":[{\"attr\":\"takesDeposits\",\"is\":\"yes\"},{\"attr\":\"nbfcType\",\"is\":\"HFC\"}]}",
+                "{\"not\":{\"attr\":\"layer\",\"is\":\"Base Layer\"}}",
+                "{\"attr\":\"entityType\",\"in\":[]}");
+        for (String r : rules)
+            assertThat(engine.explain(rule(r), middleIcc).matches()).as(r).isEqualTo(engine.matches(rule(r), middleIcc));
+        assertThat(engine.explain(null, middleIcc)).isEqualTo(Explanation.EVERYONE);
+    }
+
+    @Test
+    void explainListsTheConditionsThatDecided() throws Exception {
+        Explanation failed = engine.explain(rule(
+                "{\"all\":[{\"attr\":\"entityType\",\"is\":\"NBFC\"},{\"attr\":\"activities\",\"has\":\"goldLoan\"}]}"), middleIcc);
+        assertThat(failed.matches()).isFalse();
+        assertThat(failed.conditions()).containsExactly(
+                new Condition("activities", Condition.Op.HAS, List.of("goldLoan"), false, false));
+
+        Explanation held = engine.explain(rule(
+                "{\"all\":[{\"attr\":\"entityType\",\"is\":\"NBFC\"},{\"attr\":\"layer\",\"in\":[\"Middle Layer\",\"Upper Layer\"]}]}"), middleIcc);
+        assertThat(held.conditions()).extracting(Condition::attr).containsExactly("entityType", "layer");
+        assertThat(held.conditions()).allMatch(Condition::met);
+
+        Explanation noneOf = engine.explain(rule(
+                "{\"any\":[{\"attr\":\"takesDeposits\",\"is\":\"yes\"},{\"attr\":\"nbfcType\",\"is\":\"HFC\"}]}"), middleIcc);
+        assertThat(noneOf.conditions()).extracting(Condition::attr).containsExactly("takesDeposits", "nbfcType");
+
+        Explanation firstThatHolds = engine.explain(rule(
+                "{\"any\":[{\"attr\":\"layer\",\"is\":\"Middle Layer\"},{\"attr\":\"nbfcType\",\"is\":\"ICC\"}]}"), middleIcc);
+        assertThat(firstThatHolds.conditions()).extracting(Condition::attr).containsExactly("layer");
+    }
+
+    @Test
+    void notFlipsTheCondition() throws Exception {
+        Explanation e = engine.explain(rule("{\"not\":{\"attr\":\"layer\",\"is\":\"Middle Layer\"}}"), middleIcc);
+        assertThat(e.matches()).isFalse();
+        assertThat(e.conditions()).containsExactly(new Condition("layer", Condition.Op.IS, List.of("Middle Layer"), true, false));
+    }
+
+    @Test
+    void attributesListsWhatARuleReads() throws Exception {
+        assertThat(engine.attributes(rule("{\"all\":[{\"attr\":\"entityType\",\"is\":\"NBFC\"},"
+                + "{\"any\":[{\"attr\":\"takesDeposits\",\"is\":\"yes\"},{\"not\":{\"attr\":\"nbfcType\",\"is\":\"HFC\"}}]}]}")))
+                .containsExactly("entityType", "takesDeposits", "nbfcType");
+        assertThat(engine.attributes(null)).isEmpty();
+    }
 }

@@ -15,7 +15,7 @@ def dtype(t):
     if tl.startswith('master circular'): return 'Master Circular'
     if 'draft' in tl: return 'Draft'
     if 'amendment' in tl or 'amended' in tl: return 'Amendment'
-    if 'withdraw' in tl or 'repeal' in tl: return 'Withdrawn'
+    if 'withdraw' in tl or 'repeal' in tl: return 'Notification'  # what it ends is shown on that document, not as a type
     if re.search(r'\bdirections?,? 20\d\d$|guidelines, 20\d\d$',tl): return 'Master Direction'
     return 'Circular'
 def sector(t):

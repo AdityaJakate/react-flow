@@ -15,6 +15,11 @@ function load(): Profile | undefined {
   try { const s = localStorage.getItem(KEY); return s ? JSON.parse(s) : undefined; } catch { return undefined; }
 }
 
+/** The entity type this browser picked, read straight from storage, for code outside React such as click counts. */
+export function savedEntityType(): string | undefined {
+  try { return (JSON.parse(localStorage.getItem(KEY) ?? 'null') as Profile | null)?.entityType || undefined; } catch { return undefined; }
+}
+
 export function shareLink(p: Profile): string {
   const enc = btoa(unescape(encodeURIComponent(JSON.stringify(p))));
   return `${window.location.origin}/overview?p=${enc}`;

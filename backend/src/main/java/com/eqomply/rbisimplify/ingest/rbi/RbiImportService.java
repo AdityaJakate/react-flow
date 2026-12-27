@@ -1,5 +1,6 @@
 package com.eqomply.rbisimplify.ingest.rbi;
 
+import com.eqomply.rbisimplify.common.RbiDates;
 import com.eqomply.rbisimplify.document.Chapter;
 import com.eqomply.rbisimplify.document.Document;
 import com.eqomply.rbisimplify.document.DocumentLink;
@@ -13,17 +14,12 @@ import com.fasterxml.jackson.databind.node.ArrayNode;
 import com.fasterxml.jackson.databind.node.ObjectNode;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
+import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.data.domain.PageRequest;
 import org.springframework.jdbc.core.JdbcTemplate;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.support.TransactionTemplate;
 
-import java.net.URI;
-import java.net.http.HttpClient;
-import java.net.http.HttpRequest;
-import java.net.http.HttpResponse;
-import java.nio.charset.StandardCharsets;
-import java.time.Duration;
 import java.time.Instant;
 import java.util.ArrayList;
 import java.util.LinkedHashMap;
@@ -52,13 +48,21 @@ public class RbiImportService {
     private final ObjectMapper json = new ObjectMapper();
     private final AtomicBoolean running = new AtomicBoolean();
     private volatile Map<String, Object> lastRun = Map.of();
-    private final HttpClient http = HttpClient.newBuilder().connectTimeout(Duration.ofSeconds(20))
-            .followRedirects(HttpClient.Redirect.NORMAL).build();
+    private final RbiPageFetcher fetcher;
+    private final List<RbiImportStep> steps;
 
+    /** Without extra steps, reading with its own fetcher: for tests that use only the store and address helpers. */
     public RbiImportService(DocumentRepository documents, DocumentLinkRepository links, RegulatorRepository regulators,
                             RbiImportProperties props, TransactionTemplate tx, JdbcTemplate jdbc) {
+        this(documents, links, regulators, props, tx, jdbc, new RbiPageFetcher(props), List.of());
+    }
+
+    @Autowired
+    public RbiImportService(DocumentRepository documents, DocumentLinkRepository links, RegulatorRepository regulators,
+                            RbiImportProperties props, TransactionTemplate tx, JdbcTemplate jdbc,
+                            RbiPageFetcher fetcher, List<RbiImportStep> steps) {
         this.documents = documents; this.links = links; this.regulators = regulators;
-        this.props = props; this.tx = tx; this.jdbc = jdbc;
+        this.props = props; this.tx = tx; this.jdbc = jdbc; this.fetcher = fetcher; this.steps = List.copyOf(steps);
     }
 
     /** One run on the calling thread. The schedule and the admin buttons start it through the jobs package. */
@@ -72,12 +76,27 @@ public class RbiImportService {
         } catch (Exception e) {
             log.warn("RBI import stopped: {}", e.toString());
             result.put("error", e.getMessage() == null ? e.getClass().getSimpleName() : e.getMessage());
+        }
+        try {
+            runSteps(result);
         } finally {
             result.put("finishedAt", Instant.now().toString());
             lastRun = result;
             running.set(false);
         }
         return result;
+    }
+
+    /** The extra steps after the document pass, each in turn; one that fails never stops the next. */
+    private void runSteps(Map<String, Object> result) {
+        for (RbiImportStep step : steps) {
+            try {
+                result.put(step.key(), step.run());
+            } catch (RuntimeException e) {
+                log.warn("RBI import step {} failed: {}", step.key(), e.toString());
+                result.put(step.key(), Map.of("error", e.getMessage() == null ? e.getClass().getSimpleName() : e.getMessage()));
+            }
+        }
     }
 
     public Map<String, Object> status() {
@@ -91,6 +110,7 @@ public class RbiImportService {
         s.put("documents", counts);
         s.put("nextNotificationId", cursor());
         s.put("lastRun", lastRun);
+        for (RbiImportStep step : steps) s.put(step.key(), step.status());
         return s;
     }
 
@@ -119,7 +139,7 @@ public class RbiImportService {
                     return r;
                 }
             }
-            Thread.sleep(props.getDelayMs());
+            fetcher.pause();
         }
         return counts(ids.size(), loaded, kept, empty, failed);
     }
@@ -139,7 +159,7 @@ public class RbiImportService {
         while (tried < maxPages && misses < props.getStopAfterMisses()) {
             String ext = Long.toString(id);
             if (documents.findByRegulatorAndExternalId(rbi, ext).isPresent()) { lastFound = id; misses = 0; id++; continue; }
-            String url = props.getBaseUrl() + "NotificationUser.aspx?Id=" + id + "&Mode=0";
+            String url = fetcher.pageUrl("NotificationUser.aspx?Id=" + id + "&Mode=0");
             tried++;
             try {
                 RbiPageParser.Page page = RbiPageParser.parse(fetch(url), url);
@@ -159,7 +179,7 @@ public class RbiImportService {
                 misses++;
             }
             id++;
-            Thread.sleep(props.getDelayMs());
+            fetcher.pause();
         }
         setCursor(lastFound + 1);
         return Map.of("tried", tried, "added", added, "nextId", lastFound + 1);
@@ -176,6 +196,7 @@ public class RbiImportService {
         d.issuedOn = page.issuedOn();
         d.refNo = trim(page.refNo(), 300);
         d.status = "Issued by RBI";
+        d.effectiveOn = RbiDates.effectiveOn(d.docType, null, d.issuedOn);
         d.sourceUrl = url;
         d.applicability = nobody();
         d.applicabilityFrom = "pending";
@@ -189,7 +210,8 @@ public class RbiImportService {
         if (t.startsWith("master circular")) return "Master Circular";
         if (t.contains("draft")) return "Draft";
         if (t.contains("amendment") || t.contains("amended")) return "Amendment";
-        if (t.contains("withdraw") || t.contains("repeal")) return "Withdrawn";
+        // A notice that withdraws or repeals something is still a notification: what it ends is shown on that document.
+        if (t.contains("withdraw") || t.contains("repeal")) return "Notification";
         return "Circular";
     }
 
@@ -200,8 +222,13 @@ public class RbiImportService {
         if (d.addressee == null && page.addressee() != null) d.addressee = trim(page.addressee(), 300);
         if (d.effectiveText == null) {
             String start = RbiTextFacts.startSentence(page);
-            if (start != null) d.effectiveText = trim(start, 200);
+            if (start != null) {
+                d.effectiveText = trim(start, 200);
+                // "These Directions shall come into effect from April 1, 2027." gives the date it comes into force.
+                if (!"Draft".equals(d.docType)) RbiDates.firstDate(start).ifPresent(on -> d.effectiveOn = on);
+            }
         }
+        if (d.effectiveOn == null) d.effectiveOn = RbiDates.effectiveOn(d.docType, d.effectiveText, d.issuedOn);
         if ("pending".equals(d.applicabilityFrom)) setCoverFromText(d, page);
         linkRefs(d, page);
         d.textFetchedAt = Instant.now();
@@ -300,14 +327,7 @@ public class RbiImportService {
         return props.getBaseUrl() + "NotificationUser.aspx?Id=" + id + "&Mode=0";
     }
 
-    String fetch(String url) throws Exception {
-        if (!url.startsWith(props.getBaseUrl())) throw new IllegalArgumentException("Not a page under " + props.getBaseUrl() + ": " + url);
-        HttpRequest req = HttpRequest.newBuilder(URI.create(url)).timeout(Duration.ofSeconds(60))
-                .header("User-Agent", "rbi-simplify/0.1 (reads public RBI pages)").GET().build();
-        HttpResponse<byte[]> res = http.send(req, HttpResponse.BodyHandlers.ofByteArray());
-        if (res.statusCode() != 200) throw new IllegalStateException("HTTP " + res.statusCode() + " from " + url);
-        return new String(res.body(), StandardCharsets.UTF_8);
-    }
+    String fetch(String url) throws Exception { return fetcher.fetch(url); }
 
     private ObjectNode nobody() {
         ObjectNode rule = json.createObjectNode();

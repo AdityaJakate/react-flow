@@ -125,7 +125,12 @@ All settings are environment variables, listed in `deploy/.env.example`.
 | `AI_SIMPLIFY_ENABLED`, `AI_SIMPLIFY_CRON` | `true`, 03:30 IST nightly | Runs the AI step after the text import |
 | `AI_MODEL`, `AI_EFFORT` | `claude-opus-5-5`, `medium` | Claude model and effort level used. Claude only |
 | `AI_MAX_DOCS` | `100` | Most documents simplified in one run, to cap spend |
+| `AI_DUTY_PASS_MAX_DOCS` | `50` | Most documents the "Fill in due dates and duty types with AI" job sends in one run (by hand only) |
 | `AI_MAX_INPUT_CHARS` | `1200000` | Documents longer than this are marked Too long and skipped |
+| `PUBLIC_BASE_URL` | none | This site's address (`https://rbi.example.com`), for links in emails and calendar files. Without it calendar events link to RBI's page and the weekly email is off |
+| `MAIL_HOST`, `MAIL_PORT`, `MAIL_USERNAME`, `MAIL_PASSWORD`, `MAIL_STARTTLS` | none, `587`, none, none, `true` | SMTP server for the weekly email. Without `MAIL_HOST` no mail is ever sent |
+| `MAIL_FROM` | none | Sender address of the weekly email |
+| `DIGEST_ENABLED`, `DIGEST_CRON` | `false`, Mondays 08:00 IST | Weekly email on or off, and when it runs (Spring cron, India time). It needs `MAIL_HOST`, `MAIL_FROM` and `PUBLIC_BASE_URL` too, and sends nothing while the register's trust checks are unmet (Admin shows why) |
 
 ## API
 
@@ -135,13 +140,18 @@ Public, no login:
 - `GET /api/view?profile={json}`: every document marked as applying or not, with obligations, penalties and deadlines
 - `GET /api/documents/{code}?profile={json}`: one document with chapters, versions, links, comparison, obligations and penalties
 - `GET /api/search?q=`: full-text search across documents and paragraphs
+- `GET /api/export/register.csv?profile={json}&scope=mine|all&includeUncheckedAi=false`: the register as CSV for Excel (UTF-8 with BOM); duties written by AI that no one has checked are left out unless asked for; the last rows say whether the register's checks are met
+- `GET /api/export/calendar.ics?…`: the same register's dates (fixed due dates, rules taking effect, documents in force later) as an iCalendar file
+- `GET /api/digest` (whether the weekly email is on here, and the register's trust checks), `POST /api/digest/subscribe`, `POST /api/digest/confirm?token=`, `POST /api/digest/unsubscribe?token=`: the weekly email, with double opt-in and one-click stop (`List-Unsubscribe` with `List-Unsubscribe-Post`). Emails link to the site's `/digest/confirm` and `/digest/stop` pages, which change nothing until the reader presses the button, so mail scanners that open links can't confirm or stop a sign-up; `GET /api/digest/confirm` and `GET /api/digest/unsubscribe` only redirect to those pages. Only the address and the setup answers are kept; sign-ups never confirmed are deleted after 7 days and stopped ones at the next weekly run
+- `GET /api/review-coverage`: per entity type, how many live duties an editor has checked, and the editor's target
+- `POST /api/reports`: "Report an error" on a duty (message, optional contact). Nginx limits it and the weekly email sign-up to a few a minute per visitor, and the confirm and stop buttons to 30 a minute
 - `POST /api/activity`: adds one to today's total for a document open, a reader tab or a click through to RBI's page. Only daily totals are kept, nothing about the visitor; clicks by signed-in editors aren't counted. Nginx limits it to a short burst per visitor
 
-Admin, behind a session login with CSRF protection: `/api/admin/documents`, `/api/admin/inbox`, `/api/admin/audit`, and `GET`/`POST /api/admin/import/rbi` (status of the RBI text import, and start a run now), `GET`/`POST /api/admin/ai/simplify` (status of the AI step, and start a run now), and `GET /api/admin/activity?days=7` (how many people opened each document, and which reader tabs they used, over 1 to 365 days). Every change is written to an audit log.
+Admin, behind a session login with CSRF protection: `/api/admin/documents`, `/api/admin/inbox`, `/api/admin/audit`, and `GET`/`POST /api/admin/import/rbi` (status of the RBI text import, and start a run now), `GET`/`POST /api/admin/ai/simplify` (status of the AI step, and start a run now), `GET /api/admin/activity?days=7` (how many people opened each document, and which reader tabs they used, over 1 to 365 days), `GET /api/admin/digest` (weekly email state, counts and last run), `GET /api/admin/review/queue` (unchecked duties with RBI's paragraph text), `PUT /api/admin/obligations/{code}/applicability`, `PUT /api/admin/review-targets/{type}` and `/api/admin/reports`. Every change is written to an audit log.
 
 Scheduled jobs, for editors:
 
-- `GET /api/admin/jobs`: every background job (`rss-ingest`, `rbi-import`, `ai-simplify`) with its schedule in words, the next run when its schedule is on, whether it can run on this server, and its last 10 runs since the server started. `scheduledRunsOn` is false when no schedule is on, as in dev mode
+- `GET /api/admin/jobs`: every background job (`rss-ingest`, `rbi-import`, `ai-simplify`, `ai-duty-pass`) with its schedule in words, the next run when its schedule is on, whether it can run on this server, and its last 10 runs since the server started. `scheduledRunsOn` is false when no schedule is on, as in dev mode
 - `POST /api/admin/jobs/{id}/run`: starts a run in the background and answers 202 with the job. 409 when it is already running or can't run on this server (the message says which), 404 for an unknown id. Each run by hand is written to the audit log
 
 The inbox's refresh and the RBI import and AI buttons share the same runs, so a job never runs twice at once.
@@ -178,6 +188,16 @@ Progress is in the `text_status` column and on the admin page. A page that fails
 Every obligation and penalty must cite the numbered RBI paragraph it comes from. Anything that cites a paragraph the document doesn't have is dropped. The reader marks this text as written by AI and shows RBI's own wording of each cited paragraph beside it. Documents an editor has written up are left alone, and AI obligations are stored apart from editor ones (`obligation.source = 'ai'`), so a re-run replaces only its own.
 
 Cost: each document is one API call, billed to the account the key belongs to (for Claude, the Claude Console account). Long Master Directions cost more than short notifications. `AI_MAX_DOCS` limits how many are done per night, so the first full pass is spread over several nights. Token counts for the last run are on the admin page. Get a Claude key at platform.claude.com. Progress is in the `ai_status` column (`Done`, `Declined`, `Skipped`, `Too long`, `Failed`); failed documents are tried again on the next run.
+
+### Due dates and duty types with AI (run by hand)
+
+Many AI duties have no due wording the rules can read (they are "Undated") or could only be sorted as "process". The admin Jobs page's "Fill in due dates and duty types with AI" job (`ai-duty-pass`, in `AiDutyPassService`) asks the AI provider in use about them. It has no schedule: it runs only when you press Run now, and each run spends API credits. One request per document holds the duties and the RBI paragraphs they cite, and asks for the due wording copied word for word, plus the duty type and functions from the fixed lists. What it keeps:
+
+- a due wording only when it is found in the cited paragraphs (spacing, quote marks and letter case aside); the due rules (`DueRuleParser`) then decide what kind of due it is, never the AI. A wording not in the text is dropped and counted;
+- a duty type and functions only when every value is one of the known ones (`classified_by = 'ai'`);
+- nothing on duties an editor reviewed or sorted.
+
+Each change is a `changed` row in the register's change log (actor `ai-duty-pass`); review state is left as it is. Every duty asked about gets `due_ai_checked_at`, so the next run carries on with the rest and never pays twice for one duty. Duties whose cited paragraphs aren't stored yet are not sent and wait for RBI's text. `AI_DUTY_PASS_MAX_DOCS` caps the documents per run; a run stops after 5 failures in a row. The run's summary on the Jobs page gives documents done, duties dated and sorted, wordings not found in the text, documents waiting for text, and tokens in and out.
 
 ### Summaries written in advance (no API key needed)
 

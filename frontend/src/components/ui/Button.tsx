@@ -32,3 +32,9 @@ export function LinkButton({ to, variant = 'secondary', size = 'md', icon, iconR
   }
   return <Link to={to} className={cls(variant, size, className)} {...rest}>{inner}</Link>;
 }
+
+/** A button that reads as a link: for opening a row from its title, or a small action inside a sentence. */
+export const TextButton = forwardRef<HTMLButtonElement, ButtonHTMLAttributes<HTMLButtonElement>>(
+  function TextButton({ className, children, ...rest }, ref) {
+    return <button ref={ref} type="button" className={['text-btn', className].filter(Boolean).join(' ')} {...rest}>{children}</button>;
+  });

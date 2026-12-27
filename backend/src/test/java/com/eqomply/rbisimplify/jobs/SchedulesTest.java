@@ -20,7 +20,10 @@ class SchedulesTest {
             "0 */15 * * * *  | Every 15 minutes",
             "0 30 1 * * *    | Every day at 01:30 IST",
             "0 30 3 * * ?    | Every day at 03:30 IST",
-            "0 0 9 * * MON   | Cron: 0 0 9 * * MON",
+            "0 0 9 * * MON   | Every Monday at 09:00 IST",
+            "0 30 7 * * SUN  | Every Sunday at 07:30 IST",
+            "0 0 9 * * MON-FRI | Cron: 0 0 9 * * MON-FRI",
+            "0 0 */2 * * MON | Cron: 0 0 */2 * * MON",
             "0 15 */6 * * *  | Cron: 0 15 */6 * * *",
             "not a cron      | Cron: not a cron",
     })

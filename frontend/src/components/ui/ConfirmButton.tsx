@@ -6,7 +6,7 @@ import type { IconName } from './Icon';
 export const CONFIRM_ARM_MS = 300;
 
 export interface ConfirmButtonProps {
-  /** Ask once more before acting. When false, the first press acts. */
+  /** Ask once more first. When false, the first press acts. */
   ask: boolean;
   /** Can't act now (running, pending, unavailable). Closes an open confirm. */
   blocked: boolean;

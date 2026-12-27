@@ -18,4 +18,6 @@ public class EntityType {
     @JdbcTypeCode(SqlTypes.JSON) @Column(name = "attribute_schema") public JsonNode attributeSchema;
     public boolean loaded;
     @Column(name = "sort_order") public int sortOrder;
+    /** Computed from the documents that apply to the type by {@link CoverageService}; never set by hand. */
+    public Coverage coverage = Coverage.NONE;
 }

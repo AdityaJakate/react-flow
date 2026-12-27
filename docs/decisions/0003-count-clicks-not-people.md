@@ -1,6 +1,6 @@
 # 0003: Count clicks, not who clicked
 
-Date: 26 December 2026. Status: accepted.
+Date: 26 December 2026. Status: accepted, amended by [0006](0006-count-clicks-by-entity-type.md) (entity type in the daily totals).
 
 ## Problem
 
@@ -15,7 +15,7 @@ Editors want to know which RBI documents people read, such as "100 people opened
 
 ## Decision and why
 
-Daily totals, in the `activity_count` table. They answer "how many people opened this", keep the table small, and store nothing personal: no name, ID, IP address, entity type or time of a single click. The upsert adds safely when two people click at once, and it reads the document table, so made-up document codes are never counted. Signed-in editors are not counted. Nginx limits each address to a short burst, and uses the address only for that limit.
+Daily totals, in the `activity_count` table. They answer "how many people opened this", keep the table small, and store nothing personal: no name, ID, IP address, entity type (until 0006) or time of a single click. The upsert adds safely when two people click at once, and it reads the document table, so made-up document codes are never counted. Signed-in editors are not counted. Nginx limits each address to a short burst, and uses the address only for that limit.
 
 ## What it costs
 

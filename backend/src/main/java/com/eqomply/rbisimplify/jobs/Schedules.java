@@ -5,6 +5,7 @@ import org.springframework.scheduling.support.CronExpression;
 import java.time.Instant;
 import java.time.ZoneId;
 import java.time.ZonedDateTime;
+import java.util.Locale;
 import java.util.Optional;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
@@ -18,13 +19,18 @@ public final class Schedules {
 
     private Schedules() {}
 
-    /** "Every 6 hours", "Every day at 01:30 IST", or "Cron: {expr}" for anything less common. */
+    /** "Every 6 hours", "Every day at 01:30 IST", "Every Monday at 08:00 IST", or "Cron: {expr}" for anything less common. */
     public static String describe(String cron) {
         String fallback = "Cron: " + cron;
         if (cron == null || !CronExpression.isValidExpression(cron)) return fallback;
         String[] f = cron.trim().split("\\s+");
-        if (f.length != 6 || !f[0].equals("0") || !everyDay(f[3], f[4], f[5])) return fallback;
+        if (f.length != 6 || !f[0].equals("0")) return fallback;
         String minute = f[1], hour = f[2];
+        Optional<String> weekday = weekday(f[5]);
+        if (isAny(f[3]) && f[4].equals("*") && weekday.isPresent() && isNumber(minute) && isNumber(hour)) {
+            return "Every %s at %02d:%02d IST".formatted(weekday.get(), Integer.parseInt(hour), Integer.parseInt(minute));
+        }
+        if (!everyDay(f[3], f[4], f[5])) return fallback;
         if (isNumber(minute) && isNumber(hour)) {
             return "Every day at %02d:%02d IST".formatted(Integer.parseInt(hour), Integer.parseInt(minute));
         }
@@ -42,6 +48,20 @@ public final class Schedules {
 
     private static boolean everyDay(String dayOfMonth, String month, String dayOfWeek) {
         return isAny(dayOfMonth) && month.equals("*") && isAny(dayOfWeek);
+    }
+
+    /** "Monday" for MON, and so on; empty for anything else, such as a range or a list of days. */
+    private static Optional<String> weekday(String field) {
+        return switch (field.toUpperCase(Locale.ROOT)) {
+            case "MON" -> Optional.of("Monday");
+            case "TUE" -> Optional.of("Tuesday");
+            case "WED" -> Optional.of("Wednesday");
+            case "THU" -> Optional.of("Thursday");
+            case "FRI" -> Optional.of("Friday");
+            case "SAT" -> Optional.of("Saturday");
+            case "SUN" -> Optional.of("Sunday");
+            default -> Optional.empty();
+        };
     }
 
     private static boolean isAny(String field) { return field.equals("*") || field.equals("?"); }

@@ -11,6 +11,8 @@ export type Column<T> = {
   align?: 'left' | 'right' | 'center';
   /** On a phone each row is a card: 'title' heads the card, 'full' takes its whole width. Others sit two to a line. */
   narrow?: 'title' | 'full';
+  /** The header is for screen readers only, as for a column of buttons. */
+  hideHeader?: boolean;
 };
 
 export type DataTableProps<T> = {
@@ -23,15 +25,38 @@ export type DataTableProps<T> = {
   pageSize?: number;
   initialSort?: { key: string; dir: 'asc' | 'desc' };
   toolbar?: ReactNode;
+  /** A line under the toolbar that explains something about the rows. */
+  notice?: ReactNode;
   emptyText?: ReactNode;
   onRowClick?: (row: T) => void;
   rowClassName?: (row: T) => string | undefined;
   caption?: string;
+  /** Extra class on the table's wrapper, for page-specific layout. */
+  className?: string;
+  /** Told what is typed in the search box, for a page that acts on it too. */
+  onSearchChange?: (q: string) => void;
 };
 
-/** Generic sortable, searchable, paginated table used by every list in the app. */
+type SortValue = string | number | undefined;
+
+/** Empty values go last whichever way the column is sorted. */
+function compareSortValues(x: SortValue, y: SortValue, dir: 1 | -1): number {
+  if (x == null && y == null) return 0;
+  if (x == null) return 1;
+  if (y == null) return -1;
+  return (x < y ? -1 : x > y ? 1 : 0) * dir;
+}
+
+/** Clicks on these inside a row do their own job and don't also open the row. */
+const INTERACTIVE = 'a, button, input, select, textarea, label';
+
+/**
+ * Generic sortable, searchable, paginated table used by every list in the app.
+ * With onRowClick, a mouse click anywhere on the row opens it; for keyboards and screen readers,
+ * put a real button or link in the title cell (TextButton) that does the same.
+ */
 export function DataTable<T>({ rows, columns, rowKey, searchText, searchPlaceholder = 'Search', pageSize = 10, initialSort,
-                               toolbar, emptyText = 'Nothing to show.', onRowClick, rowClassName, caption }: DataTableProps<T>) {
+                               toolbar, notice, emptyText = 'Nothing to show.', onRowClick, rowClassName, caption, className, onSearchChange }: DataTableProps<T>) {
   const [q, setQ] = useState('');
   const [sort, setSort] = useState(initialSort);
   const [page, setPage] = useState(0);
@@ -43,13 +68,10 @@ export function DataTable<T>({ rows, columns, rowKey, searchText, searchPlacehol
     const col = sort && columns.find((c) => c.key === sort.key);
     if (col?.sortValue) {
       const dir = sort!.dir === 'asc' ? 1 : -1;
-      out = [...out].sort((a, b) => {
-        const x = col.sortValue!(a), y = col.sortValue!(b);
-        if (x == null && y == null) return 0;
-        if (x == null) return 1;
-        if (y == null) return -1;
-        return (x < y ? -1 : x > y ? 1 : 0) * dir;
-      });
+      // Work out each row's sort value once, not on every comparison: some lists have ~20k rows.
+      out = out.map((row) => ({ row, key: col.sortValue!(row) }))
+        .sort((a, b) => compareSortValues(a.key, b.key, dir))
+        .map((x) => x.row);
     }
     return out;
   }, [rows, q, sort, columns, searchText]);
@@ -64,18 +86,19 @@ export function DataTable<T>({ rows, columns, rowKey, searchText, searchPlacehol
   };
 
   return (
-    <div className="dt">
+    <div className={['dt', className].filter(Boolean).join(' ')}>
       {(searchText || toolbar) && (
         <div className="dt-toolbar">
           {searchText && (
             <label className="search-box">
               <Icon name="search" size={14} />
-              <input value={q} onChange={(e) => { setQ(e.target.value); setPage(0); }} placeholder={searchPlaceholder} aria-label={searchPlaceholder} />
+              <input value={q} onChange={(e) => { setQ(e.target.value); setPage(0); onSearchChange?.(e.target.value); }} placeholder={searchPlaceholder} aria-label={searchPlaceholder} />
             </label>
           )}
           {toolbar && <div className="dt-tools">{toolbar}</div>}
         </div>
       )}
+      {notice && <div className="dt-notice">{notice}</div>}
       <div className="dt-scroll">
         <table>
           {caption && <caption className="sr-only">{caption}</caption>}
@@ -91,7 +114,7 @@ export function DataTable<T>({ rows, columns, rowKey, searchText, searchPlacehol
                         {c.header}
                         <span className="sort-arrow">{active ? (sort!.dir === 'asc' ? '▲' : '▼') : '↕'}</span>
                       </button>
-                    ) : c.header}
+                    ) : c.hideHeader ? <span className="sr-only">{c.header}</span> : c.header}
                   </th>
                 );
               })}
@@ -103,8 +126,7 @@ export function DataTable<T>({ rows, columns, rowKey, searchText, searchPlacehol
             )}
             {shown.map((r) => (
               <tr key={rowKey(r)} className={[onRowClick ? 'is-clickable' : '', rowClassName?.(r) ?? ''].join(' ').trim() || undefined}
-                  onClick={onRowClick ? () => onRowClick(r) : undefined} tabIndex={onRowClick ? 0 : undefined}
-                  onKeyDown={onRowClick ? (e) => { if (e.key === 'Enter' && e.target === e.currentTarget) { e.preventDefault(); onRowClick(r); } } : undefined}>
+                  onClick={onRowClick ? (e) => { if (!(e.target as HTMLElement).closest(INTERACTIVE)) onRowClick(r); } : undefined}>
                 {columns.map((c) => (
                   <td key={c.key} data-label={c.header} className={[c.align && `is-${c.align}`, c.narrow && `dt-${c.narrow}`].filter(Boolean).join(' ') || undefined}>{c.render(r)}</td>
                 ))}

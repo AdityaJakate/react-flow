@@ -1,4 +1,7 @@
-import type { DocumentDetail, Meta, Profile, SearchHit, View } from './types';
+import type {
+  CrosswalkResult, DigestAvailability, DigestConfirmResult, DocumentDetail, EntityGroup, ErrorReportRequest, FaqSearchResult, ImpactNote,
+  Meta, PenaltiesResult, Profile, ReturnsResult, ReviewCoverage, SearchHit, SiteChange, View,
+} from './types';
 
 export class ApiError extends Error {
   constructor(public status: number, message: string) { super(message); }
@@ -58,11 +61,72 @@ export async function request<T>(path: string, init: RequestInit = {}, retries =
   return data as T;
 }
 
-const profileParam = (p?: Profile) => (p && p.entityType ? `profile=${encodeURIComponent(JSON.stringify(p))}` : '');
+/** A file the server sends to save, with the name it gave. */
+export type DownloadedFile = { blob: Blob; filename?: string };
+
+/** The file name in a Content-Disposition header (`attachment; filename="a.csv"`), or undefined. */
+export function filenameOf(disposition: string | null): string | undefined {
+  const m = disposition?.match(/filename\*?=(?:UTF-8'')?"?([^";]+)"?/i);
+  return m ? decodeURIComponent(m[1]) : undefined;
+}
+
+/** Fetches a file as a blob. Errors are ApiErrors with the status, so a caller can tell a 429 from the rest. */
+export async function download(path: string): Promise<DownloadedFile> {
+  let res: Response;
+  try {
+    res = await fetch(path, { credentials: 'same-origin' });
+  } catch {
+    throw new ApiError(0, 'Could not reach the server. Check your connection and try again.');
+  }
+  if (!res.ok) {
+    const data = parseJson(await res.text()) as { error?: string } | undefined;
+    throw new ApiError(res.status, data?.error ?? `Request failed (${res.status})`);
+  }
+  return { blob: await res.blob(), filename: filenameOf(res.headers.get('Content-Disposition')) };
+}
+
+export const profileParam = (p?: Profile) => (p && p.entityType ? `profile=${encodeURIComponent(JSON.stringify(p))}` : '');
+
+/** A query string from the parts that have a value: `{ a: '1', b: undefined }` → "a=1". */
+export function query(parts: Record<string, string | undefined>): string {
+  return Object.entries(parts).filter(([, v]) => v).map(([k, v]) => `${k}=${encodeURIComponent(v!)}`).join('&');
+}
+
+const withQuery = (path: string, qs: string) => (qs ? `${path}?${qs}` : path);
+
+/** The returns calendar for the profile (every return with one when there is none). */
+export const returnsCalendarPath = (p?: Profile) => `/api/export/returns.ics${p?.entityType ? `?${profileParam(p)}` : ''}`;
+
+export type PenaltyFilter = { entityGroup?: EntityGroup; theme?: string };
+
+/** The most register changes the server returns in one reply (its limit is 200). */
+export const CHANGES_LIMIT = 200;
 
 export const api = {
   meta: () => request<Meta>('/api/meta'),
   view: (p?: Profile) => request<View>(`/api/view?${profileParam(p)}`),
-  document: (code: string, p?: Profile) => request<DocumentDetail>(`/api/documents/${encodeURIComponent(code)}?${profileParam(p)}`),
+  /** `asOn` (YYYY-MM-DD): work the document out as on that day; today when left out. */
+  document: (code: string, p?: Profile, asOn?: string) =>
+    request<DocumentDetail>(withQuery(`/api/documents/${encodeURIComponent(code)}`, [profileParam(p), query({ asOn })].filter(Boolean).join('&'))),
+  /** Register changes after `since` (an instant), newest first, for the documents that apply to the profile (all without one). */
+  changes: (since: string, p?: Profile, limit = CHANGES_LIMIT) => {
+    const profile = profileParam(p);
+    return request<SiteChange[]>(`/api/changes?since=${encodeURIComponent(since)}&limit=${limit}${profile ? `&${profile}` : ''}`);
+  },
+  impact: (code: string, p?: Profile) => request<ImpactNote>(`/api/documents/${encodeURIComponent(code)}/impact?${profileParam(p)}`),
   search: (q: string) => request<SearchHit[]>(`/api/search?q=${encodeURIComponent(q)}`),
+  digest: () => request<DigestAvailability>('/api/digest'),
+  /** 202 with no body for any well-formed request: it never says whether the address is known. */
+  subscribe: (email: string, profile: Profile) =>
+    request<void>('/api/digest/subscribe', { method: 'POST', body: JSON.stringify({ email, profile }) }),
+  confirmDigest: (token: string) => request<DigestConfirmResult>(`/api/digest/confirm?token=${encodeURIComponent(token)}`, { method: 'POST' }),
+  stopDigest: (token: string) => request<Record<string, never>>(`/api/digest/unsubscribe?token=${encodeURIComponent(token)}`, { method: 'POST' }),
+  reviewCoverage: () => request<ReviewCoverage[]>('/api/review-coverage'),
+  report: (r: ErrorReportRequest) => request<void>('/api/reports', { method: 'POST', body: JSON.stringify(r) }),
+  crosswalk: (q: string, limit = 50) => request<CrosswalkResult>(`/api/crosswalk?q=${encodeURIComponent(q)}&limit=${limit}`),
+  returns: (p?: Profile) => request<ReturnsResult>(`/api/returns?${profileParam(p)}`),
+  penalties: (f: PenaltyFilter = {}) => request<PenaltiesResult>(withQuery('/api/penalties', query(f))),
+  /** Searches RBI's FAQs. A blank `q` returns no questions. */
+  faqs: (q: string, limit = 20) => request<FaqSearchResult>(`/api/faqs?${query({ q, limit: String(limit) })}`),
+  download,
 };

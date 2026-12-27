@@ -64,11 +64,12 @@ export function AdminInboxPage() {
   const columns: Column<InboxRow>[] = [
     { key: 'date', header: 'Published', width: '140px', render: (i) => <span className="nowrap">{fmtDate(i.publishedAt)}</span>, sortValue: (i) => i.publishedAt },
     { key: 'feed', header: 'Feed', width: '150px', render: (i) => <span className="cell-sub">{i.feed}</span>, sortValue: (i) => i.feed },
-    { key: 'title', narrow: 'title', header: 'Title', render: (i) => <span className="cell-title">{i.title}</span> },
+    { key: 'title', narrow: 'title', header: 'Title', render: (i) => (i.link
+        ? <a className="cell-title" href={i.link} target="_blank" rel="noopener noreferrer">{i.title}<span className="sr-only"> (opens RBI's website)</span></a>
+        : <span className="cell-title">{i.title}</span>) },
     { key: 'status', header: 'Status', width: '100px', render: (i) => <Badge tone={i.status === 'NEW' ? 'blue' : 'neutral'}>{i.status.toLowerCase()}</Badge> },
-    { key: 'act', header: '', width: '260px', align: 'right', render: (i) => (
+    { key: 'act', header: '', width: '190px', align: 'right', render: (i) => (
       <div className="cell-actions">
-        {i.link && <LinkButton to={i.link} size="sm" icon="external">RBI</LinkButton>}
         {i.status === 'NEW' && <>
           <Button size="sm" onClick={() => ignore.mutate(i.id)}>Ignore</Button>
           <LinkButton size="sm" variant="primary" icon="plus"

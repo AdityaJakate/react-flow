@@ -5,6 +5,7 @@ import com.eqomply.rbisimplify.ingest.rbi.RbiImportService;
 import org.springframework.core.annotation.Order;
 import org.springframework.stereotype.Component;
 
+import java.util.List;
 import java.util.Map;
 import java.util.Optional;
 
@@ -26,6 +27,15 @@ public class RbiImportJob implements ScheduledJob {
     @Override public String description() {
         return "Reads the full text of documents that don't have it yet, and looks for new notifications on rbi.org.in. "
                 + "It goes slowly, one page every few seconds.";
+    }
+    @Override public List<String> inputs() {
+        return List.of("RBI's page for each document that has no text yet", "RBI's notification pages, from where the last run stopped",
+                "RBI's list of withdrawn circulars and its FAQ pages");
+    }
+    @Override public List<String> outputs() {
+        return List.of("Each document's chapters and paragraphs, in RBI's words", "New notifications, on the reader pages straight away",
+                "Who a document covers, when its cover is still pending and its text says so", "Links between documents",
+                "Where withdrawn circulars went, and RBI's FAQs");
     }
     @Override public String cron() { return props.getCron(); }
     @Override public boolean scheduled() { return props.isEnabled(); }

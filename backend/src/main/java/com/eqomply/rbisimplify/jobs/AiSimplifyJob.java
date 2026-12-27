@@ -7,8 +7,8 @@ import org.springframework.core.annotation.Order;
 import org.springframework.stereotype.Component;
 
 import java.util.Locale;
+import java.util.List;
 import java.util.Map;
-import java.util.Objects;
 import java.util.Optional;
 import java.util.stream.Collectors;
 
@@ -34,14 +34,16 @@ public class AiSimplifyJob implements ScheduledJob {
         return "Writes a plain summary, obligations and penalties for documents whose full text is in, up to "
                 + count(props.getMaxDocumentsPerRun(), "document") + " a run.";
     }
+    @Override public List<String> inputs() { return List.of("Documents whose full text is in and that the AI hasn't read yet"); }
+    @Override public List<String> outputs() {
+        return List.of("A plain summary, duties and penalty notes for each document, shown as written by AI and not checked",
+                "Duties added, changed or retired, in the register's change log");
+    }
     @Override public String cron() { return props.getCron(); }
     @Override public boolean scheduled() { return props.isEnabled(); }
     @Override public boolean costsCredits() { return true; }
 
-    @Override public Optional<String> unavailableReason() {
-        return simplifier.available() ? Optional.empty()
-                : Optional.of(Objects.requireNonNullElse(simplifier.problem(), "No API key is set."));
-    }
+    @Override public Optional<String> unavailableReason() { return AiJobs.unavailableReason(simplifier); }
 
     @Override public JobResult run() { return toResult(service.run(props.getMaxDocumentsPerRun())); }
 

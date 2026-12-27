@@ -1,52 +1,137 @@
 package com.eqomply.rbisimplify.document;
 
+import com.eqomply.rbisimplify.faq.FaqDtos;
 import com.fasterxml.jackson.databind.JsonNode;
 
 import java.math.BigDecimal;
+import java.time.Instant;
 import java.time.LocalDate;
 import java.util.List;
 
-/** Read models returned by the public API. */
+/** Read models returned by the public API. Null fields are left out of the JSON. */
 public final class Dtos {
     private Dtos() {}
 
     public record Deadline(LocalDate on, String what) {}
 
+    /** A short pointer to another document. */
+    public record DocRef(String code, String title, LocalDate issuedOn) {}
+
+    /**
+     * {@code status} is the computed label ("In force from 1 Jan 2027"); {@code statusKind} its {@link DocumentStatus}
+     * name; {@code statusNote} the editor's free-text note that used to be the status. {@code live} says whether the
+     * document's obligations count in the register. {@code addedAt}: when it was added here. {@code commentBy}: the
+     * comment deadline of a draft, when known.
+     */
     public record DocumentSummary(String code, String type, String title, String shortTitle, String refNo, LocalDate issuedOn,
                                   String effective, String status, String addressee, String line, String sourceUrl,
                                   String action, Deadline deadline, boolean applies, String reason,
-                                  String source, String sourceListUrl) {}
+                                  String source, String sourceListUrl,
+                                  String statusKind, String statusNote, LocalDate effectiveOn, LocalDate endedOn, DocRef endedBy,
+                                  String endedNote, String endedSourceUrl, LocalDate updatedAsOn, boolean live,
+                                  String match, List<MatchReason> matchReasons, Instant addedAt, LocalDate commentBy) {}
 
+    /**
+     * One condition of an applicability rule, worded for readers: the setup question, the reader's answer and what the
+     * rule needs. {@code scope}: document, chapter or obligation (whose rule it is).
+     */
+    public record MatchReason(String attr, String question, String yourAnswer, String ruleNeeds, boolean met, String scope) {}
+
+    /** A profile answer as a reader gave it, with its question. {@code answer} null means not answered. */
+    public record ProfileAnswer(String attr, String question, String answer) {}
+
+    /** When an obligation is due. {@code kind} and {@code frequency} are the database spellings ("fixed", "half_yearly"). */
+    public record DueRuleView(String kind, String frequency, Integer withinDays, String event, LocalDate dueOn,
+                              LocalDate effectiveFrom, String referenceDate, String text, String para) {}
+
+    /** Where an obligation's words come from: RBI_TEXT, AI_UNCHECKED, REVIEWED (with who and when) or OUR_MAPPING. */
+    public record SourceTagView(String kind, String reviewedBy, Instant reviewedAt) {}
+
+    /**
+     * {@code quote} is present only when it was found word for word in the cited paragraphs, and then
+     * {@code quoteTag} is "RBI_TEXT". {@code live} is false when its document no longer applies or it was retired.
+     * {@code dutyType}, {@code functions} and {@code classifiedBy} are database spellings ("board_approval", "itsc_ciso",
+     * "rules"); {@code penalisedTheme} is our mapping that RBI has penalised this theme. {@code applicabilityFrom}:
+     * "inherited" (the document's rule) or "editor" (set for this duty by an editor).
+     */
     public record ObligationView(String code, String documentCode, String documentTitle, String para, String title, String plain,
-                                 String quote, List<String> steps, String priority, LocalDate dueOn, String source) {}
+                                 String quote, List<String> steps, LocalDate dueOn, String source,
+                                 boolean live, SourceTagView sourceTag, String quoteTag, DueRuleView due, Instant retiredAt,
+                                 String dutyType, List<String> functions, String classifiedBy, boolean penalisedTheme,
+                                 String applicabilityFrom) {}
 
-    /** A consequence of not complying, as the document's own text states it, read by AI. */
-    public record PenaltyNote(String text, List<String> paras) {}
+    /** A date when rules take effect: an obligation that only says "apply these from ...", or a document starting later. */
+    public record TakesEffectEvent(String documentCode, String documentTitle, String obligationCode, String title, LocalDate on) {}
+
+    /**
+     * A consequence of not complying, as the document's own text states it, read by AI. {@code kind}: "direction_power"
+     * when the note only names the sections the document is issued under (shown as "What the text says", never as the
+     * penalty section), else "consequence".
+     */
+    public record PenaltyNote(String text, List<String> paras, String kind) {}
 
     public record PenaltyView(String code, LocalDate orderDate, LocalDate pressDate, String pressUrl, String entityName,
                               BigDecimal amountLakh, String finding, String documentCode, String documentTitle, String para,
                               String ruleNote, List<String> steps) {}
 
     public record View(String entityType, String entityTypeName, boolean loaded, List<DocumentSummary> documents,
-                       List<ObligationView> obligations, List<PenaltyView> penalties) {}
+                       List<ObligationView> obligations, List<PenaltyView> penalties, List<TakesEffectEvent> events) {}
 
     public record VersionView(String label, String dated, String note, boolean current) {}
 
+    /**
+     * {@code notices}: the documents that change this paragraph, soonest first; null (left out) when there are none.
+     * {@code inForceFrom}: the paragraph's own start, else its document's (null for drafts); {@code inForceOnDate}: that
+     * start is on or before the day the detail was worked out for (see {@link AsOnView}).
+     */
     public record ParagraphView(String no, String heading, String text, String plain, String note, JsonNode history,
-                                List<String> refs, String changeLabel) {}
+                                List<String> refs, String changeLabel, List<ParagraphNotice> notices,
+                                LocalDate inForceFrom, boolean inForceOnDate) {}
+
+    /**
+     * A document that changes a paragraph. {@code kind}: Changed, Inserted, Deleted or Repealed. {@code effectiveOn}: when
+     * that change is in force, null when not known. {@code statusKind}: the changing document's computed status.
+     * {@code inForceOnDate}: {@code effectiveOn} is known and on or before the day worked out for.
+     */
+    public record ParagraphNotice(String documentCode, String title, LocalDate effectiveOn, String statusKind, String kind,
+                                  boolean inForceOnDate) {}
 
     public record ChapterView(String code, String name, String ruleLabel, List<ParagraphView> paragraphs) {}
 
-    public record LinkView(String relation, String direction, String code, String type, String title, LocalDate issuedOn, String status) {}
+    /**
+     * {@code status} is the linked document's computed label, {@code statusKind} its {@link DocumentStatus} name, both as on
+     * the day worked out for. {@code effectiveOn}: the linked document's own effective date.
+     */
+    public record LinkView(String relation, String direction, String code, String type, String title, LocalDate issuedOn, String status,
+                           String statusKind, LocalDate effectiveOn) {}
+
+    /**
+     * The day a document's detail was worked out for, and the documents that change it, split by whether they were in
+     * force on that day (effective on or before it) or not yet (later, or no date, as for drafts).
+     */
+    public record AsOnView(LocalDate date, boolean isToday, String note, List<LinkView> amendmentsInForce,
+                           List<LinkView> amendmentsNotYet) {}
 
     public record ComparisonRowView(String para, String kind, String oldText, String newText, String note) {}
 
     public record ComparisonView(String oldLabel, String newLabel, String line, List<ComparisonRowView> rows) {}
 
+    /**
+     * A change to the register that a document caused. {@code kind}: added, changed, retired or reviewed.
+     * {@code fields}: for "changed", {"title": {"old": "...", "new": "..."}, ...}.
+     */
+    public record ChangeView(String obligationCode, String obligationTitle, String kind, LocalDate effectiveFrom,
+                             Instant changedAt, JsonNode fields) {}
+
+    /** A register change from the site-wide feed: a {@link ChangeView} with the document that caused it (short title). */
+    public record SiteChangeView(String obligationCode, String obligationTitle, String kind, LocalDate effectiveFrom,
+                                 Instant changedAt, JsonNode fields, String documentCode, String documentTitle) {}
+
     public record DocumentDetail(DocumentSummary document, String preamble, List<String> summary, String summaryKind, List<String> todos,
                                  List<VersionView> versions, List<ChapterView> chapters, List<LinkView> links,
                                  ComparisonView comparison, List<ObligationView> obligations, List<PenaltyView> penalties,
-                                 String whatChanged, List<PenaltyNote> penaltyNotes, String aiModel) {}
+                                 String whatChanged, List<PenaltyNote> penaltyNotes, String aiModel, List<ChangeView> changes,
+                                 LocalDate textReadOn, AsOnView asOn, FaqDtos.DocumentFaqs faqs) {}
 
     public record SearchHit(String documentCode, String documentTitle, String para, String heading, String snippet, double rank) {}
 }
