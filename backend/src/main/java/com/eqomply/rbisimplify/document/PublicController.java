@@ -62,9 +62,11 @@ public class PublicController {
         return views.view(profiles.parse(profile), archive);
     }
 
+    /** A document's detail as on {@code asOn} (YYYY-MM-DD; today when left out), worked out from the dates we hold. */
     @GetMapping("/documents/{code}")
-    public DocumentDetail document(@PathVariable String code, @RequestParam(required = false) String profile) {
-        return views.detail(code, profiles.parse(profile));
+    public DocumentDetail document(@PathVariable String code, @RequestParam(required = false) String profile,
+                                   @RequestParam(required = false) String asOn) {
+        return views.detail(code, profiles.parse(profile), AsOnDate.parse(asOn));
     }
 
     /** What this document changed in the register: obligations added, changed or retired, newest first. */

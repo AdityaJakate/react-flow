@@ -47,6 +47,18 @@ class ParagraphNoticesTest {
     }
 
     @Test
+    void insertingOrDeletingASubParagraphChangesTheParagraphItSitsIn() {
+        changer("ucbA", "Changes", "Amends the UCB directions.");
+        List<ComparisonRow> rows = List.of(row("4(ix)", "Added"), row("7(2)", "Removed"), row("9", "Added"));
+        assertThat(ParagraphNotices.kindsByChanger("4", rows, changers, words))
+                .as("paragraph 4 was there before; only its clause (ix) is new").containsExactly(Map.entry("ucbA", NoticeKind.CHANGED));
+        assertThat(ParagraphNotices.kindsByChanger("4(ix)", rows, changers, words)).containsExactly(Map.entry("ucbA", NoticeKind.INSERTED));
+        assertThat(ParagraphNotices.kindsByChanger("7", rows, changers, words)).containsExactly(Map.entry("ucbA", NoticeKind.CHANGED));
+        assertThat(ParagraphNotices.kindsByChanger("9(1)", rows, changers, words))
+                .as("a sub-paragraph of an inserted paragraph is new too").containsExactly(Map.entry("ucbA", NoticeKind.INSERTED));
+    }
+
+    @Test
     void aChangerThatOnlyCitesTheParagraphChangesOrRepealsIt() {
         changer("nt-13539", "Changes", "Paragraphs 12, 24 and 31 are replaced, paragraph 15(4) is deleted.");
         changer("nt-13396", "Repeals", "Repeals paragraph 69 with the whole Direction.");

@@ -27,7 +27,7 @@ export function sourceTagText(tag: Tag): string {
 
 export const isAiUnchecked = (item: { sourceTag?: Tag }) => item.sourceTag?.kind === 'AI_UNCHECKED';
 
-export const AI_UNCHECKED_NOTE = "AI, not checked: read from RBI's text by AI and not yet checked by a person. Check the cited paragraph before you rely on it.";
+export const AI_UNCHECKED_NOTE = "AI, not checked: read from RBI's text by AI; no person has checked it yet.";
 
 /** The one line that explains the "AI, not checked" tag, shown once per list. */
 export function UncheckedAiNote() {
@@ -46,7 +46,7 @@ export function SourceTag({ tag }: { tag?: Tag }) {
 }
 
 const SUMMARY_SOURCES: Record<string, { tag: 'AI_UNCHECKED' | 'RBI_TEXT'; line: string }> = {
-  ai: { tag: 'AI_UNCHECKED', line: "Written by AI from RBI's text, in plain words, and not yet checked by a person. Check the full text before you rely on it." },
+  ai: { tag: 'AI_UNCHECKED', line: "Written by AI from RBI's text, in plain words. No person has checked it yet." },
   extract: { tag: 'RBI_TEXT', line: "RBI's own sentences, picked from the text." },
 };
 

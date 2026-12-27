@@ -9,6 +9,8 @@ import com.eqomply.rbisimplify.document.DocumentStatusService.Statuses;
 import com.eqomply.rbisimplify.document.Dtos.*;
 import com.eqomply.rbisimplify.entitytype.EntityType;
 import com.eqomply.rbisimplify.entitytype.EntityTypeRepository;
+import com.eqomply.rbisimplify.faq.FaqService;
+import com.eqomply.rbisimplify.impact.NoticeKind;
 import com.eqomply.rbisimplify.impact.ParagraphNotices;
 import com.eqomply.rbisimplify.obligation.Obligation;
 import com.eqomply.rbisimplify.obligation.ObligationChange;
@@ -16,10 +18,12 @@ import com.eqomply.rbisimplify.obligation.ObligationChangeRepository;
 import com.eqomply.rbisimplify.obligation.ObligationRepository;
 import com.eqomply.rbisimplify.obligation.Register;
 import com.eqomply.rbisimplify.penalty.Penalty;
+import com.eqomply.rbisimplify.penalty.PenaltyNoteKind;
 import com.eqomply.rbisimplify.penalty.PenaltyRepository;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
+import java.time.LocalDate;
 import java.util.*;
 import java.util.stream.Collectors;
 
@@ -39,14 +43,16 @@ public class ViewService {
     private final DocumentStatusService statuses;
     private final TextReadDates textReadDates;
     private final ParagraphNotices notices;
+    private final FaqService faqs;
 
     public ViewService(DocumentRepository documents, DocumentLinkRepository links, ComparisonRepository comparisons,
                        ObligationRepository obligations, ObligationChangeRepository changes, PenaltyRepository penalties,
                        EntityTypeRepository entityTypes, MatchService matches, DocumentStatusService statuses,
-                       TextReadDates textReadDates, ParagraphNotices notices) {
+                       TextReadDates textReadDates, ParagraphNotices notices, FaqService faqs) {
         this.documents = documents; this.links = links; this.comparisons = comparisons; this.obligations = obligations;
         this.changes = changes; this.penalties = penalties; this.entityTypes = entityTypes; this.matches = matches;
         this.statuses = statuses; this.textReadDates = textReadDates; this.notices = notices;
+        this.faqs = faqs;
     }
 
     public View view(Map<String, Object> profile) {
@@ -95,12 +101,22 @@ public class ViewService {
     }
 
     public DocumentDetail detail(String code, Map<String, Object> profile) {
+        return detail(code, profile, null);
+    }
+
+    /**
+     * A document's detail worked out as on {@code asOn} (today when null): its status, its links' statuses, whether
+     * each paragraph and change notice had come into force, and which amendments were in force by then. Recomputed
+     * from the dates we hold; nothing is stored.
+     */
+    public DocumentDetail detail(String code, Map<String, Object> profile, LocalDate asOn) {
         Document d = published(code);
         ProfileMatch match = matches.forProfile(profile).orElse(null);
         List<Obligation> current = currentObligations(d);
         DocumentMatch m = match == null ? null : match.match(d, rules(current));
         boolean applies = m != null && m.applies();
-        Statuses status = statuses.all();
+        LocalDate today = statuses.today();
+        Statuses status = statuses.all(asOn == null ? today : asOn);
         ComputedStatus own = status.of(d);
         List<LinkView> linkViews = new ArrayList<>();
         Set<String> seen = new HashSet<>();
@@ -118,20 +134,53 @@ public class ViewService {
         return new DocumentDetail(
                 DtoMapper.summary(d, own, match, m), d.preamble, d.summary, d.summaryKind, d.todos,
                 d.versions.stream().map(v -> new VersionView(v.label, v.dated, v.note, v.current)).toList(),
-                chapters(d, notices.of(d, status)),
+                chapters(d, notices.of(d, status), status.today()),
                 linkViews, cmp,
                 current.stream()
                         .filter(o -> match == null || (applies && match.matches(o.applicability)))
                         .map(o -> DtoMapper.obligation(o, own.live())).toList(),
                 penalties.findByDocumentOrderByOrderDateDesc(d).stream().map(this::penalty).toList(),
                 d.aiChanges, penaltyNotes(d), "Done".equals(d.aiStatus) ? d.aiModel : null, changes(d),
-                textReadDates.of(d));
+                textReadDates.of(d), asOn(status.today(), today, linkViews), faqs.forDocument(d.id));
     }
 
-    private static List<ChapterView> chapters(Document d, Map<Long, List<ParagraphNotice>> noticesByParagraph) {
+    static final String AS_ON_NOTE = "Worked out from the dates we hold; it is not a record of what this site showed on that date.";
+    static final String CHANGED_BY = "Changed by";
+
+    /** The day worked out for, with the documents that change this one split by whether they were in force by then. */
+    static AsOnView asOn(LocalDate day, LocalDate today, List<LinkView> links) {
+        List<LinkView> inForce = new ArrayList<>();
+        List<LinkView> notYet = new ArrayList<>();
+        for (LinkView l : links) {
+            if (!CHANGED_BY.equals(l.relation())) continue;
+            (InForceOn.on(l.effectiveOn(), day) ? inForce : notYet).add(l);
+        }
+        Comparator<LinkView> byDate = Comparator.comparing(LinkView::effectiveOn, Comparator.nullsLast(Comparator.<LocalDate>naturalOrder()))
+                .thenComparing(LinkView::code);
+        inForce.sort(byDate);
+        notYet.sort(byDate);
+        return new AsOnView(day, day.equals(today), AS_ON_NOTE, inForce, notYet);
+    }
+
+    private static List<ChapterView> chapters(Document d, Map<Long, List<ParagraphNotice>> noticesByParagraph, LocalDate day) {
         return d.chapters.stream().map(c -> new ChapterView(c.code, c.name, c.ruleLabel, c.paragraphs.stream()
-                .map(p -> new ParagraphView(p.no, p.heading, p.body, p.plain, p.note, p.history, p.refs, p.changeLabel,
-                        noticesByParagraph.get(p.id))).toList())).toList();
+                .map(p -> {
+                    List<ParagraphNotice> notices = noticesByParagraph.get(p.id);
+                    return paragraph(p, notices, InForceOn.from(p.effectiveFrom, d.effectiveOn, insertedOn(notices)), day);
+                })
+                .toList())).toList();
+    }
+
+    /** The earliest date an amendment that inserted the paragraph comes into force; null when none did or none gives one. */
+    static LocalDate insertedOn(List<ParagraphNotice> notices) {
+        if (notices == null) return null;
+        return notices.stream().filter(n -> NoticeKind.INSERTED.label().equals(n.kind()) && n.effectiveOn() != null)
+                .map(ParagraphNotice::effectiveOn).min(Comparator.naturalOrder()).orElse(null);
+    }
+
+    private static ParagraphView paragraph(Paragraph p, List<ParagraphNotice> notices, LocalDate inForceFrom, LocalDate day) {
+        return new ParagraphView(p.no, p.heading, p.body, p.plain, p.note, p.history, p.refs, p.changeLabel, notices,
+                inForceFrom, InForceOn.on(inForceFrom, day));
     }
 
     /** A published document by code, or 404. */
@@ -171,16 +220,18 @@ public class ViewService {
 
     private static LinkView link(String relation, String direction, Document other, Statuses status) {
         ComputedStatus s = status.of(other);
-        return new LinkView(relation, direction, other.code, other.docType, other.title, other.issuedOn, s.label(), s.kind().name());
+        return new LinkView(relation, direction, other.code, other.docType, other.title, other.issuedOn, s.label(), s.kind().name(),
+                other.effectiveOn);
     }
 
-    private static List<PenaltyNote> penaltyNotes(Document d) {
+    public static List<PenaltyNote> penaltyNotes(Document d) {
         List<PenaltyNote> out = new ArrayList<>();
         if (d.aiPenalties == null || !d.aiPenalties.isArray()) return out;
         for (var n : d.aiPenalties) {
             List<String> paras = new ArrayList<>();
             n.path("paras").forEach(p -> paras.add(p.asText()));
-            out.add(new PenaltyNote(n.path("text").asText(), paras));
+            String text = n.path("text").asText();
+            out.add(new PenaltyNote(text, paras, PenaltyNoteKind.of(text).value()));
         }
         return out;
     }

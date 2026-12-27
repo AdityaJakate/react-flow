@@ -90,7 +90,7 @@ class CrosswalkAndReturnsIntegrationTest {
         mvc.perform(get("/api/returns")).andExpect(status().isOk())
                 .andExpect(jsonPath("$.total").value(232))
                 .andExpect(jsonPath("$.entityType").doesNotExist())
-                .andExpect(jsonPath("$.note").value("RBI's list gives no due dates. Check the paragraph for when each is due."))
+                .andExpect(jsonPath("$.note").value("RBI's list gives no due dates. Where an editor has read one from RBI's text, it shows here; otherwise check the paragraph."))
                 .andExpect(jsonPath("$.rows[0].sno").value("1"))
                 .andExpect(jsonPath("$.rows[0].dueOn").doesNotExist())
                 .andExpect(jsonPath("$.rows[231].sno").value("227"))

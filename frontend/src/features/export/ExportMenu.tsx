@@ -1,13 +1,13 @@
 import { useCallback, useId, useRef, useState, type MouseEvent } from 'react';
-import { api } from '../../api/client';
 import type { GateState, Obligation } from '../../api/types';
 import { GateLine } from '../../components/GateLine';
-import { Button, useAnnounce } from '../../components/ui';
+import { Button } from '../../components/ui';
 import { useDisclosure } from '../../hooks/useDisclosure';
 import { useDismiss } from '../../hooks/useDismiss';
 import { useProfile } from '../profile/profile';
 import { useScope } from '../scope/scope';
-import { EXPORTS, exportErrorText, exportFilename, exportPath, exportRowCount, saveFile, type ExportKind } from './export';
+import { EXPORTS, exportFilename, exportPath, exportRowCount, type ExportKind } from './export';
+import { useFileDownload } from './useFileDownload';
 
 type Props = {
   /** The register for the page's scope, before the page's own filters: what the file holds. */
@@ -27,11 +27,11 @@ export function ExportMenu({ obligations, hideUncheckedAi, gate, filtered }: Pro
   const { scope, mine } = useScope();
   const menu = useDisclosure();
   const wrap = useRef<HTMLDivElement>(null);
-  const announce = useAnnounce();
   const helpId = useId();
   const [ticked, setTicked] = useState(false);
-  const [busy, setBusy] = useState<ExportKind>();
-  const [error, setError] = useState<string>();
+  const file = useFileDownload();
+  const busy = file.busy as ExportKind | undefined;
+  const error = file.error;
 
   const includeUncheckedAi = ticked && !hideUncheckedAi;
   const settings = { profile, scope, includeUncheckedAi };
@@ -41,18 +41,8 @@ export function ExportMenu({ obligations, hideUncheckedAi, gate, filtered }: Pro
   useDismiss(wrap, menu.open, dismiss);
 
   const download = async (kind: ExportKind) => {
-    setBusy(kind);
-    setError(undefined);
-    try {
-      const file = await api.download(exportPath(kind, settings));
-      saveFile(file.blob, file.filename ?? exportFilename(kind));
-      close();
-      announce(EXPORTS[kind].done);
-    } catch (e) {
-      setError(exportErrorText(e));
-    } finally {
-      setBusy(undefined);
-    }
+    const saved = await file.start({ key: kind, path: exportPath(kind, settings), filename: (n) => n ?? exportFilename(kind), done: EXPORTS[kind].done });
+    if (saved) close();
   };
 
   return (

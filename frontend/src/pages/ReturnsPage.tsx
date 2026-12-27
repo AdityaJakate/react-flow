@@ -7,7 +7,9 @@ import type { RbiReturn, ReturnDuty } from '../api/types';
 import { Card, DataTable, ErrorState, Loading, PageHeader, TextButton, type Column } from '../components/ui';
 import { useProfile } from '../features/profile/profile';
 import { RegisterSubnav } from '../features/register/RegisterSubnav';
-import { RETURNS_NOTE, dutiesShown, dutyLink, footnoteText, returnSearchText, returnsSubtitle } from '../features/returns/returns';
+import { ReturnDueCell } from '../features/returns/ReturnDue';
+import { ReturnsCalendarButton } from '../features/returns/ReturnsCalendarButton';
+import { RETURNS_NOTE, calendarCount, calendarLine, dutiesShown, dutyLink, footnoteText, returnSearchText, returnsSubtitle } from '../features/returns/returns';
 import { useScope } from '../features/scope/scope';
 import { shortenTitle, usePageTitle } from '../hooks/usePageTitle';
 
@@ -19,6 +21,7 @@ const COLUMNS: Column<RbiReturn>[] = [
         {footnoteText(r.footnote) && <div className="cell-sub">{footnoteText(r.footnote)}</div>}
       </div>) },
   { key: 'frequency', header: 'Frequency', width: '160px', render: (r) => r.frequency, sortValue: (r) => r.frequency },
+  { key: 'due', header: 'Due', width: '220px', render: (r) => <ReturnDueCell due={r.due} />, sortValue: (r) => r.due?.nextDueOn ?? (r.due ? '9' : undefined) },
   { key: 'filer', header: 'Who files', width: '240px', render: (r) => <span className="cell-sub">{r.filer}</span> },
   { key: 'mode', header: 'Mode', width: '120px', render: (r) => r.mode, sortValue: (r) => r.mode },
   { key: 'duties', header: 'Linked duties (our mapping)', width: '300px', narrow: 'full', render: (r) => <LinkedDuties duties={r.duties} />,
@@ -34,15 +37,18 @@ export function ReturnsPage() {
   const q = useQuery({ queryKey: ['returns', asked], queryFn: () => api.returns(asked) });
   const rows = q.data?.rows ?? NONE;
   const source = q.data?.sources[0];
+  const ready = calendarCount(rows);
 
   return (
     <>
-      <PageHeader title="Returns to RBI" subtitle={returnsSubtitle(mine ? profile?.entityType : undefined)} />
+      <PageHeader title="Returns to RBI" subtitle={returnsSubtitle(mine ? profile?.entityType : undefined)}
+                  actions={q.data && <ReturnsCalendarButton ready={ready} profile={asked} />} />
       <RegisterSubnav />
       {q.isLoading ? <Loading /> : q.error ? <ErrorState error={q.error} /> : (
         <>
+          <p className="small muted">{calendarLine(ready, rows.length)}</p>
           <p className="note register-note">
-            {q.data!.note || RETURNS_NOTE}
+            {RETURNS_NOTE}
             {source && <>{' '}From <a href={source.url} target="_blank" rel="noopener noreferrer">RBI's List of Returns Submitted to RBI
               <span className="sr-only"> (opens RBI's website)</span></a>, read on {fmtDate(source.readOn)}.</>}
           </p>

@@ -2,6 +2,7 @@ import { Navigate, Route, Routes } from 'react-router-dom';
 import { AppShell } from './components/layout/AppShell';
 import { useProfile } from './features/profile/profile';
 import { DocumentsPage } from './pages/DocumentsPage';
+import { FollowingPage } from './pages/FollowingPage';
 import { HelpPage } from './pages/HelpPage';
 import { ImpactNotePage } from './pages/ImpactNotePage';
 import { ObligationsPage } from './pages/ObligationsPage';
@@ -15,6 +16,7 @@ import { AdminDocumentEditPage } from './pages/admin/AdminDocumentEditPage';
 import { AdminDocumentsPage } from './pages/admin/AdminDocumentsPage';
 import { AdminInboxPage } from './pages/admin/AdminInboxPage';
 import { AdminLayout } from './pages/admin/AdminLayout';
+import { AdminReturnsPage } from './pages/admin/AdminReturnsPage';
 import { AdminReviewPage } from './pages/admin/AdminReviewPage';
 import { CrosswalkPage } from './pages/CrosswalkPage';
 import { DigestActionPage, DigestResultPage } from './pages/DigestPages';
@@ -32,6 +34,7 @@ export function App() {
         <Route index element={<Home />} />
         <Route path="setup" element={<SetupPage />} />
         <Route path="overview" element={<OverviewPage />} />
+        <Route path="following" element={<FollowingPage />} />
         <Route path="documents" element={<DocumentsPage />} />
         <Route path="documents/:code" element={<ReaderPage />} />
         <Route path="documents/:code/impact" element={<ImpactNotePage />} />
@@ -50,6 +53,7 @@ export function App() {
           <Route path="inbox" element={<AdminInboxPage />} />
           <Route path="activity" element={<AdminActivityPage />} />
           <Route path="review" element={<AdminReviewPage />} />
+          <Route path="returns" element={<AdminReturnsPage />} />
           <Route path="documents/:code" element={<AdminDocumentEditPage />} />
         </Route>
         <Route path="*" element={<Navigate to="/" replace />} />

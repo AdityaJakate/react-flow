@@ -1,5 +1,5 @@
 import { request } from './client';
-import type { ApplicabilityFrom, ClassifiedBy, DueRule, DutyFunction, DutyType, GateState, StatusKind } from './types';
+import type { ApplicabilityFrom, ClassifiedBy, DueRule, DutyFunction, DutyType, GateState, RbiReturn, StatusKind } from './types';
 
 export type EndKind = 'Withdrawn' | 'Superseded' | 'Repealed';
 
@@ -52,7 +52,13 @@ export const adminApi = {
   reportsFor: (code: string) => request<ErrorReport[]>(`/api/admin/obligations/${enc(code)}/reports`),
   setReportStatus: (id: number, status: ErrorReport['status']) =>
     request<ErrorReport>(`/api/admin/reports/${id}`, { method: 'PUT', body: JSON.stringify({ status }) }),
+  /** Sets when a return is due from RBI's wording; the server reads it with the duties' parser and says what it can't. */
+  setReturnDue: (id: number, due: ReturnDueRequest) =>
+    request<RbiReturn>(`/api/admin/returns/${id}/due`, { method: 'PUT', body: JSON.stringify(due) }),
+  clearReturnDue: (id: number) => request<void>(`/api/admin/returns/${id}/due`, { method: 'DELETE' }),
 };
+
+export type ReturnDueRequest = { dueText: string; documentCode: string; para: string };
 
 const enc = encodeURIComponent;
 

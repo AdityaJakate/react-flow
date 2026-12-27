@@ -59,6 +59,21 @@ public final class ParaMentions {
     }
 
     /**
+     * As {@link #covers}, but only when the label names the paragraph itself, a range holding it or a paragraph it sits
+     * in: "41" and "41 to 45" cover "41(1)" wholly, while "41(1)" covers only part of "41".
+     */
+    public static boolean coversWhole(String label, String paragraphNo) {
+        if (label == null || paragraphNo == null) return false;
+        String no = norm(paragraphNo);
+        for (String item : LIST_SEPARATOR.split(label.trim())) {
+            if (item.isBlank()) continue;
+            String[] ends = RANGE.split(item.trim());
+            if (ends.length == 2 ? inRange(norm(ends[0]), norm(ends[1]), no) : within(norm(item), no)) return true;
+        }
+        return false;
+    }
+
+    /**
      * True when the text cites the paragraph in words ("paragraph 12", "paras 25, 26 and 30"). A bare number is not a
      * citation, and neither is an insertion point ("inserted after paragraph 60").
      */
@@ -74,7 +89,12 @@ public final class ParaMentions {
     }
 
     private static boolean nested(String a, String b) {
-        return a.equals(b) || b.startsWith(a + "(") || a.startsWith(b + "(");
+        return within(a, b) || a.startsWith(b + "(");
+    }
+
+    /** {@code b} is {@code a} or one of its sub-paragraphs. */
+    private static boolean within(String a, String b) {
+        return a.equals(b) || b.startsWith(a + "(");
     }
 
     /** {@code no} lies between {@code from} and {@code to}, compared by number, then letter suffix (A < Z < ZA). */

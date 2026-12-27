@@ -128,7 +128,9 @@ export type Change = {
 /** A register change from the site-wide feed (/api/changes): a Change with the document that caused it. */
 export type SiteChange = Change & { documentCode: string; documentTitle: string };
 
-export type PenaltyNote = { text: string; paras: string[] };
+/** `direction_power`: the note says which section the Directions are made under; shown as "What the text says", never as the penalty section. */
+export type PenaltyNoteKind = 'direction_power' | 'consequence';
+export type PenaltyNote = { text: string; paras: string[]; kind?: PenaltyNoteKind };
 
 export type Penalty = {
   code: string; orderDate: string; pressDate?: string; pressUrl?: string; entityName: string; amountLakh?: number;
@@ -169,6 +171,8 @@ export type ParagraphNotice = {
   effectiveOn?: string;
   statusKind: StatusKind;
   kind: ParagraphNoticeKind;
+  /** Whether that change is in force on the date the page is worked out for. Older servers leave it out. */
+  inForceOnDate?: boolean;
 };
 
 export type Paragraph = {
@@ -176,12 +180,30 @@ export type Paragraph = {
   history?: { what: string; when: string }[]; refs?: string[]; changeLabel?: string;
   /** Sorted soonest first, undated last. Absent when there are none. */
   notices?: ParagraphNotice[];
+  /** When it starts: its own date, else the document's, never before an amendment that inserts it. Absent for drafts. */
+  inForceFrom?: string;
+  /** Whether it had started on the date the page is worked out for. Older servers leave it out. */
+  inForceOnDate?: boolean;
 };
 export type Chapter = { code: string; name: string; ruleLabel?: string; paragraphs: Paragraph[] };
 export type Link = {
   relation: string; direction: 'in' | 'out'; code: string; type: string; title: string; issuedOn: string;
-  /** Computed label, as on DocumentSummary. */
+  /** Computed label, as on DocumentSummary, worked out for the page's date. */
   status: string; statusKind: StatusKind;
+  /** The other document's effective date. */
+  effectiveOn?: string;
+};
+
+/** The date a document is worked out for. Nothing is stored: the server works it out from the dates it holds. */
+export type AsOn = {
+  date: string;
+  isToday: boolean;
+  /** "Worked out from the dates we hold; it is not a record of what this site showed on that date." */
+  note: string;
+  /** Documents that change this one, in force on the date. */
+  amendmentsInForce: Link[];
+  /** The same, not yet in force on the date (or undated drafts). */
+  amendmentsNotYet: Link[];
 };
 export type CompareRow = { para: string; kind: string; oldText?: string; newText?: string; note?: string };
 export type Comparison = { oldLabel: string; newLabel: string; line?: string; rows: CompareRow[] };
@@ -195,6 +217,10 @@ export type DocumentDetail = {
   changes: Change[];
   /** When this document's text was read from RBI's page. */
   textReadOn?: string;
+  /** The date the page is worked out for. Older servers leave it out. */
+  asOn?: AsOn;
+  /** RBI's FAQs linked to its paragraphs and to the document as a whole. Older servers leave it out. */
+  faqs?: DocumentFaqs;
 };
 
 export type SearchHit = { documentCode: string; documentTitle: string; para?: string; heading?: string; snippet: string; rank: number };
@@ -313,9 +339,102 @@ export type RbiReturn = {
   sourceUrl: string; readOn: string;
   /** Our mapping. */
   duties: ReturnDuty[];
+  /** Absent until an editor has checked when it is due. */
+  due?: ReturnDue;
 };
 export type ReturnsResult = {
   entityType?: string; total: number; linkedDuties: number; rows: RbiReturn[];
   sources: { url: string; readOn: string; rows: number }[];
   note: string;
+  /** Rows with an editor-checked due rule. Older servers leave it out. */
+  checked?: number;
 };
+
+/** When a return is due, as an editor read it from RBI's paragraph. Only checked rules are ever sent. */
+export type ReturnDue = {
+  kind: Exclude<DueKind, 'undated'>;
+  frequency?: DueFrequency;
+  withinDays?: number;
+  event?: string;
+  dueOn?: string;
+  referenceDate?: string;
+  /** The editor's wording, as typed: RBI's words from the paragraph. */
+  text: string;
+  para: string;
+  documentCode: string;
+  documentTitle: string;
+  /** The site's due words, as for duties: "Every quarter, by the 15th of the month after each quarter". */
+  words: string;
+  /** true: found word for word in RBI's stored text; false: not found; absent: that paragraph's text isn't stored. */
+  wordingInText?: boolean;
+  nextDueOn?: string;
+  /** In the returns calendar: a set day each month, quarter, half year or year, or a fixed future date. */
+  inCalendar: boolean;
+  checkedBy: string;
+  checkedAt: string;
+};
+
+/** Our mapping of a penalised entity's name to a group of entity types. */
+export type EntityGroup = 'BANK' | 'COOP_BANK' | 'RRB' | 'NBFC' | 'HFC' | 'PSO' | 'OTHER';
+
+/** A section of an Act RBI fines a group under. Only rows an editor checked against the Act's text are sent. */
+export type PenaltyPower = { act: string; section: string; label: string; sourceUrl: string; readOn: string };
+
+export type PenaltyGroup = {
+  code: EntityGroup; label: string; entityTypes: string[];
+  /** Penalties loaded for the group, whatever the filters. */
+  count: number;
+  powers: PenaltyPower[];
+};
+
+export type PenaltyTheme = { key: string; label: string; kind: 'document' | 'duty_type'; count: number };
+
+export type PenaltyRow = Penalty & {
+  entityGroup: EntityGroup; entityGroupLabel: string;
+  themes: { key: string; label: string }[];
+  /** Present with `para`: the paragraph is our mapping, not RBI's order. */
+  paraTag?: 'OUR_MAPPING';
+  /** The document's AI notes on the sections its Directions are made under. Never the penalty section. */
+  textSays: PenaltyNote[];
+};
+
+export type PenaltiesResult = {
+  entityGroup?: EntityGroup; theme?: string;
+  total: number; shown: number;
+  /** "8 penalties loaded for NBFCs; too few to read a trend" */
+  sampleNote: string;
+  tooFewForTrend: boolean;
+  /** The filtered group's checked sections; [] without a group filter. */
+  powers: PenaltyPower[];
+  groups: PenaltyGroup[];
+  themes: PenaltyTheme[];
+  rows: PenaltyRow[];
+  mappingNote: string;
+};
+
+export type FaqLinkKind = 'rbi_cites' | 'our_mapping';
+/** Why an FAQ is linked here: RBI's answer names it ("RBI text"), or we matched it by title words ("Our mapping"). */
+export type FaqLink = { kind: FaqLinkKind; label: string; matchedOn: string };
+
+/** One of RBI's FAQ pages. */
+export type FaqPage = { externalId: string; title: string; url: string; issuedOn?: string; readOn: string };
+
+/** A question and answer in RBI's own words. Answers keep RBI's breaks: show them with white-space: pre-line. */
+export type FaqItem = { id: number; no?: string; section?: string; question: string; answer: string; faq: FaqPage };
+
+export type LinkedFaq = FaqItem & { link: FaqLink };
+
+export type DocumentFaqs = {
+  /** Keyed by paragraph number exactly as in the chapters. */
+  byParagraph: Record<string, LinkedFaq[]>;
+  /** Links to the document as a whole. */
+  document: LinkedFaq[];
+};
+
+export type FaqDocumentLink = { documentCode: string; documentTitle: string; para?: string; kind: FaqLinkKind; label: string };
+export type FaqSearchItem = FaqItem & {
+  /** Plain text in which <b>…</b> marks the matched words. */
+  snippet?: string;
+  links: FaqDocumentLink[];
+};
+export type FaqSearchResult = { q: string; total: number; limit: number; items: FaqSearchItem[]; pages: (FaqPage & { items: number })[] };

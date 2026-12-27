@@ -31,6 +31,8 @@ export type DataTableProps<T> = {
   caption?: string;
   /** Extra class on the table's wrapper, for page-specific layout. */
   className?: string;
+  /** Told what is typed in the search box, for a page that acts on it too. */
+  onSearchChange?: (q: string) => void;
 };
 
 type SortValue = string | number | undefined;
@@ -52,7 +54,7 @@ const INTERACTIVE = 'a, button, input, select, textarea, label';
  * put a real button or link in the title cell (TextButton) that does the same.
  */
 export function DataTable<T>({ rows, columns, rowKey, searchText, searchPlaceholder = 'Search', pageSize = 10, initialSort,
-                               toolbar, notice, emptyText = 'Nothing to show.', onRowClick, rowClassName, caption, className }: DataTableProps<T>) {
+                               toolbar, notice, emptyText = 'Nothing to show.', onRowClick, rowClassName, caption, className, onSearchChange }: DataTableProps<T>) {
   const [q, setQ] = useState('');
   const [sort, setSort] = useState(initialSort);
   const [page, setPage] = useState(0);
@@ -88,7 +90,7 @@ export function DataTable<T>({ rows, columns, rowKey, searchText, searchPlacehol
           {searchText && (
             <label className="search-box">
               <Icon name="search" size={14} />
-              <input value={q} onChange={(e) => { setQ(e.target.value); setPage(0); }} placeholder={searchPlaceholder} aria-label={searchPlaceholder} />
+              <input value={q} onChange={(e) => { setQ(e.target.value); setPage(0); onSearchChange?.(e.target.value); }} placeholder={searchPlaceholder} aria-label={searchPlaceholder} />
             </label>
           )}
           {toolbar && <div className="dt-tools">{toolbar}</div>}
