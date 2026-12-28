@@ -3,10 +3,19 @@ import { countOf, fmtInstant } from '../../api/format';
 import type { SourceTag } from '../../api/types';
 import type { Tone } from '../../components/ui';
 
-/** Where the duty's words came from, as the register tags them. */
-export function reviewSourceTag(item: Pick<ReviewItem, 'reviewState' | 'reviewedBy' | 'reviewedAt' | 'source'>): SourceTag {
-  if (item.reviewState === 'reviewed') return { kind: 'REVIEWED', reviewedBy: item.reviewedBy, reviewedAt: item.reviewedAt };
+type Tagged = Pick<ReviewItem, 'reviewState' | 'reviewedBy' | 'reviewedAt' | 'source'> & Partial<Pick<ReviewItem, 'sourceTag' | 'address'>>;
+
+/**
+ * Where the duty's words came from, as the register tags them. An unchecked AI duty is "Passed automatic checks" only
+ * when the server says so; it is never worked out here from the checks, because the server's rule has more to it.
+ */
+export function reviewSourceTag(item: Tagged): SourceTag {
+  if (item.reviewState === 'reviewed') {
+    const address = item.sourceTag?.kind === 'REVIEWED' && item.sourceTag.address ? item.sourceTag.address : item.address;
+    return { kind: 'REVIEWED', reviewedBy: item.reviewedBy, reviewedAt: item.reviewedAt, ...(address ? { address } : {}) };
+  }
   if (item.source === 'editor') return { kind: 'REVIEWED' };
+  if (item.sourceTag?.kind === 'AUTO_CHECKED') return { kind: 'AUTO_CHECKED' };
   return { kind: 'AI_UNCHECKED' };
 }
 
@@ -38,6 +47,11 @@ export function nextAfter<T extends { code: string }>(items: T[], code: string):
   return items[i + 1] ?? items.find((x) => x.code !== code);
 }
 
+/** Says what the marks in RBI's text mean; the quoted sentence only when one is marked. */
+export const markLegend = (quoteMarked: boolean) =>
+  (quoteMarked ? 'Highlighted: the exact sentence quoted. Underlined: meaning words such as shall, may and provided that.'
+    : 'Underlined: meaning words such as shall, may and provided that.');
+
 /** "RBI's text, para 12", or without a paragraph when the duty names none. */
 export const rbiTextHeading = (para?: string) => (para ? `RBI's text, para ${para}` : "RBI's text");
 
@@ -51,16 +65,16 @@ export function queueCountText(total: number, state: ReviewState, withReports = 
 
 type Reviewed = Pick<ReviewItem, 'reviewedBy' | 'reviewedAt' | 'source'>;
 
-/** Who reviewed it and when, for a row: "Reviewed by asha, 12 Dec 2026". */
+/** Who checked it and when, for a row in the editors' queue: "Checked by asha · 12 Dec 2026". */
 export function reviewedLine({ reviewedBy, reviewedAt, source }: Reviewed): string {
-  if (!reviewedAt) return source === 'editor' ? 'Written by an editor' : 'Reviewed';
-  return reviewedBy ? `Reviewed by ${reviewedBy}, ${fmtInstant(reviewedAt)}` : `Reviewed ${fmtInstant(reviewedAt)}`;
+  if (!reviewedAt) return source === 'editor' ? 'Written by an editor' : 'Checked by an editor';
+  return `Checked by ${reviewedBy ?? 'an editor'} · ${fmtInstant(reviewedAt)}`;
 }
 
-/** The same as a sentence, for the duty's own page: "Reviewed by asha on 12 Dec 2026." */
+/** The same as a sentence, for the duty's own page: "Checked by asha on 12 Dec 2026." */
 export function reviewedSentence({ reviewedBy, reviewedAt, source }: Reviewed): string {
-  if (!reviewedAt) return source === 'editor' ? 'Written by an editor.' : 'Reviewed.';
-  return `Reviewed${reviewedBy ? ` by ${reviewedBy}` : ''} on ${fmtInstant(reviewedAt)}.`;
+  if (!reviewedAt) return source === 'editor' ? 'Written by an editor.' : 'Checked by an editor.';
+  return `Checked by ${reviewedBy ?? 'an editor'} on ${fmtInstant(reviewedAt)}.`;
 }
 
 /** "2 new reports" in amber, else "3 reports, all done", else nothing. */

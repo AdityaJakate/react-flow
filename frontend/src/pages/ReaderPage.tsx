@@ -13,7 +13,7 @@ import { readOnText } from '../components/IndependenceLine';
 import { NotInRegisterBanner } from '../components/NotInRegisterBanner';
 import { RbiQuote } from '../components/RbiQuote';
 import { RegisterChanges } from '../components/RegisterChanges';
-import { SourceTag, UncheckedAiNote, summarySource } from '../components/SourceTag';
+import { DutyFootLine, SourceTag, UncheckedAiNote, summarySource } from '../components/SourceTag';
 import { StatusBadge, statusNoteShown } from '../components/StatusBadge';
 import { SupersessionTrail } from '../components/SupersessionTrail';
 import { WhoItCoversLine } from '../components/WhoItCovers';
@@ -183,7 +183,7 @@ function ObligationCard({ o }: { o: Obligation }) {
         <DutyTypeBadge type={o.dutyType} />
         <FunctionChips functions={o.functions} />
         <DueLabel rule={dueRuleOf(o)} />
-        {o.para && <span>Para {o.para}</span>}
+        {o.address ? <span>{o.address}</span> : o.para && <span>Para {o.para}</span>}
         <PenalisedThemeBadge show={!!o.penalisedTheme} />
       </div>
       {o.dutyType && <p className="ob-sorted"><ClassifiedBy by={o.classifiedBy} /></p>}
@@ -191,6 +191,7 @@ function ObligationCard({ o }: { o: Obligation }) {
       {o.plain && <p>{o.plain}</p>}
       <RbiQuote quote={o.quote} para={o.para} verified={o.quoteTag === 'RBI_TEXT'} />
       {o.steps.length > 0 && <ol>{o.steps.map((s) => <li key={s}>{s}</li>)}</ol>}
+      <DutyFootLine />
       <ReportErrorToggle obligation={o} />
     </Card>
   );

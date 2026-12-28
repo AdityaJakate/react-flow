@@ -50,7 +50,7 @@ it('sorts fixed dates first and undated duties last', async () => {
 it('hides unchecked AI duties on request, says how many, and brings them back', async () => {
   open();
   await screen.findByText('AI duty');
-  expect(screen.getByText(/AI, not checked: read from RBI's text by AI/)).toBeInTheDocument();
+  expect(screen.getByText(/AI draft · not checked: read from RBI's text by AI/)).toBeInTheDocument();
   fireEvent.click(screen.getByRole('switch', { name: 'Hide unchecked AI' }));
   expect(screen.queryByText('AI duty')).not.toBeInTheDocument();
   expect(screen.getByText(/1 hidden because AI wrote it/)).toBeInTheDocument();
@@ -73,6 +73,7 @@ it('opens a duty from the button in its title, with RBI\'s text and the paragrap
   expect(within(panel).getByText("RBI's text, para 12, 14")).toBeInTheDocument();
   expect(within(panel).getByText('Rule as written: By March 31, 2099')).toBeInTheDocument();
   expect(within(panel).getByRole('link', { name: 'Open the paragraph' })).toHaveAttribute('href', '/documents/md-1?tab=full#para-12');
+  expect(within(panel).getByText("RBI's text prevails. Reading aid, not legal advice.")).toBeInTheDocument();
 });
 
 it('lists the takes-effect dates on request', async () => {
@@ -132,7 +133,7 @@ it('shows the duty type, who sorted it, who and the penalties link in the panel'
   fireEvent.click(await screen.findByRole('button', { name: 'AI duty' }));
   const panel = screen.getByRole('dialog', { name: 'AI duty' });
   expect(within(panel).getByText('Return')).toBeInTheDocument();
-  expect(within(panel).getByText('Sorted by AI, not checked')).toBeInTheDocument();
+  expect(within(panel).getByText('Sorted by AI · not checked')).toBeInTheDocument();
   expect(within(panel).getByText('Audit Committee of the Board')).toBeInTheDocument();
   expect(within(panel).queryByText('Penalties')).not.toBeInTheDocument();
   fireEvent.click(within(panel).getByRole('button', { name: 'Close' }));

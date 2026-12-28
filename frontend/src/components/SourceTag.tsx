@@ -5,39 +5,51 @@ import { Badge, Icon, type IconName, type Tone } from './ui';
 const LOOK: Record<SourceKind, { tone: Tone; icon: IconName; dashed?: boolean; className?: string }> = {
   RBI_TEXT: { tone: 'neutral', icon: 'docs', className: 'badge-outline' },
   AI_UNCHECKED: { tone: 'ai', icon: 'sparkle', dashed: true },
+  // Not teal: teal means AI wrote it and nothing more. The words say no person read it.
+  AUTO_CHECKED: { tone: 'green', icon: 'checkCircle' },
   REVIEWED: { tone: 'ai', icon: 'check' },
   OUR_MAPPING: { tone: 'purple', icon: 'link' },
 };
 
-/** A person's name as shown to readers: never a whole email address. */
-const displayName = (who: string) => who.split('@')[0];
+export const AI_DRAFT_TEXT = 'AI draft · not checked';
+export const AUTO_CHECKED_TEXT = 'Passed automatic checks · not read by a person';
+
+/** "para 5.2(b)" from "Para 5.2(b)" or "5.2(b)"; a chapter address ("Ch IV, 2(1)(b)") as it is. */
+export function addressText(address?: string): string | undefined {
+  const a = address?.trim();
+  if (!a) return undefined;
+  if (/^para\s/i.test(a)) return `para ${a.replace(/^para\s+/i, '')}`;
+  if (/^(ch|chapter|annex)\b/i.test(a)) return a;
+  return `para ${a}`;
+}
 
 export function sourceTagText(tag: Tag): string {
   switch (tag.kind) {
     case 'RBI_TEXT': return 'RBI text';
-    case 'AI_UNCHECKED': return 'AI, not checked';
+    case 'AI_UNCHECKED': return AI_DRAFT_TEXT;
+    case 'AUTO_CHECKED': return AUTO_CHECKED_TEXT;
     case 'OUR_MAPPING': return 'Our mapping';
-    case 'REVIEWED': {
-      const who = tag.reviewedBy ? displayName(tag.reviewedBy) : 'an editor';
-      const on = fmtInstant(tag.reviewedAt);
-      return `Reviewed by ${who}${on ? ` on ${on}` : ''}`;
-    }
+    // "Checked by an editor · 12 Dec 2026 · para 5.2(b)", leaving out what isn't known. Never a name or "Verified".
+    case 'REVIEWED': return ['Checked by an editor', fmtInstant(tag.reviewedAt), addressText(tag.address)].filter(Boolean).join(' · ');
   }
 }
 
 export const isAiUnchecked = (item: { sourceTag?: Tag }) => item.sourceTag?.kind === 'AI_UNCHECKED';
 
-export const AI_UNCHECKED_NOTE = "AI, not checked: read from RBI's text by AI; no person has checked it yet.";
+export const AI_UNCHECKED_NOTE = `${AI_DRAFT_TEXT}: read from RBI's text by AI; no person has checked it yet.`;
 
-/** The one line that explains the "AI, not checked" tag, shown once per list. */
+/** The one line that explains the "AI draft · not checked" tag, shown once per list. */
 export function UncheckedAiNote() {
   return <p className="muted small">{AI_UNCHECKED_NOTE}</p>;
 }
 
-/** Where a piece of text came from: RBI's own words, AI not yet checked, checked by a person, or our own mapping. */
+/**
+ * Where a piece of text came from: RBI's own words, an AI draft, an AI draft that passed the automatic checks, checked
+ * by an editor, or our own mapping.
+ */
 export function SourceTag({ tag }: { tag?: Tag }) {
   if (!tag) return null;
-  const look = LOOK[tag.kind];
+  const look = LOOK[tag.kind] ?? LOOK.AI_UNCHECKED;
   return (
     <Badge tone={look.tone} dashed={look.dashed} pill className={look.className}>
       <Icon name={look.icon} size={12} />{sourceTagText(tag)}
@@ -52,3 +64,10 @@ const SUMMARY_SOURCES: Record<string, { tag: 'AI_UNCHECKED' | 'RBI_TEXT'; line: 
 
 /** Who wrote a document's summary, from its `summaryKind`: AI, RBI's own sentences, or (undefined) an editor. */
 export const summarySource = (summaryKind?: string) => (summaryKind ? SUMMARY_SOURCES[summaryKind] : undefined);
+
+/** The line under every duty: RBI's text wins over ours. */
+export const DUTY_FOOT_TEXT = "RBI's text prevails. Reading aid, not legal advice.";
+
+export function DutyFootLine() {
+  return <p className="small muted duty-foot">{DUTY_FOOT_TEXT}</p>;
+}

@@ -7,7 +7,7 @@ import {
   ClassifiedBy, DUTY_FUNCTIONS, DUTY_TYPES, DutyTypeBadge, FunctionChips, PenalisedThemeBadge, dutyTypeLabel, functionOptionLabel,
 } from '../components/DutyBadges';
 import { quoteHeading } from '../components/RbiQuote';
-import { SourceTag, sourceTagText, UncheckedAiNote } from '../components/SourceTag';
+import { DutyFootLine, SourceTag, sourceTagText, UncheckedAiNote } from '../components/SourceTag';
 import { WhoItCoversFact } from '../components/WhoItCovers';
 import { Button, Card, DataTable, EmptyState, ErrorState, LinkButton, Loading, PageHeader, Segmented, SidePanel, TextButton, Toggle, type Column } from '../components/ui';
 import { useDigestAvailability } from '../features/digest/useDigest';
@@ -65,7 +65,7 @@ export function ObligationsPage() {
     <>
       <PageHeader title="Obligations"
                   subtitle={mine ? 'What the documents that apply to you ask you to do.' : 'What the loaded documents ask regulated entities to do.'}
-                  actions={<ExportMenu obligations={all} hideUncheckedAi={ai.hide} gate={gate} filtered={register.active} />} />
+                  actions={<ExportMenu obligations={all} gate={gate} filtered={register.active} />} />
       <RegisterSubnav />
       <p className="note register-note">
         Shows duties from documents in force{mine ? ' for you' : ''}. Not shown: withdrawn, superseded and draft texts, and dates that only say when rules take effect.
@@ -135,13 +135,14 @@ function ObligationPanel({ o, onClose }: { o?: Obligation; onClose: () => void }
           <dt>Who</dt><dd>{o.functions?.length ? <FunctionChips functions={o.functions} /> : <span className="muted">No function named</span>}</dd>
           {o.penalisedTheme && <><dt>Penalties</dt><dd className="fact-line">
             <PenalisedThemeBadge /><Link to={link(`${doc}?tab=penalties`)}>See penalties on this document</Link></dd></>}
-          <dt>From</dt><dd>{o.documentTitle}{o.para ? `, paragraph ${o.para}` : ''}</dd>
+          <dt>From</dt><dd>{o.documentTitle}{o.address ? `, ${o.address}` : o.para ? `, paragraph ${o.para}` : ''}</dd>
           {o.applicabilityFrom && <><dt>Who it covers</dt><dd><WhoItCoversFact from={o.applicabilityFrom} documentLink={link(doc!)} /></dd></>}
           {o.plain && <><dt>In plain words</dt><dd>{o.plain}</dd></>}
           {o.quote && <><dt>{quoteHeading(o.para)}</dt><dd><blockquote>{o.quote}</blockquote></dd></>}
           {o.steps.length > 0 && <><dt>Steps</dt><dd><ol>{o.steps.map((s) => <li key={s}>{s}</li>)}</ol></dd></>}
         </dl>
       )}
+      {o && <DutyFootLine />}
       {o && report.open && <ReportForm id={report.panelId} obligation={o} onCancel={() => report.close()} />}
     </SidePanel>
   );

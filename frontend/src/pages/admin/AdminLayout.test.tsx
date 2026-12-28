@@ -13,7 +13,7 @@ it('lists the editors\' tabs in order, Reports with its new count and How it wor
   const nav = await screen.findByRole('navigation', { name: 'Editors' });
   const links = within(nav).getAllByRole('link');
   expect(links.map((l) => l.getAttribute('href'))).toEqual([
-    '/admin', '/admin/review', '/admin/reports', '/admin/returns', '/admin/inbox', '/admin/activity', '/admin/jobs', '/admin/how-it-works',
+    '/admin', '/admin/review', '/admin/reports', '/admin/returns', '/admin/inbox', '/admin/activity', '/admin/accuracy', '/admin/jobs', '/admin/how-it-works',
   ]);
   expect(await within(nav).findByRole('link', { name: 'Reports, 3 new' })).toBeInTheDocument();
 });

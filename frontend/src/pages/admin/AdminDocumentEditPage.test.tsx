@@ -48,6 +48,8 @@ beforeEach(() => {
   vi.useFakeTimers({ toFake: ['Date'] });
   vi.spyOn(adminApi, 'document').mockResolvedValue(DOC);
   vi.spyOn(adminApi, 'dependencies').mockResolvedValue(DEPS);
+  vi.spyOn(adminApi, 'aiRuns').mockResolvedValue([]);
+  vi.spyOn(adminApi, 'candidates').mockResolvedValue({ added: [], changed: [], removed: [] });
 });
 afterEach(() => { vi.restoreAllMocks(); vi.useRealTimers(); act(() => toast.dismiss()); });
 
@@ -62,6 +64,15 @@ it('shows what the document links to and what a delete would do', async () => {
   expect(within(card).queryByText('Ends')).not.toBeInTheDocument();
   expect(within(card).getByText('Deleting this removes').nextElementSibling).toHaveTextContent('3 versions120 paragraphs1 duty6 reader reports');
   expect(within(card).getByText('Kept but unlinked').nextElementSibling).toHaveTextContent('2 penalties1 inbox item');
+});
+
+it('shows the AI runs and the shadow run below the dependencies', async () => {
+  open();
+  expect(await screen.findByText('No AI runs recorded for this document yet.')).toBeInTheDocument();
+  expect(screen.getByRole('region', { name: 'AI runs' })).toBeInTheDocument();
+  expect(await screen.findByText(/No shadow run is waiting for this document/)).toBeInTheDocument();
+  expect(adminApi.aiRuns).toHaveBeenCalledWith('kycA1');
+  expect(adminApi.candidates).toHaveBeenCalledWith('kycA1');
 });
 
 it('says when nothing links to it and nothing goes with it', async () => {

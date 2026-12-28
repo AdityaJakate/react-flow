@@ -424,6 +424,16 @@ a.para-no:hover { text-decoration: underline; }
 .review-pane .quote-head { margin-bottom: 8px; }
 .review-para + .review-para { margin-top: 12px; }
 .review-para p { margin: 0 0 4px; }
+.check-row { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 10px; padding: 0; }
+.check-detail { font-weight: 400; }
+.check-row-wrap .bullets { margin: 0 0 10px; }
+mark.quote-span { padding: 1px 0; box-shadow: 0 0 0 1px var(--amber); }
+mark.meaning-word { background: none; padding: 0; font-weight: 600; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.duty-foot { margin: 12px 0 0; }
+.foot .independence + .independence { margin-top: 2px; }
+.candidate-group + .candidate-group { margin-top: 16px; }
+.candidate-group .sub { margin: 0 0 8px; }
+.field-change { display: block; }
 .review-section { border-top: 1px solid var(--border); padding-top: 16px; }
 .review-section > .sub { margin: 0 0 12px; }
 .rule-field textarea { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; }

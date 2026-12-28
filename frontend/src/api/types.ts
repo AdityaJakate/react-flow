@@ -77,9 +77,37 @@ export type DueRule = {
   para?: string;
 };
 
-export type SourceKind = 'RBI_TEXT' | 'AI_UNCHECKED' | 'REVIEWED' | 'OUR_MAPPING';
-/** Who wrote a piece of text and whether a person has checked it. REVIEWED with no reviewedBy means an editor. */
-export type SourceTag = { kind: SourceKind; reviewedBy?: string; reviewedAt?: string };
+/**
+ * AUTO_CHECKED: AI wrote it and it passed the rule-based checks (exact sentence, numbers and dates, meaning words, due
+ * rule), but no person has read it. Older servers never send it.
+ */
+export type SourceKind = 'RBI_TEXT' | 'AI_UNCHECKED' | 'AUTO_CHECKED' | 'REVIEWED' | 'OUR_MAPPING';
+/**
+ * Who wrote a piece of text and whether a person has checked it. REVIEWED with no reviewedBy means an editor.
+ * `address` (REVIEWED only, newer servers): the clause the editor checked, such as "Para 5.2(b)" or "Ch IV, 2(1)(b)".
+ */
+export type SourceTag = { kind: SourceKind; reviewedBy?: string; reviewedAt?: string; address?: string };
+
+/**
+ * The rule-based checks on one AI duty. Each is true (passed), false (failed) or null (can't check: RBI's text isn't
+ * stored). Older servers leave the whole object out.
+ */
+export type DutyChecks = {
+  /** The quote is the exact sentence at its offsets in the cited paragraph. */
+  sentenceFound?: boolean | null;
+  /** Every number, amount, date, day count and section reference in the duty is in the cited text. */
+  factsMatch?: boolean | null;
+  /** Words whose direction matters (shall, may, not less than, provided that…) keep their direction in the plain line. */
+  meaningKept?: boolean | null;
+  /** The due wording was read by the due-date rules (or there is none). */
+  dueRead?: boolean | null;
+  /** One plain sentence per problem found, such as "Meaning word dropped: provided that". */
+  problems?: string[];
+  /** Optional detail: the duty's numbers and dates that are not in RBI's text ("21 days"). */
+  mismatchedFacts?: string[];
+  /** Optional detail: meaning words dropped or flipped in the plain line ("provided that"). */
+  meaningWordsDropped?: string[];
+};
 
 /** What kind of duty it is. 'process' is also the fallback when no rule matched. */
 export type DutyType = 'policy' | 'return' | 'disclosure' | 'board_approval' | 'process' | 'prohibition' | 'records';
@@ -110,6 +138,15 @@ export type Obligation = {
   retiredAt?: string;
   /** Whose rule says who the duty covers: the document's ("inherited") or an editor's own. Older servers leave it out. */
   applicabilityFrom?: ApplicabilityFrom;
+  /** The clause the duty cites, in full: "Ch IV, 2(1)(b)" or "Para 5.1". Older servers leave it out. */
+  address?: string;
+  /** The rule-based checks. Older servers leave it out. */
+  checks?: DutyChecks;
+  /** Character offsets of the quote in the cited paragraph's body, [quoteStart, quoteEnd). Older servers leave them out. */
+  quoteStart?: number;
+  quoteEnd?: number;
+  /** The address of the paragraph the offsets refer to. */
+  quotePara?: string;
 };
 
 export type ApplicabilityFrom = 'inherited' | 'editor';
@@ -289,8 +326,18 @@ export type ImpactNote = {
   disclaimer: string;
 };
 
+/**
+ * One check of the trust gate, as the admin Accuracy page lists it. `reportedOnly`: shown, but not yet part of the gate
+ * (documentsCapHit in phase 1).
+ */
+export type GateCheck = { key: string; label: string; value: number | string; target?: string; met: boolean; reportedOnly?: boolean };
+
 /** Whether the register has passed its checks. `line` is the one sentence the exports and the admin show. */
-export type GateState = { met: boolean; reasons: string[]; line: string };
+export type GateState = {
+  met: boolean; reasons: string[]; line: string;
+  /** Each check with its figure. Newer servers only; the Accuracy page works it out from `metrics` otherwise. */
+  checks?: GateCheck[];
+};
 
 /**
  * Whether the weekly email can be offered here, and the register's checks (`gate`, sent whether or not mail is set up),

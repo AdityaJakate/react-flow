@@ -3,6 +3,8 @@ import { useNavigate, useParams, useSearchParams } from 'react-router-dom';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { adminApi, type DocumentForm, type EndKind } from '../../api/admin';
 import { Button, Card, ErrorState, Loading } from '../../components/ui';
+import { AiRunsCard } from '../../features/aiRuns/AiRunsCard';
+import { CandidatesCard } from '../../features/aiRuns/CandidatesCard';
 import { DependenciesCard } from '../../features/documents/DependenciesCard';
 import { useDeleteDocument, type DeleteStep } from '../../features/documents/useDeleteDocument';
 
@@ -119,6 +121,8 @@ export function AdminDocumentEditPage() {
         </div>
       </Card>
       {!isNew && <DependenciesCard code={code!} />}
+      {!isNew && <AiRunsCard code={code!} />}
+      {!isNew && <CandidatesCard code={code!} />}
     </div>
   );
 }

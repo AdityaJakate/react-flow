@@ -63,7 +63,7 @@ it('shows reviewed duties, newest review first, with who and when', async () => 
   expect(await screen.findByText('1,032 reviewed')).toBeInTheDocument();
   expect(screen.getByText('Newest review first.')).toBeInTheDocument();
   const list = screen.getByRole('list', { name: 'Reviewed duties' });
-  expect(within(list).getByRole('button', { name: /Board approval/ })).toHaveTextContent('Reviewed by asha, 12 Dec 2026');
+  expect(within(list).getByRole('button', { name: /Board approval/ })).toHaveTextContent('Checked by asha · 12 Dec 2026');
 });
 
 it('takes a review back, opens the next duty and says so', async () => {
@@ -75,7 +75,7 @@ it('takes a review back, opens the next duty and says so', async () => {
   vi.mocked(adminApi.reviewItem).mockImplementation(async (code) => done.find((x) => x.code === code)!);
   const set = vi.spyOn(adminApi, 'setReviewed').mockResolvedValue({});
   renderPage(<AdminReviewPage />, { path: '/admin/review?state=reviewed&ob=r' });
-  expect(await screen.findByText('Reviewed by asha on 12 Dec 2026.')).toBeInTheDocument();
+  expect(await screen.findByText('Checked by asha on 12 Dec 2026.')).toBeInTheDocument();
   fireEvent.click(screen.getByRole('button', { name: 'Take review back' }));
   expect(await screen.findByText('Review taken back. The duty is under To check again.')).toBeInTheDocument();
   expect(set).toHaveBeenCalledWith('r', false);
@@ -106,7 +106,11 @@ it("opens a duty with RBI's paragraph beside the AI's words, its heading focused
   expect(heading).toHaveFocus();
   expect(screen.getByTestId('location')).toHaveTextContent('ob=a');
   expect(screen.getByRole('heading', { name: "RBI's text, para 12" })).toBeInTheDocument();
-  expect(screen.getByText('Every NBFC shall report frauds within 14 days.')).toBeInTheDocument();
+  const text = document.querySelector('.review-para .para-text')!;
+  expect(text).toHaveTextContent('Every NBFC shall report frauds within 14 days.');
+  // The stored quote is found in RBI's text and marked, and so are the meaning words.
+  expect(text.querySelector('mark.quote-span')).toHaveTextContent('shall report frauds');
+  expect(text.querySelector('mark.meaning-word')).toHaveTextContent('shall');
   expect(screen.getByText("Quote, matched to RBI's text")).toBeInTheDocument();
   expect(await screen.findByText('Para 12 says 21 days.')).toBeInTheDocument();
   expect(await screen.findByText(/From me@example.com · Sent 24 Dec 2026/)).toBeInTheDocument();
@@ -193,4 +197,37 @@ it('goes back to the last page with duties when this page comes back empty', asy
   renderPage(<AdminReviewPage />, { path: '/admin/review?page=3' });
   await waitFor(() => expect(screen.getByTestId('location')).toHaveTextContent('page=1'));
   expect(await screen.findByRole('button', { name: /Report frauds/ })).toBeInTheDocument();
+});
+
+it('shows the automatic checks, the clause address and the exact quoted span', async () => {
+  const text = 'Scope of the chapter. Every NBFC shall report frauds within 14 days. Provided that small ones may wait.';
+  const start = text.indexOf('Every');
+  const checked = reviewItem({
+    code: 'c', title: 'Report frauds', para: '2', address: 'Ch IV, 2(1)(b)', sourceTag: { kind: 'AUTO_CHECKED' },
+    storedQuote: 'Every NBFC shall report frauds within 14 days.', quoteStart: start, quoteEnd: start + 46, quotePara: 'IV/2', quoteVerified: true,
+    paragraphs: [{ no: '2', chapter: 'Chapter I', text: 'Every bank shall keep a list.' }, { no: '2', chapter: 'Chapter IV', text }], textStored: true,
+    checks: { sentenceFound: true, factsMatch: true, meaningKept: false, dueRead: true, problems: ['Meaning word dropped: provided that'] },
+  });
+  vi.mocked(adminApi.reviewItem).mockResolvedValue(checked);
+  renderPage(<AdminReviewPage />, { path: '/admin/review?ob=c' });
+  expect(await screen.findByRole('heading', { name: /Report frauds c/ })).toBeInTheDocument();
+  expect(screen.getByRole('link', { name: 'KYC Directions' }).closest('p')).toHaveTextContent('KYC Directions · Ch IV, 2(1)(b)');
+  expect(screen.getByText('Clause:').closest('p')).toHaveTextContent('Clause: Ch IV, 2(1)(b)');
+  expect(screen.getByText('Passed automatic checks · not read by a person')).toBeInTheDocument();
+  const chips = within(screen.getByRole('list', { name: 'Automatic checks' })).getAllByRole('listitem').map((li) => li.textContent);
+  expect(chips).toEqual(['Exact sentence found', 'Numbers and dates match', 'Meaning word dropped: provided that', 'Due rule read']);
+  // The span is marked in Chapter IV's paragraph 2, not Chapter I's.
+  const marks = document.querySelectorAll('mark.quote-span');
+  expect(marks).toHaveLength(1);
+  expect(marks[0]).toHaveTextContent('Every NBFC shall report frauds within 14 days.');
+  expect(marks[0].closest('.review-para')).toHaveTextContent('Chapter IV');
+  expect(screen.getByText(/Highlighted: the exact sentence quoted/)).toBeInTheDocument();
+});
+
+it("says the checks can't run when RBI's text isn't stored", async () => {
+  vi.mocked(adminApi.reviewItem).mockResolvedValue(reviewItem({
+    code: 'n', title: 'Keep records', checks: { sentenceFound: null, factsMatch: null, meaningKept: null, dueRead: null, problems: [] },
+  }));
+  renderPage(<AdminReviewPage />, { path: '/admin/review?ob=n' });
+  expect(await screen.findByText("Can't check: RBI's text isn't stored")).toBeInTheDocument();
 });

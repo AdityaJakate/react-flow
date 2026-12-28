@@ -1,5 +1,5 @@
 import { request } from './client';
-import type { ApplicabilityFrom, ClassifiedBy, DueRule, DutyFunction, DutyType, GateState, RbiReturn, StatusKind } from './types';
+import type { ApplicabilityFrom, ClassifiedBy, DueRule, DutyChecks, DutyFunction, DutyType, GateState, RbiReturn, SourceTag, StatusKind } from './types';
 
 export type EndKind = 'Withdrawn' | 'Superseded' | 'Repealed';
 
@@ -68,7 +68,102 @@ export const adminApi = {
   runJob: (id: string) => request<Job>(`/api/admin/jobs/${encodeURIComponent(id)}/run`, { method: 'POST' }),
   /** The pipeline, the parsing rules and the known limits, as the server's own code describes them. */
   howItWorks: () => request<HowItWorks>('/api/admin/how-it-works'),
+  /** The latest hand-check scores and the trust gate. */
+  accuracy: () => request<AccuracyReport>('/api/admin/accuracy'),
+  /** Starts a hand-check score run (the "golden-score" job) and returns the report as it is now. */
+  scoreAccuracy: () => request<AccuracyReport>('/api/admin/accuracy', { method: 'POST' }),
+  /** The document's AI runs, newest first. */
+  aiRuns: (code: string) => request<AiRun[]>(`/api/admin/documents/${enc(code)}/ai-runs`),
+  /** A shadow run's answers against the live register. */
+  candidates: (code: string) => request<CandidatesDiff>(`/api/admin/documents/${enc(code)}/candidates`),
+  promoteCandidates: (code: string) =>
+    request<CandidatesResult>(`/api/admin/documents/${enc(code)}/candidates/promote`, { method: 'POST' }),
+  discardCandidates: (code: string) =>
+    request<CandidatesResult>(`/api/admin/documents/${enc(code)}/candidates/discard`, { method: 'POST' }),
 };
+
+/** The hand-check measures, as percentages (0 to 100, one decimal). null or absent: not measured (nothing to count). */
+export type AccuracyMeasure = 'recall' | 'precision' | 'citationAccuracy' | 'spanExact' | 'meaningKept' | 'dueAgreement';
+export type AccuracyScores = Partial<Record<AccuracyMeasure, number | null>>;
+
+/** One hand-checked document's scores. */
+export type AccuracyDocument = {
+  code: string; title?: string;
+  /** Duties in the hand-check file, live duties in the register, and pairs matched. */
+  goldDuties?: number; storedDuties?: number; matched?: number;
+  /** false: the hand-check file says part of RBI's text could not be read. */
+  complete?: boolean;
+  scores: AccuracyScores;
+};
+
+/** One score run, kept in golden_run. */
+export type AccuracyRun = {
+  ranAt: string;
+  overall: AccuracyScores;
+  documents: AccuracyDocument[];
+  /** The distinct labelledBy values of the hand-check files scored, e.g. "Compliance expert agent (AI), not a person". */
+  labelledBy?: string[];
+};
+
+/** The register's trust numbers (GET /api/admin/trust), with the phase 1 additions. Every field may be missing. */
+export type TrustMetrics = {
+  liveObligations?: number; liveFromNotLiveDocuments?: number; quotesShownNotVerified?: number;
+  quotesNotInText?: string[]; undatedPercent?: number; undatedTargetPercent?: number; undatedOnTarget?: boolean;
+  ambiguousCitations?: number; hiddenQuotesAwaitingReanchor?: number; documentsCapHit?: number;
+};
+
+/** GET and POST /api/admin/accuracy. */
+export type AccuracyReport = {
+  /** Absent or null before the first run. */
+  latest?: AccuracyRun | null;
+  /** A score run is going on now: the page reads again every few seconds until it ends. */
+  running?: boolean;
+  /** The trust gate, with its checks when the server lists them. */
+  gate?: GateState;
+  /** The trust numbers, for servers that send no `gate.checks`. */
+  metrics?: TrustMetrics;
+  /** How many hand-check files the server loaded. */
+  goldenFiles?: number;
+  /** true when any hand-check file says it was labelled by AI. Older answers may only send `latest.labelledBy`. */
+  labelledByAi?: boolean;
+  /** The last run's error, when it failed. */
+  error?: string;
+};
+
+/** One AI run on a document (table ai_run). */
+export type AiRun = {
+  id: number;
+  /** The job that ran it, such as "ai-simplify". */
+  job?: string;
+  provider?: string; model?: string; promptVersion?: string; inputSha?: string;
+  startedAt: string; finishedAt?: string;
+  /** "Done", "Unchanged", "Failed", "Stopped early"… as the server words it. */
+  outcome?: string;
+  inputTokens?: number; outputTokens?: number;
+  dutiesReturned?: number; dutiesKept?: number;
+  /** Why duties were dropped, with how many each: { "ambiguous citation": 2 }. */
+  dutiesDroppedReasons?: Record<string, number>;
+  /** The answers went to shadow candidates, not the register. */
+  shadow?: boolean;
+  /** Why the run stopped early, e.g. "monthly AI budget reached". */
+  stoppedEarly?: string;
+};
+
+/** A duty as a shadow run wrote it, or as the register holds it. */
+export type CandidateDuty = {
+  /** The register's code (live duties and matched candidates). */
+  code?: string;
+  title: string; plain?: string; para?: string; address?: string; quote?: string; dueText?: string; dutyType?: DutyType;
+};
+/** A live duty the shadow run would change. Field keys as on register changes: title, plain, quote, para, due… */
+export type CandidateChange = { code: string; live: CandidateDuty; candidate: CandidateDuty; fields?: Record<string, { old?: string; new?: string }> };
+/** GET .../candidates: empty lists when no shadow run is waiting. */
+export type CandidatesDiff = {
+  aiRunId?: number; ranAt?: string; model?: string; promptVersion?: string;
+  added: CandidateDuty[]; changed: CandidateChange[]; removed: CandidateDuty[];
+};
+/** POST .../candidates/promote and .../discard: what was done. */
+export type CandidatesResult = { added?: number; changed?: number; removed?: number; discarded?: number };
 
 export type ReturnDueRequest = { dueText: string; documentCode: string; para: string };
 
@@ -109,6 +204,19 @@ export type ReviewItem = {
   paragraphs: { no: string; chapter?: string; text: string }[];
   textStored: boolean;
   reportsNew: number; reportsTotal: number;
+  /** The register's label for it, AUTO_CHECKED included. Older servers leave it out and the page works it out. */
+  sourceTag?: SourceTag;
+  /** The clause the duty cites, in full: "Ch IV, 2(1)(b)". Older servers leave it out. */
+  address?: string;
+  /** The rule-based checks. Older servers leave it out. */
+  checks?: DutyChecks;
+  /** Where the quote is in the cited paragraph: offsets into the text of the paragraph at `quotePara`. */
+  quoteStart?: number; quoteEnd?: number; quotePara?: string;
+  /**
+   * What the offsets count in: 'paragraph' (RBI's stored text of `quotePara`, the default) or 'stored_quote' (the stored
+   * quote itself, when RBI's text isn't stored and the quote is a whole paragraph).
+   */
+  quoteAnchor?: 'paragraph' | 'stored_quote';
 };
 export type ReviewQueuePage = { items: ReviewItem[]; page: number; size: number; total: number };
 

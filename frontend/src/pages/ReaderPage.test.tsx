@@ -70,9 +70,12 @@ it('says why the duties of an ended document are not in the register, and tags e
   expect(within(card).getByText('Ongoing')).toBeInTheDocument();
   const ai = screen.getByRole('heading', { name: /Report frauds/ }).closest('section')!;
   expect(ai).toHaveClass('is-ai-unchecked');
-  expect(within(ai).getByText('AI, not checked')).toBeInTheDocument();
+  expect(within(ai).getByText('AI draft · not checked')).toBeInTheDocument();
   expect(within(ai).getByText('Within 14 days of classification')).toBeInTheDocument();
-  expect(within(ai).queryByText(/RBI's text/)).not.toBeInTheDocument();
+  expect(within(ai).queryByText(/RBI's text, para/)).not.toBeInTheDocument();
+  // Every duty card ends with the reading-aid line.
+  expect(within(card).getByText("RBI's text prevails. Reading aid, not legal advice.")).toBeInTheDocument();
+  expect(within(ai).getByText("RBI's text prevails. Reading aid, not legal advice.")).toBeInTheDocument();
   expect(screen.queryByText('AI', { selector: '.badge-blue' })).not.toBeInTheDocument();
 });
 
@@ -236,4 +239,16 @@ it('says who each duty covers and lets a reader report an error on it', async ()
   fireEvent.click(within(inherited).getByRole('button', { name: /Report an error/ }));
   expect(within(inherited).getByText('About: Inherited duty')).toBeInTheDocument();
   expect(within(inherited).getByLabelText("What's wrong")).toHaveFocus();
+});
+
+it('shows a duty that passed the automatic checks with its clause address', async () => {
+  open(detail({
+    obligations: [obligation({ code: 'o3', title: 'Report frauds', para: '2', address: 'Ch IV, 2(1)(b)', source: 'ai', sourceTag: { kind: 'AUTO_CHECKED' } })],
+  }), '/documents/md-1?tab=obligations');
+  const card = (await screen.findByRole('heading', { name: /Report frauds/ })).closest('section')!;
+  expect(within(card).getByText('Passed automatic checks · not read by a person')).toHaveClass('badge-green');
+  expect(within(card).getByText('Ch IV, 2(1)(b)')).toBeInTheDocument();
+  expect(within(card).queryByText('Para 2')).not.toBeInTheDocument();
+  // Not an AI draft: it isn't hidden or marked as one.
+  expect(card).not.toHaveClass('is-ai-unchecked');
 });

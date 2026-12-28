@@ -73,7 +73,7 @@ export function PenalisedThemeBadge({ show = true }: { show?: boolean }) {
 
 const CLASSIFIED_BY_TEXT: Record<ClassifiedBy, string> = {
   rules: 'Sorted by our keyword rules, not checked',
-  ai: 'Sorted by AI, not checked',
+  ai: 'Sorted by AI · not checked',
   editor: 'Set by an editor',
 };
 

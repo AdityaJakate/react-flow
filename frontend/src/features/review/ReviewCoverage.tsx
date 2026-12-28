@@ -37,7 +37,7 @@ export function ReviewCoverageCard() {
               </tbody>
             </table>
           </div>
-          <p className="small muted">Everything else is AI, not checked, and marked so.</p>
+          <p className="small muted">Everything else is marked “AI draft · not checked” or “Passed automatic checks · not read by a person”.</p>
         </>
       )}
     </Card>

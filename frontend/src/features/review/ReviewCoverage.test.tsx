@@ -24,5 +24,5 @@ it('shows a table per entity type on Help, with a decorative bar', async () => {
   expect(nbfc.querySelector('.coverage-bar')).toHaveAttribute('aria-hidden');
   const arc = screen.getByRole('rowheader', { name: 'Asset reconstruction company' }).closest('tr')!;
   expect(within(arc).getByText('None set')).toBeInTheDocument();
-  expect(screen.getByText('Everything else is AI, not checked, and marked so.')).toBeInTheDocument();
+  expect(screen.getByText('Everything else is marked “AI draft · not checked” or “Passed automatic checks · not read by a person”.')).toBeInTheDocument();
 });

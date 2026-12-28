@@ -9,7 +9,9 @@ import { DUTY_FUNCTIONS, DUTY_TYPES, dutyTypeLabel, functionOptionLabel } from '
 import { SourceTag } from '../../components/SourceTag';
 import { whoItCoversLine } from '../../components/WhoItCovers';
 import { Badge, Button, CheckChips, ErrorState, Loading, TextAreaField, TextButton } from '../../components/ui';
-import { parseRule, rbiTextHeading, reviewSourceTag, ruleText } from './review';
+import { quoteRange, storedQuoteRange } from './checks';
+import { CheckRow, MarkedText } from './ReviewChecks';
+import { markLegend, parseRule, rbiTextHeading, reviewSourceTag, ruleText } from './review';
 import { reviewKeys, useReviewMutation } from './useReviewMutation';
 
 const FAILED = "Couldn't save. Try again.";
@@ -21,14 +23,20 @@ function Section({ title, children }: { title: string; children: ReactNode }) {
 
 /** RBI's stored paragraphs beside what AI wrote from them. */
 export function TextBeside({ item }: { item: ReviewItem }) {
+  const only = item.paragraphs.length === 1;
+  const ranges = item.paragraphs.map((p) => quoteRange(item, p, only));
+  // One highlight only: the first paragraph the quote is found in.
+  const first = ranges.findIndex(Boolean);
   return (
     <div className="review-beside">
       <section className="review-pane">
         <div className="quote-head"><h3 className="sub">{rbiTextHeading(item.para)}</h3><SourceTag tag={{ kind: 'RBI_TEXT' }} /></div>
-        {item.paragraphs.length > 0 ? item.paragraphs.map((p) => (
-          <div key={p.no} className="review-para">
+        {item.address && <p className="small">Clause: <strong>{item.address}</strong></p>}
+        {item.paragraphs.length > 0 && <p className="small muted">{markLegend(first >= 0)}</p>}
+        {item.paragraphs.length > 0 ? item.paragraphs.map((p, i) => (
+          <div key={`${p.chapter ?? ''}-${p.no}`} className="review-para">
             <p className="small muted">{p.chapter ? `${p.chapter} · ` : ''}{p.no === 'Intro' ? 'Preamble' : `Para ${p.no}`}</p>
-            <p className="para-text">{p.text}</p>
+            <MarkedText text={p.text} quote={i === first ? ranges[i] : undefined} />
           </div>
         )) : (
           <p className="muted">
@@ -41,10 +49,11 @@ export function TextBeside({ item }: { item: ReviewItem }) {
       </section>
       <section className="review-pane">
         <div className="quote-head"><h3 className="sub">What AI wrote</h3><SourceTag tag={reviewSourceTag(item)} /></div>
+        <CheckRow checks={item.checks} />
         {item.plain && <p>{item.plain}</p>}
         {item.storedQuote && <>
           <p className="small muted">{item.quoteVerified ? "Quote, matched to RBI's text" : "Quote, not matched to RBI's text"}</p>
-          <blockquote>{item.storedQuote}</blockquote>
+          <blockquote>{storedQuoteRange(item) ? <MarkedText text={item.storedQuote} quote={storedQuoteRange(item)} /> : item.storedQuote}</blockquote>
         </>}
         {item.steps.length > 0 && <ol>{item.steps.map((s) => <li key={s}>{s}</li>)}</ol>}
         <p className="review-due">{item.due ? <DueLabel rule={item.due} /> : item.dueText}</p>

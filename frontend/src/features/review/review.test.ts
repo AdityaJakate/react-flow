@@ -6,6 +6,9 @@ it('tags a queue item as the register would', () => {
   expect(reviewSourceTag({ reviewState: 'reviewed', reviewedBy: 'asha@x.in', reviewedAt: '2026-12-20T10:00:00Z' }))
     .toEqual({ kind: 'REVIEWED', reviewedBy: 'asha@x.in', reviewedAt: '2026-12-20T10:00:00Z' });
   expect(reviewSourceTag({ reviewState: 'unchecked', source: 'editor' })).toEqual({ kind: 'REVIEWED' });
+  expect(reviewSourceTag({ reviewState: 'unchecked', source: 'ai', sourceTag: { kind: 'AUTO_CHECKED' } })).toEqual({ kind: 'AUTO_CHECKED' });
+  expect(reviewSourceTag({ reviewState: 'reviewed', reviewedAt: '2026-12-20T10:00:00Z', address: 'Para 5.1' }))
+    .toEqual({ kind: 'REVIEWED', reviewedBy: undefined, reviewedAt: '2026-12-20T10:00:00Z', address: 'Para 5.1' });
 });
 
 it('reads the Rule box: empty for the document, an object, or says what is wrong', () => {
@@ -36,11 +39,11 @@ it('words the headings and counts', () => {
 
 it('says who reviewed a duty and when', () => {
   const at = '2026-12-12T10:00:00Z';
-  expect(reviewedLine({ reviewedBy: 'asha', reviewedAt: at })).toBe('Reviewed by asha, 12 Dec 2026');
-  expect(reviewedLine({ reviewedAt: at })).toBe('Reviewed 12 Dec 2026');
+  expect(reviewedLine({ reviewedBy: 'asha', reviewedAt: at })).toBe('Checked by asha · 12 Dec 2026');
+  expect(reviewedLine({ reviewedAt: at })).toBe('Checked by an editor · 12 Dec 2026');
   expect(reviewedLine({ source: 'editor' })).toBe('Written by an editor');
-  expect(reviewedSentence({ reviewedBy: 'asha', reviewedAt: at })).toBe('Reviewed by asha on 12 Dec 2026.');
-  expect(reviewedSentence({ reviewedAt: at })).toBe('Reviewed on 12 Dec 2026.');
+  expect(reviewedSentence({ reviewedBy: 'asha', reviewedAt: at })).toBe('Checked by asha on 12 Dec 2026.');
+  expect(reviewedSentence({ reviewedAt: at })).toBe('Checked by an editor on 12 Dec 2026.');
 });
 
 it('badges new reports, and old ones as all done', () => {

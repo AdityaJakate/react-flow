@@ -39,7 +39,7 @@ function DetailBody({ item, ...footer }: FooterProps) {
         <h2 ref={heading} tabIndex={-1}>{item.title} <span className="mono muted">{item.code}</span></h2>
         <p className="small muted">
           <Link to={`/documents/${encodeURIComponent(item.documentCode)}?tab=obligations#ob-${encodeURIComponent(item.code)}`}>{item.documentTitle}</Link>
-          {item.para ? ` · para ${item.para}` : ''}
+          {item.address ? ` · ${item.address}` : item.para ? ` · para ${item.para}` : ''}
         </p>
       </header>
       <TextBeside item={item} />

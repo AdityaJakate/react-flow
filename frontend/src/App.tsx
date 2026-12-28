@@ -11,6 +11,7 @@ import { PenaltiesPage } from './pages/PenaltiesPage';
 import { ReaderPage } from './pages/ReaderPage';
 import { SearchPage } from './pages/SearchPage';
 import { SetupPage } from './pages/SetupPage';
+import { AdminAccuracyPage } from './pages/admin/AdminAccuracyPage';
 import { AdminActivityPage } from './pages/admin/AdminActivityPage';
 import { AdminDocumentEditPage } from './pages/admin/AdminDocumentEditPage';
 import { AdminDocumentsPage } from './pages/admin/AdminDocumentsPage';
@@ -58,6 +59,7 @@ export function App() {
           <Route path="review" element={<AdminReviewPage />} />
           <Route path="reports" element={<AdminReportsPage />} />
           <Route path="returns" element={<AdminReturnsPage />} />
+          <Route path="accuracy" element={<AdminAccuracyPage />} />
           <Route path="jobs" element={<AdminJobsPage />} />
           <Route path="how-it-works" element={<AdminHowItWorksPage />} />
           <Route path="documents/:code" element={<AdminDocumentEditPage />} />
