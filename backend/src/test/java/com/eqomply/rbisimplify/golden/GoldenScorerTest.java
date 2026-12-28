@@ -134,4 +134,30 @@ class GoldenScorerTest {
         assertEquals(1, r.documents().get(0).fragments());
         assertEquals(1, r.documents().get(0).matched(), "every piece is in the quote, in order");
     }
+
+    @Test
+    void theCheckerCatchRateCountsGoldMismatchesTheRulesMissed() {
+        GoldenFile f = file(true, List.of(
+                gold("g1", "5", POLICY, "Have a Board-approved fraud risk policy", null),
+                gold("g3", "8", REPORT, "Report frauds to RBI within 14 days", null)), List.of(new NotDuty("II", "6", POWER, "RBI's own power")));
+        List<StoredDuty> register = List.of(
+                // Cites the wrong paragraph: a mismatch the rules didn't flag; the checker doubted it.
+                new StoredDuty("ai-1", "7", "Have a Board-approved fraud policy", "Have one.", POLICY, POLICY, null, false, "partly"),
+                // A labelled non-duty the rules didn't flag; the checker said it supports it.
+                new StoredDuty("ai-2", "6", "Give RBI information", "RBI may ask.", POWER, POWER, null, false, "supports"),
+                // A mismatch the rules flagged themselves: not counted.
+                new StoredDuty("ai-3", "9", "Report frauds within 14 days", "Report.", REPORT, REPORT, null, true, null));
+        GoldenScorer.Result r = GoldenScorer.score(List.of(f), java.util.Map.of("md-1", "Fraud Directions"), java.util.Map.of("md-1", register));
+        GoldenScorer.CheckerScore c = r.checker();
+        assertEquals(2, c.rulesMissed());
+        assertEquals(2, c.checkedByChecker());
+        assertEquals(1, c.checkerFlagged());
+        assertEquals(50.0, c.catchRate());
+        assertEquals(Boolean.TRUE, c.kept(), "at least 30%");
+
+        GoldenScorer.Result none = GoldenScorer.score(List.of(f), java.util.Map.of("md-1", "Fraud Directions"), java.util.Map.of("md-1", List.of(
+                new StoredDuty("ai-1", "7", "Have a Board-approved fraud policy", "Have one.", POLICY, POLICY, null))));
+        assertNull(none.checker().catchRate(), "no checker answers: no rate");
+        assertNull(none.checker().kept());
+    }
 }

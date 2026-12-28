@@ -58,7 +58,7 @@ public final class DtoMapper {
         SourceTag tag = SourceTag.of(o);
         return new ObligationView(o.code, o.document.code, shortTitle(o.document), o.para, o.title, o.plain,
                 showQuote ? o.quote : null, o.steps, o.dueOn, o.source,
-                documentLive && !o.retired(), new SourceTagView(tag.kind().name(), tag.reviewedBy(), tag.reviewedAt(), tag.address()),
+                documentLive && !o.retired(), SourceTagView.of(tag),
                 showQuote ? QUOTE_TAG_RBI_TEXT : null, due(o.dueRule()), o.retiredAt,
                 dbValue(o.dutyType), o.functions, dbValue(o.classifiedBy), o.penalisedTheme, dbValue(o.applicabilityFrom),
                 o.address, checks(o));
@@ -95,7 +95,7 @@ public final class DtoMapper {
 
     /** A source tag back from its API form. */
     public static SourceTag tag(SourceTagView v) {
-        return new SourceTag(SourceTag.Kind.valueOf(v.kind()), v.reviewedBy(), v.reviewedAt(), v.address());
+        return new SourceTag(SourceTag.Kind.valueOf(v.kind()), v.reviewedBy(), v.reviewedAt(), v.address(), v.secondCheckReason());
     }
 
     /**

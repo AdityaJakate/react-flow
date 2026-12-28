@@ -110,7 +110,7 @@ public class AiRunLog {
         if (jdbc == null) return Optional.empty();
         return jdbc.query("""
                 select input_sha, prompt_version from ai_run
-                 where document_id = ? and outcome = 'Done' and (not shadow or promoted_at is not null)
+                 where document_id = ? and job = 'ai-simplify' and outcome = 'Done' and (not shadow or promoted_at is not null)
                  order by coalesce(promoted_at, finished_at, started_at) desc, id desc limit 1""",
                 (rs, n) -> new Last(rs.getString(1), rs.getString(2)), documentId).stream().findFirst();
     }
@@ -139,7 +139,7 @@ public class AiRunLog {
                 select d.id from document d
                  where d.text_status = 'Loaded' and d.ai_status = 'Done'
                    and coalesce((select r.prompt_version from ai_run r
-                                  where r.document_id = d.id and r.outcome = 'Done' and (not r.shadow or r.promoted_at is not null)
+                                  where r.document_id = d.id and r.job = 'ai-simplify' and r.outcome = 'Done' and (not r.shadow or r.promoted_at is not null)
                                   order by coalesce(r.promoted_at, r.finished_at, r.started_at) desc, r.id desc limit 1), '') <> ?
                  order by d.issued_on desc nulls last, d.id limit ?""", Long.class, AiSimplifyService.PROMPT_VERSION, limit);
     }

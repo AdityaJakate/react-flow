@@ -47,6 +47,8 @@ public class AiProperties {
      * month's runs reach it, the simplify job stops before sending the next document.
      */
     private long monthlyTokenBudget = 0;
+    /** How many duties one run of the AI checker asks about at most; the next run carries on. */
+    private int checkMaxDuties = 200;
     /** Empty means the first provider with a key, Claude first. Otherwise claude or a name from the list below. */
     private String provider = "";
     /** Every provider other than Claude, in the order they are tried. */
@@ -72,6 +74,8 @@ public class AiProperties {
     public void setMaxInputChars(int v) { maxInputChars = v; }
     public long getMaxOutputTokens() { return maxOutputTokens; }
     public void setMaxOutputTokens(long v) { maxOutputTokens = v; }
+    public int getCheckMaxDuties() { return checkMaxDuties; }
+    public void setCheckMaxDuties(int v) { checkMaxDuties = Math.max(1, v); }
     public long getMonthlyTokenBudget() { return monthlyTokenBudget; }
     public void setMonthlyTokenBudget(long v) { monthlyTokenBudget = Math.max(0, v); }
     public String getProvider() { return provider; }

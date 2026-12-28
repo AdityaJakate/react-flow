@@ -112,6 +112,18 @@ public final class FactCheck {
         return check(Collections.singletonList(line), source, List.of());
     }
 
+    /**
+     * The figures in a text as compared values ("amount:5000000", "date:2027-03-31", "span:14:days", "section:35a",
+     * "para:8(i)", "number:3"), so that two wordings of the same figure are equal: for telling whether an editor's change
+     * changes a number or date.
+     */
+    public static Set<String> keys(String text) {
+        if (text == null || text.isBlank()) return Set.of();
+        Set<String> out = new TreeSet<>();
+        for (Fact f : facts(text)) out.add(f.key());
+        return out;
+    }
+
     /** Every figure in the text, the longest reading first: "₹5 crore" is an amount, not the number 5 as well. */
     static List<Fact> facts(String text) {
         List<Fact> out = new ArrayList<>();

@@ -41,6 +41,12 @@ public class OpenAiStyleSimplifier implements Simplifier {
             functions lists who carries the duty out, any of board, acb, rmc, alco, itsc_ciso, cco, principal_officer,
             nodal_officer, internal_audit, credit, ops, or [] when the text names none.""";
 
+    /** The shape of an AI checker answer ({@link DutyCheckResult}). */
+    static final String CHECK_SHAPE = """
+            Reply with one JSON object and nothing else, in exactly this shape:
+            {"verdict": "supports", "reason": "..."}
+            verdict is exactly one of supports, partly, does_not_support; reason is one short plain sentence.""";
+
     private static final ObjectMapper JSON = new ObjectMapper().configure(DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES, false);
 
     private final AiProperties.Provider provider;
@@ -73,6 +79,9 @@ public class OpenAiStyleSimplifier implements Simplifier {
 
     @Override
     public Reply<DutyPassResult> fillDuties(String system, String user) { return ask(system, user, DUTY_PASS_SHAPE, DutyPassResult.class); }
+
+    @Override
+    public Reply<DutyCheckResult> checkDuty(String system, String user) { return ask(system, user, CHECK_SHAPE, DutyCheckResult.class); }
 
     /** One chat request whose answer is read as {@code type}, with {@code shape} spelling that type out for the model. */
     private <T> Reply<T> ask(String system, String user, String shape, Class<T> type) {

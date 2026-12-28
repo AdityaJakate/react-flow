@@ -1,6 +1,13 @@
 package com.eqomply.rbisimplify.howitworks;
 
+import com.eqomply.rbisimplify.ai.AiCheckService;
 import com.eqomply.rbisimplify.ai.AiRunLog;
+import com.eqomply.rbisimplify.obligation.DutyRisk;
+import com.eqomply.rbisimplify.obligation.RejectionMemory;
+import com.eqomply.rbisimplify.review.AuditSampler;
+import com.eqomply.rbisimplify.review.BatchRules;
+import com.eqomply.rbisimplify.review.ContactMask;
+import com.eqomply.rbisimplify.review.SecondCheckPolicy;
 import com.eqomply.rbisimplify.ai.ShadowCandidates;
 import com.eqomply.rbisimplify.applicability.JsonRuleEngine;
 import com.eqomply.rbisimplify.golden.GoldenScorer;
@@ -46,7 +53,8 @@ class HowItWorksPartsTest {
             FaqIndexParser.class, FaqPageParser.class, FaqLinker.class, ObligationMatcher.class, AiRunLog.class, ShadowCandidates.class, ParagraphIndex.class, QuoteVerifier.class,
             SentencePicker.class, FactCheck.class, MeaningWords.class,
             DueRuleParser.class, DutyClassifier.class, RepealAnnexParser.class, ReturnMentions.class, JsonRuleEngine.class,
-            DocumentMatcher.class, ProfileParser.class, ExportGate.class, GoldenScorer.class);
+            DocumentMatcher.class, ProfileParser.class, ExportGate.class, GoldenScorer.class, RejectionMemory.class, DutyRisk.class,
+            SecondCheckPolicy.class, AuditSampler.class, BatchRules.class, ContactMask.class, AiCheckService.class);
 
     static List<Class<?>> described() { return DESCRIBED; }
 

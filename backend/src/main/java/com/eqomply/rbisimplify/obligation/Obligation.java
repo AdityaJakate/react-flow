@@ -91,6 +91,33 @@ public class Obligation {
     @JdbcTypeCode(SqlTypes.JSON) @Column(name = "check_problems") public List<String> checkProblems = new ArrayList<>();
     @Column(name = "checked_at") public Instant checkedAt;
 
+    /** Fields an editor changed ({@link LockedFields}): a later AI reading never overwrites them. */
+    @JdbcTypeCode(SqlTypes.JSON) @Column(name = "locked_fields") public List<String> lockedFields = new ArrayList<>();
+    /** The AI's own title and citation from its last reading, matched against its next reading when an editor changed them. */
+    @Column(name = "ai_title") public String aiTitle;
+    @Column(name = "ai_para") public String aiPara;
+    /** Why an editor retired it: "rejected", "split" or "merged"; null when an AI reading or a document's end did. */
+    @Column(name = "retired_reason") public String retiredReason;
+    /** The codes that replace a split or merged duty. */
+    @JdbcTypeCode(SqlTypes.JSON) @Column(name = "replaced_by") public List<String> replacedBy = new ArrayList<>();
+    /** Why a checked duty went back to the queue: second_check_failed, audit_failed or batch_reopened. */
+    @Column(name = "reopened_reason") public String reopenedReason;
+
+    /** "pending" while a second editor has to check the last verdict ({@link #secondCheckReason} says which kind). */
+    @Column(name = "second_check") public String secondCheck;
+    @Column(name = "second_check_reason") public String secondCheckReason;
+    /** Who made the verdict that waits, and when: the second check must be someone else. */
+    @Column(name = "second_check_from") public String secondCheckFrom;
+    @Column(name = "second_check_at") public Instant secondCheckAt;
+
+    /** The AI checker's latest answer: supports, partly or does_not_support; null when never asked. */
+    @Column(name = "ai_check") public String aiCheck;
+    @Column(name = "ai_check_at") public Instant aiCheckAt;
+
+    public static final String SECOND_CHECK_PENDING = "pending";
+    public static final String RETIRED_REJECTED = "rejected", RETIRED_SPLIT = "split", RETIRED_MERGED = "merged";
+    public static final String AI_CHECK_SUPPORTS = "supports", AI_CHECK_PARTLY = "partly", AI_CHECK_DOES_NOT_SUPPORT = "does_not_support";
+
     /** Column sizes of address and quote_para (V52). */
     public static final int ADDRESS_MAX = 80, QUOTE_PARA_MAX = 60;
 
@@ -116,10 +143,31 @@ public class Obligation {
         dueOn = r.dueOn(); effectiveFrom = r.effectiveFrom(); referenceDate = r.referenceDate(); dueText = r.text(); duePara = r.para();
     }
 
+    /** Marks it checked by {@code by}, or back to "to check"; going back also ends any wait for a second check. */
     public void markReviewed(boolean reviewed, String by, Instant at) {
         reviewState = reviewed ? ReviewState.REVIEWED : ReviewState.UNCHECKED;
         reviewedBy = reviewed ? by : null;
         reviewedAt = reviewed ? at : null;
+        if (!reviewed) clearSecondCheck();
+    }
+
+    public boolean secondCheckPending() { return SECOND_CHECK_PENDING.equals(secondCheck); }
+
+    /** Waits for another editor than {@code from} to check the verdict of kind {@code reason}. */
+    public void awaitSecondCheck(String reason, String from, Instant at) {
+        secondCheck = SECOND_CHECK_PENDING; secondCheckReason = reason; secondCheckFrom = from; secondCheckAt = at;
+    }
+
+    public void clearSecondCheck() {
+        secondCheck = null; secondCheckReason = null; secondCheckFrom = null; secondCheckAt = null;
+    }
+
+    /** True when an editor changed this field ({@link LockedFields} names). */
+    public boolean locked(String field) { return lockedFields != null && lockedFields.contains(field); }
+
+    /** The AI checker said its sentence doesn't fully support it. */
+    public boolean aiCheckerDoubts() {
+        return AI_CHECK_PARTLY.equals(aiCheck) || AI_CHECK_DOES_NOT_SUPPORT.equals(aiCheck);
     }
 
     public boolean retired() { return retiredAt != null; }
@@ -135,9 +183,12 @@ public class Obligation {
         checkDueRead = c.dueRead(); checkProblems = new ArrayList<>(c.problems()); checkedAt = at;
     }
 
-    /** Passed every automatic check and nothing holds its quote back. */
+    /**
+     * Passed every automatic check and nothing holds its quote back. The AI checker can only lower this: a "partly" or
+     * "does not support" answer makes it an AI draft again.
+     */
     public boolean autoChecked() {
-        return checks().allPassed() && !awaitingReanchor && !citationAmbiguous;
+        return checks().allPassed() && !awaitingReanchor && !citationAmbiguous && !aiCheckerDoubts();
     }
 
     /**

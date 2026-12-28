@@ -25,8 +25,43 @@ public final class GoldenScorer {
     /** A quoted sentence this long or longer that is part of a gold sentence counts as the same sentence. */
     static final int PART_MIN_WORDS = 8;
 
-    /** A duty as the register holds it. {@code quoteSentence}: the quoted sentence, the whole quote when none was placed. */
-    public record StoredDuty(String code, String para, String title, String plain, String quote, String quoteSentence, String dueText) {}
+    /** The AI checker is kept only if it catches at least this share of the gold mismatches the rules miss. */
+    public static final double CHECKER_KEEP_AT_LEAST = 30.0;
+
+    /**
+     * A duty as the register holds it. {@code quoteSentence}: the quoted sentence, the whole quote when none was placed.
+     * {@code rulesFlagged}: one of its automatic checks is false; {@code checker}: the AI checker's latest answer, or null.
+     */
+    public record StoredDuty(String code, String para, String title, String plain, String quote, String quoteSentence, String dueText,
+                             boolean rulesFlagged, String checker) {
+        public StoredDuty(String code, String para, String title, String plain, String quote, String quoteSentence, String dueText) {
+            this(code, para, title, plain, quote, quoteSentence, dueText, false, null);
+        }
+
+        boolean checkerDoubts() { return "partly".equals(checker) || "does_not_support".equals(checker); }
+    }
+
+    /**
+     * The AI checker against the hand-checked set. A gold mismatch is a stored duty the labeller marked as not a duty,
+     * or paired with a gold duty but citing another paragraph or not keeping its meaning words. {@code rulesMissed}:
+     * mismatches none of whose automatic checks is false; {@code checkedByChecker}: those the checker answered;
+     * {@code checkerFlagged}: those it said partly or does not support. {@code catchRate}: flagged of checked, percent,
+     * null when the checker answered none. {@code kept}: the catch rate is at least {@code keepAtLeast}; null when unknown.
+     */
+    @JsonInclude(JsonInclude.Include.ALWAYS)
+    public record CheckerScore(Double catchRate, int rulesMissed, int checkedByChecker, int checkerFlagged, double keepAtLeast,
+                               Boolean kept) {
+        static final CheckerScore ZERO = of(0, 0, 0);
+
+        static CheckerScore of(int missed, int checked, int flagged) {
+            Double rate = percent(flagged, checked);
+            return new CheckerScore(rate, missed, checked, flagged, CHECKER_KEEP_AT_LEAST, rate == null ? null : rate >= CHECKER_KEEP_AT_LEAST);
+        }
+
+        CheckerScore plus(CheckerScore o) {
+            return of(rulesMissed + o.rulesMissed, checkedByChecker + o.checkedByChecker, checkerFlagged + o.checkerFlagged);
+        }
+    }
 
     /** The six measures, percent 0 to 100 with one decimal, or null when there was nothing to count. */
     @JsonInclude(JsonInclude.Include.ALWAYS)
@@ -76,7 +111,7 @@ public final class GoldenScorer {
      */
     public record DocumentScore(String code, String title, boolean complete, List<String> gaps, int fragments, int goldDuties,
                                 int storedDuties, int matched, Counts counts, Scores scores, List<Pair> pairs,
-                                List<String> goldMissed, List<String> storedUnmatched, List<String> storedNotDuty) {}
+                                List<String> goldMissed, List<String> storedUnmatched, List<String> storedNotDuty, CheckerScore checker) {}
 
     /**
      * A whole score. {@code overall}: every scored document's counts added up; {@code overallComplete}: only documents
@@ -85,7 +120,15 @@ public final class GoldenScorer {
      */
     public record Result(Scores overall, Counts overallCounts, Scores overallComplete, Counts overallCompleteCounts,
                          List<DocumentScore> documents, List<String> documentsNotInRegister, List<String> labelledBy,
-                         boolean labelledByAi, int goldenFiles) {}
+                         boolean labelledByAi, int goldenFiles, CheckerScore checker) {
+        /** Without the AI checker's score (nothing to count). */
+        public Result(Scores overall, Counts overallCounts, Scores overallComplete, Counts overallCompleteCounts,
+                      List<DocumentScore> documents, List<String> documentsNotInRegister, List<String> labelledBy,
+                      boolean labelledByAi, int goldenFiles) {
+            this(overall, overallCounts, overallComplete, overallCompleteCounts, documents, documentsNotInRegister, labelledBy,
+                    labelledByAi, goldenFiles, CheckerScore.ZERO);
+        }
+    }
 
     /**
      * @param files    the hand-check files
@@ -96,17 +139,19 @@ public final class GoldenScorer {
         List<DocumentScore> docs = new ArrayList<>();
         List<String> missing = new ArrayList<>();
         Counts all = Counts.ZERO, complete = Counts.ZERO;
+        CheckerScore checker = CheckerScore.ZERO;
         for (GoldenFile f : files.stream().sorted(Comparator.comparing(GoldenFile::document)).toList()) {
             if (!titles.containsKey(f.document())) { missing.add(f.document()); continue; }
             DocumentScore d = scoreDocument(f, titles.get(f.document()), register.getOrDefault(f.document(), List.of()));
             docs.add(d);
             all = all.plus(d.counts());
+            checker = checker.plus(d.checker());
             if (d.complete()) complete = complete.plus(d.counts());
         }
         Set<String> by = new TreeSet<>();
         for (GoldenFile f : files) if (f.labelledBy() != null && !f.labelledBy().isBlank()) by.add(f.labelledBy().strip());
         boolean ai = by.stream().anyMatch(GoldenScorer::saysAi);
-        return new Result(all.scores(), all, complete.scores(), complete, docs, missing, List.copyOf(by), ai, files.size());
+        return new Result(all.scores(), all, complete.scores(), complete, docs, missing, List.copyOf(by), ai, files.size(), checker);
     }
 
     /** "Compliance expert agent (AI), not a person" says an AI labelled it. */
@@ -192,9 +237,19 @@ public final class GoldenScorer {
 
         Counts counts = new Counts(gold.size(), stored.size(), pairs.size(), citation, span, meaningChecked, meaningKept, withDue,
                 dueAgrees, notDutyCodes.size());
+        Set<String> mismatched = new LinkedHashSet<>(notDutyCodes);
+        for (Pair p : pairs) if (!p.citationRight() || Boolean.FALSE.equals(p.meaningKept())) mismatched.add(p.stored());
+        int rulesMissed = 0, checked = 0, flagged = 0;
+        for (StoredDuty sd : stored) {
+            if (!mismatched.contains(sd.code()) || sd.rulesFlagged()) continue;
+            rulesMissed++;
+            if (sd.checker() == null) continue;
+            checked++;
+            if (sd.checkerDoubts()) flagged++;
+        }
         int fragments = (int) gold.stream().filter(GoldenFile.GoldDuty::fragment).count();
         return new DocumentScore(f.document(), title, f.isComplete(), f.gaps(), fragments, gold.size(), stored.size(), pairs.size(),
-                counts, counts.scores(), pairs, missed, unmatched, notDutyCodes);
+                counts, counts.scores(), pairs, missed, unmatched, notDutyCodes, CheckerScore.of(rulesMissed, checked, flagged));
     }
 
     /**
@@ -244,7 +299,8 @@ public final class GoldenScorer {
                             "A register duty is paired with a gold duty when its quote holds the gold sentence; else when its quoted sentence shares at least 80% of its words with the gold sentence, or is a part of it at least 8 words long; else when it cites the same paragraph and its title and plain line share at least half their words with the gold duty's. Closest pairs first, each duty paired once.",
                             "A register duty whose own quoted sentence is one marked as not a duty, and no gold sentence, counts as wrong.",
                             "Recall: gold duties paired, of all gold duties. Precision: register duties paired, of all register duties. Citation accuracy: pairs citing the gold duty's paragraph. Exact span: pairs whose quoted sentence is the gold sentence. Meaning kept: pairs whose plain line keeps the gold sentence's meaning words. Due agreement: pairs whose due wording holds the gold duty's.",
-                            "Scores are percentages over all scored documents together, and again over only the documents whose hand-check file is complete; each document also has its own, with how many gold and register duties it has."),
+                            "Scores are percentages over all scored documents together, and again over only the documents whose hand-check file is complete; each document also has its own, with how many gold and register duties it has.",
+                            "Checker catch rate: of the register duties that are wrong against the set (marked not a duty, or citing another paragraph or dropping a meaning word) and that no automatic check flagged, the share the AI checker said partly or does not support. The checker is kept only if this is at least 30%."),
                     List.of(
                             "The set was labelled by an AI compliance agent, not a person, so it can be wrong too; a person should spot-check it.",
                             "A file marked incomplete leaves part of RBI's text unlabelled, so that document's precision reads low: register duties from the unlabelled part count as unpaired.",

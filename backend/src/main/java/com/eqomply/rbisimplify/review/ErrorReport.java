@@ -4,17 +4,25 @@ import jakarta.persistence.*;
 
 import java.time.Instant;
 
-/** A reader's "Report an error" on a duty: their message and, if they gave one, how to reach them. Nothing else. */
+/**
+ * A reader's "Looks wrong" report on a duty: its type, their message, where it stands and a private tracking token.
+ * Their contact, if they gave one, is kept apart ({@link ReportContact}).
+ */
 @Entity
 @Table(name = "error_report")
 public class ErrorReport {
-    public static final String NEW = "new";
-    public static final String DONE = "done";
-
     @Id @GeneratedValue(strategy = GenerationType.IDENTITY) public Long id;
     @Column(name = "obligation_code") public String obligationCode;
     public String message;
-    public String contact;
     @Column(name = "created_at") public Instant createdAt;
-    public String status = NEW;
+    /** {@link ReportKinds} statuses: received, being_checked, fixed, no_change. */
+    public String status = ReportKinds.RECEIVED;
+    /** {@link ReportKinds} types. */
+    public String type = ReportKinds.OTHER;
+    /** What the editor tells the reader on the tracking page. */
+    @Column(name = "status_note") public String statusNote;
+    @Column(name = "status_changed_at") public Instant statusChangedAt;
+    @Column(name = "closed_at") public Instant closedAt;
+    /** The reader's tracking link; null for reports sent before tracking existed. */
+    public String token;
 }

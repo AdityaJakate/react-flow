@@ -47,10 +47,20 @@ public final class Dtos {
 
     /**
      * Where an obligation's words come from: RBI_TEXT, AI_UNCHECKED, AUTO_CHECKED (passed every automatic check, not
-     * read by a person), REVIEWED (with who, when and the clause address, e.g. "Para 5.2(b)") or OUR_MAPPING.
+     * read by a person), REVIEWED (with who, when and the clause address, e.g. "Para 5.2(b)"), SECOND_CHECK_PENDING
+     * (an editor's verdict waiting for a second editor; {@code secondCheckReason} says which: "edit", "reject",
+     * "high_risk_accept", "high_risk_edit", "high_risk_add") or OUR_MAPPING.
      */
-    public record SourceTagView(String kind, String reviewedBy, Instant reviewedAt, String address) {
-        public SourceTagView(String kind, String reviewedBy, Instant reviewedAt) { this(kind, reviewedBy, reviewedAt, null); }
+    public record SourceTagView(String kind, String reviewedBy, Instant reviewedAt, String address, String secondCheckReason) {
+        public SourceTagView(String kind, String reviewedBy, Instant reviewedAt) { this(kind, reviewedBy, reviewedAt, null, null); }
+
+        public SourceTagView(String kind, String reviewedBy, Instant reviewedAt, String address) {
+            this(kind, reviewedBy, reviewedAt, address, null);
+        }
+
+        public static SourceTagView of(com.eqomply.rbisimplify.obligation.SourceTag t) {
+            return new SourceTagView(t.kind().name(), t.reviewedBy(), t.reviewedAt(), t.address(), t.secondCheckReason());
+        }
     }
 
     /**

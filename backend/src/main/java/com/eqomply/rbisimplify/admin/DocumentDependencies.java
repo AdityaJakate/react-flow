@@ -59,6 +59,14 @@ public class DocumentDependencies {
             new Counted("aiRuns", "AI reading records", Fate.REMOVED, "select count(*) from ai_run where document_id = :id"),
             new Counted("shadowCandidates", "shadow run duties waiting", Fate.REMOVED,
                     "select count(*) from obligation_candidate where document_id = :id"),
+            new Counted("reviewVerdicts", "editors' review verdicts on its duties", Fate.REMOVED, """
+                    select count(*) from obligation_review r join obligation o on o.code = r.obligation_code where o.document_id = :id"""),
+            new Counted("audits", "audits of its duties", Fate.REMOVED, """
+                    select count(*) from obligation_audit a join obligation o on o.code = a.obligation_code where o.document_id = :id"""),
+            new Counted("aiChecks", "AI checker answers on its duties", Fate.REMOVED, """
+                    select count(*) from obligation_check c join obligation o on o.code = c.obligation_code where o.document_id = :id"""),
+            new Counted("rejections", "remembered rejected duties", Fate.REMOVED,
+                    "select count(*) from obligation_rejection where document_id = :id"),
             new Counted("documentLinks", "links to and from other documents", Fate.REMOVED,
                     "select count(*) from document_link where from_doc_id = :id or to_doc_id = :id"),
             new Counted("penalties", "penalties", Fate.UNLINKED, "select count(*) from penalty where document_id = :id"),
