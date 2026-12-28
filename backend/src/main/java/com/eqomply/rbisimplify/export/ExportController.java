@@ -27,14 +27,21 @@ public class ExportController {
         this.export = export; this.profiles = profiles;
     }
 
-    /** The register as CSV for Excel. Unchecked AI duties are left out unless includeUncheckedAi=true. */
+    /**
+     * The register as CSV for Excel. AI drafts are left out unless includeUncheckedAi=true; the first line says how many
+     * lines were left out and why, and the Label column says what each line passed.
+     */
     @GetMapping("/register.csv")
     public ResponseEntity<byte[]> csv(@RequestParam(required = false) String profile, @RequestParam(required = false) String scope,
                                       @RequestParam(defaultValue = "false") boolean includeUncheckedAi) {
         return file(export.csv(profiles.parse(profile), scope, includeUncheckedAi), CSV);
     }
 
-    /** The register's dates (fixed due dates, rules taking effect, documents in force later) as an iCalendar file. */
+    /**
+     * The register's dates (fixed due dates, rules taking effect, documents in force later) as an iCalendar file. AI
+     * drafts are always left out (includeUncheckedAi is ignored here), and returns, prohibitions, board approvals and
+     * penalised themes wait for an editor's check; the calendar's description says how many lines were left out.
+     */
     @GetMapping("/calendar.ics")
     public ResponseEntity<byte[]> ics(@RequestParam(required = false) String profile, @RequestParam(required = false) String scope,
                                       @RequestParam(defaultValue = "false") boolean includeUncheckedAi) {

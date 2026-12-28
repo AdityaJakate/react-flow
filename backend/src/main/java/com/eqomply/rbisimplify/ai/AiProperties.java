@@ -42,6 +42,11 @@ public class AiProperties {
     /** Documents whose text is longer than this many characters are skipped and marked "Too long". */
     private int maxInputChars = 1_200_000;
     private long maxOutputTokens = 16000;
+    /**
+     * Most AI tokens (in and out, every AI run on record) in one calendar month, India time. 0 means no limit. When the
+     * month's runs reach it, the simplify job stops before sending the next document.
+     */
+    private long monthlyTokenBudget = 0;
     /** Empty means the first provider with a key, Claude first. Otherwise claude or a name from the list below. */
     private String provider = "";
     /** Every provider other than Claude, in the order they are tried. */
@@ -67,6 +72,8 @@ public class AiProperties {
     public void setMaxInputChars(int v) { maxInputChars = v; }
     public long getMaxOutputTokens() { return maxOutputTokens; }
     public void setMaxOutputTokens(long v) { maxOutputTokens = v; }
+    public long getMonthlyTokenBudget() { return monthlyTokenBudget; }
+    public void setMonthlyTokenBudget(long v) { monthlyTokenBudget = Math.max(0, v); }
     public String getProvider() { return provider; }
     public void setProvider(String v) { provider = v == null ? "" : v; }
     public List<Provider> getProviders() { return providers; }

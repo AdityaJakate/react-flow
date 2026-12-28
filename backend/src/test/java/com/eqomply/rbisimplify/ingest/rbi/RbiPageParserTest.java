@@ -96,4 +96,23 @@ class RbiPageParserTest {
         assertEquals("Master Circular", RbiImportService.docType("Master Circular - Housing Finance for UCBs"));
         assertEquals("Circular", RbiImportService.docType("Lending to Micro, Small and Medium Enterprises"));
     }
+
+    @Test
+    void paragraphNumbersKeepTheirWholeForm() {
+        String html = "<html><body><main><h2>Directions</h2><div>"
+                + "<p>Madam / Dear Sir,</p>"
+                + "<p>5. Fair practices</p>"
+                + "<p>5.1 The NBFC shall convey the sanction in writing.</p>"
+                + "<p>5.1.2 The sanction letter shall state the annualised rate.</p>"
+                + "<p>5.2. Changes shall be notified to the borrower.</p>"
+                + "<p>12A. The NBFC shall publish its fair practices code.</p>"
+                + "<p>5 crore is the limit for such loans, as part of 12A.</p>"
+                + "<p>13. Repeal.</p>"
+                + "</div></main></body></html>";
+        RbiPageParser.Page p = RbiPageParser.parse(html, "https://www.rbi.org.in/");
+        List<RbiPageParser.Para> ps = p.chapters().get(0).paragraphs();
+        assertEquals(List.of("5", "5.1", "5.1.2", "5.2", "12A", "13"), ps.stream().map(RbiPageParser.Para::no).toList());
+        assertEquals("The NBFC shall convey the sanction in writing.", ps.get(1).body(), "the number is not part of the text");
+        assertTrue(ps.get(4).body().endsWith("5 crore is the limit for such loans, as part of 12A."), "\"5 crore\" is no paragraph number");
+    }
 }

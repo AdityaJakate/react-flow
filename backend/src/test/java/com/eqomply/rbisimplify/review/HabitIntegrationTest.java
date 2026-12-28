@@ -118,20 +118,24 @@ class HabitIntegrationTest {
                 .andExpect(header().string("Content-Disposition", "attachment; filename=\"rbi-simplify-register-2026-12-26.csv\""))
                 .andReturn();
         String csv = new String(r.getResponse().getContentAsByteArray(), StandardCharsets.UTF_8);
-        assertTrue(csv.startsWith(CsvWriter.BOM + "Obligation ID,Duty,Plain words,Duty type,Who,Due,Due date,Frequency,Effective from,"
-                + "Document,Ref no,Para,Document status,Source,RBI link\r\n"));
         List<String> records = records(csv);
+        assertEquals(unchecked == 0 ? "No lines left out." : String.format(java.util.Locale.ENGLISH, "%,d", unchecked) + (unchecked == 1 ? " line" : " lines")
+                + " left out: AI drafts that no automatic check has passed.", unquote(records.get(0)), "the first line says what was left out and why");
+        assertEquals("Obligation ID,Duty,Plain words,Duty type,Who,Due,Due date,Frequency,Effective from,"
+                + "Document,Ref no,Para,Document status,Label,RBI link", records.get(1));
         int footer = 4; // empty row + three lines
-        assertEquals(all - unchecked, records.size() - 1 - footer, "header, the register without unchecked AI, the footer");
+        int head = 2; // the left-out line and the column header
+        assertEquals(all - unchecked, records.size() - head - footer, "the register without AI drafts, between the header and the footer");
         assertTrue(unquote(records.get(records.size() - 3)).startsWith("Independent site, not affiliated with RBI."));
         assertTrue(unquote(records.get(records.size() - 2)).startsWith("This register is still being checked: ")
                 || unquote(records.get(records.size() - 2)).equals(GateState.MET_LINE));
         assertTrue(unquote(records.get(records.size() - 1)).startsWith("Exported on 26 Dec 2026 for Non-banking financial company (NBFC)."), records.get(records.size() - 1));
-        assertFalse(csv.contains(",AI, not checked,") || csv.contains(",\"AI, not checked\","), "no unchecked AI row");
+        assertFalse(csv.contains(",AI draft · not checked,"), "no AI draft row");
 
         String withAi = mvc.perform(get("/api/export/register.csv").param("profile", NBFC).param("includeUncheckedAi", "true"))
                 .andExpect(status().isOk()).andReturn().getResponse().getContentAsString(StandardCharsets.UTF_8);
-        assertEquals(all, records(withAi).size() - 1 - footer);
+        assertEquals(all, records(withAi).size() - head - footer);
+        assertEquals("No lines left out.", unquote(records(withAi).get(0)));
 
         mvc.perform(get("/api/export/register.csv").param("scope", "mine")).andExpect(status().isBadRequest())
                 .andExpect(jsonPath("$.error").value("Choose your entity type first, or use scope=all."));

@@ -1,6 +1,7 @@
 package com.eqomply.rbisimplify.jobs;
 
 import java.util.List;
+import java.util.Map;
 import java.util.Optional;
 
 /** One piece of background work that runs on a cron schedule and can also be run by hand from the admin area. */
@@ -33,4 +34,19 @@ public interface ScheduledJob {
 
     /** Does the work on the calling thread. May throw; the runner records the exception as a failed run. */
     JobResult run();
+
+    /**
+     * Checks the options of a run by hand (query parameters of Run now, such as shadow=true) before it starts, and
+     * returns them as the run will read them. Throws IllegalArgumentException, a 400, for one the job doesn't take. By
+     * default a job takes none.
+     */
+    default Map<String, String> checkOptions(Map<String, String> options) {
+        if (options != null && !options.isEmpty()) {
+            throw new IllegalArgumentException("The job " + id() + " takes no options, but was given " + String.join(", ", options.keySet()) + ".");
+        }
+        return Map.of();
+    }
+
+    /** {@link #run()} with options that {@link #checkOptions} accepted. By default the same as {@link #run()}. */
+    default JobResult run(Map<String, String> options) { return run(); }
 }

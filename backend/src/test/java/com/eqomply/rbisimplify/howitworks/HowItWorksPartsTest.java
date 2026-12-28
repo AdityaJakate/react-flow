@@ -1,6 +1,9 @@
 package com.eqomply.rbisimplify.howitworks;
 
+import com.eqomply.rbisimplify.ai.AiRunLog;
+import com.eqomply.rbisimplify.ai.ShadowCandidates;
 import com.eqomply.rbisimplify.applicability.JsonRuleEngine;
+import com.eqomply.rbisimplify.golden.GoldenScorer;
 import com.eqomply.rbisimplify.crosswalk.RepealAnnexParser;
 import com.eqomply.rbisimplify.crosswalk.WithdrawnListParser;
 import com.eqomply.rbisimplify.document.ProfileParser;
@@ -14,6 +17,11 @@ import com.eqomply.rbisimplify.obligation.DueRuleParser;
 import com.eqomply.rbisimplify.obligation.DutyClassifier;
 import com.eqomply.rbisimplify.obligation.ObligationMatcher;
 import com.eqomply.rbisimplify.obligation.QuoteVerifier;
+import com.eqomply.rbisimplify.obligation.ParagraphIndex;
+import com.eqomply.rbisimplify.export.ExportGate;
+import com.eqomply.rbisimplify.obligation.SentencePicker;
+import com.eqomply.rbisimplify.obligation.FactCheck;
+import com.eqomply.rbisimplify.obligation.MeaningWords;
 import com.eqomply.rbisimplify.returns.ReturnMentions;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.params.ParameterizedTest;
@@ -35,9 +43,10 @@ import static org.junit.jupiter.api.Assertions.*;
  */
 class HowItWorksPartsTest {
     static final List<Class<?>> DESCRIBED = List.of(RbiPageParser.class, RbiTextFacts.class, WithdrawnListParser.class,
-            FaqIndexParser.class, FaqPageParser.class, FaqLinker.class, ObligationMatcher.class, QuoteVerifier.class,
+            FaqIndexParser.class, FaqPageParser.class, FaqLinker.class, ObligationMatcher.class, AiRunLog.class, ShadowCandidates.class, ParagraphIndex.class, QuoteVerifier.class,
+            SentencePicker.class, FactCheck.class, MeaningWords.class,
             DueRuleParser.class, DutyClassifier.class, RepealAnnexParser.class, ReturnMentions.class, JsonRuleEngine.class,
-            DocumentMatcher.class, ProfileParser.class);
+            DocumentMatcher.class, ProfileParser.class, ExportGate.class, GoldenScorer.class);
 
     static List<Class<?>> described() { return DESCRIBED; }
 

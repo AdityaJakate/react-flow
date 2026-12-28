@@ -56,6 +56,9 @@ public class DocumentDependencies {
             new Counted("comparisons", "comparisons", Fate.REMOVED, "select count(*) from comparison where document_id = :id"),
             new Counted("comparisonRows", "comparison rows", Fate.REMOVED, """
                     select count(*) from comparison_row r join comparison c on c.id = r.comparison_id where c.document_id = :id"""),
+            new Counted("aiRuns", "AI reading records", Fate.REMOVED, "select count(*) from ai_run where document_id = :id"),
+            new Counted("shadowCandidates", "shadow run duties waiting", Fate.REMOVED,
+                    "select count(*) from obligation_candidate where document_id = :id"),
             new Counted("documentLinks", "links to and from other documents", Fate.REMOVED,
                     "select count(*) from document_link where from_doc_id = :id or to_doc_id = :id"),
             new Counted("penalties", "penalties", Fate.UNLINKED, "select count(*) from penalty where document_id = :id"),

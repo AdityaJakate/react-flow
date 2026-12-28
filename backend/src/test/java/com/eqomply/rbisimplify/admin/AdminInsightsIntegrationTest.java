@@ -205,7 +205,8 @@ class AdminInsightsIntegrationTest {
             "document_link.from_doc_id c", "document_link.to_doc_id c", "document_version.document_id c", "faq_link.document_id c",
             "inbox_item.document_id n", "obligation.document_id c", "obligation.retired_by_doc_id n", "obligation_change.document_id c",
             "paragraph.document_id c", "penalty.document_id n", "rbi_return.due_doc_id n",
-            "error_report.obligation_code c", "obligation_change.obligation_id c", "obligation_return.obligation_id c"));
+            "error_report.obligation_code c", "obligation_change.obligation_id c", "obligation_return.obligation_id c",
+            "ai_run.document_id c", "obligation_candidate.document_id c"));
 
     @Test
     void everyForeignKeyToADocumentOrDutyIsCountedInDependencies() {
@@ -290,11 +291,11 @@ class AdminInsightsIntegrationTest {
         JsonNode h = read(asEditor("/api/admin/how-it-works"));
         List<String> steps = new ArrayList<>();
         h.get("steps").forEach(s -> steps.add(s.get("id").asText()));
-        assertEquals(List.of("rss-ingest", "rbi-import", "ai-simplify", "trust-check", "sorting", "crosswalk", "return-links",
-                "faq-links", "ai-duty-pass", "editor-review", "publishing", "weekly-email", "readers"), steps);
+        assertEquals(List.of("rss-ingest", "rbi-import", "ai-simplify", "trust-check", "re-anchor-quotes", "sorting", "crosswalk", "return-links",
+                "faq-links", "ai-duty-pass", "golden-score", "editor-review", "publishing", "weekly-email", "readers"), steps);
         List<String> kinds = new ArrayList<>();
         h.get("steps").forEach(s -> kinds.add(s.get("kind").asText()));
-        assertEquals(List.of("job", "job", "job", "timer", "timer", "timer", "timer", "timer", "job", "person", "person", "timer",
+        assertEquals(List.of("job", "job", "job", "timer", "job", "timer", "timer", "timer", "timer", "job", "job", "person", "person", "timer",
                 "readers"), kinds);
         JsonNode rbi = h.at("/steps/1");
         assertEquals("rbi-import", rbi.get("jobId").asText());
@@ -306,7 +307,7 @@ class AdminInsightsIntegrationTest {
         assertEquals("Every day at 05:00 IST, and at start-up.", trust.get("when").asText());
         assertTrue(trust.get("jobId").isNull());
         assertTrue(trust.at("/lastRun/finishedAt").isTextual(), "it ran at start-up");
-        JsonNode email = h.at("/steps/11");
+        JsonNode email = h.at("/steps/13");
         assertEquals("Turned off on this server.", email.get("when").asText(), "DIGEST_ENABLED is not set in this test");
         assertFalse(email.get("scheduled").asBoolean());
         assertFalse(email.get("available").asBoolean());
@@ -315,8 +316,8 @@ class AdminInsightsIntegrationTest {
         List<String> parsers = new ArrayList<>();
         h.get("parsers").forEach(p -> parsers.add(p.get("id").asText()));
         assertEquals(List.of("rbi-page-parser", "rbi-text-facts", "withdrawn-list-parser", "faq-index-parser", "faq-page-parser",
-                "obligation-matcher", "quote-verifier", "due-rule-parser", "duty-classifier", "repeal-annex-parser",
-                "return-mentions", "faq-linker", "json-rule-engine", "document-matcher", "profile-parser"), parsers, "in the flow's order");
+                "obligation-matcher", "ai-run-record", "shadow-run", "clause-address", "quote-verifier", "sentence-picker", "fact-check", "meaning-words", "due-rule-parser", "duty-classifier", "repeal-annex-parser",
+                "return-mentions", "faq-linker", "json-rule-engine", "document-matcher", "profile-parser", "export-gate", "golden-scorer"), parsers, "in the flow's order");
         h.get("parsers").forEach(p -> {
             assertTrue(p.get("rules").size() > 0);
             assertTrue(p.get("limits").size() > 0);

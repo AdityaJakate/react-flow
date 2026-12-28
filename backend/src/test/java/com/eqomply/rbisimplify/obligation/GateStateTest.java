@@ -35,4 +35,21 @@ class GateStateTest {
                 + "in RBI's text.", all.line());
         assertEquals(4, all.reasons().size());
     }
+
+    @Test
+    void ambiguousCitationsAndHiddenQuotesKeepTheGateShutButACapHitIsOnlyReported() {
+        TrustGate.Metrics base = metrics(0, 0, List.of(), 1.0);
+        TrustGate.Metrics m = new TrustGate.Metrics(base.liveObligations(), 0, 0, 10, 5, 5, List.of(), 10, 1.0, 5.0, true, Map.of(),
+                Optional.empty(), 2, 1, 3, List.of("md-1", "md-2", "md-3"), 40);
+        GateState g = GateState.of(m);
+        assertFalse(g.met());
+        assertEquals(List.of("2 AI duties cite a paragraph number used in more than one chapter.",
+                "1 AI quote is hidden until the re-anchor job places it."), g.reasons());
+        assertEquals("This register is still being checked: 2 AI duties cite a paragraph number used in more than one chapter; "
+                + "1 AI quote is hidden until the re-anchor job places it.", g.line());
+
+        TrustGate.Metrics capOnly = new TrustGate.Metrics(1000, 0, 0, 10, 5, 5, List.of(), 10, 1.0, 5.0, true, Map.of(),
+                Optional.empty(), 0, 0, 3, List.of("md-1"), 0);
+        assertTrue(GateState.of(capOnly).met(), "documents at the 25-duty limit are reported, not gated, in phase 1");
+    }
 }

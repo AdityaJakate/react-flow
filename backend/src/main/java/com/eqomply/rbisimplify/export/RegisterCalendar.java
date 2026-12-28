@@ -22,7 +22,8 @@ import java.util.List;
 /**
  * The register's dates as calendar events, today and later: fixed due dates, duties that only say when rules take
  * effect, and documents in force from a future date. Each UID is built from the code, the kind and the date, so a
- * calendar that imports the file again updates events instead of doubling them. Pure.
+ * calendar that imports the file again updates events instead of doubling them. AI drafts never reach it, and a
+ * high-risk duty only once an editor has checked it ({@link ExportGate#inCalendar}). Pure.
  */
 public final class RegisterCalendar {
     private RegisterCalendar() {}
@@ -30,11 +31,28 @@ public final class RegisterCalendar {
     static final String DOMAIN = "@rbi-simplify";
     private static final DateTimeFormatter DAY = DateTimeFormatter.BASIC_ISO_DATE;
 
+    /** The events, and how many dated lines were left out as AI drafts and as high-risk lines no editor has checked. */
+    public record Built(List<CalendarEvent> events, int leftOutAiDrafts, int leftOutHighRisk) {
+        /** The calendar's header line on what was left out and why. */
+        public String leftOutLine() {
+            return ExportGate.leftOutLine(leftOutAiDrafts, leftOutHighRisk);
+        }
+    }
+
     public static List<CalendarEvent> events(RegisterSnapshot s, PublicLinks links, ZoneId zone) {
+        return build(s, links, zone).events();
+    }
+
+    public static Built build(RegisterSnapshot s, PublicLinks links, ZoneId zone) {
         List<CalendarEvent> out = new ArrayList<>();
-        for (ObligationView o : s.obligations()) {
+        int ai = s.eventsLeftOutAi(), risky = s.eventsLeftOutHighRisk();
+        for (ObligationView o : s.allObligations()) {
             DueRule r = DtoMapper.dueRuleOf(o);
             if (r.kind() != DueKind.FIXED || r.dueOn() == null || r.dueOn().isBefore(s.today())) continue;
+            if (!ExportGate.inCalendar(o.sourceTag().kind(), o.dutyType(), o.penalisedTheme())) {
+                if (ExportGate.aiDraft(o.sourceTag().kind())) ai++; else risky++;
+                continue;
+            }
             out.add(new CalendarEvent(uid(o.code(), "due", r.dueOn()), r.dueOn(), "Due: " + o.title(),
                     description(o.plain(), o.para(), o.documentTitle(), SourceTagText.of(DtoMapper.tag(o.sourceTag()), zone), s),
                     url(s.document(o.documentCode()), o.documentCode(), links)));
@@ -53,7 +71,7 @@ public final class RegisterCalendar {
             }
         }
         out.sort(Comparator.comparing(CalendarEvent::on).thenComparing(CalendarEvent::uid));
-        return out;
+        return new Built(out, ai, risky);
     }
 
     /** "ai-md-1-12-due-20270331@rbi-simplify": only letters, digits, dot, underscore and hyphen before the domain. */

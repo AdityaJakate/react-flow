@@ -6,6 +6,7 @@ import com.eqomply.rbisimplify.document.ComputedStatus;
 import com.eqomply.rbisimplify.document.Document;
 import com.eqomply.rbisimplify.document.DocumentStatusService;
 import com.eqomply.rbisimplify.document.DtoMapper;
+import com.eqomply.rbisimplify.document.Dtos;
 import com.eqomply.rbisimplify.document.Dtos.DueRuleView;
 import com.eqomply.rbisimplify.entitytype.EntityTypeRepository;
 import com.eqomply.rbisimplify.obligation.*;
@@ -40,17 +41,26 @@ public class ReviewQueue {
         this.jdbc = jdbc; this.obligations = obligations; this.entityTypes = entityTypes; this.statuses = statuses; this.reports = reports;
     }
 
-    /** RBI's stored words of one cited paragraph ("Intro" for the preamble). */
-    public record ParagraphText(String no, String chapter, String text) {}
+    /**
+     * RBI's stored words of one cited paragraph ("Intro" for the preamble). {@code address}: its label as citations and
+     * {@code quotePara} write it ("IV/2", "5.1", "Intro"), so the quoted span can be found in the right paragraph.
+     */
+    public record ParagraphText(String no, String chapter, String text, String address) {}
 
     /**
      * A {@link ReviewRow} with what an editor needs to check it. {@code storedQuote}: the AI's quote even when not
      * verified ({@code quoteVerified} says which). {@code paragraphs} is empty when the document's text is not stored.
+     * {@code quoteSentence}: the exact quoted sentence. {@code quoteStart}/{@code quoteEnd}: where it sits, as character
+     * offsets into the text of the paragraph whose {@code address} is {@code quotePara} when {@code quoteAnchor} is
+     * "paragraph", or into {@code storedQuote} itself when it is "stored_quote" (RBI's paragraph text isn't stored).
+     * {@code address}: the cited clause ("Ch IV, 2(1)(b)"). {@code checks}: the automatic checks (AI duties only).
+     * {@code sourceTag}: AI_UNCHECKED, AUTO_CHECKED, REVIEWED, RBI_TEXT or OUR_MAPPING.
      */
     public record ReviewItem(@JsonUnwrapped ReviewRow row, String plain, List<String> steps, String storedQuote, DueRuleView due,
                              String dueText, JsonNode applicability, String applicabilityFrom, JsonNode documentApplicability,
                              String documentSourceUrl, String documentStatusKind, List<ParagraphText> paragraphs, boolean textStored,
-                             int reportsNew, int reportsTotal) {}
+                             int reportsNew, int reportsTotal, String quoteSentence, Integer quoteStart, Integer quoteEnd,
+                             String quotePara, String quoteAnchor, String address, Dtos.ChecksView checks, String sourceTag) {}
 
     public record ReviewQueuePage(List<ReviewItem> items, int page, int size, long total) {}
 
@@ -120,13 +130,17 @@ public class ReviewQueue {
             ErrorReports.Counts c = counts.getOrDefault(o.code, ErrorReports.Counts.NONE);
             out.add(new ReviewItem(ReviewRow.of(o), o.plain, o.steps, o.quote, DtoMapper.due(o.dueRule()),
                     DueText.withReference(o.dueRule(), today), o.applicability, DtoMapper.dbValue(o.applicabilityFrom), d.applicability,
-                    d.sourceUrl, status.of(d).kind().name(), paragraphs(index, o.para), !index.isEmpty(), c.open(), c.total()));
+                    d.sourceUrl, status.of(d).kind().name(), paragraphs(index, o.para, o.quotePara), !index.isEmpty(), c.open(), c.total(),
+                    o.quoteSentence(), o.quoteStart, o.quoteEnd, o.quotePara, o.quoteAnchor, o.address, DtoMapper.checks(o),
+                    SourceTag.of(o).kind().name()));
         }
         return out;
     }
 
-    private static List<ParagraphText> paragraphs(ParagraphIndex index, String citation) {
-        return new LinkedHashSet<>(index.paragraphsFor(citation)).stream()
-                .map(p -> new ParagraphText(p.no(), p.chapterName(), p.body())).toList();
+    /** The quoted paragraph first, then the others the citation names. */
+    private static List<ParagraphText> paragraphs(ParagraphIndex index, String citation, String quotePara) {
+        LinkedHashSet<ParagraphIndex.Para> ps = new LinkedHashSet<>(quotePara == null ? List.of() : index.paragraphsFor(quotePara));
+        ps.addAll(index.paragraphsFor(citation));
+        return ps.stream().map(p -> new ParagraphText(p.no(), p.chapterName(), p.body(), index.label(p))).toList();
     }
 }

@@ -25,7 +25,9 @@ import java.util.function.BiConsumer;
  * At startup, after the seed pack: reads a due rule for every obligation that has none yet, and checks every
  * unchecked quote against the stored text of the paragraphs it cites. A quote that the stored text does not contain
  * is removed (it is not RBI's words); one whose paragraphs are not stored yet is kept, hidden, and checked again
- * next time. Safe to run again: done rows are skipped.
+ * next time. An AI quote placed on its exact sentence is checked by its span instead ({@link QuoteVerifier#verifySpan})
+ * and never removed. Then works out every live AI duty's automatic checks again ({@link ObligationCheckBackfill}).
+ * Safe to run again: done rows are skipped.
  */
 @Component
 @Order(20)
@@ -43,17 +45,23 @@ public class TrustBackfill implements ApplicationRunner {
     private final Clock clock;
     private final PendingRows rows;
     private final CitedTextReader citedText;
+    private final ObligationCheckBackfill checks;
     @Value(ENABLED) boolean enabled = true;
     private volatile Report lastRun;
 
-    public TrustBackfill(JdbcTemplate jdbc, TransactionTemplate tx, ObjectMapper json, Clock clock, CitedTextReader citedText) {
-        this.jdbc = jdbc; this.tx = tx; this.json = json; this.clock = clock; this.citedText = citedText;
+    public TrustBackfill(JdbcTemplate jdbc, TransactionTemplate tx, ObjectMapper json, Clock clock, CitedTextReader citedText,
+                         ObligationCheckBackfill checks) {
+        this.jdbc = jdbc; this.tx = tx; this.json = json; this.clock = clock; this.citedText = citedText; this.checks = checks;
         this.rows = new PendingRows(jdbc, tx);
     }
 
-    /** What one run did. {@code nulledCodes} lists up to 50 obligations whose quote was removed. */
+    /**
+     * What one run did. {@code nulledCodes} lists up to 50 obligations whose quote was removed. {@code checks}: the live
+     * AI duties whose automatic checks were worked out, how many passed them all, wait for the re-anchor job, or cite
+     * ambiguously.
+     */
     public record Report(Instant ranAt, Map<String, Integer> dueRulesRead, int quotesVerified, int quotesRemoved,
-                         int quotesWaitingForText, List<String> nulledCodes) {}
+                         int quotesWaitingForText, List<String> nulledCodes, ObligationCheckBackfill.Counts checks) {}
 
     @Override
     public void run(ApplicationArguments args) {
@@ -71,9 +79,10 @@ public class TrustBackfill implements ApplicationRunner {
     public synchronized Report runNow() {
         Map<String, Integer> due = readDueRules();
         QuoteCounts q = verifyQuotes();
-        Report r = new Report(clock.instant(), due, q.verified, q.removed, q.waiting, q.removedCodes);
-        log.info("Trust backfill: due rules read {}, quotes verified {}, removed {}, waiting for RBI's text {}",
-                due, q.verified, q.removed, q.waiting);
+        ObligationCheckBackfill.Counts c = checks.recomputeAll();
+        Report r = new Report(clock.instant(), due, q.verified, q.removed, q.waiting, q.removedCodes, c);
+        log.info("Trust backfill: due rules read {}, quotes verified {}, removed {}, waiting for RBI's text {}; checks {}",
+                due, q.verified, q.removed, q.waiting, c);
         lastRun = r;
         return r;
     }
@@ -116,7 +125,8 @@ public class TrustBackfill implements ApplicationRunner {
 
     QuoteCounts verifyQuotes() {
         QuoteCounts counts = new QuoteCounts();
-        scanQuotes("not quote_verified", (row, result) -> {
+        // Quotes placed on their exact sentence are checked by their span, in the checks backfill, and never removed.
+        scanQuotes("not quote_verified and coalesce(quote_anchor, '') <> 'paragraph'", (row, result) -> {
             switch (result) {
                 case VERIFIED -> {
                     jdbc.update("update obligation set quote_verified = true where id = ?", row.id());

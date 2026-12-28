@@ -43,7 +43,7 @@ class AiDutyPassServiceTest {
         doAnswer(i -> { ((Consumer<TransactionStatus>) i.getArgument(0)).accept(null); return null; }).when(tx).executeWithoutResult(any());
         when(obligations.findAllById(any())).thenReturn(List.of());
         service = new AiDutyPassService(null, tx, obligations, changeLog, reader, null, simplifier,
-                new AiProperties(), Clock.fixed(Instant.parse("2026-12-26T06:30:00Z"), ZoneOffset.UTC)) {
+                new AiProperties(), Clock.fixed(Instant.parse("2026-12-26T06:30:00Z"), ZoneOffset.UTC), null) {
             @Override List<DocumentDuties> candidates() { return docs; }
         };
     }

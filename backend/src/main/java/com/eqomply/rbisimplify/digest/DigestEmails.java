@@ -4,6 +4,7 @@ import com.eqomply.rbisimplify.common.IndependenceLine;
 import com.eqomply.rbisimplify.digest.Digest.DocumentChanges;
 import com.eqomply.rbisimplify.digest.Digest.DueItem;
 import com.eqomply.rbisimplify.obligation.DueText;
+import com.eqomply.rbisimplify.obligation.SourceTagText;
 import org.springframework.web.util.HtmlUtils;
 
 import java.time.LocalDate;
@@ -85,7 +86,8 @@ public final class DigestEmails {
         if (d.due().isEmpty()) t.append("Nothing with an exact date falls due in the next 30 days.\n");
         for (DueItem i : d.due()) t.append("- ").append(dueLine(i)).append("\n  ").append(i.url()).append('\n');
         if (d.dueMore() > 0) t.append("And ").append(d.dueMore()).append(" more: ").append(d.siteUrl()).append("/obligations\n");
-        t.append("\nCheck the cited paragraph before you rely on a duty marked \"AI, not checked\".\n\n");
+        if (d.dueLeftOut() > 0) t.append('\n').append(leftOutLine(d.dueLeftOut())).append('\n');
+        t.append('\n').append(CHECK_LINE).append("\n\n");
         t.append(IndependenceLine.text(d.textReadOn())).append('\n');
         t.append("Stop these emails: ").append(stopPageUrl).append('\n');
         t.append(KEEP_LINE).append('\n');
@@ -111,11 +113,22 @@ public final class DigestEmails {
             h.append("</ul>");
         }
         if (d.dueMore() > 0) h.append("<p>").append(link(d.siteUrl() + "/obligations", "And " + d.dueMore() + " more")).append("</p>");
-        h.append(p("Check the cited paragraph before you rely on a duty marked \"AI, not checked\"."));
+        if (d.dueLeftOut() > 0) h.append(p(leftOutLine(d.dueLeftOut())));
+        h.append(p(CHECK_LINE));
         h.append(small(IndependenceLine.text(d.textReadOn())));
         h.append("<p style=\"font-size:12px\">").append(link(stopPageUrl, "Stop these emails")).append(". ")
          .append(esc(KEEP_LINE)).append("</p>");
         return h.append(tail()).toString();
+    }
+
+    /** What every weekly email says about the labels. */
+    static final String CHECK_LINE = "AI drafts no check has passed are left out. A duty marked \"" + SourceTagText.AUTO_CHECKED
+            + "\" has not been read by a person: check the cited paragraph before you rely on it.";
+
+    /** "2 AI drafts due in the next 30 days are left out: no automatic check has passed them yet." */
+    static String leftOutLine(int n) {
+        return count(n, "AI draft", "AI drafts") + " due in the next 30 days " + (n == 1 ? "is" : "are")
+                + " left out: no automatic check has passed " + (n == 1 ? "it" : "them") + " yet.";
     }
 
     private static String count(int n, String one, String many) {

@@ -10,3 +10,5 @@ Why we made the choices that shape this project. One page each. Add a new record
 | [0004](0004-one-client-for-other-ai-providers.md) | One client for every AI provider other than Claude |
 | [0005](0005-one-runner-for-scheduled-jobs.md) | One runner for every scheduled job, history kept in memory |
 | [0006](0006-count-clicks-by-entity-type.md) | Count clicks by entity type too, as the visitor's own pick in a daily total (amends 0003) |
+| [0007](0007-exact-sentence-and-rule-checks.md) | Quote the exact sentence, and check AI lines with rules before labelling them |
+| [0008](0008-hand-checked-set-and-ai-run-record.md) | Measure against a hand-checked set labelled by AI agents (a person should spot-check it), and record every AI reading |

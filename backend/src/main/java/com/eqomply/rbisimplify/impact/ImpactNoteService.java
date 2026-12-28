@@ -137,7 +137,7 @@ public class ImpactNoteService {
 
     /** The words of a duty that we read: title, plain wording, and the quote only once it is verified as RBI's. */
     private static String[] texts(Obligation o) {
-        return new String[] { o.title, o.plain, o.quoteVerified ? o.quote : null };
+        return new String[] { o.title, o.plain, com.eqomply.rbisimplify.document.DtoMapper.showsQuote(o) ? o.quote : null };
     }
 
     private static ImpactSignal signal(List<Obligation> obligations, Statuses status, Function<Obligation, Optional<String>> finder) {
@@ -149,10 +149,11 @@ public class ImpactNoteService {
     }
 
     private static boolean aiParts(Document d, ObligationChanges changed, ImpactSignal... signals) {
-        String ai = SourceTag.Kind.AI_UNCHECKED.name();
+        // An AI line that passed the automatic checks is still the AI's words.
+        Set<String> ai = Set.of(SourceTag.Kind.AI_UNCHECKED.name(), SourceTag.Kind.AUTO_CHECKED.name());
         boolean aiObligation = Stream.of(changed.added(), changed.changed(), changed.retired()).flatMap(List::stream)
-                .anyMatch(o -> ai.equals(o.obligation().sourceTag().kind()));
-        boolean aiBasis = Arrays.stream(signals).flatMap(s -> s.basis().stream()).anyMatch(b -> ai.equals(b.sourceTag().kind()));
+                .anyMatch(o -> ai.contains(o.obligation().sourceTag().kind()));
+        boolean aiBasis = Arrays.stream(signals).flatMap(s -> s.basis().stream()).anyMatch(b -> ai.contains(b.sourceTag().kind()));
         return "ai".equals(d.summaryKind) || d.aiChanges != null || aiObligation || aiBasis;
     }
 }

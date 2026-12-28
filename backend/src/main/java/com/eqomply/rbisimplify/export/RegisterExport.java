@@ -23,8 +23,9 @@ import java.util.stream.Collectors;
 
 /**
  * The register as a file: CSV for spreadsheets and iCalendar for calendars. Both hold what the Obligations page shows
- * for the same answers and scope, with unchecked AI duties left out unless asked for, and say whether the register's
- * checks are met yet (as of the last ten minutes).
+ * for the same answers and scope, with AI drafts left out ({@link ExportGate}; the CSV includes them only when asked
+ * for), say how many lines were left out and why, and say whether the register's checks are met yet (as of the last
+ * ten minutes). The calendar never holds AI drafts, and holds high-risk duties only once an editor has checked them.
  */
 @Service
 public class RegisterExport {
@@ -56,8 +57,9 @@ public class RegisterExport {
     @Transactional(readOnly = true)
     public ExportFile ics(Map<String, Object> profile, String scope, boolean includeUncheckedAi) {
         RegisterSnapshot s = snapshot(profile, ExportScope.resolve(scope, profile), includeUncheckedAi);
+        RegisterCalendar.Built cal = RegisterCalendar.build(s, links, clock.getZone());
         return new ExportFile("rbi-simplify-dates-" + s.today() + ".ics",
-                IcsWriter.write(CALENDAR_NAME, clock.instant(), RegisterCalendar.events(s, links, clock.getZone())));
+                IcsWriter.write(CALENDAR_NAME, cal.leftOutLine(), clock.instant(), cal.events()));
     }
 
     RegisterSnapshot snapshot(Map<String, Object> profile, ExportScope scope, boolean includeUncheckedAi) {
@@ -65,27 +67,30 @@ public class RegisterExport {
         if (scope == ExportScope.MINE && view.entityTypeName() == null)
             throw EntityTypeRepository.unknownCode(view.entityType());
         List<ObligationView> rows = view.obligations().stream()
-                .filter(o -> includeUncheckedAi || !aiUnchecked(o.sourceTag().kind())).toList();
+                .filter(o -> ExportGate.inRegisterFile(o.sourceTag().kind(), includeUncheckedAi)).toList();
         Map<String, DocumentSummary> docs = view.documents().stream()
                 .collect(Collectors.toMap(DocumentSummary::code, Function.identity(), (a, b) -> a));
         LocalDate today = statuses.today();
-        return new RegisterSnapshot(rows, docs, view.events(), eventTags(view.events(), includeUncheckedAi),
-                scope == ExportScope.MINE ? view.entityTypeName() : null, includeUncheckedAi, today, readDates.latest(), gate.get());
+        EventTags tags = eventTags(view.events());
+        return new RegisterSnapshot(rows, docs, view.events(), tags.allowed(),
+                scope == ExportScope.MINE ? view.entityTypeName() : null, includeUncheckedAi, today, readDates.latest(), gate.get(),
+                view.obligations(), tags.leftOutAi(), tags.leftOutHighRisk());
     }
 
-    /** The source tag of each "takes effect" duty among the events, without the unchecked AI ones unless asked for. */
-    private Map<String, SourceTag> eventTags(List<TakesEffectEvent> events, boolean includeUncheckedAi) {
+    private record EventTags(Map<String, SourceTag> allowed, int leftOutAi, int leftOutHighRisk) {}
+
+    /** The source tag of each "takes effect" duty among the events that may reach the calendar, and how many may not. */
+    private EventTags eventTags(List<TakesEffectEvent> events) {
         Set<String> codes = events.stream().map(TakesEffectEvent::obligationCode).filter(Objects::nonNull).collect(Collectors.toSet());
-        if (codes.isEmpty()) return Map.of();
+        if (codes.isEmpty()) return new EventTags(Map.of(), 0, 0);
         Map<String, SourceTag> out = new HashMap<>();
+        int[] left = new int[2];
         obligations.findByCodeIn(codes).forEach(o -> {
             SourceTag tag = SourceTag.of(o);
-            if (includeUncheckedAi || tag.kind() != SourceTag.Kind.AI_UNCHECKED) out.put(o.code, tag);
+            String type = o.dutyType == null ? null : o.dutyType.dbValue();
+            if (ExportGate.inCalendar(tag.kind().name(), type, o.penalisedTheme)) out.put(o.code, tag);
+            else left[ExportGate.aiDraft(tag.kind().name()) ? 0 : 1]++;
         });
-        return out;
-    }
-
-    private static boolean aiUnchecked(String kind) {
-        return SourceTag.Kind.AI_UNCHECKED.name().equals(kind);
+        return new EventTags(out, left[0], left[1]);
     }
 }

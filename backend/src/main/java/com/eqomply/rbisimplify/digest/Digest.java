@@ -9,9 +9,15 @@ import java.util.List;
  * @param changesCut true when there were more changes than the feed returns, so the list is not complete
  * @param dueMore    how many more duties fall due in the window than are listed
  * @param dueNew     how many of the duties in the window were not in it when the last email went
+ * @param dueLeftOut how many AI drafts with a date in the window are left out, because no check has passed them
  */
 public record Digest(String entityTypeName, LocalDate today, List<DocumentChanges> changes, boolean changesCut,
-                     List<DueItem> due, int dueMore, int dueNew, LocalDate textReadOn, String siteUrl) {
+                     List<DueItem> due, int dueMore, int dueNew, LocalDate textReadOn, String siteUrl, int dueLeftOut) {
+
+    public Digest(String entityTypeName, LocalDate today, List<DocumentChanges> changes, boolean changesCut,
+                  List<DueItem> due, int dueMore, int dueNew, LocalDate textReadOn, String siteUrl) {
+        this(entityTypeName, today, changes, changesCut, due, dueMore, dueNew, textReadOn, siteUrl, 0);
+    }
 
     /** The register changes one document caused: duties added, changed (in words a reader sees) and retired. */
     public record DocumentChanges(String documentCode, String documentTitle, String url, int added, int changed, int retired) {}

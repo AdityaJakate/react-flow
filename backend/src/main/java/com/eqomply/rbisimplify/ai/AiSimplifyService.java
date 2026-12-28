@@ -6,16 +6,21 @@ import com.eqomply.rbisimplify.document.DocumentRepository;
 import com.eqomply.rbisimplify.document.Paragraph;
 import com.eqomply.rbisimplify.obligation.ClassificationBackfill;
 import com.eqomply.rbisimplify.obligation.ParagraphIndex;
+import com.eqomply.rbisimplify.obligation.QuoteAnchor;
+import com.eqomply.rbisimplify.obligation.QuoteSpan;
+import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import com.fasterxml.jackson.databind.node.ArrayNode;
 import com.fasterxml.jackson.databind.node.ObjectNode;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
+import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.data.domain.PageRequest;
 import org.springframework.jdbc.core.JdbcTemplate;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.support.TransactionTemplate;
 
+import java.time.Clock;
 import java.time.Instant;
 import java.util.*;
 import java.util.concurrent.atomic.AtomicBoolean;
@@ -25,12 +30,19 @@ import java.util.concurrent.atomic.AtomicBoolean;
  * the obligations it sets and the penalties it states, using whichever provider {@link AiConfig} picked. Every
  * obligation and penalty must point to a paragraph that exists in the text, or it is dropped; each obligation carries that paragraph's own RBI wording beside the plain one.
  * Reading a document again keeps the codes of the obligations it still finds (see {@link AiObligationSync}).
- * Documents an editor already wrote up are left alone.
+ * Documents an editor already wrote up are left alone. Every reading is recorded in {@link AiRunLog}; a shadow run
+ * ({@link RunOptions#shadow()}) puts its duties in obligation_candidate for an editor to compare, promote or discard,
+ * and changes nothing in the register.
  */
 @Service
 public class AiSimplifyService {
     private static final Logger log = LoggerFactory.getLogger(AiSimplifyService.class);
-    static final int MAX_OBLIGATIONS = 25;
+    /** The most duties kept from one reading of a document; a document at exactly this many may have more. */
+    public static final int MAX_OBLIGATIONS = 25;
+    /** Bump whenever {@link #SYSTEM}, {@link #prompt} or the answer's schema changes, so each reading says which prompt it had. */
+    public static final String PROMPT_VERSION = "8";
+    /** The job id runs are recorded under. */
+    public static final String JOB = "ai-simplify";
 
     static final String SYSTEM = """
             You simplify Reserve Bank of India documents (Master Directions, master circulars, circulars, amendments and \
@@ -41,8 +53,12 @@ public class AiSimplifyService {
             penalty the text does not state, and never guess who the document covers. When the text is unclear, leave the \
             point out rather than guess.
 
-            The text is split into paragraphs labelled [Para N]. When you cite paragraphs, use the N exactly as it appears in \
-            those labels. Every obligation and penalty must cite at least one paragraph that says it.
+            The text is split into paragraphs labelled [Para N], for example [Para 5.1] or [Para 12A]. Where a document \
+            numbers its paragraphs again in each chapter, the label names the chapter too, for example [Para IV/2]. When you \
+            cite paragraphs, copy the label's text exactly ("5.1", "IV/2", "Intro") and never shorten it: "2" alone does not \
+            say which chapter. Every obligation and penalty must cite at least one paragraph that says it, and every summary \
+            sentence cites the paragraphs it comes from. For each obligation, also copy word for word the one sentence or \
+            clause of the cited text that sets it.
 
             Penalties: list only what this text itself says happens on non-compliance, for example a penalty under a named \
             section of the Banking Regulation Act or the RBI Act. If the text says nothing about consequences, return an \
@@ -56,31 +72,76 @@ public class AiSimplifyService {
     private final JdbcTemplate jdbc;
     private final ClassificationBackfill classification;
     private final ObjectMapper json = new ObjectMapper();
+    private final AiRunLog runs;
+    private final Clock clock;
     private final AtomicBoolean running = new AtomicBoolean();
     private volatile Map<String, Object> lastRun = Map.of();
 
+    @Autowired
     public AiSimplifyService(DocumentRepository documents, AiObligationSync sync, Simplifier simplifier,
-                             AiProperties props, TransactionTemplate tx, JdbcTemplate jdbc, ClassificationBackfill classification) {
+                             AiProperties props, TransactionTemplate tx, JdbcTemplate jdbc, ClassificationBackfill classification,
+                             AiRunLog runs, Clock clock) {
         this.documents = documents; this.sync = sync; this.simplifier = simplifier;
         this.props = props; this.tx = tx; this.jdbc = jdbc; this.classification = classification;
+        this.runs = runs; this.clock = clock;
+    }
+
+    /** Without a run record: for tests that build the service by hand. */
+    public AiSimplifyService(DocumentRepository documents, AiObligationSync sync, Simplifier simplifier,
+                             AiProperties props, TransactionTemplate tx, JdbcTemplate jdbc, ClassificationBackfill classification) {
+        this(documents, sync, simplifier, props, tx, jdbc, classification, AiRunLog.NONE, Clock.systemUTC());
+    }
+
+    /**
+     * How a run picks and stores documents. {@code shadow}: answers go to obligation_candidate, not the register.
+     * {@code documents}: the codes to read; empty means the usual choice (documents not read yet, or for a shadow run,
+     * documents read with an older prompt version).
+     */
+    public record RunOptions(boolean shadow, List<String> documents) {
+        public static final RunOptions LIVE = new RunOptions(false, List.of());
+
+        public RunOptions {
+            documents = documents == null ? List.of() : List.copyOf(documents);
+        }
     }
 
     /** One run on the calling thread. The schedule and the admin buttons start it through the jobs package. */
     public Map<String, Object> run(int limit) {
+        return run(limit, RunOptions.LIVE);
+    }
+
+    /** {@link #run(int)}, as a shadow run or for named documents. */
+    public Map<String, Object> run(int limit, RunOptions options) {
         if (!running.compareAndSet(false, true)) return Map.of("skipped", "a run is already going");
         Map<String, Object> result = new LinkedHashMap<>();
         result.put("startedAt", Instant.now().toString());
+        result.put("promptVersion", PROMPT_VERSION);
+        if (options.shadow()) result.put("shadow", true);
         Map<String, Integer> outcomes = new TreeMap<>();
+        Map<String, Integer> dropped = new TreeMap<>();
         long in = 0, out = 0;
         int failedInARow = 0;
         try {
-            for (Long id : documents.findIdsToSimplify(PageRequest.of(0, limit))) {
+            for (Long id : pick(limit, options, result)) {
+                Instant started = clock.instant();
                 Simplifier.Answer a;
                 String prompt = tx.execute(s -> prompt(documents.findById(id).orElseThrow()));
+                String sha = prompt == null ? null : QuoteSpan.sha(prompt);
+                if (prompt != null && !options.shadow() && sameAsLastReading(id, sha)) {
+                    tx.executeWithoutResult(s -> documents.findById(id).orElseThrow().aiStatus = Simplifier.Reply.DONE);
+                    runs.record(row(id, started, sha, new Simplifier.Answer(null, UNCHANGED, null, 0, 0), null, null, false, null));
+                    outcomes.merge(UNCHANGED, 1, Integer::sum);
+                    continue;
+                }
                 if (prompt == null) {
                     a = new Simplifier.Answer(null, "Skipped", null, 0, 0);
                 } else if (prompt.length() > props.getMaxInputChars()) {
                     a = new Simplifier.Answer(null, "Too long", null, 0, 0);
+                } else if (runs.budgetReached(props.getMonthlyTokenBudget())) {
+                    runs.record(row(id, started, sha, new Simplifier.Answer(null, STOPPED_EARLY, null, 0, 0), null, AiRunLog.BUDGET_REACHED,
+                            options.shadow(), null));
+                    result.put("stoppedEarly", AiRunLog.BUDGET_REACHED);
+                    break;
                 } else {
                     try {
                         a = simplifier.simplify(SYSTEM, prompt);
@@ -90,8 +151,13 @@ public class AiSimplifyService {
                     }
                 }
                 Simplifier.Answer answer = a;
-                String outcome = tx.execute(s -> store(documents.findById(id).orElseThrow(), answer));
+                StoreReport stored = options.shadow()
+                        ? tx.execute(s -> storeShadow(documents.findById(id).orElseThrow(), answer, started, sha))
+                        : tx.execute(s -> storeWithReport(documents.findById(id).orElseThrow(), answer));
+                if (!options.shadow() && stored != null) runs.record(row(id, started, sha, answer, stored, null, false, null));
+                String outcome = stored.outcome();
                 outcomes.merge(outcome, 1, Integer::sum);
+                stored.dropped().forEach((why, n) -> dropped.merge(why, n, Integer::sum));
                 in += a.inputTokens(); out += a.outputTokens();
                 failedInARow = "Failed".equals(outcome) ? failedInARow + 1 : 0;
                 if (failedInARow >= 5) { result.put("stoppedEarly", "5 documents failed in a row"); break; }
@@ -100,8 +166,9 @@ public class AiSimplifyService {
             log.warn("AI simplification stopped: {}", e.toString());
             result.put("error", Objects.toString(e.getMessage(), e.getClass().getSimpleName()));
         } finally {
-            refreshPenalisedThemesAfter(outcomes);
+            if (!options.shadow()) refreshPenalisedThemesAfter(outcomes);
             result.put("outcomes", outcomes);
+            result.put("dutiesDropped", dropped);
             result.put("inputTokens", in);
             result.put("outputTokens", out);
             result.put("finishedAt", Instant.now().toString());
@@ -109,6 +176,56 @@ public class AiSimplifyService {
             running.set(false);
         }
         return result;
+    }
+
+    static final String UNCHANGED = "Unchanged";
+    static final String STOPPED_EARLY = "Stopped early";
+
+    /** The documents this run reads: the named ones (unknown codes listed in the result), else the usual choice. */
+    private List<Long> pick(int limit, RunOptions options, Map<String, Object> result) {
+        if (!options.documents().isEmpty()) {
+            List<Long> ids = new ArrayList<>();
+            List<String> unknown = new ArrayList<>();
+            for (String code : options.documents()) {
+                documents.findByCode(code.strip()).ifPresentOrElse(d -> ids.add(d.id), () -> unknown.add(code));
+            }
+            if (!unknown.isEmpty()) result.put("notFound", unknown);
+            return ids.stream().distinct().limit(Math.max(limit, 0)).toList();
+        }
+        return options.shadow() ? runs.idsForShadow(limit) : documents.findIdsToSimplify(PageRequest.of(0, limit));
+    }
+
+    /** The text the AI would be sent, and the prompt, are those of the document's last good reading. */
+    private boolean sameAsLastReading(long documentId, String sha) {
+        return runs.lastDone(documentId).filter(last -> Objects.equals(last.inputSha(), sha)
+                && PROMPT_VERSION.equals(last.promptVersion())).isPresent();
+    }
+
+    /** The run record for one document. */
+    private AiRunLog.Row row(long documentId, Instant started, String sha, Simplifier.Answer a, StoreReport stored,
+                             String stoppedEarly, boolean shadow, JsonNode answer) {
+        String outcome = stored != null ? stored.outcome() : a.outcome().startsWith("Failed") ? "Failed" : a.outcome();
+        String error = a.outcome().startsWith("Failed: ") ? trim(a.outcome().substring("Failed: ".length()), 300) : null;
+        return new AiRunLog.Row(documentId, JOB, simplifier == null ? null : simplifier.provider(),
+                a.model() != null ? a.model() : simplifier == null ? null : simplifier.model(), PROMPT_VERSION, sha, started, clock.instant(),
+                outcome, a.inputTokens(), a.outputTokens(), stored == null || a.result() == null ? null : stored.dutiesReturned(),
+                stored == null || a.result() == null ? null : stored.dutiesKept(), stored == null ? Map.of() : stored.dropped(),
+                stoppedEarly, error, shadow, answer);
+    }
+
+    /**
+     * A shadow run's answer: recorded with the AI's whole reading, and its duties written to obligation_candidate in
+     * place of any earlier shadow duties of the document still waiting. The document and its register don't change.
+     */
+    StoreReport storeShadow(Document d, Simplifier.Answer a, Instant started, String sha) {
+        String outcome = a.outcome().startsWith("Failed") ? "Failed" : a.outcome();
+        Built built = a.result() == null ? null : dutiesFrom(d, a.result());
+        StoreReport report = built == null ? new StoreReport(outcome, 0, 0, Map.of())
+                : new StoreReport(outcome, built.returned(), built.duties().size(), Map.copyOf(built.dropped()));
+        JsonNode answer = a.result() == null ? null : json.valueToTree(a.result());
+        long runId = runs.record(row(d.id, started, sha, a, report, null, true, answer));
+        if (built != null && runId > 0) runs.replaceCandidates(d.id, runId, built.duties());
+        return report;
     }
 
     /**
@@ -152,10 +269,12 @@ public class AiSimplifyService {
         b.append("\n<document_text>\n");
         if (d.preamble != null && !d.preamble.isBlank()) b.append("[Para Intro]\n").append(d.preamble.strip()).append("\n\n");
         int paras = 0;
+        ParagraphIndex index = ParagraphIndex.of(d);
         for (Chapter c : d.chapters) {
             if (c.name != null && !c.name.isBlank()) b.append("## ").append(c.name).append("\n\n");
             for (Paragraph p : c.paragraphs) {
-                b.append("[Para ").append(p.no).append("]");
+                String label = index.label(new ParagraphIndex.Para(p.no, c.code, c.name, p.body));
+                b.append("[Para ").append(label == null ? Objects.toString(p.no, "") : label).append("]");
                 if (p.heading != null && !p.heading.isBlank()) b.append(' ').append(p.heading);
                 b.append('\n').append(Objects.toString(p.body, "").strip()).append("\n\n");
                 paras++;
@@ -166,28 +285,55 @@ public class AiSimplifyService {
         return b.toString();
     }
 
+    /**
+     * What storing one answer did: the outcome ("Done", "Failed", ...), how many duties the AI returned and how many
+     * were kept, and why the others were dropped, by reason.
+     */
+    public record StoreReport(String outcome, int dutiesReturned, int dutiesKept, Map<String, Integer> dropped) {}
+
+    static final String DROP_NO_TITLE = "no title";
+    static final String DROP_NO_PARAGRAPH = "cites no paragraph in the text";
+    static final String DROP_AMBIGUOUS = "cites a paragraph number used in more than one chapter";
+    static final String DROP_OVER_LIMIT = "over the limit of " + MAX_OBLIGATIONS;
+
     /** Saves an answer, keeping only obligations and penalties that cite paragraphs found in the text. */
     public String store(Document d, Simplifier.Answer a) {
+        return storeWithReport(d, a).outcome();
+    }
+
+    /**
+     * {@link #store}, with what was kept and dropped. A duty whose citation is a paragraph number used in more than one
+     * chapter is dropped (and counted), never guessed; each kept duty's quote is the exact sentence that sets it.
+     */
+    public StoreReport storeWithReport(Document d, Simplifier.Answer a) {
         d.aiAt = Instant.now();
         // The column holds 60 characters, and a custom model's name can be longer.
         d.aiModel = a.model() == null || a.model().length() <= 60 ? a.model() : a.model().substring(0, 60);
         String outcome = a.outcome().startsWith("Failed") ? "Failed" : a.outcome();
         d.aiStatus = outcome;
         d.aiError = outcome.equals(a.outcome()) ? null : trim(a.outcome().substring("Failed: ".length()), 300);
-        if (a.result() == null) return outcome;
+        if (a.result() == null) return new StoreReport(outcome, 0, 0, Map.of());
 
+        ParagraphIndex index = ParagraphIndex.of(d);
+        boolean hasIntro = d.preamble != null && !d.preamble.isBlank();
+        // Every paragraph by number, an editor's "In short" ones too: a duty may cite one, though it can't quote it.
         Map<String, Paragraph> byNo = new HashMap<>();
         for (Chapter c : d.chapters) for (Paragraph p : c.paragraphs) byNo.putIfAbsent(ParagraphIndex.key(p.no), p);
-        boolean hasIntro = d.preamble != null && !d.preamble.isBlank();
 
         AiResult r = a.result();
-        List<String> summary = clean(r.summary(), 8, 500);
-        if (!summary.isEmpty()) { d.summary = new ArrayList<>(summary); d.summaryKind = "ai"; }
+        List<String> summary = new ArrayList<>();
+        List<List<String>> citations = new ArrayList<>();
+        for (AiResult.SummaryLine line : Optional.ofNullable(r.summary()).orElse(List.of())) {
+            if (line == null || line.text() == null || line.text().isBlank() || summary.size() >= 8) continue;
+            summary.add(trim(line.text().strip(), 500));
+            citations.add(cited(line.paragraphs(), index, byNo, hasIntro).labels());
+        }
+        if (!summary.isEmpty()) { d.summary = summary; d.summaryCitations = citations; d.summaryKind = "ai"; }
         d.aiChanges = r.whatChanged() == null || r.whatChanged().isBlank() ? null : trim(r.whatChanged().strip(), 1000);
 
         ArrayNode pen = json.createArrayNode();
         for (AiResult.Consequence c : Optional.ofNullable(r.penalties()).orElse(List.of())) {
-            List<String> paras = cited(c.paragraphs(), byNo, hasIntro);
+            List<String> paras = cited(c.paragraphs(), index, byNo, hasIntro).labels();
             if (c.text() == null || c.text().isBlank() || paras.isEmpty()) continue;
             ObjectNode n = pen.addObject();
             n.put("text", trim(c.text().strip(), 800));
@@ -195,32 +341,87 @@ public class AiSimplifyService {
         }
         d.aiPenalties = pen;
 
-        List<AiObligationSync.Duty> duties = new ArrayList<>();
-        for (AiResult.Duty duty : Optional.ofNullable(r.obligations()).orElse(List.of())) {
-            List<String> paras = cited(duty.paragraphs(), byNo, hasIntro);
-            if (duty.title() == null || duty.title().isBlank() || paras.isEmpty() || duties.size() >= MAX_OBLIGATIONS) continue;
-            Paragraph first = byNo.get(ParagraphIndex.key(paras.get(0)));
-            String quote = first != null ? trim(Objects.toString(first.body, "").strip(), 1500) : trim(d.preamble.strip(), 1500);
-            duties.add(new AiObligationSync.Duty(trim(duty.title().strip(), 400), duty.plain() == null ? null : duty.plain().strip(),
-                    trim(String.join(", ", paras), 60), quote,
-                    duty.due() == null || duty.due().isBlank() ? null : duty.due().strip(), duty.dutyType(), duty.functions()));
-        }
-        AiObligationSync.Result synced = sync.sync(d, duties, ParagraphIndex.of(d));
-        log.info("AI obligations for {}: {} added, {} changed, {} unchanged, {} retired", d.code, synced.added(), synced.changed(),
-                synced.unchanged(), synced.retired());
-        return outcome;
+        Built built = dutiesFrom(d, r);
+        List<AiObligationSync.Duty> duties = built.duties();
+        Map<String, Integer> dropped = built.dropped();
+        AiObligationSync.Result synced = sync.sync(d, duties, index);
+        log.info("AI obligations for {}: {} added, {} changed, {} unchanged, {} retired, {} dropped {}", d.code, synced.added(),
+                synced.changed(), synced.unchanged(), synced.retired(), built.returned() - duties.size(), dropped);
+        return new StoreReport(outcome, built.returned(), duties.size(), Map.copyOf(dropped));
     }
 
-    private static List<String> cited(List<String> paras, Map<String, Paragraph> byNo, boolean hasIntro) {
+    /** The duties an answer gives that cite paragraphs in the text, each with its exact sentence, and why the others were dropped. */
+    public record Built(int returned, List<AiObligationSync.Duty> duties, Map<String, Integer> dropped) {}
+
+    /**
+     * Reads the answer's duties against the document's text, as {@link #storeWithReport} stores them and a shadow run
+     * writes them: a duty with no title, no paragraph found in the text, a paragraph number used in more than one
+     * chapter, or past the limit is dropped and counted. Changes nothing.
+     */
+    public static Built dutiesFrom(Document d, AiResult r) {
+        ParagraphIndex index = ParagraphIndex.of(d);
+        boolean hasIntro = d.preamble != null && !d.preamble.isBlank();
+        Map<String, Paragraph> byNo = new HashMap<>();
+        for (Chapter c : d.chapters) for (Paragraph p : c.paragraphs) byNo.putIfAbsent(ParagraphIndex.key(p.no), p);
+        List<AiResult.Duty> returned = Optional.ofNullable(r.obligations()).orElse(List.of());
+        Map<String, Integer> dropped = new TreeMap<>();
+        List<AiObligationSync.Duty> duties = new ArrayList<>();
+        for (AiResult.Duty duty : returned) {
+            if (duty == null) { dropped.merge(DROP_NO_TITLE, 1, Integer::sum); continue; }
+            Cited cited = cited(duty.paragraphs(), index, byNo, hasIntro);
+            String why = duty.title() == null || duty.title().isBlank() ? DROP_NO_TITLE
+                    : cited.ambiguous() ? DROP_AMBIGUOUS
+                    : cited.labels().isEmpty() ? DROP_NO_PARAGRAPH
+                    : duties.size() >= MAX_OBLIGATIONS ? DROP_OVER_LIMIT : null;
+            if (why != null) {
+                dropped.merge(why, 1, Integer::sum);
+                if (why.equals(DROP_AMBIGUOUS)) log.info("AI duty dropped for {}: \"{}\" {} ({})", d.code, duty.title(), why, duty.paragraphs());
+                continue;
+            }
+            String title = trim(duty.title().strip(), 400);
+            String plain = duty.plain() == null ? null : duty.plain().strip();
+            String para = trim(String.join(", ", cited.labels()), 60);
+            QuoteAnchor.Anchor anchor = QuoteAnchor.anchor(List.of(index), para, null, blankToNull(duty.quote()), title, plain);
+            String quote = anchor.placed() && anchor.quote() != null ? anchor.quote() : wholeParagraph(byNo, cited.labels().get(0), d);
+            duties.add(new AiObligationSync.Duty(title, plain, para, quote,
+                    duty.due() == null || duty.due().isBlank() ? null : duty.due().strip(), duty.dutyType(), duty.functions(),
+                    anchor.placed() ? anchor : null));
+        }
+        return new Built(returned.size(), duties, dropped);
+    }
+
+    /** The paragraphs a duty or sentence cites, as labels found in the text; {@code ambiguous} when one fits several chapters. */
+    record Cited(List<String> labels, boolean ambiguous) {}
+
+    static Cited cited(List<String> paras, ParagraphIndex index, Map<String, Paragraph> byNo, boolean hasIntro) {
         List<String> ok = new ArrayList<>();
+        boolean ambiguous = false;
         for (String p : Optional.ofNullable(paras).orElse(List.of())) {
             if (p == null) continue;
-            String k = ParagraphIndex.key(p);
-            String label = k.equals("intro") ? "Intro" : byNo.containsKey(k) ? byNo.get(k).no : null;
-            if (label == null || (k.equals("intro") && !hasIntro) || ok.contains(label)) continue;
-            ok.add(label);
+            for (ParagraphIndex.Resolution r : index.resolveAll(p)) {
+                if (r.status() == ParagraphIndex.Status.AMBIGUOUS) ambiguous = true;
+                String k = ParagraphIndex.key(r.cited());
+                String label = r.status() == ParagraphIndex.Status.FOUND ? r.label()
+                        : k.equals("intro") ? (hasIntro ? "Intro" : null)
+                        : r.status() == ParagraphIndex.Status.NOT_FOUND && byNo.containsKey(k) ? byNo.get(k).no : null;
+                if (label != null && !ok.contains(label)) ok.add(label);
+            }
         }
-        return ok;
+        return new Cited(ok, ambiguous);
+    }
+
+    /**
+     * The cited paragraph's whole text, as quotes were before the exact sentence: only when no sentence could be placed,
+     * such as for a paragraph that holds an editor's summary rather than RBI's words (its quote is then never shown).
+     */
+    private static String wholeParagraph(Map<String, Paragraph> byNo, String label, Document d) {
+        Paragraph p = byNo.get(ParagraphIndex.key(label));
+        String body = p != null ? Objects.toString(p.body, "") : Objects.toString(d.preamble, "");
+        return trim(body.strip(), 1500);
+    }
+
+    private static String blankToNull(String s) {
+        return s == null || s.isBlank() ? null : s;
     }
 
     private static List<String> clean(List<String> lines, int max, int len) {

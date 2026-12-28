@@ -29,10 +29,17 @@ public class AiObligationSync {
     }
 
     /**
-     * One duty from the AI, already checked to cite paragraphs that exist. {@code quote} is the cited paragraph's text;
-     * {@code dutyType} and {@code functions} are the AI's own sorting, kept only when every value is known.
+     * One duty from the AI, already checked to cite paragraphs that exist. {@code quote} is the exact sentence that sets
+     * it, placed by {@code anchor} ({@link QuoteAnchor}); without an anchor, {@code quote} is checked the older way,
+     * against the whole cited text. {@code dutyType} and {@code functions} are the AI's own sorting, kept only when every
+     * value is known.
      */
-    public record Duty(String title, String plain, String para, String quote, String dueText, String dutyType, List<String> functions) {}
+    public record Duty(String title, String plain, String para, String quote, String dueText, String dutyType, List<String> functions,
+                       QuoteAnchor.Anchor anchor) {
+        public Duty(String title, String plain, String para, String quote, String dueText, String dutyType, List<String> functions) {
+            this(title, plain, para, quote, dueText, dutyType, functions, null);
+        }
+    }
 
     /** How many obligations were added, changed, kept as they were and retired. */
     public record Result(int added, int changed, int unchanged, int retired) {}
@@ -90,7 +97,7 @@ public class AiObligationSync {
         changeLog.retired(o, d, ACTOR, LocalDate.now(clock));
     }
 
-    private static void apply(Obligation o, Duty duty, Document d, ParagraphIndex index, int position) {
+    private void apply(Obligation o, Duty duty, Document d, ParagraphIndex index, int position) {
         o.para = duty.para();
         o.title = duty.title();
         o.plain = duty.plain();
@@ -98,6 +105,10 @@ public class AiObligationSync {
         o.quoteVerified = QuoteVerifier.verify(duty.quote(), index.sourcesFor(duty.para())) == QuoteVerifier.Result.VERIFIED;
         o.steps = new ArrayList<>(DueRuleParser.takeDueStep(o.steps).otherSteps());
         o.applyDueRule(DueRuleParser.parse(duty.dueText(), duty.title(), duty.plain(), duty.para()));
+        if (duty.anchor() != null) o.applyAnchor(duty.anchor(), clock.instant());
+        // The quote is placed afresh by this reading, so nothing from an older placing holds it back.
+        o.awaitingReanchor = false;
+        ObligationChecks.refresh(o, new CitedText(List.of(index)), !index.isEmpty(), index.numbersRepeatAcrossChapters(), clock.instant());
         // An editor's rule for who the duty covers stands until an editor changes it.
         if (o.applicabilityFrom != ApplicabilityFrom.EDITOR) o.applicability = d.applicability == null ? null : d.applicability.deepCopy();
         o.sortOrder = 1000 + position;

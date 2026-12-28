@@ -16,7 +16,9 @@ import com.eqomply.rbisimplify.obligation.Obligation;
 import com.eqomply.rbisimplify.obligation.ObligationChange;
 import com.eqomply.rbisimplify.obligation.ObligationChangeRepository;
 import com.eqomply.rbisimplify.obligation.ObligationRepository;
+import com.eqomply.rbisimplify.obligation.ParagraphIndex;
 import com.eqomply.rbisimplify.obligation.Register;
+import com.eqomply.rbisimplify.obligation.SummaryCheck;
 import com.eqomply.rbisimplify.penalty.Penalty;
 import com.eqomply.rbisimplify.penalty.PenaltyNoteKind;
 import com.eqomply.rbisimplify.penalty.PenaltyRepository;
@@ -141,7 +143,9 @@ public class ViewService {
                         .map(o -> DtoMapper.obligation(o, own.live())).toList(),
                 penalties.findByDocumentOrderByOrderDateDesc(d).stream().map(this::penalty).toList(),
                 d.aiChanges, penaltyNotes(d), "Done".equals(d.aiStatus) ? d.aiModel : null, changes(d),
-                textReadDates.of(d), asOn(status.today(), today, linkViews), faqs.forDocument(d.id));
+                textReadDates.of(d), asOn(status.today(), today, linkViews), faqs.forDocument(d.id),
+                "ai".equals(d.summaryKind) ? d.summaryCitations : List.of(),
+                "ai".equals(d.summaryKind) ? SummaryCheck.of(d.summary, d.summaryCitations, ParagraphIndex.of(d)) : null);
     }
 
     static final String AS_ON_NOTE = "Worked out from the dates we hold; it is not a record of what this site showed on that date.";

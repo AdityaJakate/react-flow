@@ -37,6 +37,11 @@ public class CitedTextReader {
             this.withText = withText; this.changes = changes;
         }
 
+        /** The document's own stored text; {@link ParagraphIndex#EMPTY} when none is stored. */
+        public ParagraphIndex own(long documentId) {
+            return withText.contains(documentId) ? indexes.computeIfAbsent(documentId, CitedTextReader.this::index) : ParagraphIndex.EMPTY;
+        }
+
         /** The text a document's citations can be read in; {@link CitedText#NONE} when neither it nor what it changes has any. */
         public CitedText of(long documentId) {
             List<Long> sources = new ArrayList<>();

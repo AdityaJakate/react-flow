@@ -66,6 +66,34 @@ public class Obligation {
     /** When the AI due and duty type pass last asked about this obligation, kept or not; null when never asked. */
     @Column(name = "due_ai_checked_at") public Instant dueAiCheckedAt;
 
+    /** The cited clause as readers see it: "Ch IV, 2(1)(b)" or "Para 5.1". */
+    public String address;
+    /**
+     * The exact quoted sentence: offsets into the stored text of paragraph {@link #quotePara}, whose SHA-256 was
+     * {@link #quoteSourceSha} when they were taken. With {@link #quoteAnchor} "stored_quote" they are offsets into
+     * {@link #quote} itself, because RBI's paragraph text wasn't stored.
+     */
+    @Column(name = "quote_start") public Integer quoteStart;
+    @Column(name = "quote_end") public Integer quoteEnd;
+    @Column(name = "quote_para") public String quotePara;
+    @Column(name = "quote_source_sha") public String quoteSourceSha;
+    @Column(name = "quote_anchor") public String quoteAnchor;
+    @Column(name = "anchored_at") public Instant anchoredAt;
+    /** The citation fits paragraphs in more than one chapter. */
+    @Column(name = "citation_ambiguous") public boolean citationAmbiguous;
+    /** An older AI quote in a document whose numbers repeat across chapters: hidden until the re-anchor job places it. */
+    @Column(name = "awaiting_reanchor") public boolean awaitingReanchor;
+
+    @Column(name = "check_sentence_found") public Boolean checkSentenceFound;
+    @Column(name = "check_facts_match") public Boolean checkFactsMatch;
+    @Column(name = "check_meaning_kept") public Boolean checkMeaningKept;
+    @Column(name = "check_due_read") public Boolean checkDueRead;
+    @JdbcTypeCode(SqlTypes.JSON) @Column(name = "check_problems") public List<String> checkProblems = new ArrayList<>();
+    @Column(name = "checked_at") public Instant checkedAt;
+
+    public static final String ANCHOR_PARAGRAPH = "paragraph";
+    public static final String ANCHOR_STORED_QUOTE = "stored_quote";
+
     /** Set when a new AI reading of its document no longer finds this duty. */
     @Column(name = "retired_at") public Instant retiredAt;
     /** The document whose ending retired this one. Written only, never read through here, so lazy: /api/view loads every obligation. */
@@ -88,6 +116,52 @@ public class Obligation {
     }
 
     public boolean retired() { return retiredAt != null; }
+
+    /** The automatic checks as last worked out. */
+    public DutyChecks checks() {
+        return new DutyChecks(checkSentenceFound, checkFactsMatch, checkMeaningKept, checkDueRead,
+                checkProblems == null ? List.of() : checkProblems);
+    }
+
+    public void applyChecks(DutyChecks c, Instant at) {
+        checkSentenceFound = c.sentenceFound(); checkFactsMatch = c.factsMatch(); checkMeaningKept = c.meaningKept();
+        checkDueRead = c.dueRead(); checkProblems = new ArrayList<>(c.problems()); checkedAt = at;
+    }
+
+    /** Passed every automatic check and nothing holds its quote back. */
+    public boolean autoChecked() {
+        return checks().allPassed() && !awaitingReanchor && !citationAmbiguous;
+    }
+
+    /**
+     * The quoted sentence: the whole {@link #quote}, or for a quote placed inside itself (RBI's text not stored) the
+     * part between its offsets.
+     */
+    public String quoteSentence() {
+        if (quote == null) return null;
+        if (ANCHOR_STORED_QUOTE.equals(quoteAnchor) && quoteStart != null && quoteEnd != null && quoteEnd <= quote.length()
+                && quoteSourceSha != null && quoteSourceSha.equals(QuoteSpan.sha(quote))) return quote.substring(quoteStart, quoteEnd);
+        return quote;
+    }
+
+    /** Applies where a quote was placed ({@link QuoteAnchor}); the quote itself changes only when placed in RBI's text. */
+    public void applyAnchor(QuoteAnchor.Anchor a, Instant at) {
+        citationAmbiguous = a.outcome() == QuoteAnchor.Outcome.AMBIGUOUS;
+        if (a.address() != null) address = a.address();
+        if (!a.placed()) {
+            quoteStart = null; quoteEnd = null; quotePara = null; quoteSourceSha = null; quoteAnchor = null;
+            return;
+        }
+        boolean inParagraph = a.outcome() == QuoteAnchor.Outcome.PARAGRAPH;
+        if (inParagraph && a.quote() != null) quote = a.quote();
+        quoteStart = a.span() == null ? null : a.span().start();
+        quoteEnd = a.span() == null ? null : a.span().end();
+        quotePara = a.quotePara();
+        quoteSourceSha = a.sha();
+        quoteAnchor = inParagraph ? ANCHOR_PARAGRAPH : ANCHOR_STORED_QUOTE;
+        anchoredAt = at;
+        if (inParagraph) awaitingReanchor = false;
+    }
 
     /** An editor's rule for who this duty covers; null covers everyone its document covers. */
     public void setApplicabilityByEditor(JsonNode rule) {

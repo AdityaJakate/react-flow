@@ -31,6 +31,11 @@ public final class IcsWriter {
     private static final DateTimeFormatter STAMP = DateTimeFormatter.ofPattern("yyyyMMdd'T'HHmmss'Z'").withZone(ZoneOffset.UTC);
 
     public static String write(String calendarName, Instant stamp, List<CalendarEvent> events) {
+        return write(calendarName, null, stamp, events);
+    }
+
+    /** With a calendar description (X-WR-CALDESC), such as which lines were left out and why. */
+    public static String write(String calendarName, String description, Instant stamp, List<CalendarEvent> events) {
         StringBuilder out = new StringBuilder();
         line(out, "BEGIN:VCALENDAR");
         line(out, "VERSION:2.0");
@@ -38,6 +43,7 @@ public final class IcsWriter {
         line(out, "CALSCALE:GREGORIAN");
         line(out, "METHOD:PUBLISH");
         line(out, "X-WR-CALNAME:" + escape(calendarName));
+        if (description != null && !description.isEmpty()) line(out, "X-WR-CALDESC:" + escape(description));
         for (CalendarEvent e : events) {
             line(out, "BEGIN:VEVENT");
             line(out, "UID:" + e.uid());

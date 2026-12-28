@@ -176,14 +176,14 @@ class TrustIntegrationTest {
 
     @Test
     void readingADocumentAgainKeepsItsObligationCodes() {
-        AiResult first = new AiResult(List.of("A summary."), "", List.of(
+        AiResult first = new AiResult(AiResult.uncited("A summary."), "", List.of(
                 new AiResult.Duty("Review risk categories every six months", "Plain.", List.of("41(1)"), "Every six months", "process", List.of()),
                 new AiResult.Duty("Ask existing customers for PAN or Form 60", "Plain.", List.of("43"), "", "process", List.of())), List.of());
         tx.executeWithoutResult(s -> ai.store(documents.findByCode("kyc").orElseThrow(), new Simplifier.Answer(first, "Done", "m", 1, 1)));
         String review = liveAiCode("Review risk categories every six months");
         String pan = liveAiCode("Ask existing customers for PAN or Form 60");
 
-        AiResult second = new AiResult(List.of("A summary."), "", List.of(
+        AiResult second = new AiResult(AiResult.uncited("A summary."), "", List.of(
                 new AiResult.Duty("Review the risk categories every six months", "Plain, again.", List.of("41(1)"), "Every six months", "process", List.of()),
                 new AiResult.Duty("Check sanctions lists daily", "Plain.", List.of("54"), "Daily", "process", List.of())), List.of());
         tx.executeWithoutResult(s -> ai.store(documents.findByCode("kyc").orElseThrow(), new Simplifier.Answer(second, "Done", "m", 1, 1)));

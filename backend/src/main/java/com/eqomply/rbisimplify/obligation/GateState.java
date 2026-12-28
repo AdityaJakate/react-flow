@@ -6,7 +6,9 @@ import java.util.List;
 /**
  * Whether the register is trusted enough for the weekly email, and the one line exports print about it. The gate is
  * met when no duty of a document that no longer applies is in the register, every quote shown is RBI's text (none
- * shown unverified, none stored that the cited text lacks) and under 5% of duties are undated. Pure.
+ * shown unverified, none stored that the cited text lacks), under 5% of duties are undated, no AI duty's citation fits
+ * several chapters and no AI quote waits for the re-anchor job. Documents whose AI reading stopped at 25 duties are
+ * only reported for now (phase 2 adds them to the gate). Pure.
  *
  * @param reasons why the gate is not met, one plain sentence each; empty when it is met
  * @param line    "This register is still being checked: …" or the met line
@@ -38,6 +40,17 @@ public record GateState(boolean met, List<String> reasons, String line) {
         }
         if (!m.quotesNotInText().isEmpty()) {
             String s = count(m.quotesNotInText().size(), "stored quote", "stored quotes") + " cannot be found in RBI's text";
+            brief.add(s);
+            reasons.add(s + ".");
+        }
+        if (m.ambiguousCitations() > 0) {
+            String s = count(m.ambiguousCitations(), "AI duty cites", "AI duties cite") + " a paragraph number used in more than one chapter";
+            brief.add(s);
+            reasons.add(s + ".");
+        }
+        if (m.hiddenQuotesAwaitingReanchor() > 0) {
+            String s = count(m.hiddenQuotesAwaitingReanchor(), "AI quote is", "AI quotes are") + " hidden until the re-anchor job places "
+                    + (m.hiddenQuotesAwaitingReanchor() == 1 ? "it" : "them");
             brief.add(s);
             reasons.add(s + ".");
         }

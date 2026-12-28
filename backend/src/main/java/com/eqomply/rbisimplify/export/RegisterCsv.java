@@ -16,15 +16,20 @@ import java.util.Comparator;
 import java.util.List;
 import java.util.Objects;
 
-/** The register as spreadsheet rows: a header, one row per duty, then the independence, gate and export lines. Pure. */
+/**
+ * The register as spreadsheet rows: a line on what was left out and why, the column header, one row per duty with its
+ * label ("AI draft · not checked", "Passed automatic checks · not read by a person", "Checked by an editor · ..."), then
+ * the independence, gate and export lines. Pure.
+ */
 public final class RegisterCsv {
     private RegisterCsv() {}
 
     public static final List<String> HEADER = List.of("Obligation ID", "Duty", "Plain words", "Duty type", "Who", "Due", "Due date",
-            "Frequency", "Effective from", "Document", "Ref no", "Para", "Document status", "Source", "RBI link");
+            "Frequency", "Effective from", "Document", "Ref no", "Para", "Document status", "Label", "RBI link");
 
     public static List<List<String>> rows(RegisterSnapshot s, ZoneId zone) {
         List<List<String>> out = new ArrayList<>();
+        out.add(List.of(s.leftOutLine()));
         out.add(HEADER);
         record Dated(ObligationView o, DueRule rule, LocalDate on) {}
         List<Dated> dated = s.obligations().stream().map(o -> {

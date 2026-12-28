@@ -5,10 +5,12 @@ import com.eqomply.rbisimplify.howitworks.HowItWorks.Parser;
 import com.eqomply.rbisimplify.howitworks.HowItWorks.Step;
 import com.eqomply.rbisimplify.jobs.AiDutyPassJob;
 import com.eqomply.rbisimplify.jobs.AiSimplifyJob;
+import com.eqomply.rbisimplify.jobs.GoldenScoreJob;
 import com.eqomply.rbisimplify.jobs.JobRun;
 import com.eqomply.rbisimplify.jobs.JobRunner;
 import com.eqomply.rbisimplify.jobs.JobView;
 import com.eqomply.rbisimplify.jobs.RbiImportJob;
+import com.eqomply.rbisimplify.jobs.ReanchorQuotesJob;
 import com.eqomply.rbisimplify.jobs.RssIngestJob;
 import com.eqomply.rbisimplify.jobs.ScheduledJob;
 import org.springframework.scheduling.annotation.Scheduled;
@@ -31,9 +33,9 @@ import java.util.stream.Collectors;
 @Service
 public class HowItWorksService {
     /** Pipeline order. A scheduled job not named here goes just before the editor's review. */
-    static final List<String> ORDER = List.of(RssIngestJob.ID, RbiImportJob.ID, AiSimplifyJob.ID, FixedSteps.TRUST_CHECK,
+    static final List<String> ORDER = List.of(RssIngestJob.ID, RbiImportJob.ID, AiSimplifyJob.ID, FixedSteps.TRUST_CHECK, ReanchorQuotesJob.ID,
             FixedSteps.SORTING, FixedSteps.CROSSWALK, FixedSteps.RETURN_LINKS, FixedSteps.FAQ_LINKS, AiDutyPassJob.ID,
-            FixedSteps.EDITOR_REVIEW, FixedSteps.PUBLISHING, FixedSteps.WEEKLY_EMAIL, FixedSteps.READERS);
+            GoldenScoreJob.ID, FixedSteps.EDITOR_REVIEW, FixedSteps.PUBLISHING, FixedSteps.WEEKLY_EMAIL, FixedSteps.READERS);
 
     private final JobRunner runner;
     private final Map<String, ScheduledJob> jobs;

@@ -1,6 +1,7 @@
 package com.eqomply.rbisimplify.document;
 
 import com.eqomply.rbisimplify.faq.FaqDtos;
+import com.eqomply.rbisimplify.obligation.SummaryCheck;
 import com.fasterxml.jackson.databind.JsonNode;
 
 import java.math.BigDecimal;
@@ -44,21 +45,44 @@ public final class Dtos {
     public record DueRuleView(String kind, String frequency, Integer withinDays, String event, LocalDate dueOn,
                               LocalDate effectiveFrom, String referenceDate, String text, String para) {}
 
-    /** Where an obligation's words come from: RBI_TEXT, AI_UNCHECKED, REVIEWED (with who and when) or OUR_MAPPING. */
-    public record SourceTagView(String kind, String reviewedBy, Instant reviewedAt) {}
+    /**
+     * Where an obligation's words come from: RBI_TEXT, AI_UNCHECKED, AUTO_CHECKED (passed every automatic check, not
+     * read by a person), REVIEWED (with who, when and the clause address, e.g. "Para 5.2(b)") or OUR_MAPPING.
+     */
+    public record SourceTagView(String kind, String reviewedBy, Instant reviewedAt, String address) {
+        public SourceTagView(String kind, String reviewedBy, Instant reviewedAt) { this(kind, reviewedBy, reviewedAt, null); }
+    }
+
+    /**
+     * The automatic checks on an AI duty, each true, false or null (can't check: RBI's text isn't stored):
+     * the exact sentence was found, the figures match, the meaning words are kept, the due wording was read.
+     * {@code problems}: one plain line each, e.g. "Meaning word dropped: provided that".
+     */
+    public record ChecksView(Boolean sentenceFound, Boolean factsMatch, Boolean meaningKept, Boolean dueRead, List<String> problems) {}
 
     /**
      * {@code quote} is present only when it was found word for word in the cited paragraphs, and then
      * {@code quoteTag} is "RBI_TEXT". {@code live} is false when its document no longer applies or it was retired.
      * {@code dutyType}, {@code functions} and {@code classifiedBy} are database spellings ("board_approval", "itsc_ciso",
      * "rules"); {@code penalisedTheme} is our mapping that RBI has penalised this theme. {@code applicabilityFrom}:
-     * "inherited" (the document's rule) or "editor" (set for this duty by an editor).
+     * "inherited" (the document's rule) or "editor" (set for this duty by an editor). {@code address}: the cited clause,
+     * "Ch IV, 2(1)(b)" or "Para 5.1". {@code checks}: the automatic checks, for AI duties only (null otherwise).
      */
     public record ObligationView(String code, String documentCode, String documentTitle, String para, String title, String plain,
                                  String quote, List<String> steps, LocalDate dueOn, String source,
                                  boolean live, SourceTagView sourceTag, String quoteTag, DueRuleView due, Instant retiredAt,
                                  String dutyType, List<String> functions, String classifiedBy, boolean penalisedTheme,
-                                 String applicabilityFrom) {}
+                                 String applicabilityFrom, String address, ChecksView checks) {
+        /** Without the clause address and checks, for lines that have neither. */
+        public ObligationView(String code, String documentCode, String documentTitle, String para, String title, String plain,
+                              String quote, List<String> steps, LocalDate dueOn, String source,
+                              boolean live, SourceTagView sourceTag, String quoteTag, DueRuleView due, Instant retiredAt,
+                              String dutyType, List<String> functions, String classifiedBy, boolean penalisedTheme,
+                              String applicabilityFrom) {
+            this(code, documentCode, documentTitle, para, title, plain, quote, steps, dueOn, source, live, sourceTag, quoteTag, due,
+                    retiredAt, dutyType, functions, classifiedBy, penalisedTheme, applicabilityFrom, null, null);
+        }
+    }
 
     /** A date when rules take effect: an obligation that only says "apply these from ...", or a document starting later. */
     public record TakesEffectEvent(String documentCode, String documentTitle, String obligationCode, String title, LocalDate on) {}
@@ -131,7 +155,8 @@ public final class Dtos {
                                  List<VersionView> versions, List<ChapterView> chapters, List<LinkView> links,
                                  ComparisonView comparison, List<ObligationView> obligations, List<PenaltyView> penalties,
                                  String whatChanged, List<PenaltyNote> penaltyNotes, String aiModel, List<ChangeView> changes,
-                                 LocalDate textReadOn, AsOnView asOn, FaqDtos.DocumentFaqs faqs) {}
+                                 LocalDate textReadOn, AsOnView asOn, FaqDtos.DocumentFaqs faqs,
+                                 List<List<String>> summaryCitations, SummaryCheck summaryCheck) {}
 
     public record SearchHit(String documentCode, String documentTitle, String para, String heading, String snippet, double rank) {}
 }
