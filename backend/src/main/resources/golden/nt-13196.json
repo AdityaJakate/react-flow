@@ -1,0 +1,337 @@
+{
+  "document": "nt-13196",
+  "title": "Reserve Bank of India (Commercial Banks - Concentration Risk Management) Amendment Directions, 2025",
+  "sourceUrl": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13196&Mode=0",
+  "fetchedAt": "2026-12-28",
+  "labelledBy": "Compliance expert agent (AI), not a person",
+  "complete": true,
+  "gaps": [],
+  "duties": [
+    {
+      "id": "g1",
+      "chapter": null,
+      "para": "3(2)",
+      "clause": null,
+      "sentence": "Banks shall have policies on Concentration Risk Management of their exposures towards a single counterparty, groups of interconnected counterparties, specific sectors of the economy as also systems to monitor and address the risks emanating to them from their exposures to ultra-large borrowers who are excessively leveraged and have substantial borrowings from the banking system.",
+      "mustDo": "Have concentration risk policies for counterparty, group and sector exposures",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "policy",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g2",
+      "chapter": null,
+      "para": "3(2)",
+      "clause": null,
+      "sentence": "Banks shall have policies on Concentration Risk Management of their exposures towards a single counterparty, groups of interconnected counterparties, specific sectors of the economy as also systems to monitor and address the risks emanating to them from their exposures to ultra-large borrowers who are excessively leveraged and have substantial borrowings from the banking system.",
+      "mustDo": "Have systems to monitor risks from leveraged ultra-large borrowers",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [
+        "who are excessively leveraged and have substantial borrowings from the banking system"
+      ],
+      "meaningWords": [
+        "shall",
+        "excessively",
+        "substantial"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g3",
+      "chapter": null,
+      "para": "3(2)",
+      "clause": null,
+      "sentence": "While banks can have their own criteria for deciding an ultra-large borrower, they shall take into account inter alia the overall borrowings of such entities from the banking system for credit assessment of such borrowers.",
+      "mustDo": "Consider total banking-system borrowings when assessing ultra-large borrowers",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [
+        "While banks can have their own criteria for deciding an ultra-large borrower"
+      ],
+      "meaningWords": [
+        "shall",
+        "inter alia"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g4",
+      "chapter": null,
+      "para": "3(3)",
+      "clause": "(i)",
+      "sentence": "Exposure of a foreign bank (operating in India as a branch) to its Head Office (HO), or to a branch of its HO in any jurisdiction, shall not fall under this exclusion, and the counterparty limits applicable for its HO exposures in terms of paragraph 84 of these Directions, shall apply to such exposures in aggregate.",
+      "mustDo": "Apply para 84 HO limits to all HO-branch exposures in aggregate",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [
+        "Exposure of a foreign bank (operating in India as a branch) to its Head Office (HO), or to a branch of its HO in any jurisdiction"
+      ],
+      "meaningWords": [
+        "shall not",
+        "in aggregate"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g5",
+      "chapter": null,
+      "para": "3(3)",
+      "clause": "(ii)",
+      "sentence": "for Indian branches of foreign G-SIBs, exposure limit on their head office (including other overseas branches of head office) and other G-SIBs will be 20 percent of eligible capital base and exposure limit on any other bank (i.e. not G-SIB) will be 25 percent of eligible capital base.",
+      "mustDo": "G-SIB branches: cap HO/G-SIB exposure 20%, others 25%",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [
+        "for Indian branches of foreign G-SIBs"
+      ],
+      "meaningWords": [
+        "will be",
+        "20 percent",
+        "25 percent"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g6",
+      "chapter": null,
+      "para": "3(3)",
+      "clause": "(ii)",
+      "sentence": "for Indian branches of foreign non-GSIBs, exposure limit on their head office (including other overseas branches of head office) and other non-GSIBs will be 25 percent of eligible capital base and exposure limit on a G-SIB will be 20 percent of eligible capital base.",
+      "mustDo": "Non-G-SIB branches: cap HO/non-G-SIB exposure 25%, G-SIB 20%",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [
+        "for Indian branches of foreign non-GSIBs"
+      ],
+      "meaningWords": [
+        "will be",
+        "25 percent",
+        "20 percent"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g7",
+      "chapter": null,
+      "para": "3(3)",
+      "clause": "(iii)",
+      "sentence": "The exposures arising from transactions between an Indian branch of a foreign bank and its HO (or any of the branches of HO) that are cleared through a central counterparty or otherwise, must always be calculated on a gross basis by the Indian branch.",
+      "mustDo": "Calculate HO transaction exposures on a gross basis",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [
+        "cleared through a central counterparty or otherwise"
+      ],
+      "meaningWords": [
+        "must always",
+        "gross basis"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g8",
+      "chapter": null,
+      "para": "3(3)",
+      "clause": "(iv)",
+      "sentence": "The Indian branches of foreign banks shall ….. for offsetting any exposure (including those not arising from non-centrally cleared derivative transactions) to the HO or overseas branches of the HO, for the calculation of LEF limit, subject to the following conditions:",
+      "mustDo": "Offset HO exposures for LEF only under the conditions",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [
+        "subject to the following conditions:"
+      ],
+      "meaningWords": [
+        "shall",
+        "subject to"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g9",
+      "chapter": null,
+      "para": "3(3)",
+      "clause": "(v)",
+      "sentence": "The amount held under section 11(2)(b)(i) of the BR Act and earmarked as CRM shall be disclosed by way of a note in Schedule 1: Capital to the Balance Sheet as given below:",
+      "mustDo": "Disclose CRM-earmarked section 11(2)(b)(i) amount in Schedule 1 note",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "disclosure",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g10",
+      "chapter": null,
+      "para": "3(4)",
+      "clause": "(i)",
+      "sentence": "Exposure value shall be computed as per paragraphs 32 to 78 of these Directions.",
+      "mustDo": "Compute group exposure value per paras 32 to 78",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g11",
+      "chapter": null,
+      "para": "3(4)",
+      "clause": "(i)",
+      "sentence": "However, exposure on account of equity and other regulatory capital instruments should be excluded while computing exposure to group entities.",
+      "mustDo": "Exclude equity and capital instruments from group-entity exposure",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "should",
+        "excluded"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g12",
+      "chapter": null,
+      "para": "3(4)",
+      "clause": "(ii)",
+      "sentence": "Provided that the existing intragroup exposures, including committed lines (if any), in breach of the aforesaid limits shall be brought within the prescribed limits within six months from the date of issuance of the Amendment Directions.",
+      "mustDo": "Bring breaching intragroup exposures within limits in six months",
+      "bearer": "entity",
+      "due": "within six months from the date of issuance of the Amendment Directions",
+      "dutyType": "prohibition",
+      "conditions": [
+        "in breach of the aforesaid limits",
+        "including committed lines (if any)"
+      ],
+      "meaningWords": [
+        "shall",
+        "within"
+      ],
+      "risk": "high"
+    }
+  ],
+  "notDuties": [
+    {
+      "chapter": null,
+      "para": "1",
+      "sentence": "Please refer to Reserve Bank of India (Commercial Banks - Concentration Risk Management) Directions, 2025 (hereinafter referred to as ‘the Directions’).",
+      "reason": "reference"
+    },
+    {
+      "chapter": null,
+      "para": "2",
+      "sentence": "On a review, in exercise of the powers conferred by the sections 21 and 35A of the Banking Regulation Act, 1949 the Reserve Bank being satisfied that it is necessary and expedient in the public interest so to do, hereby issues the Amendment Directions hereinafter specified.",
+      "reason": "RBI's own power"
+    },
+    {
+      "chapter": null,
+      "para": "3(1)",
+      "sentence": "“Eligible capital base” means the effective amount of Tier 1 capital",
+      "reason": "definition (3(1)(i), para 4(3))"
+    },
+    {
+      "chapter": null,
+      "para": "3(1)",
+      "sentence": "However, the infusion of capital under Tier I after the published balance sheet date may also be taken into account",
+      "reason": "definition, permissive (3(1)(i))"
+    },
+    {
+      "chapter": null,
+      "para": "3(1)",
+      "sentence": "Further, for an Indian bank, profit accrued during the year shall also be reckoned as Tier I capital for this purpose.",
+      "reason": "definition (3(1)(i))"
+    },
+    {
+      "chapter": null,
+      "para": "3(1)",
+      "sentence": "Paragraph 4(4) of the Directions shall stand deleted.",
+      "reason": "amendment mechanics (deletion), 3(1)(ii)"
+    },
+    {
+      "chapter": null,
+      "para": "3(1)",
+      "sentence": "“Group” for the purpose of intragroup transactions and exposures (ITE) shall have the following definition:",
+      "reason": "definition (3(1)(iii))"
+    },
+    {
+      "chapter": null,
+      "para": "3(1)",
+      "sentence": "an Indian bank’s exposure to its overseas branches and a foreign bank’s (operating as branches in India) exposure to its Head Office and overseas branches of the Head Office in any jurisdiction shall not be covered under the ITE norms.",
+      "reason": "scope / applicability (3(1)(iv), para 4(5)(iii)(c))"
+    },
+    {
+      "chapter": null,
+      "para": "3(1)",
+      "sentence": "Paragraph 4(9) of the Directions shall stand deleted.",
+      "reason": "amendment mechanics (deletion), 3(1)(v)"
+    },
+    {
+      "chapter": null,
+      "para": "3(1)",
+      "sentence": "Paragraph 4(11) of the Directions shall stand deleted.",
+      "reason": "amendment mechanics (deletion), 3(1)(vi)"
+    },
+    {
+      "chapter": null,
+      "para": "3(1)",
+      "sentence": "Paragraph 4(12) of the Directions shall stand deleted.",
+      "reason": "amendment mechanics (deletion), 3(1)(vii)"
+    },
+    {
+      "chapter": null,
+      "para": "3(4)",
+      "sentence": "In paragraphs 116(1) and 116(2) of the Directions, reference to 'Paid-up Capital and Reserves' shall be substituted with 'eligible capital base', and the following proviso shall be inserted at the end of the paragraph:",
+      "reason": "amendment mechanics (substitution), 3(4)(ii); the limits themselves are in the principal Directions"
+    },
+    {
+      "chapter": null,
+      "para": "3(4)",
+      "sentence": "(If the limits are breached on account of mark-to-market values of derivatives position, the excess exposure would not be deducted from CET1 capital for a period of three months from the date of breach.",
+      "reason": "relief, not a duty (3(4)(iii), para 128(4))"
+    },
+    {
+      "chapter": null,
+      "para": "3(5)",
+      "sentence": "Instructions contained in this Chapter shall stand repealed from January 1, 2026.",
+      "reason": "repeal (Chapter IV)"
+    },
+    {
+      "chapter": null,
+      "para": "4",
+      "sentence": "The above amendments, except paragraph 3(5) shall come into force from April 1, 2026.",
+      "reason": "commencement"
+    },
+    {
+      "chapter": null,
+      "para": "4",
+      "sentence": "Banks may however decide to implement the amendments, except paragraph 3(5), in entirety from an earlier date.",
+      "reason": "permissive ('may'), option to implement early"
+    },
+    {
+      "chapter": null,
+      "para": "5",
+      "sentence": "Consequent to amendment(s) in terms of paragraph 3(5) above, other amendment directions viz., Reserve Bank of India (Commercial Banks – Income Recognition, Asset Classification and Provisioning) Amendment Directions, 2025, and the Reserve Bank of India (Commercial Banks – Prudential Norms on Capital Adequacy) Amendment Directions, 2025 have been separately issued.",
+      "reason": "information"
+    }
+  ],
+  "notes": "RBI/2025-26/126, DOR.CRE.REC.333/07-03-001/2025-26 dated December 4, 2025, amending the Reserve Bank of India (Commercial Banks - Concentration Risk Management) Directions, 2025. WebFetch answered from a stored copy retrieved 2026-12-18 09:30 UTC; sentences were obtained as consecutive verbatim pieces and joined; not character-checked against the PDF. The notification has no chapters, so chapter is null. 'para' is the notification's own paragraph number as printed (e.g. '3(2)'), and 'clause' its sub-item; the paragraph of the principal Directions being amended is: 3(2) = para 6; 3(3)(i) = explanation under para 8(7); 3(3)(ii) and 3(3)(iii) = para 84 and its explanation; 3(3)(iv) = para 43(1); 3(3)(v) = para 43(2); 3(4)(i) = para 115; 3(4)(ii) = proviso to paras 116(1)/116(2). An app that cites the principal Directions' paragraph numbers should be matched through this mapping. Para 84's limits are worded 'will be 20 percent / 25 percent of eligible capital base'; kept as prohibitions (do not exceed) because they are exposure limits. Para 3(3)(i) and 3(3)(iii) are computation rules; kept as duties because the bank must apply them. Para 3(3)(iv) is kept as a duty even though its verb is elided on the page; a reviewer should check it against the principal Directions. The notification amends parts of paragraphs only ('shall be partially modified as under'); it prints the changed words with '….' for unchanged text and struck-through deleted words (left out here). 3(3)(iv) amends only the lead-in of para 43(1): its operative verb is printed as '….' and the conditions are not printed (they stay as in the principal Directions); 3(1)(iii) likewise prints only the lead-in of the 'Group' definition. The limits of paras 116(1)/116(2) are in the principal Directions, not on this page. The attached PDF (rbidocs.rbi.org.in) was not opened. Commencement: amendments except para 3(5) come into force from April 1, 2026; Chapter IV is repealed from January 1, 2026."
+}

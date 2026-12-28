@@ -1,0 +1,1235 @@
+{
+  "document": "md-13629",
+  "title": "Reserve Bank of India (Small Finance Banks - Supervisory Returns) Directions, 2026",
+  "sourceUrl": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13629",
+  "fetchedAt": "2026-12-28",
+  "labelledBy": "Compliance expert agent (AI), not a person",
+  "complete": true,
+  "gaps": [],
+  "duties": [
+    {
+      "id": "g1",
+      "chapter": "II",
+      "para": "6",
+      "clause": null,
+      "sentence": "The Board and Senior Management shall include the identification, assessment, and management of data quality risks as part of its overall risk management framework.",
+      "mustDo": "Include data quality risk in risk management framework",
+      "bearer": "board",
+      "due": null,
+      "dutyType": "policy",
+      "conditions": [],
+      "meaningWords": [
+        "shall include"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g2",
+      "chapter": "II",
+      "para": "6",
+      "clause": null,
+      "sentence": "The framework shall include standards for both in-house and outsourced risks for data-related processes, policies on data confidentiality, integrity, availability, and risk management.",
+      "mustDo": "Cover in-house and outsourced data risks in framework",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "policy",
+      "conditions": [],
+      "meaningWords": [
+        "shall include",
+        "both in-house and outsourced"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g3",
+      "chapter": "II",
+      "para": "7",
+      "clause": null,
+      "sentence": "The bank shall ensure that the risk data aggregation capabilities and risk reporting practices are fully documented and subjected to high standards of validation that are aligned with the bank’s other independent risk management reviews.",
+      "mustDo": "Fully document and validate risk data aggregation and reporting",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "records",
+      "conditions": [],
+      "meaningWords": [
+        "shall ensure",
+        "fully documented"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g4",
+      "chapter": "II",
+      "para": "7",
+      "clause": null,
+      "sentence": "Validation of risk data aggregation and risk reporting practices should be conducted by staff with specific Information Technology (IT), data and reporting expertise.",
+      "mustDo": "Use IT/data-skilled staff to validate reporting practices",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "should be conducted"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g5",
+      "chapter": "II",
+      "para": "7",
+      "clause": null,
+      "sentence": "The Board and Senior Management shall ensure that adequate resources are deployed for this purpose.",
+      "mustDo": "Deploy adequate resources for validation",
+      "bearer": "board",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall ensure",
+        "adequate"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g6",
+      "chapter": "II",
+      "para": "8",
+      "clause": null,
+      "sentence": "The Board and Senior Management shall ensure that the ability of the bank to aggregate and report data at a consolidated level or at any relevant level within the organisation is not hindered by its group structure (e.g., sub-consolidated level, jurisdiction of operation level).",
+      "mustDo": "Ensure group structure does not hinder data aggregation",
+      "bearer": "board",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall ensure",
+        "is not hindered"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g7",
+      "chapter": "II",
+      "para": "8",
+      "clause": null,
+      "sentence": "Data aggregation and reporting shall be independent of the choices that the bank makes regarding its legal organisation and geographical presence, subject to the statutory limitations, if any.",
+      "mustDo": "Keep data aggregation independent of legal and geographic setup",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [
+        "subject to the statutory limitations, if any"
+      ],
+      "meaningWords": [
+        "shall be independent"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g8",
+      "chapter": "II",
+      "para": "9",
+      "clause": null,
+      "sentence": "While considering any acquisition / divestiture, new product development, IT change initiatives, the due diligence process shall consider the impact of such activities on data aggregation and reporting.",
+      "mustDo": "Assess data-reporting impact in change due diligence",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [
+        "While considering any acquisition / divestiture, new product development, IT change initiatives"
+      ],
+      "meaningWords": [
+        "shall consider"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g9",
+      "chapter": "II",
+      "para": "9",
+      "clause": null,
+      "sentence": "In such cases, it shall be ensured that data aggregation and reporting facilities are integrated within the existing reporting framework within a timeframe.",
+      "mustDo": "Integrate new data aggregation into reporting framework in time",
+      "bearer": "entity",
+      "due": "within a timeframe",
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall be ensured",
+        "within a timeframe"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g10",
+      "chapter": "II",
+      "para": "10",
+      "clause": null,
+      "sentence": "The bank shall design, build, and maintain the data architecture and supporting IT infrastructure for complete, accurate, and timely data aggregation as well as reporting not only in normal times but also during times of stress or crisis.",
+      "mustDo": "Build data architecture for accurate reporting incl. in stress",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall design, build, and maintain",
+        "not only",
+        "but also"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g11",
+      "chapter": "II",
+      "para": "11",
+      "clause": null,
+      "sentence": "The data aggregation and reporting practices shall be considered an essential part of the bank’s business continuity planning process and subject to a business impact analysis.",
+      "mustDo": "Include data reporting in BCP and business impact analysis",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall be considered"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g12",
+      "chapter": "II",
+      "para": "12",
+      "clause": null,
+      "sentence": "Roles and responsibilities shall be established among business owners and the IT team so as to ensure that the data is kept current and aligned with the data definitions and with the bank’s data reporting policies.",
+      "mustDo": "Set data roles for business owners and IT team",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall be established"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g13",
+      "chapter": "II",
+      "para": "13",
+      "clause": null,
+      "sentence": "The bank should ensure that the resources and IT infrastructure are adequate to meet a broad range of on-demand, ad hoc reporting requests, including requests during stress / crisis event and to meet supervisory queries.",
+      "mustDo": "Keep capacity for ad hoc and supervisory data requests",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "should ensure",
+        "adequate"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g14",
+      "chapter": "II",
+      "para": "13",
+      "clause": null,
+      "sentence": "The bank should be able to generate subsets of data based on scenarios requested by the Supervisors.",
+      "mustDo": "Generate data subsets on supervisor-requested scenarios",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "should be able"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g15",
+      "chapter": "II",
+      "para": "14",
+      "clause": null,
+      "sentence": "All returns / risk reports shall be reconciled with the bank’s own sources, including accounting data where appropriate, to ensure accuracy, consistency, and completeness of the same.",
+      "mustDo": "Reconcile all returns with bank's own source data",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall be reconciled",
+        "All"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g16",
+      "chapter": "II",
+      "para": "15",
+      "clause": null,
+      "sentence": "The bank shall maintain proper records of sources and aggregation rules for generating returns’ data.",
+      "mustDo": "Keep records of return data sources and aggregation rules",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "records",
+      "conditions": [],
+      "meaningWords": [
+        "shall maintain"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g17",
+      "chapter": "II",
+      "para": "16",
+      "clause": null,
+      "sentence": "The bank shall strive to achieve a higher degree of automation in the generation of data for filing of returns.",
+      "mustDo": "Increase automation of return data generation",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall strive"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g18",
+      "chapter": "II",
+      "para": "17",
+      "clause": null,
+      "sentence": "The bank should measure and monitor the accuracy of data and develop appropriate escalation channels and action plans to rectify any deterioration in data quality.",
+      "mustDo": "Measure and monitor data accuracy",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "should measure and monitor"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g19",
+      "chapter": "II",
+      "para": "17",
+      "clause": null,
+      "sentence": "The bank should measure and monitor the accuracy of data and develop appropriate escalation channels and action plans to rectify any deterioration in data quality.",
+      "mustDo": "Set escalation and action plans for data quality decline",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "should",
+        "develop"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g20",
+      "chapter": "III",
+      "para": "18",
+      "clause": null,
+      "sentence": "The bank shall submit all the returns through online mode in the formats and in the manner as communicated to them, unless specified otherwise.",
+      "mustDo": "Submit all returns online in prescribed formats",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "return",
+      "conditions": [
+        "unless specified otherwise"
+      ],
+      "meaningWords": [
+        "shall submit",
+        "all",
+        "unless specified otherwise"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g21",
+      "chapter": "III",
+      "para": "18",
+      "clause": null,
+      "sentence": "However, the bank shall re-submit the return through online mode as soon as the online portal becomes available.",
+      "mustDo": "Re-file emailed returns online once portal is back",
+      "bearer": "entity",
+      "due": "as soon as the online portal becomes available",
+      "dutyType": "return",
+      "conditions": [
+        "where the return was submitted by email as a contingency measure on RBI's advice"
+      ],
+      "meaningWords": [
+        "shall re-submit",
+        "as soon as"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g22",
+      "chapter": "III",
+      "para": "20",
+      "clause": null,
+      "sentence": "The bank shall report data on its domestic and overseas operations, including the operations of IFSC Banking Units (IBUs) and Overseas Banking Units (OBUs), wherever applicable.",
+      "mustDo": "Report domestic and overseas data incl. IBUs and OBUs",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "return",
+      "conditions": [
+        "wherever applicable"
+      ],
+      "meaningWords": [
+        "shall report",
+        "including"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g23",
+      "chapter": "III",
+      "para": "21",
+      "clause": "row 1",
+      "sentence": "The bank shall submit the applicable returns with accurate and complete data, strictly within the prescribed timelines as given below: 1 | Return on Asset Liability and Off-Balance Sheet Exposures (ALE) | a. Monthly | b. Quarterly",
+      "mustDo": "File ALE return monthly and quarterly",
+      "bearer": "entity",
+      "due": "Monthly: within 15 days of the reference date (last day of a calendar month) (para 22); Quarterly: within 21 days of the reference date (last day of the quarter) (para 22)",
+      "dutyType": "return",
+      "conditions": [],
+      "meaningWords": [
+        "shall submit",
+        "accurate and complete",
+        "strictly within"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g24",
+      "chapter": "III",
+      "para": "21",
+      "clause": "row 2",
+      "sentence": "The bank shall submit the applicable returns with accurate and complete data, strictly within the prescribed timelines as given below: 2 | Return on Asset Quality (RAQ) | a. Quarterly | 30th June / 30th September / 31st December | b. Yearly | 31st March",
+      "mustDo": "File RAQ return quarterly and yearly",
+      "bearer": "entity",
+      "due": "Quarterly: within 21 days of the reference date (last day of the quarter) (para 22); Yearly: within 21 days of the reference date (31st March) (para 22)",
+      "dutyType": "return",
+      "conditions": [],
+      "meaningWords": [
+        "shall submit",
+        "accurate and complete",
+        "strictly within"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g25",
+      "chapter": "III",
+      "para": "21",
+      "clause": "row 3",
+      "sentence": "The bank shall submit the applicable returns with accurate and complete data, strictly within the prescribed timelines as given below: 3 | Return on Operating Results (ROR) | Quarterly | 31st March / 30th June / 30th September / 31st December",
+      "mustDo": "File ROR quarterly",
+      "bearer": "entity",
+      "due": "within 21 days of the reference date (last day of the quarter) (para 22)",
+      "dutyType": "return",
+      "conditions": [],
+      "meaningWords": [
+        "shall submit",
+        "accurate and complete",
+        "strictly within"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g26",
+      "chapter": "III",
+      "para": "21",
+      "clause": "row 4",
+      "sentence": "The bank shall submit the applicable returns with accurate and complete data, strictly within the prescribed timelines as given below: 4 | Liquidity Return (LR) | a. Monthly (Part A) | b. Quarterly (Part A, Part C-Consolidated Operations)",
+      "mustDo": "File Liquidity Return monthly and quarterly",
+      "bearer": "entity",
+      "due": "Monthly: within 15 days of the reference date (last day of a calendar month) (para 22); Quarterly: within 21 days of the reference date (last day of the quarter) (para 22)",
+      "dutyType": "return",
+      "conditions": [],
+      "meaningWords": [
+        "shall submit",
+        "accurate and complete",
+        "strictly within"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g27",
+      "chapter": "III",
+      "para": "21",
+      "clause": "row 5",
+      "sentence": "The bank shall submit the applicable returns with accurate and complete data, strictly within the prescribed timelines as given below: 5 | Return on Capital Adequacy-Basel-I (RCA-1) | Quarterly | 31st March / 30th June / 30th September / 31st December",
+      "mustDo": "File RCA-1 capital adequacy return quarterly",
+      "bearer": "entity",
+      "due": "within 21 days of the reference date (last day of the quarter) (para 22)",
+      "dutyType": "return",
+      "conditions": [],
+      "meaningWords": [
+        "shall submit",
+        "accurate and complete",
+        "strictly within"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g28",
+      "chapter": "III",
+      "para": "21",
+      "clause": "row 6",
+      "sentence": "The bank shall submit the applicable returns with accurate and complete data, strictly within the prescribed timelines as given below: 6 | Return on Interest Rate Sensitivity- (IRS) | Monthly",
+      "mustDo": "File IRS return monthly",
+      "bearer": "entity",
+      "due": "within 15 days of the reference date (last day of a calendar month) (para 22)",
+      "dutyType": "return",
+      "conditions": [],
+      "meaningWords": [
+        "shall submit",
+        "accurate and complete",
+        "strictly within"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g29",
+      "chapter": "III",
+      "para": "21",
+      "clause": "row 7",
+      "sentence": "The bank shall submit the applicable returns with accurate and complete data, strictly within the prescribed timelines as given below: 7 | Return on Large Credits (RLC) | Quarterly | 31st March / 30th June / 30th September / 31st December",
+      "mustDo": "File RLC return quarterly",
+      "bearer": "entity",
+      "due": "within 21 days of the reference date (last day of the quarter) (para 22)",
+      "dutyType": "return",
+      "conditions": [],
+      "meaningWords": [
+        "shall submit",
+        "accurate and complete",
+        "strictly within"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g30",
+      "chapter": "III",
+      "para": "21",
+      "clause": "row 8",
+      "sentence": "The bank shall submit the applicable returns with accurate and complete data, strictly within the prescribed timelines as given below: 8 | Central Repository of Information on Large Credits (CRILC) – SCBs | Monthly",
+      "mustDo": "File CRILC return monthly",
+      "bearer": "entity",
+      "due": "within 15 days of the reference date (last day of a calendar month) (para 22)",
+      "dutyType": "return",
+      "conditions": [],
+      "meaningWords": [
+        "shall submit",
+        "accurate and complete",
+        "strictly within"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g31",
+      "chapter": "III",
+      "para": "21",
+      "clause": "row 9",
+      "sentence": "The bank shall submit the applicable returns with accurate and complete data, strictly within the prescribed timelines as given below: 9 | Red Flagged Account Return (RFA) | As and when | Detection Date",
+      "mustDo": "File RFA return within seven days of detection",
+      "bearer": "entity",
+      "due": "Within Seven days (from Detection Date) (para 23, row 5)",
+      "dutyType": "return",
+      "conditions": [
+        "As and when"
+      ],
+      "meaningWords": [
+        "shall submit",
+        "accurate and complete",
+        "strictly within"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g32",
+      "chapter": "III",
+      "para": "21",
+      "clause": "row 10",
+      "sentence": "The bank shall submit the applicable returns with accurate and complete data, strictly within the prescribed timelines as given below: 10 | Return on Defaulted Borrowers (RDB) | Weekly | Friday (or preceding working day if Friday happens to be a holiday)",
+      "mustDo": "File RDB return weekly",
+      "bearer": "entity",
+      "due": "on or before Wednesday of the following week (reference date Friday, or preceding working day) (para 22)",
+      "dutyType": "return",
+      "conditions": [],
+      "meaningWords": [
+        "shall submit",
+        "accurate and complete",
+        "strictly within"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g33",
+      "chapter": "III",
+      "para": "21",
+      "clause": "row 11",
+      "sentence": "The bank shall submit the applicable returns with accurate and complete data, strictly within the prescribed timelines as given below: 11 | Return on Ownership and Control (ROC) | Half-yearly | 31st March / 30th September",
+      "mustDo": "File ROC return half-yearly",
+      "bearer": "entity",
+      "due": "within 21 days of the reference date (31st March / 30th September) (para 22)",
+      "dutyType": "return",
+      "conditions": [],
+      "meaningWords": [
+        "shall submit",
+        "accurate and complete",
+        "strictly within"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g34",
+      "chapter": "III",
+      "para": "21",
+      "clause": "row 12",
+      "sentence": "The bank shall submit the applicable returns with accurate and complete data, strictly within the prescribed timelines as given below: 12 | Return on Subsidiaries / Joint Ventures (JV) / Associates (RoS) (for banks having Subsidiaries / JV / Associates) | Half-yearly | 31st March / 30th September",
+      "mustDo": "File RoS return half-yearly",
+      "bearer": "entity",
+      "due": "within 21 days of the reference date (31st March / 30th September) (para 22)",
+      "dutyType": "return",
+      "conditions": [
+        "for banks having Subsidiaries / JV / Associates"
+      ],
+      "meaningWords": [
+        "shall submit",
+        "accurate and complete",
+        "strictly within"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g35",
+      "chapter": "III",
+      "para": "21",
+      "clause": "row 13",
+      "sentence": "The bank shall submit the applicable returns with accurate and complete data, strictly within the prescribed timelines as given below: 13 | Consolidated Prudential Return (CPR) (for banks having Subsidiaries / JV / Associates) | Half-yearly | 31st March / 30th September",
+      "mustDo": "File CPR half-yearly per exception timelines",
+      "bearer": "entity",
+      "due": "31st March: (i) Provisional / unaudited data to be submitted by end-June (ii) Audited data to be submitted by end-September; 30th September: End-December (para 23, row 1)",
+      "dutyType": "return",
+      "conditions": [
+        "for banks having Subsidiaries / JV / Associates"
+      ],
+      "meaningWords": [
+        "shall submit",
+        "accurate and complete",
+        "strictly within"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g36",
+      "chapter": "III",
+      "para": "21",
+      "clause": "row 14",
+      "sentence": "The bank shall submit the applicable returns with accurate and complete data, strictly within the prescribed timelines as given below: 14 | Balance Sheet Analysis (BSA) | Yearly | 31st March",
+      "mustDo": "File audited BSA return yearly",
+      "bearer": "entity",
+      "due": "within 21 days of the reference date (31st March) (para 22); as an audited return, within five working days from the date of signing of the Auditor’s report (para 22, note 1)",
+      "dutyType": "return",
+      "conditions": [],
+      "meaningWords": [
+        "shall submit",
+        "accurate and complete",
+        "strictly within"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g37",
+      "chapter": "III",
+      "para": "21",
+      "clause": "row 15",
+      "sentence": "The bank shall submit the applicable returns with accurate and complete data, strictly within the prescribed timelines as given below: 15 | Return on Asset Liability and Off-Balance Sheet Exposures (ALO) | Quarterly | 31st March / 30th June / 30th September / 31st December",
+      "mustDo": "File ALO return quarterly",
+      "bearer": "entity",
+      "due": "within 21 days of the reference date (last day of the quarter) (para 22)",
+      "dutyType": "return",
+      "conditions": [],
+      "meaningWords": [
+        "shall submit",
+        "accurate and complete",
+        "strictly within"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g38",
+      "chapter": "III",
+      "para": "21",
+      "clause": "row 16",
+      "sentence": "The bank shall submit the applicable returns with accurate and complete data, strictly within the prescribed timelines as given below: 16 | Return on Large Exposures (RLE) | Quarterly | 31st March / 30th June / 30th September / 31st December",
+      "mustDo": "File RLE return quarterly",
+      "bearer": "entity",
+      "due": "within 21 days of the reference date (last day of the quarter) (para 22)",
+      "dutyType": "return",
+      "conditions": [],
+      "meaningWords": [
+        "shall submit",
+        "accurate and complete",
+        "strictly within"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g39",
+      "chapter": "III",
+      "para": "21",
+      "clause": "row 17",
+      "sentence": "The bank shall submit the applicable returns with accurate and complete data, strictly within the prescribed timelines as given below: 17 | Return on Country Exposures and Maturity (CEM) | Quarterly | 31st March / 30th June / 30th September / 31st December",
+      "mustDo": "File CEM return quarterly",
+      "bearer": "entity",
+      "due": "within 21 days of the reference date (last day of the quarter) (para 22)",
+      "dutyType": "return",
+      "conditions": [],
+      "meaningWords": [
+        "shall submit",
+        "accurate and complete",
+        "strictly within"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g40",
+      "chapter": "III",
+      "para": "21",
+      "clause": "row 18",
+      "sentence": "The bank shall submit the applicable returns with accurate and complete data, strictly within the prescribed timelines as given below: 18 | Return on Profitability (ROP) | Quarterly | 31st March / 30th June / 30th September / 31st December",
+      "mustDo": "File ROP return quarterly",
+      "bearer": "entity",
+      "due": "within 21 days of the reference date (last day of the quarter) (para 22)",
+      "dutyType": "return",
+      "conditions": [],
+      "meaningWords": [
+        "shall submit",
+        "accurate and complete",
+        "strictly within"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g41",
+      "chapter": "III",
+      "para": "21",
+      "clause": "row 19",
+      "sentence": "The bank shall submit the applicable returns with accurate and complete data, strictly within the prescribed timelines as given below: 19 | Return on Connected Exposure (RCE) | Quarterly | 31st March / 30th June / 30th September / 31st December",
+      "mustDo": "File RCE return quarterly",
+      "bearer": "entity",
+      "due": "within 21 days of the reference date (last day of the quarter) (para 22)",
+      "dutyType": "return",
+      "conditions": [],
+      "meaningWords": [
+        "shall submit",
+        "accurate and complete",
+        "strictly within"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g42",
+      "chapter": "III",
+      "para": "21",
+      "clause": "row 20",
+      "sentence": "The bank shall submit the applicable returns with accurate and complete data, strictly within the prescribed timelines as given below: 20 | Basel Liquidity Returns (BLR) | a. Monthly – BLR 1, BLR 2, BLR 4, BLR 5, and BLR 6 | b. Quarterly- BLR 3 and BLR 7",
+      "mustDo": "File BLR returns monthly and quarterly",
+      "bearer": "entity",
+      "due": "Monthly (BLR 1, 2, 4, 5, 6): within 15 days of the reference date (last day of a calendar month) (para 22); Quarterly (BLR 3 and BLR 7): 15 days from Reference Date at par with other sheets of BLR return (para 23, row 2)",
+      "dutyType": "return",
+      "conditions": [],
+      "meaningWords": [
+        "shall submit",
+        "accurate and complete",
+        "strictly within"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g43",
+      "chapter": "III",
+      "para": "21",
+      "clause": "row 21",
+      "sentence": "The bank shall submit the applicable returns with accurate and complete data, strictly within the prescribed timelines as given below: 21 | Leverage Ratio Return (LRR) | Quarterly | 31st March / 30th June / 30th September / 31st December",
+      "mustDo": "File Leverage Ratio Return quarterly",
+      "bearer": "entity",
+      "due": "within 21 days of the reference date (last day of the quarter) (para 22)",
+      "dutyType": "return",
+      "conditions": [],
+      "meaningWords": [
+        "shall submit",
+        "accurate and complete",
+        "strictly within"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g44",
+      "chapter": "III",
+      "para": "21",
+      "clause": "row 22",
+      "sentence": "The bank shall submit the applicable returns with accurate and complete data, strictly within the prescribed timelines as given below: 22 | Additional Data on Loan portfolio, Branch Profile and Financial Inclusion (LBFI) | Quarterly | 31st March / 30th June / 30th September / 31st December",
+      "mustDo": "File LBFI return quarterly",
+      "bearer": "entity",
+      "due": "within 21 days of the reference date (last day of the quarter) (para 22)",
+      "dutyType": "return",
+      "conditions": [],
+      "meaningWords": [
+        "shall submit",
+        "accurate and complete",
+        "strictly within"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g45",
+      "chapter": "III",
+      "para": "21",
+      "clause": "row 23",
+      "sentence": "The bank shall submit the applicable returns with accurate and complete data, strictly within the prescribed timelines as given below: 23 | Return on Complaints (RoComp) | Quarterly | 31st March / 30th June / 30th September / 31st December",
+      "mustDo": "File complaints return quarterly",
+      "bearer": "entity",
+      "due": "within 21 days of the reference date (last day of the quarter) (para 22)",
+      "dutyType": "return",
+      "conditions": [],
+      "meaningWords": [
+        "shall submit",
+        "accurate and complete",
+        "strictly within"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g46",
+      "chapter": "III",
+      "para": "21",
+      "clause": "row 24",
+      "sentence": "The bank shall submit the applicable returns with accurate and complete data, strictly within the prescribed timelines as given below: 24 | Monthly Return on information related to Stressed MSME Sub-ordinate Debt Scheme | Monthly",
+      "mustDo": "File monthly CGSSD stressed MSME return",
+      "bearer": "entity",
+      "due": "within 15 days of the reference date (last day of a calendar month) (para 22)",
+      "dutyType": "return",
+      "conditions": [],
+      "meaningWords": [
+        "shall submit",
+        "accurate and complete",
+        "strictly within"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g47",
+      "chapter": "III",
+      "para": "21",
+      "clause": "row 25",
+      "sentence": "The bank shall submit the applicable returns with accurate and complete data, strictly within the prescribed timelines as given below: 25 | Return on Digital Banking Units (DBUs) (banks having DBUs) | Monthly",
+      "mustDo": "File DBU return monthly",
+      "bearer": "entity",
+      "due": "within 15 days of the reference date (last day of a calendar month) (para 22)",
+      "dutyType": "return",
+      "conditions": [
+        "banks having DBUs"
+      ],
+      "meaningWords": [
+        "shall submit",
+        "accurate and complete",
+        "strictly within"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g48",
+      "chapter": "III",
+      "para": "21",
+      "clause": "row 26",
+      "sentence": "The bank shall submit the applicable returns with accurate and complete data, strictly within the prescribed timelines as given below: 26 | Report on Financial Conglomerates (applicable to All Financial Conglomerates for which RBI is the Principal Regulator) | Quarterly | 31st March / 30th June / 30th September / 31st December",
+      "mustDo": "File Financial Conglomerates report quarterly",
+      "bearer": "entity",
+      "due": "Within 45 days (para 23, row 3)",
+      "dutyType": "return",
+      "conditions": [
+        "applicable to All Financial Conglomerates for which RBI is the Principal Regulator"
+      ],
+      "meaningWords": [
+        "shall submit",
+        "accurate and complete",
+        "strictly within"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g49",
+      "chapter": "III",
+      "para": "21",
+      "clause": "row 27",
+      "sentence": "The bank shall submit the applicable returns with accurate and complete data, strictly within the prescribed timelines as given below: 27 | Half-yearly Review of Investment Portfolio Return | Half-yearly | 31st March / 30th September",
+      "mustDo": "File half-yearly investment portfolio review",
+      "bearer": "entity",
+      "due": "15th June / 15th December (para 23, row 4)",
+      "dutyType": "return",
+      "conditions": [],
+      "meaningWords": [
+        "shall submit",
+        "accurate and complete",
+        "strictly within"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g50",
+      "chapter": "III",
+      "para": "21",
+      "clause": "row 28",
+      "sentence": "The bank shall submit the applicable returns with accurate and complete data, strictly within the prescribed timelines as given below: 28 | Daily Liquidity Data | Weekly | Friday (or preceding working day if Friday happens to be a holiday)",
+      "mustDo": "File daily liquidity data weekly",
+      "bearer": "entity",
+      "due": "on or before Wednesday of the following week (reference date Friday, or preceding working day) (para 22)",
+      "dutyType": "return",
+      "conditions": [],
+      "meaningWords": [
+        "shall submit",
+        "accurate and complete",
+        "strictly within"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g51",
+      "chapter": "III",
+      "para": "21",
+      "clause": "row 29",
+      "sentence": "The bank shall submit the applicable returns with accurate and complete data, strictly within the prescribed timelines as given below: 29 | Financial Soundness Indicators (FSI) | Quarterly | 31st March / 30th June / 30th September / 31st December",
+      "mustDo": "File FSI return quarterly",
+      "bearer": "entity",
+      "due": "within 21 days of the reference date (last day of the quarter) (para 22)",
+      "dutyType": "return",
+      "conditions": [],
+      "meaningWords": [
+        "shall submit",
+        "accurate and complete",
+        "strictly within"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g52",
+      "chapter": "III",
+      "para": "21",
+      "clause": "row 30",
+      "sentence": "The bank shall submit the applicable returns with accurate and complete data, strictly within the prescribed timelines as given below: 30 | Supervisory Return on Gold Metal Loans (GML) | Quarterly | 31st March / 30th June / 30th September / 31st December",
+      "mustDo": "File Gold Metal Loans return quarterly",
+      "bearer": "entity",
+      "due": "Within Seven days (para 23, row 6)",
+      "dutyType": "return",
+      "conditions": [],
+      "meaningWords": [
+        "shall submit",
+        "accurate and complete",
+        "strictly within"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g53",
+      "chapter": "III",
+      "para": "21",
+      "clause": "row 31",
+      "sentence": "The bank shall submit the applicable returns with accurate and complete data, strictly within the prescribed timelines as given below: 31 | Fraud Monitoring Return (FMR) – SCBs | As and when a fraud is classified | Fraud Classification Date",
+      "mustDo": "File FMR within 14 days of fraud classification",
+      "bearer": "entity",
+      "due": "Within 14 days (from Fraud Classification Date) (para 23, row 7)",
+      "dutyType": "return",
+      "conditions": [
+        "As and when a fraud is classified"
+      ],
+      "meaningWords": [
+        "shall submit",
+        "accurate and complete",
+        "strictly within"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g54",
+      "chapter": "III",
+      "para": "21",
+      "clause": "row 32",
+      "sentence": "The bank shall submit the applicable returns with accurate and complete data, strictly within the prescribed timelines as given below: 32 | FMR Update Application (FUA) | On any development in fraud case | Update Date / Progress Date",
+      "mustDo": "Update fraud case progress in FUA immediately",
+      "bearer": "entity",
+      "due": "Immediate (para 23, row 8)",
+      "dutyType": "return",
+      "conditions": [
+        "On any development in fraud case"
+      ],
+      "meaningWords": [
+        "shall submit",
+        "accurate and complete",
+        "strictly within"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g55",
+      "chapter": "III",
+      "para": "21",
+      "clause": "row 33",
+      "sentence": "The bank shall submit the applicable returns with accurate and complete data, strictly within the prescribed timelines as given below: 33 | Fraud Monitoring Return 4 (FMR4 / RBR) | Quarterly | 31st March / 30th June / 30th September / 31st December",
+      "mustDo": "File FMR4 robbery/theft return quarterly",
+      "bearer": "entity",
+      "due": "Within 15 days (para 23, row 9)",
+      "dutyType": "return",
+      "conditions": [],
+      "meaningWords": [
+        "shall submit",
+        "accurate and complete",
+        "strictly within"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g56",
+      "chapter": "III",
+      "para": "21",
+      "clause": "row 8",
+      "sentence": "In case the bank does not have any borrower with aggregate exposure of ₹5 crore and above for a reporting month, it shall submit a 'NIL' return.",
+      "mustDo": "Submit NIL CRILC return when no ₹5 crore borrower",
+      "bearer": "entity",
+      "due": "within 15 days of the reference date (last day of a calendar month) (para 22)",
+      "dutyType": "return",
+      "conditions": [
+        "In case the bank does not have any borrower with aggregate exposure of ₹5 crore and above for a reporting month"
+      ],
+      "meaningWords": [
+        "shall submit",
+        "'NIL'",
+        "₹5 crore and above"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g57",
+      "chapter": "III",
+      "para": "21",
+      "clause": "row 10",
+      "sentence": "In case the bank does not have any large borrower with 'default move-in / move-out' positions during the week, it shall submit a 'NIL' return.",
+      "mustDo": "Submit NIL RDB return when no default movements",
+      "bearer": "entity",
+      "due": "on or before Wednesday of the following week (reference date Friday, or preceding working day) (para 22)",
+      "dutyType": "return",
+      "conditions": [
+        "In case the bank does not have any large borrower with 'default move-in / move-out' positions during the week"
+      ],
+      "meaningWords": [
+        "shall submit",
+        "'NIL'"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g58",
+      "chapter": "III",
+      "para": "21",
+      "clause": "row 7",
+      "sentence": "In Section 2, all borrower groups having total exposure exceeding 30 per cent of bank's regulatory capital for a minimum of top 50 large borrower groups shall be reported;",
+      "mustDo": "Report borrower groups above 30% of capital in RLC",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "return",
+      "conditions": [],
+      "meaningWords": [
+        "shall be reported",
+        "exceeding 30 per cent",
+        "minimum of top 50"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g59",
+      "chapter": "III",
+      "para": "22",
+      "clause": "Note (1)",
+      "sentence": "(1) All audited returns, wherever applicable, shall be filed within five working days from the date of signing of the Auditor’s report in terms of Section 134 of the Companies Act, 2013 (solo / group level as per applicability of the return), as applicable.",
+      "mustDo": "File audited returns within five working days of audit report",
+      "bearer": "entity",
+      "due": "within five working days from the date of signing of the Auditor’s report",
+      "dutyType": "return",
+      "conditions": [
+        "wherever applicable"
+      ],
+      "meaningWords": [
+        "shall be filed",
+        "within five working days"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g60",
+      "chapter": "III",
+      "para": "22",
+      "clause": "Note (2)",
+      "sentence": "(2) All ad-hoc returns / data must be submitted within the timelines as indicated in the communication issued by RBI.",
+      "mustDo": "Submit ad hoc returns within RBI-communicated timelines",
+      "bearer": "entity",
+      "due": "within the timelines as indicated in the communication issued by RBI",
+      "dutyType": "return",
+      "conditions": [],
+      "meaningWords": [
+        "must be submitted",
+        "All"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g61",
+      "chapter": "III",
+      "para": "24",
+      "clause": null,
+      "sentence": "The bank shall furnish true and correct information in the returns prescribed in these Directions, within the stipulated timelines.",
+      "mustDo": "Furnish true and correct return data on time",
+      "bearer": "entity",
+      "due": "within the stipulated timelines",
+      "dutyType": "return",
+      "conditions": [],
+      "meaningWords": [
+        "shall furnish",
+        "true and correct",
+        "within the stipulated timelines"
+      ],
+      "risk": "high"
+    }
+  ],
+  "notDuties": [
+    {
+      "chapter": "I",
+      "para": "1",
+      "sentence": "These Directions shall be called the Reserve Bank of India (Small Finance Banks - Supervisory Returns) Directions, 2026.",
+      "reason": "short title"
+    },
+    {
+      "chapter": "I",
+      "para": "2",
+      "sentence": "These Directions shall come into effect immediately upon issuance.",
+      "reason": "commencement"
+    },
+    {
+      "chapter": "I",
+      "para": "3",
+      "sentence": "These Directions shall be applicable to Small Finance Banks (hereinafter collectively referred to as 'banks' and individually as 'bank').",
+      "reason": "applicability"
+    },
+    {
+      "chapter": "I",
+      "para": "4",
+      "sentence": "In these Directions, unless the context states otherwise, the terms herein shall bear the meaning assigned to them below.",
+      "reason": "definitions (CIMS, Supervisory Returns)"
+    },
+    {
+      "chapter": "I",
+      "para": "5",
+      "sentence": "All other expressions unless defined herein shall have the same meaning as have been assigned to them under the Reserve Bank of India Act, 1934, Banking Regulation Act, 1949, the Companies Act, 2013, or any statutory modification or re-enactment thereto or other regulations issued by RBI or the Glossary of Terms published by RBI or as used in commercial parlance, as the case may be.",
+      "reason": "definitions"
+    },
+    {
+      "chapter": "II",
+      "para": "13",
+      "sentence": "For example, the bank should be able to accurately aggregate data on exposure for a particular period for a specific industry cluster in a district.",
+      "reason": "example"
+    },
+    {
+      "chapter": "III",
+      "para": "18",
+      "sentence": "RBI has introduced various online portals, links to which are available on RBI website, for filing all applicable online returns by the bank.",
+      "reason": "information about RBI portals"
+    },
+    {
+      "chapter": "III",
+      "para": "18",
+      "sentence": "Returns submitted in hard copy format through hand delivery / post / courier, or in soft copy format through emails, shall not be accepted (i.e., would not be deemed to have been submitted by the bank), unless prescribed to be submitted in such format.",
+      "reason": "consequence / RBI acceptance rule (supports the online-filing duty)"
+    },
+    {
+      "chapter": "III",
+      "para": "18",
+      "sentence": "As a contingency measure, in case of non-availability of online portals, the bank may be advised to submit the returns through email.",
+      "reason": "RBI's discretion (may be advised)"
+    },
+    {
+      "chapter": "III",
+      "para": "18",
+      "sentence": "The list of returns and periodicity are also available on RBI website.",
+      "reason": "information"
+    },
+    {
+      "chapter": "III",
+      "para": "19",
+      "sentence": "The bank is provided with a Super User Credential for User with defined access rights who, in turn, can create other users (with different roles such as maker and checker) with required access rights.",
+      "reason": "description of portal access; permissive"
+    },
+    {
+      "chapter": "III",
+      "para": "19",
+      "sentence": "The bank can monitor the status of its returns’ submission on the portal.",
+      "reason": "permissive"
+    },
+    {
+      "chapter": "III",
+      "para": "22",
+      "sentence": "The timelines for submission of returns will depend on the frequency at which the return is to be submitted, unless mentioned otherwise. The timelines are given below:",
+      "reason": "timeline table (Weekly: on or before Wednesday of the following week; Monthly: within 15 days; Quarterly, Half-yearly, Yearly: within 21 days); applied as 'due' of each para 21 return"
+    },
+    {
+      "chapter": "III",
+      "para": "23",
+      "sentence": "The timelines for submission of returns will depend on the frequency at which the return is to be submitted, except as mentioned below:",
+      "reason": "exceptions table (9 rows); applied as 'due' of the related para 21 returns"
+    },
+    {
+      "chapter": "III",
+      "para": "24",
+      "sentence": "In case the bank is found in violation of these Directions, RBI may take necessary action including imposition of a penalty / fine under the extant provisions of the Banking Regulation Act, 1949.",
+      "reason": "RBI's own power (penalty)"
+    },
+    {
+      "chapter": "III",
+      "para": "25",
+      "sentence": "Ad-Hoc / Additional Returns: RBI may introduce new returns / withdraw existing returns (both ad-hoc / regular) for submission by the bank and inform suitably.",
+      "reason": "RBI's own power"
+    },
+    {
+      "chapter": "III",
+      "para": "26",
+      "sentence": "It is clarified that submission of other regulatory / statutory returns will not be affected by these Directions.",
+      "reason": "clarification / applicability"
+    },
+    {
+      "chapter": "IV",
+      "para": "27",
+      "sentence": "With the issue of these Directions, the existing directions, instructions, and guidelines relating to Supervisory Returns as applicable to Small Finance Banks stand repealed, as communicated vide circular no. DoS.CO.PPG.66/11.01.005/2026-27 dated July 31, 2026.",
+      "reason": "repeal"
+    },
+    {
+      "chapter": "IV",
+      "para": "28",
+      "sentence": "Notwithstanding such repeal, any action taken or purported to have been taken, or initiated under the repealed directions, instructions, or guidelines shall continue to be governed by the provisions thereof.",
+      "reason": "saving clause"
+    },
+    {
+      "chapter": "IV",
+      "para": "29",
+      "sentence": "The provisions of these Directions shall be in addition to, and not in derogation of the provisions of any other laws, rules, regulations or directions, for the time being in force.",
+      "reason": "application of other laws"
+    },
+    {
+      "chapter": "IV",
+      "para": "30",
+      "sentence": "For the purposes of giving effect to the provisions of these Directions or for removing any difficulties in their application or interpretation, RBI may, if it deems necessary, issue such clarifications as it considers appropriate in respect of any matter covered herein.",
+      "reason": "RBI's own power"
+    }
+  ],
+  "notes": "Text obtained through WebFetch, which returned quotes only in segments under 125 characters; sentences were rebuilt by joining segments in order (spacing may differ). WebFetch reported its copy as a stored copy retrieved 2026-12-09. RBI reference RBI/DoS/2026-27/424 dated July 31, 2026. Para 21 is a table of 33 returns under one lead-in sentence. Each return is labelled as its own duty (clause 'row N'); its 'sentence' is the verbatim lead-in followed by the row's cells joined with ' | ' (name, periodicity and, where short, reference dates). The descriptive column of each row is not repeated. The 'due' of each return is derived by applying the para 22 timeline table (Weekly: on or before Wednesday of the following week; Monthly: within 15 days; Quarterly / Half-yearly / Yearly: within 21 days) or the para 23 exceptions table (CPR, BLR 3 and 7, FINCON, Half-yearly investment review, RFA, GML, FMR, FUA, FMR4); the source row is cited in brackets. This is a derivation, not a single RBI sentence. The two notes on audited returns (five working days) and ad-hoc returns appear after the timeline table; one fetch placed them after the para 21 table instead. They are labelled para 22 'Note (1)' / 'Note (2)'; a reviewer should confirm the placement. The 'NIL' return sentences for CRILC (row 8) and RDB (row 10) and the RLC Section 2 'shall be reported' sentence (row 7) sit in the descriptive column of the para 21 table; they are labelled separately because they set extra actions. Para 6 bearer is 'board' because RBI names 'The Board and Senior Management'."
+}

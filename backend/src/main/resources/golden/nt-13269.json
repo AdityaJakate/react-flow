@@ -1,0 +1,302 @@
+{
+  "document": "nt-13269",
+  "title": "Foreign Exchange Management (Guarantees) Regulations, 2026",
+  "sourceUrl": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13269&Mode=0",
+  "fetchedAt": "2026-12-28",
+  "labelledBy": "Compliance expert agent (AI), not a person",
+  "complete": false,
+  "gaps": [
+    "Annex (reporting format referred to in regulation 7(2)) is a separate PDF linked from the page and was not read; only the regulation text on the page was labelled."
+  ],
+  "duties": [
+    {
+      "id": "g1",
+      "chapter": null,
+      "para": "3",
+      "clause": null,
+      "sentence": "3. Prohibition.- Save as otherwise provided in the Act or rules or regulations or directions issued under the Act or with the general or special permission of the Reserve Bank of India, no person resident in India shall, except in accordance with these regulations, be a party (principal debtor, surety or a creditor) to a guarantee where any of the other parties to the guarantee is a person resident outside India.",
+      "mustDo": "Be party to cross-border guarantee only as these regulations allow",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [
+        "Save as otherwise provided in the Act or rules or regulations or directions issued under the Act or with the general or special permission of the Reserve Bank of India",
+        "where any of the other parties to the guarantee is a person resident outside India"
+      ],
+      "meaningWords": [
+        "no person resident in India shall",
+        "except in accordance with",
+        "Save as otherwise provided"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g2",
+      "chapter": null,
+      "para": "5",
+      "clause": "(a)",
+      "sentence": "5. Permission to act as a surety or a principal debtor.- A person resident in India may act as a surety or a principal debtor for a guarantee, subject to conditions that – (a) the underlying transaction for which the guarantee is being given or arranged is not prohibited under the Act or rules or regulations or directions issued under the Act; and",
+      "mustDo": "Act as surety or debtor only for non-prohibited transactions",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [
+        "A person resident in India acting as a surety or a principal debtor for a guarantee"
+      ],
+      "meaningWords": [
+        "may act",
+        "subject to conditions",
+        "is not prohibited"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g3",
+      "chapter": null,
+      "para": "5",
+      "clause": "(b)",
+      "sentence": "5. Permission to act as a surety or a principal debtor.- A person resident in India may act as a surety or a principal debtor for a guarantee, subject to conditions that – (b) the surety and the principal debtor are eligible to lend to and borrow from each other, respectively, under the Foreign Exchange Management (Borrowing and Lending) Regulations, 2018, as amended from time to time:",
+      "mustDo": "Ensure surety and debtor may lend/borrow under FEM rules",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [
+        "A person resident in India acting as a surety or a principal debtor for a guarantee",
+        "Provided that clause (b) shall not apply to a guarantee – (i) given by an authorised dealer bank and covered by a counter-guarantee or issued against 100% collateral in the form of a deposit, from a person resident outside India; or (ii) given by an agent in India of a shipping or airline company incorporated outside India on behalf of such company in connection with its obligation or liability owed to any statutory or Government authority in India; or (iii) where both the surety and the principal debtor are persons resident in India."
+      ],
+      "meaningWords": [
+        "may act",
+        "subject to conditions",
+        "are eligible",
+        "shall not apply"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g4",
+      "chapter": null,
+      "para": "6",
+      "clause": null,
+      "sentence": "6. Permission to obtain a guarantee as a creditor.- A person resident in India being a creditor may arrange or obtain a guarantee in its favour, subject to the condition that where the principal debtor and surety both are persons resident outside India, the creditor shall ensure that the underlying transaction is not prohibited under the Act, or rules or regulations or directions issued under the Act.",
+      "mustDo": "Creditor: check underlying transaction is not prohibited",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [
+        "where the principal debtor and surety both are persons resident outside India"
+      ],
+      "meaningWords": [
+        "may arrange or obtain",
+        "subject to the condition",
+        "shall ensure",
+        "is not prohibited"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g5",
+      "chapter": null,
+      "para": "7",
+      "clause": "(1) 1.",
+      "sentence": "7. Reporting requirements.- (1) Guarantees covered under these regulations shall be reported – 1. by the surety where he is a person resident in India; or",
+      "mustDo": "Resident surety: report the guarantee",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "return",
+      "conditions": [
+        "where he is a person resident in India"
+      ],
+      "meaningWords": [
+        "shall be reported",
+        "by the surety"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g6",
+      "chapter": null,
+      "para": "7",
+      "clause": "(1) 2.",
+      "sentence": "7. Reporting requirements.- (1) Guarantees covered under these regulations shall be reported – 2. by the principal debtor who has arranged the guarantee and where the surety is a person resident outside India; or",
+      "mustDo": "Principal debtor with non-resident surety: report the guarantee",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "return",
+      "conditions": [
+        "who has arranged the guarantee and where the surety is a person resident outside India"
+      ],
+      "meaningWords": [
+        "shall be reported",
+        "by the principal debtor"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g7",
+      "chapter": null,
+      "para": "7",
+      "clause": "(1) 3.",
+      "sentence": "7. Reporting requirements.- (1) Guarantees covered under these regulations shall be reported – 3. by the creditor where the surety and the principal debtor both are persons resident outside India or where the creditor has arranged the guarantee.",
+      "mustDo": "Creditor: report guarantee when both others non-resident or arranged by creditor",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "return",
+      "conditions": [
+        "where the surety and the principal debtor both are persons resident outside India or where the creditor has arranged the guarantee"
+      ],
+      "meaningWords": [
+        "shall be reported",
+        "by the creditor",
+        "or"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g8",
+      "chapter": null,
+      "para": "7",
+      "clause": "(2)(a)",
+      "sentence": "(2) The person having the obligation to report the guarantee shall report, (a) issuance of guarantee,",
+      "mustDo": "Report issuance of guarantee in Annex format",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "return",
+      "conditions": [
+        "in the format provided at Annex to these regulations"
+      ],
+      "meaningWords": [
+        "shall report"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g9",
+      "chapter": null,
+      "para": "7",
+      "clause": "(2)(b)",
+      "sentence": "(2) The person having the obligation to report the guarantee shall report, (b) any subsequent change in guarantee terms, namely - guarantee amount, extension of period or pre-closure, and",
+      "mustDo": "Report changes in guarantee amount, period or pre-closure",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "return",
+      "conditions": [
+        "in the format provided at Annex to these regulations"
+      ],
+      "meaningWords": [
+        "shall report",
+        "any subsequent change"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g10",
+      "chapter": null,
+      "para": "7",
+      "clause": "(2)(c)",
+      "sentence": "(2) The person having the obligation to report the guarantee shall report, (c) invocation of guarantee, if any, in the format provided at Annex to these regulations.",
+      "mustDo": "Report invocation of guarantee",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "return",
+      "conditions": [
+        "if any (on invocation)"
+      ],
+      "meaningWords": [
+        "shall report",
+        "if any"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g11",
+      "chapter": null,
+      "para": "7",
+      "clause": "(3)",
+      "sentence": "(3) Reporting, as provided in sub-regulations (1) and (2), shall be made to an authorised dealer bank on a quarterly basis within fifteen calendar days from the end of the respective quarter for onward submission to the Reserve Bank of India.",
+      "mustDo": "Report to AD bank quarterly within 15 calendar days",
+      "bearer": "entity",
+      "due": "on a quarterly basis within fifteen calendar days from the end of the respective quarter",
+      "dutyType": "return",
+      "conditions": [],
+      "meaningWords": [
+        "shall be made",
+        "quarterly",
+        "within fifteen calendar days"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g12",
+      "chapter": null,
+      "para": "7",
+      "clause": "(4)",
+      "sentence": "(4) An authorised dealer bank shall submit the returns received under this regulation to the Reserve Bank of India in the manner and format advised for this purpose within thirty calendar days from the end of the respective quarter.",
+      "mustDo": "AD bank: submit guarantee returns to RBI within 30 days",
+      "bearer": "entity",
+      "due": "within thirty calendar days from the end of the respective quarter",
+      "dutyType": "return",
+      "conditions": [
+        "applies to the authorised dealer bank receiving the reports"
+      ],
+      "meaningWords": [
+        "shall submit",
+        "within thirty calendar days"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g13",
+      "chapter": null,
+      "para": "8",
+      "clause": "(1)",
+      "sentence": "8. Late Submission Fee for delayed reporting.- (1) A person resident in India who does not meet its reporting obligations, as specified under sub-regulation (3) of regulation 7, may do such reporting along with Late Submission Fee or make payment of Late Submission Fee where such reporting has been done with a delay.",
+      "mustDo": "Pay Late Submission Fee for delayed guarantee reporting",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "return",
+      "conditions": [
+        "who does not meet its reporting obligations, as specified under sub-regulation (3) of regulation 7",
+        "(2) The Late Submission Fee shall be ₹7500 + 0.025% x A x n, rounded upwards to the nearest hundred, where, 1. “n” is the number of years of delay in submission, rounded-upwards to the nearest month and expressed up to 2 decimal points; and 2. “A” is the amount involved in the delayed reporting in INR."
+      ],
+      "meaningWords": [
+        "may do such reporting",
+        "along with Late Submission Fee",
+        "with a delay"
+      ],
+      "risk": "high"
+    }
+  ],
+  "notDuties": [
+    {
+      "chapter": null,
+      "para": "Preamble",
+      "sentence": "In exercise of the powers conferred by sub-section (2) of Section 6 and sub-section (2) of section 47 of the Foreign Exchange Management Act, 1999 (42 of 1999), and in supersession of Notification No. FEMA 8/2000-RB dated May 3, 2000, except as respects things done or omitted to be done before such supersession, the Reserve Bank of India makes the following regulations namely:",
+      "reason": "RBI's power to make regulations; supersession"
+    },
+    {
+      "chapter": null,
+      "para": "1",
+      "sentence": "1. Short title and Commencement.- (1) These regulations may be called the Foreign Exchange Management (Guarantees) Regulations, 2026. (2) They shall come into force from the date of their publication in the Official Gazette.",
+      "reason": "short title and commencement"
+    },
+    {
+      "chapter": null,
+      "para": "2",
+      "sentence": "2. Definitions.- (1) In these regulations, unless the context otherwise requires,-",
+      "reason": "definitions (Act, Authorised dealer, Creditor, Guarantee incl. counter-guarantee, IFSC, Principal debtor, Surety)"
+    },
+    {
+      "chapter": null,
+      "para": "2",
+      "sentence": "(2) The words and expressions used but not defined in these regulations shall have the same meanings respectively assigned to them in the Act or rules or regulations made thereunder.",
+      "reason": "definitions"
+    },
+    {
+      "chapter": null,
+      "para": "4",
+      "sentence": "4. Exemptions.- Nothing contained in these Regulations shall apply to the following: (1) a guarantee undertaken by a branch of an authorised dealer bank outside India or in an IFSC, unless any of the other parties to the guarantee is a person resident in India. (2) an Irrevocable Payment Commitment (IPC) issued by an authorised dealer in its capacity of a custodian bank, where the principal debtor is a registered Foreign Portfolio Investor and the creditor is an authorised central counterparty in India. (3) a guarantee given in accordance with the Foreign Exchange Management (Overseas Investment) Regulations, 2022.",
+      "reason": "exemptions / applicability"
+    }
+  ],
+  "notes": "Notification No. FEMA 8(R)/2026-RB dated January 6, 2026; supersedes FEMA 8/2000-RB. WebFetch reported a stored copy retrieved 2026-12-26. Text obtained in segments under 125 characters and joined in order (spacing may differ). The document has no chapters, so 'chapter' is null; 'para' holds the regulation number and 'clause' the sub-regulation / item as printed. Duty bearers here are any persons resident in India who are parties to a guarantee (surety, principal debtor, creditor), and authorised dealer banks for regulation 7(4). For a bank using RBI Simplify, a bank may be any of these roles. Regulations 5 and 6 are framed as permissions ('may act', 'may arrange or obtain') subject to conditions; the conditions are labelled as prohibition-type duties because acting outside them breaches regulation 3. Regulation 7(1) is split into three duties (one per reporter); regulation 7(2) into three reporting events (issuance, change, invocation). Regulation 8(1) is permissive ('may do such reporting along with Late Submission Fee'); included as a duty because it is the only way to regularise delayed reporting (penalty-linked). The fee formula in 8(2) is recorded under its conditions. Reviewer may prefer to treat 8(1) as notDuty."
+}

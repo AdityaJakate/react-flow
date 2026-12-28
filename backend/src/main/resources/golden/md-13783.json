@@ -1,0 +1,772 @@
+{
+  "document": "md-13783",
+  "title": "Reserve Bank of India (Rural Co-operative Banks - Concentration Risk Management) Directions, 2026",
+  "sourceUrl": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13783&Mode=0",
+  "fetchedAt": "2026-12-28",
+  "labelledBy": "Compliance expert agent (AI), not a person",
+  "complete": true,
+  "gaps": [],
+  "duties": [
+    {
+      "id": "g1",
+      "chapter": "II",
+      "para": "4",
+      "clause": null,
+      "sentence": "A RCB shall put in place a comprehensive Board-approved policy, which shall include inter-alia the aspects specified below:",
+      "mustDo": "Put in place a Board-approved concentration risk / exposure policy",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "board_approval",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "inter-alia"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g2",
+      "chapter": "II",
+      "para": "5",
+      "clause": "(1)",
+      "sentence": "Borrowers of a RCB shall be broadly classified into two segments, viz., (i) Core, and (ii) Non-core.",
+      "mustDo": "Classify borrowers into core and non-core segments",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g3",
+      "chapter": "II",
+      "para": "6",
+      "clause": "(1)",
+      "sentence": "Exposure of a StCB to a CCB and vice versa, and exposure of a RCB to a PACS shall be subject to the lending bank’s Board approved policy.",
+      "mustDo": "Govern StCB-CCB and PACS exposures by Board-approved policy",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "policy",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g4",
+      "chapter": "II",
+      "para": "6",
+      "clause": "(1)",
+      "sentence": "Provided that the borrowing PACS’ total indebtedness shall not exceed 20 times of its share capital and reserves net of its accumulated losses as on March 31 of the preceding financial year, or any such limit prescribed in the respective State Co-operative Societies Act, whichever is lower.",
+      "mustDo": "Keep PACS total indebtedness within 20 times its net owned funds",
+      "bearer": "entity",
+      "due": "as on March 31 of the preceding financial year",
+      "dutyType": "prohibition",
+      "conditions": [
+        "Provided that, the proviso to paragraph 6(1) shall be applicable from April 1, 2028."
+      ],
+      "meaningWords": [
+        "shall not exceed",
+        "20 times",
+        "whichever is lower"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g5",
+      "chapter": "II",
+      "para": "6",
+      "clause": "(2)",
+      "sentence": "Exposure of a RCB to a Co-operative Society (other than PACS and Housing Co-operative Societies) with more than 50 members shall not exceed 20 per cent of its Tier 1 Capital OR the absolute ceilings as prescribed in paragraph 6(4), whichever is higher.",
+      "mustDo": "Cap exposure to co-op society (>50 members) at limit",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [
+        "other than PACS and Housing Co-operative Societies",
+        "with more than 50 members"
+      ],
+      "meaningWords": [
+        "shall not exceed",
+        "20 per cent",
+        "whichever is higher",
+        "more than"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g6",
+      "chapter": "II",
+      "para": "6",
+      "clause": "(3)",
+      "sentence": "Fund based and non-fund-based credit facilities, which are fully secured by liquid securities with sufficient margin and pledged with the RCB extending such facility, shall not be reckoned for computing the above exposure limits.",
+      "mustDo": "Exclude liquid-security-backed facilities from core exposure limits",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [
+        "fully secured by liquid securities with sufficient margin and pledged with the RCB extending such facility"
+      ],
+      "meaningWords": [
+        "shall not be reckoned",
+        "fully"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g7",
+      "chapter": "II",
+      "para": "6",
+      "clause": "(4)",
+      "sentence": "Exposure of a RCB to an individual for agricultural activities shall be subject to the following absolute ceilings:",
+      "mustDo": "Cap individual agricultural exposure at deposit-size ceilings",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [
+        ">₹10,000 | ₹3 crore",
+        "> ₹1,000 - ₹10,000 | ₹2 crore",
+        "> ₹100 - ₹1,000 | ₹1.4 crore",
+        "≤₹100 | ₹60 lakh"
+      ],
+      "meaningWords": [
+        "shall",
+        "absolute ceilings"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g8",
+      "chapter": "II",
+      "para": "7",
+      "clause": "(1)",
+      "sentence": "Aggregate credit exposure of a RCB to the non-core segment shall not exceed 40% of its total loans and advances.",
+      "mustDo": "Keep non-core exposure within 40% of total loans",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not exceed",
+        "40%"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g9",
+      "chapter": "II",
+      "para": "7",
+      "clause": "(2)",
+      "sentence": "Exposures of a RCB to a single individual for housing purposes shall not exceed the absolute ceilings prescribed under paragraph 6(4) of these Directions.",
+      "mustDo": "Cap individual housing exposure at para 6(4) ceilings",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not exceed"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g10",
+      "chapter": "II",
+      "para": "7",
+      "clause": "(3)",
+      "sentence": "Exposures of a RCB to a single individual for non-housing and non-agricultural purposes shall not exceed the absolute ceilings prescribed under paragraph 6(4) of these Directions OR 20% of the bank’s Tier 1 capital, whichever is lower.",
+      "mustDo": "Cap individual non-housing non-agri exposure, lower of two limits",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not exceed",
+        "20%",
+        "whichever is lower"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g11",
+      "chapter": "II",
+      "para": "7",
+      "clause": "(4)",
+      "sentence": "Exposures to a non-individual single counterparty (excluding Co-operative Housing Societies), who is not engaged in agricultural or rural development activities, shall not exceed the absolute ceilings prescribed under paragraph 6(4) of these Directions OR 20% of the bank’s Tier 1 capital, whichever is lower.",
+      "mustDo": "Cap non-agri non-individual counterparty exposure, lower of two limits",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [
+        "excluding Co-operative Housing Societies",
+        "who is not engaged in agricultural or rural development activities"
+      ],
+      "meaningWords": [
+        "shall not exceed",
+        "20%",
+        "whichever is lower",
+        "not engaged"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g12",
+      "chapter": "II",
+      "para": "7",
+      "clause": "(5)",
+      "sentence": "Exposures to a non-individual single counterparty, who is engaged in agricultural or rural development activities, shall not exceed the absolute ceilings prescribed under paragraph 6(4) of these Directions OR 20% of the bank’s Tier 1 capital, whichever is higher.",
+      "mustDo": "Cap agri/rural non-individual counterparty exposure, higher of two limits",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [
+        "who is engaged in agricultural or rural development activities"
+      ],
+      "meaningWords": [
+        "shall not exceed",
+        "20%",
+        "whichever is higher"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g13",
+      "chapter": "II",
+      "para": "7",
+      "clause": "(6)",
+      "sentence": "Exposures to a Housing Co-operative Society shall not exceed the absolute ceilings prescribed under paragraph 6(4) of these Directions OR 20% of the bank’s Tier 1 capital, whichever is higher.",
+      "mustDo": "Cap Housing Co-operative Society exposure, higher of two limits",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not exceed",
+        "20%",
+        "whichever is higher"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g14",
+      "chapter": "II",
+      "para": "7",
+      "clause": "(7)",
+      "sentence": "The sum of all exposures of a RCB to a group of counterparties shall not be higher than 25 per cent of its Tier 1 capital.",
+      "mustDo": "Keep group-of-counterparties exposure within 25% of Tier 1",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not be higher than",
+        "25 per cent"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g15",
+      "chapter": "II",
+      "para": "8",
+      "clause": "(1)",
+      "sentence": "A RCB, with the approval of Board, shall identify and specify various sectors and sub-sectors to which it may take exposures as per its business model.",
+      "mustDo": "Identify exposure sectors and sub-sectors with Board approval",
+      "bearer": "board",
+      "due": null,
+      "dutyType": "board_approval",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "with the approval of Board"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g16",
+      "chapter": "II",
+      "para": "8",
+      "clause": "(2)",
+      "sentence": "A RCB, with the approval of its Board, shall fix internal limits for their aggregate exposure to specific sectors and sub-sectors, if any, to contain the sectoral concentration concerns.",
+      "mustDo": "Fix Board-approved internal sectoral exposure limits",
+      "bearer": "board",
+      "due": null,
+      "dutyType": "board_approval",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "with the approval of its Board"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g17",
+      "chapter": "II",
+      "para": "8",
+      "clause": "(2)",
+      "sentence": "These sectoral limits shall be fixed based on the RCB's assessment of sectoral performance and associated risk perceptions.",
+      "mustDo": "Base sectoral limits on sector performance and risk assessment",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g18",
+      "chapter": "II",
+      "para": "8",
+      "clause": "(2)",
+      "sentence": "These sectoral limits shall be reviewed periodically as decided by Board.",
+      "mustDo": "Review sectoral limits periodically as Board decides",
+      "bearer": "entity",
+      "due": "periodically as decided by Board",
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "periodically"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g19",
+      "chapter": "II",
+      "para": "8",
+      "clause": "(3)",
+      "sentence": "The sectoral exposure limits as decided by Board shall be applicable across the borrower segments.",
+      "mustDo": "Apply Board sectoral limits across all borrower segments",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [
+        "Provided that the credit exposure towards real estate sector and prudential limits on unsecured advances shall be subject to the ceilings prescribed in sub-paragraph 8(4) and 8(5) below."
+      ],
+      "meaningWords": [
+        "shall",
+        "across"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g20",
+      "chapter": "II",
+      "para": "8",
+      "clause": "(4)",
+      "sentence": "The aggregate credit exposure of a RCB to real estate sector shall not exceed 15 per cent of its total loans and advances.",
+      "mustDo": "Keep real estate exposure within 15% of total loans",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not exceed",
+        "15 per cent"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g21",
+      "chapter": "II",
+      "para": "8",
+      "clause": "(4)",
+      "sentence": "However, such staff loans shall adhere to borrower level limits prescribed under paragraph 6(4) of these Directions.",
+      "mustDo": "Keep excluded staff housing loans within para 6(4) limits",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall adhere"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g22",
+      "chapter": "II",
+      "para": "8",
+      "clause": "(5)(i)",
+      "sentence": "The aggregate unsecured advances granted by a RCB shall not exceed 15 per cent of its total loans and advances.",
+      "mustDo": "Keep unsecured advances within 15% of total loans",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not exceed",
+        "15 per cent"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g23",
+      "chapter": "II",
+      "para": "8",
+      "clause": "(5)(i)",
+      "sentence": "However, they shall adhere to the borrower level limits mentioned under sub-paragraph 8 (5) (ii) below.",
+      "mustDo": "Keep staff loans within individual unsecured borrower limits",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall adhere"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g24",
+      "chapter": "II",
+      "para": "8",
+      "clause": "(5)(ii)",
+      "sentence": "The limits on unsecured advances to an individual single borrower, within the above aggregate limit, shall be as under:",
+      "mustDo": "Cap unsecured advance per individual at deposit-size limits",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [
+        ">₹1,000 | ₹10 lakh",
+        ">₹100 - ₹1,000 | ₹7.5 lakh",
+        "≤₹100 | ₹5 lakh"
+      ],
+      "meaningWords": [
+        "shall",
+        "within"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g25",
+      "chapter": "II",
+      "para": "8",
+      "clause": "(5)(iii)",
+      "sentence": "In case a RCB breaches the limit specified in sub-paragraph 8 (5) (i) due to changes in the security coverage of an existing loan, such RCB shall not take any fresh unsecured credit exposure till the unsecured advances fall below the regulatory limit.",
+      "mustDo": "No fresh unsecured exposure while above the 15% limit",
+      "bearer": "entity",
+      "due": "till the unsecured advances fall below the regulatory limit",
+      "dutyType": "prohibition",
+      "conditions": [
+        "In case a RCB breaches the limit specified in sub-paragraph 8 (5) (i) due to changes in the security coverage of an existing loan"
+      ],
+      "meaningWords": [
+        "shall not",
+        "any fresh",
+        "till",
+        "below"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g26",
+      "chapter": "II",
+      "para": "9",
+      "clause": "(1)(i)",
+      "sentence": "No fresh limits shall be sanctioned to such borrowers till the exposures are brought within the specified exposure ceilings.",
+      "mustDo": "No fresh limits to borrowers in breach until within ceilings",
+      "bearer": "entity",
+      "due": "till the exposures are brought within the specified exposure ceilings",
+      "dutyType": "prohibition",
+      "conditions": [
+        "Exposures which are in breach of the limits specified in these Directions as on April 1, 2027"
+      ],
+      "meaningWords": [
+        "No",
+        "shall",
+        "till"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g27",
+      "chapter": "II",
+      "para": "9",
+      "clause": "(1)(iii)",
+      "sentence": "However, such limits may be rationalised with a view to meet the prescribed exposure limit in a time bound manner, which shall not in any case exceed three years from the date of applicability of these Directions, in consultation with the borrower.",
+      "mustDo": "Rationalise breaching cash-credit limits within three years",
+      "bearer": "entity",
+      "due": "which shall not in any case exceed three years from the date of applicability of these Directions",
+      "dutyType": "process",
+      "conditions": [
+        "in consultation with the borrower"
+      ],
+      "meaningWords": [
+        "may",
+        "shall not in any case exceed"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g28",
+      "chapter": "II",
+      "para": "9",
+      "clause": "(1)(iv)",
+      "sentence": "The RCB shall document a time bound plan with quarterly targets to comply with the exposure limits.",
+      "mustDo": "Document time-bound plan with quarterly targets to meet limits",
+      "bearer": "entity",
+      "due": "time bound plan with quarterly targets",
+      "dutyType": "records",
+      "conditions": [
+        "Exposures which are in breach of the limits specified in these Directions as on April 1, 2027"
+      ],
+      "meaningWords": [
+        "shall",
+        "quarterly"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g29",
+      "chapter": "II",
+      "para": "10",
+      "clause": "(1)",
+      "sentence": "The deposits maintained by a RCB with any single bank shall not exceed 5 per cent of its total deposits as on March 31 of preceding financial year.",
+      "mustDo": "Keep deposits with any single bank within 5% of deposits",
+      "bearer": "entity",
+      "due": "as on March 31 of preceding financial year",
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not exceed",
+        "5 per cent",
+        "any single"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g30",
+      "chapter": "II",
+      "para": "10",
+      "clause": "(3)",
+      "sentence": "However, the RCB shall not increase its deposits with such bank till the above limits are complied with.",
+      "mustDo": "Do not increase over-limit inter-bank deposits until compliant",
+      "bearer": "entity",
+      "due": "till the above limits are complied with",
+      "dutyType": "prohibition",
+      "conditions": [
+        "In case inter-bank deposits of a RCB with any bank exceeds the limits specified in sub-paragraph (1) above as on April 1, 2027"
+      ],
+      "meaningWords": [
+        "shall not increase",
+        "till"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g31",
+      "chapter": "I",
+      "para": "3",
+      "clause": "(1)(x)",
+      "sentence": "The realisable value of security shall be estimated on a realistic basis.",
+      "mustDo": "Estimate realisable value of security realistically",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "realistic"
+      ],
+      "risk": "normal"
+    }
+  ],
+  "notDuties": [
+    {
+      "chapter": null,
+      "para": "Introduction",
+      "sentence": "In exercise of the powers conferred by Sections 21 and 35A read with Section 56 of the Banking Regulation Act, 1949, and all other provisions / laws enabling the Reserve Bank of India (RBI) in this regard, RBI being satisfied that it is necessary and expedient in the public interest so to do, hereby, issues the Directions hereinafter specified.",
+      "reason": "RBI's own power (unnumbered Introduction)"
+    },
+    {
+      "chapter": "I",
+      "para": "1",
+      "sentence": "These Directions shall be called the Reserve Bank of India (Rural Co-operative Banks - Concentration Risk Management) Directions, 2026.",
+      "reason": "short title (1(1))"
+    },
+    {
+      "chapter": "I",
+      "para": "1",
+      "sentence": "These Directions shall come into effect on April 1, 2027.",
+      "reason": "commencement (1(2))"
+    },
+    {
+      "chapter": "I",
+      "para": "1",
+      "sentence": "Provided that, the proviso to paragraph 6(1) shall be applicable from April 1, 2028.",
+      "reason": "commencement (1(2)); used as a condition on the 6(1) proviso duty"
+    },
+    {
+      "chapter": "I",
+      "para": "2",
+      "sentence": "These Directions shall be applicable to Rural Co-operative Banks (hereinafter collectively referred to as 'RCBs' and individually as 'RCB').",
+      "reason": "applicability"
+    },
+    {
+      "chapter": "I",
+      "para": "2",
+      "sentence": "In this context, rural co-operative banks shall mean State Co-operative Banks (StCBs) and Central Co-operative Banks (CCBs), as defined in the National Bank for Agriculture and Rural Development Act, 1981.",
+      "reason": "definition"
+    },
+    {
+      "chapter": "I",
+      "para": "3",
+      "sentence": "In these Directions, unless the context states otherwise, the terms herein shall bear the meaning assigned to them in the ensuing paragraphs.",
+      "reason": "definitions (3(1) lead-in)"
+    },
+    {
+      "chapter": "I",
+      "para": "3",
+      "sentence": "“Credit Exposure” shall comprise of higher of sanctioned limit or outstanding amount of funded and non-funded credit facilities and underwriting and similar commitments.",
+      "reason": "definition (3(1)(iii))"
+    },
+    {
+      "chapter": "I",
+      "para": "3",
+      "sentence": "Further, in case of fully drawn term loans, where there is no scope of re-drawal of any portion of the sanctioned limit, a RCB may reckon the outstanding for arriving at credit exposure limit.",
+      "reason": "definition, permissive (placement in 3(1)(iii) inferred)"
+    },
+    {
+      "chapter": "I",
+      "para": "3",
+      "sentence": "In respect of non-funded credit limit, 100 per cent of such limit or outstanding, whichever is higher, shall be taken into account for the purpose.",
+      "reason": "definition / computation rule (placement in 3(1)(iii) inferred); see notes"
+    },
+    {
+      "chapter": "I",
+      "para": "3",
+      "sentence": "“Group of counterparties” shall mean counterparties belonging to a group as specified by the internal policies of a RCB.",
+      "reason": "definition (3(1)(v))"
+    },
+    {
+      "chapter": "I",
+      "para": "3",
+      "sentence": "Entities having one or more of the following attributes (non-exhaustive list) may be considered as part of a group:",
+      "reason": "definition, illustrative list (3(1)(v) Explanation)"
+    },
+    {
+      "chapter": "I",
+      "para": "3",
+      "sentence": "However, co-operative societies shall be exempted from being reckoned as groups of counterparties.",
+      "reason": "definition / exemption (placement in 3(1)(v) inferred)"
+    },
+    {
+      "chapter": "I",
+      "para": "3",
+      "sentence": "“Tier 1 Capital” as on March 31 of the preceding financial year shall be reckoned for the purpose of fixing the exposure limits.",
+      "reason": "definition (3(1)(ix))"
+    },
+    {
+      "chapter": "I",
+      "para": "3",
+      "sentence": "then ₹3 lakh of the loan shall be reckoned as unsecured.",
+      "reason": "example (3(1)(x) Illustration)"
+    },
+    {
+      "chapter": "I",
+      "para": "3",
+      "sentence": "Clean overdrafts; loans against personal guarantee; clean bills purchased or discounted; cheques purchased; and drawals allowed against cheques sent for collection shall be treated as unsecured advances.",
+      "reason": "definition (3(1)(x) Explanation 2)"
+    },
+    {
+      "chapter": "I",
+      "para": "3",
+      "sentence": "Unsecured advances shall exclude the following:",
+      "reason": "definition (3(1)(x) Explanation 3)"
+    },
+    {
+      "chapter": "I",
+      "para": "3",
+      "sentence": "All other expressions unless defined herein shall have the same meaning as have been assigned to them under the Banking Regulation Act, 1949 or the Reserve Bank of India Act, 1934 or any statutory modification or re-enactment thereto or as used in commercial parlance, as the case may be.",
+      "reason": "definitions (3(2))"
+    },
+    {
+      "chapter": "I",
+      "para": "3",
+      "sentence": "All references to Loans and Advances and Deposits as a parameter for exposure limits shall be read as Loans and Advances and Deposits, as the case may be, as per the audited balance sheet of the RCB as on March 31st of the preceding financial year.",
+      "reason": "interpretation (3(3))"
+    },
+    {
+      "chapter": "II",
+      "para": "5",
+      "sentence": "Core segment shall consist of StCBs, CCBs, Primary Agricultural Credit Society (PACS), all Co-operative Societies (excluding Housing Co-operative Societies) with more than 50 members, and individuals for agricultural activities.",
+      "reason": "definition of segment (5(2))"
+    },
+    {
+      "chapter": "II",
+      "para": "5",
+      "sentence": "Non-core segment shall consist of individuals for housing and non-agricultural activities, Co-operative Societies (excluding Housing Co-operative Societies) with 50 or less members, all Co-operative Housing Societies irrespective of the number of members, and all other non-individual borrowers.",
+      "reason": "definition of segment (5(3))"
+    },
+    {
+      "chapter": "II",
+      "para": "5",
+      "sentence": "Food credit extended through food credit consortium shall not fall under any of the above segments and will be outside the purview of prudential exposure limits.",
+      "reason": "exemption / scope (5(4))"
+    },
+    {
+      "chapter": "II",
+      "para": "7",
+      "sentence": "A RCB may prescribe a lower limit within the above exposure limits in its Board approved policy.",
+      "reason": "permissive ('may'), 7(8)"
+    },
+    {
+      "chapter": "II",
+      "para": "7",
+      "sentence": "Fund based and non-fund-based credit facilities, which are fully secured by liquid securities with sufficient margin and pledged with the RCB extending such facility, may not be reckoned for computing the exposure limits.",
+      "reason": "permissive ('may'), 7(9)"
+    },
+    {
+      "chapter": "II",
+      "para": "8",
+      "sentence": "Such sectors may be specified on the basis of considerations such as segments of economy, homogenous borrower groups, homogenous economic activity, etc.",
+      "reason": "examples, permissive (8(1))"
+    },
+    {
+      "chapter": "II",
+      "para": "8",
+      "sentence": "Provided that housing loans extended by a RCB to its own staff, which are fully covered by superannuation benefits and mortgage of flat / house, may be excluded while calculating aggregate credit exposure to real estate sector.",
+      "reason": "permissive ('may'), 8(4) proviso"
+    },
+    {
+      "chapter": "II",
+      "para": "8",
+      "sentence": "Provided that staff loans may be excluded from aggregate limit on unsecured advances.",
+      "reason": "permissive ('may'), 8(5)(i) proviso"
+    },
+    {
+      "chapter": "II",
+      "para": "9",
+      "sentence": "Notwithstanding sub-paragraph 9 (1) (i) above, outstanding term loans and non-fund-based facilities in respect of such borrowers may run-off till maturity as per the originally sanctioned terms and conditions / repayment schedule.",
+      "reason": "permissive ('may'), 9(1)(ii)"
+    },
+    {
+      "chapter": "II",
+      "para": "9",
+      "sentence": "Limits on cash credit or revolving facilities of similar nature already sanctioned, may be allowed to be utilised.",
+      "reason": "permissive ('may'), 9(1)(iii)"
+    },
+    {
+      "chapter": "II",
+      "para": "10",
+      "sentence": "Provided that the deposits maintained by a central co-operative bank with the state co-operative bank of the State concerned may be excluded from the above limits.",
+      "reason": "permissive ('may'), 10(1) proviso"
+    },
+    {
+      "chapter": "II",
+      "para": "10",
+      "sentence": "A RCB may prescribe a lower limit within the above limits in its Board approved policy.",
+      "reason": "permissive ('may'), 10(2)"
+    },
+    {
+      "chapter": "II",
+      "para": "10",
+      "sentence": "In case inter-bank deposits of a RCB with any bank exceeds the limits specified in sub-paragraph (1) above as on April 1, 2027, such deposits shall be allowed to continue till maturity.",
+      "reason": "relief / transition permission (10(3))"
+    }
+  ],
+  "notes": "RBI/2026-27/328, DOR.CRE.REC.No.273/07-03-006/2026-27 dated December 10, 2026. Effective April 1, 2027; the proviso to para 6(1) applies from April 1, 2028 (para 1(2)). WebFetch answered from a stored copy retrieved 2026-12-16 03:21 UTC. All numbered paragraphs were obtained as consecutive verbatim pieces (under 125 characters each) and joined; they were not character-checked against the PDF, so a reviewer should spot-check. The PDF was not opened. No annex, repeal or interpretation paragraph is on the page. Para numbering: the page uses '4', '6(1)', '8(5)(ii)' etc.; here para holds the top number and clause the sub-paragraph. Judgement calls: 5(1) (classify borrowers into core/non-core) kept as a duty; 5(2)/(3) segment contents are definitions. 6(3) 'shall not be reckoned' kept as a duty (computation rule the bank must apply), while 7(9) 'may not be reckoned' is permissive and a notDuty. 3(1)(x) Explanation 1 ('realisable value of security shall be estimated on a realistic basis') kept as a duty although it sits in a definition. 9(1)(iii) 'may be rationalised ... which shall not in any case exceed three years' kept as a duty because of the mandatory three-year cap. Some definition sentences in notDuties (refinance loans, fully drawn term loans, non-funded limits at 100 per cent, co-operative societies exempt from groups, Tier 1 capital) were returned without their sub-definition label; their placement in 3(1)(iii), (v) and (ix) is inferred."
+}

@@ -1,0 +1,204 @@
+{
+  "note" : "Scores of the migrated register (every Flyway migration and the seed pack, no re-anchor run) against the hand-checked set, from the first run of GoldenScoreIntegrationTest. The set was labelled by an AI compliance agent, not a person. The test fails when an overall measure falls more than 3 points below this. Delete this file and run the test to record a new baseline.",
+  "recordedOn" : "2026-12-28",
+  "promptVersion" : "8",
+  "overall" : {
+    "recall" : 18.2,
+    "precision" : 90.2,
+    "spanExact" : 66.5,
+    "meaningKept" : 83.1,
+    "dueAgreement" : 6.3,
+    "citationAccuracy" : 99.5
+  },
+  "overallComplete" : {
+    "recall" : 26.7,
+    "precision" : 92.3,
+    "spanExact" : 79.4,
+    "meaningKept" : 82.3,
+    "dueAgreement" : 2.3,
+    "citationAccuracy" : 100.0
+  },
+  "documents" : {
+    "md-12932" : {
+      "complete" : true,
+      "fragments" : 0,
+      "goldDuties" : 74,
+      "storedDuties" : 10,
+      "matched" : 10,
+      "scores" : {
+        "recall" : 13.5,
+        "precision" : 100.0,
+        "spanExact" : 50.0,
+        "meaningKept" : 90.0,
+        "dueAgreement" : 0.0,
+        "citationAccuracy" : 100.0
+      }
+    },
+    "md-12939" : {
+      "complete" : false,
+      "fragments" : 14,
+      "goldDuties" : 245,
+      "storedDuties" : 23,
+      "matched" : 12,
+      "scores" : {
+        "recall" : 4.9,
+        "precision" : 52.2,
+        "spanExact" : 41.7,
+        "meaningKept" : 81.8,
+        "dueAgreement" : 50.0,
+        "citationAccuracy" : 100.0
+      }
+    },
+    "md-12957" : {
+      "complete" : false,
+      "fragments" : 35,
+      "goldDuties" : 219,
+      "storedDuties" : 26,
+      "matched" : 26,
+      "scores" : {
+        "recall" : 11.9,
+        "precision" : 100.0,
+        "spanExact" : 42.3,
+        "meaningKept" : 76.0,
+        "dueAgreement" : 0.0,
+        "citationAccuracy" : 100.0
+      }
+    },
+    "md-13012" : {
+      "complete" : true,
+      "fragments" : 0,
+      "goldDuties" : 178,
+      "storedDuties" : 27,
+      "matched" : 27,
+      "scores" : {
+        "recall" : 15.2,
+        "precision" : 100.0,
+        "spanExact" : 74.1,
+        "meaningKept" : 59.3,
+        "dueAgreement" : 11.1,
+        "citationAccuracy" : 100.0
+      }
+    },
+    "md-13629" : {
+      "complete" : true,
+      "fragments" : 0,
+      "goldDuties" : 61,
+      "storedDuties" : 15,
+      "matched" : 14,
+      "scores" : {
+        "recall" : 23.0,
+        "precision" : 93.3,
+        "spanExact" : 85.7,
+        "meaningKept" : 78.6,
+        "dueAgreement" : 0.0,
+        "citationAccuracy" : 100.0
+      }
+    },
+    "md-13641" : {
+      "complete" : true,
+      "fragments" : 0,
+      "goldDuties" : 96,
+      "storedDuties" : 36,
+      "matched" : 33,
+      "scores" : {
+        "recall" : 34.4,
+        "precision" : 91.7,
+        "spanExact" : 84.8,
+        "meaningKept" : 93.9,
+        "dueAgreement" : 0.0,
+        "citationAccuracy" : 100.0
+      }
+    },
+    "md-13644" : {
+      "complete" : true,
+      "fragments" : 0,
+      "goldDuties" : 32,
+      "storedDuties" : 18,
+      "matched" : 17,
+      "scores" : {
+        "recall" : 53.1,
+        "precision" : 94.4,
+        "spanExact" : 82.4,
+        "meaningKept" : 100.0,
+        "dueAgreement" : 0.0,
+        "citationAccuracy" : 100.0
+      }
+    },
+    "md-13783" : {
+      "complete" : true,
+      "fragments" : 0,
+      "goldDuties" : 31,
+      "storedDuties" : 17,
+      "matched" : 17,
+      "scores" : {
+        "recall" : 54.8,
+        "precision" : 100.0,
+        "spanExact" : 94.1,
+        "meaningKept" : 82.4,
+        "dueAgreement" : 0.0,
+        "citationAccuracy" : 100.0
+      }
+    },
+    "nt-13196" : {
+      "complete" : true,
+      "fragments" : 1,
+      "goldDuties" : 12,
+      "storedDuties" : 10,
+      "matched" : 6,
+      "scores" : {
+        "recall" : 50.0,
+        "precision" : 60.0,
+        "spanExact" : 66.7,
+        "meaningKept" : 66.7,
+        "dueAgreement" : 0.0,
+        "citationAccuracy" : 100.0
+      }
+    },
+    "nt-13269" : {
+      "complete" : false,
+      "fragments" : 0,
+      "goldDuties" : 13,
+      "storedDuties" : 7,
+      "matched" : 6,
+      "scores" : {
+        "recall" : 46.2,
+        "precision" : 85.7,
+        "spanExact" : 33.3,
+        "meaningKept" : 66.7,
+        "dueAgreement" : 0.0,
+        "citationAccuracy" : 100.0
+      }
+    },
+    "nt-13309" : {
+      "complete" : true,
+      "fragments" : 0,
+      "goldDuties" : 7,
+      "storedDuties" : 9,
+      "matched" : 7,
+      "scores" : {
+        "recall" : 100.0,
+        "precision" : 77.8,
+        "spanExact" : 71.4,
+        "meaningKept" : 85.7,
+        "dueAgreement" : 0.0,
+        "citationAccuracy" : 100.0
+      }
+    },
+    "ufs" : {
+      "complete" : false,
+      "fragments" : 21,
+      "goldDuties" : 197,
+      "storedDuties" : 37,
+      "matched" : 37,
+      "scores" : {
+        "recall" : 18.8,
+        "precision" : 100.0,
+        "spanExact" : 51.4,
+        "meaningKept" : 94.3,
+        "dueAgreement" : 11.1,
+        "citationAccuracy" : 97.3
+      }
+    }
+  },
+  "documentsNotInRegister" : [ ]
+}
