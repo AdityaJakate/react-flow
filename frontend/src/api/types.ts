@@ -78,15 +78,21 @@ export type DueRule = {
 };
 
 /**
+ * SECOND_CHECK_PENDING (phase 2): an editor changed a meaning word, number, date or citation, or rejected a high-risk
+ * duty, and a second editor hasn't checked it yet. Older servers never send it.
  * AUTO_CHECKED: AI wrote it and it passed the rule-based checks (exact sentence, numbers and dates, meaning words, due
  * rule), but no person has read it. Older servers never send it.
  */
-export type SourceKind = 'RBI_TEXT' | 'AI_UNCHECKED' | 'AUTO_CHECKED' | 'REVIEWED' | 'OUR_MAPPING';
+export type SourceKind = 'RBI_TEXT' | 'AI_UNCHECKED' | 'AUTO_CHECKED' | 'REVIEWED' | 'OUR_MAPPING' | 'SECOND_CHECK_PENDING';
 /**
  * Who wrote a piece of text and whether a person has checked it. REVIEWED with no reviewedBy means an editor.
  * `address` (REVIEWED only, newer servers): the clause the editor checked, such as "Para 5.2(b)" or "Ch IV, 2(1)(b)".
  */
-export type SourceTag = { kind: SourceKind; reviewedBy?: string; reviewedAt?: string; address?: string };
+export type SourceTag = {
+  kind: SourceKind; reviewedBy?: string; reviewedAt?: string; address?: string;
+  /** SECOND_CHECK_PENDING only (phase 2): what waits ("edit", "high_risk_accept"…), as the server's SourceTagView sends it. */
+  secondCheckReason?: string;
+};
 
 /**
  * The rule-based checks on one AI duty. Each is true (passed), false (failed) or null (can't check: RBI's text isn't
@@ -142,7 +148,14 @@ export type Obligation = {
   address?: string;
   /** The rule-based checks. Older servers leave it out. */
   checks?: DutyChecks;
+  /** Who must do it (phase 2). Older servers leave it out; missing means the entity. */
+  bearer?: Bearer;
+  /** The document's issue date, the day the duty is in force from, and its first due date (all YYYY-MM-DD, phase 2). */
+  issuedOn?: string; inForceFrom?: string; firstDueOn?: string;
 };
+
+/** Who must do a duty: the regulated entity, RBI, the customer, the auditor, or another body. */
+export type Bearer = 'entity' | 'rbi' | 'customer' | 'auditor' | 'other_body';
 
 export type ApplicabilityFrom = 'inherited' | 'editor';
 
@@ -349,7 +362,25 @@ export type ReviewCoverage = {
   targetPercent?: number; targetBy?: string; note?: string;
 };
 
-export type ErrorReportRequest = { obligationCode: string; message: string; contact?: string };
+/** What a reader says looks wrong (phase 2). */
+export type ReportType = 'date_or_deadline' | 'who_it_covers' | 'meaning_changed' | 'missing_duty' | 'other';
+/** Where a report is, as the reader's tracking page shows it (phase 2). */
+export type ReportProgress = 'received' | 'being_checked' | 'fixed' | 'no_change';
+
+/** `type` is sent to newer servers; older ones ignore it, so `message` always says what is wrong in words too. */
+export type ErrorReportRequest = { obligationCode: string; message: string; contact?: string; type?: ReportType };
+/** POST /api/reports: newer servers answer with a tracking token; older ones send nothing. */
+export type ReportReceipt = { token?: string };
+/** GET /api/reports/{token}: where a report is, with the server's own labels. Never the message or the contact. */
+export type ReportTracking = {
+  type?: ReportType; typeLabel?: string;
+  status: ReportProgress; statusLabel?: string;
+  /** The editor's note to the reader. */
+  statusNote?: string | null;
+  /** Instants. */
+  createdAt?: string; statusChangedAt?: string | null; closedAt?: string | null;
+  obligationCode?: string; obligationTitle?: string; documentCode?: string; documentTitle?: string;
+};
 
 export type CrosswalkSource = 'md_annex' | 'withdrawn_list' | 'editor';
 export type CrosswalkDestination = {

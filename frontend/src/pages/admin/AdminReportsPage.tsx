@@ -4,11 +4,12 @@ import { keepPreviousData, useQuery } from '@tanstack/react-query';
 import { adminApi, type ReportView, type ReportsPage } from '../../api/admin';
 import { fmtDateTime, fmtFromNow } from '../../api/format';
 import {
-  Badge, Button, Card, DataTable, EmptyState, ErrorState, LinkButton, Loading, Segmented, ServerPager, type Column, type IconName,
+  Card, DataTable, EmptyState, ErrorState, LinkButton, Loading, Segmented, ServerPager, type Column, type IconName,
 } from '../../components/ui';
+import { ContactCell, ReportStatusBadge, ReportStatusControl } from '../../features/reports/ReportControls';
 import { reportKeys } from '../../features/reports/reportKeys';
-import { LONG_MESSAGE, isReportsView, reportViewOptions, reportsCountText, reviewLink, type ReportsView } from '../../features/reports/reportsAdmin';
-import { useReportChange } from '../../features/reports/useReports';
+import { LONG_MESSAGE, hasProgress, isReportsView, reportViewOptions, reportsCountText, reviewLink, typeText, type ReportsView } from '../../features/reports/reportsAdmin';
+import { useReportChange, type ReportChange } from '../../features/reports/useReports';
 import { usePageTitle } from '../../hooks/usePageTitle';
 import { useClampPage } from '../../hooks/useClampPage';
 import { useUrlState } from '../../hooks/useUrlState';
@@ -17,7 +18,7 @@ const PAGE_SIZE = 50;
 const NO_COUNTS: ReportsPage['counts'] = { new: 0, done: 0 };
 
 const EMPTY: Record<ReportsView, { icon: IconName; title: string; body?: string }> = {
-  new: { icon: 'check', title: 'No new reports.', body: 'When a reader presses Report an error on a duty, it shows here.' },
+  new: { icon: 'check', title: 'No new reports.', body: 'When a reader presses Looks wrong on a duty, it shows here.' },
   done: { icon: 'flag', title: 'No reports are done yet.' },
   all: { icon: 'flag', title: 'No reader has reported an error yet.' },
 };
@@ -25,7 +26,7 @@ const EMPTY: Record<ReportsView, { icon: IconName; title: string; body?: string 
 const actionId = (r: ReportView) => `report-action-${r.id}`;
 const SWITCH_ID = 'reports-switch';
 
-/** What readers sent with Report an error, newest first, with Mark done and Reopen. */
+/** What readers sent with Looks wrong, newest first: what they picked, the masked contact with Reveal, and the status with a note for the reader. */
 export function AdminReportsPage() {
   usePageTitle('Reports');
   const { get, set } = useUrlState();
@@ -49,9 +50,11 @@ export function AdminReportsPage() {
     const target = next ? `#${actionId(next)} button` : `#${SWITCH_ID} [aria-checked="true"]`;
     setTimeout(() => document.querySelector<HTMLElement>(target)?.focus(), 0);
   });
-  const saving = change.isPending ? change.variables?.id : undefined;
+  const saving = change.isPending ? change.variables?.report.id : undefined;
   const { mutate } = change;
-  const columns = useMemo(() => reportColumns(view, mutate, saving), [view, mutate, saving]);
+  const phase2 = items.some(hasProgress);
+  const typed = items.some((r) => r.type);
+  const columns = useMemo(() => reportColumns({ view, phase2, typed }, mutate, saving), [view, phase2, typed, mutate, saving]);
 
   return (
     <div className="stack">
@@ -66,15 +69,16 @@ export function AdminReportsPage() {
         <Card padded={false}>
           {items.length === 0 ? <EmptyState {...EMPTY[view]}>{EMPTY[view].body}</EmptyState> : <>
             <DataTable rows={items} columns={columns} rowKey={(r) => String(r.id)} pageSize={PAGE_SIZE} caption="Reports from readers"
-                       searchText={(r) => `${r.obligationTitle ?? ''} ${r.documentTitle ?? ''} ${r.message} ${r.contact ?? ''}`}
+                       searchText={(r) => `${r.obligationTitle ?? ''} ${r.documentTitle ?? ''} ${r.message} ${typeText(r) ?? ''}`}
                        searchPlaceholder="Search this page" emptyText="No reports on this page match." />
             <ServerPager page={page} total={q.data!.total} size={PAGE_SIZE} onPage={setPage} />
           </>}
         </Card>
       )}
       <p className="muted small">
-        Readers send these from the Report an error button on a duty. Mark a report done once you have checked it and fixed the
-        duty if needed. Done reports stay here, under Done.
+        Readers send these from the Looks wrong button on a duty, and follow them on a tracking page that shows the status and
+        your note, never their contact. Set Fixed or Checked, no change once you have checked the duty. Closed reports stay
+        here, under Done; a reader's contact is deleted 90 days after the report is closed.
       </p>
     </div>
   );
@@ -82,18 +86,24 @@ export function AdminReportsPage() {
 
 const NONE: ReportView[] = [];
 
+type ColumnOptions = { view: ReportsView; phase2: boolean; typed: boolean };
+
 /** `saving`: the report being changed now, whose buttons wait. */
-function reportColumns(view: ReportsView, onChange: (r: ReportView) => void, saving?: number): Column<ReportView>[] {
+function reportColumns({ view, phase2, typed }: ColumnOptions, onChange: (c: ReportChange) => void, saving?: number): Column<ReportView>[] {
   const columns: Column<ReportView>[] = [
     { key: 'duty', header: 'Duty', narrow: 'title', render: (r) => <DutyCell report={r} /> },
+  ];
+  if (typed) columns.push({ key: 'type', header: 'What looks wrong', render: (r) => typeText(r) ?? <span className="muted">Not given</span> });
+  columns.push(
     { key: 'message', header: 'Message', narrow: 'full', render: (r) => <MessageCell message={r.message} /> },
-    { key: 'from', header: 'From', render: (r) => r.contact || <span className="muted">Not given</span> },
+    { key: 'from', header: 'From', render: (r) => <ContactCell report={r} /> },
     { key: 'sent', header: 'Sent', width: '130px', sortValue: (r) => r.createdAt,
       render: (r) => <time dateTime={r.createdAt} title={fmtDateTime(r.createdAt)}>{fmtFromNow(r.createdAt)}</time> },
-  ];
-  if (view === 'all') {
-    columns.push({ key: 'status', header: 'Status', width: '90px',
-      render: (r) => (r.status === 'new' ? <Badge tone="amber">New</Badge> : <Badge tone="green">Done</Badge>) });
+  );
+  // Phase 2 statuses differ within New and Done too, so the column always shows; an older server's only in All.
+  if (phase2 || view === 'all') {
+    columns.push({ key: 'status', header: 'Status', width: '150px',
+      render: (r) => <><ReportStatusBadge report={r} />{r.statusNote && <span className="cell-sub">Note: {r.statusNote}</span>}</> });
   }
   columns.push({ key: 'actions', header: 'Actions', hideHeader: true, render: (r) => <ReportActions report={r} onChange={onChange} busy={r.id === saving} /> });
   return columns;
@@ -106,7 +116,7 @@ function DutyCell({ report: r }: { report: ReportView }) {
   const title = dutyTitle(r);
   return (
     <>
-      {title ? <Link to={reviewLink(r)} className="cell-title">{title}</Link> : <span className="cell-title">Duty no longer exists</span>}
+      {title ? <Link to={reviewLink({ obligationCode: r.obligationCode, reviewed: !!r.reviewed })} className="cell-title">{title}</Link> : <span className="cell-title">Duty no longer exists</span>}
       {r.documentTitle && <span className="cell-sub">{r.documentTitle}</span>}
     </>
   );
@@ -125,14 +135,13 @@ function MessageCell({ message }: { message: string }) {
   );
 }
 
-function ReportActions({ report: r, onChange, busy }: { report: ReportView; onChange: (r: ReportView) => void; busy: boolean }) {
+function ReportActions({ report: r, onChange, busy }: { report: ReportView; onChange: (c: ReportChange) => void; busy: boolean }) {
   const title = dutyTitle(r) ?? 'a duty that no longer exists';
   return (
     <div className="cell-actions" id={actionId(r)}>
-      {r.status === 'new'
-        ? <Button size="sm" icon="check" aria-label={`Mark done: ${title}`} disabled={busy} onClick={() => onChange(r)}>Mark done</Button>
-        : <Button size="sm" variant="ghost" icon="refresh" aria-label={`Reopen: ${title}`} disabled={busy} onClick={() => onChange(r)}>Reopen</Button>}
-      {dutyTitle(r) && <LinkButton size="sm" variant="ghost" to={reviewLink(r)} aria-label={`Open in review: ${title}`}>Open in review</LinkButton>}
+      <ReportStatusControl report={r} onChange={onChange} busy={busy} title={title} />
+      {dutyTitle(r) && <LinkButton size="sm" variant="ghost" to={reviewLink({ obligationCode: r.obligationCode, reviewed: !!r.reviewed })}
+                                   aria-label={`Open in review: ${title}`}>Open in review</LinkButton>}
     </div>
   );
 }

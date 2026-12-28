@@ -2,12 +2,11 @@ import { useEffect } from 'react';
 import { useParams, useSearchParams } from 'react-router-dom';
 import { keepPreviousData, useQuery } from '@tanstack/react-query';
 import { ApiError, api } from '../api/client';
-import { dueRuleOf, fmtDate, lakh } from '../api/format';
+import { fmtDate, lakh } from '../api/format';
 import type { DocumentDetail, Obligation, PenaltyNote } from '../api/types';
 import { AppliesBadge, READER_TABS, RbiButton, TypeBadge } from '../components/DocBits';
 import { MatchCallout } from '../components/AppliesBadge';
 import { CompareTable } from '../components/CompareTable';
-import { DueLabel } from '../components/DueLabel';
 import { ClassifiedBy, DutyTypeBadge, FunctionChips, PenalisedThemeBadge } from '../components/DutyBadges';
 import { readOnText } from '../components/IndependenceLine';
 import { NotInRegisterBanner } from '../components/NotInRegisterBanner';
@@ -19,6 +18,7 @@ import { SupersessionTrail } from '../components/SupersessionTrail';
 import { WhoItCoversLine } from '../components/WhoItCovers';
 import { Badge, Card, EmptyState, ErrorState, Icon, LinkButton, Loading, TabPanel, Tabs, TextButton, useAnnounce } from '../components/ui';
 import { countClick } from '../features/activity/activity';
+import { DutyFacts } from '../features/dutyCard/DutyFacts';
 import { FollowButton } from '../features/following/FollowButton';
 import { useProfile } from '../features/profile/profile';
 import { AsOnAmendments, AsOnBanner } from '../features/reader/AsOnBanner';
@@ -168,31 +168,34 @@ function Obligations({ d }: { d: DocumentDetail }) {
         {ai.unchecked > 0 && <HideUncheckedAiToggle hide={ai.hide} setHide={ai.setHide} />}
       </div>
       {ai.unchecked > 0 && <UncheckedAiNote />}
-      {ai.shown.length === 0 ? <AllHiddenState onShow={show} /> : ai.shown.map((o) => <ObligationCard key={o.code} o={o} />)}
+      {ai.shown.length === 0 ? <AllHiddenState onShow={show} /> : ai.shown.map((o) => <ObligationCard key={o.code} o={o} issuedOn={d.document.issuedOn} />)}
       <HiddenAiCount hidden={ai.hidden} onShow={show} />
       <PrintedWithoutAiNote unchecked={ai.unchecked} />
     </div>
   );
 }
 
-function ObligationCard({ o }: { o: Obligation }) {
+/** The reader's duty card: where it came from, Who / By when / Unless or provided that, the three dates, RBI's words, and Looks wrong. */
+function ObligationCard({ o, issuedOn }: { o: Obligation; issuedOn?: string }) {
   return (
     <Card id={`ob-${o.code}`} className={uncheckedAiClass(o)} title={o.title}>
       <div className="row-meta ob-meta">
         <SourceTag tag={o.sourceTag} />
         <DutyTypeBadge type={o.dutyType} />
         <FunctionChips functions={o.functions} />
-        <DueLabel rule={dueRuleOf(o)} />
         {o.address ? <span>{o.address}</span> : o.para && <span>Para {o.para}</span>}
         <PenalisedThemeBadge show={!!o.penalisedTheme} />
       </div>
       {o.dutyType && <p className="ob-sorted"><ClassifiedBy by={o.classifiedBy} /></p>}
+      <DutyFacts o={o} documentIssuedOn={issuedOn} />
       <WhoItCoversLine from={o.applicabilityFrom} />
       {o.plain && <p>{o.plain}</p>}
       <RbiQuote quote={o.quote} para={o.para} address={o.address} verified={o.quoteTag === 'RBI_TEXT'} />
       {o.steps.length > 0 && <ol>{o.steps.map((s) => <li key={s}>{s}</li>)}</ol>}
-      <DutyFootLine />
-      <ReportErrorToggle obligation={o} />
+      <div className="duty-card-foot">
+        <DutyFootLine />
+        <ReportErrorToggle obligation={o} />
+      </div>
     </Card>
   );
 }

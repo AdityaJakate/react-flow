@@ -14,6 +14,8 @@ import { useDigestAvailability } from '../features/digest/useDigest';
 import { ExportMenu } from '../features/export/ExportMenu';
 import { RegisterFollowRow } from '../features/following/RegisterFollowRow';
 import { RegisterSubnav } from '../features/register/RegisterSubnav';
+import { bearerText, dateChips } from '../features/dutyCard/dutyCard';
+import { LOOKS_WRONG } from '../features/reports/ReportError';
 import { ReportForm } from '../features/reports/ReportForm';
 import { DUE_FILTERS, countLine, useRegisterFilters, type DueFilter } from '../features/register/filters';
 import { useScope, useScopedView } from '../features/scope/scope';
@@ -116,6 +118,7 @@ function ObligationPanel({ o, onClose }: { o?: Obligation; onClose: () => void }
   const para = firstPara(o?.para);
   const asWritten = rule?.text && rule.text !== dueText(rule) ? rule.text : undefined;
   const doc = o && `/documents/${encodeURIComponent(o.documentCode)}`;
+  const chips = o ? dateChips(o) : [];
   const report = useDisclosure();
   const { setOpen } = report;
   // Each duty starts with the form shut.
@@ -125,14 +128,15 @@ function ObligationPanel({ o, onClose }: { o?: Obligation; onClose: () => void }
                actions={o && <>
                  {para && o.quote && <LinkButton to={link(`${doc}?tab=full#para-${encodeURIComponent(para)}`)} variant="primary" icon="docs">Open the paragraph</LinkButton>}
                  <LinkButton to={link(`${doc}?tab=obligations#ob-${encodeURIComponent(o.code)}`)} variant={para && o.quote ? 'secondary' : 'primary'} icon="eye">Open document</LinkButton>
-                 <Button icon="flag" {...report.triggerProps}>Report an error</Button>
+                 <Button variant="danger" icon="flag" {...report.triggerProps}>{LOOKS_WRONG}</Button>
                </>}>
       {o && rule && (
         <dl className="facts">
           <dt>Source</dt><dd><SourceTag tag={o.sourceTag} /></dd>
           <dt>Due</dt><dd><DueLabel rule={rule} />{asWritten && <div className="small muted">Rule as written: {asWritten}</div>}</dd>
           {o.dutyType && <><dt>Duty type</dt><dd className="fact-line"><DutyTypeBadge type={o.dutyType} /><ClassifiedBy by={o.classifiedBy} /></dd></>}
-          <dt>Who</dt><dd>{o.functions?.length ? <FunctionChips functions={o.functions} /> : <span className="muted">No function named</span>}</dd>
+          <dt>Who</dt><dd className="fact-line">{bearerText(o.bearer)}{o.functions?.length ? <FunctionChips functions={o.functions} /> : <span className="muted">No function named</span>}</dd>
+          {chips.length > 0 && <><dt>Dates</dt><dd><ul className="date-chips" aria-label="Dates">{chips.map((c) => <li key={c.key}>{c.text}</li>)}</ul></dd></>}
           {o.penalisedTheme && <><dt>Penalties</dt><dd className="fact-line">
             <PenalisedThemeBadge /><Link to={link(`${doc}?tab=penalties`)}>See penalties on this document</Link></dd></>}
           <dt>From</dt><dd>{o.documentTitle}{o.address ? `, ${o.address}` : o.para ? `, paragraph ${o.para}` : ''}</dd>

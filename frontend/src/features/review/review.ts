@@ -3,7 +3,7 @@ import { countOf, fmtInstant } from '../../api/format';
 import type { SourceTag } from '../../api/types';
 import type { Tone } from '../../components/ui';
 
-type Tagged = Pick<ReviewItem, 'reviewState' | 'reviewedBy' | 'reviewedAt' | 'source'> & Partial<Pick<ReviewItem, 'sourceTag' | 'address'>>;
+type Tagged = Pick<ReviewItem, 'reviewState' | 'reviewedBy' | 'reviewedAt' | 'source'> & Partial<Pick<ReviewItem, 'sourceTag' | 'address' | 'secondCheck'>>;
 
 /**
  * Where the duty's words came from, as the register tags them. An unchecked AI duty is "Passed automatic checks" only
@@ -12,6 +12,11 @@ type Tagged = Pick<ReviewItem, 'reviewState' | 'reviewedBy' | 'reviewedAt' | 'so
 export function reviewSourceTag(item: Tagged): SourceTag {
   // The server sends the kind alone ("AUTO_CHECKED"); an object is read the same way.
   const sent = typeof item.sourceTag === 'string' ? { kind: item.sourceTag } : item.sourceTag;
+  // An editor's change or a high-risk accept that waits for a second editor: the server says so, whatever the state.
+  if (sent?.kind === 'SECOND_CHECK_PENDING' || item.secondCheck?.state === 'pending') {
+    const reason = item.secondCheck?.reason ?? (typeof item.sourceTag === 'object' ? item.sourceTag.secondCheckReason : undefined);
+    return { kind: 'SECOND_CHECK_PENDING', ...(reason ? { secondCheckReason: reason } : {}) };
+  }
   if (item.reviewState === 'reviewed') {
     const address = sent?.kind === 'REVIEWED' && sent.address ? sent.address : item.address;
     return { kind: 'REVIEWED', reviewedBy: item.reviewedBy, reviewedAt: item.reviewedAt, ...(address ? { address } : {}) };

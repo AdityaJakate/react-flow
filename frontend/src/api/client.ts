@@ -1,6 +1,6 @@
 import type {
   CrosswalkResult, DigestAvailability, DigestConfirmResult, DocumentDetail, EntityGroup, ErrorReportRequest, FaqSearchResult, ImpactNote,
-  Meta, PenaltiesResult, Profile, ReturnsResult, ReviewCoverage, SearchHit, SiteChange, View,
+  Meta, PenaltiesResult, Profile, ReportReceipt, ReportTracking, ReturnsResult, ReviewCoverage, SearchHit, SiteChange, View,
 } from './types';
 
 export class ApiError extends Error {
@@ -116,13 +116,19 @@ export const api = {
   impact: (code: string, p?: Profile) => request<ImpactNote>(`/api/documents/${encodeURIComponent(code)}/impact?${profileParam(p)}`),
   search: (q: string) => request<SearchHit[]>(`/api/search?q=${encodeURIComponent(q)}`),
   digest: () => request<DigestAvailability>('/api/digest'),
-  /** 202 with no body for any well-formed request: it never says whether the address is known. */
-  subscribe: (email: string, profile: Profile) =>
-    request<void>('/api/digest/subscribe', { method: 'POST', body: JSON.stringify({ email, profile }) }),
+  /**
+   * 202 with no body for any well-formed request: it never says whether the address is known. `termsVersion`: the
+   * short terms the visitor was shown (newer servers keep it on the subscription; older ones ignore it).
+   */
+  subscribe: (email: string, profile: Profile, termsVersion?: string) =>
+    request<void>('/api/digest/subscribe', { method: 'POST', body: JSON.stringify({ email, profile, ...(termsVersion ? { termsVersion } : {}) }) }),
   confirmDigest: (token: string) => request<DigestConfirmResult>(`/api/digest/confirm?token=${encodeURIComponent(token)}`, { method: 'POST' }),
   stopDigest: (token: string) => request<Record<string, never>>(`/api/digest/unsubscribe?token=${encodeURIComponent(token)}`, { method: 'POST' }),
   reviewCoverage: () => request<ReviewCoverage[]>('/api/review-coverage'),
-  report: (r: ErrorReportRequest) => request<void>('/api/reports', { method: 'POST', body: JSON.stringify(r) }),
+  /** Newer servers answer with a tracking token; older ones with nothing. */
+  report: (r: ErrorReportRequest) => request<ReportReceipt | undefined>('/api/reports', { method: 'POST', body: JSON.stringify(r) }),
+  /** Where a report is, by its tracking token. 404: no such report (or its record is gone). */
+  reportStatus: (token: string) => request<ReportTracking>(`/api/reports/${encodeURIComponent(token)}`),
   crosswalk: (q: string, limit = 50) => request<CrosswalkResult>(`/api/crosswalk?q=${encodeURIComponent(q)}&limit=${limit}`),
   returns: (p?: Profile) => request<ReturnsResult>(`/api/returns?${profileParam(p)}`),
   penalties: (f: PenaltyFilter = {}) => request<PenaltiesResult>(withQuery('/api/penalties', query(f))),

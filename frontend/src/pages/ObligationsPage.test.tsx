@@ -167,7 +167,7 @@ it("shows the register's gate line from GET /api/digest in the Export menu, even
   expect(await within(screen.getByRole('group', { name: 'Export' })).findByText(line)).toHaveClass('banner');
 });
 
-it('says who a duty covers in the panel, and opens Report an error there', async () => {
+it('says who a duty covers in the panel, and opens Looks wrong there', async () => {
   vi.mocked(api.view).mockResolvedValue({ loaded: true, documents: [], penalties: [], events: [],
     obligations: [obligation({ code: 'w', title: 'Covered duty', applicabilityFrom: 'inherited' })] });
   open();
@@ -175,10 +175,10 @@ it('says who a duty covers in the panel, and opens Report an error there', async
   const panel = screen.getByRole('dialog', { name: 'Covered duty' });
   expect(within(panel).getByText('Inherited from the document')).toBeInTheDocument();
   expect(within(panel).getByRole('link', { name: /See why/ })).toHaveAttribute('href', '/documents/md-1');
-  const report = within(panel).getByRole('button', { name: 'Report an error' });
+  const report = within(panel).getByRole('button', { name: 'Looks wrong' });
   fireEvent.click(report);
   expect(report).toHaveAttribute('aria-expanded', 'true');
-  expect(within(panel).getByLabelText("What's wrong")).toHaveFocus();
+  expect(within(panel).getByRole('radio', { name: 'The date or deadline' })).toHaveFocus();
   expect(within(panel).getByText('About: Covered duty')).toBeInTheDocument();
 });
 

@@ -8,6 +8,12 @@ export const reviewKeys = {
   queue: ['review-queue'] as const,
   item: (code: string) => ['review-item', code] as const,
   reports: (code: string) => ['review-reports', code] as const,
+  history: (code: string) => ['review-history', code] as const,
+  secondChecks: ['second-checks'] as const,
+  auditQueue: ['audit-queue'] as const,
+  stats: ['review-stats'] as const,
+  batch: (document: string) => ['batch-accept', document] as const,
+  sentences: (document: string) => ['duty-sentences', document] as const,
 };
 
 /**
@@ -25,6 +31,7 @@ export function useReviewMutation<V>(code: string, save: (v: V) => Promise<unkno
         qc.invalidateQueries({ queryKey: reviewKeys.item(code) }),
         qc.invalidateQueries({ queryKey: reviewKeys.reports(code) }),
         qc.invalidateQueries({ queryKey: reviewKeys.queue }),
+        qc.invalidateQueries({ queryKey: reviewKeys.history(code) }),
         invalidateReports(qc),
       ]);
     },

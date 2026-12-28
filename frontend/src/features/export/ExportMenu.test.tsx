@@ -97,3 +97,18 @@ it("says the file doesn't follow the page's own filters", () => {
   open({ filtered: true });
   expect(screen.getByText('The file holds every duty for this setting, not only the ones these filters show.')).toBeInTheDocument();
 });
+
+it('shows the short terms at the first export only, then just a link to them', async () => {
+  vi.spyOn(api, 'download').mockResolvedValue({ blob: new Blob(['x']) });
+  const first = renderPage(<ExportMenu obligations={rows} />, { path: '/obligations' });
+  fireEvent.click(screen.getByRole('button', { name: 'Export' }));
+  expect(screen.getByText("RBI Simplify is a reading aid. RBI's own text prevails over anything written here.")).toBeInTheDocument();
+  expect(screen.getByRole('link', { name: 'Read the full terms of use' })).toHaveAttribute('href', '/terms');
+  fireEvent.click(screen.getByRole('link', { name: /Excel \(CSV\)/ }));
+  await waitFor(() => expect(screen.getByTestId('live-region')).toHaveTextContent('Excel file downloaded'));
+  first.unmount();
+  renderPage(<ExportMenu obligations={rows} />, { path: '/obligations' });
+  fireEvent.click(screen.getByRole('button', { name: 'Export' }));
+  expect(screen.queryByText(/RBI Simplify is a reading aid/)).not.toBeInTheDocument();
+  expect(screen.getByRole('link', { name: 'terms of use' })).toHaveAttribute('href', '/terms');
+});

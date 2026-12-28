@@ -1,5 +1,8 @@
 import { request } from './client';
-import type { ApplicabilityFrom, ClassifiedBy, DueRule, DutyChecks, DutyFunction, DutyType, GateState, RbiReturn, SourceKind, SourceTag, StatusKind } from './types';
+import type {
+  ApplicabilityFrom, Bearer, ClassifiedBy, DueRule, DutyChecks, DutyFunction, DutyType, GateState, RbiReturn, ReportProgress, ReportType, SourceKind,
+  SourceTag, StatusKind,
+} from './types';
 
 export type EndKind = 'Withdrawn' | 'Superseded' | 'Repealed';
 
@@ -54,11 +57,33 @@ export const adminApi = {
   /** `rule` null: everyone the document covers. The server checks the rule and says what is wrong with it. */
   setApplicability: (code: string, rule: unknown) =>
     request<ReviewItem>(`/api/admin/obligations/${enc(code)}/applicability`, { method: 'PUT', body: JSON.stringify({ rule }) }),
-  reportsFor: (code: string) => request<ErrorReport[]>(`/api/admin/obligations/${enc(code)}/reports`),
+  reportsFor: (code: string) => request<ReportView[]>(`/api/admin/obligations/${enc(code)}/reports`),
   reports: (f: ReportsFilter) =>
     request<ReportsPage>(`/api/admin/reports?${new URLSearchParams({ status: f.status, page: String(f.page ?? 0), size: String(f.size ?? 50) })}`),
-  setReportStatus: (id: number, status: ErrorReport['status']) =>
-    request<ErrorReport>(`/api/admin/reports/${id}`, { method: 'PUT', body: JSON.stringify({ status }) }),
+  /** `note` (phase 2, up to 500 characters) is shown to the reader on their tracking page. */
+  setReportStatus: (id: number, status: ReportState, note?: string) =>
+    request<ReportView>(`/api/admin/reports/${id}`, { method: 'PUT', body: JSON.stringify(note === undefined ? { status } : { status, note }) }),
+  /** The reader's contact in full. The server logs who revealed it. */
+  revealContact: (id: number) => request<RevealedContact>(`/api/admin/reports/${id}/contact/reveal`, { method: 'POST' }),
+  reviewReasons: () => request<ReviewReason[]>('/api/admin/review/reasons'),
+  verdict: (code: string, v: VerdictRequest) =>
+    request<VerdictResult>(`/api/admin/obligations/${enc(code)}/verdict`, { method: 'POST', body: JSON.stringify(v) }),
+  /** A missed duty, written by an editor. */
+  addDuty: (documentCode: string, d: NewDuty) =>
+    request<VerdictResult>(`/api/admin/documents/${enc(documentCode)}/duties`, { method: 'POST', body: JSON.stringify(d) }),
+  history: (code: string) => request<DutyHistory>(`/api/admin/obligations/${enc(code)}/history`),
+  secondChecks: (page = 0, size = 20) => request<SecondChecksPage>(`/api/admin/second-checks?page=${page}&size=${size}`),
+  auditQueue: (page = 0, size = 20) => request<AuditQueuePage>(`/api/admin/audit-queue?page=${page}&size=${size}`),
+  audit: (id: number, v: AuditRequest) => request<AuditResult>(`/api/admin/audit/${id}`, { method: 'POST', body: JSON.stringify(v) }),
+  reviewStats: () => request<ReviewStats>('/api/admin/review-stats'),
+  batchAcceptable: (documentCode: string) => request<BatchAcceptable>(`/api/admin/documents/${enc(documentCode)}/batch-accept`),
+  batchAccept: (documentCode: string, codes: string[]) =>
+    request<BatchAcceptResult>(`/api/admin/documents/${enc(documentCode)}/batch-accept`, { method: 'POST', body: JSON.stringify({ codes }) }),
+  /** The scanner's duty sentences for a document (C2). `state` "open": those still waiting for a decision. */
+  dutySentences: (documentCode: string, state?: 'open') =>
+    request<DutySentencesPage>(`/api/admin/documents/${enc(documentCode)}/duty-sentences${state ? `?state=${state}` : ''}`),
+  setDisposition: (documentCode: string, id: number, d: DispositionRequest) =>
+    request<DutySentence>(`/api/admin/documents/${enc(documentCode)}/duty-sentences/${id}/disposition`, { method: 'POST', body: JSON.stringify(d) }),
   /** Sets when a return is due from RBI's wording; the server reads it with the duties' parser and says what it can't. */
   setReturnDue: (id: number, due: ReturnDueRequest) =>
     request<RbiReturn>(`/api/admin/returns/${id}/due`, { method: 'PUT', body: JSON.stringify(due) }),
@@ -177,6 +202,10 @@ const enc = encodeURIComponent;
 export type ReviewState = 'unchecked' | 'reviewed';
 export type ReviewQueueFilter = {
   state?: ReviewState; entityType?: string; document?: string;
+  /** Phase 2: 'document' lists one document's duties in register order with a progress count (needs `document`). */
+  mode?: 'document';
+  /** Phase 2: 'risk' (the server's default for To check) or 'register'. */
+  order?: 'risk' | 'register';
   /** Only duties with at least one report, new or done. The server filters, so `total` counts these only. */
   withReports?: boolean;
   page?: number; size?: number;
@@ -188,6 +217,8 @@ export function queueParams(f: ReviewQueueFilter): string {
   if (f.entityType) p.set('entityType', f.entityType);
   if (f.document) p.set('document', f.document);
   if (f.withReports) p.set('withReports', 'true');
+  if (f.mode && f.document) p.set('mode', f.mode);
+  if (f.order) p.set('order', f.order);
   return p.toString();
 }
 
@@ -231,28 +262,142 @@ export type ReviewItem = {
    * quote itself, when RBI's text isn't stored and the quote is a whole paragraph).
    */
   quoteAnchor?: 'paragraph' | 'stored_quote';
+  // Phase 2 (C5 to C9). Every field may be missing on an older server.
+  /** Fingerprints of the RBI text and of the AI line the screen shows; the verdict sends `aiLineSha` back. */
+  textSha?: string; aiLineSha?: string;
+  /** Fields an editor changed: a later AI reading never overwrites them. */
+  lockedFields?: LockedField[];
+  secondCheck?: SecondCheck;
+  highRisk?: boolean;
+  riskReasons?: RiskReason[];
+  riskGroup?: 'reports' | 'high_risk' | 'failed_checks' | 'rest';
+  /** The AI checker's latest answer on this duty and its sentence (C9). Never a label. */
+  aiCheck?: AiCheck;
+  retiredAt?: string; retiredReason?: 'rejected' | 'split' | 'merged'; replacedBy?: string[];
+  reopenedReason?: 'second_check_failed' | 'audit_failed' | 'batch_reopened';
+  /** Who must do it (C3, a later server). Missing: the entity. */
+  bearer?: Bearer;
 };
-export type ReviewQueuePage = { items: ReviewItem[]; page: number; size: number; total: number };
+/** One document's progress in document mode: `left` still to check, `done` checked (pending second checks included). */
+export type ReviewProgress = { document: string; total: number; left: number; done: number; pendingSecondCheck?: number };
+export type ReviewQueuePage = { items: ReviewItem[]; page: number; size: number; total: number; progress?: ReviewProgress };
 
-export type ErrorReport = {
-  id: number; obligationCode: string; obligationTitle?: string | null; message: string; contact?: string | null;
-  createdAt: string; status: 'new' | 'done';
+export type LockedField = 'title' | 'plain' | 'due' | 'para' | 'address' | 'dutyType' | 'functions' | 'bearer';
+export type SecondCheck = {
+  state: 'pending';
+  reason?: 'edit' | 'reject' | 'high_risk_accept' | 'high_risk_edit' | 'high_risk_add' | string;
+  /** Who made the change that waits; hidden in the blind audit. */
+  by?: string; at?: string;
+};
+export type RiskReason = { code: string; label: string };
+export type AiCheckVerdict = 'supports' | 'partly' | 'does_not_support';
+export type AiCheck = { verdict: AiCheckVerdict; reason?: string; model?: string; promptVersion?: string; at?: string };
+
+/** Why an editor edited, split, merged or rejected a line (GET /api/admin/review/reasons, or the list built in). */
+export type ReasonCode = 'condition_left_out' | 'wrong_date_or_number' | 'wrong_paragraph' | 'not_entity_duty' | 'withdrawn_rule'
+  | 'two_duties_in_one' | 'wording_unclear' | 'other';
+export type ReviewReason = { code: ReasonCode | string; label: string; needsNote?: boolean };
+
+export type Verdict = 'accept' | 'edit' | 'reject' | 'split' | 'merge' | 'take_back' | 'second_check_pass' | 'second_check_fail';
+/** The fields an edit may change. `functions` alone keeps the type. */
+export type DutyChanges = Partial<{ title: string; plain: string; dueText: string; para: string; address: string; dutyType: DutyType; functions: DutyFunction[]; bearer: Bearer }>;
+export type SplitDuty = { title: string; plain?: string; dueText?: string; para?: string; quote?: string; dutyType?: DutyType; functions?: DutyFunction[] };
+export type VerdictRequest = {
+  verdict: Verdict; reasonCode?: string; note?: string; aiLineSha?: string;
+  changes?: DutyChanges; splitInto?: SplitDuty[]; mergeWith?: string[];
+};
+export type VerdictResult = {
+  code: string; verdict: Verdict | 'add'; reviewId?: number;
+  created: string[]; retired: string[];
+  secondCheck?: 'pending' | null;
+  /** One plain sentence for a toast. */
+  message?: string;
+  item?: ReviewItem;
+};
+export type NewDuty = SplitDuty & { para: string; reasonCode?: string | null; note?: string | null };
+
+/** One row of a duty's review record, newest first. */
+export type HistoryRow = {
+  id: number; verdict: Verdict | 'add' | string; reasonCode?: string; reasonLabel?: string; note?: string;
+  actor?: string; at: string; textSha?: string; aiLineSha?: string;
+  changes?: Record<string, { before?: unknown; after?: unknown }>;
+  relatedCodes?: string[]; batchId?: string | null;
+};
+export type DutyHistory = {
+  code: string; lockedFields?: LockedField[]; secondCheck?: SecondCheck;
+  retiredReason?: 'rejected' | 'split' | 'merged' | null; replacedBy?: string[];
+  items: HistoryRow[]; aiChecks?: AiCheck[];
 };
 
-export type ReportStatus = ErrorReport['status'];
+/** Lines another editor made that wait for your second check. Your own are counted, not listed. */
+export type SecondChecksPage = { items: ReviewItem[]; page: number; size: number; total: number; yours?: number; editors?: number; note?: string | null };
+export type AuditItem = { id: number; sampleKind: 'accepted' | 'high_risk' | 'batch' | string; sampledAt?: string; duty: ReviewItem };
+export type AuditQueuePage = { items: AuditItem[]; page: number; size: number; total: number; hiddenYours?: number; editors?: number; note?: string | null };
+export type AuditRequest = { verdict: 'pass' | 'fail'; reasonCode?: string; note?: string };
+export type AuditResult = { id: number; code: string; verdict: 'pass' | 'fail'; reopened: string[]; batchReopened: boolean; message?: string };
+
+export type DutyTypeStats = {
+  dutyType: DutyType | 'unsorted' | string; accepted: number; audited: number; auditErrors: number; errorRate: number | null;
+  audited30: number; errors30: number; errorRate30: number | null; mode: 'full' | 'sample'; pendingSecondChecks: number; why?: string;
+};
+export type ReviewStats = {
+  editors: number; types: DutyTypeStats[];
+  batch: { enabled: boolean; batchesAccepted: number; audited30: number; errors30: number; errorRate30: number | null; reason?: string | null };
+  openAudits: number;
+  rules: { auditPercent: number; highRiskAuditPercent: number; batchAuditPercent: number; sampleAfterAudited: number;
+           maxErrorRatePercent: number; batchMaxErrorRatePercent: number };
+};
+
+export type BatchAcceptable = { enabled: boolean; reason?: string | null; eligible: string[]; max: number; note?: string };
+export type BatchAcceptResult = { batchId: string; accepted: string[]; sampledForAudit: number; message?: string };
+
+/**
+ * A sentence with duty words (shall, must, should…) that the scanner found in RBI's text (C2), and what an editor
+ * decided: open, added (a new duty), covered (by another duty) or no_duty (with a reason).
+ */
+export type Disposition = 'open' | 'added' | 'covered' | 'no_duty';
+export type DutySentence = {
+  id: number; address?: string; start?: number; end?: number; sentence: string; disposition: Disposition;
+  obligationCode?: string; reasonCode?: string; note?: string;
+  /** Who the sentence's subject is (C3). Not the entity: never counted as missed. */
+  bearer?: Bearer;
+};
+/**
+ * GET .../duty-sentences. The spec names only the items; `matched` and `total` (sentences covered by a duty, and all
+ * sentences with duty words) are read when sent, for the "31 of 40 matched" banner. A bare list is read too.
+ */
+export type DutySentencesPage = { items: DutySentence[]; matched?: number; total?: number };
+export type DispositionRequest = { disposition: Exclude<Disposition, 'open'>; obligationCode?: string; reasonCode?: string; note?: string };
+
+/** The Reports tab's views: open reports ("new": received or being checked), closed ones ("done"), or all. */
+export type ReportStatus = 'new' | 'done';
+/** A report's own status: received, being_checked, fixed or no_change; older servers send new or done. */
+export type ReportState = ReportProgress | ReportStatus;
 export type ReportsFilter = { status: ReportStatus | 'all'; page?: number; size?: number };
 
-/** A reader's report as the Reports tab lists it, with the duty's document. Titles are null when the duty is gone. */
+/** A reader's report as the Reports tab and the review screen list it, with the duty's document. Titles are null when the duty is gone. */
 export type ReportView = {
-  id: number; obligationCode: string; obligationTitle: string | null;
-  documentCode: string | null; documentTitle: string | null;
+  id: number; obligationCode: string; obligationTitle?: string | null;
+  documentCode?: string | null; documentTitle?: string | null;
   /** The duty is reviewed, so the review screen opens it under Reviewed. */
-  reviewed: boolean;
+  reviewed?: boolean;
   message: string;
-  /** The reader's email or phone; null when they left it empty. The server sends every field, null when empty. */
-  contact: string | null; createdAt: string; status: ReportStatus;
+  createdAt: string; status: ReportState;
+  /** Phase 2: what the reader picked, the server's labels, the note the reader sees, and when it last changed or closed. */
+  type?: ReportType; typeLabel?: string; statusLabel?: string; statusNote?: string | null;
+  statusChangedAt?: string | null; closedAt?: string | null;
+  /** Phase 2 (C11): the contact is kept apart and shown masked ("a***@gmail.com"); Reveal reads it (and is logged). */
+  hasContact?: boolean; contactMasked?: string | null; contactDeleteAfter?: string | null;
+  /** Older servers only: the reader's email or phone itself; null when they left it empty. */
+  contact?: string | null;
 };
-export type ReportsPage = { items: ReportView[]; page: number; size: number; total: number; counts: Record<ReportStatus, number> };
+/** The old name of the same row. */
+export type ErrorReport = ReportView;
+/** `new` and `done` always; the four statuses from phase 2 servers. */
+export type ReportCounts = { new: number; done: number; received?: number; beingChecked?: number; fixed?: number; noChange?: number };
+export type ReportsPage = { items: ReportView[]; page: number; size: number; total: number; counts: ReportCounts };
+/** POST /api/admin/reports/{id}/contact/reveal. */
+export type RevealedContact = { contact: string; deleteAfter?: string | null };
 
 /** A plain count of one kind of row, such as { key: 'duties', label: 'duties', count: 45 }. Only non-zero counts are sent. */
 export type DependencyCount = { key: string; label: string; count: number };

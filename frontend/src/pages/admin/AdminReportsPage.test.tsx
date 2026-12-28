@@ -119,3 +119,53 @@ it('goes back to the first page when nothing is left', async () => {
   await waitFor(() => expect(screen.getByTestId('location')).toHaveTextContent(/^\/admin\/reports$/));
   expect(await screen.findByText('No new reports.')).toBeInTheDocument();
 });
+
+const typed = report({ id: 9, contact: undefined, type: 'date_or_deadline', typeLabel: 'A date or deadline is wrong', status: 'received', statusLabel: 'Received',
+  hasContact: true, contactMasked: 'a***@gmail.com' });
+
+it('shows what the reader picked, the status and the masked contact, with Reveal that is logged', async () => {
+  vi.mocked(adminApi.reports).mockResolvedValue(page([typed], { new: 1, done: 0, received: 1, beingChecked: 0, fixed: 0, noChange: 0 } as never));
+  const reveal = vi.spyOn(adminApi, 'revealContact').mockResolvedValue({ contact: 'asha@gmail.com', deleteAfter: null });
+  renderPage(<AdminReportsPage />, { path: '/admin/reports' });
+  const table = await screen.findByRole('table', { name: 'Reports from readers' });
+  expect(within(table).getByRole('columnheader', { name: 'What looks wrong' })).toBeInTheDocument();
+  expect(within(table).getByRole('columnheader', { name: 'Status' })).toBeInTheDocument();
+  const row = within(table).getByText('A date or deadline is wrong').closest('tr')!;
+  expect(row).toHaveTextContent('Received');
+  expect(row).toHaveTextContent('a***@gmail.com');
+  expect(row).not.toHaveTextContent('asha@gmail.com');
+  const button = within(row).getByRole('button', { name: 'Reveal' });
+  expect(button).toHaveAccessibleDescription(/Each reveal is logged/);
+  fireEvent.click(button);
+  await waitFor(() => expect(reveal).toHaveBeenCalledWith(9));
+  expect(await within(row).findByText('asha@gmail.com')).toBeInTheDocument();
+  expect(within(row).queryByRole('button', { name: 'Reveal' })).not.toBeInTheDocument();
+  expect(screen.getByTestId('live-region')).toHaveTextContent('Contact shown. Revealing it was logged.');
+});
+
+it("sets a report's status with a note the reader sees", async () => {
+  vi.mocked(adminApi.reports).mockResolvedValue(page([typed]));
+  const set = vi.spyOn(adminApi, 'setReportStatus').mockResolvedValue({ ...typed, status: 'fixed' });
+  renderPage(<AdminReportsPage />, { path: '/admin/reports' });
+  fireEvent.click(await screen.findByRole('button', { name: 'Change status: Keep KYC records for five years' }));
+  const status = screen.getByLabelText('Status');
+  expect(status).toHaveFocus();
+  fireEvent.change(status, { target: { value: 'fixed' } });
+  const note = screen.getByLabelText('Note for the reader (optional)');
+  expect(note).toHaveAccessibleDescription(/Shown on the reader's tracking page/);
+  fireEvent.change(note, { target: { value: 'The due date now says 14 days.' } });
+  fireEvent.click(screen.getByRole('button', { name: 'Save status' }));
+  await waitFor(() => expect(set).toHaveBeenCalledWith(9, 'fixed', 'The due date now says 14 days.'));
+  expect(await screen.findByText('Status set: Fixed.')).toBeInTheDocument();
+});
+
+it('keeps the note under 500 characters', async () => {
+  vi.mocked(adminApi.reports).mockResolvedValue(page([typed]));
+  const set = vi.spyOn(adminApi, 'setReportStatus');
+  renderPage(<AdminReportsPage />, { path: '/admin/reports' });
+  fireEvent.click(await screen.findByRole('button', { name: /Change status/ }));
+  fireEvent.change(screen.getByLabelText('Note for the reader (optional)'), { target: { value: 'x'.repeat(501) } });
+  fireEvent.click(screen.getByRole('button', { name: 'Save status' }));
+  expect(screen.getByLabelText('Note for the reader (optional)')).toHaveAccessibleDescription(/Keep the note under 500 characters\./);
+  expect(set).not.toHaveBeenCalled();
+});

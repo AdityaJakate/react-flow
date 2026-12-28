@@ -2,6 +2,7 @@ import { fireEvent, screen, waitFor } from '@testing-library/react';
 import { afterEach, beforeEach, expect, it, vi } from 'vitest';
 import { ApiError, api } from '../../api/client';
 import { renderPage } from '../../test/render';
+import { TERMS_VERSION } from '../terms/terms';
 import { WeeklyEmailCard } from './WeeklyEmailCard';
 
 const profile = { entityType: 'NBFC', layer: 'Middle Layer' };
@@ -56,7 +57,7 @@ it('sends the address with the answers, then says to check the inbox', async () 
   const status = await screen.findByText(/^Check your inbox\. If me@example\.com is right, a confirm link is on its way\./);
   expect(status).toHaveAttribute('role', 'status');
   expect(status).toHaveFocus();
-  expect(subscribe).toHaveBeenCalledWith('me@example.com', profile);
+  expect(subscribe).toHaveBeenCalledWith('me@example.com', profile, TERMS_VERSION);
   // The address goes to the server only.
   const stored = Object.keys(localStorage).map((k) => localStorage.getItem(k)).join(' ') + document.cookie;
   expect(stored).not.toContain('me@example.com');
@@ -71,4 +72,15 @@ it('says to wait after too many tries, and keeps the address', async () => {
   fireEvent.click(screen.getByRole('button', { name: 'Send me a confirm link' }));
   expect(await screen.findByRole('alert')).toHaveTextContent('Too many tries from here. Wait a minute and try again.');
   expect(screen.getByLabelText('Email address')).toHaveValue('me@example.com');
+});
+
+it('shows the short terms at sign-up until they have been seen', async () => {
+  vi.spyOn(api, 'subscribe').mockResolvedValue(undefined);
+  show();
+  fireEvent.change(await screen.findByLabelText('Email address'), { target: { value: 'me@example.com' } });
+  expect(screen.getByText(/You decide which duties apply to your entity/)).toBeInTheDocument();
+  expect(screen.getByRole('link', { name: 'Read the full terms of use' })).toHaveAttribute('href', '/terms');
+  fireEvent.click(screen.getByRole('button', { name: 'Send me a confirm link' }));
+  await screen.findByText(/^Check your inbox/);
+  expect(localStorage.getItem('rbi.termsSeen')).toBe(TERMS_VERSION);
 });

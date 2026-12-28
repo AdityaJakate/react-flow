@@ -4,6 +4,8 @@ import { api } from '../../api/client';
 import { failureText } from '../../api/errors';
 import type { Profile } from '../../api/types';
 import { Button, Card, TextButton, TextField } from '../../components/ui';
+import { ShortTerms, TermsLink, useShortTerms } from '../terms/ShortTerms';
+import { TERMS_VERSION } from '../terms/terms';
 import { gateText, gateUnmet } from '../trust/gate';
 import { EMAIL_MAX, answersText, emailError, privacyNote } from './digest';
 import { useDigestAvailability } from './useDigest';
@@ -36,7 +38,8 @@ function SignUp({ profile, answers }: { profile: Profile; answers: string }) {
   const [invalid, setInvalid] = useState<string>();
   const input = useRef<HTMLInputElement>(null);
   const sent = useRef<HTMLParagraphElement>(null);
-  const send = useMutation({ mutationFn: (address: string) => api.subscribe(address, profile) });
+  const terms = useShortTerms();
+  const send = useMutation({ mutationFn: (address: string) => api.subscribe(address, profile, TERMS_VERSION) });
   // The form goes away on success, so the keyboard moves to what replaced it rather than to the page's top.
   useEffect(() => { if (send.isSuccess) sent.current?.focus(); }, [send.isSuccess]);
 
@@ -45,6 +48,7 @@ function SignUp({ profile, answers }: { profile: Profile; answers: string }) {
     const problem = emailError(email);
     setInvalid(problem);
     if (problem) { input.current?.focus(); return; }
+    terms.seen();
     send.mutate(email.trim());
   };
   const again = () => {
@@ -69,6 +73,7 @@ function SignUp({ profile, answers }: { profile: Profile; answers: string }) {
       <TextField ref={input} label="Email address" type="email" autoComplete="email" maxLength={EMAIL_MAX} value={email}
                  onChange={(e) => { setEmail(e.target.value); setInvalid(undefined); }} error={invalid} />
       <p className="small muted">{privacyNote(answers)}</p>
+      {terms.show ? <ShortTerms /> : <TermsLink />}
       {send.isError && <p className="field-error" role="alert">{failureText(send.error, FAILED)}</p>}
       <div><Button variant="primary" type="submit" disabled={send.isPending}>{send.isPending ? 'Sending…' : 'Send me a confirm link'}</Button></div>
     </form>
