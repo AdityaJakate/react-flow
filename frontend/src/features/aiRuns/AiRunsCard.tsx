@@ -2,7 +2,7 @@ import { useQuery } from '@tanstack/react-query';
 import { adminApi, type AiRun } from '../../api/admin';
 import { fmtDateTime } from '../../api/format';
 import { Badge, Card, ErrorState, Loading } from '../../components/ui';
-import { aiRunKeys, droppedCount, droppedReasonsText, keptText, modelText, notOnThisServer } from './aiRuns';
+import { aiRunKeys, droppedCount, droppedReasonsText, keptText, modelText, notOnThisServer, shadowFate } from './aiRuns';
 
 /** Every AI run on the document, newest first: when, which job and model, the prompt version, and what it kept. */
 export function AiRunsCard({ code }: { code: string }) {
@@ -38,7 +38,12 @@ function RunsTable({ runs }: { runs: AiRun[] }) {
                 <td>{r.job ?? '—'}{r.shadow && <> <Badge>Shadow</Badge></>}</td>
                 <td>{modelText(r)}</td>
                 <td>{r.promptVersion ?? '—'}</td>
-                <td>{r.outcome ?? 'Running'}{r.stoppedEarly && <div className="cell-sub">Stopped early: {r.stoppedEarly}</div>}</td>
+                <td>
+                  {r.outcome ?? 'Running'}
+                  {r.stoppedEarly && <div className="cell-sub">Stopped early: {r.stoppedEarly}</div>}
+                  {r.error && <div className="cell-sub">{r.error}</div>}
+                  {shadowFate(r) && <div className="cell-sub">{shadowFate(r)}</div>}
+                </td>
                 <td className="is-right">{keptText(r)}</td>
                 <td>{dropped ?? '—'}{reasons && <div className="cell-sub">{reasons}</div>}</td>
               </tr>

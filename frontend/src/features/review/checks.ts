@@ -23,12 +23,10 @@ const sameLine = (a: string, b: string) => a.replace(/\.$/, '') === b.replace(/\
 function failChip(key: CheckKey, fail: string, c: DutyChecks): CheckChip {
   const problems = c.problems ?? [];
   if (key === 'factsMatch') {
-    if (c.mismatchedFacts?.length) return { key, state: 'fail', text: `${fail}: ${c.mismatchedFacts.join(', ')}` };
     const line = problems.find((p) => p.startsWith(FIGURES_PREFIX));
     if (line) return { key, state: 'fail', text: `${fail}: ${line.slice(FIGURES_PREFIX.length)}`, uses: line };
   }
   if (key === 'meaningKept') {
-    if (c.meaningWordsDropped?.length) return { key, state: 'fail', text: `${fail}: ${c.meaningWordsDropped.join(', ')}` };
     const line = problems.find((p) => MEANING_PROBLEM.test(p));
     if (line) return { key, state: 'fail', text: line, uses: line };
   }
@@ -36,8 +34,9 @@ function failChip(key: CheckKey, fail: string, c: DutyChecks): CheckChip {
 }
 
 /**
- * One chip per check that ran, passed or failed, and one "Can't check" chip for those that couldn't run (null), naming
- * them when only some couldn't. A check the server didn't send (undefined) is left out.
+ * One chip per check that ran, passed or failed, and one "Can't check" chip for those that couldn't run, naming them
+ * when only some couldn't. The server leaves null fields out of its JSON, so a check missing from a sent object is one
+ * that couldn't run. No object (an older server): no chips.
  */
 export function checkChips(c?: DutyChecks): CheckChip[] {
   if (!c) return [];
@@ -45,8 +44,7 @@ export function checkChips(c?: DutyChecks): CheckChip[] {
   const unknown: string[] = [];
   for (const { key, pass, fail, short } of CHECKS) {
     const v = c[key];
-    if (v === undefined) continue;
-    if (v === null) { unknown.push(short); continue; }
+    if (v == null) { unknown.push(short); continue; }
     chips.push(v ? { key, state: 'pass', text: pass } : failChip(key, fail, c));
   }
   if (unknown.length) {
@@ -73,9 +71,15 @@ const MEANING_RE = new RegExp(`\\b(${MEANING_WORDS.map((w) => w.replace(/ /g, '\
 
 export type Range = [number, number];
 
+/** Not a meaning word: the month in "31 May 2026" or "May 2, 2026", and "up to date" (as the server's MeaningWords). */
+function notMeaning(text: string, at: number, word: string): boolean {
+  if (word === 'May') return /\d\s*$/.test(text.slice(Math.max(0, at - 4), at)) || /^\s*\d/.test(text.slice(at + 3, at + 6));
+  return /^up\s+to$/i.test(word) && /^\s*-?\s*date\b/i.test(text.slice(at + word.length));
+}
+
 /** Where each meaning word is in a text, in order. */
 export function meaningWordRanges(text: string): Range[] {
-  return [...text.matchAll(MEANING_RE)].map((m) => [m.index!, m.index! + m[0].length]);
+  return [...text.matchAll(MEANING_RE)].filter((m) => !notMeaning(text, m.index!, m[0])).map((m) => [m.index!, m.index! + m[0].length]);
 }
 
 const ROMAN = /^(?:chapter|ch\.?)\s*([ivxlcdm]+|\d+)\b/i;
@@ -97,8 +101,14 @@ const chapterKey = (chapter?: string) => {
 
 const withoutClauses = (no: string) => no.replace(/\s*\(.*$/, '');
 
-/** Whether a stored paragraph is the one an address names. A bare number names it in any chapter. */
-export function paragraphMatches(address: string, p: { no: string; chapter?: string }): boolean {
+type StoredPara = { no: string; chapter?: string; text: string; address?: string };
+
+/**
+ * Whether a stored paragraph is the one an address names. When the server labels the paragraph ("IV/2"), the label
+ * must be the address; otherwise the address is read, and a bare number names it in any chapter.
+ */
+export function paragraphMatches(address: string, p: Omit<StoredPara, 'text'>): boolean {
+  if (p.address) return p.address.trim().toLowerCase() === address.trim().toLowerCase();
   const want = parseAddress(address);
   const no = p.no.toLowerCase();
   const sameNo = want.no === no || withoutClauses(want.no) === no;
@@ -110,21 +120,28 @@ export function paragraphMatches(address: string, p: { no: string; chapter?: str
 
 const squash = (s: string) => s.replace(/\s+/g, ' ').trim();
 
-type Quoted = Pick<ReviewItem, 'storedQuote' | 'quoteStart' | 'quoteEnd' | 'quotePara'>;
+type Quoted = Pick<ReviewItem, 'storedQuote' | 'quoteSentence' | 'quoteStart' | 'quoteEnd' | 'quotePara' | 'quoteAnchor'>;
 
 /**
- * Where the quoted sentence is in one of the duty's stored paragraphs: the server's offsets when they fit that
- * paragraph (and give the stored quote, when there is one), else the stored quote found word for word.
+ * Where the quoted sentence is in one of the duty's stored paragraphs: the server's offsets when they count in this
+ * paragraph (not in the stored quote) and give the quoted sentence, else the sentence, then the stored quote, found
+ * word for word. Nothing in a paragraph other than the one `quotePara` names.
  */
-export function quoteRange(item: Quoted, p: { no: string; chapter?: string; text: string }, only: boolean): Range | undefined {
-  const { quoteStart: s, quoteEnd: e, storedQuote } = item;
+export function quoteRange(item: Quoted, p: StoredPara, only: boolean): Range | undefined {
+  const { quoteStart: s, quoteEnd: e } = item;
+  const quoted = item.quoteSentence || item.storedQuote;
   const named = item.quotePara ? paragraphMatches(item.quotePara, p) : only;
-  if (named && Number.isInteger(s) && Number.isInteger(e) && s! >= 0 && s! < e! && e! <= p.text.length) {
-    if (!storedQuote || squash(p.text.slice(s, e)) === squash(storedQuote)) return [s!, e!];
+  if (item.quotePara && !named) return undefined;
+  const inParagraph = item.quoteAnchor !== 'stored_quote';
+  if (named && inParagraph && Number.isInteger(s) && Number.isInteger(e) && s! >= 0 && s! < e! && e! <= p.text.length) {
+    if (!quoted || squash(p.text.slice(s, e)) === squash(quoted)) return [s!, e!];
   }
-  if (!storedQuote || (item.quotePara && !named)) return undefined;
-  const at = p.text.indexOf(storedQuote);
-  return at >= 0 ? [at, at + storedQuote.length] : undefined;
+  for (const q of [item.quoteSentence, item.storedQuote]) {
+    if (!q) continue;
+    const at = p.text.indexOf(q);
+    if (at >= 0) return [at, at + q.length];
+  }
+  return undefined;
 }
 
 /** The sentence inside the stored quote, when the server placed the offsets in the quote itself. */

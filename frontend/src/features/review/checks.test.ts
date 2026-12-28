@@ -1,22 +1,30 @@
 import { expect, it } from 'vitest';
 import { CANT_CHECK_TEXT, checkChips, meaningWordRanges, otherProblems, paragraphMatches, parseAddress, quoteRange, segments, storedQuoteRange } from './checks';
 
-it('makes one chip per check, passed or failed, and leaves out checks not sent', () => {
+it('makes one chip per check, passed or failed, and none for an older server that sends no checks', () => {
   expect(checkChips()).toEqual([]);
   expect(checkChips({ sentenceFound: true, factsMatch: true, meaningKept: true, dueRead: true }).map((c) => c.text))
     .toEqual(['Exact sentence found', 'Numbers and dates match', 'Meaning words kept', 'Due rule read']);
-  expect(checkChips({ sentenceFound: false, dueRead: false }).map((c) => [c.state, c.text]))
-    .toEqual([['fail', 'Exact sentence not found'], ['fail', 'Due rule not read']]);
+  expect(checkChips({ sentenceFound: false, factsMatch: true, meaningKept: true, dueRead: false }).map((c) => [c.state, c.text]))
+    .toEqual([['fail', 'Exact sentence not found'], ['pass', 'Numbers and dates match'], ['pass', 'Meaning words kept'], ['fail', 'Due rule not read']]);
 });
 
-it('names mismatched numbers and dropped meaning words on the failed chips', () => {
-  const chips = checkChips({ factsMatch: false, meaningKept: false, mismatchedFacts: ['21 days', '₹1 crore'], meaningWordsDropped: ['provided that'] });
-  expect(chips.map((c) => c.text)).toEqual(["Numbers and dates don't match: 21 days, ₹1 crore", 'Meaning word dropped: provided that']);
+it("reads a check the server left out of its JSON (its null) as one that couldn't run", () => {
+  // As the server sends a duty whose paragraph text isn't stored: sentenceFound is null, so Jackson leaves it out.
+  const sent = { factsMatch: true, meaningKept: true, dueRead: true, problems: ["Can't check: RBI's text isn't stored."] };
+  const chips = checkChips(sent);
+  expect(chips.map((c) => [c.state, c.text, c.detail])).toEqual([
+    ['pass', 'Numbers and dates match', undefined], ['pass', 'Meaning words kept', undefined], ['pass', 'Due rule read', undefined],
+    ['unknown', CANT_CHECK_TEXT, 'exact sentence'],
+  ]);
+  // The chip says it, so the problem line isn't listed again.
+  expect(otherProblems(sent)).toEqual([]);
+  expect(checkChips({ problems: [] }).map((c) => [c.text, c.detail])).toEqual([[CANT_CHECK_TEXT, undefined]]);
 });
 
-it("uses the server's own problem line for a failed chip when it gives no list", () => {
-  const checks = { meaningKept: false, problems: ['Meaning word dropped: provided that', 'Quote is the whole paragraph'] };
-  expect(checkChips(checks).map((c) => c.text)).toEqual(['Meaning word dropped: provided that']);
+it("uses the server's own problem line for a failed chip", () => {
+  const checks = { sentenceFound: true, factsMatch: true, meaningKept: false, dueRead: true, problems: ['Meaning word dropped: provided that', 'Quote is the whole paragraph'] };
+  expect(checkChips(checks).map((c) => c.text)).toEqual(['Exact sentence found', 'Numbers and dates match', 'Meaning word dropped: provided that', 'Due rule read']);
   expect(otherProblems(checks)).toEqual(['Quote is the whole paragraph']);
 });
 
@@ -48,6 +56,11 @@ it('finds meaning words, the longer one first', () => {
   expect(meaningWordRanges('Mayor, onlyness, shallow')).toEqual([]);
 });
 
+it('leaves the month May and "up to date" alone', () => {
+  const text = 'From 31 May 2026, and by May 2, 2026, records kept up to date may be up to 5 years old.';
+  expect(meaningWordRanges(text).map(([a, b]) => text.slice(a, b))).toEqual(['may', 'up to']);
+});
+
 it('reads clause addresses in the forms the server and the model use', () => {
   expect(parseAddress('IV/2')).toEqual({ chapter: 'iv', no: '2' });
   expect(parseAddress('Ch IV, 2')).toEqual({ chapter: 'iv', no: '2' });
@@ -56,6 +69,14 @@ it('reads clause addresses in the forms the server and the model use', () => {
   expect(parseAddress('Para 5.1')).toEqual({ no: '5.1' });
   expect(parseAddress('12A')).toEqual({ no: '12a' });
   expect(parseAddress('2')).toEqual({ no: '2' });
+});
+
+it("matches the server's paragraph label exactly when it sends one", () => {
+  expect(paragraphMatches('IV/2', { no: '2', chapter: 'Chapter IV', address: 'IV/2' })).toBe(true);
+  expect(paragraphMatches('IV/2', { no: '2', chapter: 'Chapter IV', address: 'I/2' })).toBe(false);
+  // A chapter whose name has no roman number: only the label can tell.
+  expect(paragraphMatches('ch-a/2', { no: '2', chapter: 'Annex on fraud', address: 'ch-a/2' })).toBe(true);
+  expect(paragraphMatches('ch-a/2', { no: '2', chapter: 'Annex on KYC', address: 'ch-b/2' })).toBe(false);
 });
 
 it('matches an address to the stored paragraph in the right chapter', () => {
@@ -84,6 +105,21 @@ it("falls back to finding the stored quote word for word when offsets don't give
   expect(quoteRange({ storedQuote }, para, true)).toEqual([at, at + storedQuote.length]);
   expect(quoteRange({ storedQuote, quoteStart: 0, quoteEnd: 6, quotePara: 'IV/2' }, para, false)).toEqual([at, at + storedQuote.length]);
   expect(quoteRange({ storedQuote: 'not in the text' }, para, true)).toBeUndefined();
+});
+
+it('marks the quoted sentence the server sends, not the whole stored quote', () => {
+  const start = para.text.indexOf('Every');
+  const end = para.text.indexOf('days.') + 5;
+  const item = { storedQuote: para.text, quoteSentence: para.text.slice(start, end), quoteStart: start, quoteEnd: end, quotePara: 'IV/2' };
+  expect(quoteRange(item, { ...para, address: 'IV/2' }, false)).toEqual([start, end]);
+});
+
+it('never reads offsets that count in the stored quote as offsets in a paragraph', () => {
+  const storedQuote = 'Every NBFC shall report frauds within 14 days.';
+  // Offsets 0..30 in the stored quote; the same offsets in the paragraph give other words.
+  const item = { storedQuote, quoteSentence: storedQuote.slice(0, 30), quoteStart: 0, quoteEnd: 30, quotePara: 'IV/2', quoteAnchor: 'stored_quote' as const };
+  const at = para.text.indexOf(item.quoteSentence);
+  expect(quoteRange(item, para, false)).toEqual([at, at + 30]);
 });
 
 it('cuts a text into quoted and meaning-word runs that join back to the text', () => {

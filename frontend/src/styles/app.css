@@ -365,9 +365,6 @@ a.para-no:hover { text-decoration: underline; }
 .menu-option:hover:not([aria-disabled="true"]) { background: var(--neutral-soft); border-color: var(--brand); }
 .menu-option[aria-disabled="true"] { opacity: .55; cursor: not-allowed; }
 .menu-option-label { font-weight: 600; } .menu-option-sub { font-size: 13px; color: var(--muted); }
-.check-line label { display: flex; gap: 8px; align-items: flex-start; font-size: 14px; cursor: pointer; }
-.check-line input { width: 16px; height: 16px; margin: 3px 0 0; flex: none; accent-color: var(--brand); }
-.check-line .field-help { display: block; margin: 2px 0 0 24px; }
 .gate-line { margin: 0 0 12px; }
 
 /* Small forms: buttons in a row, the report form inside a card or panel */

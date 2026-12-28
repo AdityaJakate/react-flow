@@ -10,12 +10,14 @@ type Tagged = Pick<ReviewItem, 'reviewState' | 'reviewedBy' | 'reviewedAt' | 'so
  * when the server says so; it is never worked out here from the checks, because the server's rule has more to it.
  */
 export function reviewSourceTag(item: Tagged): SourceTag {
+  // The server sends the kind alone ("AUTO_CHECKED"); an object is read the same way.
+  const sent = typeof item.sourceTag === 'string' ? { kind: item.sourceTag } : item.sourceTag;
   if (item.reviewState === 'reviewed') {
-    const address = item.sourceTag?.kind === 'REVIEWED' && item.sourceTag.address ? item.sourceTag.address : item.address;
+    const address = sent?.kind === 'REVIEWED' && sent.address ? sent.address : item.address;
     return { kind: 'REVIEWED', reviewedBy: item.reviewedBy, reviewedAt: item.reviewedAt, ...(address ? { address } : {}) };
   }
   if (item.source === 'editor') return { kind: 'REVIEWED' };
-  if (item.sourceTag?.kind === 'AUTO_CHECKED') return { kind: 'AUTO_CHECKED' };
+  if (sent?.kind === 'AUTO_CHECKED') return { kind: 'AUTO_CHECKED' };
   return { kind: 'AI_UNCHECKED' };
 }
 

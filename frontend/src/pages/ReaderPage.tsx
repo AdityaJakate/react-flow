@@ -189,7 +189,7 @@ function ObligationCard({ o }: { o: Obligation }) {
       {o.dutyType && <p className="ob-sorted"><ClassifiedBy by={o.classifiedBy} /></p>}
       <WhoItCoversLine from={o.applicabilityFrom} />
       {o.plain && <p>{o.plain}</p>}
-      <RbiQuote quote={o.quote} para={o.para} verified={o.quoteTag === 'RBI_TEXT'} />
+      <RbiQuote quote={o.quote} para={o.para} address={o.address} verified={o.quoteTag === 'RBI_TEXT'} />
       {o.steps.length > 0 && <ol>{o.steps.map((s) => <li key={s}>{s}</li>)}</ol>}
       <DutyFootLine />
       <ReportErrorToggle obligation={o} />

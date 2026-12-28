@@ -31,6 +31,8 @@ export function sourceTagText(tag: Tag): string {
     case 'OUR_MAPPING': return 'Our mapping';
     // "Checked by an editor · 12 Dec 2026 · para 5.2(b)", leaving out what isn't known. Never a name or "Verified".
     case 'REVIEWED': return ['Checked by an editor', fmtInstant(tag.reviewedAt), addressText(tag.address)].filter(Boolean).join(' · ');
+    // A kind this app doesn't know yet: say no more than an AI draft, as the look does.
+    default: return AI_DRAFT_TEXT;
   }
 }
 

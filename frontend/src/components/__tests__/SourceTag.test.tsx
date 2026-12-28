@@ -51,6 +51,13 @@ it('marks an editor-checked text with a solid teal pill', () => {
   expect(tag).not.toHaveClass('badge-dashed');
 });
 
+it('words and draws a kind it does not know as an AI draft, never as more', () => {
+  const tag = { kind: 'SOMETHING_NEW' } as unknown as Parameters<typeof sourceTagText>[0];
+  expect(sourceTagText(tag)).toBe('AI draft · not checked');
+  render(<SourceTag tag={tag} />);
+  expect(screen.getByText('AI draft · not checked')).toHaveClass('badge-ai', 'badge-dashed');
+});
+
 it('shows nothing without a tag', () => {
   const { container } = render(<SourceTag />);
   expect(container).toBeEmptyDOMElement();

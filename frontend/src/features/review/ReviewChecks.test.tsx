@@ -4,7 +4,7 @@ import { CheckRow, MarkedText } from './ReviewChecks';
 
 it('lists the checks as chips whose words say how each went', () => {
   render(<CheckRow checks={{ sentenceFound: true, factsMatch: false, meaningKept: false, dueRead: true,
-    mismatchedFacts: ['21 days'], problems: ['Meaning word dropped: provided that', 'Plain line is longer than the sentence'] }} />);
+    problems: ["Not in RBI's text: 21 days", 'Meaning word dropped: provided that', 'Plain line is longer than the sentence'] }} />);
   const list = screen.getByRole('list', { name: 'Automatic checks' });
   const chips = within(list).getAllByRole('listitem').map((li) => li.textContent);
   expect(chips).toEqual(['Exact sentence found', "Numbers and dates don't match: 21 days", 'Meaning word dropped: provided that', 'Due rule read']);
@@ -13,9 +13,14 @@ it('lists the checks as chips whose words say how each went', () => {
   expect(screen.getByText('Plain line is longer than the sentence')).toBeInTheDocument();
 });
 
-it("says the checks can't run when RBI's text isn't stored", () => {
-  render(<CheckRow checks={{ sentenceFound: null, factsMatch: null, meaningKept: null, dueRead: null, problems: [] }} />);
+it("says the checks can't run when RBI's text isn't stored, also when the server leaves the nulls out", () => {
+  const { unmount } = render(<CheckRow checks={{ sentenceFound: null, factsMatch: null, meaningKept: null, dueRead: null, problems: [] }} />);
   expect(screen.getByText("Can't check: RBI's text isn't stored")).toHaveClass('badge-neutral');
+  unmount();
+  render(<CheckRow checks={{ dueRead: true, problems: ["Can't check: RBI's text isn't stored."] }} />);
+  const chips = within(screen.getByRole('list', { name: 'Automatic checks' })).getAllByRole('listitem').map((li) => li.textContent);
+  expect(chips).toEqual(['Due rule read', "Can't check: RBI's text isn't stored (exact sentence, numbers and dates, meaning words)"]);
+  expect(screen.queryByText("Can't check: RBI's text isn't stored.")).not.toBeInTheDocument();
 });
 
 it('shows nothing for a server that sends no checks', () => {

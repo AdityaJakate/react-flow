@@ -202,32 +202,62 @@ it('goes back to the last page with duties when this page comes back empty', asy
 it('shows the automatic checks, the clause address and the exact quoted span', async () => {
   const text = 'Scope of the chapter. Every NBFC shall report frauds within 14 days. Provided that small ones may wait.';
   const start = text.indexOf('Every');
+  const sentence = 'Every NBFC shall report frauds within 14 days.';
+  // As the server sends it: the kind alone as sourceTag, the paragraphs labelled, the quoted one first.
   const checked = reviewItem({
-    code: 'c', title: 'Report frauds', para: '2', address: 'Ch IV, 2(1)(b)', sourceTag: { kind: 'AUTO_CHECKED' },
-    storedQuote: 'Every NBFC shall report frauds within 14 days.', quoteStart: start, quoteEnd: start + 46, quotePara: 'IV/2', quoteVerified: true,
-    paragraphs: [{ no: '2', chapter: 'Chapter I', text: 'Every bank shall keep a list.' }, { no: '2', chapter: 'Chapter IV', text }], textStored: true,
-    checks: { sentenceFound: true, factsMatch: true, meaningKept: false, dueRead: true, problems: ['Meaning word dropped: provided that'] },
+    code: 'c', title: 'Report frauds', para: '2', address: 'Ch IV, 2(1)(b)', sourceTag: 'AUTO_CHECKED',
+    storedQuote: sentence, quoteSentence: sentence, quoteStart: start, quoteEnd: start + sentence.length, quotePara: 'IV/2',
+    quoteAnchor: 'paragraph', quoteVerified: true, textStored: true,
+    paragraphs: [{ no: '2', chapter: 'Chapter IV', text, address: 'IV/2' }, { no: '2', chapter: 'Chapter I', text: 'Every bank shall keep a list.', address: 'I/2' }],
+    checks: { sentenceFound: true, factsMatch: true, meaningKept: true, dueRead: true, problems: [] },
   });
   vi.mocked(adminApi.reviewItem).mockResolvedValue(checked);
   renderPage(<AdminReviewPage />, { path: '/admin/review?ob=c' });
   expect(await screen.findByRole('heading', { name: /Report frauds c/ })).toBeInTheDocument();
   expect(screen.getByRole('link', { name: 'KYC Directions' }).closest('p')).toHaveTextContent('KYC Directions · Ch IV, 2(1)(b)');
   expect(screen.getByText('Clause:').closest('p')).toHaveTextContent('Clause: Ch IV, 2(1)(b)');
-  expect(screen.getByText('Passed automatic checks · not read by a person')).toBeInTheDocument();
+  expect(screen.getByText('Passed automatic checks · not read by a person')).toHaveClass('badge-green');
   const chips = within(screen.getByRole('list', { name: 'Automatic checks' })).getAllByRole('listitem').map((li) => li.textContent);
-  expect(chips).toEqual(['Exact sentence found', 'Numbers and dates match', 'Meaning word dropped: provided that', 'Due rule read']);
+  expect(chips).toEqual(['Exact sentence found', 'Numbers and dates match', 'Meaning words kept', 'Due rule read']);
   // The span is marked in Chapter IV's paragraph 2, not Chapter I's.
   const marks = document.querySelectorAll('mark.quote-span');
   expect(marks).toHaveLength(1);
-  expect(marks[0]).toHaveTextContent('Every NBFC shall report frauds within 14 days.');
+  expect(marks[0]).toHaveTextContent(sentence);
   expect(marks[0].closest('.review-para')).toHaveTextContent('Chapter IV');
   expect(screen.getByText(/Highlighted: the exact sentence quoted/)).toBeInTheDocument();
 });
 
-it("says the checks can't run when RBI's text isn't stored", async () => {
+it('names a failed check on its chip and lists the other problems', async () => {
   vi.mocked(adminApi.reviewItem).mockResolvedValue(reviewItem({
-    code: 'n', title: 'Keep records', checks: { sentenceFound: null, factsMatch: null, meaningKept: null, dueRead: null, problems: [] },
+    code: 'f', title: 'Report frauds', sourceTag: 'AI_UNCHECKED',
+    checks: { sentenceFound: true, factsMatch: false, meaningKept: false, dueRead: false,
+      problems: ["Not in RBI's text: 21 days", 'Meaning flipped: shall became may', 'The due wording couldn\'t be read as a date or frequency: "soon"'] },
+  }));
+  renderPage(<AdminReviewPage />, { path: '/admin/review?ob=f' });
+  const list = await screen.findByRole('list', { name: 'Automatic checks' });
+  expect(within(list).getAllByRole('listitem').map((li) => li.textContent)).toEqual([
+    'Exact sentence found', "Numbers and dates don't match: 21 days", 'Meaning flipped: shall became may', 'Due rule not read',
+  ]);
+  expect(within(list).getByText('Meaning flipped: shall became may')).toHaveClass('badge-amber');
+  expect(screen.getByText('The due wording couldn\'t be read as a date or frequency: "soon"')).toBeInTheDocument();
+  expect(screen.getAllByText('AI draft · not checked').length).toBeGreaterThan(0);
+});
+
+it("says the checks can't run when RBI's text isn't stored, and marks the sentence inside the stored quote", async () => {
+  const storedQuote = 'Scope. Every NBFC shall keep records for five years. Records may be kept digitally.';
+  const sentence = 'Every NBFC shall keep records for five years.';
+  const start = storedQuote.indexOf(sentence);
+  // As the server sends it: sentenceFound is null, so it is left out of the JSON.
+  vi.mocked(adminApi.reviewItem).mockResolvedValue(reviewItem({
+    code: 'n', title: 'Keep records', storedQuote, quoteSentence: sentence, quoteStart: start, quoteEnd: start + sentence.length,
+    quotePara: '2', quoteAnchor: 'stored_quote', textStored: false, paragraphs: [],
+    checks: { factsMatch: true, meaningKept: true, dueRead: true, problems: ["Can't check: RBI's text isn't stored."] },
   }));
   renderPage(<AdminReviewPage />, { path: '/admin/review?ob=n' });
-  expect(await screen.findByText("Can't check: RBI's text isn't stored")).toBeInTheDocument();
+  const list = await screen.findByRole('list', { name: 'Automatic checks' });
+  expect(within(list).getByText("Can't check: RBI's text isn't stored")).toHaveClass('badge-neutral');
+  expect(within(list).getByText("Can't check: RBI's text isn't stored").textContent).toBe("Can't check: RBI's text isn't stored (exact sentence)");
+  const mark = document.querySelector('blockquote mark.quote-span');
+  expect(mark).toHaveTextContent(sentence);
+  expect(screen.getByText(/Highlighted: the sentence picked from this quote/)).toBeInTheDocument();
 });

@@ -6,7 +6,10 @@ it('tags a queue item as the register would', () => {
   expect(reviewSourceTag({ reviewState: 'reviewed', reviewedBy: 'asha@x.in', reviewedAt: '2026-12-20T10:00:00Z' }))
     .toEqual({ kind: 'REVIEWED', reviewedBy: 'asha@x.in', reviewedAt: '2026-12-20T10:00:00Z' });
   expect(reviewSourceTag({ reviewState: 'unchecked', source: 'editor' })).toEqual({ kind: 'REVIEWED' });
+  // The server sends the kind alone; an object is read too.
+  expect(reviewSourceTag({ reviewState: 'unchecked', source: 'ai', sourceTag: 'AUTO_CHECKED' })).toEqual({ kind: 'AUTO_CHECKED' });
   expect(reviewSourceTag({ reviewState: 'unchecked', source: 'ai', sourceTag: { kind: 'AUTO_CHECKED' } })).toEqual({ kind: 'AUTO_CHECKED' });
+  expect(reviewSourceTag({ reviewState: 'unchecked', source: 'ai', sourceTag: 'AI_UNCHECKED' })).toEqual({ kind: 'AI_UNCHECKED' });
   expect(reviewSourceTag({ reviewState: 'reviewed', reviewedAt: '2026-12-20T10:00:00Z', address: 'Para 5.1' }))
     .toEqual({ kind: 'REVIEWED', reviewedBy: undefined, reviewedAt: '2026-12-20T10:00:00Z', address: 'Para 5.1' });
 });

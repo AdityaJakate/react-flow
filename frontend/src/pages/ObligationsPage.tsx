@@ -138,7 +138,7 @@ function ObligationPanel({ o, onClose }: { o?: Obligation; onClose: () => void }
           <dt>From</dt><dd>{o.documentTitle}{o.address ? `, ${o.address}` : o.para ? `, paragraph ${o.para}` : ''}</dd>
           {o.applicabilityFrom && <><dt>Who it covers</dt><dd><WhoItCoversFact from={o.applicabilityFrom} documentLink={link(doc!)} /></dd></>}
           {o.plain && <><dt>In plain words</dt><dd>{o.plain}</dd></>}
-          {o.quote && <><dt>{quoteHeading(o.para)}</dt><dd><blockquote>{o.quote}</blockquote></dd></>}
+          {o.quote && <><dt>{quoteHeading(o.para, o.address)}</dt><dd><blockquote>{o.quote}</blockquote></dd></>}
           {o.steps.length > 0 && <><dt>Steps</dt><dd><ol>{o.steps.map((s) => <li key={s}>{s}</li>)}</ol></dd></>}
         </dl>
       )}

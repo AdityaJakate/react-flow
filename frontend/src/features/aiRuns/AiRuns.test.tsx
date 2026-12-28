@@ -7,13 +7,14 @@ import { CONFIRM_ARM_MS } from '../../components/ui';
 import { renderPage } from '../../test/render';
 import { AiRunsCard } from './AiRunsCard';
 import { CandidatesCard } from './CandidatesCard';
-import { droppedCount, droppedReasonsText, diffCountsText, keptText, modelText, promoteTitle } from './aiRuns';
+import { droppedCount, droppedReasonsText, diffCountsText, isWaiting, keptText, modelText, promoteBody, promoteTitle, shadowFate } from './aiRuns';
 
 const RUNS: AiRun[] = [
   { id: 2, job: 'ai-simplify', provider: 'anthropic', model: 'claude-sonnet-5-6', promptVersion: '8', startedAt: '2026-12-28T04:00:00Z',
     finishedAt: '2026-12-28T04:01:00Z', outcome: 'Done', dutiesReturned: 14, dutiesKept: 12, dutiesDroppedReasons: { 'ambiguous citation': 2 } },
   { id: 1, job: 'ai-simplify', model: 'claude-sonnet-5-6', promptVersion: '7', startedAt: '2026-12-20T04:00:00Z', outcome: 'Unchanged', shadow: true,
-    stoppedEarly: 'monthly AI budget reached' },
+    stoppedEarly: 'monthly AI budget reached', promotedAt: '2026-12-21T04:00:00Z' },
+  { id: 0, job: 'ai-simplify', startedAt: '2026-12-19T04:00:00Z', outcome: 'Failed', error: 'The AI service did not answer.' },
 ];
 const DIFF: CandidatesDiff = {
   aiRunId: 2, ranAt: '2026-12-28T04:00:00Z', model: 'claude-sonnet-5-6', promptVersion: '8',
@@ -39,6 +40,12 @@ it('words a run\'s model, duties kept and dropped', () => {
   expect(droppedReasonsText({ dutiesDroppedReasons: { 'no quote': 1, 'ambiguous citation': 3, other: 0 } })).toBe('3 ambiguous citation, 1 no quote');
   expect(diffCountsText(DIFF)).toBe('1 added, 1 changed, 1 removed');
   expect(promoteTitle(DIFF)).toBe('Promote 3 changes to the register?');
+  expect(promoteBody(DIFF)).toMatch(/summary, what changed and penalty notes are replaced/);
+  expect(shadowFate(RUNS[1])).toBe('Promoted 21 Dec 2026');
+  expect(shadowFate({ discardedAt: '2026-12-22T04:00:00Z' })).toBe('Discarded 22 Dec 2026');
+  expect(shadowFate(RUNS[0])).toBeUndefined();
+  expect(isWaiting(EMPTY)).toBe(false);
+  expect(isWaiting({ ...EMPTY, aiRunId: 7 })).toBe(true);
 });
 
 it('lists AI runs newest first with date, job, model, prompt version, outcome, kept and dropped', async () => {
@@ -47,7 +54,7 @@ it('lists AI runs newest first with date, job, model, prompt version, outcome, k
   const table = await screen.findByRole('table', { name: 'AI runs on this document, newest first' });
   const headers = within(table).getAllByRole('columnheader').map((h) => h.textContent);
   expect(headers).toEqual(['Date', 'Job', 'Model', 'Prompt version', 'Outcome', 'Duties kept', 'Dropped']);
-  const [, first, second] = within(table).getAllByRole('row');
+  const [, first, second, third] = within(table).getAllByRole('row');
   expect(first).toHaveTextContent('anthropic · claude-sonnet-5-6');
   expect(first).toHaveTextContent('Done');
   expect(first).toHaveTextContent('12 of 14');
@@ -55,6 +62,9 @@ it('lists AI runs newest first with date, job, model, prompt version, outcome, k
   expect(second).toHaveTextContent('Shadow');
   expect(second).toHaveTextContent('Unchanged');
   expect(second).toHaveTextContent('Stopped early: monthly AI budget reached');
+  expect(second).toHaveTextContent('Promoted 21 Dec 2026');
+  expect(third).toHaveTextContent('Failed');
+  expect(third).toHaveTextContent('The AI service did not answer.');
 });
 
 it("says so when the server doesn't keep AI runs", async () => {
@@ -84,6 +94,18 @@ it('says when no shadow run is waiting, with no buttons', async () => {
   expect(screen.queryByRole('button', { name: 'Promote' })).not.toBeInTheDocument();
 });
 
+it('offers Promote and Discard for a waiting shadow run that changes no duty', async () => {
+  vi.spyOn(adminApi, 'candidates').mockResolvedValue({ ...EMPTY, aiRunId: 7, model: 'claude-sonnet-5-6' });
+  renderPage(<CandidatesCard code="kyc" />);
+  expect(await screen.findByText(/Against the live register: no duty differs\./)).toBeInTheDocument();
+  expect(screen.queryByText(/No shadow run is waiting/)).not.toBeInTheDocument();
+  expect(screen.getByRole('button', { name: 'Discard' })).toBeInTheDocument();
+  fireEvent.click(screen.getByRole('button', { name: 'Promote' }));
+  const ask = await screen.findByRole('alertdialog', { name: 'Promote this shadow run?' });
+  expect(ask).toHaveTextContent('No duty changes.');
+  expect(ask).toHaveTextContent("The document's summary, what changed and penalty notes are replaced by this run's too.");
+});
+
 it('promotes after a confirm in a toast, says so and reads the panel again', async () => {
   const candidates = vi.spyOn(adminApi, 'candidates').mockResolvedValue(DIFF);
   const promote = vi.spyOn(adminApi, 'promoteCandidates').mockResolvedValue({ added: 1, changed: 1, removed: 1 });
@@ -97,6 +119,8 @@ it('promotes after a confirm in a toast, says so and reads the panel again', asy
   await waitFor(() => expect(promote).toHaveBeenCalledWith('kyc'));
   expect(await screen.findByText('Promoted to the register.')).toBeInTheDocument();
   expect(await screen.findByText(/No shadow run is waiting/)).toBeInTheDocument();
+  // The buttons are gone, so focus is on the card, not lost.
+  expect(screen.getByRole('region', { name: 'Shadow run' })).toHaveFocus();
 });
 
 it('discards nothing on Cancel, and discards after a confirm', async () => {

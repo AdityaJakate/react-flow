@@ -1,6 +1,6 @@
 import type { AiRun, CandidatesDiff } from '../../api/admin';
 import { ApiError } from '../../api/client';
-import { countOf } from '../../api/format';
+import { countOf, fmtInstant } from '../../api/format';
 
 export const aiRunKeys = {
   runs: (code: string) => ['admin-ai-runs', code] as const,
@@ -33,6 +33,13 @@ export function droppedReasonsText(r: Pick<AiRun, 'dutiesDroppedReasons'>): stri
     .map(([why, n]) => `${n} ${why}`).join(', ');
 }
 
+/** What an editor did with a shadow run: "Promoted 28 Dec 2026", "Discarded 28 Dec 2026", or nothing. */
+export function shadowFate(r: Pick<AiRun, 'promotedAt' | 'discardedAt'>): string | undefined {
+  if (r.promotedAt) return `Promoted ${fmtInstant(r.promotedAt)}`;
+  if (r.discardedAt) return `Discarded ${fmtInstant(r.discardedAt)}`;
+  return undefined;
+}
+
 export const changeCount = (d?: CandidatesDiff) => (d ? d.added.length + d.changed.length + d.removed.length : 0);
 
 /** "2 added, 1 changed, 1 removed", leaving out the empty ones. */
@@ -41,10 +48,19 @@ export function diffCountsText(d: CandidatesDiff): string {
   return parts.filter(([n]) => n > 0).map(([n, what]) => `${n} ${what}`).join(', ');
 }
 
-export const promoteTitle = (d: CandidatesDiff) => `Promote ${countOf(changeCount(d), 'change', 'changes')} to the register?`;
+/** A shadow run waits: the server names it, or (older answers) it differs from the register. It may differ in no duty. */
+export const isWaiting = (d?: CandidatesDiff) => !!d && (d.aiRunId != null || changeCount(d) > 0);
 
+export const promoteTitle = (d: CandidatesDiff) =>
+  (changeCount(d) > 0 ? `Promote ${countOf(changeCount(d), 'change', 'changes')} to the register?` : 'Promote this shadow run?');
+
+/** What a promote does: the server applies the whole reading, not only the duties. */
+export const promoteBody = (d: CandidatesDiff) =>
+  `${changeCount(d) > 0 ? `${diffCountsText(d)}. ` : 'No duty changes. '}Codes stay the same where a duty matches one in the register. `
+  + "The document's summary, what changed and penalty notes are replaced by this run's too.";
+
+/** The field keys the server compares (ShadowCandidates.Change); any other key shows as sent. */
 const FIELD_LABELS: Record<string, string> = {
   title: 'Title', plain: 'Plain line', quote: 'Quote', para: 'Paragraph', address: 'Clause', due: 'Due', dutyType: 'Duty type',
-  functions: 'Who', applicability: 'Who it covers', steps: 'Steps',
 };
 export const fieldLabel = (key: string) => FIELD_LABELS[key] ?? key;

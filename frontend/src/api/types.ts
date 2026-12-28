@@ -90,7 +90,8 @@ export type SourceTag = { kind: SourceKind; reviewedBy?: string; reviewedAt?: st
 
 /**
  * The rule-based checks on one AI duty. Each is true (passed), false (failed) or null (can't check: RBI's text isn't
- * stored). Older servers leave the whole object out.
+ * stored). The server leaves null fields out of its JSON, so a missing field inside a sent object means null too.
+ * Older servers leave the whole object out.
  */
 export type DutyChecks = {
   /** The quote is the exact sentence at its offsets in the cited paragraph. */
@@ -101,12 +102,11 @@ export type DutyChecks = {
   meaningKept?: boolean | null;
   /** The due wording was read by the due-date rules (or there is none). */
   dueRead?: boolean | null;
-  /** One plain sentence per problem found, such as "Meaning word dropped: provided that". */
+  /**
+   * One plain sentence per problem found, as the server words them: "Not in RBI's text: 21 days, ₹1 crore",
+   * "Meaning word dropped: provided that", "Meaning flipped: shall became may", "Can't check: RBI's text isn't stored."
+   */
   problems?: string[];
-  /** Optional detail: the duty's numbers and dates that are not in RBI's text ("21 days"). */
-  mismatchedFacts?: string[];
-  /** Optional detail: meaning words dropped or flipped in the plain line ("provided that"). */
-  meaningWordsDropped?: string[];
 };
 
 /** What kind of duty it is. 'process' is also the fallback when no rule matched. */
@@ -142,11 +142,6 @@ export type Obligation = {
   address?: string;
   /** The rule-based checks. Older servers leave it out. */
   checks?: DutyChecks;
-  /** Character offsets of the quote in the cited paragraph's body, [quoteStart, quoteEnd). Older servers leave them out. */
-  quoteStart?: number;
-  quoteEnd?: number;
-  /** The address of the paragraph the offsets refer to. */
-  quotePara?: string;
 };
 
 export type ApplicabilityFrom = 'inherited' | 'editor';

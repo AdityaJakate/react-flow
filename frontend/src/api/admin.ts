@@ -1,5 +1,5 @@
 import { request } from './client';
-import type { ApplicabilityFrom, ClassifiedBy, DueRule, DutyChecks, DutyFunction, DutyType, GateState, RbiReturn, SourceTag, StatusKind } from './types';
+import type { ApplicabilityFrom, ClassifiedBy, DueRule, DutyChecks, DutyFunction, DutyType, GateState, RbiReturn, SourceKind, SourceTag, StatusKind } from './types';
 
 export type EndKind = 'Withdrawn' | 'Superseded' | 'Repealed';
 
@@ -147,6 +147,10 @@ export type AiRun = {
   shadow?: boolean;
   /** Why the run stopped early, e.g. "monthly AI budget reached". */
   stoppedEarly?: string;
+  /** Why the run failed, when it did. */
+  error?: string;
+  /** What an editor did with a shadow run, and when. */
+  promotedAt?: string; promotedBy?: string; discardedAt?: string; discardedBy?: string;
 };
 
 /** A duty as a shadow run wrote it, or as the register holds it. */
@@ -159,11 +163,12 @@ export type CandidateDuty = {
 export type CandidateChange = { code: string; live: CandidateDuty; candidate: CandidateDuty; fields?: Record<string, { old?: string; new?: string }> };
 /** GET .../candidates: empty lists when no shadow run is waiting. */
 export type CandidatesDiff = {
-  aiRunId?: number; ranAt?: string; model?: string; promptVersion?: string;
+  /** The waiting shadow run; absent when none is waiting. A waiting run may match the register exactly (empty lists). */
+  aiRunId?: number; ranAt?: string; provider?: string; model?: string; promptVersion?: string;
   added: CandidateDuty[]; changed: CandidateChange[]; removed: CandidateDuty[];
 };
 /** POST .../candidates/promote and .../discard: what was done. */
-export type CandidatesResult = { added?: number; changed?: number; removed?: number; discarded?: number };
+export type CandidatesResult = { aiRunId?: number; added?: number; changed?: number; removed?: number; discarded?: number };
 
 export type ReturnDueRequest = { dueText: string; documentCode: string; para: string };
 
@@ -201,16 +206,25 @@ export type ReviewItem = {
   applicability?: unknown; applicabilityFrom: ApplicabilityFrom; documentApplicability?: unknown;
   documentSourceUrl?: string; documentStatusKind: StatusKind;
   /** RBI's stored text of the cited paragraphs; empty when not stored. */
-  paragraphs: { no: string; chapter?: string; text: string }[];
+  /**
+   * RBI's stored text of the cited paragraphs, the quoted one first. `address`: its label as `quotePara` writes it
+   * ("IV/2", "5.1", "Intro"); older servers leave it out.
+   */
+  paragraphs: { no: string; chapter?: string; text: string; address?: string }[];
   textStored: boolean;
   reportsNew: number; reportsTotal: number;
-  /** The register's label for it, AUTO_CHECKED included. Older servers leave it out and the page works it out. */
-  sourceTag?: SourceTag;
+  /**
+   * The register's label for it, AUTO_CHECKED included. The server sends the kind alone ("AUTO_CHECKED"); an object is
+   * read too. Older servers leave it out and the page works it out.
+   */
+  sourceTag?: SourceKind | SourceTag;
   /** The clause the duty cites, in full: "Ch IV, 2(1)(b)". Older servers leave it out. */
   address?: string;
   /** The rule-based checks. Older servers leave it out. */
   checks?: DutyChecks;
-  /** Where the quote is in the cited paragraph: offsets into the text of the paragraph at `quotePara`. */
+  /** The exact quoted sentence (with its proviso): the part of `storedQuote` at the offsets. */
+  quoteSentence?: string;
+  /** Where the quote is: offsets into the text of the paragraph whose `address` is `quotePara` (see `quoteAnchor`). */
   quoteStart?: number; quoteEnd?: number; quotePara?: string;
   /**
    * What the offsets count in: 'paragraph' (RBI's stored text of `quotePara`, the default) or 'stored_quote' (the stored

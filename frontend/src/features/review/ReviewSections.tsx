@@ -15,6 +15,8 @@ import { markLegend, parseRule, rbiTextHeading, reviewSourceTag, ruleText } from
 import { reviewKeys, useReviewMutation } from './useReviewMutation';
 
 const FAILED = "Couldn't save. Try again.";
+/** RBI's text isn't stored, so the sentence the duty rests on is marked inside the stored quote. */
+const STORED_QUOTE_LEGEND = 'Highlighted: the sentence picked from this quote. Underlined: meaning words.';
 const errorOf = (e: unknown) => (e instanceof ApiError && e.status === 400 ? e.message : e instanceof ApiError && e.status === 401 ? 'You were signed out. Sign in again.' : FAILED);
 
 function Section({ title, children }: { title: string; children: ReactNode }) {
@@ -25,8 +27,9 @@ function Section({ title, children }: { title: string; children: ReactNode }) {
 export function TextBeside({ item }: { item: ReviewItem }) {
   const only = item.paragraphs.length === 1;
   const ranges = item.paragraphs.map((p) => quoteRange(item, p, only));
-  // One highlight only: the first paragraph the quote is found in.
+  // One highlight only: the first paragraph the quote is found in (the server lists the quoted one first).
   const first = ranges.findIndex(Boolean);
+  const inQuote = storedQuoteRange(item);
   return (
     <div className="review-beside">
       <section className="review-pane">
@@ -53,7 +56,8 @@ export function TextBeside({ item }: { item: ReviewItem }) {
         {item.plain && <p>{item.plain}</p>}
         {item.storedQuote && <>
           <p className="small muted">{item.quoteVerified ? "Quote, matched to RBI's text" : "Quote, not matched to RBI's text"}</p>
-          <blockquote>{storedQuoteRange(item) ? <MarkedText text={item.storedQuote} quote={storedQuoteRange(item)} /> : item.storedQuote}</blockquote>
+          {inQuote && <p className="small muted">{STORED_QUOTE_LEGEND}</p>}
+          <blockquote>{inQuote ? <MarkedText text={item.storedQuote} quote={inQuote} /> : item.storedQuote}</blockquote>
         </>}
         {item.steps.length > 0 && <ol>{item.steps.map((s) => <li key={s}>{s}</li>)}</ol>}
         <p className="review-due">{item.due ? <DueLabel rule={item.due} /> : item.dueText}</p>

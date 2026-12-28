@@ -243,12 +243,15 @@ it('says who each duty covers and lets a reader report an error on it', async ()
 
 it('shows a duty that passed the automatic checks with its clause address', async () => {
   open(detail({
-    obligations: [obligation({ code: 'o3', title: 'Report frauds', para: '2', address: 'Ch IV, 2(1)(b)', source: 'ai', sourceTag: { kind: 'AUTO_CHECKED' } })],
+    obligations: [obligation({ code: 'o3', title: 'Report frauds', para: '2', address: 'Ch IV, 2(1)(b)', source: 'ai', sourceTag: { kind: 'AUTO_CHECKED' },
+      quote: 'Every NBFC shall report frauds.', quoteTag: 'RBI_TEXT' })],
   }), '/documents/md-1?tab=obligations');
   const card = (await screen.findByRole('heading', { name: /Report frauds/ })).closest('section')!;
   expect(within(card).getByText('Passed automatic checks · not read by a person')).toHaveClass('badge-green');
   expect(within(card).getByText('Ch IV, 2(1)(b)')).toBeInTheDocument();
   expect(within(card).queryByText('Para 2')).not.toBeInTheDocument();
+  // RBI's sentence names the chapter too, as paragraph numbers can repeat across chapters.
+  expect(within(card).getByRole('heading', { name: "RBI's text, Ch IV, 2(1)(b) RBI text" })).toBeInTheDocument();
   // Not an AI draft: it isn't hidden or marked as one.
   expect(card).not.toHaveClass('is-ai-unchecked');
 });

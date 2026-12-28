@@ -13,7 +13,7 @@ import { usePageTitle } from '../../hooks/usePageTitle';
 import { POLL_MS } from './jobs/useJobs';
 
 /** One key and one fetch; reads again every 5 s only while a score run is going on, as the jobs page does. */
-export const accuracyQuery = queryOptions({
+const accuracyQuery = queryOptions({
   queryKey: ['admin-accuracy'],
   queryFn: () => adminApi.accuracy(),
   refetchInterval: (q) => (q.state.data?.running ? POLL_MS : false),
