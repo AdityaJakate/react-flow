@@ -18,7 +18,7 @@ Option 3. `ParagraphIndex` resolves "IV/2", "Ch IV, 2" or a bare "2" (one chapte
 
 Older quotes are moved by a manual job, `re-anchor-quotes`, not a migration: it needs the parsers, can run again after RBI's text is imported, and keeps codes, titles and review marks. Until it runs, quotes in documents that repeat numbers across chapters are hidden and counted by the trust gate.
 
-Exports follow the labels: AI drafts are left out of CSV (unless asked for by name), the calendar (always) and the weekly email; the calendar also waits for an editor on returns, prohibitions, board approvals and penalised themes. Each file says how many lines it left out and why.
+Exports follow the labels: AI drafts are always left out of the CSV and the calendar (an `includeUncheckedAi=true` request is ignored) and of the weekly email; the calendar also waits for an editor on returns, prohibitions, board approvals and penalised themes. Each file says how many lines it left out and why.
 
 ## What it costs
 

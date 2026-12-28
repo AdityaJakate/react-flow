@@ -94,4 +94,25 @@ class ParagraphIndexTest {
         assertEquals(List.of(ParagraphIndex.Status.CHAPTER, ParagraphIndex.Status.FOUND), r.stream().map(ParagraphIndex.Resolution::status).toList());
         assertEquals(List.of("Fifty-four.", "Twelve."), index.sourcesFor("Ch IIIA, 12"));
     }
+
+    /** Every label the prompt shows must resolve to that one paragraph, whatever the chapter is called. */
+    @Test
+    void everyLabelResolvesBackToItsOwnParagraph() {
+        ParagraphIndex mixed = new ParagraphIndex(List.of(
+                new ParagraphIndex.Para("1", "c1", "Opening text", "Opening one."),
+                new ParagraphIndex.Para("2", "c1", "Opening text", "Opening two."),
+                new ParagraphIndex.Para("1", "c2", "Chapter 4: Scope", "Chapter four one."),
+                new ParagraphIndex.Para("2", "c2", "Chapter 4: Scope", "Chapter four two."),
+                new ParagraphIndex.Para("2", "c3", "Chapter IV - Duties", "Chapter IV two.")), null);
+        for (ParagraphIndex.Para p : mixed.paragraphs()) {
+            String label = mixed.label(p);
+            ParagraphIndex.Resolution r = mixed.resolve(label);
+            assertEquals(ParagraphIndex.Status.FOUND, r.status(), label);
+            assertEquals(List.of(p), r.paragraphs(), label);
+            assertEquals(label, r.label());
+        }
+        assertEquals("c1/2", mixed.label(mixed.paragraphs().get(1)));
+        assertEquals("4/2", mixed.label(mixed.paragraphs().get(3)));
+        assertEquals(ParagraphIndex.Status.AMBIGUOUS, mixed.resolve("2").status());
+    }
 }

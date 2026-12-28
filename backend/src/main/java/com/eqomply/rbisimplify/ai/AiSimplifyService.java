@@ -382,7 +382,7 @@ public class AiSimplifyService {
             String plain = duty.plain() == null ? null : duty.plain().strip();
             String para = trim(String.join(", ", cited.labels()), 60);
             QuoteAnchor.Anchor anchor = QuoteAnchor.anchor(List.of(index), para, null, blankToNull(duty.quote()), title, plain);
-            String quote = anchor.placed() && anchor.quote() != null ? anchor.quote() : wholeParagraph(byNo, cited.labels().get(0), d);
+            String quote = anchor.placed() && anchor.quote() != null ? anchor.quote() : wholeParagraph(index, byNo, cited.labels().get(0), d);
             duties.add(new AiObligationSync.Duty(title, plain, para, quote,
                     duty.due() == null || duty.due().isBlank() ? null : duty.due().strip(), duty.dutyType(), duty.functions(),
                     anchor.placed() ? anchor : null));
@@ -414,10 +414,17 @@ public class AiSimplifyService {
      * The cited paragraph's whole text, as quotes were before the exact sentence: only when no sentence could be placed,
      * such as for a paragraph that holds an editor's summary rather than RBI's words (its quote is then never shown).
      */
-    private static String wholeParagraph(Map<String, Paragraph> byNo, String label, Document d) {
-        Paragraph p = byNo.get(ParagraphIndex.key(label));
-        String body = p != null ? Objects.toString(p.body, "") : Objects.toString(d.preamble, "");
-        return trim(body.strip(), 1500);
+    private static String wholeParagraph(ParagraphIndex index, Map<String, Paragraph> byNo, String label, Document d) {
+        ParagraphIndex.Resolution r = index.resolve(label);
+        String body;
+        if (r.found() && !r.paragraphs().isEmpty()) body = Objects.toString(r.paragraphs().get(0).body(), "");
+        else if ("intro".equals(ParagraphIndex.key(label))) body = Objects.toString(d.preamble, "");
+        else {
+            // A label such as "IV/2" is never a key of byNo; an editor's "In short" paragraph is found by its bare number.
+            Paragraph p = byNo.get(ParagraphIndex.key(label));
+            body = p == null ? "" : Objects.toString(p.body, "");
+        }
+        return body.isBlank() ? null : trim(body.strip(), 1500);
     }
 
     private static String blankToNull(String s) {

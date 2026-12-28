@@ -54,13 +54,15 @@ public class ReviewQueue {
      * offsets into the text of the paragraph whose {@code address} is {@code quotePara} when {@code quoteAnchor} is
      * "paragraph", or into {@code storedQuote} itself when it is "stored_quote" (RBI's paragraph text isn't stored).
      * {@code address}: the cited clause ("Ch IV, 2(1)(b)"). {@code checks}: the automatic checks (AI duties only).
-     * {@code sourceTag}: AI_UNCHECKED, AUTO_CHECKED, REVIEWED, RBI_TEXT or OUR_MAPPING.
+     * {@code sourceTag}: as on obligation views, {@code kind} AI_UNCHECKED, AUTO_CHECKED, REVIEWED, RBI_TEXT or OUR_MAPPING,
+     * with {@code reviewedBy}, {@code reviewedAt} and {@code address} for REVIEWED.
      */
     public record ReviewItem(@JsonUnwrapped ReviewRow row, String plain, List<String> steps, String storedQuote, DueRuleView due,
                              String dueText, JsonNode applicability, String applicabilityFrom, JsonNode documentApplicability,
                              String documentSourceUrl, String documentStatusKind, List<ParagraphText> paragraphs, boolean textStored,
                              int reportsNew, int reportsTotal, String quoteSentence, Integer quoteStart, Integer quoteEnd,
-                             String quotePara, String quoteAnchor, String address, Dtos.ChecksView checks, String sourceTag) {}
+                             String quotePara, String quoteAnchor, String address, Dtos.ChecksView checks,
+                             Dtos.SourceTagView sourceTag) {}
 
     public record ReviewQueuePage(List<ReviewItem> items, int page, int size, long total) {}
 
@@ -132,9 +134,14 @@ public class ReviewQueue {
                     DueText.withReference(o.dueRule(), today), o.applicability, DtoMapper.dbValue(o.applicabilityFrom), d.applicability,
                     d.sourceUrl, status.of(d).kind().name(), paragraphs(index, o.para, o.quotePara), !index.isEmpty(), c.open(), c.total(),
                     o.quoteSentence(), o.quoteStart, o.quoteEnd, o.quotePara, o.quoteAnchor, o.address, DtoMapper.checks(o),
-                    SourceTag.of(o).kind().name()));
+                    tagView(SourceTag.of(o))));
         }
         return out;
+    }
+
+    /** The source tag as obligation views send it: kind, and for REVIEWED who, when and the clause address. */
+    private static Dtos.SourceTagView tagView(SourceTag t) {
+        return new Dtos.SourceTagView(t.kind().name(), t.reviewedBy(), t.reviewedAt(), t.address());
     }
 
     /** The quoted paragraph first, then the others the citation names. */

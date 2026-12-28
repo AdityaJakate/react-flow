@@ -25,9 +25,9 @@ class ExportGateTest {
 
     @Test
     void theRules() {
-        assertFalse(ExportGate.inRegisterFile("AI_UNCHECKED", false));
-        assertTrue(ExportGate.inRegisterFile("AI_UNCHECKED", true), "the CSV includes AI drafts only when asked for by name");
-        assertTrue(ExportGate.inRegisterFile("AUTO_CHECKED", false));
+        assertFalse(ExportGate.inRegisterFile("AI_UNCHECKED"), "an AI draft never reaches the CSV");
+        assertTrue(ExportGate.inRegisterFile("AUTO_CHECKED"));
+        assertTrue(ExportGate.inRegisterFile("REVIEWED"));
         assertFalse(ExportGate.inCalendar("AI_UNCHECKED", "process", false));
         assertTrue(ExportGate.inCalendar("AUTO_CHECKED", "process", false));
         assertFalse(ExportGate.inCalendar("AUTO_CHECKED", "return", false));
@@ -46,7 +46,7 @@ class ExportGateTest {
     void theCsvAndCalendarSayWhatTheyLeftOut() {
         List<ObligationView> all = List.of(duty("a", "AI_UNCHECKED", "process", false), duty("b", "AUTO_CHECKED", "process", false),
                 duty("c", "AUTO_CHECKED", "return", false), duty("d", "REVIEWED", "return", false), duty("e", "AUTO_CHECKED", "policy", true));
-        List<ObligationView> csvRows = all.stream().filter(o -> ExportGate.inRegisterFile(o.sourceTag().kind(), false)).toList();
+        List<ObligationView> csvRows = all.stream().filter(o -> ExportGate.inRegisterFile(o.sourceTag().kind())).toList();
         RegisterSnapshot s = new RegisterSnapshot(csvRows, Map.of("kyc", RegisterFilesTest.doc("kyc", "KYC Directions", TODAY)), List.of(),
                 Map.of(), null, false, TODAY, null, new GateState(true, List.of(), GateState.MET_LINE), all, 2, 1);
 

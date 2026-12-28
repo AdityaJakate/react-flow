@@ -66,4 +66,15 @@ class QuoteAnchorTest {
         assertEquals(stored, a.source());
         assertEquals(QuoteAnchor.Outcome.NO_QUOTE, QuoteAnchor.anchor(List.of(ParagraphIndex.EMPTY), "34", null, null, "t", null).outcome());
     }
+
+    @Test
+    void aStoredQuoteCutAt1500CharactersIsStillFound() {
+        // Before exact sentences, a long paragraph was stored cut short with " …" at the end.
+        String cut = CH4_2.substring(0, CH4_2.indexOf(" The form")) + " …";
+        QuoteAnchor.Anchor a = QuoteAnchor.anchor(List.of(text), "2", cut, null, "Give the borrower an application form in their language", null);
+        assertEquals(QuoteAnchor.Outcome.PARAGRAPH, a.outcome());
+        assertEquals("IV/2", a.quotePara());
+        assertEquals("An NBFC shall give the borrower a loan application form in a language understood by the borrower.", a.quote());
+        assertEquals("words … left out", QuoteAnchor.untruncated("words … left out"), "only a cut at the very end is undone");
+    }
 }

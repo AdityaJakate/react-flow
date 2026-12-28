@@ -134,8 +134,8 @@ class HabitIntegrationTest {
 
         String withAi = mvc.perform(get("/api/export/register.csv").param("profile", NBFC).param("includeUncheckedAi", "true"))
                 .andExpect(status().isOk()).andReturn().getResponse().getContentAsString(StandardCharsets.UTF_8);
-        assertEquals(all, records(withAi).size() - head - footer);
-        assertEquals("No lines left out.", unquote(records(withAi).get(0)));
+        assertEquals(records(csv).size(), records(withAi).size(), "includeUncheckedAi is ignored: AI drafts never leave the app");
+        assertFalse(withAi.contains(",AI draft · not checked,"), "no AI draft row, even when asked for");
 
         mvc.perform(get("/api/export/register.csv").param("scope", "mine")).andExpect(status().isBadRequest())
                 .andExpect(jsonPath("$.error").value("Choose your entity type first, or use scope=all."));

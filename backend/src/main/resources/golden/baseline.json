@@ -1,5 +1,5 @@
 {
-  "note" : "Scores of the migrated register (every Flyway migration and the seed pack, no re-anchor run) against the hand-checked set, from the first run of GoldenScoreIntegrationTest. The set was labelled by an AI compliance agent, not a person. The test fails when an overall measure falls more than 3 points below this. Delete this file and run the test to record a new baseline.",
+  "note" : "Scores of the migrated register (every Flyway migration and the seed pack, no re-anchor run) against the hand-checked set, from the first run of GoldenScoreIntegrationTest. The set was labelled by an AI compliance agent, not a person. The test fails when an overall measure falls more than 3 points below this. Run the test with -Dgolden.recordBaseline=true to record a new baseline.",
   "recordedOn" : "2026-12-28",
   "promptVersion" : "8",
   "overall" : {

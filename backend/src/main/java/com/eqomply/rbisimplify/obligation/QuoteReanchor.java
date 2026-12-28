@@ -123,7 +123,7 @@ public class QuoteReanchor {
     static boolean stillPlaced(Obligation o, CitedText text) {
         if (o.quote == null || o.quoteStart == null || o.quoteEnd == null || o.quoteSourceSha == null) return false;
         if (Obligation.ANCHOR_PARAGRAPH.equals(o.quoteAnchor)) {
-            return QuoteVerifier.verifySpan(o.quote, o.quoteStart, o.quoteEnd, o.quoteSourceSha, text.sourcesFor(o.quotePara))
+            return QuoteVerifier.verifySpan(o.quote, o.quoteStart, o.quoteEnd, o.quoteSourceSha, text.everySourceFor(o.quotePara))
                     == QuoteVerifier.Result.VERIFIED;
         }
         return Obligation.ANCHOR_STORED_QUOTE.equals(o.quoteAnchor) && text.texts().stream().allMatch(ParagraphIndex::isEmpty)

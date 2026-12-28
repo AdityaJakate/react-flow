@@ -91,6 +91,13 @@ public class Obligation {
     @JdbcTypeCode(SqlTypes.JSON) @Column(name = "check_problems") public List<String> checkProblems = new ArrayList<>();
     @Column(name = "checked_at") public Instant checkedAt;
 
+    /** Column sizes of address and quote_para (V52). */
+    public static final int ADDRESS_MAX = 80, QUOTE_PARA_MAX = 60;
+
+    static String cut(String s, int max) {
+        return s == null || s.length() <= max ? s : s.substring(0, max);
+    }
+
     public static final String ANCHOR_PARAGRAPH = "paragraph";
     public static final String ANCHOR_STORED_QUOTE = "stored_quote";
 
@@ -147,7 +154,7 @@ public class Obligation {
     /** Applies where a quote was placed ({@link QuoteAnchor}); the quote itself changes only when placed in RBI's text. */
     public void applyAnchor(QuoteAnchor.Anchor a, Instant at) {
         citationAmbiguous = a.outcome() == QuoteAnchor.Outcome.AMBIGUOUS;
-        if (a.address() != null) address = a.address();
+        if (a.address() != null) address = cut(a.address(), ADDRESS_MAX);
         if (!a.placed()) {
             quoteStart = null; quoteEnd = null; quotePara = null; quoteSourceSha = null; quoteAnchor = null;
             return;
@@ -156,7 +163,7 @@ public class Obligation {
         if (inParagraph && a.quote() != null) quote = a.quote();
         quoteStart = a.span() == null ? null : a.span().start();
         quoteEnd = a.span() == null ? null : a.span().end();
-        quotePara = a.quotePara();
+        quotePara = cut(a.quotePara(), QUOTE_PARA_MAX);
         quoteSourceSha = a.sha();
         quoteAnchor = inParagraph ? ANCHOR_PARAGRAPH : ANCHOR_STORED_QUOTE;
         anchoredAt = at;

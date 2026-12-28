@@ -62,6 +62,8 @@ public final class ParagraphIndex {
     private static final Pattern CHAPTER_PREFIX = Pattern.compile("^ch(?:apter)?\\.?\\s*([ivxlc]+[a-z]?|\\d{1,2}[a-z]?|c\\d+)\\s*[/:,\\-–\\s]\\s*(\\d.*)$");
     /** "iv/2", "iv-2", "iv 2": a Roman chapter number, then the paragraph. */
     private static final Pattern ROMAN_PREFIX = Pattern.compile("^([ivxlc]+[a-z]?)\\s*[/\\-–\\s]\\s*(\\d.*)$");
+    /** "4/2", "c1/2": a label {@link #label} wrote for a chapter numbered in figures or named without a number. */
+    private static final Pattern LABEL_PREFIX = Pattern.compile("^([a-z0-9]+)\\s*/\\s*(\\d.*)$");
     /** "5.1(ii)" → "5.1" and "(ii)"; anything after (a range's "-5.3") is ignored. */
     private static final Pattern NUMBER = Pattern.compile("^(\\d{1,3}[a-z]{0,2}(?:\\.\\d{1,3}[a-z]?)*)\\s*((?:\\([^()]{1,8}\\)\\s*)*)");
 
@@ -171,8 +173,10 @@ public final class ParagraphIndex {
         String chapter = null, rest = k;
         Matcher cp = CHAPTER_PREFIX.matcher(k);
         Matcher rp = ROMAN_PREFIX.matcher(k);
+        Matcher lp = LABEL_PREFIX.matcher(k);
         if (cp.matches()) { chapter = cp.group(1); rest = cp.group(2).strip(); }
         else if (rp.matches()) { chapter = rp.group(1); rest = rp.group(2).strip(); }
+        else if (lp.matches() && byChapter.containsKey(lp.group(1))) { chapter = lp.group(1); rest = lp.group(2).strip(); }
         Matcher n = NUMBER.matcher(rest);
         boolean numbered = n.find();
         String no = numbered ? n.group(1) : rest;
@@ -235,7 +239,7 @@ public final class ParagraphIndex {
                     List.of(
                             "A paragraph keeps its whole number: \"5.1\", \"5.1.2\" and \"12A\" are paragraphs of their own.",
                             "When a document uses the same number in more than one chapter, the AI is shown that paragraph as \"IV/2\" and must cite it so. A number used once is shown and cited as it is.",
-                            "A citation may name the chapter as \"IV/2\", \"IV-2\", \"Ch IV, 2\" or \"Chapter IV: 2\". A sub-clause such as \"(1)(b)\" stays in the address.",
+                            "A citation may name the chapter as \"IV/2\", \"IV-2\", \"Ch IV, 2\" or \"Chapter IV: 2\"; a chapter numbered in figures as \"4/2\", and one named without a number by its code, as \"c1/2\". A sub-clause such as \"(1)(b)\" stays in the address.",
                             "A bare number used in only one chapter is that paragraph. Used in several, the citation is ambiguous: an AI duty citing it is dropped and counted, never guessed.",
                             "Readers see the address as \"Ch IV, 2(1)(b)\" or \"Para 5.1\".",
                             "\"Intro\" is the preamble, and \"Ch IIIA\" on its own is the whole chapter.",

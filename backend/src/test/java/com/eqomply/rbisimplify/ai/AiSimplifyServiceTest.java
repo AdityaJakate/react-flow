@@ -178,6 +178,34 @@ class AiSimplifyServiceTest {
     }
 
     @Test
+    void aDutyNoLongerPlacedLosesTheOffsetsOfItsOlderQuote() {
+        Document d = repeating();
+        com.eqomply.rbisimplify.document.Paragraph summary = new com.eqomply.rbisimplify.document.Paragraph();
+        summary.chapter = d.chapters.get(1); summary.document = d; summary.no = "5"; summary.sortOrder = 9;
+        summary.body = "In short: acknowledge applications quickly.";
+        d.chapters.get(1).paragraphs.add(summary);
+        Obligation old = new Obligation();
+        old.code = "ai-md-rep-1"; old.document = d; old.source = Obligation.SOURCE_AI; old.title = "Acknowledge applications";
+        old.para = "5"; old.quote = "The NBFC shall acknowledge every application within 7 days.";
+        old.quoteStart = 0; old.quoteEnd = old.quote.length(); old.quotePara = "3"; old.quoteAnchor = Obligation.ANCHOR_PARAGRAPH;
+        old.quoteSourceSha = com.eqomply.rbisimplify.obligation.QuoteSpan.sha(old.quote); old.address = "Para 3"; old.citationAmbiguous = true;
+        ObligationRepository repo = mock(ObligationRepository.class);
+        when(repo.findByDocumentOrderBySortOrder(d)).thenReturn(new java.util.ArrayList<>(List.of(old)));
+
+        AiResult r = new AiResult(List.of(), "", List.of(new AiResult.Duty("Acknowledge applications", "Plain.", List.of("5"), "", "process",
+                List.of())), List.of());
+        service(repo).storeWithReport(d, Simplifier.Answer.done(r, "m", 1, 1));
+
+        assertEquals("In short: acknowledge applications quickly.", old.quote, "an editor's summary paragraph, never shown as RBI's words");
+        assertNull(old.quoteAnchor, "the older reading's placing is gone");
+        assertNull(old.quoteStart);
+        assertNull(old.quoteSourceSha);
+        assertFalse(old.citationAmbiguous);
+        assertNull(old.address, "paragraph 5 isn't RBI's text, so it has no address of its own");
+        assertFalse(old.autoChecked());
+    }
+
+    @Test
     void declinedAndFailedAnswersKeepTheExtract() throws Exception {
         Document d = loaded();
         AiSimplifyService s = service(mock(ObligationRepository.class));

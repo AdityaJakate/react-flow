@@ -23,8 +23,7 @@ import java.util.stream.Collectors;
 
 /**
  * The register as a file: CSV for spreadsheets and iCalendar for calendars. Both hold what the Obligations page shows
- * for the same answers and scope, with AI drafts left out ({@link ExportGate}; the CSV includes them only when asked
- * for), say how many lines were left out and why, and say whether the register's checks are met yet (as of the last
+ * for the same answers and scope, with AI drafts always left out ({@link ExportGate}), say how many lines were left out and why, and say whether the register's checks are met yet (as of the last
  * ten minutes). The calendar never holds AI drafts, and holds high-risk duties only once an editor has checked them.
  */
 @Service
@@ -48,15 +47,17 @@ public class RegisterExport {
     /** A file to download: its name and its text. */
     public record ExportFile(String filename, String body) {}
 
+    /** The CSV. AI drafts never leave the app, so {@code includeUncheckedAi} is ignored (kept for older callers). */
     @Transactional(readOnly = true)
     public ExportFile csv(Map<String, Object> profile, String scope, boolean includeUncheckedAi) {
-        RegisterSnapshot s = snapshot(profile, ExportScope.resolve(scope, profile), includeUncheckedAi);
+        RegisterSnapshot s = snapshot(profile, ExportScope.resolve(scope, profile), false);
         return new ExportFile("rbi-simplify-register-" + s.today() + ".csv", CsvWriter.write(RegisterCsv.rows(s, clock.getZone())));
     }
 
+    /** The calendar. AI drafts never reach it either, so {@code includeUncheckedAi} is ignored. */
     @Transactional(readOnly = true)
     public ExportFile ics(Map<String, Object> profile, String scope, boolean includeUncheckedAi) {
-        RegisterSnapshot s = snapshot(profile, ExportScope.resolve(scope, profile), includeUncheckedAi);
+        RegisterSnapshot s = snapshot(profile, ExportScope.resolve(scope, profile), false);
         RegisterCalendar.Built cal = RegisterCalendar.build(s, links, clock.getZone());
         return new ExportFile("rbi-simplify-dates-" + s.today() + ".ics",
                 IcsWriter.write(CALENDAR_NAME, cal.leftOutLine(), clock.instant(), cal.events()));
@@ -67,7 +68,7 @@ public class RegisterExport {
         if (scope == ExportScope.MINE && view.entityTypeName() == null)
             throw EntityTypeRepository.unknownCode(view.entityType());
         List<ObligationView> rows = view.obligations().stream()
-                .filter(o -> ExportGate.inRegisterFile(o.sourceTag().kind(), includeUncheckedAi)).toList();
+                .filter(o -> ExportGate.inRegisterFile(o.sourceTag().kind())).toList();
         Map<String, DocumentSummary> docs = view.documents().stream()
                 .collect(Collectors.toMap(DocumentSummary::code, Function.identity(), (a, b) -> a));
         LocalDate today = statuses.today();

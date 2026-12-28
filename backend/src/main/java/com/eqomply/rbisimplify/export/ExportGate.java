@@ -33,9 +33,9 @@ public final class ExportGate {
         return penalisedTheme || dutyType != null && HIGH_RISK_TYPES.contains(dutyType);
     }
 
-    /** True when a line with this tag reaches the CSV; AI drafts only when asked for by name. */
-    public static boolean inRegisterFile(String tagKind, boolean includeAiDrafts) {
-        return includeAiDrafts || !aiDraft(tagKind);
+    /** True when a line with this tag reaches the CSV: never an AI draft. */
+    public static boolean inRegisterFile(String tagKind) {
+        return !aiDraft(tagKind);
     }
 
     /** True when a line reaches the calendar: never an AI draft, and a high-risk duty only once an editor checked it. */
@@ -73,7 +73,7 @@ public final class ExportGate {
             super("export-gate", "What leaves the app",
                     "The CSV download, the calendar file and the weekly email.",
                     List.of(
-                            "An AI draft that no automatic check has passed is left out of the CSV, the calendar and the weekly email. The CSV includes AI drafts only when asked for by name, each labelled \"AI draft · not checked\".",
+                            "An AI draft that no automatic check has passed is left out of the CSV, the calendar and the weekly email, whatever the request asks for.",
                             "A line that passed every automatic check is exported with the label \"Passed automatic checks · not read by a person\".",
                             "The calendar holds a return, a prohibition, a board approval or a duty on a theme RBI has penalised only once an editor has checked it.",
                             "The CSV's first line and the calendar's description say how many lines were left out and why; the weekly email says how many AI drafts due in its 30 days were left out."),

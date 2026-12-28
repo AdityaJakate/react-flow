@@ -84,8 +84,9 @@ public final class QuoteAnchor {
     private record Hit(ParagraphIndex index, ParagraphIndex.Para para, ParagraphIndex.Resolution part) {}
 
     /** The stored quote decides which paragraph: the cited ones first, else any paragraph of the stored text. */
-    private static Anchor reanchor(List<ParagraphIndex> texts, List<Hit> candidates, String stored, String aiQuote, String title,
+    private static Anchor reanchor(List<ParagraphIndex> texts, List<Hit> candidates, String storedQuote, String aiQuote, String title,
                                    String plain, List<ParagraphIndex.Resolution> parts) {
+        String stored = untruncated(storedQuote);
         List<Hit> hits = containing(candidates, stored);
         if (hits.isEmpty()) {
             List<Hit> everywhere = new ArrayList<>();
@@ -100,6 +101,17 @@ public final class QuoteAnchor {
         QuoteSpan within = QuoteSpan.find(h.para().body(), stored);
         QuoteSpan span = SentencePicker.pick(h.para().body(), title, plain, aiQuote, within);
         return placed(h, span == null ? within : span, parts);
+    }
+
+    /**
+     * A quote stored before exact sentences was the whole paragraph, cut at 1,500 characters with " …" at the end; the
+     * part before the cut is RBI's words as stored, so that part is what is looked for.
+     */
+    static String untruncated(String stored) {
+        String s = stored.strip();
+        if (!s.endsWith("\u2026")) return stored;
+        String head = s.substring(0, s.length() - 1).strip();
+        return head.isEmpty() || head.contains("\u2026") ? stored : head;
     }
 
     private static List<Hit> containing(List<Hit> hits, String quote) {

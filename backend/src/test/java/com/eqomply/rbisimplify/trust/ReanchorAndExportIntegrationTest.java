@@ -193,7 +193,10 @@ class ReanchorAndExportIntegrationTest {
                 .andExpect(jsonPath("$.quoteStart").value(0))
                 .andExpect(jsonPath("$.paragraphs[0].address").value("IV/2"))
                 .andExpect(jsonPath("$.checks.factsMatch").value(true))
-                .andExpect(jsonPath("$.sourceTag").value("AUTO_CHECKED"));
+                .andExpect(jsonPath("$.sourceTag.kind").value("AUTO_CHECKED"));
+        mvc.perform(get("/api/admin/review/items/" + REVIEWED_RETURN).with(user("editor1"))).andExpect(status().isOk())
+                .andExpect(jsonPath("$.sourceTag.kind").value("REVIEWED"))
+                .andExpect(jsonPath("$.sourceTag.address").value("Ch IV, 2"));
 
         QuoteReanchor.Report second = reanchor.run();
         assertEquals(0, second.anchored(), second.toString());

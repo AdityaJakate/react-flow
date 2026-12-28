@@ -27,7 +27,7 @@ public final class ObligationChecks {
 
         QuoteVerifier.Result span;
         if (o.quote == null) span = QuoteVerifier.Result.NO_QUOTE;
-        else if (placed) span = QuoteVerifier.verifySpan(o.quote, o.quoteStart, o.quoteEnd, o.quoteSourceSha, text.sourcesFor(o.quotePara));
+        else if (placed) span = QuoteVerifier.verifySpan(o.quote, o.quoteStart, o.quoteEnd, o.quoteSourceSha, text.everySourceFor(o.quotePara));
         else span = text.sourcesFor(o.para).isEmpty() ? QuoteVerifier.Result.NO_SOURCE : QuoteVerifier.Result.NOT_FOUND;
         if (placed) o.quoteVerified = span == QuoteVerifier.Result.VERIFIED;
 

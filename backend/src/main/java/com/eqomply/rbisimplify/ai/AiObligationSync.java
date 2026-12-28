@@ -106,6 +106,13 @@ public class AiObligationSync {
         o.steps = new ArrayList<>(DueRuleParser.takeDueStep(o.steps).otherSteps());
         o.applyDueRule(DueRuleParser.parse(duty.dueText(), duty.title(), duty.plain(), duty.para()));
         if (duty.anchor() != null) o.applyAnchor(duty.anchor(), clock.instant());
+        else {
+            // Not placed this time: an older reading's offsets would point at another quote, so they go.
+            o.quoteStart = null; o.quoteEnd = null; o.quotePara = null; o.quoteSourceSha = null; o.quoteAnchor = null;
+            o.citationAmbiguous = false;
+            o.address = index.resolveAll(duty.para()).stream().filter(r -> r.status() == ParagraphIndex.Status.FOUND)
+                    .map(ParagraphIndex.Resolution::address).filter(a -> a.length() <= Obligation.ADDRESS_MAX).findFirst().orElse(null);
+        }
         // The quote is placed afresh by this reading, so nothing from an older placing holds it back.
         o.awaitingReanchor = false;
         ObligationChecks.refresh(o, new CitedText(List.of(index)), !index.isEmpty(), index.numbersRepeatAcrossChapters(), clock.instant());

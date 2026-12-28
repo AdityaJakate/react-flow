@@ -34,8 +34,8 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 
 /**
  * The register as every migration and the seed pack leave it, scored against the hand-checked set. Prints the scores.
- * Each overall measure must stay within 3 points of src/main/resources/golden/baseline.json; when that file is missing
- * (the very first run), this run writes it. To move the baseline on purpose, delete the file and run this test.
+ * Each overall measure must stay within 3 points of src/main/resources/golden/baseline.json. To move the baseline on
+ * purpose, run this test with -Dgolden.recordBaseline=true (it then writes the file from this run) and commit it.
  */
 @SpringBootTest(properties = {
         "app.ingest.enabled=false", "app.rbi-import.enabled=false", "app.ai.enabled=false", "app.admin.password=test-only"})
@@ -48,6 +48,8 @@ class GoldenScoreIntegrationTest {
 
     static final Path BASELINE = Path.of("src/main/resources/golden", GoldenSet.BASELINE);
     static final double ALLOWED_DROP = 3.0;
+    /** Set to true to write the baseline from this run, on purpose. */
+    static final String RECORD_BASELINE = "golden.recordBaseline";
 
     @Autowired JobRunner jobs;
     @Autowired GoldenScoreService scores;
@@ -68,10 +70,12 @@ class GoldenScoreIntegrationTest {
             assertTrue(d.has("goldDuties") && d.has("storedDuties") && d.has("complete") && d.has("fragments"), d.toString());
         }
 
-        if (!Files.exists(BASELINE)) {
+        if (Boolean.getBoolean(RECORD_BASELINE)) {
             Files.writeString(BASELINE, baseline(latest));
-            System.out.println("Wrote the first baseline to " + BASELINE.toAbsolutePath());
+            System.out.println("Wrote the baseline to " + BASELINE.toAbsolutePath());
         }
+        assertTrue(Files.exists(BASELINE), "No baseline to compare with: run this test once with -D" + RECORD_BASELINE + "=true and commit "
+                + BASELINE + ". A missing file must not let a drop pass unseen.");
         JsonNode base = json.readTree(Files.readString(BASELINE));
         for (var e : (Iterable<java.util.Map.Entry<String, JsonNode>>) () -> base.get("overall").fields()) {
             JsonNode was = e.getValue(), now = latest.get("overall").get(e.getKey());
@@ -101,8 +105,8 @@ class GoldenScoreIntegrationTest {
         ObjectNode b = json.createObjectNode();
         b.put("note", "Scores of the migrated register (every Flyway migration and the seed pack, no re-anchor run) against the "
                 + "hand-checked set, from the first run of GoldenScoreIntegrationTest. The set was labelled by an AI compliance agent, "
-                + "not a person. The test fails when an overall measure falls more than 3 points below this. Delete this file and run "
-                + "the test to record a new baseline.");
+                + "not a person. The test fails when an overall measure falls more than 3 points below this. Run the test with -Dgolden.recordBaseline=true "
+                + "to record a new baseline.");
         b.put("recordedOn", LocalDate.now().toString());
         b.put("promptVersion", com.eqomply.rbisimplify.ai.AiSimplifyService.PROMPT_VERSION);
         b.set("overall", latest.get("overall"));

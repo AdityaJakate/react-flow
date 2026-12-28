@@ -28,8 +28,8 @@ public class ExportController {
     }
 
     /**
-     * The register as CSV for Excel. AI drafts are left out unless includeUncheckedAi=true; the first line says how many
-     * lines were left out and why, and the Label column says what each line passed.
+     * The register as CSV for Excel. AI drafts are always left out (includeUncheckedAi is ignored, as on the calendar);
+     * the first line says how many lines were left out and why, and the Label column says what each line passed.
      */
     @GetMapping("/register.csv")
     public ResponseEntity<byte[]> csv(@RequestParam(required = false) String profile, @RequestParam(required = false) String scope,
