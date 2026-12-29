@@ -12,6 +12,11 @@ public interface ObligationAuditRepository extends JpaRepository<ObligationAudit
     Page<ObligationAudit> findByStatusAndAcceptedByNotOrderBySampledAtAscIdAsc(String status, String acceptedBy, Pageable page);
     long countByStatusAndAcceptedBy(String status, String acceptedBy);
     long countByStatus(String status);
+
+    /** The audit, locked for the rest of the transaction, so two editors can't both decide it. */
+    @org.springframework.data.jpa.repository.Lock(jakarta.persistence.LockModeType.PESSIMISTIC_WRITE)
+    @Query("select a from ObligationAudit a where a.id = :id")
+    java.util.Optional<ObligationAudit> lockById(@org.springframework.data.repository.query.Param("id") long id);
     List<ObligationAudit> findByObligationCodeAndStatus(String code, String status);
     List<ObligationAudit> findByBatchIdAndStatus(String batchId, String status);
 

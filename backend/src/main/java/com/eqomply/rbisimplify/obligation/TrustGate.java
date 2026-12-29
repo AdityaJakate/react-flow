@@ -24,9 +24,11 @@ public class TrustGate {
     private final JdbcTemplate jdbc;
     private final TrustBackfill backfill;
     private final com.eqomply.rbisimplify.ai.AiRunLog runs;
+    private final com.eqomply.rbisimplify.document.DocumentStatusService statuses;
 
-    public TrustGate(ViewService views, JdbcTemplate jdbc, TrustBackfill backfill, com.eqomply.rbisimplify.ai.AiRunLog runs) {
-        this.views = views; this.jdbc = jdbc; this.backfill = backfill; this.runs = runs;
+    public TrustGate(ViewService views, JdbcTemplate jdbc, TrustBackfill backfill, com.eqomply.rbisimplify.ai.AiRunLog runs,
+                     com.eqomply.rbisimplify.document.DocumentStatusService statuses) {
+        this.views = views; this.jdbc = jdbc; this.backfill = backfill; this.runs = runs; this.statuses = statuses;
     }
 
     /** The most documents {@link Metrics#documentsCapHitCodes} lists. */
@@ -104,14 +106,22 @@ public class TrustGate {
             if (rs.getBoolean(3)) flags[1]++;
         });
         List<String> capHit = capHit();
-        List<String> incomplete = jdbc.queryForList("""
-                select d.code from duty_sentence s join document d on d.id = s.document_id
-                 where s.disposition = 'open' group by d.code order by d.code""", String.class);
-        Integer open = jdbc.queryForObject("select count(*) from duty_sentence where disposition = 'open'", Integer.class);
+        // Only documents that apply today: a withdrawn or unpublished document's open sentences reach no reader.
+        Map<Long, com.eqomply.rbisimplify.document.ComputedStatus> live = statuses.all().byId();
+        List<String> incomplete = new ArrayList<>();
+        int[] open = new int[1];
+        jdbc.query("""
+                select d.id, d.code, count(*) from duty_sentence s join document d on d.id = s.document_id
+                 where s.disposition = 'open' and d.published group by d.id, d.code order by d.code""", rs -> {
+            var st = live.get(rs.getLong(1));
+            if (st == null || !st.live()) return;
+            incomplete.add(rs.getString(2));
+            open[0] += rs.getInt(3);
+        });
         return new Metrics(register.size(), notLive, shownUnverified, stored, verified, stored - verified, backfill.quotesNotInText(),
                 undated, percent, UNDATED_TARGET_PERCENT, percent < UNDATED_TARGET_PERCENT, kinds, backfill.lastRun(),
                 flags[0], flags[1], capHit.size(), capHit.stream().limit(MAX_CODES).toList(), auto,
-                incomplete.size(), incomplete.stream().limit(MAX_CODES).toList(), open == null ? 0 : open);
+                incomplete.size(), incomplete.stream().limit(MAX_CODES).toList(), open[0]);
     }
 
     /**

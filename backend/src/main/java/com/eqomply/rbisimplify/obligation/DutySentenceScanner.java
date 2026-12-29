@@ -25,9 +25,18 @@ public final class DutySentenceScanner {
             Pattern.CASE_INSENSITIVE);
     /** Duty words that only define, name, start, apply or amend the text: such a sentence sets no duty. */
     static final Pattern NOT_A_DUTY = Pattern.compile("\\b(?:shall|will|should)\\s+(?:be\\s+called|be\\s+known\\s+as|be\\s+cited\\s+as"
-            + "|come\\s+into\\s+(?:force|effect)|mean|have\\s+the\\s+(?:same\\s+)?meanings?|include|be\\s+deemed|be\\s+construed|be\\s+read\\s+as"
+            + "|come\\s+into\\s+(?:force|effect)|mean|(?:have|bear|carry)\\s+the\\s+(?:same\\s+)?meanings?|be\\s+deemed|be\\s+construed|be\\s+read\\s+as"
             + "|stand\\s+(?:repealed|withdrawn|deleted|amended|substituted|modified)|be\\s+(?:substituted|inserted|omitted|renumbered|deleted|replaced))\\b",
             Pattern.CASE_INSENSITIVE);
+    /**
+     * "Shall include" defines only when what includes is a defined term ("'Bank' shall include ...", "the term ... shall
+     * include"); "The policy shall include ..." sets what a policy must hold, which is a duty.
+     */
+    static final Pattern INCLUDES = Pattern.compile("\\b(?:shall|will|should)\\s+(?:also\\s+)?include\\b", Pattern.CASE_INSENSITIVE);
+    static final Pattern DEFINED_TERM = Pattern.compile("^[\\s(]*(?:[a-z0-9]{1,6}[).]\\s*)?['\"\u2018\u201c]|\\b(?:term|expression|words?)\\b",
+            Pattern.CASE_INSENSITIVE);
+    /** A definition: "'X' means a person who is required to ..." has its duty word after "means". */
+    static final Pattern MEANS = Pattern.compile("\\bmeans\\b", Pattern.CASE_INSENSITIVE);
     /** A subject that is the document itself: "These Directions shall apply to ...". */
     static final Pattern DOCUMENT_SUBJECT = Pattern.compile("^(?:the|these|this)\\s+(?:master\\s+|amendment\\s+|revised\\s+)?(?:directions?|instructions?"
             + "|guidelines?|circulars?|notifications?|amendments?|provisions?|regulations?|rules|scheme|framework)\\b", Pattern.CASE_INSENSITIVE);
@@ -54,8 +63,13 @@ public final class DutySentenceScanner {
 
     /** True when the sentence has duty words and isn't only a definition, a title, a start or an amendment. */
     public static boolean dutySentence(String s) {
-        if (s == null || !DUTY.matcher(s).find() || NOT_A_DUTY.matcher(s).find()) return false;
+        if (s == null) return false;
+        java.util.regex.Matcher duty = DUTY.matcher(s);
+        if (!duty.find() || NOT_A_DUTY.matcher(s).find()) return false;
+        java.util.regex.Matcher means = MEANS.matcher(s);
+        if (means.find() && means.start() < duty.start()) return false;
         String subject = BearerRules.subject(s);
+        if (INCLUDES.matcher(s).find() && (subject == null || DEFINED_TERM.matcher(subject).find())) return false;
         return subject == null || !DOCUMENT_SUBJECT.matcher(subject).find();
     }
 
@@ -113,16 +127,16 @@ public final class DutySentenceScanner {
     public static final class Description extends PartDescription {
         public Description() {
             super("duty-sentence-scanner", "Possible missed duties",
-                    "Find duty sentences (scan-duty-sentences), after each AI reading, and the document completeness page.",
+                    "Find duty sentences (scan-duty-sentences), after each AI reading, after each editor's verdict on a document's duties, and the document completeness page.",
                     List.of(
                             "Every sentence of RBI's stored text is read, each paragraph and the opening text. When RBI's text isn't stored, the duties' stored quotes are read instead.",
                             "A duty sentence has \"shall\", \"should\", \"must\", \"is required to\", \"are advised to\" or \"are directed to\". \"Shall not\", \"no bank shall\", \"shall ensure\" and \"shall put in place\" are duty sentences too.",
-                            "Sentences that only name, start, define or amend the text are not duty sentences: \"shall be called\", \"shall come into force\", \"shall mean\", \"shall include\", \"shall stand deleted\", \"shall be substituted\", and a sentence whose subject is the document itself (\"These Directions shall apply to ...\").",
+                            "Sentences that only name, start, define or amend the text are not duty sentences: \"shall be called\", \"shall come into force\", \"shall mean\", \"shall have (or bear) the meaning\", \"shall stand deleted\", \"shall be substituted\", a definition whose duty word comes after \"means\", a defined term that \"shall include\" something, and a sentence whose subject is the document itself (\"These Directions shall apply to ...\"). \"The policy shall include ...\" is a duty sentence.",
                             "A sentence is covered when a live duty's exact quote overlaps it, or when a live duty citing the same paragraph holds at least half of the sentence's words in its title and plain line.",
                             "A sentence that is not the entity's duty (RBI's, a customer's, an auditor's or another body's, by the bearer rules) is set aside as not the entity's duty and never counts as missed.",
                             "Any other sentence no duty covers is a possible missed duty. Its document is \"extraction incomplete\" until an editor adds a duty for it, picks the duty that covers it, or says why it sets no duty.",
                             "An editor's decision stays while the sentence is in the text. A decision naming a duty that is later retired opens the sentence again.",
-                            "The trust gate counts documents with open sentences, and the weekly email leaves those documents out."),
+                            "The trust gate counts documents that apply today with open sentences, and the weekly email leaves those documents out."),
                     List.of(
                             "Sentences are split as the quote placer splits them, so a list item such as \"(a) ...;\" is its own sentence and an item with no duty word is not read.",
                             "\"May\" alone is not a duty word, so a permission that is really a duty in other words is not found.",

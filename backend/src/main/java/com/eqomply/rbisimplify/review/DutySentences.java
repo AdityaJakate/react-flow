@@ -10,7 +10,12 @@ import com.eqomply.rbisimplify.obligation.*;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import com.fasterxml.jackson.databind.node.ObjectNode;
 import org.springframework.jdbc.core.JdbcTemplate;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 import org.springframework.stereotype.Service;
+import org.springframework.transaction.TransactionDefinition;
+import org.springframework.transaction.event.TransactionPhase;
+import org.springframework.transaction.event.TransactionalEventListener;
 import org.springframework.transaction.support.TransactionTemplate;
 
 import java.sql.Timestamp;
@@ -30,6 +35,8 @@ public class DutySentences implements AiSimplifyService.AfterReading {
     public static final String OPEN = "open", ADDED = "added", COVERED = "covered", NO_DUTY = "no_duty";
     static final String RULES = "rules";
     static final int MAX_NOTE = 1000;
+    /** The advisory lock class of a document's scan. */
+    static final int SCAN_LOCK = 6402;
 
     /** Why a sentence sets no duty, as editors pick it. */
     public enum NoDutyReason {
@@ -106,6 +113,24 @@ public class DutySentences implements AiSimplifyService.AfterReading {
         tx.executeWithoutResult(s -> documents.findById(documentId).ifPresent(this::scan));
     }
 
+    private static final Logger log = LoggerFactory.getLogger(DutySentences.class);
+
+    /**
+     * After an editor's verdict commits, the document is scanned again, so a sentence whose covering duty was retired
+     * opens again for the trust gate and the weekly email without anyone opening the page. Its own transaction: the
+     * verdict's has ended. Never fails the verdict.
+     */
+    @TransactionalEventListener(phase = TransactionPhase.AFTER_COMMIT)
+    public void onDutiesChanged(DutiesChanged e) {
+        try {
+            TransactionTemplate fresh = new TransactionTemplate(tx.getTransactionManager());
+            fresh.setPropagationBehavior(TransactionDefinition.PROPAGATION_REQUIRES_NEW);
+            fresh.executeWithoutResult(s -> documents.findById(e.documentId()).ifPresent(this::scan));
+        } catch (RuntimeException ex) {
+            log.warn("Scanning duty sentences of document {} after a verdict: {}", e.documentId(), ex.toString());
+        }
+    }
+
     /** Scans the named documents, or every document that has stored text or quotes; null when a scan is already going. */
     public Report scanAll(List<String> codes) {
         if (!running.compareAndSet(false, true)) return null;
@@ -146,6 +171,8 @@ public class DutySentences implements AiSimplifyService.AfterReading {
      * is no longer live. Sentences no longer in the text are removed. Call inside a transaction.
      */
     Scan scan(Document d) {
+        // One scan of a document at a time (the job, an AI reading, a verdict and the page may all ask at once).
+        jdbc.query("select pg_advisory_xact_lock(?, ?)", rs -> { }, SCAN_LOCK, d.id.intValue());
         ParagraphIndex index = ParagraphIndex.of(d);
         List<Obligation> live = obligations.findByDocumentOrderBySortOrder(d).stream().filter(o -> !o.retired()).toList();
         Set<String> liveCodes = new HashSet<>();
@@ -200,7 +227,8 @@ public class DutySentences implements AiSimplifyService.AfterReading {
                 jdbc.update("""
                         insert into duty_sentence (document_id, para, address, source, start_pos, end_pos, sentence, sha, bearer, disposition,
                                                    obligation_code, reason_code, decided_by, decided_at, scanned_at)
-                        values (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)""",
+                        values (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                        on conflict (document_id, para, sha) do nothing""",
                         d.id, para, f.address(), f.kind(), f.start(), f.end(), f.sentence(), f.sha(), f.bearer(), disposition, code, reason,
                         by, by == null ? null : Timestamp.from(now), Timestamp.from(now));
             } else if (editorStands) {

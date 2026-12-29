@@ -207,7 +207,8 @@ public class AiSimplifyService {
         long in = 0, out = 0;
         for (int i = 0; i < prompts.size(); i++) {
             if (prompts.get(i).length() > props.getMaxInputChars()) { notDone = "Too long"; break; }
-            if (runs.budgetReached(props.getMonthlyTokenBudget())) { stop = AiRunLog.BUDGET_REACHED; break; }
+            // This document's earlier parts are recorded only when it ends, so their tokens count here.
+            if (runs.budgetReached(props.getMonthlyTokenBudget(), in + out)) { stop = AiRunLog.BUDGET_REACHED; break; }
             Instant callStarted = clock.instant();
             Simplifier.Answer a = call(id, system, prompts.get(i));
             calls.add(new Call(plan.parts().get(i), a, callStarted, clock.instant()));

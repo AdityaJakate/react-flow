@@ -51,10 +51,13 @@ public class BackfillDutyDatesJob implements ScheduledJob {
         raw.put("bearersRead", r.bearersRead());
         raw.put("bearersChanged", r.bearersChanged());
         raw.put("notEntity", r.notEntity());
+        raw.put("bearersKeptChecked", r.bearersKeptChecked());
         String summary = quantity(r.duties(), "duty", "duties") + ": dates changed on " + grouped(r.datesChanged()) + ", "
                 + grouped(r.inForceAhead()) + " in force from a later day, " + grouped(r.withFirstDue()) + " with a first due date. "
                 + "Bearer read for " + grouped(r.bearersRead()) + " AI duties; " + quantity(r.notEntity(), "live duty is", "live duties are")
-                + " not the entity's.";
+                + " not the entity's."
+                + (r.bearersKeptChecked() == 0 ? "" : " " + quantity(r.bearersKeptChecked(), "checked duty reads", "checked duties read")
+                        + " as someone else's but stays in the register for an editor to decide.");
         return JobResult.succeeded(summary, raw);
     }
 }

@@ -10,6 +10,7 @@ import com.eqomply.rbisimplify.obligation.*;
 import com.eqomply.rbisimplify.obligation.ObligationText.FieldChange;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import com.fasterxml.jackson.databind.node.ObjectNode;
+import org.springframework.context.ApplicationEventPublisher;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -44,13 +45,15 @@ public class ReviewVerdicts {
     private final ReviewQueue queue;
     private final ObjectMapper json;
     private final Clock clock;
+    private final ApplicationEventPublisher events;
 
     public ReviewVerdicts(ObligationRepository obligations, DocumentRepository documents, ReviewRecorder recorder,
                           ObligationReviewRepository reviews, ObligationRejections rejections, ReviewAudits audits,
-                          ObligationChangeLog changeLog, AuditLogRepository auditLog, ReviewQueue queue, ObjectMapper json, Clock clock) {
+                          ObligationChangeLog changeLog, AuditLogRepository auditLog, ReviewQueue queue, ObjectMapper json, Clock clock,
+                          ApplicationEventPublisher events) {
         this.obligations = obligations; this.documents = documents; this.recorder = recorder; this.reviews = reviews;
         this.rejections = rejections; this.audits = audits; this.changeLog = changeLog; this.auditLog = auditLog; this.queue = queue;
-        this.json = json; this.clock = clock;
+        this.json = json; this.clock = clock; this.events = events;
     }
 
     /** One duty to add, by itself or as part of a split. {@code para} defaults to the split duty's citation. */
@@ -84,7 +87,7 @@ public class ReviewVerdicts {
         if (v == Verdict.ADD) throw new IllegalArgumentException("Add a missed duty with POST /api/admin/documents/{code}/duties.");
         String reason = reason(req.reasonCode(), req.note(), v.needsReason);
         String note = note(req.note());
-        Obligation o = obligations.findByCode(code).orElseThrow(() -> new NotFoundException("Obligation " + code));
+        Obligation o = obligations.lockByCode(code).orElseThrow(() -> new NotFoundException("Obligation " + code));
         if (req.aiLineSha() != null && !req.aiLineSha().isBlank() && !req.aiLineSha().equals(ReviewFingerprints.aiLineSha(o)))
             throw new ConflictException("This duty changed since you opened it. Open it again before deciding.");
         allowed(o, v, actor);
@@ -102,6 +105,7 @@ public class ReviewVerdicts {
         };
         log(actor, v, o, reason);
         obligations.flush();
+        if (v != Verdict.ACCEPT) events.publishEvent(new DutiesChanged(o.document.id));
         return new Result(o.code, v.value, out.reviewId(), out.created(), out.retired(), o.secondCheck, out.message(), queue.item(o.code));
     }
 
@@ -116,6 +120,7 @@ public class ReviewVerdicts {
         Created c = create(d, index, duty, null, actor, reason, note(duty.note()), 1000 + obligations.findByDocumentOrderBySortOrder(d).size());
         log(actor, Verdict.ADD, c.o(), reason);
         obligations.flush();
+        events.publishEvent(new DutiesChanged(d.id));
         String message = c.o().secondCheckPending() ? "Added. It waits for a second check by another editor because it is high risk."
                 : "Added and marked checked.";
         return new Result(c.o().code, Verdict.ADD.value, c.row().id, List.of(c.o().code), List.of(), c.o().secondCheck, message, queue.item(c.o().code));
@@ -236,7 +241,7 @@ public class ReviewVerdicts {
         List<Obligation> merged = new ArrayList<>();
         for (String c : new LinkedHashSet<>(others)) {
             if (c.equals(o.code)) throw new IllegalArgumentException("A duty can't be merged with itself.");
-            Obligation m = obligations.findByCode(c).orElseThrow(() -> new NotFoundException("Obligation " + c));
+            Obligation m = obligations.lockByCode(c).orElseThrow(() -> new NotFoundException("Obligation " + c));
             if (!Objects.equals(m.document.id, o.document.id)) throw new IllegalArgumentException(c + " is in another document.");
             if (m.retired()) throw new ConflictException(c + " is already retired.");
             if (m.secondCheckPending()) throw new ConflictException(c + " waits for a second check.");
@@ -256,12 +261,17 @@ public class ReviewVerdicts {
             retireByEditor(m, Obligation.RETIRED_MERGED, List.of(o.code), "merge", actor);
         }
         boolean risky = riskyBefore || DutyRisk.highRisk(o);
+        // Merging a high-risk duty away takes it out of the register, as a reject does, so another editor checks it.
+        boolean riskyAway = merged.stream().anyMatch(DutyRisk::highRisk);
         List<DutyEdit.MeaningChange> meaning = DutyEdit.meaningChanges(diff);
-        String wait = SecondCheckPolicy.waitFor(diff.isEmpty() ? Verdict.ACCEPT : Verdict.EDIT, risky, audits.modeFor(o.dutyType), !meaning.isEmpty());
+        String wait = SecondCheckPolicy.waitFor(diff.isEmpty() && !riskyAway ? Verdict.ACCEPT : Verdict.EDIT, risky,
+                audits.modeFor(o.dutyType), !meaning.isEmpty() || riskyAway);
         if (wait != null) {
             o.awaitSecondCheck(wait, actor, now);
-            return new Outcome(row.id, List.of(), codes, "Merged. It waits for a second check by another editor because "
-                    + SecondCheckPolicy.waitWords(wait, meaning) + ".");
+            String why = riskyAway && meaning.isEmpty() ? "it takes a high-risk duty out of the register"
+                    : SecondCheckPolicy.waitWords(wait, meaning);
+            return new Outcome(row.id, List.of(), codes, "Merged. It waits for a second check by another editor because " + why
+                    + ". If the second check fails, the merged duties come back.");
         }
         audits.maybeSample(o, row, risky);
         return new Outcome(row.id, List.of(), codes, "Merged " + codes.size() + (codes.size() == 1 ? " duty" : " duties") + " into this one.");
@@ -287,6 +297,8 @@ public class ReviewVerdicts {
     private Outcome secondCheck(Obligation o, ParagraphIndex index, boolean pass, String reason, String note, String actor) {
         String waited = o.secondCheckReason;
         Verdict v = pass ? Verdict.SECOND_CHECK_PASS : Verdict.SECOND_CHECK_FAIL;
+        // The verdict that waited: a failed merge brings back the duties it retired.
+        ObligationReview waitedRow = pass ? null : reviews.findFirstByObligationCodeOrderByAtDescIdDesc(o.code).orElse(null);
         ObligationReview row = recorder.record(o, index, v, reason, note, actor, Map.of(), List.of(), null);
         if (pass) {
             o.clearSecondCheck();
@@ -298,8 +310,32 @@ public class ReviewVerdicts {
         }
         o.markReviewed(false, null, null);
         o.reopenedReason = "second_check_failed";
+        List<String> restored = waitedRow != null && Verdict.MERGE.value.equals(waitedRow.verdict)
+                ? undoMerge(o, waitedRow, reason, actor) : List.of();
         return new Outcome(row.id, List.of(), List.of(), "reject".equals(waited) ? "Second check failed: the duty stays, to check again."
+                : !restored.isEmpty() ? "Second check failed: the merge is undone, and " + String.join(", ", restored) + " are back, to check."
                 : "Second check failed: the duty is back in the queue.");
+    }
+
+    /** The duties a merge into {@code kept} retired, back in the register to check, with a take-back row each. */
+    private List<String> undoMerge(Obligation kept, ObligationReview merge, String reason, String actor) {
+        List<String> out = new ArrayList<>();
+        Instant now = clock.instant();
+        for (String c : merge.relatedCodes == null ? List.<String>of() : merge.relatedCodes) {
+            Obligation m = obligations.findByCode(c).orElse(null);
+            if (m == null || !Obligation.RETIRED_MERGED.equals(m.retiredReason) || !m.replacedBy.contains(kept.code)) continue;
+            m.retiredAt = null;
+            m.retiredReason = null;
+            m.replacedBy = new ArrayList<>();
+            m.markReviewed(false, null, null);
+            m.reopenedReason = "second_check_failed";
+            rejections.withdraw(m.code, now);
+            recorder.record(m, ParagraphIndex.of(m.document), Verdict.TAKE_BACK, reason,
+                    "The merge into " + kept.code + " failed its second check.", actor, Map.of(), List.of(kept.code), null);
+            changeLog.added(m, m.document, actor);
+            out.add(m.code);
+        }
+        return out;
     }
 
     // ---------- helpers ----------
@@ -311,6 +347,9 @@ public class ReviewVerdicts {
     private Map<String, FieldChange> applyChanges(Obligation o, ParagraphIndex index, DutyEdit.Changes c, String actor) {
         Map<String, FieldChange> diff = DutyEdit.diff(o, c);
         if (diff.isEmpty()) return diff;
+        // The AI checker's answer was about the older words (its history stays in obligation_check).
+        if (diff.containsKey(LockedFields.TITLE) || diff.containsKey(LockedFields.PLAIN) || diff.containsKey(LockedFields.DUE)
+                || diff.containsKey(LockedFields.PARA)) { o.aiCheck = null; o.aiCheckAt = null; }
         ObligationText before = ObligationText.of(o);
         DutyClassification sortedBefore = o.classification();
         if (diff.containsKey(LockedFields.TITLE)) o.title = diff.get(LockedFields.TITLE).now();

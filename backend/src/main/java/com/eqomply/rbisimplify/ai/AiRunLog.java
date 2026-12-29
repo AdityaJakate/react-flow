@@ -152,7 +152,12 @@ public class AiRunLog {
 
     /** True when {@code budget} is set (above 0) and this month's runs have used it up. */
     public boolean budgetReached(long budget) {
-        return budget > 0 && tokensThisMonth() >= budget;
+        return budgetReached(budget, 0);
+    }
+
+    /** {@link #budgetReached(long)}, counting {@code pending} tokens already spent but not yet recorded (earlier parts of the document being read). */
+    public boolean budgetReached(long budget, long pending) {
+        return budget > 0 && tokensThisMonth() + pending >= budget;
     }
 
     /**
@@ -348,7 +353,7 @@ public class AiRunLog {
                             "A document read chapter by chapter has one row for the document, with the totals, and one row per call, named by its part, with the duties that call gave and whether it reached the limit of 25. Only the document's row counts toward the budget.",
                             "Each document page lists its readings, newest first."),
                     List.of(
-                            "The budget is checked before each document is sent, so the document that crosses it is finished and the month can end a little over the budget.",
+                            "The budget is checked before each call: a document read in parts counts the tokens its earlier parts used. The call that crosses it is finished, so the month can end a little over the budget; a document whose parts the budget stops is stored not at all.",
                             "Only the simplify job's readings are recorded and counted. The due and duty type pass is not.",
                             "A new prompt version or a new model alone does not make a document be read again: only documents the AI hasn't read, or failed on, are sent."));
         }

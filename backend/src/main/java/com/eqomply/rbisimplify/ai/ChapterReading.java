@@ -231,11 +231,11 @@ public final class ChapterReading {
                             "The duties of all parts are put together, a duty with the same title and citation once, and then stored in one go, so codes are kept as for any reading.",
                             "The summary is the first part's summary and the first sentence of each later part's, at most 8 sentences. The first part that says what the document changes gives that line. Penalties are put together, each once.",
                             "The run record keeps one row for the document, with the totals, and one row per call, named by its part.",
-                            "If any part fails, or the monthly budget stops the run partway, nothing of that document is stored, so duties of the parts not read are never retired."),
+                            "If any part fails, or the monthly budget stops the run partway (the tokens of the parts already read count), nothing of that document is stored, so duties of the parts not read are never retired."),
                     List.of(
                             "Preliminary chapters longer than half a part are not repeated in each call. Each call then has only the document's opening text before its part.",
                             "A single paragraph longer than a part is sent whole, so that call can be over the part size.",
-                            "A duty that the AI states again in two chapters with different words is kept twice. The duty-sentence scan and editors catch such pairs.",
+                            "A duty that the AI states again in two chapters with different words is kept twice; nothing finds such pairs automatically, so an editor merges them in review.",
                             "The summary is built from parts, so it may not read as smoothly as one written from the whole document."));
         }
     }

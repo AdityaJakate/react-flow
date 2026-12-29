@@ -182,7 +182,8 @@ public final class BearerRules {
                             "\"The customer\", \"the borrower\", \"the depositor\", \"the applicant\" and the like are the customer's, unless the subject names the bank or NBFC too.",
                             "The government, SEBI, NABARD, the Ombudsman, a credit information company and similar bodies are another body's.",
                             "Everything else is the entity's. When the rules find the entity, the AI's own answer may name someone else.",
-                            "Duties that are not the entity's leave the register: they are kept, shown to editors under \"Not the entity's duty\", never count as missed duties, and an editor can change the bearer back."),
+                            "Duties that are not the entity's leave the register: they are kept, shown to editors under \"Not the entity's duty\", never count as missed duties, and an editor can change the bearer back.",
+                            "A duty an editor checked stays in the register whatever the rules or the AI read later; only an editor changes who must do it. An editor's change waits for a second editor, and the duty stays in the register, labelled, until that check passes."),
                     List.of(
                             "Only the subject is read. A sentence such as \"The bank shall ensure that the borrower signs\" is the bank's, even though the borrower acts.",
                             "A subject the rules don't know, such as a committee outside the entity named in other words, is read as the entity's.",

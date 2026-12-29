@@ -57,8 +57,10 @@ public final class RejectionMemory {
                     List.of(
                             "When an editor rejects an AI duty, splits it or merges it into another, its cited paragraphs and title words are remembered.",
                             "A new AI duty that cites the same paragraphs and has the same title words, or shares at least 80% of them, is not added.",
-                            "Fields an editor changed (title, plain line, due wording, citation, address, duty type, who does it) are locked: a new reading changes the other fields only.",
-                            "A duty with locked fields is matched by the AI's own title and citation, and is never retired by a reading that doesn't find it again.",
+                            "Fields an editor changed (title, plain line, due wording, citation, address, duty type, who does it, who must do it) are locked: a new reading changes the other fields only.",
+                            "A duty with locked fields is matched by the AI's own title and citation. A duty an editor edited or checked is never retired by a reading that doesn't find it again.",
+                            "A reject waiting for its second check is left as it is by a new reading: neither changed nor retired.",
+                            "A duty an editor checked stays in the register even when the rules read its sentence as someone else's duty; only an editor changes who must do it.",
                             "Taking a reject back stops remembering it."),
                     List.of(
                             "A rejected duty the AI rewords a lot, or cites under another paragraph, is not recognised and comes back as a new AI draft.",

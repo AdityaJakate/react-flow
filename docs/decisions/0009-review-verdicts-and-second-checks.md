@@ -25,17 +25,22 @@ Option 3.
 - **Verdicts** (`obligation_review`, V56): accept, edit, reject, split, merge, add, take back, second check pass and fail.
   Each row keeps who, when, a reason code (condition left out, wrong date or number, wrong paragraph, not the entity's
   duty, withdrawn rule, two duties in one, wording unclear, other), a note, fingerprints of RBI's text and of the AI line
-  the editor was shown, and the changes field by field. The table refuses updates; taking a verdict back adds a row. A
+  the editor was shown, and the changes field by field. The table refuses updates and direct deletes (V66; a row goes
+  only with its duty); taking a verdict back adds a row. A
   verdict sent with the line's fingerprint is refused when the line changed meanwhile. The older
   `POST /obligations/{code}/review` is now accept / take back.
 - **Locks**: every field an editor changes is listed on the duty (`locked_fields`); `AiObligationSync` never overwrites a
   locked field, matches an edited duty by the AI's own title and citation (`ai_title`, `ai_para`), and never retires a
-  duty with locked fields because a reading didn't find it. This had to ship before chapter-by-chapter re-reading (C1).
+  duty an editor edited or checked because a reading didn't find it. A reject waiting for its second check is left as
+  it is by a reading (neither changed nor retired), and a checked duty's bearer is not moved out of the register by the
+  rules. This had to ship before chapter-by-chapter re-reading (C1). Verdicts, second checks, audits and batch accepts
+  lock the duty's row while they run, so two editors can't both decide the same second check.
 - **Memory of what editors took out** (`obligation_rejection`): a rejected, split or merged-away AI duty is remembered by
   its cited paragraphs and title words; a new reading's duty with the same fingerprint (or 80% of the same words, same
   paragraphs) is not added. Taking a reject back withdraws it.
 - **Second checks** (V57): an edit that changes a meaning word, a number, a date or the citation always waits for a
-  different editor, and so does rejecting a high-risk duty (it stays in the register until the second check passes).
+  different editor, and so does rejecting a high-risk duty (it stays in the register until the second check passes) or
+  merging one into another duty (if that second check fails, the merged duties come back).
   High-risk duties (a date, a return, a prohibition, a board approval, a penalised theme) also wait while their duty type
   is in full mode. A waiting line is labelled "Edited, second check pending" (or "Checked once, ...") and is left out of
   the calendar.
@@ -52,7 +57,8 @@ Option 3.
   least 30% of the hand-checked set's mismatches that the rules miss (the Accuracy page shows the rate once it has run).
 - **Readers' reports** (V59, V60): typed, with statuses the reader follows by a private link. Contacts are kept in their
   own table, shown masked, revealed only with an admin-log entry, and deleted 90 days after the report is closed (DPDP Act
-  2023). Old "done" reports became "checked, no change" with a note saying the outcome wasn't recorded.
+  2023). Old "done" reports became "checked, no change" with a note saying the outcome wasn't recorded; their close
+  day is unknown, so their contacts are kept 90 days from the migration (V66) rather than deleted on the first run.
 - **Terms** (V61): the weekly email sign-up keeps the terms version the reader saw; the text is `docs/terms-of-use.md`.
 
 ## What it costs

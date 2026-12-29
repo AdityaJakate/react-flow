@@ -187,6 +187,13 @@ public class Obligation {
     /** The regulated entity must do it, so it is in the register; another bearer's duty is kept but left out. */
     public boolean entityDuty() { return bearer == null || BearerRules.ENTITY.equals(bearer); }
 
+    /**
+     * In the entity's register: the entity's duty, or one whose verdict waits for a second check. An editor's change of
+     * who must do it waits for another editor, so the duty stays in the register (labelled) until that check passes, as
+     * a high-risk reject does.
+     */
+    public boolean inEntityRegister() { return entityDuty() || secondCheckPending(); }
+
     /** The automatic checks as last worked out. */
     public DutyChecks checks() {
         return new DutyChecks(checkSentenceFound, checkFactsMatch, checkMeaningKept, checkDueRead,

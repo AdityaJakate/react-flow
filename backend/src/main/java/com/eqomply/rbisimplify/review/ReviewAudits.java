@@ -135,8 +135,14 @@ public class ReviewAudits {
         int n = Math.max(1, Math.min(size, MAX_PAGE));
         Page<ObligationAudit> p = audits.findByStatusAndAcceptedByNotOrderBySampledAtAscIdAsc(ObligationAudit.OPEN, editor,
                 PageRequest.of(Math.max(0, page), n));
+        Map<String, ReviewQueue.ReviewItem> duties = new HashMap<>();
+        for (ReviewQueue.ReviewItem i : queue.itemsFor(p.getContent().stream().map(a -> a.obligationCode).distinct().toList()))
+            duties.put(i.row().code(), i);
         List<AuditItem> items = new ArrayList<>();
-        for (ObligationAudit a : p.getContent()) items.add(new AuditItem(a.id, a.sampleKind, a.sampledAt, queue.item(a.obligationCode).blind()));
+        for (ObligationAudit a : p.getContent()) {
+            ReviewQueue.ReviewItem duty = duties.get(a.obligationCode);
+            if (duty != null) items.add(new AuditItem(a.id, a.sampleKind, a.sampledAt, duty.blind()));
+        }
         long editors = editors();
         return new AuditPage(items, p.getNumber(), n, p.getTotalElements(), audits.countByStatusAndAcceptedBy(ObligationAudit.OPEN, editor),
                 editors, editors < 2 ? ONE_EDITOR_AUDIT : null);
@@ -160,10 +166,10 @@ public class ReviewAudits {
         else throw new IllegalArgumentException("verdict is pass or fail.");
         String reason = ReviewVerdicts.reason(reasonCode, note, !pass);
         String n = ReviewVerdicts.note(note);
-        ObligationAudit a = audits.findById(id).orElseThrow(() -> new NotFoundException("Audit " + id));
+        ObligationAudit a = audits.lockById(id).orElseThrow(() -> new NotFoundException("Audit " + id));
         if (!ObligationAudit.OPEN.equals(a.status)) throw new ConflictException("This line was already audited, or its audit was cancelled.");
         if (actor.equals(a.acceptedBy)) throw new ConflictException("You checked this line, so another editor has to audit it.");
-        Obligation o = obligations.findByCode(a.obligationCode).orElseThrow(() -> new NotFoundException("Obligation " + a.obligationCode));
+        Obligation o = obligations.lockByCode(a.obligationCode).orElseThrow(() -> new NotFoundException("Obligation " + a.obligationCode));
         Optional<ObligationReview> last = reviews.findFirstByObligationCodeOrderByAtDescIdDesc(o.code);
         if (o.retired() || last.isEmpty() || !Objects.equals(last.get().id, a.reviewId)) {
             a.status = ObligationAudit.CANCELLED;

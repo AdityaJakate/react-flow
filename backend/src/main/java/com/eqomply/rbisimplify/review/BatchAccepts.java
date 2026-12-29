@@ -75,7 +75,7 @@ public class BatchAccepts {
         List<Obligation> lines = new ArrayList<>();
         List<String> refused = new ArrayList<>();
         for (String c : wanted) {
-            Optional<Obligation> o = obligations.findByCode(c);
+            Optional<Obligation> o = obligations.lockByCode(c);
             if (o.isEmpty() || !Objects.equals(o.get().document.id, d.id)) { refused.add(c + " (not in this document)"); continue; }
             String why = BatchRules.refusal(o.get());
             if (why != null) refused.add(c + " (" + why + ")");

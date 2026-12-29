@@ -16,8 +16,9 @@ import java.util.regex.Pattern;
  * Every change goes to the register's change log.
  * <p>
  * An editor's work stands ({@link RejectionMemory}): fields an editor changed are locked and never overwritten, a duty
- * with locked fields is matched by the AI's own title and citation and is never retired by a reading that misses it,
- * and a new duty an editor already rejected, split or merged away is not added back.
+ * with locked fields is matched by the AI's own title and citation, a duty an editor edited or checked is never retired
+ * by a reading that misses it, a reject waiting for its second check is left alone, a checked duty's bearer is not moved
+ * out of the register by the rules, and a new duty an editor already rejected, split or merged away is not added back.
  */
 @Component
 public class AiObligationSync {
@@ -59,8 +60,9 @@ public class AiObligationSync {
     }
 
     /**
-     * How many obligations were added, changed, kept as they were and retired; {@code keptEdited}: duties with an
-     * editor's locked fields this reading didn't find, kept rather than retired; {@code notAddedBack}: new duties left out
+     * How many obligations were added, changed, kept as they were and retired; {@code keptEdited}: duties an editor
+     * worked on (locked fields, checked, or a reject waiting for its second check) this reading didn't find, kept rather
+     * than retired; {@code notAddedBack}: new duties left out
      * because an editor had rejected, split or merged them away.
      */
     public record Result(int added, int changed, int unchanged, int retired, int keptEdited, int notAddedBack) {
@@ -79,8 +81,13 @@ public class AiObligationSync {
         InForceDates.DocumentDates dates = InForceDates.of(d);
         int position = 0, added = 0, changed = 0, unchanged = 0, retired = 0, keptEdited = 0, notAddedBack = 0;
         for (var m : matches) {
+            // A reject waiting for its second check is the editor's call: the reading neither changes nor retires the duty.
+            if (m.existing() != null && waitsForReject(m.existing())) {
+                if (m.incoming() == null) keptEdited++; else { position++; unchanged++; }
+                continue;
+            }
             if (m.incoming() == null) {
-                if (!m.existing().lockedFields.isEmpty()) { keptEdited++; continue; }
+                if (editorWork(m.existing())) { keptEdited++; continue; }
                 retire(m.existing(), d);
                 retired++;
                 continue;
@@ -108,6 +115,19 @@ public class AiObligationSync {
         return new Result(added, changed, unchanged, retired, keptEdited, notAddedBack);
     }
 
+    /**
+     * An editor has worked on it: a field is locked, or it is checked (or waits for a second check). A reading that
+     * doesn't find it again keeps it rather than retiring it; only an editor takes it out.
+     */
+    static boolean editorWork(Obligation o) {
+        return !o.lockedFields.isEmpty() || o.reviewState == ReviewState.REVIEWED || o.secondCheckPending();
+    }
+
+    /** An editor rejected it and the reject waits for a second editor ({@link Obligation#secondCheckReason} "reject"). */
+    static boolean waitsForReject(Obligation o) {
+        return o.secondCheckPending() && "reject".equals(o.secondCheckReason);
+    }
+
     /** True when a reader would see a difference. A reviewed obligation whose words changed needs checking again. */
     private boolean update(Obligation o, Duty duty, Document d, ParagraphIndex index, int position, InForceDates.DocumentDates dates) {
         ObligationText before = ObligationText.of(o);
@@ -119,8 +139,9 @@ public class AiObligationSync {
         if (!Objects.equals(dueBefore, o.dueRule()) || !Objects.equals(sortedBefore, o.classification())) o.dueAiCheckedAt = null;
         Map<String, ObligationText.FieldChange> diff = before.changesTo(ObligationText.of(o));
         if (diff.isEmpty()) return false;
-        // Also ends any wait for a second check: that check was about the older words.
+        // Also ends any wait for a second check: that check was about the older words. So is the AI checker's answer.
         if (o.reviewState == ReviewState.REVIEWED || o.secondCheckPending()) o.markReviewed(false, null, null);
+        o.aiCheck = null; o.aiCheckAt = null;
         changeLog.changed(o, d, ACTOR, diff);
         return true;
     }
@@ -162,11 +183,16 @@ public class AiObligationSync {
         }
         if (citationLocked || o.locked(LockedFields.ADDRESS)) o.address = addressBefore;
         // Who must do it: the rules on RBI's sentence, else the AI's answer. An editor's bearer stands.
+        // A duty an editor checked as the entity's stays in the register until an editor says otherwise.
         if (!o.locked(LockedFields.BEARER) && !"editor".equals(o.bearerFrom)) {
             String sentence = o.quoteSentence();
             String byRules = BearerRules.of(sentence);
-            o.bearer = BearerRules.decide(sentence, duty.bearer());
-            o.bearerFrom = !BearerRules.ENTITY.equals(byRules) || BearerRules.known(duty.bearer()) == null ? "rules" : "ai";
+            String decided = BearerRules.decide(sentence, duty.bearer());
+            boolean checkedAsEntity = (o.reviewState == ReviewState.REVIEWED || o.secondCheckPending()) && o.entityDuty();
+            if (!(checkedAsEntity && !BearerRules.ENTITY.equals(decided))) {
+                o.bearer = decided;
+                o.bearerFrom = !BearerRules.ENTITY.equals(byRules) || BearerRules.known(duty.bearer()) == null ? "rules" : "ai";
+            }
         }
         ObligationChecks.refresh(o, new CitedText(List.of(index)), !index.isEmpty(), index.numbersRepeatAcrossChapters(), clock.instant());
         // An editor's rule for who the duty covers stands until an editor changes it.

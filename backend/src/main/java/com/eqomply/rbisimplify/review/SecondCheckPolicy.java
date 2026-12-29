@@ -84,6 +84,7 @@ public final class SecondCheckPolicy {
                     List.of(
                             "An edit that changes a meaning word (must, may, not, at least, provided that), a number, a date or the citation waits for a second editor.",
                             "Rejecting a high-risk duty waits for a second editor; the duty stays in the register until the second check passes.",
+                            "Merging a high-risk duty into another waits for a second editor too; if that second check fails, the merged duties come back to check.",
                             "While a duty type is in full second checks, every accept, edit or added duty that is high risk waits for a second editor too.",
                             "A duty type moves to sampling once 100 of its lines were audited with at most 2% errors; then a 25% audit takes the place of the second editor.",
                             "If more than 2% of a type's lines audited in the last 30 days had errors, the type goes back to full second checks.",

@@ -347,7 +347,9 @@ class VerdictsIntegrationTest {
         JsonNode progress = doc.get("progress");
         assertEquals(DOC, progress.get("document").asText());
         assertEquals(progress.get("total").asInt(), progress.get("left").asInt() + progress.get("done").asInt());
-        assertEquals(doc.get("total").asInt(), progress.get("left").asInt());
+        assertEquals(progress.get("total").asInt(), doc.get("total").asInt(), "every live duty, checked or not, is listed in document mode");
+        assertEquals(doc.get("total").asInt(), get("/api/admin/review/queue?document=" + DOC + "&mode=document&state=reviewed&size=50", "editor1")
+                .get("total").asInt(), "document mode ignores the state");
         mvc.perform(org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get("/api/admin/review/queue").param("mode", "document")
                 .with(user("editor1"))).andExpect(status().isBadRequest());
         mvc.perform(org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get("/api/admin/review/queue").param("order", "random")
@@ -486,5 +488,36 @@ class VerdictsIntegrationTest {
         mvc.perform(org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get("/api/terms")).andExpect(status().isOk())
                 .andExpect(jsonPath("$.version").value(com.eqomply.rbisimplify.common.TermsOfUse.VERSION))
                 .andExpect(jsonPath("$.path").value("/terms"));
+    }
+    // ---------- review fixes: a merge that takes a high-risk duty away ----------
+
+    @Test
+    @Order(10)
+    void mergingAHighRiskDutyAwayWaitsForASecondCheckAndAFailBringsItBack() throws Exception {
+        String report = code(REPORT.title()), policy = code(POLICY.title());
+        jdbc.update("""
+                update obligation set second_check = null, second_check_reason = null, second_check_from = null, second_check_at = null,
+                       review_state = 'unchecked', reviewed_by = null, reviewed_at = null where code in (?, ?)""", report, policy);
+        String p2 = "select disposition from duty_sentence where sentence = ? and document_id = (select id from document where code = ?)";
+        jdbc.update("update duty_sentence set disposition = 'covered', obligation_code = ?, decided_by = 'rules' where sentence = ?", report, P2);
+
+        JsonNode merged = read(verdict(policy, "editor1", Map.of("verdict", "merge", "reasonCode", "two_duties_in_one",
+                "mergeWith", List.of(report))).andExpect(status().isOk()));
+        assertEquals("pending", merged.get("secondCheck").asText(), "a high-risk duty left the register on one editor's word");
+        assertTrue(merged.get("message").asText().contains("high-risk"), merged.get("message").asText());
+        assertEquals("merged", jdbc.queryForObject("select retired_reason from obligation where code = ?", String.class, report));
+        assertEquals("open", jdbc.queryForObject(p2, String.class, P2, DOC), "scanned again after the verdict: no live duty covers it now");
+
+        JsonNode failed = read(verdict(policy, "editor2", Map.of("verdict", "second_check_fail", "reasonCode", "two_duties_in_one",
+                "note", "Two different duties.")).andExpect(status().isOk()));
+        assertTrue(failed.get("message").asText().contains(report), failed.get("message").asText());
+        assertNull(jdbc.queryForObject("select retired_at from obligation where code = ?", java.sql.Timestamp.class, report), "the merged duty is back");
+        assertNull(jdbc.queryForObject("select retired_reason from obligation where code = ?", String.class, report));
+        assertEquals(0, jdbc.queryForObject("select count(*) from obligation_rejection where obligation_code = ? and withdrawn_at is null",
+                Integer.class, report), "no longer remembered as taken out");
+        JsonNode history = get("/api/admin/obligations/" + report + "/history", "editor1");
+        assertEquals("take_back", history.at("/items/0/verdict").asText());
+        assertEquals("editor2", history.at("/items/0/actor").asText());
+        assertEquals("covered", jdbc.queryForObject(p2, String.class, P2, DOC), "covered again once the duty is back");
     }
 }

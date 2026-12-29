@@ -75,7 +75,7 @@ public class ReviewStats {
                  order by second_check_at, id""", String.class, editor);
         Long yours = jdbc.queryForObject("select count(*) from obligation where second_check = 'pending' and retired_at is null and second_check_from = ?",
                 Long.class, editor);
-        List<ReviewQueue.ReviewItem> items = codes.stream().skip((long) p * n).limit(n).map(queue::item).toList();
+        List<ReviewQueue.ReviewItem> items = queue.itemsFor(codes.stream().skip((long) p * n).limit(n).toList());
         long editors = audits.editors();
         return new SecondCheckPage(items, p, n, codes.size(), yours == null ? 0 : yours, editors, editors < 2 ? ONE_EDITOR : null);
     }

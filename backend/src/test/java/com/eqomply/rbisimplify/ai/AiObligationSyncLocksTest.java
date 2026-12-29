@@ -111,4 +111,52 @@ class AiObligationSyncLocksTest {
         assertEquals(ReviewState.UNCHECKED, o.reviewState);
         assertFalse(o.secondCheckPending());
     }
+    @Test
+    void aCheckedDutyTheReadingDoesNotFindIsKeptNotRetired() {
+        sync.sync(d, List.of(duty("Keep a register of complaints", "7", "NBFCs shall keep a register of complaints.", null)),
+                AiObligationSyncTest.TEXT);
+        Obligation o = stored.get(0);
+        o.markReviewed(true, "asha", AiObligationSyncTest.CLOCK.instant());
+
+        AiObligationSync.Result r = sync.sync(d, List.of(), AiObligationSyncTest.TEXT);
+
+        assertNull(o.retiredAt, "an editor checked it: only an editor takes it out");
+        assertEquals(1, r.keptEdited());
+        assertEquals(ReviewState.REVIEWED, o.reviewState);
+    }
+
+    @Test
+    void aRejectWaitingForItsSecondCheckIsLeftAloneByANewReading() {
+        sync.sync(d, List.of(duty("Keep a register of complaints", "7", "NBFCs shall keep a register of complaints.", null)),
+                AiObligationSyncTest.TEXT);
+        Obligation o = stored.get(0);
+        o.awaitSecondCheck("reject", "asha", AiObligationSyncTest.CLOCK.instant());
+
+        AiObligationSync.Result changed = sync.sync(d, List.of(duty("Keep a register of complaints", "7",
+                "NBFCs shall keep a register of complaints.", "Every year")), AiObligationSyncTest.TEXT);
+        assertTrue(o.secondCheckPending(), "the reject still waits for the second editor");
+        assertEquals("reject", o.secondCheckReason);
+        assertNull(o.dueText, "not changed by the reading");
+        assertEquals(0, changed.changed());
+        assertEquals(0, changed.added(), "the reading's duty is the rejected one, not a new one");
+
+        AiObligationSync.Result missing = sync.sync(d, List.of(), AiObligationSyncTest.TEXT);
+        assertNull(o.retiredAt, "retired only when the second check passes, with its memory");
+        assertTrue(o.secondCheckPending());
+        assertEquals(1, missing.keptEdited());
+    }
+
+    @Test
+    void aCheckedDutyStaysTheEntitysWhenTheRulesReadAnotherBearer() {
+        sync.sync(d, List.of(duty("Publish the list", "8", "The Reserve Bank shall publish the list.", null)), AiObligationSyncTest.TEXT);
+        Obligation unchecked = stored.get(0);
+        assertEquals("rbi", unchecked.bearer, "an unchecked AI duty follows the rules");
+
+        unchecked.bearer = "entity";
+        unchecked.bearerFrom = null;
+        unchecked.markReviewed(true, "asha", AiObligationSyncTest.CLOCK.instant());
+        sync.sync(d, List.of(duty("Publish the list", "8", "The Reserve Bank shall publish the list.", null)), AiObligationSyncTest.TEXT);
+        assertEquals("entity", unchecked.bearer, "an editor checked it as the entity's: it stays in the register");
+        assertEquals(ReviewState.REVIEWED, unchecked.reviewState);
+    }
 }

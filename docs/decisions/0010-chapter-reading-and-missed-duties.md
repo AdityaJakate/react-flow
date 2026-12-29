@@ -35,8 +35,12 @@ stored). A sentence is covered when a live duty's exact quote overlaps it, or a 
 its words. `BearerRules` reads the sentence's subject: RBI, the customer, the auditor or another body are not the
 entity's, so such sentences never count as missed and such duties leave the register (kept, flagged, shown to editors).
 An open sentence makes its document "extraction incomplete" until an editor adds a duty, picks the duty that covers it,
-or gives a reason. The trust gate now requires both no document at its limit in a call (from `ai_run`) and no
-incomplete document; the weekly email leaves incomplete documents out as well.
+or gives a reason. A document is scanned after each AI reading, after each editor's verdict that changes its duties
+(once the verdict commits), by the job, and when the completeness page is opened. The trust gate now requires both no
+document at its limit in a call (from `ai_run`) and no incomplete document that applies today; the weekly email leaves
+incomplete documents out as well. A duty an editor checked stays in the register even when the rules read another
+bearer: only an editor moves it out. "Shall include" counts as a definition only after a defined term; "The policy shall
+include ..." is a duty sentence.
 
 `InForceDates` gives each duty three dates by rules only: issued, in force from (its own "with effect from" words,
 its paragraph's start, its due rule's start, the document's commencement sentence, its effective date, its issue date)

@@ -26,6 +26,20 @@ class DutySentenceScannerTest {
     }
 
     @Test
+    void definitionsAreNotDutySentencesButWhatAPolicyMustIncludeIs() {
+        for (String s : List.of("'Customer' shall include a person who is a beneficiary of transactions.",
+                "(iii) \u201cGroup\u201d shall include the parent and its subsidiaries.",
+                "The term 'deposit' shall include money received by way of an advance.",
+                "In these Directions, unless the context otherwise requires, the terms herein shall bear the meanings assigned to them below.",
+                "'Principal Officer' means an officer who is required to furnish information to the FIU-IND."))
+            assertFalse(DutySentenceScanner.dutySentence(s), s);
+        for (String s : List.of("The policy shall include the criteria for identifying fraud.",
+                "The Board-approved policy shall also include a review every year.",
+                "Banks must ensure that the fair practices code includes the grievance redressal mechanism."))
+            assertTrue(DutySentenceScanner.dutySentence(s), s);
+    }
+
+    @Test
     void aSentenceIsCoveredByAQuoteOverItOrByADutyOnTheSameParagraphHoldingHalfItsWords() {
         String p5 = "Banks shall report every fraud to the Reserve Bank within 14 days of detection. "
                 + "Banks shall also keep records of each fraud for ten years. "

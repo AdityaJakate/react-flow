@@ -160,6 +160,13 @@ public class ReviewQueue {
         return items(List.of(o.id)).get(0);
     }
 
+    /** Several duties as the review screen shows them, in the order of {@code codes}; unknown codes are left out. One read for all. */
+    public List<ReviewItem> itemsFor(List<String> codes) {
+        if (codes.isEmpty()) return List.of();
+        Map<String, Long> ids = obligations.findByCodeIn(codes).stream().collect(Collectors.toMap(o -> o.code, o -> o.id));
+        return items(codes.stream().map(ids::get).filter(Objects::nonNull).toList());
+    }
+
     /**
      * Register duties in this state, on documents that are live today only. To check: in risk order ({@link DutyRisk}),
      * each group newest documents first, then in register order; or that order alone (REGISTER, DOCUMENT). Reviewed: the
@@ -171,16 +178,17 @@ public class ReviewQueue {
                        o.check_meaning_kept, o.check_due_read, o.ai_check, o.reopened_reason,
                        exists (select 1 from error_report r where r.obligation_code = o.code and r.status in ('received', 'being_checked')) open_report
                   from obligation o join document d on d.id = o.document_id
-                 where d.published and %s and o.review_state = ?""".formatted(
+                 where d.published and %s and (? or o.review_state = ?)""".formatted(
                         // One document's list keeps the duties that aren't the entity's, so editors can see them and change the bearer.
                         order == Order.DOCUMENT ? DocumentEntityTypes.IN_REGISTER : DocumentEntityTypes.IN_ENTITY_REGISTER));
-        List<Object> args = new ArrayList<>(List.of(state.dbValue()));
+        // One document's list holds every live duty, checked or not: the completeness page counts them and merge picks from them.
+        List<Object> args = new ArrayList<>(List.of(order == Order.DOCUMENT, state.dbValue()));
         String document = filter.document();
         if (document != null && !document.isBlank()) { sql.append(" and d.code = ?"); args.add(document.strip()); }
         if (filter.entityType() != null) { sql.append(" and ").append(DocumentEntityTypes.NAMES_TYPE); args.add(filter.entityType()); }
         if (filter.withReports()) sql.append(" and exists (select 1 from error_report r where r.obligation_code = o.code)");
-        sql.append(state == ReviewState.REVIEWED ? " order by o.reviewed_at desc nulls last, o.id desc"
-                : order == Order.DOCUMENT ? " order by o.sort_order, o.id"
+        sql.append(order == Order.DOCUMENT ? " order by o.sort_order, o.id"
+                : state == ReviewState.REVIEWED ? " order by o.reviewed_at desc nulls last, o.id desc"
                 : " order by d.issued_on desc nulls last, d.id, o.sort_order, o.id");
         Map<Long, ComputedStatus> status = statuses.all().byId();
         List<long[]> out = new ArrayList<>();
@@ -211,6 +219,7 @@ public class ReviewQueue {
         Map<Long, ParagraphIndex> texts = new HashMap<>();
         var today = statuses.today();
         var status = statuses.all();
+        Map<String, AiCheckView> lastChecks = lastChecks(byId.values().stream().filter(o -> o.aiCheck != null).map(o -> o.code).toList());
         List<ReviewItem> out = new ArrayList<>();
         for (Long id : ids) {
             Obligation o = byId.get(id);
@@ -219,7 +228,7 @@ public class ReviewQueue {
             ParagraphIndex index = texts.computeIfAbsent(d.id, k -> ParagraphIndex.of(d));
             ErrorReports.Counts c = counts.getOrDefault(o.code, ErrorReports.Counts.NONE);
             List<ParagraphText> shown = paragraphs(index, o.para, o.quotePara);
-            AiCheckView check = o.aiCheck == null ? null : lastCheck(o.code);
+            AiCheckView check = o.aiCheck == null ? null : lastChecks.get(o.code);
             out.add(new ReviewItem(ReviewRow.of(o), o.plain, o.steps, o.quote, DtoMapper.due(o.dueRule()),
                     DueText.withReference(o.dueRule(), today), o.applicability, DtoMapper.dbValue(o.applicabilityFrom), d.applicability,
                     d.sourceUrl, status.of(d).kind().name(), shown, !index.isEmpty(), c.open(), c.total(),
@@ -245,11 +254,16 @@ public class ReviewQueue {
                 (rs, i) -> new AiCheckView(rs.getString(1), rs.getString(2), rs.getString(3), rs.getTimestamp(4).toInstant()), code);
     }
 
-    /** The AI checker's latest answer, or null. */
-    private AiCheckView lastCheck(String code) {
-        return jdbc.query("select verdict, reason, model, at from obligation_check where obligation_code = ? order by at desc, id desc limit 1",
-                (rs, i) -> new AiCheckView(rs.getString(1), rs.getString(2), rs.getString(3), rs.getTimestamp(4).toInstant()), code)
-                .stream().findFirst().orElse(null);
+    /** The AI checker's latest answer on each of these duties, in one query. */
+    private Map<String, AiCheckView> lastChecks(List<String> codes) {
+        if (codes.isEmpty()) return Map.of();
+        Map<String, AiCheckView> out = new HashMap<>();
+        jdbc.query("""
+                select distinct on (obligation_code) obligation_code, verdict, reason, model, at from obligation_check
+                 where obligation_code = any (?) order by obligation_code, at desc, id desc""",
+                rs -> { out.put(rs.getString(1), new AiCheckView(rs.getString(2), rs.getString(3), rs.getString(4), rs.getTimestamp(5).toInstant())); },
+                (Object) codes.toArray(new String[0]));
+        return out;
     }
 
     /** The quoted paragraph first, then the others the citation names. */

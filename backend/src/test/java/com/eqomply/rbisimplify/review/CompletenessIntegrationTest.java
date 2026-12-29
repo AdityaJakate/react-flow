@@ -270,6 +270,22 @@ class CompletenessIntegrationTest {
         mvc.perform(post("/api/admin/obligations/" + code(TRAIN.title()) + "/verdict").with(user("editor1")).with(csrf())
                 .contentType(MediaType.APPLICATION_JSON).content("{\"verdict\":\"edit\",\"reasonCode\":\"other\",\"note\":\"x\",\"changes\":{\"bearer\":\"bank\"}}"))
                 .andExpect(status().isBadRequest());
+
+        // The other way: an editor says the training duty is the customer's. Until another editor agrees it stays in the
+        // register, labelled as waiting; once the second check passes it leaves.
+        String train = code(TRAIN.title());
+        JsonNode away = read(mvc.perform(post("/api/admin/obligations/" + train + "/verdict").with(user("editor1")).with(csrf())
+                .contentType(MediaType.APPLICATION_JSON).content(json.writeValueAsString(Map.of("verdict", "edit", "reasonCode", "not_entity_duty",
+                        "changes", Map.of("bearer", "customer"))))).andExpect(status().isOk()));
+        assertEquals("pending", away.get("secondCheck").asText());
+        List<String> during = new ArrayList<>();
+        getJson("/api/view?archive=false").get("obligations").forEach(o -> during.add(o.get("code").asText()));
+        assertTrue(during.contains(train), "one editor's word doesn't take it out of the register");
+        mvc.perform(post("/api/admin/obligations/" + train + "/verdict").with(user("editor2")).with(csrf())
+                .contentType(MediaType.APPLICATION_JSON).content("{\"verdict\":\"second_check_pass\"}")).andExpect(status().isOk());
+        List<String> after = new ArrayList<>();
+        getJson("/api/view?archive=false").get("obligations").forEach(o -> after.add(o.get("code").asText()));
+        assertFalse(after.contains(train), "out once a second editor agrees");
     }
 
     @Test
@@ -279,8 +295,14 @@ class CompletenessIntegrationTest {
         jdbc.update("update obligation set in_force_from = null, first_due_on = null, issued_on = null where document_id = (select id from document where code = ?)", DOC);
         // An older AI duty whose bearer was never read: the backfill reads it from its sentence.
         jdbc.update("""
-                update obligation set bearer = 'entity', bearer_from = null, quote = 'The Reserve Bank shall publish the list of fraud-prone sectors.'
+                update obligation set bearer = 'entity', bearer_from = null, quote = 'The Reserve Bank shall publish the list of fraud-prone sectors.',
+                       review_state = 'unchecked', reviewed_by = null, reviewed_at = null, second_check = null, second_check_reason = null
                  where code = ?""", report);
+        // The same sentence on a duty an editor checked: it stays the entity's, for an editor to decide.
+        String policy = code(POLICY.title());
+        jdbc.update("""
+                update obligation set bearer = 'entity', bearer_from = null, quote = 'The Reserve Bank shall publish the list of fraud-prone sectors.',
+                       review_state = 'reviewed', reviewed_by = 'editor1', reviewed_at = now() where code = ?""", policy);
         JobResult r = jobs.runAndWait(BackfillDutyDatesJob.ID, Trigger.MANUAL, "editor1", Map.of());
         assertEquals(JobResult.Outcome.SUCCEEDED, r.outcome(), r::toString);
         assertEquals(java.sql.Date.valueOf("2027-01-01"), jdbc.queryForObject("select in_force_from from obligation where code = ?", java.sql.Date.class,
@@ -290,6 +312,9 @@ class CompletenessIntegrationTest {
         assertEquals("rbi", jdbc.queryForObject("select bearer from obligation where code = ?", String.class, report));
         assertEquals("entity", jdbc.queryForObject("select bearer from obligation where code = ?", String.class, code(PUBLISH.title())),
                 "an editor's bearer stands");
+        assertEquals("entity", jdbc.queryForObject("select bearer from obligation where code = ?", String.class, policy),
+                "a checked duty is not moved out of the register by the rules");
+        assertEquals(1, r.details().get("bearersKeptChecked"));
         assertTrue(((Number) r.details().get("inForceAhead")).intValue() >= 0);
         JobResult again = jobs.runAndWait(BackfillDutyDatesJob.ID, Trigger.MANUAL, "editor1", Map.of());
         assertEquals(0, again.details().get("datesChanged"), "idempotent");
