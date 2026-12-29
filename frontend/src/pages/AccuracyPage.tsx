@@ -6,7 +6,7 @@ import { DUTY_FOOT_TEXT, SourceTag } from '../components/SourceTag';
 import { Card, EmptyState, ErrorState, Icon, Loading, PageHeader, StatCard } from '../components/ui';
 import { AI_LABELLED_LINE, percentText } from '../features/accuracy/accuracy';
 import {
-  AUDIT_LABEL, HEADLINES, LABEL_ROWS, auditHint, checkSentence, completeOnlyText, linesText, measuredOnText, publicChecks, reportsLine, targetHint,
+  AUDIT_LABEL, CLAUSE_HEADLINE, HEADLINES, LABEL_ROWS, auditHint, checkSentence, completeOnlyText, linesText, measuredOnText, publicChecks, reportsLine, targetHint,
 } from '../features/accuracy/publicAccuracy';
 import { usePageTitle } from '../hooks/usePageTitle';
 
@@ -46,6 +46,7 @@ function Figures({ a }: { a: PublicAccuracy }) {
   const overall = a.latest?.overall;
   const complete = a.latest?.completeOnly;
   const audit = a.auditErrorRate30d;
+  const clause = overall?.clauseAccuracy;
   return (
     <>
       {a.labelledByAi && <p className="callout" role="note">{AI_LABELLED_LINE}</p>}
@@ -53,6 +54,9 @@ function Figures({ a }: { a: PublicAccuracy }) {
         {HEADLINES.map((h) => (
           <StatCard key={h.key} label={h.label} value={percentText(overall?.[h.key])} hint={targetHint(h.target)} more={completeOnlyText(complete, h.key)} />
         ))}
+        {clause != null && (
+          <StatCard label={CLAUSE_HEADLINE.label} value={percentText(clause)} hint={CLAUSE_HEADLINE.hint} more={completeOnlyText(complete, CLAUSE_HEADLINE.key)} />
+        )}
         <StatCard label={AUDIT_LABEL} value={audit == null ? 'None audited' : percentText(audit)} hint={auditHint()} more="Last 30 days" />
       </section>
       <div className="accuracy-split">

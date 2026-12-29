@@ -294,15 +294,16 @@ export function readableAddress(address?: string | null): string | undefined {
 }
 
 /**
- * Where a duty is cited, in the middle of a sentence: "Ch IV, 2(1)(b)", "para 5.1 proviso", or "para 5" from the
- * paragraph when no address is sent.
+ * Where a duty is cited, in the middle of a sentence. The server sends addresses in reader form ("Para 5(2)(b)",
+ * "Ch IV, 2(1)(b)", "Para 5.1 proviso", "Annex I, 3", "Appendix A"): "Para" becomes "para" and the rest stay as
+ * they are, as the server's own lines word them. A bare number ("5.1 proviso", from an older server) gets "para";
+ * with no address, "para 5" from the paragraph.
  */
 export function whereCited(address?: string | null, para?: string | null): string | undefined {
   const a = readableAddress(address);
   if (a) {
     if (/^para(graph)?\s/i.test(a)) return `para ${a.replace(/^para(graph)?\s+/i, '')}`;
-    if (/^(ch|chapter|annex)\b/i.test(a)) return a;
-    return `para ${a}`;
+    return /^[\d(]/.test(a) ? `para ${a}` : a;
   }
   return para ? `para ${para}` : undefined;
 }

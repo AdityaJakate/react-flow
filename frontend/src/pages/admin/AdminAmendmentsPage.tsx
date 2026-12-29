@@ -1,4 +1,4 @@
-import { useRef, useState, type FormEvent } from 'react';
+import { createContext, useContext, useRef, useState, type FormEvent, type RefObject } from 'react';
 import { Link } from 'react-router-dom';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { ApiError } from '../../api/client';
@@ -13,7 +13,10 @@ import { usePageTitle } from '../../hooks/usePageTitle';
 
 const KEY = ['admin-amendments'] as const;
 const docPath = (code: string) => `/documents/${encodeURIComponent(code)}`;
-const errorText = (e: unknown) => (e instanceof ApiError && [400, 409].includes(e.status) ? e.message : "Couldn't save. Try again.");
+const errorText = (e: unknown) => (e instanceof ApiError && [400, 404, 409].includes(e.status) ? e.message : "Couldn't save. Try again.");
+
+/** The list below the filter: where the keyboard goes when what it was on leaves the list (a failed operation once fixed). */
+const ResultsFocus = createContext<RefObject<HTMLDivElement> | null>(null);
 
 /** Amendments applied to their parents' text (E4): what each operation does, whether it went in, why not, and the fixes. */
 export function AdminAmendmentsPage() {
@@ -23,6 +26,7 @@ export function AdminAmendmentsPage() {
   const status: AmendmentStatusFilter = asked && ['failed', 'pending', 'applied', 'manual', 'all'].includes(asked) ? asked : 'failed';
   const q = useQuery({ queryKey: [...KEY, status], queryFn: () => adminApi.amendments(status), retry: false });
   const older = q.error instanceof ApiError && q.error.status === 404;
+  const results = useRef<HTMLDivElement>(null);
   return (
     <div className="stack">
       <p className="muted">
@@ -30,34 +34,51 @@ export function AdminAmendmentsPage() {
         An instruction whose words or paragraph aren't found changes nothing and is listed here as failed.
       </p>
       <Segmented label="Operations to show" options={filterOptions(q.data?.counts)} value={status} onChange={(v) => set({ status: v === 'failed' ? undefined : v })} />
-      {q.isLoading ? <Loading /> : older ? <EmptyState icon="list" title="This server doesn't apply amendments yet" />
-        : q.error ? <ErrorState error={q.error} />
-        : q.data!.items.length === 0 ? <EmptyState icon="check" title={status === 'failed' ? 'No failed operations' : 'Nothing to show'} />
-        : groupByAmendment(q.data!.items).map((g) => <AmendmentCard key={`${g.code}-${g.parentCode}`} group={g} />)}
+      <div ref={results} tabIndex={-1} className="stack results-focus" aria-label="Operations">
+        <ResultsFocus.Provider value={results}>
+          {q.isLoading ? <Loading /> : older ? <EmptyState icon="list" title="This server doesn't apply amendments yet" />
+            : q.error ? <ErrorState error={q.error} />
+            : q.data!.items.length === 0 ? <EmptyState icon="check" title={status === 'failed' ? 'No failed operations' : 'Nothing to show'} />
+            : groupByAmendment(q.data!.items).map((g) => <AmendmentCard key={`${g.code}-${g.parentCode ?? ''}`} group={g} />)}
+        </ResultsFocus.Provider>
+      </div>
     </div>
   );
 }
 
-/** Retry or mark by hand: says the server's message, then reads the list again. */
-function useAmendmentRun(run: (code: string) => Promise<AmendmentRunResult>) {
+/**
+ * Retry or mark by hand: says the server's message, reads the list again, then gives the keyboard to `focusAfter()`
+ * when it is still on the page, else to the list (the operation may have left the filter shown).
+ */
+function useAmendmentRun(run: (code: string) => Promise<AmendmentRunResult>, focusAfter: () => HTMLElement | null) {
   const qc = useQueryClient();
   const announce = useAnnounce();
+  const results = useContext(ResultsFocus);
   return useMutation({
     mutationFn: run,
-    onSuccess: (r) => { const m = r?.message ?? 'Saved.'; announce(m); notify.success(m); },
-    onSettled: () => qc.invalidateQueries({ queryKey: KEY }),
+    onSuccess: async (r) => {
+      const m = r?.message ?? 'Saved.';
+      announce(m);
+      notify.success(m);
+      await qc.invalidateQueries({ queryKey: KEY });
+      setTimeout(() => { const el = focusAfter(); (el?.isConnected ? el : results?.current)?.focus(); }, 0);
+    },
+    onError: () => qc.invalidateQueries({ queryKey: KEY }),
   });
 }
 
 function AmendmentCard({ group }: { group: AmendmentGroup }) {
-  const retry = useAmendmentRun((code) => adminApi.applyAmendment(code));
+  const button = useRef<HTMLButtonElement>(null);
+  const retry = useAmendmentRun((code) => adminApi.applyAmendment(code), () => button.current);
   return (
     <Card title={<Link to={docPath(group.code)}>{group.title ?? group.code}</Link>}
           actions={canRetry(group.items) && (
-            <Button icon="refresh" disabled={retry.isPending} onClick={() => retry.mutate(group.code)}>{retry.isPending ? 'Trying again…' : 'Retry'}</Button>
+            <Button ref={button} icon="refresh" disabled={retry.isPending} onClick={() => retry.mutate(group.code)}>{retry.isPending ? 'Trying again…' : 'Retry'}</Button>
           )}>
       <p className="small muted">
-        Changes <Link to={docPath(group.parentCode)}>{group.parentTitle ?? group.parentCode}</Link>
+        {group.parentCode
+          ? <>Changes <Link to={docPath(group.parentCode)}>{group.parentTitle ?? group.parentCode}</Link></>
+          : 'The document it changes isn\'t known'}
         {group.effectiveOn ? ` · takes effect ${fmtDate(group.effectiveOn)}` : ' · the day it takes effect isn\'t known yet'}
       </p>
       {retry.isError && <p className="field-error" role="alert">{errorText(retry.error)}</p>}
@@ -73,8 +94,8 @@ function OperationRow({ item }: { item: AmendmentItem }) {
   const [open, setOpen] = useState(false);
   const trigger = useRef<HTMLButtonElement>(null);
   const row = useRef<HTMLLIElement>(null);
-  // Cancel gives the keyboard back to the button; once saved the button is gone, so the row takes it.
-  const close = (saved = false) => { setOpen(false); setTimeout(() => (saved ? row.current : trigger.current)?.focus(), 0); };
+  // Cancel gives the keyboard back to the button. Once saved the button is gone, so the row takes it (useAmendmentRun).
+  const close = (saved = false) => { setOpen(false); if (!saved) setTimeout(() => trigger.current?.focus(), 0); };
   return (
     <li className="row" ref={row} tabIndex={-1}>
       <div className="row-main">
@@ -85,7 +106,7 @@ function OperationRow({ item }: { item: AmendmentItem }) {
           {item.appliedAt && <span>Applied {fmtInstant(item.appliedAt)}</span>}
           {item.status === 'manual' && <span>By hand{item.decidedBy ? `: ${item.decidedBy}` : ''}{item.note ? `. ${item.note}` : ''}</span>}
         </div>
-        {open && <ManualForm item={item} onDone={close} />}
+        {open && <ManualForm item={item} onDone={close} focusAfter={() => row.current} />}
       </div>
       <div className="row-side">
         <Badge tone={look.tone}>{look.label}</Badge>
@@ -98,11 +119,11 @@ function OperationRow({ item }: { item: AmendmentItem }) {
 }
 
 /** Says an editor applied the operation by hand; the note says how. */
-function ManualForm({ item, onDone }: { item: AmendmentItem; onDone: (saved?: boolean) => void }) {
+function ManualForm({ item, onDone, focusAfter }: { item: AmendmentItem; onDone: (saved?: boolean) => void; focusAfter: () => HTMLElement | null }) {
   const [note, setNote] = useState('');
   const [error, setError] = useState<string>();
   const box = useRef<HTMLTextAreaElement>(null);
-  const save = useAmendmentRun(() => adminApi.markAmendmentManual(item.amendmentCode, note.trim(), [item.id]));
+  const save = useAmendmentRun(() => adminApi.markAmendmentManual(item.amendmentCode, note.trim(), [item.id]), focusAfter);
   const submit = (e: FormEvent) => {
     e.preventDefault();
     if (!note.trim()) { setError('Say how you applied it, so the next editor knows.'); box.current?.focus(); return; }

@@ -7,8 +7,8 @@ import type { DefinedTermRef, DocumentDetail, LinkedFaq, Paragraph } from '../..
 import { RbiButton } from '../../components/DocBits';
 import { Badge, Button, Card, Collapse, EmptyState, Icon, SidePanel, TextButton } from '../../components/ui';
 import { useCopyLink } from '../../hooks/useCopyLink';
-import { TermText } from '../definitions/DefinedTerm';
-import { termsOf } from '../definitions/definitions';
+import { TermPieces } from '../definitions/DefinedTerm';
+import { paragraphTermPieces, termsOf } from '../definitions/definitions';
 import { DocumentFaqs, FaqList } from '../faqs/FaqList';
 import { notYetLine } from './asOn';
 import { ChapterContents } from './ChapterContents';
@@ -58,8 +58,8 @@ function ParagraphView({ code, p, target, onLeave, copied, onCopy, onDate, faqs,
   const { search } = useLocation();
   const notYet = !!onDate && p.inForceOnDate === false;
   const deleted = isDeletedLater(p, onDate);
-  // Each term is a button once per paragraph: the parts below share what they marked.
-  const used = new Set<string>();
+  // Each term is a button once per paragraph, across its parts.
+  const parts = p.text ? paragraphTermPieces(p.text.split('\n\n'), terms) : [];
   // The highlight stays until the keyboard leaves the paragraph.
   const blur = (e: FocusEvent<HTMLElement>) => { if (!e.currentTarget.contains(e.relatedTarget as Node | null)) onLeave(); };
   return (
@@ -77,7 +77,7 @@ function ParagraphView({ code, p, target, onLeave, copied, onCopy, onDate, faqs,
       {notYet && <p className="small not-yet-line">{notYetLine(onDate!, p.inForceFrom)}</p>}
       <ParagraphNotices notices={p.notices} onDate={onDate} />
       <ParagraphVersionLine p={p} onDate={onDate} />
-      {p.text && p.text.split('\n\n').map((t, j) => <p key={j} className="para-text"><TermText text={t} terms={terms} used={used} /></p>)}
+      {parts.map((pieces, j) => <p key={j} className="para-text"><TermPieces pieces={pieces} /></p>)}
       {p.address && (p.version?.versions ?? 1) > 1 && <ParagraphVersions code={code} address={p.address} count={p.version!.versions!} />}
       {p.plain && <p><strong>In plain words: </strong>{p.plain}</p>}
       {p.note && <p className="para-note"><Icon name="sparkle" size={14} /> {p.note}</p>}

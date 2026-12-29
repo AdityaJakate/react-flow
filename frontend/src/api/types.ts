@@ -154,7 +154,10 @@ export type Obligation = {
   bearer?: Bearer;
   /** The document's issue date, the day the duty is in force from, and its first due date (all YYYY-MM-DD, phase 2). */
   issuedOn?: string; inForceFrom?: string; firstDueOn?: string;
-  /** Phase 3 (E5): the defined terms its quote and plain line use. */
+  /**
+   * Phase 3 (E5): the defined terms its quote and plain line use. Sent on a document's own obligations
+   * (`GET /api/documents/{code}`), never on the register (`/api/view`).
+   */
   terms?: DefinedTermRef[];
   /** Phase 3 (E7): a sentence of RBI's that may narrow who it covers. */
   carveOut?: CarveOut | null;
@@ -564,17 +567,21 @@ export type FaqSearchResult = { q: string; total: number; limit: number; items: 
 // ---- Phase 3: time and structure. Every field is optional, so an older server's answers still read. ----
 
 /**
- * A defined term a duty or a paragraph uses (E5): the term as RBI defines it, the address of its definition
- * ("I/3(1)(xii)" or "Ch I, 3(1)(xii)") and the definition's first 300 characters, in RBI's words.
+ * A defined term a duty or a paragraph uses (E5): the term as RBI defines it, the address of its definition in reader
+ * form ("Para 3(1)(xii)", "Ch I, 3(1)(xii)", "Para 3 footnote") and the definition's first 300 characters, in RBI's words.
  */
 export type DefinedTermRef = { term: string; address?: string; text: string };
 
 /**
  * A sentence of RBI's that narrows who a duty covers (E7): "This paragraph shall not apply to …". `address`: the clause
- * that says so; `entityTypes`: the entity types or layers it names. Until an editor confirms it, the register still
- * shows everyone the document covers, with a notice that it may be narrower.
+ * that says so, in reader form ("Para 5.1 proviso"); `entityTypes`: who it names, as readers see them; `kind`: `only`
+ * (covers only those) or `excludes` (covers everyone the document covers but those); `line`: the server's sentence,
+ * ready to show ("Who it covers may be narrower: see para 5", "Doesn't cover Base Layer NBFCs, as para 5 says"). Until
+ * an editor confirms it, the register still shows everyone the document covers, with a notice that it may be narrower.
+ * One an editor turned down is not sent at all.
  */
-export type CarveOut = { address?: string; entityTypes?: string[]; confirmed?: boolean };
+export type CarveOutKind = 'only' | 'excludes';
+export type CarveOut = { address?: string; entityTypes?: string[]; kind?: CarveOutKind | string; confirmed?: boolean; line?: string };
 
 /** Where a retired duty went (E6). `unknown` until the rules or an editor decide. */
 export type SuccessorKind = 'carried_into' | 'changed_in' | 'dropped_by_rbi' | 'unknown';
@@ -592,20 +599,22 @@ export type Successor = {
 
 /** GET /api/accuracy (E8, public, cached 10 min, no per-person data). Score and gate parts as on the admin report. */
 export type PublicAccuracy = {
-  /** The day the figures were worked out (YYYY-MM-DD or an instant). */
+  /** The day of the newest hand-check score (India time), else the day the figures were worked out. */
   measuredOn?: string;
   /**
    * The latest hand-check scores, percent 0 to 100 (null: not measured), as the admin report's `latest`.
-   * `completeOnly`: the same over documents whose text was read in full. Absent or null before the first run.
+   * `completeOnly`: the same over documents whose text was read in full. Null before the first run.
    */
-  latest?: { ranAt?: string; overall?: PublicScores; completeOnly?: PublicScores } | null;
+  latest?: { ranAt?: string; documentsScored?: number; overall?: PublicScores; completeOnly?: PublicScores } | null;
   /** Errors the blind audit found in editor-accepted lines over 30 days, percent; null when none were audited. */
   auditErrorRate30d?: number | null;
-  /** Live lines by label: { REVIEWED: 1200, AUTO_CHECKED: 300, AI_UNCHECKED: 18000, SECOND_CHECK_PENDING: 40 }. */
+  /** How many lines the blind audit looked at in those 30 days. */
+  audited30d?: number;
+  /** Live lines by label: { REVIEWED: 1200, AUTO_CHECKED: 300, AI_UNCHECKED: 18000, SECOND_CHECK_PENDING: 40, … }. */
   linesByLabel?: Partial<Record<SourceKind, number>>;
-  /** The weekly email's checks (the trust gate), with their counts. */
-  gate?: GateState;
-  /** The numbers behind the gate, for a server that sends no `gate.checks`. */
+  /** Whether the weekly email can go. No `checks` list: the page works the checks out from `metrics`. */
+  gate?: Omit<GateState, 'checks'>;
+  /** The numbers behind the weekly email's checks. */
   metrics?: TrustMetrics;
   /** Reader reports this calendar month. `topType`: the most common kind ("date_or_deadline"), with its label. */
   reportsThisMonth?: {
@@ -614,5 +623,7 @@ export type PublicAccuracy = {
   };
   /** The hand-checked set was labelled by an AI agent, not a person. */
   labelledByAi?: boolean;
+  /** When the server worked these figures out (it keeps them 10 minutes). */
+  computedAt?: string;
 };
 export type PublicScores = Partial<Record<AccuracyMeasure, number | null>>;

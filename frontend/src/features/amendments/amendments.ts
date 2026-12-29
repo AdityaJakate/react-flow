@@ -53,13 +53,13 @@ export const itemWords = (i: AmendmentItem) => i.words ?? operationWords(i.opera
 export const canMarkManual = (i: Pick<AmendmentItem, 'status'>) => i.status === 'failed' || i.status === 'pending';
 export const canRetry = (items: Pick<AmendmentItem, 'status'>[]) => items.some(canMarkManual);
 
-export type AmendmentGroup = { code: string; title?: string; parentCode: string; parentTitle?: string; effectiveOn?: string; items: AmendmentItem[] };
+export type AmendmentGroup = { code: string; title?: string; parentCode?: string; parentTitle?: string; effectiveOn?: string; items: AmendmentItem[] };
 
 /** Items grouped by amendment, keeping the server's order (newest amendment first, then each operation's index). */
 export function groupByAmendment(items: AmendmentItem[]): AmendmentGroup[] {
   const groups = new Map<string, AmendmentGroup>();
   for (const i of items) {
-    const key = `${i.amendmentCode}→${i.parentCode}`;
+    const key = `${i.amendmentCode}→${i.parentCode ?? ''}`;
     let g = groups.get(key);
     if (!g) {
       g = { code: i.amendmentCode, title: i.amendmentTitle, parentCode: i.parentCode, parentTitle: i.parentTitle, effectiveOn: i.effectiveOn, items: [] };

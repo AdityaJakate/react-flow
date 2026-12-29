@@ -125,7 +125,11 @@ export const adminApi = {
 };
 
 /** The hand-check measures, as percentages (0 to 100, one decimal). null or absent: not measured (nothing to count). */
-export type AccuracyMeasure = 'recall' | 'precision' | 'citationAccuracy' | 'spanExact' | 'meaningKept' | 'dueAgreement';
+/**
+ * `citationAccuracy` is at paragraph level; `clauseAccuracy` (phase 3, E1) counts only pairs whose hand-checked duty
+ * names a clause, and is null until the register's quotes carry clauses.
+ */
+export type AccuracyMeasure = 'recall' | 'precision' | 'citationAccuracy' | 'clauseAccuracy' | 'spanExact' | 'meaningKept' | 'dueAgreement';
 export type AccuracyScores = Partial<Record<AccuracyMeasure, number | null>>;
 
 /** One hand-checked document's scores. */
@@ -238,10 +242,11 @@ export type AmendmentStatus = 'applied' | 'failed' | 'pending' | 'manual';
 export type AmendmentStatusFilter = AmendmentStatus | 'all';
 /** One operation of one amendment and what became of it. `words`: the server's plain sentence for it. */
 export type AmendmentItem = {
-  id: number; amendmentCode: string; amendmentTitle?: string; parentCode: string; parentTitle?: string;
+  /** `parentCode` is absent when no parent could be told (the reason says why). */
+  id: number; amendmentCode: string; amendmentTitle?: string; parentCode?: string; parentTitle?: string;
   index?: number; kind?: AmendmentOpKind | string; words?: string; operation?: AmendmentOperation; sentence?: string;
   status: AmendmentStatus | string; reason?: string; effectiveOn?: string;
-  appliedAt?: string; decidedBy?: string; note?: string; updatedAt?: string;
+  appliedAt?: string; decidedBy?: string; note?: string; versionsWritten?: number; updatedAt?: string;
 };
 export type AmendmentsPage = { items: AmendmentItem[]; counts?: Partial<Record<AmendmentStatus, number>> };
 export type AmendmentRunResult = {
@@ -351,6 +356,8 @@ export type ReviewItem = {
   bearer?: Bearer;
   /** Phase 3 (E5): the defined terms it depends on. */
   terms?: DefinedTermRef[];
+  /** Phase 3 (E1): the clause of the quoted paragraph its quote sits in, with offsets into that paragraph's text. */
+  clause?: { label: string; start?: number; end?: number };
   /** Phase 3 (E7): a sentence of RBI's that may narrow who it covers, waiting for an editor or confirmed. */
   carveOut?: CarveOut | null;
   /** Phase 3 (E6): where it went, once retired. */

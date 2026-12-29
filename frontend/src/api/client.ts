@@ -139,7 +139,7 @@ export const api = {
     request<ParagraphHistory>(`/api/documents/${encodeURIComponent(code)}/paragraphs/history?${query({ address })}`),
   /** Phase 3 (E8): the public accuracy figures. 404 on an older server. */
   accuracy: () => request<PublicAccuracy>('/api/accuracy'),
-  /** Phase 3 (E5): the document's defined terms. A bare list or `{ terms }`; 404 on an older server. */
-  terms: (code: string) => request<DefinedTermRef[] | { terms?: DefinedTermRef[] }>(`/api/documents/${encodeURIComponent(code)}/terms`),
+  /** Phase 3 (E5): the document's defined terms, a plain list in text order; 404 on an older server. */
+  terms: (code: string) => request<DefinedTermRef[]>(`/api/documents/${encodeURIComponent(code)}/terms`),
   download,
 };

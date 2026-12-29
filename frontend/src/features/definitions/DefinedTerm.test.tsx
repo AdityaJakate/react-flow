@@ -2,7 +2,7 @@ import { fireEvent, render, screen } from '@testing-library/react';
 import { expect, it } from 'vitest';
 import { DefinedTerm, DependsOn, TermText } from './DefinedTerm';
 
-const BOARD = { term: 'Board', address: 'I/3(1)(iv)', text: 'Board means the Board of Directors of the regulated entity.' };
+const BOARD = { term: 'Board', address: 'Ch I, 3(1)(iv)', text: 'Board means the Board of Directors of the regulated entity.' };
 
 it('is a real button that opens the definition beside it and says so', () => {
   render(<p>Its <DefinedTerm term={BOARD} /> shall act.</p>);
@@ -39,9 +39,9 @@ it('closes on Close, and on a press outside without moving the keyboard', () => 
 });
 
 it('marks the terms in a run of RBI text, keeping the words as RBI wrote them', () => {
-  render(<p><TermText text="The board shall meet." terms={[BOARD]} /></p>);
-  expect(screen.getByRole('button', { name: "board: show RBI's definition" })).toHaveTextContent('board');
-  expect(screen.getByText(/shall meet/).closest('p')).toHaveTextContent('The board shall meet.');
+  render(<p><TermText text="The Boards shall meet." terms={[BOARD]} /></p>);
+  expect(screen.getByRole('button', { name: "Boards: show RBI's definition" })).toHaveTextContent('Boards');
+  expect(screen.getByText(/shall meet/).closest('p')).toHaveTextContent('The Boards shall meet.');
 });
 
 it('lists the terms a duty depends on, each opening its definition', () => {

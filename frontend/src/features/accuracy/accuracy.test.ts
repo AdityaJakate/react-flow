@@ -1,9 +1,9 @@
 import { expect, it } from 'vitest';
 import { AI_LABELLED_LINE, MEASURES, gateCheckState, gateChecks, labelledByAi, percentText, targetState } from './accuracy';
 
-it('lists the six measures with the phase 1 targets', () => {
+it('lists the measures with the phase 1 targets, clause accuracy (phase 3) beside citation accuracy and with no target', () => {
   expect(MEASURES.map((m) => [m.label, m.target])).toEqual([
-    ['Recall', 90], ['Precision', 95], ['Citation accuracy', 98], ['Exact span', undefined], ['Meaning kept', undefined], ['Due agreement', undefined],
+    ['Recall', 90], ['Precision', 95], ['Citation accuracy', 98], ['Clause accuracy', undefined], ['Exact span', undefined], ['Meaning kept', undefined], ['Due agreement', undefined],
   ]);
 });
 

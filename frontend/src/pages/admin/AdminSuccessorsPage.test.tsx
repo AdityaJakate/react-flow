@@ -96,3 +96,17 @@ it('says so on an older server', async () => {
   open();
   expect(await screen.findByText("This server doesn't record where retired duties went yet")).toBeInTheDocument();
 });
+
+it('gives the keyboard to the list when a settled duty leaves the "Not known yet" list', async () => {
+  let page = PAGE;
+  vi.spyOn(adminApi, 'successors').mockImplementation(async () => page);
+  vi.spyOn(adminApi, 'setSuccessor').mockImplementation(async () => {
+    page = { ...PAGE, items: [], total: 0, counts: { ...PAGE.counts!, unknown: 0, dropped_by_rbi: 4 } };
+    return { ...PAGE.items[0], successor: { kind: 'dropped_by_rbi', decidedBy: 'editor' } };
+  });
+  open();
+  fireEvent.click(await kind(/^Dropped by RBI/));
+  fireEvent.click(screen.getByRole('button', { name: 'Save' }));
+  expect(await screen.findByText('Every retired duty has a known successor')).toBeInTheDocument();
+  await waitFor(() => expect(screen.getByLabelText('Retired duties')).toHaveFocus());
+});

@@ -1,3 +1,4 @@
+import { StrictMode } from 'react';
 import { fireEvent, screen, within } from '@testing-library/react';
 import { afterEach, beforeEach, expect, it, vi } from 'vitest';
 import { ApiError, api } from '../api/client';
@@ -9,7 +10,8 @@ import { ReaderPage } from './ReaderPage';
 vi.mock('../features/activity/activity', () => ({ countClick: vi.fn() }));
 
 const NOTE = 'Worked out from the dates we hold; it is not a record of what this site showed on that date.';
-const BOARD = { term: 'Board', address: 'I/3(1)(iv)', text: 'Board means the Board of Directors.' };
+// As GET /api/documents/{code}/terms sends it: the address in reader form.
+const BOARD = { term: 'Board', address: 'Ch I, 3(1)(iv)', text: '(iv) "Board" means the Board of Directors.' };
 
 function detail(paragraphs: Paragraph[], d: Partial<DocumentDetail> = {}, date?: string): DocumentDetail {
   return {
@@ -79,6 +81,17 @@ it('makes defined terms in the full text buttons that open their definition, onc
   expect(buttons[0]).toHaveFocus();
 });
 
+it('marks terms in StrictMode too, and only as RBI spells a one-word term', async () => {
+  vi.spyOn(api, 'document').mockResolvedValue(detail([
+    { no: '4', text: 'The Boards shall approve it.\n\nThe Board shall review it yearly.' },
+    { no: '5', text: 'Each board of trade shall be told.' },
+  ]));
+  renderPage(<StrictMode><ReaderPage /></StrictMode>, { path: '/documents/frm', route: '/documents/:code' });
+  const buttons = await screen.findAllByRole('button', { name: /show RBI's definition/ });
+  expect(buttons.map((b) => b.textContent)).toEqual(['Boards']);
+  expect(screen.getByText(/Each board of trade/).closest('article')).not.toContainElement(buttons[0]);
+});
+
 it('shows plain text when the server has no terms endpoint', async () => {
   vi.mocked(api.terms).mockRejectedValue(new ApiError(404, 'Not found'));
   vi.spyOn(api, 'document').mockResolvedValue(detail([{ no: '4', text: 'The Board shall approve it.' }]));
@@ -89,15 +102,16 @@ it('shows plain text when the server has no terms endpoint', async () => {
 
 it('shows the duty card\'s clause address, its carve-out notice, terms in its quote and where retired duties went', async () => {
   vi.spyOn(api, 'document').mockResolvedValue(detail([], {
-    obligations: [obligation({ code: 'd1', documentCode: 'frm', title: 'Board approves the fraud policy', address: 'II/4(1)(a)', para: '4',
+    obligations: [obligation({ code: 'd1', documentCode: 'frm', title: 'Board approves the fraud policy', address: 'Ch II, 4(1)(a)', para: 'II/4',
       quote: 'The Board shall approve the policy.', quoteTag: 'RBI_TEXT', terms: [BOARD],
-      carveOut: { address: '4 proviso', entityTypes: ['Base Layer NBFCs'], confirmed: false } })],
+      carveOut: { address: 'Para 4 proviso', entityTypes: ['Base Layer NBFCs'], kind: 'excludes', confirmed: false, line: 'Who it covers may be narrower: see para 4 proviso' } })],
     retiredObligations: [obligation({ code: 'd0', documentCode: 'frm', title: 'Report within fifteen days', para: '5.2', live: false, retiredAt: '2026-06-01T00:00:00Z',
       successor: { kind: 'changed_in', code: 'd5', title: 'Report within seven days', documentCode: 'frm' } })],
   }));
   open('/documents/frm?tab=obligations');
   const card = (await screen.findByRole('heading', { name: 'Board approves the fraud policy' })).closest('section')!;
   expect(card).toHaveTextContent('Ch II, 4(1)(a)');
+  expect(card).toHaveTextContent("RBI's text, Ch II, 4(1)(a)");
   expect(within(card).getByRole('note')).toHaveTextContent('Who it covers may be narrower: see para 4 proviso');
   expect(within(card).getByRole('button', { name: "Board: show RBI's definition" })).toBeInTheDocument();
   const retired = screen.getByRole('list', { name: 'Duties that no longer apply' });

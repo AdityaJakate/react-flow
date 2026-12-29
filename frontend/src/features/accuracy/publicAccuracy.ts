@@ -6,12 +6,22 @@ import { gateChecks, percentText } from './accuracy';
 /** Audit errors above this share send a duty type back to full second checks (the review rules' default). */
 export const AUDIT_LIMIT_PERCENT = 2;
 
-/** The four figures the public page leads with, in the design's words. */
+/**
+ * The scores the public page leads with, in the design's words. `citationAccuracy` is scored at paragraph level, so it
+ * says "paragraph"; the clause-level figure is its own card (CLAUSE_HEADLINE), shown once the server measures it.
+ */
 export const HEADLINES: { key: 'recall' | 'precision' | 'citationAccuracy'; label: string; target: number }[] = [
   { key: 'recall', label: 'Duties found (recall)', target: 90 },
   { key: 'precision', label: 'Duties that are right (precision)', target: 95 },
-  { key: 'citationAccuracy', label: 'Citations to the right clause', target: 98 },
+  { key: 'citationAccuracy', label: 'Citations to the right paragraph', target: 98 },
 ];
+
+/** Clause-level citations: only pairs whose hand-checked duty names a clause; no target is set for it yet. */
+export const CLAUSE_HEADLINE = {
+  key: 'clauseAccuracy' as const,
+  label: 'Citations to the right clause',
+  hint: 'Where the hand-checked duty names a clause · no target yet',
+};
 
 export const AUDIT_LABEL = 'Audit errors in accepted lines';
 export const auditHint = (limit = AUDIT_LIMIT_PERCENT) => `Over ${limit}% sends that duty type back to second checks`;
@@ -46,7 +56,7 @@ export function checkSentence(c: GateCheck): string {
     case 'liveFromNotLiveDocuments': return many('duty', 'duties', 'from documents that no longer apply');
     case 'quotesShownNotVerified': return many('quote', 'quotes', "shown that aren't RBI's exact sentence");
     case 'quotesNotInText': return many('stored quote', 'stored quotes', "not found in RBI's text");
-    case 'ambiguousCitations': return many('citation', 'citations', 'match more than one clause');
+    case 'ambiguousCitations': return many('citation', 'citations', 'match more than one paragraph');
     case 'hiddenQuotesAwaitingReanchor': return many('quote', 'quotes', 'hidden until they are matched to RBI\'s text again');
     case 'documentsCapHit': return many('document', 'documents', 'whose AI reading hit the 25-duty limit');
     case 'documentsIncomplete': return many('document', 'documents', 'marked extraction incomplete');
@@ -55,8 +65,8 @@ export function checkSentence(c: GateCheck): string {
   }
 }
 
-/** The weekly email's checks for the public page: the trust gate's, worked out as the admin page does. */
-export const publicChecks = (a?: PublicAccuracy) => gateChecks(a);
+/** The weekly email's checks for the public page, worked out from `metrics` as the admin page does (no `gate.checks` is sent). */
+export const publicChecks = (a?: PublicAccuracy) => gateChecks({ metrics: a?.metrics });
 
 /** "Measured on 28 Dec 2026", from a day or an instant. */
 export function measuredOnText(a?: PublicAccuracy): string | undefined {

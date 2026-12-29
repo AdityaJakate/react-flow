@@ -142,6 +142,23 @@ describe('clause addresses (phase 3)', () => {
     expect(readableAddress('5.1 proviso')).toBe('5.1 proviso');
     expect(readableAddress(' ')).toBeUndefined();
   });
+  it('keeps the reader-form addresses the server sends, formatting each once', () => {
+    for (const [sent, mid, title] of [
+      ['Para 5(2)(b)', 'para 5(2)(b)', 'Para 5(2)(b)'],
+      ['Ch IV, 2(1)(b)', 'Ch IV, 2(1)(b)', 'Ch IV, 2(1)(b)'],
+      ['Para 5.1 proviso', 'para 5.1 proviso', 'Para 5.1 proviso'],
+      ['Para 7 Explanation 1', 'para 7 Explanation 1', 'Para 7 Explanation 1'],
+      ['Annex I, 3', 'Annex I, 3', 'Annex I, 3'],
+      ['Annex I', 'Annex I', 'Annex I'],
+      ['Appendix A, 2', 'Appendix A, 2', 'Appendix A, 2'],
+      ['Para 3(1)(ii) footnote', 'para 3(1)(ii) footnote', 'Para 3(1)(ii) footnote'],
+    ]) {
+      expect(readableAddress(sent)).toBe(sent);
+      expect(whereCited(sent, 'IV/2')).toBe(mid);
+      expect(whereCitedTitle(sent)).toBe(title);
+      expect(whereCited(whereCitedTitle(sent))).toBe(mid);
+    }
+  });
   it('words where a duty is cited, from its address or its paragraph', () => {
     expect(whereCited('IV/2(1)(b)', '2')).toBe('Ch IV, 2(1)(b)');
     expect(whereCited('5.1 proviso')).toBe('para 5.1 proviso');

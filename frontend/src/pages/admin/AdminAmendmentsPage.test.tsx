@@ -97,3 +97,39 @@ it('says so on an older server, and when nothing failed', async () => {
   open();
   expect(await screen.findByText('No failed operations')).toBeInTheDocument();
 });
+
+it('gives the keyboard to the list when a fixed operation leaves it, and to its row when it stays', async () => {
+  let page = PAGE;
+  vi.spyOn(adminApi, 'amendments').mockImplementation(async () => page);
+  vi.spyOn(adminApi, 'markAmendmentManual').mockImplementation(async () => {
+    page = { items: [], counts: { applied: 1, failed: 0, pending: 0, manual: 1 } };
+    return { amendmentCode: 'nt-14010', manual: 1, message: '1 applied by hand.' };
+  });
+  const { unmount } = open();
+  fireEvent.click(await screen.findByRole('button', { name: 'Applied by hand' }));
+  fireEvent.change(screen.getByLabelText('How you applied it (needed)'), { target: { value: 'Done by hand.' } });
+  fireEvent.click(screen.getByRole('button', { name: 'Save: applied by hand' }));
+  expect(await screen.findByText('No failed operations')).toBeInTheDocument();
+  await waitFor(() => expect(screen.getByLabelText('Operations')).toHaveFocus());
+  unmount();
+
+  page = PAGE;
+  vi.mocked(adminApi.markAmendmentManual).mockImplementation(async () => {
+    page = { ...PAGE, items: [{ ...PAGE.items[0], status: 'manual', note: 'Done by hand.' }, PAGE.items[1]] };
+    return { amendmentCode: 'nt-14010', manual: 1, message: '1 applied by hand.' };
+  });
+  open('/admin/amendments?status=all');
+  fireEvent.click(await screen.findByRole('button', { name: 'Applied by hand' }));
+  fireEvent.change(screen.getByLabelText('How you applied it (needed)'), { target: { value: 'Done by hand.' } });
+  fireEvent.click(screen.getByRole('button', { name: 'Save: applied by hand' }));
+  const row = (await screen.findByText(/By hand\. Done by hand\./)).closest('li')!;
+  await waitFor(() => expect(row).toHaveFocus());
+});
+
+it('says so when the amendment names no parent it could tell', async () => {
+  vi.spyOn(adminApi, 'amendments').mockResolvedValue({ items: [{ ...PAGE.items[0], parentCode: undefined, parentTitle: undefined,
+    reason: "The amendment names two documents, so we can't tell which it changes." }], counts: { failed: 1 } });
+  open();
+  expect(await screen.findByText(/The document it changes isn't known/)).toBeInTheDocument();
+  expect(screen.queryByRole('link', { name: /undefined/ })).not.toBeInTheDocument();
+});

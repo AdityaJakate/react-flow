@@ -1,4 +1,4 @@
-import { useId, useRef, useState, type FormEvent } from 'react';
+import { createContext, useContext, useId, useRef, useState, type FormEvent, type RefObject } from 'react';
 import { Link } from 'react-router-dom';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { ApiError } from '../../api/client';
@@ -28,6 +28,9 @@ export function stateOptions(counts?: Record<string, number>) {
 const reviewPath = (code: string) => `/admin/review?ob=${encodeURIComponent(code)}`;
 const errorText = (e: unknown) => (e instanceof ApiError && [400, 404, 409].includes(e.status) ? e.message : "Couldn't save. Try again.");
 
+/** The list below the filter: where the keyboard goes when a settled duty leaves the list shown. */
+const ResultsFocus = createContext<RefObject<HTMLDivElement> | null>(null);
+
 /** Retired duties whose successor the rules couldn't tell (E6), for an editor to settle; and the ones already settled. */
 export function AdminSuccessorsPage() {
   usePageTitle('Where retired duties went');
@@ -37,6 +40,7 @@ export function AdminSuccessorsPage() {
   const page = Number(get('page') ?? 0) || 0;
   const q = useQuery({ queryKey: [...KEY, state, page], queryFn: () => adminApi.successors(state, page, PAGE_SIZE), retry: false });
   const older = q.error instanceof ApiError && q.error.status === 404;
+  const results = useRef<HTMLDivElement>(null);
   return (
     <div className="stack">
       <p className="muted">
@@ -45,13 +49,17 @@ export function AdminSuccessorsPage() {
       </p>
       <Segmented label="Retired duties to show" options={stateOptions(q.data?.counts)} value={state}
                  onChange={(v) => set({ state: v === 'unknown' ? undefined : v, page: undefined })} />
-      {q.isLoading ? <Loading /> : older ? <EmptyState icon="list" title="This server doesn't record where retired duties went yet" />
-        : q.error ? <ErrorState error={q.error} />
-        : q.data!.items.length === 0 ? <EmptyState icon="check" title={state === 'unknown' ? 'Every retired duty has a known successor' : 'Nothing to show'} />
-        : <>
-          {q.data!.items.map((x) => <SuccessorCard key={x.code} item={x} />)}
-          <ServerPager page={page} total={q.data!.total} size={PAGE_SIZE} onPage={(p) => set({ page: p ? String(p) : undefined })} />
-        </>}
+      <div ref={results} tabIndex={-1} className="stack results-focus" aria-label="Retired duties">
+        <ResultsFocus.Provider value={results}>
+          {q.isLoading ? <Loading /> : older ? <EmptyState icon="list" title="This server doesn't record where retired duties went yet" />
+            : q.error ? <ErrorState error={q.error} />
+            : q.data!.items.length === 0 ? <EmptyState icon="check" title={state === 'unknown' ? 'Every retired duty has a known successor' : 'Nothing to show'} />
+            : <>
+              {q.data!.items.map((x) => <SuccessorCard key={x.code} item={x} />)}
+              <ServerPager page={page} total={q.data!.total} size={PAGE_SIZE} onPage={(p) => set({ page: p ? String(p) : undefined })} />
+            </>}
+        </ResultsFocus.Provider>
+      </div>
     </div>
   );
 }
@@ -70,7 +78,8 @@ function SuccessorCard({ item }: { item: SuccessorItem }) {
       <SuccessorLine successor={item.successor} to={reviewPath} />
       {item.decidedAt && <p className="small muted">Decided {fmtInstant(item.decidedAt)}{item.actor ? ` by ${item.actor === 'rules' ? 'the rules' : item.actor}` : ''}</p>}
       {editing ? (
-        <SuccessorForm item={item} onDone={() => { setEditing(false); setTimeout(() => trigger.current?.focus(), 0); }} />
+        <SuccessorForm item={item} onCancel={() => { setEditing(false); setTimeout(() => trigger.current?.focus(), 0); }}
+                       onSaved={() => setEditing(false)} focusAfter={() => trigger.current} />
       ) : (
         <Button ref={trigger} size="sm" onClick={() => setEditing(true)}>Change where it went</Button>
       )}
@@ -78,9 +87,15 @@ function SuccessorCard({ item }: { item: SuccessorItem }) {
   );
 }
 
-function SuccessorForm({ item, onDone }: { item: SuccessorItem; onDone: () => void }) {
+/**
+ * Where it went. After saving, the list is read again and the keyboard goes to "Change where it went" when the duty is
+ * still shown, else to the list (a settled duty leaves the "Not known yet" list).
+ */
+function SuccessorForm({ item, onCancel, onSaved, focusAfter }:
+  { item: SuccessorItem; onCancel: () => void; onSaved: () => void; focusAfter: () => HTMLElement | null }) {
   const qc = useQueryClient();
   const announce = useAnnounce();
+  const results = useContext(ResultsFocus);
   const name = useId();
   const was = item.successor;
   const [kind, setKind] = useState<SuccessorKind>((was?.kind as SuccessorKind) ?? 'unknown');
@@ -91,8 +106,14 @@ function SuccessorForm({ item, onDone }: { item: SuccessorItem; onDone: () => vo
   const codeBox = useRef<HTMLInputElement>(null);
   const save = useMutation({
     mutationFn: () => adminApi.setSuccessor(item.code, { kind, ...(needsCode(kind) ? { successorCode: code.trim() } : {}), ...(note.trim() ? { note: note.trim() } : {}) }),
-    onSuccess: () => { announce('Saved where it went.'); notify.success('Saved where it went.'); onDone(); },
-    onSettled: () => qc.invalidateQueries({ queryKey: KEY }),
+    onSuccess: async () => {
+      announce('Saved where it went.');
+      notify.success('Saved where it went.');
+      onSaved();
+      await qc.invalidateQueries({ queryKey: KEY });
+      setTimeout(() => { const el = focusAfter(); (el?.isConnected ? el : results?.current)?.focus(); }, 0);
+    },
+    onError: () => qc.invalidateQueries({ queryKey: KEY }),
   });
   const submit = (e: FormEvent) => {
     e.preventDefault();
@@ -133,7 +154,7 @@ function SuccessorForm({ item, onDone }: { item: SuccessorItem; onDone: () => vo
       {save.isError && <p className="field-error" role="alert">{errorText(save.error)}</p>}
       <div className="form-row">
         <Button type="submit" variant="primary" disabled={save.isPending}>{save.isPending ? 'Saving…' : 'Save'}</Button>
-        {was && was.kind !== 'unknown' && <Button onClick={onDone}>Cancel</Button>}
+        {was && was.kind !== 'unknown' && <Button onClick={onCancel}>Cancel</Button>}
       </div>
     </form>
   );
