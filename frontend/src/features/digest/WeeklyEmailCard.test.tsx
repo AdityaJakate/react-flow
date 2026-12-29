@@ -78,7 +78,7 @@ it('shows the short terms at sign-up until they have been seen', async () => {
   vi.spyOn(api, 'subscribe').mockResolvedValue(undefined);
   show();
   fireEvent.change(await screen.findByLabelText('Email address'), { target: { value: 'me@example.com' } });
-  expect(screen.getByText(/You decide which duties apply to your entity/)).toBeInTheDocument();
+  expect(screen.getByText(/you decide what applies to you\. Lines are labelled by how far they were checked/)).toBeInTheDocument();
   expect(screen.getByRole('link', { name: 'Read the full terms of use' })).toHaveAttribute('href', '/terms');
   fireEvent.click(screen.getByRole('button', { name: 'Send me a confirm link' }));
   await screen.findByText(/^Check your inbox/);

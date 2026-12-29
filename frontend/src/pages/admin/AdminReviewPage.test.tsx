@@ -279,9 +279,15 @@ it('works one document at a time, in register order, with its progress and risk 
     checks: { sentenceFound: true, factsMatch: false, meaningKept: true, dueRead: true }, aiCheck: { verdict: 'partly', reason: 'Leaves out the proviso.' } });
   vi.mocked(adminApi.reviewQueue).mockResolvedValue({ items: [risky], page: 0, size: 20, total: 31,
     progress: { document: 'md-1', total: 31, left: 9, done: 22, pendingSecondCheck: 3 } });
-  renderPage(<AdminReviewPage />, { path: '/admin/review?document=md-1' });
+  renderPage(<AdminReviewPage />, { path: '/admin/review?document=md-1&state=reviewed' });
   expect(await screen.findByText('9 of 31 left')).toBeInTheDocument();
-  expect(adminApi.reviewQueue).toHaveBeenLastCalledWith(query({ document: 'md-1', mode: 'document' }));
+  // Document mode lists every live line, checked or not: no state is sent, and the To check / Reviewed tabs are gone.
+  const { state: _none, ...noState } = query({ document: 'md-1', mode: 'document' });
+  expect(adminApi.reviewQueue).toHaveBeenLastCalledWith(noState);
+  expect(screen.queryByRole('radio', { name: 'To check' })).not.toBeInTheDocument();
+  expect(screen.queryByRole('radio', { name: 'Reviewed' })).not.toBeInTheDocument();
+  expect(screen.getByText('31 duties in this document')).toBeInTheDocument();
+  expect(screen.getByRole('list', { name: "This document's duties" })).toBeInTheDocument();
   const row = screen.getByRole('button', { name: /Report a fraud to RBI/ });
   expect(row).toHaveTextContent('KYC Directions · Ch IV, 2(1)(b)');
   for (const chip of ['Has a date', 'Return to RBI', '1 check failed', 'AI checker: partly supports']) expect(within(row).getByText(chip)).toBeInTheDocument();
@@ -365,19 +371,76 @@ it('splits a line into two duties with S', async () => {
   ] }));
 });
 
-it("merges another duty of the same document into this one", async () => {
-  vi.mocked(adminApi.reviewQueue).mockImplementation(async (f) => (f.mode === 'document'
-    ? { items: [first, second, reviewItem({ code: 'c', title: 'Report frauds again' })], page: 0, size: 100, total: 3 }
-    : { items, page: 0, size: 20, total: 214 }));
+it("merges another duty of the same document into this one, from its lines to check and its checked lines", async () => {
+  // Document mode lists every live line of the document in one call; a line waiting for a second check can't be merged.
+  vi.mocked(adminApi.reviewQueue).mockImplementation(async (f) => (f.mode !== 'document' ? { items, page: 0, size: 20, total: 214 }
+    : { items: [first, second, reviewItem({ code: 'c', title: 'Report frauds again' }),
+        reviewItem({ code: 'd', title: 'Keep the fraud register', reviewState: 'reviewed' }),
+        reviewItem({ code: 'e', title: 'Name the fraud officer', reviewState: 'reviewed', secondCheck: { state: 'pending', reason: 'edit', by: 'asha' } })],
+      page: 0, size: 100, total: 5 }));
   const verdict = vi.spyOn(adminApi, 'verdict').mockResolvedValue({ code: 'a', verdict: 'merge', created: [], retired: ['c'] });
   renderPage(<AdminReviewPage />, { path: '/admin/review?ob=a' });
   fireEvent.click(await screen.findByRole('button', { name: 'Merge' }));
   const form = screen.getByRole('form', { name: 'Merge into this duty' });
   fireEvent.click(await within(form).findByRole('checkbox', { name: /Report frauds again/ }));
   expect(within(form).queryByRole('checkbox', { name: /^Report frauds .*· a$/ })).not.toBeInTheDocument();
+  expect(within(form).getByRole('checkbox', { name: /Keep the fraud register/ })).toBeInTheDocument();
+  expect(within(form).queryByRole('checkbox', { name: /Name the fraud officer/ })).not.toBeInTheDocument();
+  expect(within(form).getAllByRole('checkbox')).toHaveLength(3);
+  expect(adminApi.reviewQueue).toHaveBeenCalledWith({ mode: 'document', document: 'md-1', size: 100 });
+  expect(adminApi.reviewQueue).not.toHaveBeenCalledWith(expect.objectContaining({ mode: 'document', state: 'reviewed' }));
   fireEvent.change(screen.getByLabelText('Reason (needed for edit, split, merge or reject)'), { target: { value: 'two_duties_in_one' } });
   fireEvent.click(within(form).getByRole('button', { name: 'Merge 1 into this one' }));
   await waitFor(() => expect(verdict).toHaveBeenCalledWith('a', { verdict: 'merge', reasonCode: 'two_duties_in_one', mergeWith: ['c'] }));
+});
+
+it('says before saving that merging a high-risk duty waits for a second editor, and that a failed check brings it back', async () => {
+  vi.mocked(adminApi.reviewQueue).mockImplementation(async (f) => (f.mode !== 'document' ? { items, page: 0, size: 20, total: 214 }
+    : { items: [first, reviewItem({ code: 'c', title: 'Report frauds again' }), reviewItem({ code: 'h', title: 'File the fraud return', highRisk: true })],
+      page: 0, size: 100, total: 3 }));
+  renderPage(<AdminReviewPage />, { path: '/admin/review?ob=a' });
+  fireEvent.click(await screen.findByRole('button', { name: 'Merge' }));
+  const form = screen.getByRole('form', { name: 'Merge into this duty' });
+  fireEvent.click(await within(form).findByRole('checkbox', { name: /Report frauds again/ }));
+  expect(screen.queryByText(/Merging a high-risk duty waits for a second editor/)).not.toBeInTheDocument();
+  fireEvent.click(within(form).getByRole('checkbox', { name: /File the fraud return/ }));
+  expect(screen.getByRole('note')).toHaveTextContent(
+    'Merging a high-risk duty waits for a second editor. If that check fails, the merge is undone and the merged duties come back to check.');
+  fireEvent.click(within(form).getByRole('checkbox', { name: /File the fraud return/ }));
+  expect(screen.queryByText(/Merging a high-risk duty waits for a second editor/)).not.toBeInTheDocument();
+});
+
+it('in document mode, goes on after a verdict to the next line still to check, skipping checked ones', async () => {
+  const lines = [
+    reviewItem({ code: 'l1', title: 'Report frauds' }),
+    reviewItem({ code: 'l2', title: 'Board approval', reviewState: 'reviewed', reviewedBy: 'ravi', reviewedAt: '2026-12-12T10:00:00Z' }),
+    reviewItem({ code: 'l3', title: 'Name an officer', reviewState: 'reviewed', secondCheck: { state: 'pending', reason: 'edit', by: 'ravi' } }),
+    reviewItem({ code: 'l4', title: 'Keep the register' }),
+  ];
+  vi.mocked(adminApi.reviewQueue).mockResolvedValue({ items: lines, page: 0, size: 20, total: 4,
+    progress: { document: 'md-1', total: 4, left: 2, done: 2, pendingSecondCheck: 1 } });
+  vi.mocked(adminApi.reviewItem).mockImplementation(async (code) => lines.find((x) => x.code === code)!);
+  const verdict = vi.spyOn(adminApi, 'verdict').mockResolvedValue({ code: 'l1', verdict: 'accept', created: [], retired: [] });
+  renderPage(<AdminReviewPage />, { path: '/admin/review?document=md-1&ob=l1' });
+  const list = await screen.findByRole('list', { name: "This document's duties" });
+  // Checked lines say who checked them; a line waiting for a second check says so instead.
+  expect(within(list).getByRole('button', { name: /Board approval/ })).toHaveTextContent('Checked by ravi · 12 Dec 2026');
+  expect(within(list).getByRole('button', { name: /Name an officer/ })).not.toHaveTextContent('Checked by');
+  fireEvent.click(await screen.findByRole('button', { name: 'Accept (A)' }));
+  await waitFor(() => expect(verdict).toHaveBeenCalledWith('l1', { verdict: 'accept' }));
+  expect(await screen.findByText('Next: Keep the register')).toBeInTheDocument();
+  expect(screen.getByTestId('location')).toHaveTextContent('ob=l4');
+});
+
+it('in document mode, says when nothing is left to check in the document', async () => {
+  const lines = [reviewItem({ code: 'l1', title: 'Report frauds' }), reviewItem({ code: 'l2', title: 'Board approval', reviewState: 'reviewed' })];
+  vi.mocked(adminApi.reviewQueue).mockResolvedValue({ items: lines, page: 0, size: 20, total: 2 });
+  vi.mocked(adminApi.reviewItem).mockImplementation(async (code) => lines.find((x) => x.code === code)!);
+  vi.spyOn(adminApi, 'verdict').mockResolvedValue({ code: 'l1', verdict: 'accept', created: [], retired: [] });
+  renderPage(<AdminReviewPage />, { path: '/admin/review?document=md-1&ob=l1' });
+  fireEvent.click(await screen.findByRole('button', { name: 'Accept (A)' }));
+  expect(await screen.findByText('Nothing left to check in this document.')).toBeInTheDocument();
+  expect(screen.getByTestId('location')).not.toHaveTextContent('ob=');
 });
 
 it('adds a missed duty with N and stays on the line', async () => {
@@ -405,6 +468,7 @@ it("shows a pending second check: another editor passes or fails it, never the o
   expect(screen.getAllByText('Edited, second check pending').length).toBeGreaterThan(0);
   expect(screen.queryByRole('button', { name: 'Accept (A)' })).not.toBeInTheDocument();
   expect(screen.getByLabelText('Must do')).toBeDisabled();
+  await waitFor(() => expect(screen.getByRole('button', { name: 'Second check: pass' })).toBeEnabled());
   fireEvent.click(screen.getByRole('button', { name: 'Second check: pass' }));
   await waitFor(() => expect(verdict).toHaveBeenCalledWith('a', { verdict: 'second_check_pass' }));
   unmount();
@@ -412,6 +476,16 @@ it("shows a pending second check: another editor passes or fails it, never the o
   renderPage(<AdminReviewPage />, { path: '/admin/review?ob=a' });
   expect(await screen.findByText(/You made this change, so another editor checks it\./)).toBeInTheDocument();
   expect(screen.getByRole('button', { name: 'Second check: pass' })).toBeDisabled();
+  expect(screen.getByRole('button', { name: 'Second check: fail' })).toBeDisabled();
+});
+
+it('keeps second-check pass and fail off until it knows who is signed in', async () => {
+  vi.mocked(adminApi.me).mockReturnValue(new Promise(() => {}));
+  vi.mocked(adminApi.reviewItem).mockResolvedValue({ ...first, reviewState: 'reviewed', secondCheck: { state: 'pending', reason: 'edit', by: 'ravi' } });
+  renderPage(<AdminReviewPage />, { path: '/admin/review?ob=a' });
+  expect(await screen.findByRole('button', { name: 'Second check: pass' })).toBeDisabled();
+  expect(screen.getByRole('button', { name: 'Second check: fail' })).toBeDisabled();
+  expect(screen.getByRole('button', { name: 'Take back' })).toBeEnabled();
 });
 
 it("lists the line's history: verdicts, reasons, what changed and the AI checker", async () => {

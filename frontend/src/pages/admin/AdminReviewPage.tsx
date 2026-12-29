@@ -7,7 +7,7 @@ import { Badge, Card, EmptyState, ErrorState, Loading, Segmented, ServerPager, T
 import { useNewReportsCount } from '../../features/reports/useReports';
 import { ReviewDetail, type DetailHandle } from '../../features/review/ReviewDetail';
 import { ReviewQueueList, queueRowId } from '../../features/review/ReviewQueueList';
-import { REVIEW_STATES, emptyQueueText, nextAfter, queueCountText } from '../../features/review/review';
+import { REVIEW_STATES, documentCountText, emptyQueueText, nextAfter, nextToCheck, queueCountText } from '../../features/review/review';
 import { reviewKeys } from '../../features/review/useReviewMutation';
 import { usePageShortcuts } from '../../features/review/useShortcuts';
 import { SHORTCUTS_LINE, progressText } from '../../features/review/verdicts';
@@ -38,9 +38,11 @@ export function AdminReviewPage() {
   const meta = useQuery({ queryKey: ['meta'], queryFn: api.meta, staleTime: 3600_000 });
   const docs = useQuery({ queryKey: ['admin-docs'], queryFn: adminApi.documents, staleTime: 600_000 });
   const me = useQuery({ queryKey: ['me'], queryFn: adminApi.me, retry: false, staleTime: 60_000 });
+  // Document mode lists every live line of the document, checked or not, so it has no To check / Reviewed tabs.
+  const listState = mode ? undefined : state;
   const queue = useQuery({
-    queryKey: [...reviewKeys.queue, { state, entityType, document, withReports, page, mode }],
-    queryFn: () => adminApi.reviewQueue({ state, entityType, document, withReports, page, size: PAGE_SIZE, ...(mode ? { mode } : {}) }),
+    queryKey: [...reviewKeys.queue, { state: listState, entityType, document, withReports, page, mode }],
+    queryFn: () => adminApi.reviewQueue({ ...(listState ? { state: listState } : {}), entityType, document, withReports, page, size: PAGE_SIZE, ...(mode ? { mode } : {}) }),
     placeholderData: keepPreviousData,
   });
   const items = queue.data?.items ?? NONE;
@@ -66,11 +68,14 @@ export function AdminReviewPage() {
 
   const decided = (item: ReviewItem, result: VerdictResult, request: VerdictRequest) => {
     const onPage = items.some((x) => x.code === item.code);
-    const next = nextAfter(items, item.code);
+    // A document's list holds its checked lines too: go on to the next one still to check.
+    const next = mode ? nextToCheck(items, item.code) : nextAfter(items, item.code);
     openCode(next?.code);
     // A duty opened from Reports by its code may not be on this page; then the detail just closes.
-    const body = !onPage ? undefined : next ? `Next: ${next.title}` : 'Nothing left with these filters.';
+    const body = !onPage ? undefined : next ? `Next: ${next.title}` : mode ? 'Nothing left to check in this document.' : 'Nothing left with these filters.';
     notify.success(result.message ?? DONE_TEXT[request.verdict], body);
+    // The next line's heading takes the keyboard when it opens; with none, the queue does.
+    if (!next) setTimeout(() => window.document.getElementById(QUEUE_ID)?.focus(), 0);
   };
 
   const filter = (patch: Record<string, string | undefined>) => set({ ...patch, page: undefined });
@@ -78,15 +83,15 @@ export function AdminReviewPage() {
     set({ ob: undefined });
     if (open) setTimeout(() => window.document.getElementById(queueRowId(open))?.focus(), 0);
   };
-  const empty = emptyQueueText(state, withReports);
+  const empty = mode ? { title: withReports ? 'No duties with reports in this document.' : 'No duties in this document.' } : emptyQueueText(state, withReports);
   const docTitle = document && (items[0]?.documentTitle ?? docs.data?.find((d) => d.code === document)?.title);
 
   return (
     <div className="stack" ref={root}>
       <ReviewHeader />
       <div className="review-filters">
-        <Segmented label="Duties" options={REVIEW_STATES} value={state}
-                   onChange={(v) => set({ state: v === 'reviewed' ? v : undefined, page: undefined, ob: undefined })} />
+        {!mode && <Segmented label="Duties" options={REVIEW_STATES} value={state}
+                   onChange={(v) => set({ state: v === 'reviewed' ? v : undefined, page: undefined, ob: undefined })} />}
         <label className="inline-select">Entity type
           <select value={entityType ?? ''} onChange={(e) => filter({ entityType: e.target.value })}>
             <option value="">All types</option>
@@ -98,18 +103,18 @@ export function AdminReviewPage() {
             {docs.data?.map((d) => <option key={d.code} value={d.code}>{d.title}</option>)}
           </select></label>
         <Toggle checked={withReports} onChange={(on) => filter({ reports: on ? '1' : undefined })} label="Only duties with reports" hint={REPORTS_HINT} />
-        <p className="small count-line" aria-live="polite">{queue.data ? queueCountText(total, state, withReports) : ''}</p>
+        <p className="small count-line" aria-live="polite">{!queue.data ? '' : mode ? documentCountText(total, withReports) : queueCountText(total, state, withReports)}</p>
       </div>
       {queue.isLoading ? <Loading /> : queue.error ? <ErrorState error={queue.error} /> : (
         <div className={`review-layout ${open ? 'has-detail' : ''}`}>
-          <Card className="review-queue" padded={false}>
+          <Card className="review-queue" padded={false} id={QUEUE_ID}>
             <p className="small queue-note">
               {document
                 ? <>{docTitle ?? document}{progress && <> · <strong>{progressText(progress)}</strong></>} · in register order</>
                 : state === 'reviewed' ? 'Newest review first.' : RISK_LINE}
             </p>
             {items.length === 0 ? <EmptyState icon="check" title={empty.title}>{empty.body}</EmptyState> : (
-              <ReviewQueueList items={items} state={state} current={open} onOpen={openCode} />
+              <ReviewQueueList items={items} state={state} document={!!mode} current={open} onOpen={openCode} />
             )}
             <ServerPager page={page} total={total} size={PAGE_SIZE} onPage={setPage} />
             <p className="small muted shortcuts-line">Keys: {SHORTCUTS_LINE}. They don't work while you type in a field.</p>
@@ -127,6 +132,7 @@ export function AdminReviewPage() {
 }
 
 const NONE: ReviewItem[] = [];
+const QUEUE_ID = 'review-queue';
 
 const DONE_TEXT: Record<VerdictRequest['verdict'], string> = {
   accept: 'Accepted.', edit: 'Edit saved and locked.', reject: 'Rejected.', split: 'Split.', merge: 'Merged.',

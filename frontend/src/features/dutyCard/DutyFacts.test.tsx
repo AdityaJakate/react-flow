@@ -24,3 +24,13 @@ it('leaves out the condition and the dates when there are none, as on an older s
   expect(screen.queryByRole('list', { name: 'Dates' })).not.toBeInTheDocument();
   expect(screen.getByText('The entity')).toBeInTheDocument();
 });
+
+it("names another bearer and says the duty stays in the register while that change waits for a second check", () => {
+  const { unmount } = render(<DutyFacts today={today} o={{ bearer: 'customer', functions: [], sourceTag: { kind: 'SECOND_CHECK_PENDING', secondCheckReason: 'edit' } }} />);
+  const who = within(document.querySelector('dl.duty-facts') as HTMLElement).getByText('Who').nextSibling as HTMLElement;
+  expect(who).toHaveTextContent('The customer');
+  expect(who).toHaveTextContent('Still in the register: the change of who must do it waits for a second editor.');
+  unmount();
+  render(<DutyFacts today={today} o={{ bearer: 'entity', functions: [], sourceTag: { kind: 'SECOND_CHECK_PENDING' } }} />);
+  expect(screen.queryByText(/Still in the register/)).not.toBeInTheDocument();
+});

@@ -4,9 +4,12 @@ import { adminApi, type NewDuty, type ReviewItem, type SplitDuty } from '../../a
 import type { DutyType } from '../../api/types';
 import { DUTY_TYPES, dutyTypeLabel } from '../../components/DutyBadges';
 import { Button, ErrorState, Loading, SelectField, TextAreaField, TextField } from '../../components/ui';
+import { reviewKeys } from './useReviewMutation';
 
 const MAX_PARTS = 10;
 const MAX_MERGE = 10;
+/** How many of the document's lines the merge list reads. */
+const CANDIDATES = 100;
 
 type Part = { title: string; plain: string; dueText: string; para: string };
 const blankPart = (para: string): Part => ({ title: '', plain: '', dueText: '', para });
@@ -62,16 +65,27 @@ export function SplitForm({ item, busy, onSubmit, onCancel }:
 }
 
 /** Merge other duties of the same document into this one: this one keeps its code, the others are retired. */
-export function MergeForm({ item, busy, onSubmit, onCancel }:
-  { item: ReviewItem; busy: boolean; onSubmit: (codes: string[]) => void; onCancel: () => void }) {
+export function MergeForm({ item, busy, onSubmit, onCancel, onPick }:
+  { item: ReviewItem; busy: boolean; onSubmit: (codes: string[]) => void; onCancel: () => void; onPick?: (picked: ReviewItem[]) => void }) {
+  // Document mode lists every live duty of the document, to check or checked, whatever the state. Under the queue's
+  // key, so every verdict (a failed merge check bringing duties back, too) refreshes it.
   const q = useQuery({
-    queryKey: ['review-merge-candidates', item.documentCode],
-    queryFn: () => adminApi.reviewQueue({ mode: 'document', document: item.documentCode, size: 100 }),
+    queryKey: [...reviewKeys.queue, 'merge-candidates', item.documentCode],
+    queryFn: async () => {
+      const page = await adminApi.reviewQueue({ mode: 'document', document: item.documentCode, size: CANDIDATES });
+      return { items: page.items, cut: page.total > page.items.length };
+    },
   });
   const [picked, setPicked] = useState<string[]>([]);
   const [error, setError] = useState<string>();
-  const others = (q.data?.items ?? []).filter((x) => x.code !== item.code && !x.retiredAt);
-  const toggle = (code: string) => { setError(undefined); setPicked((p) => (p.includes(code) ? p.filter((c) => c !== code) : [...p, code])); };
+  const others = (q.data?.items ?? []).filter((x) => x.code !== item.code && !x.retiredAt && x.secondCheck?.state !== 'pending');
+  const toggle = (code: string) => {
+    setError(undefined);
+    const next = picked.includes(code) ? picked.filter((c) => c !== code) : [...picked, code];
+    setPicked(next);
+    // The picked duties go up to the verdict note: merging a high-risk one away waits for a second editor.
+    onPick?.(others.filter((x) => next.includes(x.code)));
+  };
   const submit = (e: FormEvent) => {
     e.preventDefault();
     if (picked.length === 0) { setError('Pick at least one duty to merge into this one.'); return; }
@@ -94,6 +108,7 @@ export function MergeForm({ item, busy, onSubmit, onCancel }:
             ))}
           </fieldset>
         )}
+      {q.data?.cut && <p className="small muted">Only the first {CANDIDATES} lines of this document are listed.</p>}
       {error && <p className="field-error" role="alert">{error}</p>}
       <div className="form-row">
         <Button variant="primary" type="submit" disabled={busy || others.length === 0}>{busy ? 'Merging…' : picked.length ? `Merge ${picked.length} into this one` : 'Merge into this one'}</Button>

@@ -98,11 +98,22 @@ export function secondCheckCause(item: ReviewItem, c: DutyChanges): 'citation' |
 const CAUSE_TEXT = { citation: 'the citation', figure: 'a number or date', meaning: 'a meaning word' } as const;
 const PENDING_TAIL = 'Until then it shows "Edited, second check pending" and stays out of calendar exports.';
 
-/** The note under the verdict buttons: why this edit (or this high-risk line) will wait for a second editor. */
-export function secondCheckNote(item: ReviewItem, c: DutyChanges): string | undefined {
+export const MERGE_NOTE = 'Merging a high-risk duty waits for a second editor. If that check fails, the merge is undone and the merged duties come back to check.';
+
+/**
+ * The note under the verdict buttons: why this edit (or this high-risk line) will wait for a second editor. `merging`:
+ * the duties picked in the Merge form, while it is open; merging a high-risk one away waits for a second editor, as the
+ * server's rule says.
+ */
+export function secondCheckNote(item: ReviewItem, c: DutyChanges, merging?: Pick<ReviewItem, 'highRisk'>[]): string | undefined {
   const cause = hasChanges(c) ? secondCheckCause(item, c) : undefined;
-  if (cause) return `Your edit changes ${CAUSE_TEXT[cause]}, so a second editor checks it. ${PENDING_TAIL}`;
-  if (item.highRisk) return 'This is a high-risk line, so a second editor may need to check it after you. The message after you decide says which.';
+  const edit = cause ? `Your edit changes ${CAUSE_TEXT[cause]}, so a second editor checks it.` : undefined;
+  if (merging?.some((m) => m.highRisk)) return edit ? `${MERGE_NOTE} ${edit}` : MERGE_NOTE;
+  if (edit) return `${edit} ${PENDING_TAIL}`;
+  if (item.highRisk) {
+    return merging ? 'This is a high-risk line, so a second editor may need to check the merge after you. If that check fails, the merged duties come back.'
+      : 'This is a high-risk line, so a second editor may need to check it after you. The message after you decide says which.';
+  }
   return undefined;
 }
 

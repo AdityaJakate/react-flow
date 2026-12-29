@@ -2,7 +2,7 @@ import { expect, it } from 'vitest';
 import { reviewItem } from '../../test/reviewFixtures';
 import {
   DEFAULT_REASONS, changeLines, changesOf, draftOf, hasChanges, historyLine, lockedText, needsReason, pendingText, progressText, reasonErrors,
-  riskChips, secondCheckCause, secondCheckNote,
+  MERGE_NOTE, riskChips, secondCheckCause, secondCheckNote,
 } from './verdicts';
 
 const item = reviewItem({ title: 'Report frauds within 14 days', plain: 'Tell RBI within 14 days.', dueText: 'within 14 days', para: '2', address: 'Ch IV, 2(1)(b)',
@@ -43,6 +43,17 @@ it('says when an edit will wait for a second editor: the citation, a number or d
     .toBe('Your edit changes a number or date, so a second editor checks it. Until then it shows "Edited, second check pending" and stays out of calendar exports.');
   expect(secondCheckNote(item, {})).toBeUndefined();
   expect(secondCheckNote({ ...item, highRisk: true }, {})).toMatch(/high-risk line/);
+});
+
+it('says a merge waits for a second editor when it merges a high-risk duty away, and that a failed check brings the duties back', () => {
+  expect(MERGE_NOTE).toBe('Merging a high-risk duty waits for a second editor. If that check fails, the merge is undone and the merged duties come back to check.');
+  expect(secondCheckNote(item, {}, [{ highRisk: false }, { highRisk: true }])).toBe(MERGE_NOTE);
+  expect(secondCheckNote(item, {}, [{ highRisk: false }])).toBeUndefined();
+  expect(secondCheckNote(item, {}, [])).toBeUndefined();
+  // With an edit that waits too, both are said.
+  expect(secondCheckNote(item, { dueText: 'within 21 days' }, [{ highRisk: true }])).toBe(`${MERGE_NOTE} Your edit changes a number or date, so a second editor checks it.`);
+  // This duty high-risk, the picked ones not: it may wait, and a failed check brings them back.
+  expect(secondCheckNote({ ...item, highRisk: true }, {}, [{ highRisk: false }])).toMatch(/may need to check the merge after you\. If that check fails, the merged duties come back\./);
 });
 
 it("chips the server's risk reasons and the checks, without saying a failure twice", () => {

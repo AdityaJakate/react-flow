@@ -54,6 +54,19 @@ export function nextAfter<T extends { code: string }>(items: T[], code: string):
   return items[i + 1] ?? items.find((x) => x.code !== code);
 }
 
+/** Still to check: not checked by an editor, and not waiting for a second check. */
+export const toCheck = (x: Pick<ReviewItem, 'reviewState' | 'secondCheck'>) => x.reviewState !== 'reviewed' && x.secondCheck?.state !== 'pending';
+
+/**
+ * In a document's list, which holds checked lines too: the next line still to check after `code`, wrapping round to
+ * the top, else none.
+ */
+export function nextToCheck<T extends { code: string } & Pick<ReviewItem, 'reviewState' | 'secondCheck'>>(items: T[], code: string): T | undefined {
+  const i = items.findIndex((x) => x.code === code);
+  if (i < 0) return undefined;
+  return [...items.slice(i + 1), ...items.slice(0, i)].find(toCheck);
+}
+
 /** Says what the marks in RBI's text mean; the quoted sentence only when one is marked. */
 export const markLegend = (quoteMarked: boolean) =>
   (quoteMarked ? 'Highlighted: the exact sentence quoted. Underlined: meaning words such as shall, may and provided that.'
@@ -67,6 +80,12 @@ export const REVIEW_STATES: { value: ReviewState; label: string }[] = [{ value: 
 /** "214 to check", "1,032 reviewed", and "with reports" when only those are shown. The server counts them all. */
 export function queueCountText(total: number, state: ReviewState, withReports = false): string {
   const base = `${total.toLocaleString('en-IN')} ${state === 'reviewed' ? 'reviewed' : 'to check'}`;
+  return withReports ? `${base} with reports` : base;
+}
+
+/** "31 duties in this document", and "with reports" when only those are shown. */
+export function documentCountText(total: number, withReports = false): string {
+  const base = `${total.toLocaleString('en-IN')} ${total === 1 ? 'duty' : 'duties'} in this document`;
   return withReports ? `${base} with reports` : base;
 }
 
@@ -95,4 +114,14 @@ export function reportBadge({ reportsNew, reportsTotal }: Pick<ReviewItem, 'repo
 export function emptyQueueText(state: ReviewState, withReports: boolean): { title: string; body?: string } {
   if (withReports) return { title: 'No duties with reports with these filters.', body: 'Turn off Only duties with reports to see the rest.' };
   return { title: state === 'reviewed' ? 'No reviewed duties with these filters.' : 'Nothing left to check with these filters.' };
+}
+
+/**
+ * The line as the audit shows it: without who accepted it or when, and without who made a change, so the audit stays
+ * blind even if a server sends them.
+ */
+export function blindItem(d: ReviewItem): ReviewItem {
+  const tag = typeof d.sourceTag === 'object' && d.sourceTag ? { ...d.sourceTag, reviewedBy: undefined, reviewedAt: undefined } : d.sourceTag;
+  return { ...d, reviewedBy: undefined, reviewedAt: undefined, sourceTag: tag,
+    ...(d.secondCheck ? { secondCheck: { ...d.secondCheck, by: undefined } } : {}) };
 }

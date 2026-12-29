@@ -29,7 +29,9 @@ export function completeness(page: DutySentencesPage | DutySentence[] | undefine
   const all = sentencesOf(page);
   const missed = missedOf(all).length;
   const counts = !Array.isArray(page) && page?.total != null && page.matched != null ? { matched: page.matched, total: page.total } : undefined;
-  if (missed === 0) {
+  // The server says whether any sentence is still open; an answer without it is worked out from the list.
+  const incomplete = !Array.isArray(page) && page?.incomplete != null ? page.incomplete : missed > 0;
+  if (!incomplete) {
     return { complete: true, title: counts ? `Extraction complete: ${counts.matched} of ${counts.total} duty sentences matched or explained` : 'Extraction complete',
       line: 'Every sentence with duty words has a duty or a reason.' };
   }

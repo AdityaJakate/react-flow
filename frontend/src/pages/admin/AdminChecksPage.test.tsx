@@ -52,6 +52,37 @@ it('audits one sampled line at a time: pass, or fail with a reason', async () =>
   expect(await screen.findByText('The whole batch reopened: 2 lines.')).toBeInTheDocument();
 });
 
+it('never shows who accepted an audited line, and hands the keyboard to the next one', async () => {
+  // The server hides it; even a name that slipped through is never shown.
+  vi.mocked(adminApi.auditQueue).mockResolvedValueOnce({ items: [{ id: 31, sampleKind: 'accepted', duty: { ...sampled, reviewedBy: 'asha', reviewedAt: '2026-12-26T06:00:00Z' } }],
+    page: 0, size: 20, total: 2 })
+    .mockResolvedValue({ items: [{ id: 32, sampleKind: 'accepted', duty: { ...sampled, code: 'u2', title: 'Name a fraud officer' } }], page: 0, size: 20, total: 1 });
+  vi.spyOn(adminApi, 'audit').mockResolvedValue({ id: 31, code: 'u1', verdict: 'pass', reopened: [], batchReopened: false });
+  renderPage(<AdminChecksPage />, { path: '/admin/checks?tab=audit' });
+  const card = (await screen.findByRole('heading', { name: 'Audit: Keep records for five years' })).closest('section')!;
+  expect(document.body).not.toHaveTextContent('asha');
+  expect(card).not.toHaveTextContent('26 Dec 2026');
+  fireEvent.click(within(card).getByRole('button', { name: 'Pass: the line is right' }));
+  const next = (await screen.findByRole('heading', { name: 'Audit: Name a fraud officer' })).closest('section')!;
+  await waitFor(() => expect(next).toHaveFocus());
+});
+
+it("keeps the audit blind: no link to the line's review screen or its history, and neither is loaded", async () => {
+  const history = vi.spyOn(adminApi, 'history');
+  const item = vi.spyOn(adminApi, 'reviewItem');
+  vi.mocked(adminApi.auditQueue).mockResolvedValue({ items: [{ id: 31, sampleKind: 'accepted', duty: { ...sampled, documentSourceUrl: 'https://rbi.example/md-9',
+    reviewedBy: 'asha' } }], page: 0, size: 20, total: 1 });
+  renderPage(<AdminChecksPage />, { path: '/admin/checks?tab=audit' });
+  const card = (await screen.findByRole('heading', { name: 'Audit: Keep records for five years' })).closest('section')!;
+  const panel = screen.getByRole('tabpanel');
+  // Only RBI's own page may be linked; nothing that shows who checked the line.
+  expect(within(panel).getAllByRole('link').map((a) => a.getAttribute('href'))).toEqual(['https://rbi.example/md-9']);
+  expect(panel.querySelector('a[href*="/admin/review"], a[href*="history"]')).toBeNull();
+  expect(card).not.toHaveTextContent('asha');
+  expect(history).not.toHaveBeenCalled();
+  expect(item).not.toHaveBeenCalled();
+});
+
 it('passes an audit in one press', async () => {
   const audit = vi.spyOn(adminApi, 'audit').mockResolvedValue({ id: 31, code: 'u1', verdict: 'pass', reopened: [], batchReopened: false });
   renderPage(<AdminChecksPage />, { path: '/admin/checks?tab=audit' });

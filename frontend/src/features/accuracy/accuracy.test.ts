@@ -52,3 +52,14 @@ it('works the gate checks out from the trust numbers, the new ones included', ()
   expect(gateChecks({ metrics: { ambiguousCitations: 1 } }).map((c) => c.key)).toEqual(['ambiguousCitations']);
   expect(gateChecks({})).toEqual([]);
 });
+
+it('gates on the cap hit and on incomplete documents once the server reads by chapter, naming the documents', () => {
+  const checks = gateChecks({ metrics: {
+    documentsCapHit: 2, documentsCapHitCodes: ['md-1', 'md-2'], documentsIncomplete: 72, documentsIncompleteCodes: ['gov'], openDutySentences: 127,
+  } });
+  expect(checks.map((c) => [c.label, c.value, gateCheckState(c), c.codes])).toEqual([
+    ["Documents whose AI reading hit the 25-duty limit in a chapter", 2, 'Not met', ['md-1', 'md-2']],
+    ['Documents marked extraction incomplete (duty sentences with no duty or reason)', '72 (127 sentences)', 'Not met', ['gov']],
+  ]);
+  expect(gateChecks({ metrics: { documentsCapHit: 0, documentsIncomplete: 0, openDutySentences: 0 } }).map(gateCheckState)).toEqual(['Met', 'Met']);
+});

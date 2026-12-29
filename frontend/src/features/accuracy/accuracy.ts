@@ -1,4 +1,5 @@
 import type { AccuracyMeasure, AccuracyReport, AccuracyScores } from '../../api/admin';
+import { countOf } from '../../api/format';
 import type { GateCheck } from '../../api/types';
 
 /** The six hand-check measures, in the order the page lists them, with the phase 1 targets (percent). */
@@ -35,6 +36,8 @@ export function labelledByAi(r?: AccuracyReport): boolean {
   return !!r?.latest?.labelledBy?.some((who) => /\bAI\b/.test(who));
 }
 
+const codesOf = (codes?: string[]): Partial<GateCheck> => (codes?.length ? { codes } : {});
+
 const zero = (key: string, label: string, value: number, extra: Partial<GateCheck> = {}): GateCheck =>
   ({ key, label, value, target: '0', met: value === 0, ...extra });
 
@@ -57,8 +60,21 @@ export function gateChecks(r?: AccuracyReport): GateCheck[] {
   }
   if (m.ambiguousCitations != null) out.push(zero('ambiguousCitations', 'Citations that fit more than one paragraph', m.ambiguousCitations));
   if (m.hiddenQuotesAwaitingReanchor != null) out.push(zero('hiddenQuotesAwaitingReanchor', 'Quotes hidden until they are re-anchored', m.hiddenQuotesAwaitingReanchor));
+  // A phase 2 server reads long documents chapter by chapter and gates on both checks below; it says so by sending the
+  // incomplete-documents figures. An older one only reports the cap hit.
+  const phase2 = m.documentsIncomplete != null;
   if (m.documentsCapHit != null) {
-    out.push(zero('documentsCapHit', 'Documents with exactly 25 AI duties: extraction may be incomplete', m.documentsCapHit, { reportedOnly: true }));
+    out.push(phase2
+      ? zero('documentsCapHit', "Documents whose AI reading hit the 25-duty limit in a chapter", m.documentsCapHit, codesOf(m.documentsCapHitCodes))
+      : zero('documentsCapHit', 'Documents with exactly 25 AI duties: extraction may be incomplete', m.documentsCapHit, { reportedOnly: true }));
+  }
+  if (m.documentsIncomplete != null) {
+    const sentences = m.openDutySentences;
+    out.push({
+      ...zero('documentsIncomplete', 'Documents marked extraction incomplete (duty sentences with no duty or reason)', m.documentsIncomplete,
+        codesOf(m.documentsIncompleteCodes)),
+      ...(sentences ? { value: `${m.documentsIncomplete.toLocaleString('en-IN')} (${countOf(sentences, 'sentence', 'sentences')})` } : {}),
+    });
   }
   return out;
 }

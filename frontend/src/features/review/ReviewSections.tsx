@@ -127,7 +127,7 @@ export function ReportsSection({ item }: { item: ReviewItem }) {
                 {r.status === 'done' ? <Badge tone="green">Done</Badge> : hasProgress(r) && <ReportStatusBadge report={r} />}
                 {r.status !== 'done' && (
                   <ReportStatusControl report={r} busy={change.isPending && change.variables?.report.id === r.id} title={item.title}
-                                       onChange={(c) => change.mutate(c)} />
+                                       onChange={(c, saved) => change.mutate(c, { onSuccess: saved })} />
                 )}
               </div>
             </li>

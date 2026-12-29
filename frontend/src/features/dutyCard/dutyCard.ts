@@ -1,5 +1,5 @@
 import { fmtDate, isoDay } from '../../api/format';
-import type { Bearer, Obligation } from '../../api/types';
+import type { Bearer, Obligation, SourceTag } from '../../api/types';
 
 const BEARER_TEXT: Record<Bearer, string> = {
   entity: 'The entity',
@@ -16,6 +16,15 @@ export const bearerText = (bearer?: Bearer | string): string => (bearer ? BEARER
 
 /** Not the entity's duty: RBI's, a customer's, an auditor's or another body's. A missing bearer is the entity's. */
 export const isOthersDuty = (bearer?: Bearer | string) => !!bearer && bearer !== 'entity';
+
+export const PENDING_BEARER = 'Still in the register: the change of who must do it waits for a second editor.';
+
+/**
+ * Not the entity's duty, but still in the register because an editor's change waits for a second check (the server
+ * keeps it there until the check passes). Its bearer is shown, never hidden.
+ */
+export const othersDutyPending = (o: { bearer?: Bearer | string; sourceTag?: SourceTag | string }) =>
+  isOthersDuty(o.bearer) && (typeof o.sourceTag === 'string' ? o.sourceTag : o.sourceTag?.kind) === 'SECOND_CHECK_PENDING';
 
 // The words that open a condition in RBI's text. "provided further that" before "provided that", so the longer one wins.
 const CONDITION = /\b(provided\s+(?:further\s+|also\s+)?that|unless|except\s+(?:where|when|that|in\s+cases?)|subject\s+to)\b/i;

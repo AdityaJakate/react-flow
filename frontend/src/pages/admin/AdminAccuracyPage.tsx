@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { Fragment, useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { queryOptions, useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { adminApi, type AccuracyReport, type AccuracyRun } from '../../api/admin';
@@ -144,6 +144,18 @@ function DocumentScores({ run }: { run: AccuracyRun }) {
   );
 }
 
+/** The documents a check names, each linked to where an editor settles it. */
+function GateCodes({ check }: { check: GateCheck }) {
+  const to = (code: string) => (check.key === 'documentsIncomplete'
+    ? `/admin/documents/${encodeURIComponent(code)}/completeness` : `/admin/documents/${encodeURIComponent(code)}`);
+  return (
+    <p className="small gate-codes">
+      <span className="muted">{check.key === 'documentsIncomplete' ? 'Settle them: ' : 'Documents: '}</span>
+      {check.codes!.map((code, i) => <Fragment key={code}>{i > 0 && ', '}<Link to={to(code)} className="mono">{code}</Link></Fragment>)}
+    </p>
+  );
+}
+
 const CHECK_TONE = (c: GateCheck): Tone => (c.reportedOnly ? 'neutral' : c.met ? 'green' : 'amber');
 
 function GateCard({ report }: { report: AccuracyReport }) {
@@ -163,6 +175,7 @@ function GateCard({ report }: { report: AccuracyReport }) {
                     <span>Now: {c.value}</span>
                     {c.target && <span>Target: {c.target}</span>}
                   </div>
+                  {c.codes && c.codes.length > 0 && <GateCodes check={c} />}
                 </div>
                 <Badge tone={CHECK_TONE(c)}>{gateCheckState(c)}</Badge>
               </li>

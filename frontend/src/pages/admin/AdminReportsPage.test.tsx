@@ -2,7 +2,7 @@ import { fireEvent, screen, waitFor, within } from '@testing-library/react';
 import { afterEach, beforeEach, expect, it, vi } from 'vitest';
 import { toast } from 'react-toastify';
 import { ApiError } from '../../api/client';
-import { adminApi, type ErrorReport, type ReportView, type ReportsPage } from '../../api/admin';
+import { adminApi, type ReportView, type ReportsPage } from '../../api/admin';
 import { renderPage } from '../../test/render';
 import { AdminReportsPage } from './AdminReportsPage';
 
@@ -14,7 +14,7 @@ const report = (r: Partial<ReportView> = {}): ReportView => ({
 const page = (items: ReportView[], counts = { new: 3, done: 12 }): ReportsPage => ({ items, page: 0, size: 50, total: items.length, counts });
 
 const first = report();
-const saved = (status: ErrorReport['status']): ErrorReport => ({ id: 7, obligationCode: 'ob-1', message: first.message, createdAt: first.createdAt, status });
+const saved = (status: ReportView['status']): ReportView => ({ id: 7, obligationCode: 'ob-1', message: first.message, createdAt: first.createdAt, status });
 const second = report({ id: 8, obligationCode: 'ob-2', obligationTitle: 'Report frauds', reviewed: true, contact: null, message: 'x'.repeat(200) });
 
 beforeEach(() => { vi.spyOn(adminApi, 'reports').mockResolvedValue(page([first, second])); });
@@ -157,6 +157,30 @@ it("sets a report's status with a note the reader sees", async () => {
   fireEvent.click(screen.getByRole('button', { name: 'Save status' }));
   await waitFor(() => expect(set).toHaveBeenCalledWith(9, 'fixed', 'The due date now says 14 days.'));
   expect(await screen.findByText('Status set: Fixed.')).toBeInTheDocument();
+});
+
+it('keeps the status form and its note when saving fails, and the keyboard on a row that stays under New', async () => {
+  vi.mocked(adminApi.reports).mockResolvedValue(page([typed, report({ id: 10, obligationTitle: 'Another duty' })]));
+  const set = vi.spyOn(adminApi, 'setReportStatus').mockRejectedValueOnce(new ApiError(500, 'Oops')).mockResolvedValue({ ...typed, status: 'being_checked' });
+  renderPage(<AdminReportsPage />, { path: '/admin/reports' });
+  fireEvent.click(await screen.findByRole('button', { name: 'Change status: Keep KYC records for five years' }));
+  fireEvent.change(screen.getByLabelText('Status'), { target: { value: 'being_checked' } });
+  fireEvent.change(screen.getByLabelText('Note for the reader (optional)'), { target: { value: 'Reading the paragraph.' } });
+  fireEvent.click(screen.getByRole('button', { name: 'Save status' }));
+  expect(await screen.findByText("Couldn't update the report. Try again.")).toBeInTheDocument();
+  expect(screen.getByLabelText('Note for the reader (optional)')).toHaveValue('Reading the paragraph.');
+  fireEvent.click(screen.getByRole('button', { name: 'Save status' }));
+  await waitFor(() => expect(set).toHaveBeenCalledTimes(2));
+  // Being checked is still open, so the row stays under New and keeps the keyboard.
+  await waitFor(() => expect(screen.getByRole('button', { name: 'Change status: Keep KYC records for five years' })).toHaveFocus());
+});
+
+it('moves the keyboard to the contact a Reveal showed', async () => {
+  vi.mocked(adminApi.reports).mockResolvedValue(page([typed]));
+  vi.spyOn(adminApi, 'revealContact').mockResolvedValue({ contact: 'asha@gmail.com', deleteAfter: null });
+  renderPage(<AdminReportsPage />, { path: '/admin/reports' });
+  fireEvent.click(await screen.findByRole('button', { name: 'Reveal' }));
+  await waitFor(() => expect(screen.getByText('asha@gmail.com')).toHaveFocus());
 });
 
 it('keeps the note under 500 characters', async () => {

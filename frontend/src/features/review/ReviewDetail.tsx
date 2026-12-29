@@ -25,7 +25,10 @@ type Props = {
   onDecided: (item: ReviewItem, result: VerdictResult, request: VerdictRequest) => void;
   /** Work through this duty's document, one line after another. */
   onWorkDocument?: (documentCode: string) => void;
-  /** The signed-in editor, who can't second-check their own change. */
+  /**
+   * The signed-in editor, who can't second-check their own change. Undefined while it is still being read: the second
+   * check's pass and fail wait until it is known.
+   */
   me?: string;
 };
 
@@ -66,10 +69,19 @@ const DetailBody = forwardRef<DetailHandle, Omit<Props, 'code' | 'onBack'> & { i
   const [note, setNote] = useState('');
   const [errors, setErrors] = useState<Errors>({});
   const [panel, setPanel] = useState<Panel>();
+  // The duties picked in the Merge form, for the second-check note.
+  const [mergePicked, setMergePicked] = useState<ReviewItem[]>([]);
+  // The buttons that open Split, Merge and Add: a closed form gives the keyboard back to its own button.
+  const triggers = useRef<Partial<Record<Panel, HTMLButtonElement | null>>>({});
+  const closePanel = () => {
+    const from = panel;
+    setPanel(undefined);
+    if (from) setTimeout(() => triggers.current[from]?.focus(), 0);
+  };
 
   const verdict = useVerdict(item, (result, request) => { setPanel(undefined); onDecided(item, result, request); });
   const add = useAddDuty(item, (result) => {
-    setPanel(undefined);
+    closePanel();
     notify.success(result.message ?? 'Duty added.', `New code: ${result.code}`);
   });
   const busy = verdict.isPending || add.isPending;
@@ -79,6 +91,8 @@ const DetailBody = forwardRef<DetailHandle, Omit<Props, 'code' | 'onBack'> & { i
   const retired = !!item.retiredAt || !!item.retiredReason;
   const reviewed = item.reviewState === 'reviewed';
   const ownChange = pending && !!me && item.secondCheck?.by === me;
+  // Pass and fail stay off for the editor who made the change, and until we know who is signed in.
+  const cantSecondCheck = ownChange || !me;
   const locked = pending || retired;
 
   const decide = (v: Verdict, extra: Partial<VerdictRequest> = {}) => {
@@ -107,11 +121,11 @@ const DetailBody = forwardRef<DetailHandle, Omit<Props, 'code' | 'onBack'> & { i
   });
   const reject = open(() => decide('reject'));
   const split = open(() => setPanel('split'));
-  const merge = open(() => setPanel('merge'));
+  const merge = open(() => { setMergePicked([]); setPanel('merge'); });
   const addMissed = () => setPanel('add');
   useImperativeHandle(ref, () => ({ accept, saveEdit, reject, split, addMissed }));
 
-  const hint = locked ? undefined : secondCheckNote(item, changes);
+  const hint = locked ? undefined : secondCheckNote(item, changes, panel === 'merge' ? mergePicked : undefined);
   const failure = verdict.isError ? verdictError(verdict.error) : add.isError ? verdictError(add.error) : undefined;
 
   return (
@@ -143,8 +157,8 @@ const DetailBody = forwardRef<DetailHandle, Omit<Props, 'code' | 'onBack'> & { i
           <div className="stack">
             <p className="callout callout-amber">{pendingText(item.secondCheck!)}{ownChange && ' You made this change, so another editor checks it.'}</p>
             <div className="verdict-row">
-              <Button variant="primary" icon="check" disabled={busy || ownChange} onClick={() => decide('second_check_pass')}>Second check: pass</Button>
-              <Button variant="danger" icon="x" disabled={busy || ownChange} onClick={() => decide('second_check_fail')}>Second check: fail</Button>
+              <Button variant="primary" icon="check" disabled={busy || cantSecondCheck} onClick={() => decide('second_check_pass')}>Second check: pass</Button>
+              <Button variant="danger" icon="x" disabled={busy || cantSecondCheck} onClick={() => decide('second_check_fail')}>Second check: fail</Button>
               <Button icon="refresh" disabled={busy} onClick={() => decide('take_back')}>Take back</Button>
             </div>
           </div>
@@ -155,9 +169,9 @@ const DetailBody = forwardRef<DetailHandle, Omit<Props, 'code' | 'onBack'> & { i
               ? <Button icon="refresh" disabled={busy} onClick={() => decide('take_back')}>{verdict.isPending && verdict.variables?.verdict === 'take_back' ? 'Taking back…' : 'Take review back'}</Button>
               : <Button variant="primary" icon="check" disabled={busy} onClick={accept} aria-keyshortcuts="A">Accept (A)</Button>}
             <Button icon="edit" disabled={busy} onClick={saveEdit} aria-keyshortcuts="E">Save edit (E)</Button>
-            <Button disabled={busy} onClick={split} aria-keyshortcuts="S" aria-expanded={panel === 'split'}>Split (S)</Button>
-            <Button disabled={busy} onClick={merge} aria-expanded={panel === 'merge'}>Merge</Button>
-            <Button icon="plus" disabled={busy} onClick={addMissed} aria-keyshortcuts="N" aria-expanded={panel === 'add'}>Add missed duty (N)</Button>
+            <Button ref={(el) => { triggers.current.split = el; }} disabled={busy} onClick={split} aria-keyshortcuts="S" aria-expanded={panel === 'split'}>Split (S)</Button>
+            <Button ref={(el) => { triggers.current.merge = el; }} disabled={busy} onClick={merge} aria-expanded={panel === 'merge'}>Merge</Button>
+            <Button ref={(el) => { triggers.current.add = el; }} icon="plus" disabled={busy} onClick={addMissed} aria-keyshortcuts="N" aria-expanded={panel === 'add'}>Add missed duty (N)</Button>
             <Button variant="danger" icon="x" disabled={busy} onClick={reject} aria-keyshortcuts="R">Reject (R)</Button>
           </div>
         )}
@@ -175,10 +189,10 @@ const DetailBody = forwardRef<DetailHandle, Omit<Props, 'code' | 'onBack'> & { i
         {hint && <p className="callout callout-amber small" role="note">{hint}</p>}
         {errors.form && <p className="field-error" role="alert">{errors.form}</p>}
         {failure && <p className="field-error" role="alert">{failure}</p>}
-        {panel === 'split' && <SplitForm item={item} busy={busy} onCancel={() => setPanel(undefined)} onSubmit={(parts) => decide('split', { splitInto: parts })} />}
-        {panel === 'merge' && <MergeForm item={item} busy={busy} onCancel={() => setPanel(undefined)}
+        {panel === 'split' && <SplitForm item={item} busy={busy} onCancel={closePanel} onSubmit={(parts) => decide('split', { splitInto: parts })} />}
+        {panel === 'merge' && <MergeForm item={item} busy={busy} onCancel={closePanel} onPick={setMergePicked}
                                          onSubmit={(codes) => decide('merge', { mergeWith: codes, ...(hasChanges(changes) ? { changes } : {}) })} />}
-        {panel === 'add' && <AddDutyForm item={item} busy={busy} onCancel={() => setPanel(undefined)}
+        {panel === 'add' && <AddDutyForm item={item} busy={busy} onCancel={closePanel}
                                          onSubmit={(d) => add.mutate({ ...d, reasonCode: reason || null, note: note.trim() || null })} />}
         <p className="small muted">{RECORD_LINE}</p>
       </section>

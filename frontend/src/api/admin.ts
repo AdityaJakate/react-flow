@@ -52,8 +52,6 @@ export const adminApi = {
   reviewItem: (code: string) => request<ReviewItem>(`/api/admin/review/items/${enc(code)}`),
   setReviewed: (code: string, reviewed: boolean) =>
     request<unknown>(`/api/admin/obligations/${enc(code)}/review`, { method: 'POST', body: JSON.stringify({ reviewed }) }),
-  classify: (code: string, dutyType: DutyType, functions: DutyFunction[]) =>
-    request<unknown>(`/api/admin/obligations/${enc(code)}/classification`, { method: 'PUT', body: JSON.stringify({ dutyType, functions }) }),
   /** `rule` null: everyone the document covers. The server checks the rule and says what is wrong with it. */
   setApplicability: (code: string, rule: unknown) =>
     request<ReviewItem>(`/api/admin/obligations/${enc(code)}/applicability`, { method: 'PUT', body: JSON.stringify({ rule }) }),
@@ -135,6 +133,12 @@ export type TrustMetrics = {
   liveObligations?: number; liveFromNotLiveDocuments?: number; quotesShownNotVerified?: number;
   quotesNotInText?: string[]; undatedPercent?: number; undatedTargetPercent?: number; undatedOnTarget?: boolean;
   ambiguousCitations?: number; hiddenQuotesAwaitingReanchor?: number; documentsCapHit?: number;
+  documentsCapHitCodes?: string[]; autoCheckedLive?: number;
+  /**
+   * Phase 2 (C2): documents with a duty sentence that no duty or reason settles yet ("extraction incomplete"), up to 50
+   * of their codes, and how many such sentences there are. Their presence also says the cap hit is a gate condition.
+   */
+  documentsIncomplete?: number; documentsIncompleteCodes?: string[]; openDutySentences?: number;
 };
 
 /** GET and POST /api/admin/accuracy. */
@@ -176,6 +180,13 @@ export type AiRun = {
   error?: string;
   /** What an editor did with a shadow run, and when. */
   promotedAt?: string; promotedBy?: string; discardedAt?: string; discardedBy?: string;
+  /**
+   * Phase 2 (C1): a long document is read one chapter per call. Each call is its own row, with job
+   * "ai-simplify-chapter", the part's label (`chunk`) and the document run it belongs to (`parentRunId`).
+   */
+  chunk?: string | null; parentRunId?: number | null;
+  /** The reading (or this chapter's call) hit the limit of 25 duties, so it may have more. */
+  capHit?: boolean;
 };
 
 /** A duty as a shadow run wrote it, or as the register holds it. */
@@ -357,17 +368,33 @@ export type BatchAcceptResult = { batchId: string; accepted: string[]; sampledFo
  */
 export type Disposition = 'open' | 'added' | 'covered' | 'no_duty';
 export type DutySentence = {
-  id: number; address?: string; start?: number; end?: number; sentence: string; disposition: Disposition;
-  obligationCode?: string; reasonCode?: string; note?: string;
+  id: number;
+  /** The paragraph's label, as a citation names it ("V/4"); `address` is how readers see it ("Ch V, 4"). */
+  para?: string; address?: string;
+  /** Where the offsets point: the paragraph's stored text, or a duty's stored quote when the text isn't stored. */
+  source?: 'paragraph' | 'stored_quote' | string;
+  start?: number; end?: number; sentence: string; disposition: Disposition;
+  obligationCode?: string; reasonCode?: string; reasonLabel?: string; note?: string;
   /** Who the sentence's subject is (C3). Not the entity: never counted as missed. */
-  bearer?: Bearer;
+  bearer?: Bearer; bearerLabel?: string;
+  decidedBy?: string; decidedAt?: string;
 };
 /**
- * GET .../duty-sentences. The spec names only the items; `matched` and `total` (sentences covered by a duty, and all
- * sentences with duty words) are read when sent, for the "31 of 40 matched" banner. A bare list is read too.
+ * GET .../duty-sentences. `total`: the entity's duty sentences; `matched`: those settled (covered, added or no duty);
+ * `notEntity`: sentences set aside as another bearer's; `incomplete`: any sentence is still open. A bare list is read too.
  */
-export type DutySentencesPage = { items: DutySentence[]; matched?: number; total?: number };
-export type DispositionRequest = { disposition: Exclude<Disposition, 'open'>; obligationCode?: string; reasonCode?: string; note?: string };
+export type DutySentencesPage = {
+  document?: string; items: DutySentence[]; matched?: number; total?: number; notEntity?: number; incomplete?: boolean;
+  counts?: Record<string, number>;
+};
+/**
+ * POST .../disposition. "added" with `obligationCode` points at a duty already added; without it the server adds the
+ * duty itself (`title` at least), with the sentence as its exact quote and its paragraph as the citation, in one step.
+ */
+export type DispositionRequest = {
+  disposition: Exclude<Disposition, 'open'>; obligationCode?: string; reasonCode?: string; note?: string;
+  title?: string; plain?: string; dueText?: string; dutyType?: DutyType; functions?: DutyFunction[];
+};
 
 /** The Reports tab's views: open reports ("new": received or being checked), closed ones ("done"), or all. */
 export type ReportStatus = 'new' | 'done';
@@ -391,8 +418,6 @@ export type ReportView = {
   /** Older servers only: the reader's email or phone itself; null when they left it empty. */
   contact?: string | null;
 };
-/** The old name of the same row. */
-export type ErrorReport = ReportView;
 /** `new` and `done` always; the four statuses from phase 2 servers. */
 export type ReportCounts = { new: number; done: number; received?: number; beingChecked?: number; fixed?: number; noChange?: number };
 export type ReportsPage = { items: ReportView[]; page: number; size: number; total: number; counts: ReportCounts };

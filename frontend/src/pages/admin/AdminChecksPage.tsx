@@ -8,6 +8,7 @@ import {
   Button, Card, DataTable, EmptyState, ErrorState, Loading, SelectField, TabPanel, Tabs, TextAreaField, notify, type Column,
 } from '../../components/ui';
 import { TextBeside } from '../../features/review/ReviewSections';
+import { blindItem } from '../../features/review/review';
 import { oneEditorNote, modeText, rateText, rulesLine, sampleText, typeName } from '../../features/review/stats';
 import { reviewKeys } from '../../features/review/useReviewMutation';
 import { refreshAfterVerdict, verdictError } from '../../features/review/useVerdict';
@@ -59,7 +60,7 @@ function SecondChecks({ q }: { q: SecondQ }) {
   return (
     <Card title="Waiting for your second check" padded={false}>
       <div className="card-body stack">
-        <p className="small muted">Another editor changed these lines, rejected a high-risk one, or accepted a high-risk one while its duty type
+        <p className="small muted">Another editor changed these lines, rejected or merged away a high-risk one, or accepted a high-risk one while its duty type
           needs full checks. Open one to pass or fail it. You can't second-check your own change.</p>
         {note && <p className="callout callout-amber small">{note}</p>}
         {(d.yours ?? 0) > 0 && <p className="small">{d.yours === 1 ? '1 of your own changes waits' : `${d.yours!.toLocaleString('en-IN')} of your own changes wait`} for another editor.</p>}
@@ -81,6 +82,9 @@ function SecondChecks({ q }: { q: SecondQ }) {
   );
 }
 
+const AUDIT_CARD = 'audit-card';
+const AUDIT_TOP = 'audit-top';
+
 type AuditQ = ReturnType<typeof useQuery<Awaited<ReturnType<typeof adminApi.auditQueue>>>>;
 
 /** One sampled line at a time, RBI's text beside it, with Pass or Fail. Who accepted it is hidden. */
@@ -92,7 +96,7 @@ function Audit({ q }: { q: AuditQ }) {
   const note = oneEditorNote(d.editors, d.note);
   const current = d.items[0];
   return (
-    <div className="stack">
+    <div className="stack" id={AUDIT_TOP} tabIndex={-1}>
       <p className="small muted">A sample of accepted lines, checked again without knowing who accepted them. A fail sends the line back to check;
         a fail on a batch-accepted line reopens its whole batch.</p>
       {note && <p className="callout callout-amber small">{note}</p>}
@@ -104,6 +108,7 @@ function Audit({ q }: { q: AuditQ }) {
 }
 
 function AuditCard({ a, left }: { a: AuditItem; left: number }) {
+  const duty = blindItem(a.duty);
   const qc = useQueryClient();
   const [failing, setFailing] = useState(false);
   const [reason, setReason] = useState('');
@@ -115,6 +120,8 @@ function AuditCard({ a, left }: { a: AuditItem; left: number }) {
       notify.success(r.message ?? (r.verdict === 'pass' ? 'Audit passed.' : 'Audit failed. The line is back in the queue.'),
         r.batchReopened ? `The whole batch reopened: ${r.reopened.length} lines.` : undefined);
       await refreshAfterVerdict(qc, r.reopened.length ? r.reopened : [r.code], a.duty.documentCode);
+      // The next sampled line replaces this one: the keyboard goes to it, or to the audit's top when none is left.
+      setTimeout(() => (document.getElementById(AUDIT_CARD) ?? document.getElementById(AUDIT_TOP))?.focus(), 0);
     },
   });
   const fail = (e: FormEvent) => {
@@ -124,10 +131,10 @@ function AuditCard({ a, left }: { a: AuditItem; left: number }) {
     if (!found.reason && !found.note) send.mutate('fail');
   };
   return (
-    <Card title={`Audit: ${a.duty.title}`} actions={<span className="small muted">{left.toLocaleString('en-IN')} waiting</span>}>
+    <Card id={AUDIT_CARD} title={`Audit: ${a.duty.title}`} actions={<span className="small muted">{left.toLocaleString('en-IN')} waiting</span>}>
       <div className="stack">
         <p className="small muted">{sampleText(a.sampleKind)}{a.sampledAt ? ` · sampled ${fmtInstant(a.sampledAt)}` : ''} · {a.duty.documentTitle}{a.duty.address ? ` · ${a.duty.address}` : ''}</p>
-        <TextBeside item={a.duty} />
+        <TextBeside item={duty} />
         {send.isError && <p className="field-error" role="alert">{verdictError(send.error)}</p>}
         {failing ? (
           <form className="stack" onSubmit={fail} noValidate>

@@ -128,6 +128,22 @@ it('says when nothing matches, with a way back', async () => {
   expect(titles()).toHaveLength(4);
 });
 
+it('shows whose duty a line is when an editor moved it to another bearer and that change waits for a second check', async () => {
+  const moved = obligation({ code: 'm', title: 'Customer gives the details', bearer: 'customer', functions: [], sourceTag: { kind: 'SECOND_CHECK_PENDING', secondCheckReason: 'edit' } });
+  const view = await api.view({});
+  vi.mocked(api.view).mockResolvedValue({ ...view, obligations: [...view.obligations, moved] });
+  open();
+  const row = (await screen.findByText('Customer gives the details')).closest('tr')!;
+  expect(within(row).getByText('The customer')).toBeInTheDocument();
+  expect(within(row).queryByText('No function named')).not.toBeInTheDocument();
+  // An entity's duty shows its functions as before.
+  expect(within(screen.getByText('Dated duty').closest('tr')!).queryByText('The entity')).not.toBeInTheDocument();
+  fireEvent.click(screen.getByRole('button', { name: 'Customer gives the details' }));
+  const panel = screen.getByRole('dialog', { name: 'Customer gives the details' });
+  expect(within(panel).getByText('Who').nextSibling).toHaveTextContent('The customer');
+  expect(within(panel).getByText('Still in the register: the change of who must do it waits for a second editor.')).toBeInTheDocument();
+});
+
 it('shows the duty type, who sorted it, who and the penalties link in the panel', async () => {
   open();
   fireEvent.click(await screen.findByRole('button', { name: 'AI duty' }));

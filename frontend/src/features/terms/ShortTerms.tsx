@@ -17,7 +17,7 @@ export function ShortTerms({ className }: { className?: string }) {
   return (
     <div className={['short-terms', className].filter(Boolean).join(' ')}>
       <p className="small"><strong>Before you use this</strong></p>
-      <ul className="small">{SHORT_TERMS.map((t) => <li key={t}>{t}</li>)}</ul>
+      <p className="small">{SHORT_TERMS}</p>
       <p className="small"><Link to={TERMS_PATH}>Read the full terms of use</Link></p>
     </div>
   );

@@ -9,12 +9,12 @@ import {
 import { quoteHeading } from '../components/RbiQuote';
 import { DutyFootLine, SourceTag, sourceTagText, UncheckedAiNote } from '../components/SourceTag';
 import { WhoItCoversFact } from '../components/WhoItCovers';
-import { Button, Card, DataTable, EmptyState, ErrorState, LinkButton, Loading, PageHeader, Segmented, SidePanel, TextButton, Toggle, type Column } from '../components/ui';
+import { Badge, Button, Card, DataTable, EmptyState, ErrorState, LinkButton, Loading, PageHeader, Segmented, SidePanel, TextButton, Toggle, type Column } from '../components/ui';
 import { useDigestAvailability } from '../features/digest/useDigest';
 import { ExportMenu } from '../features/export/ExportMenu';
 import { RegisterFollowRow } from '../features/following/RegisterFollowRow';
 import { RegisterSubnav } from '../features/register/RegisterSubnav';
-import { bearerText, dateChips } from '../features/dutyCard/dutyCard';
+import { PENDING_BEARER, bearerText, dateChips, isOthersDuty, othersDutyPending } from '../features/dutyCard/dutyCard';
 import { LOOKS_WRONG } from '../features/reports/ReportError';
 import { ReportForm } from '../features/reports/ReportForm';
 import { DUE_FILTERS, countLine, useRegisterFilters, type DueFilter } from '../features/register/filters';
@@ -52,7 +52,10 @@ export function ObligationsPage() {
     { key: 'due', header: 'Due', width: '180px', render: (o) => <DueLabel rule={dueRuleOf(o)} />, sortValue: (o) => dueSortKey(dueRuleOf(o)) },
     { key: 'type', header: 'Duty type', width: '130px', render: (o) => <DutyTypeBadge type={o.dutyType} />,
       sortValue: (o) => (o.dutyType ? dutyTypeLabel(o.dutyType) : undefined) },
-    { key: 'who', header: 'Who', width: '160px', render: (o) => <FunctionChips functions={o.functions} emptyText /> },
+    // A duty that isn't the entity's is in the register only while that change waits for a second check: say whose it is.
+    { key: 'who', header: 'Who', width: '160px', render: (o) => (isOthersDuty(o.bearer)
+      ? <div className="row-meta cell-badges"><Badge tone="amber">{bearerText(o.bearer)}</Badge><FunctionChips functions={o.functions} /></div>
+      : <FunctionChips functions={o.functions} emptyText />) },
   ], []);
 
   if (view.isLoading) return <Loading />;
@@ -135,7 +138,8 @@ function ObligationPanel({ o, onClose }: { o?: Obligation; onClose: () => void }
           <dt>Source</dt><dd><SourceTag tag={o.sourceTag} /></dd>
           <dt>Due</dt><dd><DueLabel rule={rule} />{asWritten && <div className="small muted">Rule as written: {asWritten}</div>}</dd>
           {o.dutyType && <><dt>Duty type</dt><dd className="fact-line"><DutyTypeBadge type={o.dutyType} /><ClassifiedBy by={o.classifiedBy} /></dd></>}
-          <dt>Who</dt><dd className="fact-line">{bearerText(o.bearer)}{o.functions?.length ? <FunctionChips functions={o.functions} /> : <span className="muted">No function named</span>}</dd>
+          <dt>Who</dt><dd className="fact-line">{bearerText(o.bearer)}{o.functions?.length ? <FunctionChips functions={o.functions} /> : <span className="muted">No function named</span>}
+            {othersDutyPending(o) && <div className="small muted">{PENDING_BEARER}</div>}</dd>
           {chips.length > 0 && <><dt>Dates</dt><dd><ul className="date-chips" aria-label="Dates">{chips.map((c) => <li key={c.key}>{c.text}</li>)}</ul></dd></>}
           {o.penalisedTheme && <><dt>Penalties</dt><dd className="fact-line">
             <PenalisedThemeBadge /><Link to={link(`${doc}?tab=penalties`)}>See penalties on this document</Link></dd></>}

@@ -22,7 +22,7 @@ it('runs a key pressed in the page or on the body, in either case', () => {
   expect(a).toHaveBeenCalledTimes(2);
 });
 
-it('ignores keys while typing in a field, outside the page, with Ctrl, Alt or Meta, and held down', () => {
+it('ignores keys while typing in a field, outside the page, with Ctrl, Alt, Meta or Shift, and held down', () => {
   const a = vi.fn();
   render(<Page keys={{ a }} />);
   for (const name of ['Box', 'Area', 'Pick']) fireEvent.keyDown(screen.getByLabelText(name), { key: 'a' });
@@ -30,6 +30,7 @@ it('ignores keys while typing in a field, outside the page, with Ctrl, Alt or Me
   fireEvent.keyDown(document.body, { key: 'a', ctrlKey: true });
   fireEvent.keyDown(document.body, { key: 'a', metaKey: true });
   fireEvent.keyDown(document.body, { key: 'a', altKey: true });
+  fireEvent.keyDown(document.body, { key: 'A', shiftKey: true });
   fireEvent.keyDown(document.body, { key: 'a', repeat: true });
   expect(a).not.toHaveBeenCalled();
 });

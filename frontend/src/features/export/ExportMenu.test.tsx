@@ -102,7 +102,7 @@ it('shows the short terms at the first export only, then just a link to them', a
   vi.spyOn(api, 'download').mockResolvedValue({ blob: new Blob(['x']) });
   const first = renderPage(<ExportMenu obligations={rows} />, { path: '/obligations' });
   fireEvent.click(screen.getByRole('button', { name: 'Export' }));
-  expect(screen.getByText("RBI Simplify is a reading aid. RBI's own text prevails over anything written here.")).toBeInTheDocument();
+  expect(screen.getByText(/^RBI Simplify is a reading aid\. RBI's own text always prevails, and you decide what applies to you\./)).toBeInTheDocument();
   expect(screen.getByRole('link', { name: 'Read the full terms of use' })).toHaveAttribute('href', '/terms');
   fireEvent.click(screen.getByRole('link', { name: /Excel \(CSV\)/ }));
   await waitFor(() => expect(screen.getByTestId('live-region')).toHaveTextContent('Excel file downloaded'));

@@ -62,6 +62,16 @@ it('lists the trust gate checks, the new ones included', async () => {
   expect(screen.getByText(REPORT.gate!.line)).toBeInTheDocument();
 });
 
+it('links the incomplete documents to their completeness page', async () => {
+  vi.spyOn(adminApi, 'accuracy').mockResolvedValue({ ...REPORT, metrics: { documentsCapHit: 0, documentsIncomplete: 1, documentsIncompleteCodes: ['md-12'], openDutySentences: 3 } });
+  renderPage(<AdminAccuracyPage />, { path: '/admin/accuracy' });
+  const list = await screen.findByRole('list', { name: 'Trust gate checks' });
+  const row = within(list).getByText(/Documents marked extraction incomplete/).closest('li')!;
+  expect(row).toHaveTextContent('Now: 1 (3 sentences)');
+  expect(row).toHaveTextContent('Not met');
+  expect(within(row).getByRole('link', { name: 'md-12' })).toHaveAttribute('href', '/admin/documents/md-12/completeness');
+});
+
 it('says so before the first score run, and leaves out the AI line when the files name a person', async () => {
   vi.spyOn(adminApi, 'accuracy').mockResolvedValue({ latest: null, labelledByAi: false, gate: REPORT.gate });
   renderPage(<AdminAccuracyPage />, { path: '/admin/accuracy' });

@@ -1,4 +1,4 @@
-import { useId, useState, type FormEvent } from 'react';
+import { useEffect, useId, useRef, useState, type FormEvent } from 'react';
 import { useMutation } from '@tanstack/react-query';
 import { ApiError } from '../../api/client';
 import { adminApi, type ReportView } from '../../api/admin';
@@ -15,7 +15,8 @@ export function ReportStatusBadge({ report }: { report: Pick<ReportView, 'status
   return <Badge tone={b.tone}>{b.text}</Badge>;
 }
 
-type ControlProps = { report: ReportView; onChange: (c: ReportChange) => void; busy: boolean; title: string };
+/** `onChange` sets the status; its `saved` runs once the server has it, so the form stays open (with the note) on a failure. */
+type ControlProps = { report: ReportView; onChange: (c: ReportChange, saved?: () => void) => void; busy: boolean; title: string };
 
 /**
  * Phase 2: Change status opens a status select and the note the reader sees on their tracking page. An older server's
@@ -23,13 +24,17 @@ type ControlProps = { report: ReportView; onChange: (c: ReportChange) => void; b
  */
 export function ReportStatusControl({ report: r, onChange, busy, title }: ControlProps) {
   const [open, setOpen] = useState(false);
+  const trigger = useRef<HTMLButtonElement>(null);
+  const close = () => { setOpen(false); setTimeout(() => trigger.current?.focus(), 0); };
   if (!hasProgress(r)) {
     return r.status === 'done'
       ? <Button size="sm" variant="ghost" icon="refresh" aria-label={`Reopen: ${title}`} disabled={busy} onClick={() => onChange({ report: r })}>Reopen</Button>
       : <Button size="sm" icon="check" aria-label={`Mark done: ${title}`} disabled={busy} onClick={() => onChange({ report: r })}>Mark done</Button>;
   }
-  if (!open) return <Button size="sm" icon="edit" aria-label={`Change status: ${title}`} disabled={busy} onClick={() => setOpen(true)}>Change status</Button>;
-  return <StatusForm report={r} busy={busy} onCancel={() => setOpen(false)} onSave={(to, note) => { onChange({ report: r, to, note }); setOpen(false); }} />;
+  if (!open) {
+    return <Button ref={trigger} size="sm" icon="edit" aria-label={`Change status: ${title}`} disabled={busy} onClick={() => setOpen(true)}>Change status</Button>;
+  }
+  return <StatusForm report={r} busy={busy} onCancel={close} onSave={(to, note) => onChange({ report: r, to, note }, () => setOpen(false))} />;
 }
 
 function StatusForm({ report: r, busy, onCancel, onSave }:
@@ -51,7 +56,7 @@ function StatusForm({ report: r, busy, onCancel, onSave }:
                      help="Shown on the reader's tracking page, with the status. Say why, in a sentence. Up to 500 characters."
                      onChange={(e) => { setNote(e.target.value); setError(undefined); }} />
       <div className="form-row">
-        <Button size="sm" variant="primary" type="submit" disabled={busy}>Save status</Button>
+        <Button size="sm" variant="primary" type="submit" disabled={busy}>{busy ? 'Saving…' : 'Save status'}</Button>
         <Button size="sm" variant="ghost" onClick={onCancel}>Cancel</Button>
       </div>
     </form>
@@ -66,13 +71,16 @@ export function ContactCell({ report: r }: { report: ReportView }) {
   const shown = contactShown(r);
   const announce = useAnnounce();
   const hintId = useId();
+  const contact = useRef<HTMLSpanElement>(null);
   const reveal = useMutation({ mutationFn: () => adminApi.revealContact(r.id), onSuccess: () => announce('Contact shown. Revealing it was logged.') });
+  // Reveal goes away once pressed, so the keyboard moves to the contact it showed.
+  useEffect(() => { if (reveal.isSuccess) contact.current?.focus(); }, [reveal.isSuccess]);
   if (!shown) return <span className="muted">Not given</span>;
   const deleteAfter = deleteAfterText(reveal.data?.deleteAfter ?? r.contactDeleteAfter);
   const canReveal = r.hasContact && !reveal.data;
   return (
     <span className="contact-cell">
-      <span className="mono">{reveal.data?.contact ?? shown}</span>
+      <span ref={contact} tabIndex={reveal.isSuccess ? -1 : undefined} className="mono">{reveal.data?.contact ?? shown}</span>
       {canReveal && <>
         <TextButton aria-describedby={hintId} disabled={reveal.isPending} onClick={() => reveal.mutate()}>{reveal.isPending ? 'Revealing…' : 'Reveal'}</TextButton>
         <span id={hintId} className="sr-only">Shows the full contact. Each reveal is logged. Use it only to reply about this report.</span>

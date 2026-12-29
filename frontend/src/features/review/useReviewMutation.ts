@@ -6,6 +6,9 @@ import { invalidateReports } from '../reports/reportKeys';
 /** Query keys of the review screen, so every save refreshes the same things. */
 export const reviewKeys = {
   queue: ['review-queue'] as const,
+  /** Every duty's item, or every duty's history: the prefixes of `item` and `history`. */
+  items: ['review-item'] as const,
+  histories: ['review-history'] as const,
   item: (code: string) => ['review-item', code] as const,
   reports: (code: string) => ['review-reports', code] as const,
   history: (code: string) => ['review-history', code] as const,

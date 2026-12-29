@@ -40,6 +40,33 @@ export function shadowFate(r: Pick<AiRun, 'promotedAt' | 'discardedAt'>): string
   return undefined;
 }
 
+/** The job of one chapter's call when a long document is read chapter by chapter (phase 2, C1). */
+export const CHAPTER_JOB = 'ai-simplify-chapter';
+const isPart = (r: AiRun) => r.job === CHAPTER_JOB || r.parentRunId != null;
+
+/** A document run with its chapter calls, in the order they ran. A run read whole has none. */
+export type RunGroup = { run: AiRun; parts: AiRun[] };
+
+/**
+ * The runs as the history card lists them: each document run once, with its chapter calls under it rather than as
+ * runs of their own. A chapter call whose document run isn't in the list is listed on its own.
+ */
+export function groupRuns(runs: AiRun[]): RunGroup[] {
+  const ids = new Set(runs.filter((r) => !isPart(r)).map((r) => r.id));
+  const parts = new Map<number, AiRun[]>();
+  for (const r of runs) {
+    if (isPart(r) && r.parentRunId != null && ids.has(r.parentRunId)) parts.set(r.parentRunId, [...(parts.get(r.parentRunId) ?? []), r]);
+  }
+  return runs.filter((r) => !isPart(r) || r.parentRunId == null || !ids.has(r.parentRunId))
+    .map((run) => ({ run, parts: (parts.get(run.id) ?? []).sort((a, b) => a.id - b.id) }));
+}
+
+/** "Read by chapter: 3 calls", or nothing for a run read whole. */
+export const readByChapterText = (g: RunGroup) => (g.parts.length ? `Read by chapter: ${countOf(g.parts.length, 'call', 'calls')}` : undefined);
+
+/** The reading, or one of its chapter calls, reached the limit of 25 duties, so the document may have more. */
+export const capHit = (g: RunGroup) => !!g.run.capHit || g.parts.some((p) => p.capHit);
+
 export const changeCount = (d?: CandidatesDiff) => (d ? d.added.length + d.changed.length + d.removed.length : 0);
 
 /** "2 added, 1 changed, 1 removed", leaving out the empty ones. */

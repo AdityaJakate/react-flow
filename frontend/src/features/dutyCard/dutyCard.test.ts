@@ -1,5 +1,5 @@
 import { expect, it } from 'vitest';
-import { bearerText, conditionOf, dateChips, isAhead, isOthersDuty } from './dutyCard';
+import { bearerText, conditionOf, dateChips, isAhead, isOthersDuty, othersDutyPending } from './dutyCard';
 
 it('names who must do it, a missing bearer being the entity', () => {
   expect(bearerText(undefined)).toBe('The entity');
@@ -9,6 +9,14 @@ it('names who must do it, a missing bearer being the entity', () => {
   expect(isOthersDuty(undefined)).toBe(false);
   expect(isOthersDuty('entity')).toBe(false);
   expect(isOthersDuty('customer')).toBe(true);
+});
+
+it("knows a duty moved to another bearer that stays in the register while the change waits for a second check", () => {
+  expect(othersDutyPending({ bearer: 'customer', sourceTag: { kind: 'SECOND_CHECK_PENDING' } })).toBe(true);
+  expect(othersDutyPending({ bearer: 'rbi', sourceTag: 'SECOND_CHECK_PENDING' })).toBe(true);
+  expect(othersDutyPending({ bearer: 'entity', sourceTag: { kind: 'SECOND_CHECK_PENDING' } })).toBe(false);
+  expect(othersDutyPending({ bearer: 'customer', sourceTag: { kind: 'REVIEWED' } })).toBe(false);
+  expect(othersDutyPending({ sourceTag: { kind: 'SECOND_CHECK_PENDING' } })).toBe(false);
 });
 
 it("finds RBI's own condition in the quote, to the end of its sentence", () => {

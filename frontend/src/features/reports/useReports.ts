@@ -27,7 +27,7 @@ const changeDone = (c: ReportChange) => (c.to ? `Status set: ${statusBadge({ sta
  * Sets a report's status (or, on an older server, Mark done or Reopen), refreshes the list, the badge and the duty's own
  * reports, then says so.
  */
-export function useReportChange(onDone?: (report: ReportView) => void) {
+export function useReportChange(onDone?: (report: ReportView, change: ReportChange) => void) {
   const qc = useQueryClient();
   return useMutation({
     mutationFn: (c: ReportChange) => (c.to ? adminApi.setReportStatus(c.report.id, c.to, c.note ?? '') : adminApi.setReportStatus(c.report.id, changeTo(c))),
@@ -39,7 +39,7 @@ export function useReportChange(onDone?: (report: ReportView) => void) {
         qc.invalidateQueries({ queryKey: reviewKeys.reports(r.obligationCode) }),
         qc.invalidateQueries({ queryKey: reviewKeys.queue }),
       ]);
-      onDone?.(r);
+      onDone?.(r, c);
     },
     onError: (e) => {
       if (isSignedOut(e)) qc.invalidateQueries({ queryKey: ['me'] });

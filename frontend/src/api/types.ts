@@ -338,7 +338,11 @@ export type ImpactNote = {
  * One check of the trust gate, as the admin Accuracy page lists it. `reportedOnly`: shown, but not yet part of the gate
  * (documentsCapHit in phase 1).
  */
-export type GateCheck = { key: string; label: string; value: number | string; target?: string; met: boolean; reportedOnly?: boolean };
+export type GateCheck = {
+  key: string; label: string; value: number | string; target?: string; met: boolean; reportedOnly?: boolean;
+  /** The documents the check is about (cap hit, extraction incomplete), when the server names them. */
+  codes?: string[];
+};
 
 /** Whether the register has passed its checks. `line` is the one sentence the exports and the admin show. */
 export type GateState = {

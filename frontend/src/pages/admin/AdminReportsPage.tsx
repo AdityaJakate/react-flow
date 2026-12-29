@@ -1,7 +1,7 @@
-import { useMemo } from 'react';
+import { useCallback, useMemo } from 'react';
 import { Link } from 'react-router-dom';
 import { keepPreviousData, useQuery } from '@tanstack/react-query';
-import { adminApi, type ReportView, type ReportsPage } from '../../api/admin';
+import { adminApi, type ReportState, type ReportView, type ReportsPage } from '../../api/admin';
 import { fmtDateTime, fmtFromNow } from '../../api/format';
 import {
   Card, DataTable, EmptyState, ErrorState, LinkButton, Loading, Segmented, ServerPager, type Column, type IconName,
@@ -43,15 +43,16 @@ export function AdminReportsPage() {
   const setPage = (p: number) => set({ page: p ? String(p) : undefined });
   useClampPage({ loaded: q.isSuccess && !q.isPlaceholderData, empty: items.length === 0, page, total: q.data?.total ?? 0, size: PAGE_SIZE, onPage: setPage });
 
-  // In All the row stays, now Done or New, so the keyboard stays on it. In New or Done the row leaves: the keyboard
-  // goes on to the next row's first action, else back to the switch.
-  const change = useReportChange((r) => {
-    const next = view === 'all' ? r : items[items.findIndex((x) => x.id === r.id) + 1] ?? items.find((x) => x.id !== r.id);
+  // A row that stays in this view (any change in All; Received to Being checked in New) keeps the keyboard. One that
+  // leaves (closed from New, reopened from Done) hands it to the next row's first action, else back to the switch.
+  const change = useReportChange((r, c) => {
+    const next = staysIn(view, c.to) ? r : items[items.findIndex((x) => x.id === r.id) + 1] ?? items.find((x) => x.id !== r.id);
     const target = next ? `#${actionId(next)} button` : `#${SWITCH_ID} [aria-checked="true"]`;
     setTimeout(() => document.querySelector<HTMLElement>(target)?.focus(), 0);
   });
   const saving = change.isPending ? change.variables?.report.id : undefined;
-  const { mutate } = change;
+  const { mutate: send } = change;
+  const mutate = useCallback((c: ReportChange, saved?: () => void) => send(c, { onSuccess: saved }), [send]);
   const phase2 = items.some(hasProgress);
   const typed = items.some((r) => r.type);
   const columns = useMemo(() => reportColumns({ view, phase2, typed }, mutate, saving), [view, phase2, typed, mutate, saving]);
@@ -86,10 +87,18 @@ export function AdminReportsPage() {
 
 const NONE: ReportView[] = [];
 
+/** Whether a report is still listed under this view after its status changes to `to` (no `to`: Mark done or Reopen). */
+function staysIn(view: ReportsView, to?: ReportState): boolean {
+  if (view === 'all') return true;
+  if (!to) return false;
+  const closed = to === 'fixed' || to === 'no_change' || to === 'done';
+  return view === 'done' ? closed : !closed;
+}
+
 type ColumnOptions = { view: ReportsView; phase2: boolean; typed: boolean };
 
 /** `saving`: the report being changed now, whose buttons wait. */
-function reportColumns({ view, phase2, typed }: ColumnOptions, onChange: (c: ReportChange) => void, saving?: number): Column<ReportView>[] {
+function reportColumns({ view, phase2, typed }: ColumnOptions, onChange: (c: ReportChange, saved?: () => void) => void, saving?: number): Column<ReportView>[] {
   const columns: Column<ReportView>[] = [
     { key: 'duty', header: 'Duty', narrow: 'title', render: (r) => <DutyCell report={r} /> },
   ];
@@ -135,7 +144,7 @@ function MessageCell({ message }: { message: string }) {
   );
 }
 
-function ReportActions({ report: r, onChange, busy }: { report: ReportView; onChange: (c: ReportChange) => void; busy: boolean }) {
+function ReportActions({ report: r, onChange, busy }: { report: ReportView; onChange: (c: ReportChange, saved?: () => void) => void; busy: boolean }) {
   const title = dutyTitle(r) ?? 'a duty that no longer exists';
   return (
     <div className="cell-actions" id={actionId(r)}>

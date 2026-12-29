@@ -17,11 +17,17 @@ export function verdictError(e: unknown): string {
   return "Couldn't save. Try again.";
 }
 
-/** Everything a verdict can change: the queue, the duty and its record, both check queues, batch lines and reports. */
-export async function refreshAfterVerdict(qc: QueryClient, codes: string[], documentCode?: string) {
+/**
+ * Everything a verdict can change: the queue, the duty and its record, both check queues, batch lines and reports.
+ * `allDuties`: every duty's item and history, for a verdict that changes duties it can't name (a failed second check on
+ * a merge brings the merged duties back, and the server names them only in its message).
+ */
+export async function refreshAfterVerdict(qc: QueryClient, codes: string[], documentCode?: string, allDuties = false) {
   await Promise.all([
     qc.invalidateQueries({ queryKey: reviewKeys.queue }),
-    ...codes.flatMap((c) => [qc.invalidateQueries({ queryKey: reviewKeys.item(c) }), qc.invalidateQueries({ queryKey: reviewKeys.history(c) })]),
+    ...(allDuties
+      ? [qc.invalidateQueries({ queryKey: reviewKeys.items }), qc.invalidateQueries({ queryKey: reviewKeys.histories })]
+      : codes.flatMap((c) => [qc.invalidateQueries({ queryKey: reviewKeys.item(c) }), qc.invalidateQueries({ queryKey: reviewKeys.history(c) })])),
     qc.invalidateQueries({ queryKey: reviewKeys.secondChecks }),
     qc.invalidateQueries({ queryKey: reviewKeys.auditQueue }),
     qc.invalidateQueries({ queryKey: reviewKeys.stats }),
@@ -51,7 +57,8 @@ export function useVerdict(item: ReviewItem, onDone: (result: VerdictResult, req
     },
     onSuccess: async (result, v) => {
       onDone(result, v);
-      await refreshAfterVerdict(qc, [item.code, ...result.created, ...result.retired], item.documentCode);
+      // A failed second check may undo a merge: the duties it brings back are named only in the message.
+      await refreshAfterVerdict(qc, [item.code, ...result.created, ...result.retired], item.documentCode, v.verdict === 'second_check_fail');
     },
     onError: (e) => { if (isSignedOut(e)) qc.invalidateQueries({ queryKey: ['me'] }); },
   });
