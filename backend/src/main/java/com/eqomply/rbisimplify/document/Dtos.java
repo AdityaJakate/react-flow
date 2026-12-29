@@ -77,13 +77,27 @@ public final class Dtos {
      * "rules"); {@code penalisedTheme} is our mapping that RBI has penalised this theme. {@code applicabilityFrom}:
      * "inherited" (the document's rule) or "editor" (set for this duty by an editor). {@code address}: the cited clause,
      * "Ch IV, 2(1)(b)" or "Para 5.1". {@code checks}: the automatic checks, for AI duties only (null otherwise).
+     * {@code terms}: the defined terms it uses (document detail only; null elsewhere); {@code carveOut}: a sentence of
+     * RBI's that may narrow who it covers, or that an editor confirmed does (null: none, or an editor turned it down).
      */
     public record ObligationView(String code, String documentCode, String documentTitle, String para, String title, String plain,
                                  String quote, List<String> steps, LocalDate dueOn, String source,
                                  boolean live, SourceTagView sourceTag, String quoteTag, DueRuleView due, Instant retiredAt,
                                  String dutyType, List<String> functions, String classifiedBy, boolean penalisedTheme,
                                  String applicabilityFrom, String address, ChecksView checks, String bearer, LocalDate issuedOn,
-                                 LocalDate inForceFrom, LocalDate firstDueOn, String reopenedReason, SuccessorView successor) {
+                                 LocalDate inForceFrom, LocalDate firstDueOn, String reopenedReason, SuccessorView successor,
+                                 List<TermRef> terms, CarveOutView carveOut) {
+        public ObligationView(String code, String documentCode, String documentTitle, String para, String title, String plain,
+                              String quote, List<String> steps, LocalDate dueOn, String source,
+                              boolean live, SourceTagView sourceTag, String quoteTag, DueRuleView due, Instant retiredAt,
+                              String dutyType, List<String> functions, String classifiedBy, boolean penalisedTheme,
+                              String applicabilityFrom, String address, ChecksView checks, String bearer, LocalDate issuedOn,
+                              LocalDate inForceFrom, LocalDate firstDueOn, String reopenedReason, SuccessorView successor) {
+            this(code, documentCode, documentTitle, para, title, plain, quote, steps, dueOn, source, live, sourceTag, quoteTag, due,
+                    retiredAt, dutyType, functions, classifiedBy, penalisedTheme, applicabilityFrom, address, checks, bearer, issuedOn,
+                    inForceFrom, firstDueOn, reopenedReason, successor, null, null);
+        }
+
         /** Without why it went back to check and where it went: neither known. */
         public ObligationView(String code, String documentCode, String documentTitle, String para, String title, String plain,
                               String quote, List<String> steps, LocalDate dueOn, String source,
@@ -122,9 +136,34 @@ public final class Dtos {
         public ObligationView withSuccessor(SuccessorView s) {
             return new ObligationView(code, documentCode, documentTitle, para, title, plain, quote, steps, dueOn, source, live, sourceTag,
                     quoteTag, due, retiredAt, dutyType, functions, classifiedBy, penalisedTheme, applicabilityFrom, address, checks, bearer,
-                    issuedOn, inForceFrom, firstDueOn, reopenedReason, s);
+                    issuedOn, inForceFrom, firstDueOn, reopenedReason, s, terms, carveOut);
+        }
+
+        /** The same view with the defined terms it uses (null: not sent) and its carve-out (null: none). */
+        public ObligationView with(List<TermRef> t, CarveOutView c) {
+            return new ObligationView(code, documentCode, documentTitle, para, title, plain, quote, steps, dueOn, source, live, sourceTag,
+                    quoteTag, due, retiredAt, dutyType, functions, classifiedBy, penalisedTheme, applicabilityFrom, address, checks, bearer,
+                    issuedOn, inForceFrom, firstDueOn, reopenedReason, successor, t, c);
         }
     }
+
+    /**
+     * A term RBI's text defines (E5): the term, where it is defined as readers see it ("Ch I, 3(1)(iv)") and the first
+     * 300 characters of the definition, in RBI's words.
+     */
+    public record TermRef(String term, String address, String text) {}
+
+    /**
+     * A sentence of RBI's that narrows who a duty covers (E7). {@code address}: where it is, as readers see it ("Para 5.1
+     * proviso"); {@code entityTypes}: who it names, as readers see them ("Upper Layer NBFCs"); {@code kind}: "only" (it
+     * covers only those) or "excludes" (it covers everyone but those); {@code confirmed}: an editor confirmed it, so the
+     * register now uses it; {@code line}: the server's sentence for it ("Covers only Upper Layer NBFCs, as Para 5.1 says",
+     * "Doesn't cover Base Layer NBFCs, as Para 5.1 says", or "Who it covers may be narrower: see Para 5.1").
+     */
+    public record CarveOutView(String address, List<String> entityTypes, String kind, boolean confirmed, String line) {}
+
+    /** The clause of the quoted paragraph a duty's quote sits in (E1): its label and offsets, as quoteStart and quoteEnd. */
+    public record ClauseView(String label, Integer start, Integer end) {}
 
     /**
      * Where a duty went when it stopped applying. {@code kind}: carried_into, changed_in, dropped_by_rbi or unknown;

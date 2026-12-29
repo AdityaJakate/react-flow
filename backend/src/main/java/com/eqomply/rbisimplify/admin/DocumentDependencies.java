@@ -74,6 +74,13 @@ public class DocumentDependencies {
                     select count(*) from amendment_application where amendment_document_id = :id or parent_document_id = :id"""),
             new Counted("successorRows", "records of where its retired duties went", Fate.REMOVED, """
                     select count(*) from obligation_successor s join obligation o on o.code = s.retired_code where o.document_id = :id"""),
+            new Counted("definedTerms", "terms its text defines", Fate.REMOVED, "select count(*) from defined_term where document_id = :id"),
+            new Counted("dutyTermLinks", "links from its duties to defined terms", Fate.REMOVED, """
+                    select count(*) from obligation_term t join obligation o on o.code = t.obligation_code where o.document_id = :id"""),
+            new Counted("carveOuts", "carve-outs of its duties", Fate.REMOVED, """
+                    select count(*) from obligation_carve_out c where c.document_id = :id
+                        or c.obligation_code in (select code from obligation where document_id = :id)"""),
+            new Counted("annexes", "annex PDFs read for it", Fate.REMOVED, "select count(*) from document_annex where document_id = :id"),
             new Counted("documentLinks", "links to and from other documents", Fate.REMOVED,
                     "select count(*) from document_link where from_doc_id = :id or to_doc_id = :id"),
             new Counted("penalties", "penalties", Fate.UNLINKED, "select count(*) from penalty where document_id = :id"),

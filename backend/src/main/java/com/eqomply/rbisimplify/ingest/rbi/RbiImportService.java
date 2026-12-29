@@ -96,6 +96,33 @@ public class RbiImportService {
         }
     }
 
+    /** Reads the annexes a page links as PDFs (E2); none in tests that build the service by hand. */
+    private volatile AnnexPdfs annexes;
+
+    @Autowired(required = false)
+    public void setAnnexes(AnnexPdfs annexes) { this.annexes = annexes; }
+
+    /**
+     * After a document's text is stored: its annex PDFs not read yet, then versions for their paragraphs. Never fails the
+     * import; adds what it did to {@code counts} (annexesLoaded, annexesFailed).
+     */
+    private void readAnnexes(Long id, RbiPageParser.Page page, Map<String, Object> counts) throws InterruptedException {
+        if (id == null || annexes == null) return;
+        AnnexPdfs.Report r;
+        try {
+            r = annexes.read(id, page);
+        } catch (RuntimeException e) {
+            log.warn("Annexes of document {} could not be read: {}", id, e.toString());
+            counts.merge("annexesFailed", 1, (a, b) -> (Integer) a + (Integer) b);
+            return;
+        }
+        if (r.links() == 0) return;
+        counts.merge("annexesLoaded", r.loaded(), (a, b) -> (Integer) a + (Integer) b);
+        counts.merge("annexesFailed", r.failed(), (a, b) -> (Integer) a + (Integer) b);
+        if (r.loaded() > 0) afterStore(id);
+        fetcher.pause();
+    }
+
     /** For tests: read with these older class names. */
     public void useAliases(com.eqomply.rbisimplify.entitytype.EntityClassAliases a) {
         this.aliases = () -> a;
@@ -154,6 +181,7 @@ public class RbiImportService {
     Map<String, Object> importText(int limit) throws InterruptedException {
         List<Long> ids = documents.findIdsWithoutText(PageRequest.of(0, limit));
         int loaded = 0, kept = 0, empty = 0, failed = 0, failedInARow = 0;
+        Map<String, Object> annexCounts = new LinkedHashMap<>();
         for (Long id : ids) {
             String url = tx.execute(s -> documents.findById(id).map(RbiImportService.this::pageUrl).orElse(null));
             if (url == null) continue;
@@ -161,7 +189,8 @@ public class RbiImportService {
                 RbiPageParser.Page page = RbiPageParser.parse(fetch(url), url);
                 String outcome = tx.execute(s -> store(documents.findById(id).orElseThrow(), page));
                 afterStore(id);
-                if ("Loaded".equals(outcome)) loaded++; else if ("No text on page".equals(outcome)) empty++; else kept++;
+                if ("Loaded".equals(outcome)) { loaded++; readAnnexes(id, page, annexCounts); }
+                else if ("No text on page".equals(outcome)) empty++; else kept++;
                 failedInARow = 0;
             } catch (Exception e) {
                 failed++; failedInARow++;
@@ -172,13 +201,16 @@ public class RbiImportService {
                 }));
                 if (failedInARow >= 5) {
                     Map<String, Object> r = counts(ids.size(), loaded, kept, empty, failed);
+                    r.putAll(annexCounts);
                     r.put("stopped", "RBI's site could not be reached 5 times in a row: " + why);
                     return r;
                 }
             }
             fetcher.pause();
         }
-        return counts(ids.size(), loaded, kept, empty, failed);
+        Map<String, Object> r = counts(ids.size(), loaded, kept, empty, failed);
+        r.putAll(annexCounts);
+        return r;
     }
 
     private static Map<String, Object> counts(int asked, int loaded, int kept, int empty, int failed) {
@@ -207,6 +239,7 @@ public class RbiImportService {
                     final long thisId = id;
                     Long saved = tx.execute(s -> { Document n = newNotification(rbi, thisId, url, page); store(n, page); return n.id; });
                     afterStore(saved);
+                    readAnnexes(saved, page, new LinkedHashMap<>());
                     added++;
                 }
             } catch (Exception e) {
@@ -326,6 +359,7 @@ public class RbiImportService {
         if (reread == null) throw new IllegalStateException("Text versions are not set up on this server.");
         int read = 0, changed = 0, added = 0, missing = 0, behind = 0, notRbi = 0, failed = 0;
         List<String> errors = new ArrayList<>();
+        Map<String, Object> annexCounts = new LinkedHashMap<>();
         for (String code : codes) {
             Document found = tx.execute(s -> documents.findByCode(code).orElse(null));
             if (found == null) throw new IllegalArgumentException("No document " + code + ".");
@@ -343,6 +377,7 @@ public class RbiImportService {
                 });
                 afterStore(id);
                 read++; changed += r.changed(); added += r.added(); missing += r.missingOnPage(); behind += r.pageBehind();
+                readAnnexes(id, page, annexCounts);
             } catch (Exception e) {
                 failed++;
                 errors.add(code + ": " + trim(e.getMessage() == null ? e.getClass().getSimpleName() : e.getMessage(), 200));
@@ -352,6 +387,7 @@ public class RbiImportService {
         Map<String, Object> out = new LinkedHashMap<>();
         out.put("documents", codes.size()); out.put("read", read); out.put("paragraphsChanged", changed); out.put("paragraphsAdded", added);
         out.put("missingOnPage", missing); out.put("pageBehind", behind); out.put("notRbiText", notRbi); out.put("failed", failed);
+        out.putAll(annexCounts);
         if (!errors.isEmpty()) out.put("errors", errors);
         return out;
     }

@@ -64,6 +64,7 @@ public class GoldenScoreJob implements ScheduledJob {
     private static String label(String key) {
         return switch (key) {
             case "citationAccuracy" -> "citation accuracy";
+            case "clauseAccuracy" -> "clause accuracy";
             case "spanExact" -> "exact sentence";
             case "meaningKept" -> "meaning kept";
             case "dueAgreement" -> "due agreement";

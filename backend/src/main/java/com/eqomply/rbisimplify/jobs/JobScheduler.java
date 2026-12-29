@@ -41,6 +41,9 @@ public class JobScheduler {
     @Scheduled(cron = ApplyAmendmentsJob.CRON, zone = Schedules.ZONE_ID)
     void applyAmendments() { onSchedule(ApplyAmendmentsJob.ID); }
 
+    @Scheduled(cron = ReadDefinedTermsJob.CRON, zone = Schedules.ZONE_ID)
+    void readDefinedTerms() { onSchedule(ReadDefinedTermsJob.ID); }
+
     @Scheduled(cron = DeleteReportContactsJob.CRON, zone = Schedules.ZONE_ID)
     void deleteReportContacts() { onSchedule(DeleteReportContactsJob.ID); }
 

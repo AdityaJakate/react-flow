@@ -16,7 +16,9 @@ public enum ReasonCode {
     /** Written by the system, never offered to editors: a new reading of RBI's page changed the duty's text. */
     RBI_TEXT_CHANGED("rbi_text_changed", "RBI's text changed", true),
     /** Written by the system, never offered to editors: an amendment changed the duty's text. */
-    AMENDMENT_APPLIED("amendment_applied", "An amendment changed RBI's text", true);
+    AMENDMENT_APPLIED("amendment_applied", "An amendment changed RBI's text", true),
+    /** Written by the system, never offered to editors: RBI changed the definition of a term the duty uses. */
+    DEFINITION_CHANGED("definition_changed", "A definition it uses changed", true);
 
     public final String code;
     public final String label;

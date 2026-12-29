@@ -11,7 +11,9 @@ import java.util.regex.Pattern;
  * "sub-paragraph (3)", "proviso", "second proviso", "Explanation", "Explanation 1". A clause runs from its marker
  * ("(b)") to the next clause of the same series ("(c)"), or to a proviso or Explanation that starts a line, or to the
  * end. Only markers that start a line or follow a colon, semicolon or dash count, so "(b)" cited inside a sentence is
- * not taken for the clause. Pure.
+ * not taken for the clause. The clauses are read with {@link com.eqomply.rbisimplify.obligation.ClauseSpans} first, the
+ * same reading duties' addresses use; this class's own looser search is kept only for a part ClauseSpans can't place
+ * (a marker out of its series, for instance). Pure.
  */
 public final class ClauseLocator {
     private ClauseLocator() {}
@@ -28,6 +30,11 @@ public final class ClauseLocator {
     public static Span locate(String body, String part) {
         if (body == null) return null;
         if (part == null) return new Span(0, body.length());
+        String spanLabel = com.eqomply.rbisimplify.obligation.ClauseSpans.fromPart(part);
+        if (spanLabel != null) {
+            var found = com.eqomply.rbisimplify.obligation.ClauseSpans.find(com.eqomply.rbisimplify.obligation.ClauseSpans.of(body), spanLabel);
+            if (found != null) return new Span(found.start(), found.end());
+        }
         String p = part.strip();
         String lower = p.toLowerCase(Locale.ROOT);
         if (lower.endsWith("proviso")) {

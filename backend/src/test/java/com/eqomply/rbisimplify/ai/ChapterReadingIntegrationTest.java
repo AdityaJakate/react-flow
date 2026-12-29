@@ -167,7 +167,7 @@ class ChapterReadingIntegrationTest {
         List<Map<String, Object>> rows = runs();
         assertEquals(4, rows.size());
         Map<String, Object> docRow = rows.stream().filter(x -> "ai-simplify".equals(x.get("job"))).findFirst().orElseThrow();
-        assertEquals("9", docRow.get("prompt_version"));
+        assertEquals("10", docRow.get("prompt_version"));
         assertEquals("Done", docRow.get("outcome"));
         assertEquals(31, docRow.get("duties_returned"));
         assertEquals(26, docRow.get("duties_kept"));

@@ -27,10 +27,16 @@ public final class QuoteAnchor {
      * Where the quote went. {@code quote}: the text to store as the quote (the exact sentence for PARAGRAPH, the stored
      * quote unchanged for STORED_QUOTE); {@code body}: the text the span's offsets refer to; {@code quotePara}: that
      * paragraph's label ("IV/2", "5.1", "Intro"); {@code address}: as readers see it ("Ch IV, 2(1)(b)", "Para 5.1");
-     * {@code source}: RBI's text for the figures check (the cited paragraphs, else the stored quote).
+     * {@code source}: RBI's text for the figures check (the cited paragraphs, else the stored quote); {@code clause}: the
+     * clause of the paragraph the quote sits in ({@link ClauseSpans}), offsets into {@code body}, or null for the whole
+     * paragraph.
      */
     public record Anchor(Outcome outcome, String quote, String body, QuoteSpan span, String quotePara, String address,
-                         String source) {
+                         String source, ClauseSpans.ClauseSpan clause) {
+        public Anchor(Outcome outcome, String quote, String body, QuoteSpan span, String quotePara, String address, String source) {
+            this(outcome, quote, body, span, quotePara, address, source, null);
+        }
+
         public boolean placed() { return outcome == Outcome.PARAGRAPH || outcome == Outcome.STORED_QUOTE; }
 
         /** The quoted sentence with its proviso, or null. */
@@ -72,9 +78,16 @@ public final class QuoteAnchor {
 
         Hit best = null;
         SentencePicker.Picked bestPick = null;
+        boolean bestInClause = false;
         for (Hit h : candidates) {
-            SentencePicker.Picked p = SentencePicker.pickScored(h.para().body(), title, plain, aiQuote, null);
-            if (p != null && (bestPick == null || p.score() > bestPick.score())) { best = h; bestPick = p; }
+            // A citation of a clause that is in the paragraph: the sentence is picked from that clause first.
+            ClauseSpans.ClauseSpan cited = citedClause(h);
+            SentencePicker.Picked p = cited == null ? null : SentencePicker.pickScored(h.para().body(), title, plain, aiQuote, cited.span());
+            boolean inClause = p != null;
+            if (p == null) p = SentencePicker.pickScored(h.para().body(), title, plain, aiQuote, null);
+            if (p == null) continue;
+            boolean better = bestPick == null || (inClause && !bestInClause) || (inClause == bestInClause && p.score() > bestPick.score());
+            if (better) { best = h; bestPick = p; bestInClause = inClause; }
         }
         if (best == null) return new Anchor(Outcome.NOT_FOUND, null, null, null, null, addressOf(citation), null);
         return placed(best, bestPick.span(), parts);
@@ -121,18 +134,68 @@ public final class QuoteAnchor {
         return out;
     }
 
+    /** A placed quote's address and clause, worked out again from where it already sits. */
+    public record InPlace(String address, ClauseSpans.ClauseSpan clause) {}
+
+    /**
+     * For a quote already placed in paragraph {@code quotePara} (offsets {@code span} into the text whose SHA-256 is
+     * {@code sha}): its address with the clause it sits in, as {@link #anchor} would give it. Null when that text isn't
+     * among {@code texts} any more. Moves nothing.
+     */
+    public static InPlace inPlace(List<ParagraphIndex> texts, String quotePara, String sha, QuoteSpan span) {
+        if (quotePara == null || sha == null || span == null) return null;
+        for (ParagraphIndex index : texts) {
+            for (ParagraphIndex.Resolution r : index.resolveAll(quotePara)) {
+                for (ParagraphIndex.Para p : r.paragraphs()) {
+                    if (p.body() == null || !sha.equals(QuoteSpan.sha(p.body()))) continue;
+                    if ("Intro".equals(p.no()) && p.chapterCode() == null) return new InPlace("Intro", null);
+                    ClauseSpans.ClauseSpan c = clauseOf(p.body(), span, null);
+                    return new InPlace(index.address(p, c == null ? "" : ClauseSpans.suffix(c.label())), c);
+                }
+            }
+        }
+        return null;
+    }
+
+    /** The clause the citation part names, when the paragraph's text has it; else null. */
+    private static ClauseSpans.ClauseSpan citedClause(Hit h) {
+        if (h.part() == null || h.part().clause() == null || h.part().status() != ParagraphIndex.Status.FOUND) return null;
+        return ClauseSpans.find(ClauseSpans.of(h.para().body()), h.part().clause());
+    }
+
+    /**
+     * Where the quote sits: the clause the citation names when the quote is inside it, else the innermost clause that
+     * holds the whole quote, else none (the whole paragraph).
+     */
+    static ClauseSpans.ClauseSpan clauseOf(String body, QuoteSpan span, String citedClause) {
+        if (body == null || span == null || !span.fits(body)) return null;
+        List<ClauseSpans.ClauseSpan> spans = ClauseSpans.of(body);
+        if (spans.isEmpty()) return null;
+        // A quoted sentence carries the proviso or Explanation that follows it; the sentence itself says where it sits.
+        int end = span.end();
+        for (ClauseSpans.ClauseSpan s : spans)
+            if (s.kind() != ClauseSpans.Kind.CLAUSE && s.start() > span.start() && s.start() < end) end = s.start();
+        while (end > span.start() && Character.isWhitespace(body.charAt(end - 1))) end--;
+        ClauseSpans.ClauseSpan cited = citedClause == null ? null : ClauseSpans.find(spans, citedClause);
+        if (cited != null && cited.contains(span.start(), end)) return cited;
+        return ClauseSpans.innermost(spans, span.start(), end);
+    }
+
     private static Anchor placed(Hit h, QuoteSpan span, List<ParagraphIndex.Resolution> parts) {
         String body = h.para().body();
         String label = "Intro".equals(h.para().no()) && h.para().chapterCode() == null ? "Intro" : h.index().label(h.para());
-        String address = h.part() != null && h.part().address() != null && h.part().status() == ParagraphIndex.Status.FOUND
-                ? h.part().address() : h.index().address(h.para(), "");
+        boolean intro = "Intro".equals(label);
+        ClauseSpans.ClauseSpan clause = intro ? null
+                : clauseOf(body, span, h.part() != null && h.part().status() == ParagraphIndex.Status.FOUND ? h.part().clause() : null);
+        // The address names the clause only as the paragraph's text has it, never as the citation guessed it.
+        String address = intro ? "Intro" : h.index().address(h.para(), clause == null ? "" : ClauseSpans.suffix(clause.label()));
         // The figures may come from any of the paragraphs cited, so all of them are the source, the quoted one first.
         StringBuilder source = new StringBuilder(body);
         for (ParagraphIndex.Resolution r : parts) {
             if (!r.found() && r.status() != ParagraphIndex.Status.CHAPTER) continue;
             for (ParagraphIndex.Para p : r.paragraphs()) if (p != h.para()) source.append("\n\n").append(p.body());
         }
-        return new Anchor(Outcome.PARAGRAPH, span == null ? null : span.in(body), body, span, label, address, source.toString());
+        return new Anchor(Outcome.PARAGRAPH, span == null ? null : span.in(body), body, span, label, address, source.toString(), clause);
     }
 
     /** "Para 34" for "34, 35"; "Intro" for the preamble; null for none. Used when no paragraph text is stored. */

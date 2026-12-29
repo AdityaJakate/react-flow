@@ -60,6 +60,25 @@ public class ViewService {
         this.faqs = faqs; this.paragraphVersions = paragraphVersions; this.successors = successors;
     }
 
+    /** Defined terms and carve-outs on obligation views (E5, E7); none when not set. */
+    private volatile com.eqomply.rbisimplify.definition.TermViews termViews;
+    private volatile com.eqomply.rbisimplify.carveout.CarveOutViews carveOutViews;
+
+    @org.springframework.beans.factory.annotation.Autowired(required = false)
+    public void setStructureViews(com.eqomply.rbisimplify.definition.TermViews terms, com.eqomply.rbisimplify.carveout.CarveOutViews carveOuts) {
+        this.termViews = terms; this.carveOutViews = carveOuts;
+    }
+
+    /** Each view with its carve-out, and with the terms it uses when {@code withTerms}. */
+    private List<ObligationView> withStructure(List<ObligationView> views, boolean withTerms) {
+        if (views.isEmpty() || (termViews == null && carveOutViews == null)) return views;
+        List<String> codes = views.stream().map(ObligationView::code).toList();
+        Map<String, List<com.eqomply.rbisimplify.document.Dtos.TermRef>> terms = withTerms && termViews != null ? termViews.ofDuties(codes) : Map.of();
+        Map<String, com.eqomply.rbisimplify.document.Dtos.CarveOutView> carve = carveOutViews == null ? Map.of()
+                : carveOutViews.views(views.size() > 2000 ? null : codes);
+        return views.stream().map(v -> v.with(withTerms ? terms.getOrDefault(v.code(), List.of()) : null, carve.get(v.code()))).toList();
+    }
+
     public View view(Map<String, Object> profile) {
         return view(profile, false);
     }
@@ -104,7 +123,7 @@ public class ViewService {
         events.sort(Comparator.comparing(TakesEffectEvent::on, Comparator.nullsLast(Comparator.naturalOrder()))
                 .thenComparing(TakesEffectEvent::documentCode));
         List<PenaltyView> pen = penalties.findAllByOrderByOrderDateDesc().stream().map(this::penalty).toList();
-        return new View(typeCode, type == null ? null : type.name, type == null || type.loaded, out, obl, pen, events);
+        return new View(typeCode, type == null ? null : type.name, type == null || type.loaded, out, withStructure(obl, false), pen, events);
     }
 
     public DocumentDetail detail(String code, Map<String, Object> profile) {
@@ -157,7 +176,7 @@ public class ViewService {
                 d.versions.stream().map(v -> new VersionView(v.label, v.dated, v.note, v.current)).toList(),
                 text.chapters(),
                 linkViews, cmp,
-                listed.stream().map(o -> DtoMapper.obligation(o, own.live(), wentTo.get(o.code))).toList(),
+                withStructure(listed.stream().map(o -> DtoMapper.obligation(o, own.live(), wentTo.get(o.code))).toList(), true),
                 penalties.findByDocumentOrderByOrderDateDesc(d).stream().map(this::penalty).toList(),
                 d.aiChanges, penaltyNotes(d), "Done".equals(d.aiStatus) ? d.aiModel : null, changes(d),
                 textReadDates.of(d), asOnView, faqs.forDocument(d.id),

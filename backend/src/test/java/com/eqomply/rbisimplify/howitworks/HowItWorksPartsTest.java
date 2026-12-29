@@ -63,7 +63,9 @@ class HowItWorksPartsTest {
             ChapterReading.class, BearerRules.class, InForceDates.class, DutySentenceScanner.class, EntityClassAliases.class,
             com.eqomply.rbisimplify.amendment.AmendmentGrammar.class, com.eqomply.rbisimplify.amendment.AmendmentApplier.class,
             com.eqomply.rbisimplify.review.DutyTextFollowUp.class, com.eqomply.rbisimplify.successor.SuccessorRules.class,
-            com.eqomply.rbisimplify.document.VersionTimeline.class);
+            com.eqomply.rbisimplify.document.VersionTimeline.class, com.eqomply.rbisimplify.obligation.ClauseSpans.class,
+            com.eqomply.rbisimplify.ingest.rbi.AnnexText.class, com.eqomply.rbisimplify.definition.DefinitionParser.class,
+            com.eqomply.rbisimplify.carveout.CarveOutRules.class);
 
     static List<Class<?>> described() { return DESCRIBED; }
 

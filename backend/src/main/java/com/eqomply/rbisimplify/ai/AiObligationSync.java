@@ -173,7 +173,7 @@ public class AiObligationSync {
             if (duty.anchor() != null) o.applyAnchor(duty.anchor(), clock.instant());
             else {
                 // Not placed this time: an older reading's offsets would point at another quote, so they go.
-                o.quoteStart = null; o.quoteEnd = null; o.quotePara = null; o.quoteSourceSha = null; o.quoteAnchor = null;
+                o.quoteStart = null; o.quoteEnd = null; o.quotePara = null; o.quoteSourceSha = null; o.quoteAnchor = null; o.clearClause();
                 o.citationAmbiguous = false;
                 o.address = index.resolveAll(duty.para()).stream().filter(r -> r.status() == ParagraphIndex.Status.FOUND)
                         .map(ParagraphIndex.Resolution::address).filter(a -> a.length() <= Obligation.ADDRESS_MAX).findFirst().orElse(null);
@@ -196,7 +196,7 @@ public class AiObligationSync {
         }
         ObligationChecks.refresh(o, new CitedText(List.of(index)), !index.isEmpty(), index.numbersRepeatAcrossChapters(), clock.instant());
         // An editor's rule for who the duty covers stands until an editor changes it.
-        if (o.applicabilityFrom != ApplicabilityFrom.EDITOR) o.applicability = d.applicability == null ? null : d.applicability.deepCopy();
+        if (o.applicabilityFrom == ApplicabilityFrom.INHERITED) o.applicability = d.applicability == null ? null : d.applicability.deepCopy();
         o.sortOrder = 1000 + position;
         InForceDates.apply(o, dates);
         // An editor's sorting stands until an editor changes it.

@@ -86,6 +86,8 @@ public class ReviewVerdicts {
         Verdict v = Verdict.of(req.verdict());
         if (v == Verdict.ADD) throw new IllegalArgumentException("Add a missed duty with POST /api/admin/documents/{code}/duties.");
         if (v == Verdict.REOPEN) throw new IllegalArgumentException("reopen is written when RBI's text changes; take the duty back instead.");
+        if (v == Verdict.CARVE_OUT_CONFIRM || v == Verdict.CARVE_OUT_REJECT)
+            throw new IllegalArgumentException("Confirm or turn down a carve-out with POST /api/admin/obligations/{code}/carve-out.");
         String reason = reason(req.reasonCode(), req.note(), v.needsReason);
         String note = note(req.note());
         Obligation o = obligations.lockByCode(code).orElseThrow(() -> new NotFoundException("Obligation " + code));
@@ -102,7 +104,7 @@ public class ReviewVerdicts {
             case TAKE_BACK -> takeBack(o, index, reason, note, actor);
             case SECOND_CHECK_PASS -> secondCheck(o, index, true, reason, note, actor);
             case SECOND_CHECK_FAIL -> secondCheck(o, index, false, reason, note, actor);
-            case ADD, REOPEN -> throw new IllegalStateException();
+            case ADD, REOPEN, CARVE_OUT_CONFIRM, CARVE_OUT_REJECT -> throw new IllegalStateException();
         };
         log(actor, v, o, reason);
         obligations.flush();
@@ -424,7 +426,7 @@ public class ReviewVerdicts {
             o.quoteVerified = true;
         } else {
             o.quote = null; o.quoteVerified = false;
-            o.quoteStart = null; o.quoteEnd = null; o.quotePara = null; o.quoteSourceSha = null; o.quoteAnchor = null;
+            o.quoteStart = null; o.quoteEnd = null; o.quotePara = null; o.quoteSourceSha = null; o.quoteAnchor = null; o.clearClause();
         }
         o.awaitingReanchor = false;
     }

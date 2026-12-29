@@ -40,7 +40,7 @@ public class AiSimplifyService {
     /** The most duties kept from one AI call (a whole document, or one part of a long one); a call at this many may have more. */
     public static final int MAX_OBLIGATIONS = 25;
     /** Bump whenever {@link #SYSTEM}, {@link #prompt} or the answer's schema changes, so each reading says which prompt it had. */
-    public static final String PROMPT_VERSION = "9";
+    public static final String PROMPT_VERSION = "10";
     /** The job id runs are recorded under. */
     public static final String JOB = "ai-simplify";
 
@@ -56,7 +56,7 @@ public class AiSimplifyService {
             The text is split into paragraphs labelled [Para N], for example [Para 5.1] or [Para 12A]. Where a document \
             numbers its paragraphs again in each chapter, the label names the chapter too, for example [Para IV/2]. When you \
             cite paragraphs, copy the label's text exactly ("5.1", "IV/2", "Intro") and never shorten it: "2" alone does not \
-            say which chapter. Every obligation and penalty must cite at least one paragraph that says it, and every summary \
+            say which chapter. When one clause, proviso or Explanation of a paragraph sets an obligation, add it after the             label as RBI prints it in the text, for example "IV/2(1)(b)", "5.1(ii)", "5.1 proviso" or "7 Explanation 1";             never name a clause the text does not print. Every obligation and penalty must cite at least one paragraph that says it, and every summary \
             sentence cites the paragraphs it comes from. For each obligation, also copy word for word the one sentence or \
             clause of the cited text that sets it.
 
@@ -322,12 +322,24 @@ public class AiSimplifyService {
         }
     }
 
-    /** What runs after each document's new live reading (the duty-sentence scan); none when not set. */
+    /**
+     * What runs after each document's new live reading (the duty-sentence scan, the defined terms and carve-outs);
+     * none when not set. Each runs on its own; one failing doesn't stop the others.
+     */
     private volatile java.util.function.LongConsumer afterReading;
 
     @Autowired(required = false)
-    public void setAfterReading(AfterReading after) {
-        this.afterReading = after == null ? null : after::afterReading;
+    public void setAfterReading(List<AfterReading> after) {
+        List<AfterReading> all = after == null ? List.of() : List.copyOf(after);
+        this.afterReading = all.isEmpty() ? null : id -> {
+            for (AfterReading a : all) {
+                try {
+                    a.afterReading(id);
+                } catch (RuntimeException e) {
+                    log.warn("After the AI reading of document {} ({}): {}", id, a.getClass().getSimpleName(), e.toString());
+                }
+            }
+        };
     }
 
     /** A bean that wants to know when a document has a new live reading. */
@@ -576,7 +588,9 @@ public class AiSimplifyService {
             String title = trim(duty.title().strip(), 400);
             String plain = duty.plain() == null ? null : duty.plain().strip();
             String para = trim(String.join(", ", cited.labels()), 60);
-            QuoteAnchor.Anchor anchor = QuoteAnchor.anchor(List.of(index), para, null, blankToNull(duty.quote()), title, plain);
+            // The quote is placed with the clauses the duty cites, so it is picked from that clause and its address names it.
+            QuoteAnchor.Anchor anchor = QuoteAnchor.anchor(List.of(index), String.join(", ", cited.withClauses()), null,
+                    blankToNull(duty.quote()), title, plain);
             String quote = anchor.placed() && anchor.quote() != null ? anchor.quote() : wholeParagraph(index, byNo, cited.labels().get(0), d);
             duties.add(new AiObligationSync.Duty(title, plain, para, quote,
                     duty.due() == null || duty.due().isBlank() ? null : duty.due().strip(), duty.dutyType(), duty.functions(),
@@ -587,10 +601,17 @@ public class AiSimplifyService {
     }
 
     /** The paragraphs a duty or sentence cites, as labels found in the text; {@code ambiguous} when one fits several chapters. */
-    record Cited(List<String> labels, boolean ambiguous) {}
+    /**
+     * {@code withClauses}: the same labels with the clause each citation named ("IV/2(1)(b)", "5.1 proviso"), for placing
+     * the quote; the clause is kept only when the paragraph's text has it.
+     */
+    record Cited(List<String> labels, boolean ambiguous, List<String> withClauses) {
+        Cited(List<String> labels, boolean ambiguous) { this(labels, ambiguous, labels); }
+    }
 
     static Cited cited(List<String> paras, ParagraphIndex index, Map<String, Paragraph> byNo, boolean hasIntro) {
         List<String> ok = new ArrayList<>();
+        List<String> withClauses = new ArrayList<>();
         boolean ambiguous = false;
         for (String p : Optional.ofNullable(paras).orElse(List.of())) {
             if (p == null) continue;
@@ -601,9 +622,15 @@ public class AiSimplifyService {
                         : k.equals("intro") ? (hasIntro ? "Intro" : null)
                         : r.status() == ParagraphIndex.Status.NOT_FOUND && byNo.containsKey(k) ? byNo.get(k).no : null;
                 if (label != null && !ok.contains(label)) ok.add(label);
+                if (label == null) continue;
+                String clause = r.status() == ParagraphIndex.Status.FOUND && r.clause() != null && !r.paragraphs().isEmpty()
+                        && com.eqomply.rbisimplify.obligation.ClauseSpans.find(
+                                com.eqomply.rbisimplify.obligation.ClauseSpans.of(r.paragraphs().get(0).body()), r.clause()) != null
+                        ? label + com.eqomply.rbisimplify.obligation.ClauseSpans.suffix(r.clause()) : label;
+                if (!withClauses.contains(clause)) withClauses.add(clause);
             }
         }
-        return new Cited(ok, ambiguous);
+        return new Cited(ok, ambiguous, withClauses);
     }
 
     /**
