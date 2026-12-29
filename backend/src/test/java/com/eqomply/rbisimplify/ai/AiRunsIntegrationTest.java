@@ -135,7 +135,7 @@ class AiRunsIntegrationTest {
         Map<String, Object> run = lastRun();
         assertEquals("Done", run.get("outcome"));
         assertEquals(AiSimplifyService.PROMPT_VERSION, run.get("prompt_version"));
-        assertEquals("8", run.get("prompt_version"));
+        assertEquals("9", run.get("prompt_version"));
         assertEquals("ai-simplify", run.get("job"));
         assertEquals("fake", run.get("provider"));
         assertEquals("fake-model", run.get("model"));
@@ -149,7 +149,7 @@ class AiRunsIntegrationTest {
         JsonNode runs = getJson("/api/admin/documents/" + DOC + "/ai-runs");
         assertEquals(1, runs.size());
         assertEquals("Done", runs.get(0).get("outcome").asText());
-        assertEquals("8", runs.get(0).get("promptVersion").asText());
+        assertEquals("9", runs.get(0).get("promptVersion").asText());
         assertEquals(1, runs.get(0).get("dutiesDroppedReasons").get("cites no paragraph in the text").asInt());
         assertEquals(2, runs.get(0).get("dutiesKept").asInt());
         assertTrue(runs.get(0).hasNonNull("startedAt"));
@@ -184,7 +184,7 @@ class AiRunsIntegrationTest {
 
         JsonNode diff = getJson("/api/admin/documents/" + DOC + "/candidates");
         assertEquals(((Number) lastRun().get("id")).longValue(), diff.get("aiRunId").asLong());
-        assertEquals("8", diff.get("promptVersion").asText());
+        assertEquals("9", diff.get("promptVersion").asText());
         assertEquals(1, diff.get("added").size());
         assertEquals(RECORDS.title(), diff.get("added").get(0).get("title").asText());
         assertEquals(1, diff.get("changed").size());

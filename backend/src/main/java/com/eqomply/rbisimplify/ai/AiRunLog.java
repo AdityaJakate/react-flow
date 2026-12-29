@@ -45,11 +45,33 @@ public class AiRunLog {
         this.jdbc = jdbc; this.clock = clock;
     }
 
-    /** One run as it is written. {@code answer} only for shadow runs (the AI's whole reading, to promote later). */
+    /** The job of one call of a document read chapter by chapter ({@link ChapterReading}); its parent row is the document's. */
+    public static final String CHAPTER_JOB = "ai-simplify-chapter";
+
+    /**
+     * One run as it is written. {@code answer} only for shadow runs (the AI's whole reading, to promote later).
+     * {@code chunk}: the part's label, for one call of a document read in parts; {@code capHit}: that call (or a
+     * document read in one call) gave as many duties as the limit; {@code parentRunId}: the document's row of a call.
+     */
     public record Row(long documentId, String job, String provider, String model, String promptVersion, String inputSha,
                       Instant startedAt, Instant finishedAt, String outcome, long inputTokens, long outputTokens,
                       Integer dutiesReturned, Integer dutiesKept, Map<String, Integer> dutiesDropped, String stoppedEarly,
-                      String error, boolean shadow, JsonNode answer) {}
+                      String error, boolean shadow, JsonNode answer, String chunk, boolean capHit, Long parentRunId) {
+        /** A row of a whole reading, not a part. */
+        public Row(long documentId, String job, String provider, String model, String promptVersion, String inputSha,
+                   Instant startedAt, Instant finishedAt, String outcome, long inputTokens, long outputTokens,
+                   Integer dutiesReturned, Integer dutiesKept, Map<String, Integer> dutiesDropped, String stoppedEarly,
+                   String error, boolean shadow, JsonNode answer) {
+            this(documentId, job, provider, model, promptVersion, inputSha, startedAt, finishedAt, outcome, inputTokens, outputTokens,
+                    dutiesReturned, dutiesKept, dutiesDropped, stoppedEarly, error, shadow, answer, null, false, null);
+        }
+
+        /** The same row as one call of the document row {@code parent}. */
+        public Row childOf(long parent) {
+            return new Row(documentId, CHAPTER_JOB, provider, model, promptVersion, inputSha, startedAt, finishedAt, outcome, inputTokens,
+                    outputTokens, dutiesReturned, dutiesKept, dutiesDropped, stoppedEarly, error, shadow, null, chunk, capHit, parent);
+        }
+    }
 
     /**
      * One run as GET /api/admin/documents/{code}/ai-runs shows it, newest first. {@code dutiesDroppedReasons}: reason
@@ -59,7 +81,7 @@ public class AiRunLog {
                        Instant startedAt, Instant finishedAt, String outcome, long inputTokens, long outputTokens,
                        Integer dutiesReturned, Integer dutiesKept, Map<String, Integer> dutiesDroppedReasons, boolean shadow,
                        String stoppedEarly, String error, Instant promotedAt, String promotedBy, Instant discardedAt,
-                       String discardedBy) {}
+                       String discardedBy, String chunk, boolean capHit, Long parentRunId) {}
 
     /** The input and prompt of a document's last good live reading. */
     public record Last(String inputSha, String promptVersion) {}
@@ -74,8 +96,8 @@ public class AiRunLog {
             PreparedStatement ps = c.prepareStatement("""
                     insert into ai_run (document_id, job, provider, model, prompt_version, input_sha, started_at, finished_at,
                                         outcome, input_tokens, output_tokens, duties_returned, duties_kept, duties_dropped_reasons,
-                                        stopped_early, error, shadow, answer)
-                    values (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?::jsonb, ?, ?, ?, ?::jsonb)""", Statement.RETURN_GENERATED_KEYS);
+                                        stopped_early, error, shadow, answer, chunk, cap_hit, parent_run_id)
+                    values (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?::jsonb, ?, ?, ?, ?::jsonb, ?, ?, ?)""", Statement.RETURN_GENERATED_KEYS);
             int i = 1;
             ps.setLong(i++, r.documentId());
             ps.setString(i++, cut(r.job(), 40));
@@ -94,7 +116,10 @@ public class AiRunLog {
             ps.setString(i++, cut(r.stoppedEarly(), 200));
             ps.setString(i++, cut(r.error(), 300));
             ps.setBoolean(i++, r.shadow());
-            ps.setString(i, r.answer() == null ? null : write(r.answer()));
+            ps.setString(i++, r.answer() == null ? null : write(r.answer()));
+            ps.setString(i++, cut(r.chunk(), 200));
+            ps.setBoolean(i++, r.capHit());
+            ps.setObject(i, r.parentRunId());
             return ps;
         }, keys);
         Map<String, Object> k = keys.getKeys();
@@ -115,12 +140,13 @@ public class AiRunLog {
                 (rs, n) -> new Last(rs.getString(1), rs.getString(2)), documentId).stream().findFirst();
     }
 
-    /** Tokens in and out of every AI run since the start of this calendar month, India time. */
+    /** Tokens in and out of every AI run since the start of this calendar month, India time (a chapter call counted once). */
     public long tokensThisMonth() {
         if (jdbc == null) return 0;
         Instant from = ZonedDateTime.now(clock.withZone(INDIA)).withDayOfMonth(1).toLocalDate().atStartOfDay(INDIA).toInstant();
-        Long used = jdbc.queryForObject("select coalesce(sum(input_tokens + output_tokens), 0) from ai_run where started_at >= ?",
-                Long.class, Timestamp.from(from));
+        // A chapter call's tokens are in its document's row too.
+        Long used = jdbc.queryForObject("select coalesce(sum(input_tokens + output_tokens), 0) from ai_run where started_at >= ? and job <> ?",
+                Long.class, Timestamp.from(from), CHAPTER_JOB);
         return used == null ? 0 : used;
     }
 
@@ -144,13 +170,38 @@ public class AiRunLog {
                  order by d.issued_on desc nulls last, d.id limit ?""", Long.class, AiSimplifyService.PROMPT_VERSION, limit);
     }
 
+    /**
+     * Codes of documents whose last good live reading hit the duty limit: a call of a document read in parts, or the
+     * document's one call, gave as many duties as the limit. Documents with no recorded reading are not listed.
+     */
+    public List<String> documentsCapHit() {
+        if (jdbc == null) return List.of();
+        return jdbc.queryForList("""
+                with last as (
+                  select distinct on (r.document_id) r.id, r.document_id, r.cap_hit
+                    from ai_run r
+                   where r.job = 'ai-simplify' and r.outcome = 'Done' and (not r.shadow or r.promoted_at is not null)
+                   order by r.document_id, coalesce(r.promoted_at, r.finished_at, r.started_at) desc, r.id desc)
+                select d.code from last join document d on d.id = last.document_id
+                 where last.cap_hit or exists (select 1 from ai_run c where c.parent_run_id = last.id and c.cap_hit)
+                 order by d.code""", String.class);
+    }
+
+    /** Ids of documents with a recorded good live reading. */
+    public Set<Long> documentsWithReading() {
+        if (jdbc == null) return Set.of();
+        return new HashSet<>(jdbc.queryForList("""
+                select distinct document_id from ai_run
+                 where job = 'ai-simplify' and outcome = 'Done' and (not shadow or promoted_at is not null)""", Long.class));
+    }
+
     /** The document's runs, newest first, at most {@code limit}. */
     public List<View> forDocument(long documentId, int limit) {
         if (jdbc == null) return List.of();
         return jdbc.query("""
                 select id, job, provider, model, prompt_version, input_sha, started_at, finished_at, outcome, input_tokens,
                        output_tokens, duties_returned, duties_kept, duties_dropped_reasons::text, shadow, stopped_early, error,
-                       promoted_at, promoted_by, discarded_at, discarded_by
+                       promoted_at, promoted_by, discarded_at, discarded_by, chunk, cap_hit, parent_run_id
                   from ai_run where document_id = ? order by started_at desc, id desc limit ?""", this::view, documentId, limit);
     }
 
@@ -254,7 +305,7 @@ public class AiRunLog {
                 (Integer) rs.getObject("duties_returned"), (Integer) rs.getObject("duties_kept"),
                 reasons(rs.getString("duties_dropped_reasons")), rs.getBoolean("shadow"), rs.getString("stopped_early"),
                 rs.getString("error"), instant(rs, "promoted_at"), rs.getString("promoted_by"), instant(rs, "discarded_at"),
-                rs.getString("discarded_by"));
+                rs.getString("discarded_by"), rs.getString("chunk"), rs.getBoolean("cap_hit"), (Long) rs.getObject("parent_run_id"));
     }
 
     static Instant instant(ResultSet rs, String column) throws SQLException {
@@ -294,6 +345,7 @@ public class AiRunLog {
                             "Each reading of a document is recorded: the provider, model and prompt version, a fingerprint (SHA-256) of the text exactly as the AI was sent it, the tokens used, how many duties came back, how many were kept and why the others were dropped.",
                             "A document whose text fingerprint and prompt version are the same as at its last good reading is not sent again. The run records it as Unchanged and spends nothing.",
                             "When app.ai.monthly-token-budget is above 0 and this calendar month's readings (India time) have used that many tokens, the run stops before the next document and says \"monthly AI budget reached\".",
+                            "A document read chapter by chapter has one row for the document, with the totals, and one row per call, named by its part, with the duties that call gave and whether it reached the limit of 25. Only the document's row counts toward the budget.",
                             "Each document page lists its readings, newest first."),
                     List.of(
                             "The budget is checked before each document is sent, so the document that crosses it is finished and the month can end a little over the budget.",

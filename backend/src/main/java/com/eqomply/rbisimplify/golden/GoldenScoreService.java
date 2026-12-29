@@ -96,7 +96,7 @@ public class GoldenScoreService {
                        (o.check_sentence_found is false or o.check_facts_match is false or o.check_meaning_kept is false
                         or o.check_due_read is false) rules_flagged
                   from obligation o join document d on d.id = o.document_id
-                 where d.code in (:codes) and o.retired_at is null and not o.mapping
+                 where d.code in (:codes) and o.retired_at is null and not o.mapping and o.bearer = 'entity'
                  order by d.code, o.sort_order, o.id""", new MapSqlParameterSource("codes", codes), rs -> {
             Obligation o = new Obligation();
             o.quote = rs.getString("quote");

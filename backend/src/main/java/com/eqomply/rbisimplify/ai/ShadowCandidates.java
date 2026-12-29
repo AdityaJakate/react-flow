@@ -88,8 +88,8 @@ public class ShadowCandidates {
             Document d = document(code);
             AiRunLog.PendingShadow run = runs.pendingShadow(d.id)
                     .orElseThrow(() -> new ConflictException("No shadow run of " + code + " is waiting."));
-            String now = AiSimplifyService.prompt(d);
-            if (now == null || !QuoteSpan.sha(now).equals(run.inputSha())) {
+            String now = simplify.inputSha(d);
+            if (now == null || !now.equals(run.inputSha())) {
                 throw new ConflictException("RBI's text of " + code + " has changed since the shadow run read it. Run it again.");
             }
             if (run.answer() == null) throw new ConflictException("The shadow run of " + code + " kept no answer to promote.");

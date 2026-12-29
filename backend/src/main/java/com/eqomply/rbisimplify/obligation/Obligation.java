@@ -110,6 +110,18 @@ public class Obligation {
     @Column(name = "second_check_from") public String secondCheckFrom;
     @Column(name = "second_check_at") public Instant secondCheckAt;
 
+    /**
+     * Who RBI's sentence makes do it ({@link BearerRules}): entity, rbi, customer, auditor or other_body. Only the
+     * entity's duties are in the register; {@link #bearerFrom} says who set it (rules, ai, editor; null before it was read).
+     */
+    public String bearer = BearerRules.ENTITY;
+    @Column(name = "bearer_from") public String bearerFrom;
+
+    /** The three dates ({@link InForceDates}): the document's issue date, when the duty applies from, and its first due date. */
+    @Column(name = "issued_on") public LocalDate issuedOn;
+    @Column(name = "in_force_from") public LocalDate inForceFrom;
+    @Column(name = "first_due_on") public LocalDate firstDueOn;
+
     /** The AI checker's latest answer: supports, partly or does_not_support; null when never asked. */
     @Column(name = "ai_check") public String aiCheck;
     @Column(name = "ai_check_at") public Instant aiCheckAt;
@@ -171,6 +183,9 @@ public class Obligation {
     }
 
     public boolean retired() { return retiredAt != null; }
+
+    /** The regulated entity must do it, so it is in the register; another bearer's duty is kept but left out. */
+    public boolean entityDuty() { return bearer == null || BearerRules.ENTITY.equals(bearer); }
 
     /** The automatic checks as last worked out. */
     public DutyChecks checks() {

@@ -65,6 +65,20 @@ public class RbiImportService {
         this.props = props; this.tx = tx; this.jdbc = jdbc; this.fetcher = fetcher; this.steps = List.copyOf(steps);
     }
 
+    /** Older class names read in who a document covers; none until the alias table's reader is set. */
+    private volatile java.util.function.Supplier<com.eqomply.rbisimplify.entitytype.EntityClassAliases> aliases =
+            () -> com.eqomply.rbisimplify.entitytype.EntityClassAliases.NONE;
+
+    @Autowired(required = false)
+    public void setAliases(com.eqomply.rbisimplify.entitytype.EntityClassAliasRepository repository) {
+        if (repository != null) this.aliases = repository::load;
+    }
+
+    /** For tests: read with these older class names. */
+    public void useAliases(com.eqomply.rbisimplify.entitytype.EntityClassAliases a) {
+        this.aliases = () -> a;
+    }
+
     /** One run on the calling thread. The schedule and the admin buttons start it through the jobs package. */
     public Map<String, Object> runAll() {
         if (!running.compareAndSet(false, true)) return Map.of("skipped", "a run is already going");
@@ -270,15 +284,30 @@ public class RbiImportService {
 
     void setCoverFromText(Document d, RbiPageParser.Page page) {
         String sentence = RbiTextFacts.coverSentence(page);
-        RbiTextFacts.CoverTypes cover = RbiTextFacts.coverTypes(sentence);
+        RbiTextFacts.CoverTypes cover = RbiTextFacts.coverTypes(sentence, aliases.get());
         if (cover == null) return;
-        ObjectNode rule = json.createObjectNode();
-        rule.put("attr", "entityType");
-        ArrayNode in = rule.putArray("in");
+        ObjectNode typeRule = json.createObjectNode();
+        typeRule.put("attr", "entityType");
+        ArrayNode in = typeRule.putArray("in");
         cover.types().forEach(in::add);
+        ObjectNode rule = typeRule;
+        if (!cover.layers().isEmpty() || !cover.nbfcTypes().isEmpty()) {
+            rule = json.createObjectNode();
+            ArrayNode all = rule.putArray("all");
+            all.add(typeRule);
+            if (!cover.layers().isEmpty()) {
+                ObjectNode l = all.addObject().put("attr", "layer");
+                cover.layers().forEach(l.putArray("in")::add);
+            }
+            if (!cover.nbfcTypes().isEmpty()) {
+                ObjectNode t = all.addObject().put("attr", "nbfcType");
+                cover.nbfcTypes().forEach(t.putArray("in")::add);
+            }
+        }
         d.applicability = rule;
         String quote = trim(cover.evidence(), 400);
-        d.reason = "Read from RBI's text: \"" + quote + "\"";
+        String classes = cover.classes() == null || cover.classes().isEmpty() ? "" : " Older classes: " + cover.classes().notes();
+        d.reason = trim("Read from RBI's text: \"" + quote + "\"" + classes, 2000);
         d.notReason = "RBI's text names other entities: \"" + quote + "\"";
         d.applicabilityFrom = "text";
     }

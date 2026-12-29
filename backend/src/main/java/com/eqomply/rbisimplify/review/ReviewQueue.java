@@ -61,7 +61,8 @@ public class ReviewQueue {
      * verdict. {@code lockedFields}: fields an editor changed. {@code secondCheck}: the verdict waiting for a second editor.
      * {@code highRisk}, {@code riskReasons}, {@code riskGroup}: why it comes where it does in the queue ({@link DutyRisk}).
      * {@code aiCheck}: the AI checker's latest answer. {@code retiredReason} / {@code replacedBy}: an editor's reject,
-     * split or merge. {@code reopenedReason}: why a checked line came back.
+     * split or merge. {@code reopenedReason}: why a checked line came back. {@code bearer}: who must do it (a duty that
+     * is not the entity's is out of the register). {@code issuedOn} / {@code inForceFrom} / {@code firstDueOn}: its three dates.
      */
     public record ReviewItem(@JsonUnwrapped ReviewRow row, String plain, List<String> steps, String storedQuote, DueRuleView due,
                              String dueText, JsonNode applicability, String applicabilityFrom, JsonNode documentApplicability,
@@ -71,7 +72,8 @@ public class ReviewQueue {
                              Dtos.SourceTagView sourceTag, String textSha, String aiLineSha, List<String> lockedFields,
                              SecondCheckView secondCheck, boolean highRisk, List<DutyRisk.Reason> riskReasons, String riskGroup,
                              AiCheckView aiCheck, java.time.Instant retiredAt, String retiredReason, List<String> replacedBy,
-                             String reopenedReason) {
+                             String reopenedReason, String bearer, java.time.LocalDate issuedOn, java.time.LocalDate inForceFrom,
+                             java.time.LocalDate firstDueOn) {
         /** The same item with who checked it left out, for the blind audit. */
         public ReviewItem blind() {
             ReviewRow r = new ReviewRow(row.code(), row.documentCode(), row.documentTitle(), row.para(), row.title(), row.source(),
@@ -83,7 +85,7 @@ public class ReviewQueue {
             return new ReviewItem(r, plain, steps, storedQuote, due, dueText, applicability, applicabilityFrom, documentApplicability,
                     documentSourceUrl, documentStatusKind, paragraphs, textStored, reportsNew, reportsTotal, quoteSentence, quoteStart,
                     quoteEnd, quotePara, quoteAnchor, address, checks, tag, textSha, aiLineSha, lockedFields, sc, highRisk, riskReasons,
-                    riskGroup, aiCheck, retiredAt, retiredReason, replacedBy, reopenedReason);
+                    riskGroup, aiCheck, retiredAt, retiredReason, replacedBy, reopenedReason, bearer, issuedOn, inForceFrom, firstDueOn);
         }
     }
 
@@ -142,7 +144,7 @@ public class ReviewQueue {
         int[] c = new int[4];
         jdbc.query("""
                 select o.review_state, o.second_check, d.id from obligation o join document d on d.id = o.document_id
-                 where d.code = ? and %s""".formatted(DocumentEntityTypes.IN_REGISTER), rs -> {
+                 where d.code = ? and %s""".formatted(DocumentEntityTypes.IN_ENTITY_REGISTER), rs -> {
             ComputedStatus st = status.get(rs.getLong(3));
             if (st == null || !st.live()) return;
             c[0]++;
@@ -169,7 +171,9 @@ public class ReviewQueue {
                        o.check_meaning_kept, o.check_due_read, o.ai_check, o.reopened_reason,
                        exists (select 1 from error_report r where r.obligation_code = o.code and r.status in ('received', 'being_checked')) open_report
                   from obligation o join document d on d.id = o.document_id
-                 where d.published and %s and o.review_state = ?""".formatted(DocumentEntityTypes.IN_REGISTER));
+                 where d.published and %s and o.review_state = ?""".formatted(
+                        // One document's list keeps the duties that aren't the entity's, so editors can see them and change the bearer.
+                        order == Order.DOCUMENT ? DocumentEntityTypes.IN_REGISTER : DocumentEntityTypes.IN_ENTITY_REGISTER));
         List<Object> args = new ArrayList<>(List.of(state.dbValue()));
         String document = filter.document();
         if (document != null && !document.isBlank()) { sql.append(" and d.code = ?"); args.add(document.strip()); }
@@ -224,7 +228,8 @@ public class ReviewQueue {
                     ReviewFingerprints.aiLineSha(o), List.copyOf(o.lockedFields),
                     o.secondCheckPending() ? new SecondCheckView(o.secondCheck, o.secondCheckReason, o.secondCheckFrom, o.secondCheckAt) : null,
                     DutyRisk.highRisk(o), DutyRisk.reasons(o, c.open() > 0), DutyRisk.group(o, c.open() > 0).value, check,
-                    o.retiredAt, o.retiredReason, List.copyOf(o.replacedBy), o.reopenedReason));
+                    o.retiredAt, o.retiredReason, List.copyOf(o.replacedBy), o.reopenedReason,
+                    o.bearer == null ? "entity" : o.bearer, o.issuedOn != null ? o.issuedOn : d.issuedOn, o.inForceFrom, o.firstDueOn));
         }
         return out;
     }

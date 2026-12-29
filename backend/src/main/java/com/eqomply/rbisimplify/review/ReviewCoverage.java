@@ -97,7 +97,7 @@ public class ReviewCoverage {
                   from entity_type t
                   join document d on d.published and %s
                   join obligation o on o.document_id = d.id and %s
-                 group by t.code, d.id""".formatted(DocumentEntityTypes.namesType("t.code"), DocumentEntityTypes.IN_REGISTER), rs -> {
+                 group by t.code, d.id""".formatted(DocumentEntityTypes.namesType("t.code"), DocumentEntityTypes.IN_ENTITY_REGISTER), rs -> {
             ComputedStatus s = status.get(rs.getLong(2));
             if (s == null || !s.live()) return;
             int[] n = out.computeIfAbsent(rs.getString(1), k -> new int[2]);

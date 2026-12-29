@@ -22,13 +22,17 @@ public class OpenAiStyleSimplifier implements Simplifier {
     static final String SHAPE = """
             Reply with one JSON object and nothing else, in exactly this shape:
             {"summary": ["..."], "whatChanged": "...",
-             "obligations": [{"title": "...", "plain": "...", "paragraphs": ["12"], "due": "...", "dutyType": "return", "functions": ["cco"]}],
+             "obligations": [{"title": "...", "plain": "...", "paragraphs": ["12"], "due": "...", "dutyType": "return", "functions": ["cco"],
+                              "quote": "...", "bearer": "entity"}],
              "penalties": [{"text": "...", "paragraphs": ["12"]}]}
             summary: 3 to 6 short sentences in plain English. whatChanged: what an amendment, notification or circular changes, or "".
             obligations: at most 25, most important first; title of at most 12 words; due as the text states it, or "";
             dutyType is exactly one of policy, return, disclosure, board_approval, prohibition, records, process (anything else);
             functions lists who carries the duty out, any of board, acb, rmc, alco, itsc_ciso, cco, principal_officer,
             nodal_officer, internal_audit, credit, ops, or [] when the text names none.
+            quote: the one sentence of the first cited paragraph that sets the duty, word for word, or "".
+            bearer: who the sentence makes do it, exactly one of entity, rbi, customer, auditor, other_body; entity unless
+            the sentence plainly names someone else.
             Use [] when there are none.""";
 
     /** The shape of a due and duty type pass answer ({@link DutyPassResult}). */

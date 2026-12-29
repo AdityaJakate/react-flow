@@ -37,10 +37,10 @@ import java.util.concurrent.atomic.AtomicBoolean;
 @Service
 public class AiSimplifyService {
     private static final Logger log = LoggerFactory.getLogger(AiSimplifyService.class);
-    /** The most duties kept from one reading of a document; a document at exactly this many may have more. */
+    /** The most duties kept from one AI call (a whole document, or one part of a long one); a call at this many may have more. */
     public static final int MAX_OBLIGATIONS = 25;
     /** Bump whenever {@link #SYSTEM}, {@link #prompt} or the answer's schema changes, so each reading says which prompt it had. */
-    public static final String PROMPT_VERSION = "8";
+    public static final String PROMPT_VERSION = "9";
     /** The job id runs are recorded under. */
     public static final String JOB = "ai-simplify";
 
@@ -119,47 +119,18 @@ public class AiSimplifyService {
         if (options.shadow()) result.put("shadow", true);
         Map<String, Integer> outcomes = new TreeMap<>();
         Map<String, Integer> dropped = new TreeMap<>();
-        long in = 0, out = 0;
+        long[] tokens = new long[2];
         int failedInARow = 0;
+        int calls = 0;
         try {
             for (Long id : pick(limit, options, result)) {
-                Instant started = clock.instant();
-                Simplifier.Answer a;
-                String prompt = tx.execute(s -> prompt(documents.findById(id).orElseThrow()));
-                String sha = prompt == null ? null : QuoteSpan.sha(prompt);
-                if (prompt != null && !options.shadow() && sameAsLastReading(id, sha)) {
-                    tx.executeWithoutResult(s -> documents.findById(id).orElseThrow().aiStatus = Simplifier.Reply.DONE);
-                    runs.record(row(id, started, sha, new Simplifier.Answer(null, UNCHANGED, null, 0, 0), null, null, false, null));
-                    outcomes.merge(UNCHANGED, 1, Integer::sum);
-                    continue;
-                }
-                if (prompt == null) {
-                    a = new Simplifier.Answer(null, "Skipped", null, 0, 0);
-                } else if (prompt.length() > props.getMaxInputChars()) {
-                    a = new Simplifier.Answer(null, "Too long", null, 0, 0);
-                } else if (runs.budgetReached(props.getMonthlyTokenBudget())) {
-                    runs.record(row(id, started, sha, new Simplifier.Answer(null, STOPPED_EARLY, null, 0, 0), null, AiRunLog.BUDGET_REACHED,
-                            options.shadow(), null));
-                    result.put("stoppedEarly", AiRunLog.BUDGET_REACHED);
-                    break;
-                } else {
-                    try {
-                        a = simplifier.simplify(SYSTEM, prompt);
-                    } catch (RuntimeException e) {
-                        log.warn("AI simplification failed for document {}: {}", id, e.toString());
-                        a = new Simplifier.Answer(null, "Failed: " + e.getClass().getSimpleName() + " " + Objects.toString(e.getMessage(), ""), simplifier.model(), 0, 0);
-                    }
-                }
-                Simplifier.Answer answer = a;
-                StoreReport stored = options.shadow()
-                        ? tx.execute(s -> storeShadow(documents.findById(id).orElseThrow(), answer, started, sha))
-                        : tx.execute(s -> storeWithReport(documents.findById(id).orElseThrow(), answer));
-                if (!options.shadow() && stored != null) runs.record(row(id, started, sha, answer, stored, null, false, null));
-                String outcome = stored.outcome();
-                outcomes.merge(outcome, 1, Integer::sum);
-                stored.dropped().forEach((why, n) -> dropped.merge(why, n, Integer::sum));
-                in += a.inputTokens(); out += a.outputTokens();
-                failedInARow = "Failed".equals(outcome) ? failedInARow + 1 : 0;
+                Read read = readOne(id, options);
+                calls += read.calls();
+                tokens[0] += read.inputTokens(); tokens[1] += read.outputTokens();
+                if (read.stoppedEarly() != null) { result.put("stoppedEarly", read.stoppedEarly()); break; }
+                outcomes.merge(read.outcome(), 1, Integer::sum);
+                read.dropped().forEach((why, n) -> dropped.merge(why, n, Integer::sum));
+                failedInARow = "Failed".equals(read.outcome()) ? failedInARow + 1 : 0;
                 if (failedInARow >= 5) { result.put("stoppedEarly", "5 documents failed in a row"); break; }
             }
         } catch (Exception e) {
@@ -169,13 +140,210 @@ public class AiSimplifyService {
             if (!options.shadow()) refreshPenalisedThemesAfter(outcomes);
             result.put("outcomes", outcomes);
             result.put("dutiesDropped", dropped);
-            result.put("inputTokens", in);
-            result.put("outputTokens", out);
+            result.put("aiCalls", calls);
+            result.put("inputTokens", tokens[0]);
+            result.put("outputTokens", tokens[1]);
             result.put("finishedAt", Instant.now().toString());
             lastRun = result;
             running.set(false);
         }
         return result;
+    }
+
+    /** What reading one document did: its outcome, the AI calls and tokens, why duties were dropped, and a budget stop. */
+    private record Read(String outcome, int calls, long inputTokens, long outputTokens, Map<String, Integer> dropped, String stoppedEarly) {
+        static Read of(String outcome) { return new Read(outcome, 0, 0, 0, Map.of(), null); }
+    }
+
+    /** One AI call of a document read in parts. */
+    private record Call(ChapterReading.Part part, Simplifier.Answer answer, Instant started, Instant finished) {}
+
+    /** Reads one document: unchanged, in one call, or one call per part ({@link ChapterReading}). */
+    private Read readOne(long id, RunOptions options) {
+        Instant started = clock.instant();
+        ChapterReading.Plan plan = tx.execute(s -> ChapterReading.plan(documents.findById(id).orElseThrow(), props.getChunkChars()));
+        String sha = plan == null ? null : plan.inputSha();
+        if (plan != null && !options.shadow() && sameAsLastReading(id, sha)) {
+            tx.executeWithoutResult(s -> documents.findById(id).orElseThrow().aiStatus = Simplifier.Reply.DONE);
+            runs.record(row(id, started, sha, new Simplifier.Answer(null, UNCHANGED, null, 0, 0), null, null, false, null));
+            return Read.of(UNCHANGED);
+        }
+        if (plan != null && plan.inParts()) return readInParts(id, plan, options, started, sha);
+        Simplifier.Answer a;
+        if (plan == null) {
+            a = new Simplifier.Answer(null, "Skipped", null, 0, 0);
+        } else if (plan.whole().length() > props.getMaxInputChars()) {
+            a = new Simplifier.Answer(null, "Too long", null, 0, 0);
+        } else if (runs.budgetReached(props.getMonthlyTokenBudget())) {
+            runs.record(row(id, started, sha, new Simplifier.Answer(null, STOPPED_EARLY, null, 0, 0), null, AiRunLog.BUDGET_REACHED,
+                    options.shadow(), null));
+            return new Read(STOPPED_EARLY, 0, 0, 0, Map.of(), AiRunLog.BUDGET_REACHED);
+        } else {
+            a = call(id, SYSTEM, plan.whole());
+        }
+        Simplifier.Answer answer = a;
+        StoreReport stored = options.shadow()
+                ? tx.execute(s -> storeShadow(documents.findById(id).orElseThrow(), answer, started, sha, null).report())
+                : tx.execute(s -> storeWithReport(documents.findById(id).orElseThrow(), answer));
+        if (!options.shadow() && stored != null) {
+            AiRunLog.Row r = row(id, started, sha, answer, stored, null, false, null);
+            runs.record(withCap(r, answer.result() != null && stored.dutiesKept() >= MAX_OBLIGATIONS));
+        }
+        afterLiveReading(id, options, stored);
+        int calls = plan == null || answer.outcome().equals("Too long") ? 0 : 1;
+        return new Read(stored.outcome(), calls, a.inputTokens(), a.outputTokens(), stored.dropped(), null);
+    }
+
+    /**
+     * Reads a document one part per call, the same prefix first each time. Only when every call answers are the parts'
+     * duties put together and stored, once; otherwise nothing of the document is stored (the parts not read must not
+     * retire their duties). Each call gets its own run row under the document's.
+     */
+    private Read readInParts(long id, ChapterReading.Plan plan, RunOptions options, Instant started, String sha) {
+        List<String> prompts = plan.prompts();
+        List<Call> calls = new ArrayList<>();
+        String system = SYSTEM + ChapterReading.PARTS_SYSTEM;
+        String stop = null, notDone = null;
+        long in = 0, out = 0;
+        for (int i = 0; i < prompts.size(); i++) {
+            if (prompts.get(i).length() > props.getMaxInputChars()) { notDone = "Too long"; break; }
+            if (runs.budgetReached(props.getMonthlyTokenBudget())) { stop = AiRunLog.BUDGET_REACHED; break; }
+            Instant callStarted = clock.instant();
+            Simplifier.Answer a = call(id, system, prompts.get(i));
+            calls.add(new Call(plan.parts().get(i), a, callStarted, clock.instant()));
+            in += a.inputTokens(); out += a.outputTokens();
+            if (a.result() == null || !Simplifier.Reply.DONE.equals(a.outcome())) {
+                notDone = a.outcome().startsWith("Failed")
+                        ? "Failed: part " + (i + 1) + " of " + prompts.size() + " (" + plan.parts().get(i).label() + "): " + a.outcome().substring("Failed: ".length())
+                        : a.outcome();
+                break;
+            }
+        }
+        String model = calls.stream().map(c -> c.answer().model()).filter(Objects::nonNull).findFirst().orElse(simplifier.model());
+        long tokensIn = in, tokensOut = out;
+        if (stop != null) {
+            String why = stop;
+            tx.executeWithoutResult(s -> {
+                long parent = runs.record(row(id, started, sha, new Simplifier.Answer(null, STOPPED_EARLY, model, tokensIn, tokensOut), null,
+                        why, options.shadow(), null));
+                recordCalls(id, parent, sha, calls, null, options.shadow());
+            });
+            return new Read(STOPPED_EARLY, calls.size(), in, out, Map.of(), stop);
+        }
+        String failed = notDone;
+        Read read = tx.execute(s -> {
+            Document d = documents.findById(id).orElseThrow();
+            if (failed != null) {
+                Simplifier.Answer whole = new Simplifier.Answer(null, failed, model, tokensIn, tokensOut);
+                StoreReport stored = options.shadow() ? new StoreReport(failed.startsWith("Failed") ? "Failed" : failed, 0, 0, Map.of())
+                        : storeWithReport(d, whole);
+                long parent = runs.record(row(id, started, sha, whole, stored, null, options.shadow(), null));
+                recordCalls(id, parent, sha, calls, null, options.shadow());
+                return new Read(stored.outcome(), calls.size(), tokensIn, tokensOut, Map.of(), null);
+            }
+            List<Built> built = new ArrayList<>();
+            for (Call c : calls) built.add(dutiesFrom(d, c.answer().result(), MAX_OBLIGATIONS));
+            AiResult merged = ChapterReading.merge(merged(calls, built));
+            Simplifier.Answer whole = new Simplifier.Answer(merged, Simplifier.Reply.DONE, model, tokensIn, tokensOut);
+            Map<String, Integer> droppedInParts = new TreeMap<>();
+            int returned = 0;
+            for (Built b : built) { returned += b.returned(); b.dropped().forEach((k, v) -> droppedInParts.merge(k, v, Integer::sum)); }
+            int duplicates = Math.max(0, built.stream().mapToInt(b -> b.duties().size()).sum() - merged.obligations().size());
+            if (duplicates > 0) droppedInParts.merge(DROP_REPEATED, duplicates, Integer::sum);
+            Parts parts = new Parts(returned, Map.copyOf(droppedInParts), built.stream().anyMatch(b -> b.duties().size() >= MAX_OBLIGATIONS));
+            StoreReport report;
+            long parent;
+            if (options.shadow()) {
+                ShadowStored stored = storeShadow(d, whole, started, sha, parts);
+                report = stored.report();
+                parent = stored.runId();
+            } else {
+                StoreReport stored = storeWithReport(d, whole);
+                report = new StoreReport(stored.outcome(), returned, stored.dutiesKept(), parts.withDropped(stored.dropped()));
+                parent = runs.record(withCap(row(id, started, sha, whole, report, null, false, null), parts.capHit()));
+            }
+            recordCalls(id, parent, sha, calls, built, options.shadow());
+            return new Read(report.outcome(), calls.size(), tokensIn, tokensOut, report.dropped(), null);
+        });
+        afterLiveReading(id, options, read == null ? null : new StoreReport(read.outcome(), 0, 0, Map.of()));
+        return read;
+    }
+
+    /** Each part's answer with only the duties its own limit kept, so the merged answer holds what was stored. */
+    private static List<AiResult> merged(List<Call> calls, List<Built> built) {
+        List<AiResult> out = new ArrayList<>();
+        for (int i = 0; i < calls.size(); i++) {
+            AiResult r = calls.get(i).answer().result();
+            out.add(new AiResult(r.summary(), r.whatChanged(), built.get(i).keptRaw(), r.penalties()));
+        }
+        return out;
+    }
+
+    /** One run row per call of a document read in parts, under the document's row {@code parent}. */
+    private void recordCalls(long documentId, long parent, String sha, List<Call> calls, List<Built> built, boolean shadow) {
+        if (parent <= 0) return;
+        for (int i = 0; i < calls.size(); i++) {
+            Call c = calls.get(i);
+            Built b = built == null ? null : built.get(i);
+            Simplifier.Answer a = c.answer();
+            String outcome = a.outcome().startsWith("Failed") ? "Failed" : a.outcome();
+            String error = a.outcome().startsWith("Failed: ") ? trim(a.outcome().substring("Failed: ".length()), 300) : null;
+            runs.record(new AiRunLog.Row(documentId, AiRunLog.CHAPTER_JOB, simplifier.provider(), a.model() != null ? a.model() : simplifier.model(),
+                    PROMPT_VERSION, sha, c.started(), c.finished(), outcome, a.inputTokens(), a.outputTokens(),
+                    b == null ? null : b.returned(), b == null ? null : b.duties().size(), b == null ? Map.of() : b.dropped(), null, error,
+                    shadow, null, trim(c.part().label(), 200), b != null && b.duties().size() >= MAX_OBLIGATIONS, parent));
+        }
+    }
+
+    private static AiRunLog.Row withCap(AiRunLog.Row r, boolean capHit) {
+        return new AiRunLog.Row(r.documentId(), r.job(), r.provider(), r.model(), r.promptVersion(), r.inputSha(), r.startedAt(),
+                r.finishedAt(), r.outcome(), r.inputTokens(), r.outputTokens(), r.dutiesReturned(), r.dutiesKept(), r.dutiesDropped(),
+                r.stoppedEarly(), r.error(), r.shadow(), r.answer(), r.chunk(), capHit, r.parentRunId());
+    }
+
+    /** One AI call; a provider's exception is a failed answer. */
+    private Simplifier.Answer call(long id, String system, String prompt) {
+        try {
+            return simplifier.simplify(system, prompt);
+        } catch (RuntimeException e) {
+            log.warn("AI simplification failed for document {}: {}", id, e.toString());
+            return new Simplifier.Answer(null, "Failed: " + e.getClass().getSimpleName() + " " + Objects.toString(e.getMessage(), ""), simplifier.model(), 0, 0);
+        }
+    }
+
+    /** Runs what waits for a new live reading of a document, such as the duty-sentence scan. Never fails the run. */
+    private void afterLiveReading(long id, RunOptions options, StoreReport stored) {
+        if (options.shadow() || stored == null || !Simplifier.Reply.DONE.equals(stored.outcome()) || afterReading == null) return;
+        try {
+            afterReading.accept(id);
+        } catch (RuntimeException e) {
+            log.warn("After the AI reading of document {}: {}", id, e.toString());
+        }
+    }
+
+    /** What runs after each document's new live reading (the duty-sentence scan); none when not set. */
+    private volatile java.util.function.LongConsumer afterReading;
+
+    @Autowired(required = false)
+    public void setAfterReading(AfterReading after) {
+        this.afterReading = after == null ? null : after::afterReading;
+    }
+
+    /** A bean that wants to know when a document has a new live reading. */
+    public interface AfterReading {
+        void afterReading(long documentId);
+    }
+
+    /** The fingerprint of what reading {@code d} now sends the AI, as its run rows record it; null when nothing would be sent. */
+    public String inputSha(Document d) {
+        ChapterReading.Plan plan = ChapterReading.plan(d, props.getChunkChars());
+        return plan == null ? null : plan.inputSha();
+    }
+
+    /** How many duties storing an answer for {@code d} keeps at most: 25 a call. */
+    int capFor(Document d) {
+        ChapterReading.Plan plan = ChapterReading.plan(d, props == null ? ChapterReading.DEFAULT_CHUNK_CHARS : props.getChunkChars());
+        return MAX_OBLIGATIONS * (plan == null ? 1 : plan.calls());
     }
 
     static final String UNCHANGED = "Unchanged";
@@ -213,19 +381,34 @@ public class AiSimplifyService {
                 stoppedEarly, error, shadow, answer);
     }
 
+    /** What the parts of a document read in parts gave together: duties returned, why some were dropped, and a cap hit. */
+    record Parts(int returned, Map<String, Integer> dropped, boolean capHit) {
+        Map<String, Integer> withDropped(Map<String, Integer> more) {
+            Map<String, Integer> out = new TreeMap<>(dropped);
+            more.forEach((k, v) -> out.merge(k, v, Integer::sum));
+            return Map.copyOf(out);
+        }
+    }
+
+    /** A shadow run's report and its run row. */
+    record ShadowStored(StoreReport report, long runId) {}
+
     /**
      * A shadow run's answer: recorded with the AI's whole reading, and its duties written to obligation_candidate in
      * place of any earlier shadow duties of the document still waiting. The document and its register don't change.
+     * {@code parts}: for a document read in parts, what the parts gave together (null for one call).
      */
-    StoreReport storeShadow(Document d, Simplifier.Answer a, Instant started, String sha) {
+    ShadowStored storeShadow(Document d, Simplifier.Answer a, Instant started, String sha, Parts parts) {
         String outcome = a.outcome().startsWith("Failed") ? "Failed" : a.outcome();
-        Built built = a.result() == null ? null : dutiesFrom(d, a.result());
+        Built built = a.result() == null ? null : dutiesFrom(d, a.result(), capFor(d));
         StoreReport report = built == null ? new StoreReport(outcome, 0, 0, Map.of())
+                : parts != null ? new StoreReport(outcome, parts.returned(), built.duties().size(), parts.withDropped(built.dropped()))
                 : new StoreReport(outcome, built.returned(), built.duties().size(), Map.copyOf(built.dropped()));
         JsonNode answer = a.result() == null ? null : json.valueToTree(a.result());
-        long runId = runs.record(row(d.id, started, sha, a, report, null, true, answer));
+        boolean capHit = parts != null ? parts.capHit() : built != null && built.duties().size() >= MAX_OBLIGATIONS;
+        long runId = runs.record(withCap(row(d.id, started, sha, a, report, null, true, answer), capHit));
         if (built != null && runId > 0) runs.replaceCandidates(d.id, runId, built.duties());
-        return report;
+        return new ShadowStored(report, runId);
     }
 
     /**
@@ -295,6 +478,7 @@ public class AiSimplifyService {
     static final String DROP_NO_PARAGRAPH = "cites no paragraph in the text";
     static final String DROP_AMBIGUOUS = "cites a paragraph number used in more than one chapter";
     static final String DROP_OVER_LIMIT = "over the limit of " + MAX_OBLIGATIONS;
+    static final String DROP_REPEATED = "given again in another part";
 
     /** Saves an answer, keeping only obligations and penalties that cite paragraphs found in the text. */
     public String store(Document d, Simplifier.Answer a) {
@@ -341,7 +525,7 @@ public class AiSimplifyService {
         }
         d.aiPenalties = pen;
 
-        Built built = dutiesFrom(d, r);
+        Built built = dutiesFrom(d, r, capFor(d));
         List<AiObligationSync.Duty> duties = built.duties();
         Map<String, Integer> dropped = built.dropped();
         AiObligationSync.Result synced = sync.sync(d, duties, index);
@@ -351,7 +535,11 @@ public class AiSimplifyService {
     }
 
     /** The duties an answer gives that cite paragraphs in the text, each with its exact sentence, and why the others were dropped. */
-    public record Built(int returned, List<AiObligationSync.Duty> duties, Map<String, Integer> dropped) {}
+    public record Built(int returned, List<AiObligationSync.Duty> duties, Map<String, Integer> dropped, List<AiResult.Duty> keptRaw) {
+        public Built(int returned, List<AiObligationSync.Duty> duties, Map<String, Integer> dropped) {
+            this(returned, duties, dropped, List.of());
+        }
+    }
 
     /**
      * Reads the answer's duties against the document's text, as {@link #storeWithReport} stores them and a shadow run
@@ -359,6 +547,11 @@ public class AiSimplifyService {
      * chapter, or past the limit is dropped and counted. Changes nothing.
      */
     public static Built dutiesFrom(Document d, AiResult r) {
+        return dutiesFrom(d, r, MAX_OBLIGATIONS);
+    }
+
+    /** {@link #dutiesFrom(Document, AiResult)} keeping at most {@code cap} duties. */
+    public static Built dutiesFrom(Document d, AiResult r, int cap) {
         ParagraphIndex index = ParagraphIndex.of(d);
         boolean hasIntro = d.preamble != null && !d.preamble.isBlank();
         Map<String, Paragraph> byNo = new HashMap<>();
@@ -366,13 +559,14 @@ public class AiSimplifyService {
         List<AiResult.Duty> returned = Optional.ofNullable(r.obligations()).orElse(List.of());
         Map<String, Integer> dropped = new TreeMap<>();
         List<AiObligationSync.Duty> duties = new ArrayList<>();
+        List<AiResult.Duty> kept = new ArrayList<>();
         for (AiResult.Duty duty : returned) {
             if (duty == null) { dropped.merge(DROP_NO_TITLE, 1, Integer::sum); continue; }
             Cited cited = cited(duty.paragraphs(), index, byNo, hasIntro);
             String why = duty.title() == null || duty.title().isBlank() ? DROP_NO_TITLE
                     : cited.ambiguous() ? DROP_AMBIGUOUS
                     : cited.labels().isEmpty() ? DROP_NO_PARAGRAPH
-                    : duties.size() >= MAX_OBLIGATIONS ? DROP_OVER_LIMIT : null;
+                    : duties.size() >= cap ? DROP_OVER_LIMIT : null;
             if (why != null) {
                 dropped.merge(why, 1, Integer::sum);
                 if (why.equals(DROP_AMBIGUOUS)) log.info("AI duty dropped for {}: \"{}\" {} ({})", d.code, duty.title(), why, duty.paragraphs());
@@ -385,9 +579,10 @@ public class AiSimplifyService {
             String quote = anchor.placed() && anchor.quote() != null ? anchor.quote() : wholeParagraph(index, byNo, cited.labels().get(0), d);
             duties.add(new AiObligationSync.Duty(title, plain, para, quote,
                     duty.due() == null || duty.due().isBlank() ? null : duty.due().strip(), duty.dutyType(), duty.functions(),
-                    anchor.placed() ? anchor : null));
+                    anchor.placed() ? anchor : null, duty.bearer()));
+            kept.add(duty);
         }
-        return new Built(returned.size(), duties, dropped);
+        return new Built(returned.size(), duties, dropped, List.copyOf(kept));
     }
 
     /** The paragraphs a duty or sentence cites, as labels found in the text; {@code ambiguous} when one fits several chapters. */

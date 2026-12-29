@@ -16,15 +16,20 @@ public final class DutyEdit {
 
     /**
      * The fields an editor may change; null leaves a field as it is. {@code dueText} "" clears the due wording;
-     * {@code functions} without {@code dutyType} keeps the type.
+     * {@code functions} without {@code dutyType} keeps the type. {@code bearer}: who must do it ({@link BearerRules}).
      */
     public record Changes(String title, String plain, String dueText, String para, String address, String dutyType,
-                          List<String> functions) {
-        public static final Changes NONE = new Changes(null, null, null, null, null, null, null);
+                          List<String> functions, String bearer) {
+        public static final Changes NONE = new Changes(null, null, null, null, null, null, null, null);
+
+        /** Without the bearer. */
+        public Changes(String title, String plain, String dueText, String para, String address, String dutyType, List<String> functions) {
+            this(title, plain, dueText, para, address, dutyType, functions, null);
+        }
 
         public boolean empty() {
             return title == null && plain == null && dueText == null && para == null && address == null && dutyType == null
-                    && functions == null;
+                    && functions == null && bearer == null;
         }
     }
 
@@ -32,7 +37,8 @@ public final class DutyEdit {
     public enum MeaningChange {
         NUMBER_OR_DATE("the edit changes a number or date"),
         MEANING_WORD("the edit changes a meaning word (must, may, not, at least, provided that and the like)"),
-        CITATION("the edit changes the citation");
+        CITATION("the edit changes the citation"),
+        BEARER("the edit changes who must do it");
 
         public final String words;
         MeaningChange(String words) { this.words = words; }
@@ -41,7 +47,8 @@ public final class DutyEdit {
     /**
      * The fields whose new value differs from {@code o}'s, by {@link LockedFields} name, before and after.
      *
-     * @throws IllegalArgumentException for a blank or too long title, too long address or an unknown duty type or function
+     * @throws IllegalArgumentException for a blank or too long title, too long address, an unknown duty type, function or
+     *                                  bearer
      */
     public static Map<String, FieldChange> diff(Obligation o, Changes c) {
         Map<String, FieldChange> out = new LinkedHashMap<>();
@@ -74,6 +81,11 @@ public final class DutyEdit {
             put(out, LockedFields.FUNCTIONS, before == null ? "" : String.join(", ", before.functionValues()),
                     String.join(", ", next.functionValues()));
         }
+        if (c.bearer() != null) {
+            String b = BearerRules.known(c.bearer());
+            if (b == null) throw new IllegalArgumentException("Who must do it is one of: " + String.join(", ", BearerRules.ALL) + ".");
+            put(out, LockedFields.BEARER, o.bearer == null ? BearerRules.ENTITY : o.bearer, b);
+        }
         return out;
     }
 
@@ -81,6 +93,7 @@ public final class DutyEdit {
     public static List<MeaningChange> meaningChanges(Map<String, FieldChange> diff) {
         EnumSet<MeaningChange> out = EnumSet.noneOf(MeaningChange.class);
         if (diff.containsKey(LockedFields.PARA) || diff.containsKey(LockedFields.ADDRESS)) out.add(MeaningChange.CITATION);
+        if (diff.containsKey(LockedFields.BEARER)) out.add(MeaningChange.BEARER);
         String before = text(diff, true), after = text(diff, false);
         if (!FactCheck.keys(before).equals(FactCheck.keys(after))) out.add(MeaningChange.NUMBER_OR_DATE);
         if (!MeaningWords.directions(before).equals(MeaningWords.directions(after))) out.add(MeaningChange.MEANING_WORD);

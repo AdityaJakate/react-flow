@@ -82,7 +82,18 @@ public final class Dtos {
                                  String quote, List<String> steps, LocalDate dueOn, String source,
                                  boolean live, SourceTagView sourceTag, String quoteTag, DueRuleView due, Instant retiredAt,
                                  String dutyType, List<String> functions, String classifiedBy, boolean penalisedTheme,
-                                 String applicabilityFrom, String address, ChecksView checks) {
+                                 String applicabilityFrom, String address, ChecksView checks, String bearer, LocalDate issuedOn,
+                                 LocalDate inForceFrom, LocalDate firstDueOn) {
+        /** Without the bearer and the three dates: the entity's duty, dates not read. */
+        public ObligationView(String code, String documentCode, String documentTitle, String para, String title, String plain,
+                              String quote, List<String> steps, LocalDate dueOn, String source,
+                              boolean live, SourceTagView sourceTag, String quoteTag, DueRuleView due, Instant retiredAt,
+                              String dutyType, List<String> functions, String classifiedBy, boolean penalisedTheme,
+                              String applicabilityFrom, String address, ChecksView checks) {
+            this(code, documentCode, documentTitle, para, title, plain, quote, steps, dueOn, source, live, sourceTag, quoteTag, due,
+                    retiredAt, dutyType, functions, classifiedBy, penalisedTheme, applicabilityFrom, address, checks, null, null, null, null);
+        }
+
         /** Without the clause address and checks, for lines that have neither. */
         public ObligationView(String code, String documentCode, String documentTitle, String para, String title, String plain,
                               String quote, List<String> steps, LocalDate dueOn, String source,
@@ -90,7 +101,7 @@ public final class Dtos {
                               String dutyType, List<String> functions, String classifiedBy, boolean penalisedTheme,
                               String applicabilityFrom) {
             this(code, documentCode, documentTitle, para, title, plain, quote, steps, dueOn, source, live, sourceTag, quoteTag, due,
-                    retiredAt, dutyType, functions, classifiedBy, penalisedTheme, applicabilityFrom, null, null);
+                    retiredAt, dutyType, functions, classifiedBy, penalisedTheme, applicabilityFrom, null, null, null, null, null, null);
         }
     }
 

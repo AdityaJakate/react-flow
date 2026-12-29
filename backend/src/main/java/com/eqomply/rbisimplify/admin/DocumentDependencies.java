@@ -67,6 +67,8 @@ public class DocumentDependencies {
                     select count(*) from obligation_check c join obligation o on o.code = c.obligation_code where o.document_id = :id"""),
             new Counted("rejections", "remembered rejected duties", Fate.REMOVED,
                     "select count(*) from obligation_rejection where document_id = :id"),
+            new Counted("dutySentences", "duty sentences found in its text", Fate.REMOVED,
+                    "select count(*) from duty_sentence where document_id = :id"),
             new Counted("documentLinks", "links to and from other documents", Fate.REMOVED,
                     "select count(*) from document_link where from_doc_id = :id or to_doc_id = :id"),
             new Counted("penalties", "penalties", Fate.UNLINKED, "select count(*) from penalty where document_id = :id"),

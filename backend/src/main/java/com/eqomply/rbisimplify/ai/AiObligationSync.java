@@ -46,9 +46,15 @@ public class AiObligationSync {
      * value is known.
      */
     public record Duty(String title, String plain, String para, String quote, String dueText, String dutyType, List<String> functions,
-                       QuoteAnchor.Anchor anchor) {
+                       QuoteAnchor.Anchor anchor, String bearer) {
         public Duty(String title, String plain, String para, String quote, String dueText, String dutyType, List<String> functions) {
-            this(title, plain, para, quote, dueText, dutyType, functions, null);
+            this(title, plain, para, quote, dueText, dutyType, functions, null, null);
+        }
+
+        /** The bearer left to the rules. */
+        public Duty(String title, String plain, String para, String quote, String dueText, String dutyType, List<String> functions,
+                    QuoteAnchor.Anchor anchor) {
+            this(title, plain, para, quote, dueText, dutyType, functions, anchor, null);
         }
     }
 
@@ -70,6 +76,7 @@ public class AiObligationSync {
                 duties, x -> ObligationMatcher.Key.of(x.title(), x.para()));
         List<RejectionMemory.Fingerprint> memory = rejections == null || d.id == null ? List.of() : rejections.forDocument(d.id);
         int next = highestNumber(d, all) + 1;
+        InForceDates.DocumentDates dates = InForceDates.of(d);
         int position = 0, added = 0, changed = 0, unchanged = 0, retired = 0, keptEdited = 0, notAddedBack = 0;
         for (var m : matches) {
             if (m.incoming() == null) {
@@ -88,11 +95,11 @@ public class AiObligationSync {
                 o.code = code(d, next++);
                 o.document = d;
                 o.source = Obligation.SOURCE_AI;
-                apply(o, m.incoming(), d, index, position);
+                apply(o, m.incoming(), d, index, position, dates);
                 obligations.save(o);
                 changeLog.added(o, d, ACTOR);
                 added++;
-            } else if (update(m.existing(), m.incoming(), d, index, position)) {
+            } else if (update(m.existing(), m.incoming(), d, index, position, dates)) {
                 changed++;
             } else {
                 unchanged++;
@@ -102,11 +109,11 @@ public class AiObligationSync {
     }
 
     /** True when a reader would see a difference. A reviewed obligation whose words changed needs checking again. */
-    private boolean update(Obligation o, Duty duty, Document d, ParagraphIndex index, int position) {
+    private boolean update(Obligation o, Duty duty, Document d, ParagraphIndex index, int position, InForceDates.DocumentDates dates) {
         ObligationText before = ObligationText.of(o);
         DueRule dueBefore = o.dueRule();
         DutyClassification sortedBefore = o.classification();
-        apply(o, duty, d, index, position);
+        apply(o, duty, d, index, position, dates);
         // A new reading that sets the due or the sorting afresh may undo what the AI due and duty type pass kept,
         // so that pass asks about the duty again.
         if (!Objects.equals(dueBefore, o.dueRule()) || !Objects.equals(sortedBefore, o.classification())) o.dueAiCheckedAt = null;
@@ -124,7 +131,7 @@ public class AiObligationSync {
     }
 
     /** Writes the AI's reading onto {@code o}, leaving every field an editor locked as the editor left it. */
-    private void apply(Obligation o, Duty duty, Document d, ParagraphIndex index, int position) {
+    private void apply(Obligation o, Duty duty, Document d, ParagraphIndex index, int position, InForceDates.DocumentDates dates) {
         o.aiTitle = duty.title();
         o.aiPara = duty.para();
         if (!o.locked(LockedFields.TITLE)) o.title = duty.title();
@@ -154,10 +161,18 @@ public class AiObligationSync {
             o.awaitingReanchor = false;
         }
         if (citationLocked || o.locked(LockedFields.ADDRESS)) o.address = addressBefore;
+        // Who must do it: the rules on RBI's sentence, else the AI's answer. An editor's bearer stands.
+        if (!o.locked(LockedFields.BEARER) && !"editor".equals(o.bearerFrom)) {
+            String sentence = o.quoteSentence();
+            String byRules = BearerRules.of(sentence);
+            o.bearer = BearerRules.decide(sentence, duty.bearer());
+            o.bearerFrom = !BearerRules.ENTITY.equals(byRules) || BearerRules.known(duty.bearer()) == null ? "rules" : "ai";
+        }
         ObligationChecks.refresh(o, new CitedText(List.of(index)), !index.isEmpty(), index.numbersRepeatAcrossChapters(), clock.instant());
         // An editor's rule for who the duty covers stands until an editor changes it.
         if (o.applicabilityFrom != ApplicabilityFrom.EDITOR) o.applicability = d.applicability == null ? null : d.applicability.deepCopy();
         o.sortOrder = 1000 + position;
+        InForceDates.apply(o, dates);
         // An editor's sorting stands until an editor changes it.
         if (o.classifiedBy != ClassifiedBy.EDITOR && !o.locked(LockedFields.DUTY_TYPE) && !o.locked(LockedFields.FUNCTIONS)) {
             DutyClassifier.Sorted sorted = DutyClassifier.sortAiDuty(duty.dutyType(), duty.functions(), o.title, o.plain,

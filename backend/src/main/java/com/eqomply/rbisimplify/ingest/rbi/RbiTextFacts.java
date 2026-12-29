@@ -22,7 +22,14 @@ public final class RbiTextFacts {
 
     private RbiTextFacts() {}
 
-    public record CoverTypes(Set<String> types, String evidence) {}
+    /**
+     * The entity types a cover sentence names. When it names NBFCs only by older classes ({@code classes}), the
+     * Scale Based Regulation {@code layers} and {@code nbfcTypes} those classes fix; empty when they don't.
+     */
+    public record CoverTypes(Set<String> types, String evidence, List<String> layers, List<String> nbfcTypes,
+                             com.eqomply.rbisimplify.entitytype.EntityClassAliases.Found classes) {
+        public CoverTypes(Set<String> types, String evidence) { this(types, evidence, List.of(), List.of(), null); }
+    }
 
     static final Pattern SENTENCE_END = Pattern.compile("(?<=[.;:])\\s+(?=[A-Z(])");
 
@@ -111,6 +118,26 @@ public final class RbiTextFacts {
      * which name the types that are left out. Returns null when it names none, so a caller keeps what it had.
      */
     public static CoverTypes coverTypes(String sentence) {
+        return coverTypes(sentence, com.eqomply.rbisimplify.entitytype.EntityClassAliases.NONE);
+    }
+
+    /**
+     * {@link #coverTypes(String)}, reading older class names too ({@link com.eqomply.rbisimplify.entitytype.EntityClassAliases}).
+     * When the only types named are NBFCs, and only by older classes, the classes' layers and NBFC types come with them.
+     */
+    public static CoverTypes coverTypes(String sentence, com.eqomply.rbisimplify.entitytype.EntityClassAliases aliases) {
+        CoverTypes plain = coverTypesOnly(sentence);
+        if (sentence == null || aliases == null || aliases.isEmpty()) return plain;
+        String cleaned = sentence.toLowerCase(Locale.ROOT).replace('’', '\'').replaceAll("\\b(other than|excluding|except|but not)\\b[^,;.]*", " ");
+        var found = aliases.find(cleaned);
+        if (found.isEmpty()) return plain;
+        Set<String> types = new LinkedHashSet<>(plain == null ? Set.of() : plain.types());
+        found.aliases().forEach(a -> types.add(a.entityType()));
+        boolean nbfcOnlyByClass = types.equals(Set.of("NBFC")) && !TYPES.get("NBFC").matcher(aliases.without(cleaned)).find();
+        return new CoverTypes(types, sentence, nbfcOnlyByClass ? found.layers() : List.of(), nbfcOnlyByClass ? found.nbfcTypes() : List.of(), found);
+    }
+
+    private static CoverTypes coverTypesOnly(String sentence) {
         if (sentence == null) return null;
         String s = sentence.toLowerCase(Locale.ROOT).replace('’', '\'');
         String prev;
@@ -171,6 +198,7 @@ public final class RbiTextFacts {
                             "Who it covers: the first sentence in a paragraph headed \"Applicability\", or one that says \"shall apply to\". Without one, the line saying who the document is addressed to.",
                             "The entity types named in that sentence become the document's rule, with the sentence quoted as the reason.",
                             "Words in brackets, and words after \"other than\", \"excluding\", \"except\" or \"but not\", are left out before the types are read, because they name the entities left out.",
+                            "Older class names such as NBFC-D or NBFC-ND-SI are read through the table of older names: when the sentence names NBFCs only by such classes, the rule also asks for the layers and NBFC types they fix, and the reason says how each maps.",
                             "When it starts: the first sentence that says \"come into effect\", \"come into force\", \"effective from\", \"with immediate effect\" or \"take effect\". Its first date is when the document comes into force, except for drafts.",
                             "The summary lines quote RBI's own sentences. The only words added are short labels such as \"Who it covers\"."),
                     List.of(

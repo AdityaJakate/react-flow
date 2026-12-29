@@ -20,13 +20,20 @@ public final class ProfileQuestions {
 
     private final Map<String, String> typeNames;
     private final Map<String, Question> questions;
+    private final com.eqomply.rbisimplify.entitytype.EntityClassAliases aliases;
 
-    private ProfileQuestions(Map<String, String> typeNames, Map<String, Question> questions) {
-        this.typeNames = typeNames; this.questions = questions;
+    private ProfileQuestions(Map<String, String> typeNames, Map<String, Question> questions,
+                             com.eqomply.rbisimplify.entitytype.EntityClassAliases aliases) {
+        this.typeNames = typeNames; this.questions = questions; this.aliases = aliases;
     }
 
     /** @param typeNames entity type code to name; @param schema the chosen type's attribute schema (may be null) */
     public static ProfileQuestions of(Map<String, String> typeNames, JsonNode schema) {
+        return of(typeNames, schema, com.eqomply.rbisimplify.entitytype.EntityClassAliases.NONE);
+    }
+
+    /** {@link #of(Map, JsonNode)}, naming an older class value (NBFC-D) with what it is now. */
+    public static ProfileQuestions of(Map<String, String> typeNames, JsonNode schema, com.eqomply.rbisimplify.entitytype.EntityClassAliases aliases) {
         Map<String, Question> qs = new HashMap<>();
         if (schema != null) for (JsonNode f : schema.path("fields")) {
             Map<String, String> labels = new HashMap<>();
@@ -36,7 +43,8 @@ public final class ProfileQuestions {
             }
             qs.put(f.path("key").asText(), new Question(f.path("label").asText(f.path("key").asText()), f.path("type").asText(), labels));
         }
-        return new ProfileQuestions(Map.copyOf(typeNames), qs);
+        return new ProfileQuestions(Map.copyOf(typeNames), qs,
+                aliases == null ? com.eqomply.rbisimplify.entitytype.EntityClassAliases.NONE : aliases);
     }
 
     public String question(String attr) {
@@ -74,6 +82,13 @@ public final class ProfileQuestions {
     }
 
     private String label(String attr, String value) {
+        var old = aliases.byName(value);
+        if (old.isPresent() && !typeNames.containsKey(value)) {
+            var a = old.get();
+            String now = typeNames.getOrDefault(a.entityType(), a.entityType())
+                    + (a.layerKnown() ? ", " + String.join(" or ", a.layers()) : "");
+            return value + " (an older class, now " + now + ")";
+        }
         if (ENTITY_TYPE.equals(attr)) return typeNames.getOrDefault(value, value);
         Question q = questions.get(attr);
         if (q != null && "yesno".equals(q.type())) return yesNo(value);

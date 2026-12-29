@@ -5,13 +5,14 @@ public final class Register {
     private Register() {}
 
     /**
-     * Live documents only, not retired, and not a bare "these rules take effect" line, which is shown as an event.
+     * Live documents only, not retired, the regulated entity's own duty ({@link Obligation#entityDuty}), and not a bare
+     * "these rules take effect" line, which is shown as an event.
      */
     public static boolean counts(Obligation o, boolean documentLive) {
-        return documentLive && !o.retired() && o.dueKind != DueKind.TAKES_EFFECT;
+        return documentLive && !o.retired() && o.entityDuty() && o.dueKind != DueKind.TAKES_EFFECT;
     }
 
     public static boolean takesEffectEvent(Obligation o, boolean documentLive) {
-        return documentLive && !o.retired() && o.dueKind == DueKind.TAKES_EFFECT;
+        return documentLive && !o.retired() && o.entityDuty() && o.dueKind == DueKind.TAKES_EFFECT;
     }
 }

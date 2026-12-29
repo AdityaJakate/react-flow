@@ -212,7 +212,8 @@ class AdminInsightsIntegrationTest {
             "paragraph.document_id c", "penalty.document_id n", "rbi_return.due_doc_id n",
             "error_report.obligation_code c", "obligation_change.obligation_id c", "obligation_return.obligation_id c",
             "ai_run.document_id c", "obligation_candidate.document_id c", "obligation_review.obligation_code c",
-            "obligation_audit.obligation_code c", "obligation_check.obligation_code c", "obligation_rejection.document_id c"));
+            "obligation_audit.obligation_code c", "obligation_check.obligation_code c", "obligation_rejection.document_id c",
+            "duty_sentence.document_id c"));
 
     @Test
     void everyForeignKeyToADocumentOrDutyIsCountedInDependencies() {
@@ -297,13 +298,14 @@ class AdminInsightsIntegrationTest {
         JsonNode h = read(asEditor("/api/admin/how-it-works"));
         List<String> steps = new ArrayList<>();
         h.get("steps").forEach(s -> steps.add(s.get("id").asText()));
-        assertEquals(List.of("rss-ingest", "rbi-import", "ai-simplify", "trust-check", "re-anchor-quotes", "sorting", "crosswalk", "return-links",
+        assertEquals(List.of("rss-ingest", "rbi-import", "ai-simplify", "trust-check", "re-anchor-quotes", "backfill-duty-dates",
+                "scan-duty-sentences", "sorting", "crosswalk", "return-links",
                 "faq-links", "ai-duty-pass", "ai-check-duties", "golden-score", "editor-review", "publishing", "weekly-email", "readers",
                 "delete-report-contacts"), steps);
         List<String> kinds = new ArrayList<>();
         h.get("steps").forEach(s -> kinds.add(s.get("kind").asText()));
-        assertEquals(List.of("job", "job", "job", "timer", "job", "timer", "timer", "timer", "timer", "job", "job", "job", "person", "person", "timer",
-                "readers", "job"), kinds);
+        assertEquals(List.of("job", "job", "job", "timer", "job", "job", "job", "timer", "timer", "timer", "timer", "job", "job", "job", "person",
+                "person", "timer", "readers", "job"), kinds);
         JsonNode rbi = h.at("/steps/1");
         assertEquals("rbi-import", rbi.get("jobId").asText());
         assertFalse(rbi.get("scheduled").asBoolean(), "turned off in this test");
@@ -314,7 +316,7 @@ class AdminInsightsIntegrationTest {
         assertEquals("Every day at 05:00 IST, and at start-up.", trust.get("when").asText());
         assertTrue(trust.get("jobId").isNull());
         assertTrue(trust.at("/lastRun/finishedAt").isTextual(), "it ran at start-up");
-        JsonNode email = h.at("/steps/14");
+        JsonNode email = h.at("/steps/16");
         assertEquals("Turned off on this server.", email.get("when").asText(), "DIGEST_ENABLED is not set in this test");
         assertFalse(email.get("scheduled").asBoolean());
         assertFalse(email.get("available").asBoolean());
@@ -322,9 +324,10 @@ class AdminInsightsIntegrationTest {
 
         List<String> parsers = new ArrayList<>();
         h.get("parsers").forEach(p -> parsers.add(p.get("id").asText()));
-        assertEquals(List.of("rbi-page-parser", "rbi-text-facts", "withdrawn-list-parser", "faq-index-parser", "faq-page-parser",
+        assertEquals(List.of("rbi-page-parser", "rbi-text-facts", "entity-class-aliases", "withdrawn-list-parser", "faq-index-parser",
+                "faq-page-parser", "chapter-reading",
                 "obligation-matcher", "ai-run-record", "shadow-run", "rejection-memory", "clause-address", "quote-verifier", "sentence-picker", "fact-check", "meaning-words",
-                "ai-checker", "due-rule-parser", "duty-classifier", "repeal-annex-parser",
+                "ai-checker", "due-rule-parser", "bearer-rules", "in-force-dates", "duty-sentence-scanner", "duty-classifier", "repeal-annex-parser",
                 "return-mentions", "faq-linker", "json-rule-engine", "document-matcher", "profile-parser", "export-gate", "golden-scorer",
                 "review-order", "second-checks", "audit-sampling", "batch-accept", "report-contacts"), parsers, "in the flow's order");
         h.get("parsers").forEach(p -> {

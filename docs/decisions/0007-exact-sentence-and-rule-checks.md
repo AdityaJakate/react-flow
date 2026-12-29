@@ -26,4 +26,4 @@ Rules read words, not meaning: a sentence can pass every check and still be read
 
 ## When to revisit
 
-When the hand-checked set (phase 1, B9) shows a check passing lines a person would reject, or failing many a person would keep. Phase 2 adds documents that hit the 25-duty limit to the gate.
+When the hand-checked set (phase 1, B9) shows a check passing lines a person would reject, or failing many a person would keep. Phase 2 adds documents that hit the 25-duty limit to the gate: see 0010, where the limit is per chapter and the gate counts chapters at their limit from the run record.

@@ -87,6 +87,7 @@ public final class DigestEmails {
         for (DueItem i : d.due()) t.append("- ").append(dueLine(i)).append("\n  ").append(i.url()).append('\n');
         if (d.dueMore() > 0) t.append("And ").append(d.dueMore()).append(" more: ").append(d.siteUrl()).append("/obligations\n");
         if (d.dueLeftOut() > 0) t.append('\n').append(leftOutLine(d.dueLeftOut())).append('\n');
+        if (d.incompleteLeftOut() > 0) t.append('\n').append(incompleteLine(d.incompleteLeftOut())).append('\n');
         t.append('\n').append(CHECK_LINE).append("\n\n");
         t.append(IndependenceLine.text(d.textReadOn())).append('\n');
         t.append("Stop these emails: ").append(stopPageUrl).append('\n');
@@ -114,6 +115,7 @@ public final class DigestEmails {
         }
         if (d.dueMore() > 0) h.append("<p>").append(link(d.siteUrl() + "/obligations", "And " + d.dueMore() + " more")).append("</p>");
         if (d.dueLeftOut() > 0) h.append(p(leftOutLine(d.dueLeftOut())));
+        if (d.incompleteLeftOut() > 0) h.append(p(incompleteLine(d.incompleteLeftOut())));
         h.append(p(CHECK_LINE));
         h.append(small(IndependenceLine.text(d.textReadOn())));
         h.append("<p style=\"font-size:12px\">").append(link(stopPageUrl, "Stop these emails")).append(". ")
@@ -124,6 +126,12 @@ public final class DigestEmails {
     /** What every weekly email says about the labels. */
     static final String CHECK_LINE = "AI drafts no check has passed are left out. A duty marked \"" + SourceTagText.AUTO_CHECKED
             + "\" has not been read by a person: check the cited paragraph before you rely on it.";
+
+    /** "2 documents are left out until an editor has checked that no duty in them was missed." */
+    static String incompleteLine(int n) {
+        return count(n, "document is", "documents are") + " left out until an editor has checked that no duty in "
+                + (n == 1 ? "it" : "them") + " was missed.";
+    }
 
     /** "2 AI drafts due in the next 30 days are left out: no automatic check has passed them yet." */
     static String leftOutLine(int n) {

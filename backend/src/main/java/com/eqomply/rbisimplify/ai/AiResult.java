@@ -30,6 +30,12 @@ public record AiResult(
             + "nodal_officer (nodal or grievance redressal officer), internal_audit, credit (lending and credit), "
             + "ops (customer and branch operations). Only those the text names or clearly means. Empty when none.";
 
+    /** How the model is asked who the text makes do a duty. */
+    public static final String BEARER_HELP = "Who the sentence makes do it, exactly one of: entity (the regulated entity, its Board, "
+            + "committees or staff), rbi (the Reserve Bank itself), customer (a customer, borrower or depositor), auditor (an "
+            + "external or statutory auditor), other_body (the government or another body). Use entity unless the sentence "
+            + "plainly names someone else.";
+
     /** Summary sentences with no citations, as older answers and tests give them. */
     public static List<SummaryLine> uncited(String... texts) {
         return java.util.Arrays.stream(texts).map(t -> new SummaryLine(t, List.of())).toList();
@@ -67,10 +73,17 @@ public record AiResult(
             @JsonPropertyDescription(FUNCTIONS_HELP)
             List<String> functions,
             @JsonPropertyDescription("The one sentence or clause of the first cited paragraph that sets this duty, copied word for word from the text. Empty string when unsure.")
-            String quote) {
+            String quote,
+            @JsonPropertyDescription(BEARER_HELP)
+            String bearer) {
         /** A duty with no quote of its own. */
         public Duty(String title, String plain, List<String> paragraphs, String due, String dutyType, List<String> functions) {
-            this(title, plain, paragraphs, due, dutyType, functions, null);
+            this(title, plain, paragraphs, due, dutyType, functions, null, null);
+        }
+
+        /** A duty whose bearer is left to the rules (the entity unless its sentence names someone else). */
+        public Duty(String title, String plain, List<String> paragraphs, String due, String dutyType, List<String> functions, String quote) {
+            this(title, plain, paragraphs, due, dutyType, functions, quote, null);
         }
     }
 

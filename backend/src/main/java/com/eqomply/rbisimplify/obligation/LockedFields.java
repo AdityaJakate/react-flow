@@ -19,9 +19,10 @@ public final class LockedFields {
     public static final String ADDRESS = "address";
     public static final String DUTY_TYPE = "dutyType";
     public static final String FUNCTIONS = "functions";
+    public static final String BEARER = "bearer";
 
-    /** Every lockable field, in the order they are listed. C3 adds the bearer here. */
-    public static final List<String> ALL = List.of(TITLE, PLAIN, DUE, PARA, ADDRESS, DUTY_TYPE, FUNCTIONS);
+    /** Every lockable field, in the order they are listed. */
+    public static final List<String> ALL = List.of(TITLE, PLAIN, DUE, PARA, ADDRESS, DUTY_TYPE, FUNCTIONS, BEARER);
 
     public static boolean known(String field) { return ALL.contains(field); }
 

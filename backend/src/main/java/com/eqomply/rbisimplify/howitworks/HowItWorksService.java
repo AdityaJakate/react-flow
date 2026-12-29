@@ -4,6 +4,8 @@ import com.eqomply.rbisimplify.howitworks.HowItWorks.Kind;
 import com.eqomply.rbisimplify.howitworks.HowItWorks.Parser;
 import com.eqomply.rbisimplify.howitworks.HowItWorks.Step;
 import com.eqomply.rbisimplify.jobs.AiCheckJob;
+import com.eqomply.rbisimplify.jobs.BackfillDutyDatesJob;
+import com.eqomply.rbisimplify.jobs.ScanDutySentencesJob;
 import com.eqomply.rbisimplify.jobs.AiDutyPassJob;
 import com.eqomply.rbisimplify.jobs.DeleteReportContactsJob;
 import com.eqomply.rbisimplify.jobs.AiSimplifyJob;
@@ -36,6 +38,7 @@ import java.util.stream.Collectors;
 public class HowItWorksService {
     /** Pipeline order. A scheduled job not named here goes just before the editor's review. */
     static final List<String> ORDER = List.of(RssIngestJob.ID, RbiImportJob.ID, AiSimplifyJob.ID, FixedSteps.TRUST_CHECK, ReanchorQuotesJob.ID,
+            BackfillDutyDatesJob.ID, ScanDutySentencesJob.ID,
             FixedSteps.SORTING, FixedSteps.CROSSWALK, FixedSteps.RETURN_LINKS, FixedSteps.FAQ_LINKS, AiDutyPassJob.ID,
             AiCheckJob.ID, GoldenScoreJob.ID, FixedSteps.EDITOR_REVIEW, FixedSteps.PUBLISHING, FixedSteps.WEEKLY_EMAIL, FixedSteps.READERS,
             DeleteReportContactsJob.ID);

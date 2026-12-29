@@ -61,7 +61,8 @@ public final class DtoMapper {
                 documentLive && !o.retired(), SourceTagView.of(tag),
                 showQuote ? QUOTE_TAG_RBI_TEXT : null, due(o.dueRule()), o.retiredAt,
                 dbValue(o.dutyType), o.functions, dbValue(o.classifiedBy), o.penalisedTheme, dbValue(o.applicabilityFrom),
-                o.address, checks(o));
+                o.address, checks(o), o.bearer == null ? "entity" : o.bearer, o.issuedOn != null ? o.issuedOn : o.document.issuedOn,
+                o.inForceFrom, o.firstDueOn);
     }
 
     /** Whether readers see the quote: checked against RBI's text, and not held back for a fresh placing. */

@@ -343,7 +343,12 @@ public class ReviewVerdicts {
             locked.add(LockedFields.DUTY_TYPE);
             locked.add(LockedFields.FUNCTIONS);
         }
+        if (diff.containsKey(LockedFields.BEARER)) {
+            o.bearer = diff.get(LockedFields.BEARER).now();
+            o.bearerFrom = "editor";
+        }
         o.lockedFields = LockedFields.with(o.lockedFields, locked);
+        InForceDates.apply(o, InForceDates.of(o.document));
         ObligationChecks.refresh(o, new CitedText(List.of(index)), !index.isEmpty(), index.numbersRepeatAcrossChapters(), clock.instant());
         Map<String, FieldChange> logged = new LinkedHashMap<>(before.changesTo(ObligationText.of(o)));
         if (o.classification() != null && !Objects.equals(sortedBefore, o.classification()))
@@ -431,6 +436,9 @@ public class ReviewVerdicts {
             o.applicability = d.applicability == null ? null : d.applicability.deepCopy();
         }
         o.sortOrder = sortOrder;
+        // An editor adds a duty because it is the entity's: the bearer is the editor's.
+        o.bearerFrom = "editor";
+        InForceDates.apply(o, InForceDates.of(d));
         o.lockedFields = new ArrayList<>(LockedFields.ALL);
         Instant now = clock.instant();
         o.markReviewed(true, actor, now);

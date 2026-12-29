@@ -47,6 +47,9 @@ public final class RbiPageParser {
     static final Pattern DATE = Pattern.compile("^(January|February|March|April|May|June|July|August|September|October|November|December)\\s+\\d{1,2},\\s*\\d{4}$");
     static final Pattern SALUTATION = Pattern.compile("^(Madam|Dear Sir|Sir)\\b.*", Pattern.CASE_INSENSITIVE);
     static final Pattern SIGN_OFF = Pattern.compile("^(Yours faithfully|\\([^)]{3,60}\\)\\s*(Chief General Manager|General Manager|Executive Director|Deputy Governor|Governor|Principal Chief General Manager|Deputy General Manager|Assistant General Manager|Director|Chief Executive Officer)).*", Pattern.CASE_INSENSITIVE);
+    /** An annex heading after the sign-off: "Annex", "Annex I", "Annexure - 2: Format", "Appendix A". */
+    static final Pattern ANNEX = Pattern.compile("^(annex(?:ure)?|appendix)(?:\\s*[-–—]?\\s*([ivxlc]+|\\d{1,2}|[a-z])\\b)?\\s*[:.\\-–—]?\\s*(.*)$",
+            Pattern.CASE_INSENSITIVE);
     static final Pattern RBI_ID = Pattern.compile("(BS_ViewMasDirections|NotificationUser|BS_ViewMasterCirculars|BS_CircularIndexDisplay)\\.aspx\\?(?:.*&)?[iI]d=(\\d+)");
     static final String FORMULA = "[A formula is shown as an image on RBI's page.]";
 
@@ -93,14 +96,21 @@ public final class RbiPageParser {
         String pendingHeading;
         String curNo, curHeading; StringBuilder curBody; List<Ref> curRefs;
         boolean signedOff;
+        /** "Annex I" while reading an annex after the sign-off; null before. */
+        String annexLabel;
+        int annexCount;
         final Set<Ref> allRefs = new LinkedHashSet<>();
         boolean headerDone;
 
         Builder(String title) { this.title = title; }
 
         void accept(Element el) {
-            if (signedOff) return;
             String tag = el.tagName();
+            if (signedOff) {
+                // After the sign-off only an annex heading counts: the annex is read as its own chapter.
+                if (tag.equals("p") || tag.equals("div") || tag.matches("h[1-6]")) annexHeading(text(el));
+                return;
+            }
             if (tag.equals("table")) { table(el); return; }
             if (tag.equals("ul") || tag.equals("ol")) {
                 for (Element li : el.select("> li")) line(text(li), refs(li));
@@ -142,6 +152,7 @@ public final class RbiPageParser {
                 headerDone = true;
             }
             if (SIGN_OFF.matcher(t).matches()) { signedOff = true; return; }
+            if (annexLabel != null && annexHeading(t)) return;
             if (t.equalsIgnoreCase("Introduction")) { inPreamble = true; return; }
             Matcher ch = CHAPTER.matcher(t);
             if (ch.matches() && t.length() < 160) {
@@ -173,10 +184,28 @@ public final class RbiPageParser {
             appendToCurrent(t, refs);
         }
 
+        /** Starts an annex chapter when {@code t} is an annex heading; true when it was. */
+        boolean annexHeading(String t) {
+            if (t.isEmpty() || t.length() >= 160) return false;
+            Matcher m = ANNEX.matcher(t);
+            if (!m.matches()) return false;
+            String rest = clean(m.group(3));
+            // "Annex to circular dated ..." is a heading too; a sentence that only mentions an annex is not.
+            if (rest.endsWith(".") && rest.length() > 60) return false;
+            annexCount++;
+            String no = m.group(2) == null ? String.valueOf(annexCount) : m.group(2).toUpperCase(Locale.ROOT);
+            annexLabel = "Annex " + no;
+            startChapter(rest.isEmpty() ? annexLabel : annexLabel + ": " + rest);
+            signedOff = false;
+            headerDone = true;
+            return true;
+        }
+
         void appendToCurrent(String t, List<Ref> refs) {
             allRefs.addAll(refs);
             if (curBody == null) {
-                curNo = "";
+                // Unnumbered annex text is cited by the annex's own name, as RBI's other texts cite it.
+                curNo = annexLabel != null ? annexLabel : "";
                 curHeading = pendingHeading; pendingHeading = null;
                 curBody = new StringBuilder(t);
                 curRefs = new ArrayList<>(refs);
@@ -299,6 +328,7 @@ public final class RbiPageParser {
                             "Tables are kept as rows of cells joined by \" | \". A table of contents is left out.",
                             "When the first paragraph has no number and the next one is 2, the first one becomes paragraph 1.",
                             "Reading stops at the sign-off: \"Yours faithfully\", or a name in brackets followed by an RBI rank.",
+                            "After the sign-off, a heading such as \"Annex\", \"Annex I\", \"Annexure 2\" or \"Appendix A\" starts reading again: each annex is its own chapter, named \"Annex I\" (with its title when the heading gives one), with its own paragraphs until the next annex or sign-off. Annex text with no number of its own is cited by the annex's name, such as \"Annex I\".",
                             "Links to other Master Directions, Master Circulars, notifications and PDFs are kept with the paragraph they are in.",
                             "RBI's wording is kept as it is. Only spacing is tidied."),
                     List.of(
@@ -306,7 +336,8 @@ public final class RbiPageParser {
                             "Sub-paragraphs such as (a) or (i) are not split out: they stay inside their numbered paragraph.",
                             "A line that starts with a decimal figure, such as \"2.5 per cent ...\", is read as a paragraph numbered 2.5.",
                             "Paragraphs stored before dotted numbers were kept whole may still read \"5.1\" as paragraph 5 until the document is imported again.",
-                            "Text that RBI puts outside the main text block, such as a side box, is not read.",
+                            "Text that RBI puts outside the main text block, such as a side box, is not read. An annex laid out in a separate block from the circular is not read either.",
+                            "An annex heading before the sign-off is read as an ordinary line of the text.",
                             "A page laid out unlike RBI's usual document pages can come out with no paragraphs. The import then records \"No text on page\".",
                             "Only dates written like \"April 1, 2026\" are read as the issue date."));
         }
