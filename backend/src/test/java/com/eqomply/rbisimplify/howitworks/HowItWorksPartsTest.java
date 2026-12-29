@@ -60,7 +60,10 @@ class HowItWorksPartsTest {
             DueRuleParser.class, DutyClassifier.class, RepealAnnexParser.class, ReturnMentions.class, JsonRuleEngine.class,
             DocumentMatcher.class, ProfileParser.class, ExportGate.class, GoldenScorer.class, RejectionMemory.class, DutyRisk.class,
             SecondCheckPolicy.class, AuditSampler.class, BatchRules.class, ContactMask.class, AiCheckService.class,
-            ChapterReading.class, BearerRules.class, InForceDates.class, DutySentenceScanner.class, EntityClassAliases.class);
+            ChapterReading.class, BearerRules.class, InForceDates.class, DutySentenceScanner.class, EntityClassAliases.class,
+            com.eqomply.rbisimplify.amendment.AmendmentGrammar.class, com.eqomply.rbisimplify.amendment.AmendmentApplier.class,
+            com.eqomply.rbisimplify.review.DutyTextFollowUp.class, com.eqomply.rbisimplify.successor.SuccessorRules.class,
+            com.eqomply.rbisimplify.document.VersionTimeline.class);
 
     static List<Class<?>> described() { return DESCRIBED; }
 

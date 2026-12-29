@@ -38,6 +38,9 @@ public class JobScheduler {
     @Scheduled(cron = "${app.ai.cron:0 30 3 * * *}", zone = Schedules.ZONE_ID)
     void aiSimplify() { onSchedule(AiSimplifyJob.ID); }
 
+    @Scheduled(cron = ApplyAmendmentsJob.CRON, zone = Schedules.ZONE_ID)
+    void applyAmendments() { onSchedule(ApplyAmendmentsJob.ID); }
+
     @Scheduled(cron = DeleteReportContactsJob.CRON, zone = Schedules.ZONE_ID)
     void deleteReportContacts() { onSchedule(DeleteReportContactsJob.ID); }
 

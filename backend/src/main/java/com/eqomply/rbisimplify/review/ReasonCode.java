@@ -12,12 +12,20 @@ public enum ReasonCode {
     WITHDRAWN_RULE("withdrawn_rule", "The rule is withdrawn"),
     TWO_DUTIES_IN_ONE("two_duties_in_one", "Two duties in one"),
     WORDING_UNCLEAR("wording_unclear", "Wording unclear"),
-    OTHER("other", "Other");
+    OTHER("other", "Other"),
+    /** Written by the system, never offered to editors: a new reading of RBI's page changed the duty's text. */
+    RBI_TEXT_CHANGED("rbi_text_changed", "RBI's text changed", true),
+    /** Written by the system, never offered to editors: an amendment changed the duty's text. */
+    AMENDMENT_APPLIED("amendment_applied", "An amendment changed RBI's text", true);
 
     public final String code;
     public final String label;
+    /** The system writes it when RBI's text changes; an editor can't choose it. */
+    public final boolean system;
 
-    ReasonCode(String code, String label) { this.code = code; this.label = label; }
+    ReasonCode(String code, String label) { this(code, label, false); }
+
+    ReasonCode(String code, String label, boolean system) { this.code = code; this.label = label; this.system = system; }
 
     /** "Other" needs a note saying what. */
     public boolean needsNote() { return this == OTHER; }
@@ -26,13 +34,13 @@ public enum ReasonCode {
     public record View(String code, String label, boolean needsNote) {}
 
     public static List<View> views() {
-        return Arrays.stream(values()).map(r -> new View(r.code, r.label, r.needsNote())).toList();
+        return Arrays.stream(values()).filter(r -> !r.system).map(r -> new View(r.code, r.label, r.needsNote())).toList();
     }
 
     /** @throws IllegalArgumentException naming the codes, for an unknown one */
     public static ReasonCode of(String code) {
-        for (ReasonCode r : values()) if (r.code.equals(code)) return r;
-        throw new IllegalArgumentException("reasonCode must be one of " + String.join(", ", Arrays.stream(values()).map(r -> r.code).toList())
+        for (ReasonCode r : values()) if (!r.system && r.code.equals(code)) return r;
+        throw new IllegalArgumentException("reasonCode must be one of " + String.join(", ", Arrays.stream(values()).filter(r -> !r.system).map(r -> r.code).toList())
                 + ", not \"" + code + "\".");
     }
 

@@ -58,6 +58,9 @@ public class SeedLoader implements ApplicationRunner {
     private final PasswordEncoder encoder;
     private final IngestProperties ingest;
     private final ObligationChangeLog changeLog;
+    /** Gives seeded paragraphs their first version; null in tests that build the loader by hand. */
+    @org.springframework.beans.factory.annotation.Autowired(required = false)
+    com.eqomply.rbisimplify.document.ParagraphVersions paragraphVersions;
 
     @Value("${app.seed.enabled:true}") boolean enabled;
     @Value("${app.seed.files}") String files;
@@ -82,6 +85,7 @@ public class SeedLoader implements ApplicationRunner {
                     JsonNode pack = mapper.readTree(in);
                     if (alreadyLoaded(pack)) continue;
                     load(pack);
+                    if (paragraphVersions != null) { documents.flush(); paragraphVersions.ensure(null); }
                     log.info("Loaded seed pack {}", r.getFilename());
                 }
             }

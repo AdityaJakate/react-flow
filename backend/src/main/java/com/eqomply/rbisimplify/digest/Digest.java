@@ -15,7 +15,13 @@ import java.util.List;
  */
 public record Digest(String entityTypeName, LocalDate today, List<DocumentChanges> changes, boolean changesCut,
                      List<DueItem> due, int dueMore, int dueNew, LocalDate textReadOn, String siteUrl, int dueLeftOut,
-                     int incompleteLeftOut) {
+                     int incompleteLeftOut, List<RetiredItem> retired, int retiredMore) {
+
+    public Digest(String entityTypeName, LocalDate today, List<DocumentChanges> changes, boolean changesCut,
+                  List<DueItem> due, int dueMore, int dueNew, LocalDate textReadOn, String siteUrl, int dueLeftOut,
+                  int incompleteLeftOut) {
+        this(entityTypeName, today, changes, changesCut, due, dueMore, dueNew, textReadOn, siteUrl, dueLeftOut, incompleteLeftOut, List.of(), 0);
+    }
 
     public Digest(String entityTypeName, LocalDate today, List<DocumentChanges> changes, boolean changesCut,
                   List<DueItem> due, int dueMore, int dueNew, LocalDate textReadOn, String siteUrl, int dueLeftOut) {
@@ -29,6 +35,9 @@ public record Digest(String entityTypeName, LocalDate today, List<DocumentChange
 
     /** The register changes one document caused: duties added, changed (in words a reader sees) and retired. */
     public record DocumentChanges(String documentCode, String documentTitle, String url, int added, int changed, int retired) {}
+
+    /** A duty that no longer applies, and where it went in words ("Carried into ai-md-1-7 (Report frauds within 7 days)."). */
+    public record RetiredItem(String title, String documentTitle, String line, String url) {}
 
     /** A duty with an exact date in the window. {@code source}: its source tag in words. */
     public record DueItem(LocalDate on, String title, String documentTitle, String para, String source, String url) {}

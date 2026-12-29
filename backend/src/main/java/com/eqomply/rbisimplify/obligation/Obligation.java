@@ -96,11 +96,17 @@ public class Obligation {
     /** The AI's own title and citation from its last reading, matched against its next reading when an editor changed them. */
     @Column(name = "ai_title") public String aiTitle;
     @Column(name = "ai_para") public String aiPara;
-    /** Why an editor retired it: "rejected", "split" or "merged"; null when an AI reading or a document's end did. */
+    /**
+     * Why it was retired: "rejected", "split" or "merged" (an editor), "amended" (an amendment deleted its paragraph);
+     * null when an AI reading or a document's end did.
+     */
     @Column(name = "retired_reason") public String retiredReason;
     /** The codes that replace a split or merged duty. */
     @JdbcTypeCode(SqlTypes.JSON) @Column(name = "replaced_by") public List<String> replacedBy = new ArrayList<>();
-    /** Why a checked duty went back to the queue: second_check_failed, audit_failed or batch_reopened. */
+    /**
+     * Why a checked duty went back to the queue: second_check_failed, audit_failed, batch_reopened, rbi_text_changed or
+     * amendment_applied.
+     */
     @Column(name = "reopened_reason") public String reopenedReason;
 
     /** "pending" while a second editor has to check the last verdict ({@link #secondCheckReason} says which kind). */
@@ -128,6 +134,15 @@ public class Obligation {
 
     public static final String SECOND_CHECK_PENDING = "pending";
     public static final String RETIRED_REJECTED = "rejected", RETIRED_SPLIT = "split", RETIRED_MERGED = "merged";
+    /** Retired because an amendment deleted its paragraph ({@code retiredAt} is when that was applied here). */
+    public static final String RETIRED_AMENDED = "amended";
+    /** Why a checked duty went back when RBI's text changed: a new reading of RBI's page, or an amendment. */
+    public static final String REOPENED_RBI_TEXT_CHANGED = "rbi_text_changed", REOPENED_AMENDMENT_APPLIED = "amendment_applied";
+
+    /** True for the reasons RBI's text changing gives. */
+    public static boolean textChangedReason(String reopenedReason) {
+        return REOPENED_RBI_TEXT_CHANGED.equals(reopenedReason) || REOPENED_AMENDMENT_APPLIED.equals(reopenedReason);
+    }
     public static final String AI_CHECK_SUPPORTS = "supports", AI_CHECK_PARTLY = "partly", AI_CHECK_DOES_NOT_SUPPORT = "does_not_support";
 
     /** Column sizes of address and quote_para (V52). */

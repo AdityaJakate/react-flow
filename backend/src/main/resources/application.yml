@@ -75,6 +75,10 @@ app:
     notifications-from-id: ${RBI_NOTIFICATIONS_FROM_ID:12600}
     max-notification-pages-per-run: ${RBI_IMPORT_MAX_PAGES:1500}
     stop-after-misses: ${RBI_IMPORT_STOP_AFTER_MISSES:40}
+  amendments:
+    # Applies amendments to their parent's text as new paragraph versions, and keeps paragraphs and duties to today's text.
+    # Also runs after each RBI import run. "-" turns the daily run off.
+    cron: ${AMENDMENTS_CRON:0 45 2 * * *}
   ai:
     # Plain-language summaries, obligations and penalties written by AI from each document's text.
     # Nothing is sent until one provider's key is set. Each document costs API credits.

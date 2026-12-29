@@ -44,11 +44,14 @@ public class DigestComposer {
     private final ObjectMapper json;
     private final Clock clock;
     private final DutySentences sentences;
+    private final com.eqomply.rbisimplify.successor.SuccessorLines successors;
+    static final int MAX_RETIRED = 25;
 
     public DigestComposer(ViewService views, ChangeFeed feed, PublicLinks links, TextReadDates readDates,
-                          DocumentStatusService statuses, ObjectMapper json, Clock clock, DutySentences sentences) {
+                          DocumentStatusService statuses, ObjectMapper json, Clock clock, DutySentences sentences,
+                          com.eqomply.rbisimplify.successor.SuccessorLines successors) {
         this.views = views; this.feed = feed; this.links = links; this.readDates = readDates; this.statuses = statuses;
-        this.json = json; this.clock = clock; this.sentences = sentences;
+        this.json = json; this.clock = clock; this.sentences = sentences; this.successors = successors;
     }
 
     /** One weekly run: today's date, the text-read date, the incomplete documents and each profile's due list, read once. */
@@ -80,8 +83,27 @@ public class DigestComposer {
             fed.stream().map(SiteChangeView::documentCode).filter(incomplete::contains).forEach(leftOut::add);
             LocalDate windowEndedAt = lastSent == null ? null : LocalDate.ofInstant(lastSent, clock.getZone()).plusDays(DUE_WINDOW_DAYS);
             int dueNew = (int) due.dates().stream().filter(on -> windowEndedAt == null || on.isAfter(windowEndedAt)).count();
+            List<Digest.RetiredItem> retired = retired(changes);
+            int retiredMore = Math.max(0, retired.size() - MAX_RETIRED);
             return new Digest(due.entityTypeName(), today, ChangeGroups.group(changes, links::document),
-                    fed.size() >= ChangeFeed.MAX_LIMIT, due.items(), due.more(), dueNew, readOn, links.base(), due.leftOut(), leftOut.size());
+                    fed.size() >= ChangeFeed.MAX_LIMIT, due.items(), due.more(), dueNew, readOn, links.base(), due.leftOut(), leftOut.size(),
+                    retired.stream().limit(MAX_RETIRED).toList(), retiredMore);
+        }
+
+        /** The week's retired duties, each once, with where it went. */
+        private List<Digest.RetiredItem> retired(List<SiteChangeView> changes) {
+            Map<String, SiteChangeView> byCode = new LinkedHashMap<>();
+            for (SiteChangeView c : changes) if ("retired".equals(c.kind())) byCode.putIfAbsent(c.obligationCode(), c);
+            if (byCode.isEmpty()) return List.of();
+            var lines = successors.forCodes(byCode.keySet());
+            var own = successors.ownDocuments(byCode.keySet());
+            List<Digest.RetiredItem> out = new ArrayList<>();
+            byCode.forEach((code, c) -> {
+                String[] doc = own.getOrDefault(code, new String[]{c.documentCode(), c.documentTitle()});
+                out.add(new Digest.RetiredItem(c.obligationTitle(), doc[1],
+                        com.eqomply.rbisimplify.successor.SuccessorLines.sentence(lines.get(code)), links.document(doc[0])));
+            });
+            return out;
         }
 
         private Due dueSoon(Map<String, Object> answers) {

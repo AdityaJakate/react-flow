@@ -46,15 +46,18 @@ public class ViewService {
     private final TextReadDates textReadDates;
     private final ParagraphNotices notices;
     private final FaqService faqs;
+    private final ParagraphVersions paragraphVersions;
+    private final com.eqomply.rbisimplify.successor.SuccessorLines successors;
 
     public ViewService(DocumentRepository documents, DocumentLinkRepository links, ComparisonRepository comparisons,
                        ObligationRepository obligations, ObligationChangeRepository changes, PenaltyRepository penalties,
                        EntityTypeRepository entityTypes, MatchService matches, DocumentStatusService statuses,
-                       TextReadDates textReadDates, ParagraphNotices notices, FaqService faqs) {
+                       TextReadDates textReadDates, ParagraphNotices notices, FaqService faqs, ParagraphVersions paragraphVersions,
+                       com.eqomply.rbisimplify.successor.SuccessorLines successors) {
         this.documents = documents; this.links = links; this.comparisons = comparisons; this.obligations = obligations;
         this.changes = changes; this.penalties = penalties; this.entityTypes = entityTypes; this.matches = matches;
         this.statuses = statuses; this.textReadDates = textReadDates; this.notices = notices;
-        this.faqs = faqs;
+        this.faqs = faqs; this.paragraphVersions = paragraphVersions; this.successors = successors;
     }
 
     public View view(Map<String, Object> profile) {
@@ -88,11 +91,13 @@ public class ViewService {
                 events.add(new TakesEffectEvent(d.code, DtoMapper.shortTitle(d), null, TAKES_EFFECT, d.effectiveOn));
         }
         List<ObligationView> obl = new ArrayList<>();
+        Map<String, SuccessorView> wentTo = archive ? successors.all() : Map.of();
         for (Obligation o : all) {
             if (!o.document.published) continue;
             if (match != null && !(applying.contains(o.document.code) && match.matches(o.applicability))) continue;
             boolean live = status.live(o.document);
-            if (archive || Register.counts(o, live)) obl.add(DtoMapper.obligation(o, live));
+            if (archive || Register.counts(o, live))
+                obl.add(DtoMapper.obligation(o, live, live && !o.retired() ? null : wentTo.get(o.code)));
             if (Register.takesEffectEvent(o, live)) events.add(new TakesEffectEvent(o.document.code, DtoMapper.shortTitle(o.document),
                     o.code, o.title, o.effectiveFrom != null ? o.effectiveFrom : o.document.effectiveOn));
         }
@@ -133,19 +138,136 @@ public class ViewService {
         }
         ComparisonView cmp = comparisons.findByDocument(d).map(c -> new ComparisonView(c.oldLabel, c.newLabel, c.line,
                 c.rows.stream().map(r -> new ComparisonRowView(r.para, r.kind, r.oldText, r.newText, r.note)).toList())).orElse(null);
+        List<StoredVersion> versions = paragraphVersions.of(d.id);
+        boolean textAsOn = asOn != null && !asOn.equals(today);
+        Map<Long, List<ParagraphNotice>> noticesById = notices.of(d, status);
+        Map<String, String> amendmentTitles = amendmentTitles(versions);
+        AsOnText text = textAsOn ? chaptersAsOn(d, versions, noticesById, asOn, amendmentTitles)
+                : new AsOnText(chapters(d, noticesById, status.today(), versions, amendmentTitles), 0, 0, 0);
+        List<Obligation> listed = current.stream().filter(o -> match == null || (applies && match.matches(o.applicability))).toList();
+        Map<String, SuccessorView> wentTo = own.live() ? Map.of() : successors.forCodes(listed.stream().map(o -> o.code).toList());
+        List<Obligation> retired = obligations.findByDocumentOrderBySortOrder(d).stream()
+                .filter(o -> o.retired() && Obligation.RETIRED_AMENDED.equals(o.retiredReason))
+                .sorted(Comparator.comparing((Obligation o) -> o.retiredAt).reversed()).toList();
+        Map<String, SuccessorView> retiredTo = successors.forCodes(retired.stream().map(o -> o.code).toList());
+        AsOnView asOnView = asOn(status.today(), today, linkViews).withText(textAsOn, text.changed(), text.deleted(), text.inserted(),
+                VersionTimeline.firstDay(versions.stream().map(StoredVersion::timeline).toList()));
         return new DocumentDetail(
                 DtoMapper.summary(d, own, match, m), d.preamble, d.summary, d.summaryKind, d.todos,
                 d.versions.stream().map(v -> new VersionView(v.label, v.dated, v.note, v.current)).toList(),
-                chapters(d, notices.of(d, status), status.today()),
+                text.chapters(),
                 linkViews, cmp,
-                current.stream()
-                        .filter(o -> match == null || (applies && match.matches(o.applicability)))
-                        .map(o -> DtoMapper.obligation(o, own.live())).toList(),
+                listed.stream().map(o -> DtoMapper.obligation(o, own.live(), wentTo.get(o.code))).toList(),
                 penalties.findByDocumentOrderByOrderDateDesc(d).stream().map(this::penalty).toList(),
                 d.aiChanges, penaltyNotes(d), "Done".equals(d.aiStatus) ? d.aiModel : null, changes(d),
-                textReadDates.of(d), asOn(status.today(), today, linkViews), faqs.forDocument(d.id),
+                textReadDates.of(d), asOnView, faqs.forDocument(d.id),
                 "ai".equals(d.summaryKind) ? d.summaryCitations : List.of(),
-                "ai".equals(d.summaryKind) ? SummaryCheck.of(d.summary, d.summaryCitations, ParagraphIndex.of(d)) : null);
+                "ai".equals(d.summaryKind) ? SummaryCheck.of(d.summary, d.summaryCitations, ParagraphIndex.of(d)) : null,
+                retired.stream().map(o -> DtoMapper.obligation(o, false, retiredTo.get(o.code))).toList());
+    }
+
+    /** The titles of the published amendments that made versions, by code. */
+    private Map<String, String> amendmentTitles(List<StoredVersion> versions) {
+        Map<String, String> out = new HashMap<>();
+        for (StoredVersion v : versions) {
+            for (String code : new String[]{v.amendmentCode(), StoredVersion.amendmentCodeOf(v.closedBy())}) {
+                if (code == null || out.containsKey(code)) continue;
+                out.put(code, documents.findByCode(code).filter(x -> x.published).map(DtoMapper::shortTitle).orElse(null));
+            }
+        }
+        return out;
+    }
+
+    /** The chapters to show, and how many paragraphs changed, were deleted and were inserted after the day. */
+    record AsOnText(List<ChapterView> chapters, int changed, int deleted, int inserted) {}
+
+    /**
+     * The text as it stood on {@code day}: for each paragraph, the version valid then, with the first change after it
+     * (changed or deleted, and by whom). A paragraph not in force yet that day is left out (counted as inserted since).
+     */
+    AsOnText chaptersAsOn(Document d, List<StoredVersion> versions, Map<Long, List<ParagraphNotice>> noticesById, LocalDate day,
+                          Map<String, String> amendmentTitles) {
+        Map<Long, Paragraph> paragraphs = new HashMap<>();
+        Map<String, Chapter> chapterByCode = new HashMap<>();
+        for (Chapter c : d.chapters) {
+            chapterByCode.put(c.code, c);
+            for (Paragraph p : c.paragraphs) paragraphs.put(p.id, p);
+        }
+        record Shown(StoredVersion v, ParagraphView view) {}
+        Map<String, List<Shown>> byChapter = new LinkedHashMap<>();
+        Map<String, Integer> chapterSort = new HashMap<>();
+        Map<String, String> chapterName = new HashMap<>();
+        int changed = 0, deleted = 0, inserted = 0;
+        // Before the earliest text we hold, that earliest text is shown, each paragraph marked not in force on the day.
+        LocalDate first = VersionTimeline.firstDay(versions.stream().map(StoredVersion::timeline).toList());
+        LocalDate pick = first != null && day.isBefore(first) ? first : day;
+        for (var e : ParagraphVersions.byAddress(versions).entrySet()) {
+            List<StoredVersion> vs = e.getValue();
+            List<VersionTimeline.Version> line = vs.stream().map(StoredVersion::timeline).toList();
+            StoredVersion v = vs.stream().filter(x -> x.validOn(pick)).findFirst().orElse(null);
+            if (v == null) {
+                if (vs.stream().anyMatch(x -> !x.empty() && x.validFrom().isAfter(pick))) inserted++;
+                continue;
+            }
+            ChangedSince since = null;
+            LocalDate deletedOn = null;
+            if (v.validTo() != null) {
+                VersionTimeline.Version next = VersionTimeline.nextAfter(line, pick);
+                if (next != null && next.validFrom().equals(v.validTo())) {
+                    String code = StoredVersion.amendmentCodeOf(next.madeBy());
+                    since = new ChangedSince(v.validTo(), "changed", code == null ? StoredVersion.madeByKind(next.madeBy()) : "amendment", code,
+                            code == null ? null : amendmentTitles.get(code));
+                    changed++;
+                } else {
+                    String code = StoredVersion.amendmentCodeOf(v.closedBy());
+                    since = new ChangedSince(v.validTo(), "deleted", code == null ? StoredVersion.madeByKind(v.closedBy()) : "amendment", code,
+                            code == null ? null : amendmentTitles.get(code));
+                    deletedOn = v.validTo();
+                    deleted++;
+                }
+            }
+            Paragraph p = v.paragraphId() == null ? null : paragraphs.get(v.paragraphId());
+            if (p == null) for (StoredVersion x : vs) if (x.paragraphId() != null && paragraphs.containsKey(x.paragraphId())) p = paragraphs.get(x.paragraphId());
+            boolean today = p != null && Objects.equals(p.body, v.body());
+            List<ParagraphNotice> ns = p == null ? null : noticesById.get(p.id);
+            LocalDate from = InForceOn.from(p == null ? null : p.effectiveFrom, d.effectiveOn, insertedOn(ns));
+            boolean inForce = InForceOn.on(from, day) && v.validOn(day);
+            ParagraphView view = new ParagraphView(v.no(), v.heading(), v.body(), today ? p.plain : null, p == null ? null : p.note,
+                    p == null ? null : p.history, p == null ? List.of() : p.refs, p == null ? null : p.changeLabel, ns, from,
+                    inForce, v.address(), versionInfo(v, vs.size(), amendmentTitles, true), since, deletedOn);
+            byChapter.computeIfAbsent(v.chapterCode(), k -> new ArrayList<>()).add(new Shown(v, view));
+            chapterSort.putIfAbsent(v.chapterCode(), v.chapterSort());
+            chapterName.putIfAbsent(v.chapterCode(), v.chapterName());
+        }
+        List<String> order = new ArrayList<>(byChapter.keySet());
+        order.sort(Comparator.comparingInt((String c) -> chapterByCode.containsKey(c) ? chapterByCode.get(c).sortOrder : chapterSort.getOrDefault(c, 0)));
+        List<ChapterView> out = new ArrayList<>();
+        for (String code : order) {
+            List<Shown> shown = byChapter.get(code);
+            shown.sort(Comparator.comparingInt((Shown x) -> x.v().sortOrder()).thenComparing(x -> x.v().id()));
+            Chapter c = chapterByCode.get(code);
+            out.add(new ChapterView(code, c != null ? c.name : chapterName.get(code), c == null ? null : c.ruleLabel,
+                    shown.stream().map(Shown::view).toList()));
+        }
+        return new AsOnText(out, changed, deleted, inserted);
+    }
+
+    static VersionInfo versionInfo(StoredVersion v, int count, Map<String, String> amendmentTitles, boolean withEnd) {
+        String code = v.amendmentCode();
+        return new VersionInfo(v.validFrom(), withEnd ? v.validTo() : null, StoredVersion.madeByKind(v.madeBy()), code,
+                code == null ? null : amendmentTitles.get(code), count);
+    }
+
+    /** GET /api/documents/{code}/paragraphs/history. */
+    public ParagraphHistory paragraphHistory(String code, String address) {
+        Document d = published(code);
+        if (address == null || address.isBlank()) throw new IllegalArgumentException("Say which paragraph: address, such as c2/5.1.");
+        List<StoredVersion> vs = paragraphVersions.of(d.id, address.strip());
+        if (vs.isEmpty()) throw new NotFoundException("Paragraph " + address + " of " + code);
+        Map<String, String> titles = amendmentTitles(vs);
+        return new ParagraphHistory(d.code, address.strip(), vs.get(vs.size() - 1).no(), vs.stream().map(v -> new HistoryVersion(
+                v.validFrom(), v.validTo(), StoredVersion.madeByKind(v.madeBy()), v.amendmentCode(),
+                v.amendmentCode() == null ? null : titles.get(v.amendmentCode()), v.body(), v.sha(), v.sourceUrl(), v.fetchedAt())).toList());
     }
 
     static final String AS_ON_NOTE = "Worked out from the dates we hold; it is not a record of what this site showed on that date.";
@@ -166,11 +288,24 @@ public class ViewService {
         return new AsOnView(day, day.equals(today), AS_ON_NOTE, inForce, notYet);
     }
 
-    private static List<ChapterView> chapters(Document d, Map<Long, List<ParagraphNotice>> noticesByParagraph, LocalDate day) {
+    /** Today's chapters, each paragraph with the version it is. */
+    private static List<ChapterView> chapters(Document d, Map<Long, List<ParagraphNotice>> noticesByParagraph, LocalDate day,
+                                              List<StoredVersion> versions, Map<String, String> amendmentTitles) {
+        Map<Long, StoredVersion> byParagraph = new HashMap<>();
+        Map<String, Integer> counts = new HashMap<>();
+        for (StoredVersion v : versions) {
+            counts.merge(v.address(), 1, Integer::sum);
+            if (v.paragraphId() != null && (v.validOn(day) || !byParagraph.containsKey(v.paragraphId()))) byParagraph.put(v.paragraphId(), v);
+        }
         return d.chapters.stream().map(c -> new ChapterView(c.code, c.name, c.ruleLabel, c.paragraphs.stream()
                 .map(p -> {
                     List<ParagraphNotice> notices = noticesByParagraph.get(p.id);
-                    return paragraph(p, notices, InForceOn.from(p.effectiveFrom, d.effectiveOn, insertedOn(notices)), day);
+                    StoredVersion v = byParagraph.get(p.id);
+                    ParagraphView base = paragraph(p, notices, InForceOn.from(p.effectiveFrom, d.effectiveOn, insertedOn(notices)), day);
+                    if (v == null) return base;
+                    return new ParagraphView(base.no(), base.heading(), base.text(), base.plain(), base.note(), base.history(), base.refs(),
+                            base.changeLabel(), base.notices(), base.inForceFrom(), base.inForceOnDate(), v.address(),
+                            versionInfo(v, counts.getOrDefault(v.address(), 1), amendmentTitles, false), null, null);
                 })
                 .toList())).toList();
     }

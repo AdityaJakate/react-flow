@@ -77,6 +77,31 @@ public final class RegisterCalendar {
     }
 
     /**
+     * Duties that stopped applying whose calendar day is still ahead and that the calendar would have held: each as a
+     * cancelled event with the same UID as before, its description starting with where the duty went.
+     */
+    public static List<CalendarEvent> cancelled(List<ObligationView> retired, LocalDate today, PublicLinks links, ZoneId zone,
+                                                LocalDate textReadOn) {
+        List<CalendarEvent> out = new ArrayList<>();
+        for (ObligationView o : retired) {
+            if (o.successor() == null) continue;
+            DueRule r = DtoMapper.dueRuleOf(o);
+            LocalDate on = calendarDate(r, o.firstDueOn(), today);
+            if (on == null || !ExportGate.inCalendar(o.sourceTag().kind(), o.dutyType(), o.penalisedTheme())) continue;
+            boolean first = r.kind() != DueKind.FIXED;
+            List<String> lines = new ArrayList<>();
+            lines.add(com.eqomply.rbisimplify.successor.SuccessorLines.sentence(o.successor()));
+            lines.add("This duty no longer applies.");
+            if (o.documentTitle() != null) lines.add("Document: " + o.documentTitle() + ".");
+            lines.add(IndependenceLine.text(textReadOn));
+            out.add(new CalendarEvent(uid(o.code(), first ? "first-due" : "due", on), on, "Cancelled: " + (first ? "First due: " : "Due: ") + o.title(),
+                    String.join("\n", lines), links.document(o.documentCode()), null, CalendarEvent.CANCELLED));
+        }
+        out.sort(Comparator.comparing(CalendarEvent::on).thenComparing(CalendarEvent::uid));
+        return out;
+    }
+
+    /**
      * The day a duty goes in the calendar: a fixed due date, else its first due date ({@link
      * com.eqomply.rbisimplify.obligation.InForceDates}) for a duty that starts later; null when that day has passed or
      * there is none. A recurring duty already in force is in the returns calendar, not here.

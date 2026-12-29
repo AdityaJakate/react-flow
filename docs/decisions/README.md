@@ -14,3 +14,4 @@ Why we made the choices that shape this project. One page each. Add a new record
 | [0008](0008-hand-checked-set-and-ai-run-record.md) | Measure against a hand-checked set labelled by AI agents (a person should spot-check it), and record every AI reading |
 | [0009](0009-review-verdicts-and-second-checks.md) | Record every review verdict, lock editors' edits, and check the checkers (second checks, blind audit, AI checker) |
 | [0010](0010-chapter-reading-and-missed-duties.md) | Read long documents chapter by chapter, find duty sentences no duty covers, read who must do each duty and its three dates |
+| [0011](0011-paragraph-versions-and-amendments.md) | Keep every text of RBI's paragraphs as versions, apply amendments as new versions that fail loudly, and record where retired duties went |

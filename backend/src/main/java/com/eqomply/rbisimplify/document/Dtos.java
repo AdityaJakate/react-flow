@@ -83,7 +83,19 @@ public final class Dtos {
                                  boolean live, SourceTagView sourceTag, String quoteTag, DueRuleView due, Instant retiredAt,
                                  String dutyType, List<String> functions, String classifiedBy, boolean penalisedTheme,
                                  String applicabilityFrom, String address, ChecksView checks, String bearer, LocalDate issuedOn,
-                                 LocalDate inForceFrom, LocalDate firstDueOn) {
+                                 LocalDate inForceFrom, LocalDate firstDueOn, String reopenedReason, SuccessorView successor) {
+        /** Without why it went back to check and where it went: neither known. */
+        public ObligationView(String code, String documentCode, String documentTitle, String para, String title, String plain,
+                              String quote, List<String> steps, LocalDate dueOn, String source,
+                              boolean live, SourceTagView sourceTag, String quoteTag, DueRuleView due, Instant retiredAt,
+                              String dutyType, List<String> functions, String classifiedBy, boolean penalisedTheme,
+                              String applicabilityFrom, String address, ChecksView checks, String bearer, LocalDate issuedOn,
+                              LocalDate inForceFrom, LocalDate firstDueOn) {
+            this(code, documentCode, documentTitle, para, title, plain, quote, steps, dueOn, source, live, sourceTag, quoteTag, due,
+                    retiredAt, dutyType, functions, classifiedBy, penalisedTheme, applicabilityFrom, address, checks, bearer, issuedOn,
+                    inForceFrom, firstDueOn, null, null);
+        }
+
         /** Without the bearer and the three dates: the entity's duty, dates not read. */
         public ObligationView(String code, String documentCode, String documentTitle, String para, String title, String plain,
                               String quote, List<String> steps, LocalDate dueOn, String source,
@@ -91,7 +103,8 @@ public final class Dtos {
                               String dutyType, List<String> functions, String classifiedBy, boolean penalisedTheme,
                               String applicabilityFrom, String address, ChecksView checks) {
             this(code, documentCode, documentTitle, para, title, plain, quote, steps, dueOn, source, live, sourceTag, quoteTag, due,
-                    retiredAt, dutyType, functions, classifiedBy, penalisedTheme, applicabilityFrom, address, checks, null, null, null, null);
+                    retiredAt, dutyType, functions, classifiedBy, penalisedTheme, applicabilityFrom, address, checks, null, null, null, null,
+                    null, null);
         }
 
         /** Without the clause address and checks, for lines that have neither. */
@@ -101,9 +114,25 @@ public final class Dtos {
                               String dutyType, List<String> functions, String classifiedBy, boolean penalisedTheme,
                               String applicabilityFrom) {
             this(code, documentCode, documentTitle, para, title, plain, quote, steps, dueOn, source, live, sourceTag, quoteTag, due,
-                    retiredAt, dutyType, functions, classifiedBy, penalisedTheme, applicabilityFrom, null, null, null, null, null, null);
+                    retiredAt, dutyType, functions, classifiedBy, penalisedTheme, applicabilityFrom, null, null, null, null, null, null,
+                    null, null);
+        }
+
+        /** The same view with where the duty went. */
+        public ObligationView withSuccessor(SuccessorView s) {
+            return new ObligationView(code, documentCode, documentTitle, para, title, plain, quote, steps, dueOn, source, live, sourceTag,
+                    quoteTag, due, retiredAt, dutyType, functions, classifiedBy, penalisedTheme, applicabilityFrom, address, checks, bearer,
+                    issuedOn, inForceFrom, firstDueOn, reopenedReason, s);
         }
     }
+
+    /**
+     * Where a duty went when it stopped applying. {@code kind}: carried_into, changed_in, dropped_by_rbi or unknown;
+     * {@code code} and the rest name the successor duty (carried_into and changed_in only); {@code on}: the day it
+     * stopped applying; {@code decidedBy}: rules or editor; {@code line}: ready to show, "Carried into FRM-021".
+     */
+    public record SuccessorView(String kind, String code, String title, String documentCode, String documentTitle, LocalDate on,
+                                String decidedBy, String note, String line) {}
 
     /** A date when rules take effect: an obligation that only says "apply these from ...", or a document starting later. */
     public record TakesEffectEvent(String documentCode, String documentTitle, String obligationCode, String title, LocalDate on) {}
@@ -131,7 +160,34 @@ public final class Dtos {
      */
     public record ParagraphView(String no, String heading, String text, String plain, String note, JsonNode history,
                                 List<String> refs, String changeLabel, List<ParagraphNotice> notices,
-                                LocalDate inForceFrom, boolean inForceOnDate) {}
+                                LocalDate inForceFrom, boolean inForceOnDate, String address, VersionInfo version,
+                                ChangedSince changedSince, LocalDate deletedOn) {
+        public ParagraphView(String no, String heading, String text, String plain, String note, JsonNode history,
+                             List<String> refs, String changeLabel, List<ParagraphNotice> notices,
+                             LocalDate inForceFrom, boolean inForceOnDate) {
+            this(no, heading, text, plain, note, history, refs, changeLabel, notices, inForceFrom, inForceOnDate, null, null, null, null);
+        }
+    }
+
+    /**
+     * The version a paragraph view shows. {@code madeBy}: import, editor or amendment (then {@code amendmentCode} and
+     * {@code amendmentTitle} name it); {@code validTo}: only in the as-on view, for a version that later changed;
+     * {@code versions}: how many versions the paragraph has in all.
+     */
+    public record VersionInfo(LocalDate validFrom, LocalDate validTo, String madeBy, String amendmentCode, String amendmentTitle,
+                              int versions) {}
+
+    /**
+     * In the as-on view, the first change after the day worked out for. {@code kind}: changed or deleted; {@code by}:
+     * amendment (with its code and title) or import.
+     */
+    public record ChangedSince(LocalDate on, String kind, String by, String amendmentCode, String amendmentTitle) {}
+
+    /** One paragraph's versions, oldest first (GET /api/documents/{code}/paragraphs/history). */
+    public record ParagraphHistory(String document, String address, String no, List<HistoryVersion> versions) {}
+
+    public record HistoryVersion(LocalDate validFrom, LocalDate validTo, String madeBy, String amendmentCode, String amendmentTitle,
+                                 String text, String sha, String sourceUrl, Instant fetchedAt) {}
 
     /**
      * A document that changes a paragraph. {@code kind}: Changed, Inserted, Deleted or Repealed. {@code effectiveOn}: when
@@ -155,7 +211,17 @@ public final class Dtos {
      * force on that day (effective on or before it) or not yet (later, or no date, as for drafts).
      */
     public record AsOnView(LocalDate date, boolean isToday, String note, List<LinkView> amendmentsInForce,
-                           List<LinkView> amendmentsNotYet) {}
+                           List<LinkView> amendmentsNotYet, boolean textAsOn, int changedSince, int deletedSince, int insertedSince,
+                           LocalDate textFrom) {
+        public AsOnView(LocalDate date, boolean isToday, String note, List<LinkView> amendmentsInForce, List<LinkView> amendmentsNotYet) {
+            this(date, isToday, note, amendmentsInForce, amendmentsNotYet, false, 0, 0, 0, null);
+        }
+
+        /** The same day, with what the as-on text says about the paragraphs. */
+        public AsOnView withText(boolean textAsOn, int changed, int deleted, int inserted, LocalDate from) {
+            return new AsOnView(date, isToday, note, amendmentsInForce, amendmentsNotYet, textAsOn, changed, deleted, inserted, from);
+        }
+    }
 
     public record ComparisonRowView(String para, String kind, String oldText, String newText, String note) {}
 
@@ -177,7 +243,8 @@ public final class Dtos {
                                  ComparisonView comparison, List<ObligationView> obligations, List<PenaltyView> penalties,
                                  String whatChanged, List<PenaltyNote> penaltyNotes, String aiModel, List<ChangeView> changes,
                                  LocalDate textReadOn, AsOnView asOn, FaqDtos.DocumentFaqs faqs,
-                                 List<List<String>> summaryCitations, SummaryCheck summaryCheck) {}
+                                 List<List<String>> summaryCitations, SummaryCheck summaryCheck,
+                                 List<ObligationView> retiredObligations) {}
 
     public record SearchHit(String documentCode, String documentTitle, String para, String heading, String snippet, double rank) {}
 }

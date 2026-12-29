@@ -6,7 +6,9 @@ import java.util.Arrays;
 public enum Verdict {
     ACCEPT("accept", false), EDIT("edit", true), REJECT("reject", true), SPLIT("split", true), MERGE("merge", true),
     ADD("add", false), TAKE_BACK("take_back", false), SECOND_CHECK_PASS("second_check_pass", false),
-    SECOND_CHECK_FAIL("second_check_fail", true);
+    SECOND_CHECK_FAIL("second_check_fail", true),
+    /** Written by the system, never by an editor: RBI's text changed, so a checked duty went back to "to check". */
+    REOPEN("reopen", true);
 
     public final String value;
     /** A reason code is required. */

@@ -74,6 +74,28 @@ public class RbiImportService {
         if (repository != null) this.aliases = repository::load;
     }
 
+    /** Keeps RBI's text in versions; none in tests that build the service by hand (then stored text is kept as before). */
+    private volatile com.eqomply.rbisimplify.versions.TextReread reread;
+    private volatile com.eqomply.rbisimplify.document.ParagraphVersions paragraphVersions;
+    private volatile com.eqomply.rbisimplify.versions.CurrentText currentText;
+
+    @Autowired(required = false)
+    public void setTextVersions(com.eqomply.rbisimplify.versions.TextReread reread, com.eqomply.rbisimplify.document.ParagraphVersions versions,
+                                com.eqomply.rbisimplify.versions.CurrentText current) {
+        this.reread = reread; this.paragraphVersions = versions; this.currentText = current;
+    }
+
+    /** After a document's text is stored and committed: its first versions, and today's text for its duties to follow. */
+    private void afterStore(Long id) {
+        if (id == null || paragraphVersions == null) return;
+        try {
+            tx.executeWithoutResult(s -> paragraphVersions.ensure(id));
+            if (currentText != null) currentText.sync(id);
+        } catch (RuntimeException e) {
+            log.warn("Keeping versions of document {}'s text failed: {}", id, e.toString());
+        }
+    }
+
     /** For tests: read with these older class names. */
     public void useAliases(com.eqomply.rbisimplify.entitytype.EntityClassAliases a) {
         this.aliases = () -> a;
@@ -138,6 +160,7 @@ public class RbiImportService {
             try {
                 RbiPageParser.Page page = RbiPageParser.parse(fetch(url), url);
                 String outcome = tx.execute(s -> store(documents.findById(id).orElseThrow(), page));
+                afterStore(id);
                 if ("Loaded".equals(outcome)) loaded++; else if ("No text on page".equals(outcome)) empty++; else kept++;
                 failedInARow = 0;
             } catch (Exception e) {
@@ -182,7 +205,8 @@ public class RbiImportService {
                 else {
                     misses = 0; lastFound = id;
                     final long thisId = id;
-                    tx.executeWithoutResult(s -> store(newNotification(rbi, thisId, url, page), page));
+                    Long saved = tx.execute(s -> { Document n = newNotification(rbi, thisId, url, page); store(n, page); return n.id; });
+                    afterStore(saved);
                     added++;
                 }
             } catch (Exception e) {
@@ -248,7 +272,16 @@ public class RbiImportService {
         d.textFetchedAt = Instant.now();
         d.textError = null;
 
-        if (!d.chapters.isEmpty()) { d.textStatus = "Kept editor text"; return d.textStatus; }
+        if (!d.chapters.isEmpty()) {
+            // RBI's own text read again: what changed becomes a new version; RBI's earlier words stay.
+            if (reread != null && d.id != null && reread.rbiText(d.id)) {
+                reread.apply(d, page, pageUrl(d));
+                d.textStatus = "Loaded";
+                return d.textStatus;
+            }
+            d.textStatus = "Kept editor text";
+            return d.textStatus;
+        }
         if (page.paragraphCount() == 0) {
             if (d.preamble == null && page.preamble() != null) d.preamble = page.preamble();
             d.textStatus = "No text on page";
@@ -280,6 +313,47 @@ public class RbiImportService {
         }
         d.textStatus = "Loaded";
         return d.textStatus;
+    }
+
+    /**
+     * Reads RBI's page again for these documents (job reread-rbi-text): a paragraph whose words differ gets a new
+     * version, RBI's earlier text stays. Only documents whose text came from RBI; at most 50.
+     *
+     * @throws IllegalArgumentException for more than 50 codes or an unknown one (a 400)
+     */
+    public Map<String, Object> reread(List<String> codes) throws InterruptedException {
+        if (codes.size() > 50) throw new IllegalArgumentException("Read at most 50 documents again at once.");
+        if (reread == null) throw new IllegalStateException("Text versions are not set up on this server.");
+        int read = 0, changed = 0, added = 0, missing = 0, behind = 0, notRbi = 0, failed = 0;
+        List<String> errors = new ArrayList<>();
+        for (String code : codes) {
+            Document found = tx.execute(s -> documents.findByCode(code).orElse(null));
+            if (found == null) throw new IllegalArgumentException("No document " + code + ".");
+            long id = found.id;
+            if (!reread.rbiText(id)) { notRbi++; continue; }
+            String url = tx.execute(s -> pageUrl(documents.findById(id).orElseThrow()));
+            try {
+                RbiPageParser.Page page = RbiPageParser.parse(fetch(url), url);
+                if (page.paragraphCount() == 0) { failed++; errors.add(code + ": no text on RBI's page"); continue; }
+                com.eqomply.rbisimplify.versions.TextReread.Result r = tx.execute(s -> {
+                    Document d = documents.findById(id).orElseThrow();
+                    com.eqomply.rbisimplify.versions.TextReread.Result x = reread.apply(d, page, url);
+                    d.textFetchedAt = Instant.now(); d.textError = null; d.textStatus = "Loaded";
+                    return x;
+                });
+                afterStore(id);
+                read++; changed += r.changed(); added += r.added(); missing += r.missingOnPage(); behind += r.pageBehind();
+            } catch (Exception e) {
+                failed++;
+                errors.add(code + ": " + trim(e.getMessage() == null ? e.getClass().getSimpleName() : e.getMessage(), 200));
+            }
+            fetcher.pause();
+        }
+        Map<String, Object> out = new LinkedHashMap<>();
+        out.put("documents", codes.size()); out.put("read", read); out.put("paragraphsChanged", changed); out.put("paragraphsAdded", added);
+        out.put("missingOnPage", missing); out.put("pageBehind", behind); out.put("notRbiText", notRbi); out.put("failed", failed);
+        if (!errors.isEmpty()) out.put("errors", errors);
+        return out;
     }
 
     void setCoverFromText(Document d, RbiPageParser.Page page) {

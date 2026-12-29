@@ -69,6 +69,11 @@ public class DocumentDependencies {
                     "select count(*) from obligation_rejection where document_id = :id"),
             new Counted("dutySentences", "duty sentences found in its text", Fate.REMOVED,
                     "select count(*) from duty_sentence where document_id = :id"),
+            new Counted("paragraphVersions", "paragraph versions", Fate.REMOVED, "select count(*) from paragraph_version where document_id = :id"),
+            new Counted("amendmentOperations", "amendment operations it made or that change it", Fate.REMOVED, """
+                    select count(*) from amendment_application where amendment_document_id = :id or parent_document_id = :id"""),
+            new Counted("successorRows", "records of where its retired duties went", Fate.REMOVED, """
+                    select count(*) from obligation_successor s join obligation o on o.code = s.retired_code where o.document_id = :id"""),
             new Counted("documentLinks", "links to and from other documents", Fate.REMOVED,
                     "select count(*) from document_link where from_doc_id = :id or to_doc_id = :id"),
             new Counted("penalties", "penalties", Fate.UNLINKED, "select count(*) from penalty where document_id = :id"),
@@ -79,6 +84,11 @@ public class DocumentDependencies {
             new Counted("crosswalkRows", "old circulars pointing to it", Fate.UNLINKED,
                     "select count(*) from circular_crosswalk where to_document_id = :id"),
             new Counted("returnDueRules", "return due rules citing it", Fate.UNLINKED, "select count(*) from rbi_return where due_doc_id = :id"),
+            new Counted("successorsHere", "retired duties of other documents that went to its duties", Fate.UNLINKED, """
+                    select count(*) from obligation_successor s join obligation o on o.code = s.successor_code
+                     where o.document_id = :id and s.retired_code not in (select code from obligation where document_id = :id)"""),
+            new Counted("successorCauses", "records of retired duties naming it as the cause", Fate.UNLINKED,
+                    "select count(*) from obligation_successor where cause_document_id = :id"),
             new Counted("clicks", "clicks counted", Fate.KEPT, "select coalesce(sum(clicks), 0) from activity_count where document_code = :code"),
             new Counted("auditEntries", "edit log entries", Fate.KEPT,
                     "select count(*) from audit_log where entity = 'document' and entity_id = :code"));
