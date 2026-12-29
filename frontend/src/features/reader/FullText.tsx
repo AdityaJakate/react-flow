@@ -1,14 +1,20 @@
 import { useCallback, useEffect, useMemo, useRef, useState, type FocusEvent } from 'react';
 import { flushSync } from 'react-dom';
 import { Link, useLocation } from 'react-router-dom';
-import type { DocumentDetail, LinkedFaq, Paragraph } from '../../api/types';
+import { useQuery } from '@tanstack/react-query';
+import { api } from '../../api/client';
+import type { DefinedTermRef, DocumentDetail, LinkedFaq, Paragraph } from '../../api/types';
 import { RbiButton } from '../../components/DocBits';
 import { Badge, Button, Card, Collapse, EmptyState, Icon, SidePanel, TextButton } from '../../components/ui';
 import { useCopyLink } from '../../hooks/useCopyLink';
+import { TermText } from '../definitions/DefinedTerm';
+import { termsOf } from '../definitions/definitions';
 import { DocumentFaqs, FaqList } from '../faqs/FaqList';
 import { notYetLine } from './asOn';
 import { ChapterContents } from './ChapterContents';
 import { ParagraphNotices } from './ParagraphNotices';
+import { ParagraphVersionLine, isDeletedLater } from './ParagraphVersionLine';
+import { ParagraphVersions } from './ParagraphVersions';
 import { chapterHeadingId, findParagraph, initialOpenChapters, paraFromHash, paraId, paraUrl } from './reader';
 
 /** The chapter whose heading is nearest the top of the screen, for the contents list. */
@@ -38,19 +44,26 @@ function useOpenAllForPrint(openAll: () => void) {
 }
 
 type ParagraphProps = {
+  /** The document's code, for the paragraph's versions. */
+  code: string;
   p: Paragraph; target: boolean; onLeave: () => void; copied: boolean; onCopy: (no: string) => void;
   /** The date a dated reader shows: paragraphs not yet in force on it are dimmed and say so. */
   onDate?: string;
   faqs?: LinkedFaq[];
+  /** The document's defined terms (phase 3): each is a button with its definition, once per paragraph. */
+  terms?: DefinedTermRef[];
 };
 
-function ParagraphView({ p, target, onLeave, copied, onCopy, onDate, faqs }: ParagraphProps) {
+function ParagraphView({ code, p, target, onLeave, copied, onCopy, onDate, faqs, terms }: ParagraphProps) {
   const { search } = useLocation();
   const notYet = !!onDate && p.inForceOnDate === false;
+  const deleted = isDeletedLater(p, onDate);
+  // Each term is a button once per paragraph: the parts below share what they marked.
+  const used = new Set<string>();
   // The highlight stays until the keyboard leaves the paragraph.
   const blur = (e: FocusEvent<HTMLElement>) => { if (!e.currentTarget.contains(e.relatedTarget as Node | null)) onLeave(); };
   return (
-    <article className={['para', target && 'is-target', notYet && 'is-not-yet'].filter(Boolean).join(' ')} id={p.no ? paraId(p.no) : undefined} tabIndex={p.no ? -1 : undefined}
+    <article className={['para', target && 'is-target', notYet && 'is-not-yet', deleted && 'is-deleted'].filter(Boolean).join(' ')} id={p.no ? paraId(p.no) : undefined} tabIndex={p.no ? -1 : undefined}
              onBlur={target ? blur : undefined} aria-label={p.no ? `Paragraph ${p.no}` : undefined}>
       <header>
         {p.no && <Link className="para-no" to={{ search, hash: `#${paraId(encodeURIComponent(p.no))}` }}>{p.no}</Link>}
@@ -63,7 +76,9 @@ function ParagraphView({ p, target, onLeave, copied, onCopy, onDate, faqs }: Par
       </header>
       {notYet && <p className="small not-yet-line">{notYetLine(onDate!, p.inForceFrom)}</p>}
       <ParagraphNotices notices={p.notices} onDate={onDate} />
-      {p.text && p.text.split('\n\n').map((t, j) => <p key={j} className="para-text">{t}</p>)}
+      <ParagraphVersionLine p={p} onDate={onDate} />
+      {p.text && p.text.split('\n\n').map((t, j) => <p key={j} className="para-text"><TermText text={t} terms={terms} used={used} /></p>)}
+      {p.address && (p.version?.versions ?? 1) > 1 && <ParagraphVersions code={code} address={p.address} count={p.version!.versions!} />}
       {p.plain && <p><strong>In plain words: </strong>{p.plain}</p>}
       {p.note && <p className="para-note"><Icon name="sparkle" size={14} /> {p.note}</p>}
       {(p.history?.length ?? 0) > 0 && (
@@ -92,6 +107,8 @@ export function FullText({ d }: { d: DocumentDetail }) {
   const { copied, message, copy } = useCopyLink();
   const onDate = d.asOn && !d.asOn.isToday ? d.asOn.date : undefined;
   const faqs = d.faqs;
+  const termsQ = useQuery({ queryKey: ['doc-terms', d.document.code], queryFn: () => api.terms(d.document.code), staleTime: 3600_000, retry: false });
+  const terms = useMemo(() => termsOf(termsQ.data), [termsQ.data]);
 
   const setChapter = (code: string, on: boolean) => setOpen((s) => {
     if (s.has(code) === on) return s;
@@ -165,10 +182,10 @@ export function FullText({ d }: { d: DocumentDetail }) {
                       open={open.has(c.code)} onOpenChange={(on) => setChapter(c.code, on)} headingId={chapterHeadingId(c.code)}>
               <div>
                 {c.paragraphs.map((p, i) => (
-                  <ParagraphView key={`${p.no}-${i}`} p={p} target={!!p.no && p.no === target}
+                  <ParagraphView key={`${p.no}-${i}`} code={d.document.code} p={p} target={!!p.no && p.no === target}
                                  onLeave={() => setTarget(undefined)} copied={copied === p.no}
                                  onCopy={(no) => copy(no, paraUrl(window.location.origin, d.document.code, no), `paragraph ${no}`)}
-                                 onDate={onDate} faqs={p.no ? faqs?.byParagraph[p.no] : undefined} />
+                                 onDate={onDate} faqs={p.no ? faqs?.byParagraph[p.no] : undefined} terms={terms} />
                 ))}
               </div>
             </Collapse>

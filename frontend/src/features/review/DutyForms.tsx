@@ -1,3 +1,4 @@
+import { whereCited } from '../../api/format';
 import { useEffect, useRef, useState, type FormEvent } from 'react';
 import { useQuery } from '@tanstack/react-query';
 import { adminApi, type NewDuty, type ReviewItem, type SplitDuty } from '../../api/admin';
@@ -103,7 +104,7 @@ export function MergeForm({ item, busy, onSubmit, onCancel, onPick }:
             {others.map((x) => (
               <label key={x.code} className="radio">
                 <input type="checkbox" checked={picked.includes(x.code)} onChange={() => toggle(x.code)} />
-                <span>{x.title} <span className="small muted">{x.address ?? (x.para ? `para ${x.para}` : '')} · {x.code}</span></span>
+                <span>{x.title} <span className="small muted">{whereCited(x.address, x.para) ?? ''} · {x.code}</span></span>
               </label>
             ))}
           </fieldset>

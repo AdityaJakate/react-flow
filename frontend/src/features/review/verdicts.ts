@@ -122,6 +122,8 @@ export const RECORD_LINE = 'Every action is kept with who, when and what you saw
 const VERDICT_TEXT: Record<string, string> = {
   accept: 'Accepted', edit: 'Edited', reject: 'Rejected', split: 'Split', merge: 'Merged', add: 'Added',
   take_back: 'Taken back', second_check_pass: 'Second check passed', second_check_fail: 'Second check failed',
+  // Phase 3: RBI's text changed under a checked duty, so it went back to check.
+  reopen: 'Back to check', carve_out_confirm: 'Carve-out confirmed', carve_out_reject: 'Carve-out set aside',
 };
 export const verdictText = (v: string) => VERDICT_TEXT[v] ?? v;
 
@@ -174,6 +176,7 @@ export const aiCheckChip = (a?: AiCheck) => (a ? AI_CHECK_TEXT[a.verdict] ?? { t
 const RISK_TONE: Record<string, Tone> = {
   open_report: 'red', dated_due: 'amber', return: 'purple', prohibition: 'red', board_approval: 'amber', penalised_theme: 'purple',
   failed_check: 'red', ai_checker_partly: 'amber', ai_checker_does_not_support: 'red', second_check_failed: 'red', audit_failed: 'red', batch_reopened: 'amber',
+  rbi_text_changed: 'amber', amendment_applied: 'amber', definition_changed: 'amber',
 };
 
 export type RiskChip = { key: string; text: string; tone: Tone };

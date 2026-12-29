@@ -215,3 +215,18 @@ it('shows no follow row without a duty type, Who or search', async () => {
   await screen.findByRole('button', { name: 'Undated duty' });
   expect(screen.queryByText('Follow:')).not.toBeInTheDocument();
 });
+
+it('shows clause addresses and a carve-out that may narrow who a duty covers (phase 3)', async () => {
+  const narrowed = obligation({ code: 'e', title: 'Narrowed duty', address: 'IV/2(1)(b)', para: '2', applicabilityFrom: 'inherited',
+    carveOut: { address: '5.1 proviso', entityTypes: ['Upper Layer NBFCs'], confirmed: false } });
+  const view = await api.view();
+  vi.mocked(api.view).mockResolvedValue({ ...view, obligations: [...view.obligations, narrowed] });
+  open();
+  const row = (await screen.findByRole('button', { name: 'Narrowed duty' })).closest('tr')!;
+  expect(row).toHaveTextContent('Who it covers may be narrower: see para 5.1 proviso');
+  expect(row).toHaveTextContent('KYC Directions · Ch IV, 2(1)(b)');
+  fireEvent.click(within(row).getByRole('button', { name: 'Narrowed duty' }));
+  const panel = screen.getByRole('dialog', { name: 'Narrowed duty' });
+  expect(panel).toHaveTextContent('KYC Directions, Ch IV, 2(1)(b)');
+  expect(within(panel).getByRole('note')).toHaveTextContent('Who it covers may be narrower: see para 5.1 proviso');
+});

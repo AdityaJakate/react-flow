@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { dueRuleOf, fmtDate } from '../../api/format';
+import { dueRuleOf, fmtDate, whereCitedTitle } from '../../api/format';
+import { SuccessorLine } from '../successors/SuccessorLine';
 import type { ImpactNote, ImpactObligation, ImpactSignal } from '../../api/types';
 import { MATCH_LOOK, MatchReasons } from '../../components/AppliesBadge';
 import { CompareTable } from '../../components/CompareTable';
@@ -172,10 +173,11 @@ function ObligationGroup({ kind, label, tone, items }: { kind: 'added' | 'change
                   <Badge tone={tone}>{label}</Badge>
                   <SourceTag tag={o.sourceTag} />
                   {kind !== 'retired' && <DueLabel rule={dueRuleOf(o)} />}
-                  {o.para && <span>Para {o.para}</span>}
+                  {whereCitedTitle(o.address, o.para) && <span>{whereCitedTitle(o.address, o.para)}</span>}
                   {line && <span>{line}</span>}
                   {i.appliesToYou === false && <Badge dashed>{MATCH_LOOK.not_matched.label}</Badge>}
                 </div>
+                {kind === 'retired' && <SuccessorLine successor={o.successor} />}
               </div>
             </li>
           );

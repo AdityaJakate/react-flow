@@ -1,3 +1,4 @@
+import { whereCited } from '../../api/format';
 import { forwardRef, useEffect, useImperativeHandle, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { useQuery } from '@tanstack/react-query';
@@ -5,6 +6,7 @@ import { adminApi, type ReviewItem, type Verdict, type VerdictRequest, type Verd
 import { Button, ErrorState, Loading, SelectField, TextAreaField, TextButton, notify } from '../../components/ui';
 import { AiLineFields } from './AiLineFields';
 import { AddDutyForm, MergeForm, SplitForm } from './DutyForms';
+import { SuccessorLine } from '../successors/SuccessorLine';
 import { HistorySection } from './HistorySection';
 import { CoversSection, ReportsSection, TextBeside } from './ReviewSections';
 import { reviewedSentence } from './review';
@@ -53,6 +55,9 @@ const REOPENED_TEXT: Record<string, string> = {
   second_check_failed: 'Back to check: the second check failed.',
   audit_failed: 'Back to check: the blind audit found an error.',
   batch_reopened: 'Back to check: a line in its batch failed the audit, so the whole batch reopened.',
+  rbi_text_changed: "Back to check: RBI's text of its paragraph changed, and the quoted sentence is no longer there as it was.",
+  amendment_applied: 'Back to check: an amendment changed the text of its paragraph, and the quoted sentence is no longer there as it was.',
+  definition_changed: 'Back to check: the definition of a term it uses changed.',
 };
 
 const DetailBody = forwardRef<DetailHandle, Omit<Props, 'code' | 'onBack'> & { item: ReviewItem }>(function DetailBody(
@@ -88,7 +93,7 @@ const DetailBody = forwardRef<DetailHandle, Omit<Props, 'code' | 'onBack'> & { i
 
   const changes = changesOf(item, draft);
   const pending = item.secondCheck?.state === 'pending';
-  const retired = !!item.retiredAt || !!item.retiredReason;
+  const retired = !!item.retiredAt || !!item.retiredReason || !!item.successor;
   const reviewed = item.reviewState === 'reviewed';
   const ownChange = pending && !!me && item.secondCheck?.by === me;
   // Pass and fail stay off for the editor who made the change, and until we know who is signed in.
@@ -134,7 +139,7 @@ const DetailBody = forwardRef<DetailHandle, Omit<Props, 'code' | 'onBack'> & { i
         <h2 ref={heading} tabIndex={-1}>{item.title} <span className="mono muted">{item.code}</span></h2>
         <p className="small muted">
           <Link to={`/documents/${encodeURIComponent(item.documentCode)}?tab=obligations#ob-${encodeURIComponent(item.code)}`}>{item.documentTitle}</Link>
-          {item.address ? ` · ${item.address}` : item.para ? ` · para ${item.para}` : ''}
+          {whereCited(item.address, item.para) ? ` · ${whereCited(item.address, item.para)}` : ''}
         </p>
         <p className="small review-head-links">
           {onWorkDocument && <TextButton onClick={() => onWorkDocument(item.documentCode)}>Work through this document</TextButton>}
@@ -151,7 +156,9 @@ const DetailBody = forwardRef<DetailHandle, Omit<Props, 'code' | 'onBack'> & { i
         {retired ? (
           <div className="verdict-row">
             <p>Retired: {RETIRED_TEXT[item.retiredReason ?? ''] ?? 'no longer in the register'}{item.replacedBy?.length ? ` (${item.replacedBy.join(', ')})` : ''}.</p>
-            {(item.retiredReason ?? 'rejected') === 'rejected' && <Button icon="refresh" disabled={busy} onClick={() => decide('take_back')}>Take back</Button>}
+            {item.successor && <SuccessorLine successor={item.successor} to={(c) => `/admin/review?ob=${encodeURIComponent(c)}`} />}
+            {item.successor?.kind === 'unknown' && <Link className="small" to="/admin/successors">Settle where it went</Link>}
+            {!item.successor && (item.retiredReason ?? 'rejected') === 'rejected' && <Button icon="refresh" disabled={busy} onClick={() => decide('take_back')}>Take back</Button>}
           </div>
         ) : pending ? (
           <div className="stack">

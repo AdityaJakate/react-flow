@@ -1,7 +1,8 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { dueRuleOf, dueSortKey, dueText, firstPara, fmtDate } from '../api/format';
+import { dueRuleOf, dueSortKey, dueText, firstPara, fmtDate, whereCited } from '../api/format';
 import type { DutyFunction, DutyType, Obligation, TakesEffectEvent } from '../api/types';
+import { carveOutLine, CarveOutNotice } from '../components/CarveOutNotice';
 import { DueLabel } from '../components/DueLabel';
 import {
   ClassifiedBy, DUTY_FUNCTIONS, DUTY_TYPES, DutyTypeBadge, FunctionChips, PenalisedThemeBadge, dutyTypeLabel, functionOptionLabel,
@@ -45,9 +46,10 @@ export function ObligationsPage() {
           <TextButton className="cell-title" onClick={() => setPick(o)}>{o.title}</TextButton>
           <div className="cell-sub">{o.plain}</div>
           {o.penalisedTheme && <div className="row-meta cell-badges"><PenalisedThemeBadge /></div>}
+          {carveOutLine(o.carveOut) && <div className="small carve-out-notice">{carveOutLine(o.carveOut)}</div>}
         </div>),
       sortValue: (o) => o.title.toLowerCase() },
-    { key: 'from', header: 'From', width: '220px', narrow: 'full', render: (o) => <span className="cell-sub">{o.documentTitle}{o.para ? ` · para ${o.para}` : ''}</span>,
+    { key: 'from', header: 'From', width: '220px', narrow: 'full', render: (o) => <span className="cell-sub">{o.documentTitle}{whereCited(o.address, o.para) ? ` · ${whereCited(o.address, o.para)}` : ''}</span>,
       sortValue: (o) => o.documentTitle },
     { key: 'due', header: 'Due', width: '180px', render: (o) => <DueLabel rule={dueRuleOf(o)} />, sortValue: (o) => dueSortKey(dueRuleOf(o)) },
     { key: 'type', header: 'Duty type', width: '130px', render: (o) => <DutyTypeBadge type={o.dutyType} />,
@@ -143,8 +145,10 @@ function ObligationPanel({ o, onClose }: { o?: Obligation; onClose: () => void }
           {chips.length > 0 && <><dt>Dates</dt><dd><ul className="date-chips" aria-label="Dates">{chips.map((c) => <li key={c.key}>{c.text}</li>)}</ul></dd></>}
           {o.penalisedTheme && <><dt>Penalties</dt><dd className="fact-line">
             <PenalisedThemeBadge /><Link to={link(`${doc}?tab=penalties`)}>See penalties on this document</Link></dd></>}
-          <dt>From</dt><dd>{o.documentTitle}{o.address ? `, ${o.address}` : o.para ? `, paragraph ${o.para}` : ''}</dd>
-          {o.applicabilityFrom && <><dt>Who it covers</dt><dd><WhoItCoversFact from={o.applicabilityFrom} documentLink={link(doc!)} /></dd></>}
+          <dt>From</dt><dd>{o.documentTitle}{whereCited(o.address, o.para) ? `, ${whereCited(o.address, o.para)}` : ''}</dd>
+          {(o.applicabilityFrom || o.carveOut) && <><dt>Who it covers</dt><dd>
+            {o.applicabilityFrom && <WhoItCoversFact from={o.applicabilityFrom} documentLink={link(doc!)} />}
+            <CarveOutNotice carveOut={o.carveOut} /></dd></>}
           {o.plain && <><dt>In plain words</dt><dd>{o.plain}</dd></>}
           {o.quote && <><dt>{quoteHeading(o.para, o.address)}</dt><dd><blockquote>{o.quote}</blockquote></dd></>}
           {o.steps.length > 0 && <><dt>Steps</dt><dd><ol>{o.steps.map((s) => <li key={s}>{s}</li>)}</ol></dd></>}

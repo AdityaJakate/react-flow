@@ -33,7 +33,7 @@ export function AiLineFields({ draft, onChange, locked = [], readOnly, withBeare
       <div className="ai-line-grid">
         <TextField label="Citation (paragraph)" value={draft.para} help={help('para') ?? "As RBI's stored text labels it, such as IV/2 or 5.1."}
                    onChange={(e) => set('para', e.target.value)} />
-        <TextField label="Clause" value={draft.address} help={help('address') ?? 'In full, such as Ch IV, 2(1)(b).'} onChange={(e) => set('address', e.target.value)} />
+        <TextField label="Clause" value={draft.address} help={help('address') ?? 'With its clause, as RBI prints it: IV/2(1)(b), 5.1 proviso or 7 Explanation 1.'} onChange={(e) => set('address', e.target.value)} />
         <SelectField label="Duty type" value={draft.dutyType} help={help('dutyType')} onChange={(e) => set('dutyType', e.target.value as DutyType)}>
           {DUTY_TYPES.map((t) => <option key={t} value={t}>{dutyTypeLabel(t)}</option>)}
         </SelectField>

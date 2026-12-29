@@ -1,7 +1,7 @@
 import { request } from './client';
 import type {
-  ApplicabilityFrom, Bearer, ClassifiedBy, DueRule, DutyChecks, DutyFunction, DutyType, GateState, RbiReturn, ReportProgress, ReportType, SourceKind,
-  SourceTag, StatusKind,
+  ApplicabilityFrom, Bearer, CarveOut, ClassifiedBy, DefinedTermRef, DueRule, DutyChecks, DutyFunction, DutyType, GateState, RbiReturn, ReportProgress, ReportType, SourceKind,
+  SourceTag, StatusKind, Successor, SuccessorKind,
 } from './types';
 
 export type EndKind = 'Withdrawn' | 'Superseded' | 'Repealed';
@@ -91,6 +91,25 @@ export const adminApi = {
   runJob: (id: string) => request<Job>(`/api/admin/jobs/${encodeURIComponent(id)}/run`, { method: 'POST' }),
   /** The pipeline, the parsing rules and the known limits, as the server's own code describes them. */
   howItWorks: () => request<HowItWorks>('/api/admin/how-it-works'),
+  /**
+   * Phase 3 (E7): an editor confirms that RBI's sentence narrows who the duty covers ("confirm"), or says it doesn't
+   * ("reject", with a note). Either way a review row records it. 404 on an older server.
+   */
+  decideCarveOut: (code: string, d: CarveOutDecision) =>
+    request<ReviewItem | undefined>(`/api/admin/obligations/${enc(code)}/carve-out`, { method: 'POST', body: JSON.stringify(d) }),
+  /** Phase 3 (E4): how each amendment's operations were applied to its parent's text. */
+  amendments: (status: AmendmentStatusFilter = 'all', amendment?: string) =>
+    request<AmendmentsPage>(`/api/admin/amendments?${new URLSearchParams({ status, ...(amendment ? { amendment } : {}) })}`),
+  /** Retry every operation of the amendment that isn't applied or applied by hand. */
+  applyAmendment: (code: string) => request<AmendmentRunResult>(`/api/admin/amendments/${enc(code)}/apply`, { method: 'POST' }),
+  /** An editor applied these operations (or every failed and pending one) by hand. `note` is required. */
+  markAmendmentManual: (code: string, note: string, ids?: number[]) =>
+    request<AmendmentRunResult>(`/api/admin/amendments/${enc(code)}/mark-manual`, { method: 'POST', body: JSON.stringify(ids ? { note, ids } : { note }) }),
+  /** Phase 3 (E6): retired duties and where they went; `state` unknown by default. */
+  successors: (state: SuccessorState = 'unknown', page = 0, size = 50) =>
+    request<SuccessorsPage>(`/api/admin/successors?state=${state}&page=${page}&size=${size}`),
+  setSuccessor: (code: string, d: SuccessorDecision) =>
+    request<SuccessorItem>(`/api/admin/successors/${enc(code)}`, { method: 'POST', body: JSON.stringify(d) }),
   /** The latest hand-check scores and the trust gate. */
   accuracy: () => request<AccuracyReport>('/api/admin/accuracy'),
   /** Starts a hand-check score run (the "golden-score" job) and returns the report as it is now. */
@@ -206,6 +225,44 @@ export type CandidatesDiff = {
 /** POST .../candidates/promote and .../discard: what was done. */
 export type CandidatesResult = { aiRunId?: number; added?: number; changed?: number; removed?: number; discarded?: number };
 
+// ---- Phase 3 (E4): amendments applied to the parent's text, as phase3-api.md ----
+
+export type AmendmentOpKind = 'substitute_words' | 'insert_words' | 'delete_words' | 'substitute_part' | 'insert_paragraph'
+  | 'insert_part' | 'delete_part' | 'unread';
+export type AmendmentOperation = {
+  kind: AmendmentOpKind | string; target?: string | null; part?: string | null;
+  oldWords?: string | null; newWords?: string | null; newNo?: string | null; newText?: string | null;
+  before?: boolean; sentence?: string | null;
+};
+export type AmendmentStatus = 'applied' | 'failed' | 'pending' | 'manual';
+export type AmendmentStatusFilter = AmendmentStatus | 'all';
+/** One operation of one amendment and what became of it. `words`: the server's plain sentence for it. */
+export type AmendmentItem = {
+  id: number; amendmentCode: string; amendmentTitle?: string; parentCode: string; parentTitle?: string;
+  index?: number; kind?: AmendmentOpKind | string; words?: string; operation?: AmendmentOperation; sentence?: string;
+  status: AmendmentStatus | string; reason?: string; effectiveOn?: string;
+  appliedAt?: string; decidedBy?: string; note?: string; updatedAt?: string;
+};
+export type AmendmentsPage = { items: AmendmentItem[]; counts?: Partial<Record<AmendmentStatus, number>> };
+export type AmendmentRunResult = {
+  amendmentCode: string; applied?: number; failed?: number; pending?: number; manual?: number; message?: string; items?: AmendmentItem[];
+};
+
+// ---- Phase 3 (E6): successors of retired duties ----
+
+export type SuccessorState = 'unknown' | 'all' | 'rules' | 'editor' | 'carried_into' | 'changed_in' | 'dropped_by_rbi';
+export type SuccessorCandidate = { code: string; title: string; documentCode?: string; documentTitle?: string; score?: number };
+export type SuccessorItem = {
+  code: string; title: string; documentCode: string; documentTitle?: string; para?: string; quote?: string;
+  cause?: 'document_ended' | 'paragraph_deleted' | string; endKind?: string;
+  successor?: Successor | null; decidedAt?: string; actor?: string;
+  candidates?: SuccessorCandidate[];
+};
+export type SuccessorsPage = { items: SuccessorItem[]; page: number; size: number; total: number; counts?: Record<string, number> };
+export type SuccessorDecision = { kind: SuccessorKind; successorCode?: string; note?: string };
+
+export type CarveOutDecision = { decision: 'confirm' | 'reject'; note?: string };
+
 export type ReturnDueRequest = { dueText: string; documentCode: string; para: string };
 
 const enc = encodeURIComponent;
@@ -285,9 +342,19 @@ export type ReviewItem = {
   /** The AI checker's latest answer on this duty and its sentence (C9). Never a label. */
   aiCheck?: AiCheck;
   retiredAt?: string; retiredReason?: 'rejected' | 'split' | 'merged'; replacedBy?: string[];
-  reopenedReason?: 'second_check_failed' | 'audit_failed' | 'batch_reopened';
+  /**
+   * Phase 3 adds rbi_text_changed (E3: a new import changed the cited text), amendment_applied (E4: an amendment did)
+   * and definition_changed (E5: a term's definition changed).
+   */
+  reopenedReason?: 'second_check_failed' | 'audit_failed' | 'batch_reopened' | 'rbi_text_changed' | 'amendment_applied' | 'definition_changed' | string;
   /** Who must do it (C3, a later server). Missing: the entity. */
   bearer?: Bearer;
+  /** Phase 3 (E5): the defined terms it depends on. */
+  terms?: DefinedTermRef[];
+  /** Phase 3 (E7): a sentence of RBI's that may narrow who it covers, waiting for an editor or confirmed. */
+  carveOut?: CarveOut | null;
+  /** Phase 3 (E6): where it went, once retired. */
+  successor?: Successor | null;
 };
 /** One document's progress in document mode: `left` still to check, `done` checked (pending second checks included). */
 export type ReviewProgress = { document: string; total: number; left: number; done: number; pendingSecondCheck?: number };

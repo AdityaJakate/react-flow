@@ -45,7 +45,7 @@ const zero = (key: string, label: string, value: number, extra: Partial<GateChec
  * The trust gate's checks: the server's own list when it sends one, else worked out from its trust numbers. Only
  * numbers the server sent are listed.
  */
-export function gateChecks(r?: AccuracyReport): GateCheck[] {
+export function gateChecks(r?: Pick<AccuracyReport, 'gate' | 'metrics'>): GateCheck[] {
   if (r?.gate?.checks?.length) return r.gate.checks;
   const m = r?.metrics;
   if (!m) return [];

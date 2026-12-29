@@ -1,3 +1,4 @@
+import { readableAddress, whereCited, whereCitedTitle } from '../../api/format';
 import { useEffect, useRef, useState, type FormEvent } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
@@ -52,8 +53,8 @@ export function AdminCompletenessPage() {
   const banner = sentences.data ? completeness(sentences.data) : undefined;
   const counts = labelCounts(items, lines.data?.progress);
   const auditWaiting = audits.data?.items.filter((a) => a.duty.documentCode === code).length;
-  const others = [...othersOf(all).map((s) => ({ key: `s-${s.id}`, where: s.address, text: s.sentence, bearer: s.bearer, code: undefined as string | undefined, tag: undefined as SourceTagT | undefined })),
-    ...duties.filter((x) => isOthersDuty(x.bearer)).map((x) => ({ key: `o-${x.code}`, where: x.address ?? x.para, text: x.title, bearer: x.bearer, code: x.code,
+  const others = [...othersOf(all).map((s) => ({ key: `s-${s.id}`, where: readableAddress(s.address), text: s.sentence, bearer: s.bearer, code: undefined as string | undefined, tag: undefined as SourceTagT | undefined })),
+    ...duties.filter((x) => isOthersDuty(x.bearer)).map((x) => ({ key: `o-${x.code}`, where: whereCitedTitle(x.address, x.para), text: x.title, bearer: x.bearer, code: x.code,
       tag: reviewSourceTag(x) }))];
 
   return (
@@ -149,7 +150,7 @@ function MissedSentence({ code, s, duties, dutiesCut }: { code: string; s: DutyS
   return (
     <li className="row missed-sentence">
       <div className="row-main stack">
-        {s.address && <p className="small muted">{s.address}</p>}
+        {s.address && <p className="small muted">{readableAddress(s.address)}</p>}
         <p>{dutyWordPieces(s.sentence).map((p, i) => (p.duty ? <strong key={i}>{p.text}</strong> : <span key={i}>{p.text}</span>))}</p>
         {settle.isError && <p className="field-error" role="alert">{verdictError(settle.error)}</p>}
         {!choice && (
@@ -216,7 +217,7 @@ function CoveredForm({ duties, cut, busy, onCancel, onSave }:
     <form className="stack" onSubmit={submit} noValidate>
       <SelectField ref={first} label="Covered by" value={picked} error={error} onChange={(e) => { setPicked(e.target.value); setError(undefined); }}>
         <option value="">Pick a duty of this document</option>
-        {duties.map((d) => <option key={d.code} value={d.code}>{d.title}{d.address ? ` (${d.address})` : d.para ? ` (para ${d.para})` : ''}</option>)}
+        {duties.map((d) => <option key={d.code} value={d.code}>{d.title}{whereCited(d.address, d.para) ? ` (${whereCited(d.address, d.para)})` : ''}</option>)}
       </SelectField>
       {duties.length === 0 && <p className="small muted">This document has no duties to pick yet. Add this sentence as a duty instead.</p>}
       {cut && <p className="small muted">Not every duty of this document is listed: at most the first {DOC_SIZE} to check and the first {DOC_SIZE} checked.</p>}
@@ -291,7 +292,7 @@ function BatchAccept({ code, items }: { code: string; items: ReviewItem[] }) {
                 return (
                   <label key={c} className="radio">
                     <input type="checkbox" checked={picked.includes(c)} disabled={!picked.includes(c) && picked.length >= max} onChange={() => toggle(c)} />
-                    <span>{x?.title ?? c}{x?.address ? <span className="small muted"> · {x.address}</span> : null}</span>
+                    <span>{x?.title ?? c}{x?.address ? <span className="small muted"> · {whereCited(x.address)}</span> : null}</span>
                   </label>
                 );
               })}

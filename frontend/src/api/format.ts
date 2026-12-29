@@ -275,3 +275,40 @@ export function dueWindowOf(iso: string | undefined, today = new Date()): DueWin
   if (n >= 31 && n <= 90) return '31-90';
   return undefined;
 }
+
+const CHAPTER_SLASH = /^([IVXLCDM]+)\s*\/\s*(.+)$/;
+const ANNEX_SLASH = /^(Annex(?:ure)?\s+[^/]+?)\s*\/\s*(.+)$/i;
+
+/**
+ * A cited address as readers see it (phase 3 clause addresses): "IV/2(1)(b)" → "Ch IV, 2(1)(b)", "Annex II/3" →
+ * "Annex II, 3". Other forms ("Ch IV, 2(1)(b)", "Para 5.1", "5.1 proviso", "7 Explanation 1") stay as they are.
+ */
+export function readableAddress(address?: string | null): string | undefined {
+  const a = address?.trim();
+  if (!a) return undefined;
+  const ch = a.match(CHAPTER_SLASH);
+  if (ch) return `Ch ${ch[1]}, ${ch[2]}`;
+  const annex = a.match(ANNEX_SLASH);
+  if (annex) return `${annex[1]}, ${annex[2]}`;
+  return a;
+}
+
+/**
+ * Where a duty is cited, in the middle of a sentence: "Ch IV, 2(1)(b)", "para 5.1 proviso", or "para 5" from the
+ * paragraph when no address is sent.
+ */
+export function whereCited(address?: string | null, para?: string | null): string | undefined {
+  const a = readableAddress(address);
+  if (a) {
+    if (/^para(graph)?\s/i.test(a)) return `para ${a.replace(/^para(graph)?\s+/i, '')}`;
+    if (/^(ch|chapter|annex)\b/i.test(a)) return a;
+    return `para ${a}`;
+  }
+  return para ? `para ${para}` : undefined;
+}
+
+/** The same at the start of a line: "Ch IV, 2(1)(b)" or "Para 5.1 proviso". */
+export function whereCitedTitle(address?: string | null, para?: string | null): string | undefined {
+  const w = whereCited(address, para);
+  return w && w.charAt(0).toUpperCase() + w.slice(1);
+}

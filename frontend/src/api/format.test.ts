@@ -1,4 +1,5 @@
-import { dueRuleOf, dueSortKey, dueText, firstPara, fmtDateTime, fmtDuration, fmtFromNow, fmtInstant, fmtTime, isDueSoon, referenceText } from './format';
+import { describe, expect, it } from 'vitest';
+import { dueRuleOf, dueSortKey, dueText, firstPara, fmtDateTime, fmtDuration, fmtFromNow, fmtInstant, fmtTime, isDueSoon, readableAddress, referenceText, whereCited, whereCitedTitle } from './format';
 import type { DueRule } from './types';
 
 const today = new Date(2026, 11, 26); // 26 Dec 2026, local time
@@ -130,5 +131,25 @@ describe('fmtDuration', () => {
     expect(fmtDuration(120_000)).toBe('2 min');
     expect(fmtDuration(3_840_000)).toBe('1 hr 4 min');
     expect(fmtDuration(7_200_000)).toBe('2 hr');
+  });
+});
+
+describe('clause addresses (phase 3)', () => {
+  it('shows a chapter or annex address in reader form and keeps the rest', () => {
+    expect(readableAddress('IV/2(1)(b)')).toBe('Ch IV, 2(1)(b)');
+    expect(readableAddress('Annex II/3')).toBe('Annex II, 3');
+    expect(readableAddress('Ch IV, 2(1)(b)')).toBe('Ch IV, 2(1)(b)');
+    expect(readableAddress('5.1 proviso')).toBe('5.1 proviso');
+    expect(readableAddress(' ')).toBeUndefined();
+  });
+  it('words where a duty is cited, from its address or its paragraph', () => {
+    expect(whereCited('IV/2(1)(b)', '2')).toBe('Ch IV, 2(1)(b)');
+    expect(whereCited('5.1 proviso')).toBe('para 5.1 proviso');
+    expect(whereCited('7 Explanation 1')).toBe('para 7 Explanation 1');
+    expect(whereCited('Para 5.2(b)')).toBe('para 5.2(b)');
+    expect(whereCited(undefined, '12')).toBe('para 12');
+    expect(whereCited(undefined, undefined)).toBeUndefined();
+    expect(whereCitedTitle('5.1 proviso')).toBe('Para 5.1 proviso');
+    expect(whereCitedTitle('IV/2(1)(b)')).toBe('Ch IV, 2(1)(b)');
   });
 });

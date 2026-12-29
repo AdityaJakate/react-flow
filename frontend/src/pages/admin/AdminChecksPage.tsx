@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { ApiError } from '../../api/client';
 import { adminApi, type AuditItem, type DutyTypeStats, type ReviewStats } from '../../api/admin';
-import { countOf, fmtInstant } from '../../api/format';
+import { countOf, fmtInstant, whereCited } from '../../api/format';
 import {
   Button, Card, DataTable, EmptyState, ErrorState, Loading, SelectField, TabPanel, Tabs, TextAreaField, notify, type Column,
 } from '../../components/ui';
@@ -71,7 +71,7 @@ function SecondChecks({ q }: { q: SecondQ }) {
             <li key={x.code} className="row">
               <div className="row-main">
                 <Link className="row-title" to={`/admin/review?ob=${encodeURIComponent(x.code)}`}>{x.title}</Link>
-                <p className="small muted">{x.documentTitle}{x.address ? ` · ${x.address}` : ''} · {x.code}</p>
+                <p className="small muted">{x.documentTitle}{x.address ? ` · ${whereCited(x.address)}` : ''} · {x.code}</p>
                 {x.secondCheck && <p className="small">{pendingText(x.secondCheck)}</p>}
               </div>
             </li>
@@ -133,7 +133,7 @@ function AuditCard({ a, left }: { a: AuditItem; left: number }) {
   return (
     <Card id={AUDIT_CARD} title={`Audit: ${a.duty.title}`} actions={<span className="small muted">{left.toLocaleString('en-IN')} waiting</span>}>
       <div className="stack">
-        <p className="small muted">{sampleText(a.sampleKind)}{a.sampledAt ? ` · sampled ${fmtInstant(a.sampledAt)}` : ''} · {a.duty.documentTitle}{a.duty.address ? ` · ${a.duty.address}` : ''}</p>
+        <p className="small muted">{sampleText(a.sampleKind)}{a.sampledAt ? ` · sampled ${fmtInstant(a.sampledAt)}` : ''} · {a.duty.documentTitle}{a.duty.address ? ` · ${whereCited(a.duty.address)}` : ''}</p>
         <TextBeside item={duty} />
         {send.isError && <p className="field-error" role="alert">{verdictError(send.error)}</p>}
         {failing ? (
