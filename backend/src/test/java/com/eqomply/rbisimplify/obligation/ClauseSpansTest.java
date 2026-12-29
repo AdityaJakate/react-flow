@@ -214,4 +214,31 @@ class ClauseSpansTest {
         String wrapped = "The NBFC shall:\n(a) report frauds to RBI and\nThe Board within 14 days;\n(b) keep records.";
         assertEquals("(a) report frauds to RBI and\nThe Board within 14 days;", text(wrapped, "(a)"), "only after a full stop");
     }
+    @Test
+    void romanListInsideClauseH() {
+        String body = "In these Directions:\n(a) a;\n(b) b;\n(c) c;\n(d) d;\n(e) e;\n(f) f;\n(g) g;\n"
+                + "(h) the following accounts, namely:\n(i) savings accounts;\n(ii) current accounts;\n(j) the last term.";
+        assertEquals("(i) savings accounts;", text(body, "(h)(i)"));
+        assertEquals("(ii) current accounts;", text(body, "(h)(ii)"));
+        assertEquals("(j) the last term.", text(body, "(j)"));
+        String letters = "In these Directions:\n(a) a;\n(b) b;\n(c) c;\n(d) d;\n(e) e;\n(f) f;\n(g) g;\n(h) h;\n(i) eye;\n(j) jay.";
+        assertEquals("(i) eye;", text(letters, "(i)"), "a letter (i) between (h) and (j) stays a letter");
+        assertNull(ClauseSpans.find(ClauseSpans.of(letters), "(h)(i)"));
+    }
+
+    @Test
+    void clausesInsertedAfterRomanOnes() {
+        String body = "The NBFC shall:\n(i) report frauds;\n(ia) report attempted frauds;\n(ii) keep records;\n(iia) keep copies;\n(iii) review them.";
+        assertEquals(List.of("(i)", "(ia)", "(ii)", "(iia)", "(iii)"), labels(body));
+        assertEquals("(i) report frauds;", text(body, "(i)"));
+        assertEquals("(iia) keep copies;", text(body, "(iia)"));
+    }
+
+    @Test
+    void aProvisoOnTheLineAfterAColonBelongsToThatClause() {
+        String body = "Banks shall:\n(a) report monthly;\n(b) keep records for eight years:\nProvided that records of closed accounts may be kept for five years.";
+        assertTrue(text(body, "(b)").startsWith("(b) keep records for eight years:"), "a clause holds its own proviso");
+        assertEquals("Provided that records of closed accounts may be kept for five years.", text(body, "(b) proviso"));
+        assertTrue(labels(body).contains("(b) proviso") && !labels(body).contains("proviso"), "not the paragraph's own proviso");
+    }
 }

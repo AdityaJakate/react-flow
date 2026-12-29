@@ -395,12 +395,23 @@ class Phase3StructureIntegrationTest {
     @Order(6)
     void whenTheSentenceGoesAConfirmedCarveOutStopsNarrowing() throws Exception {
         String clauseCode = code(CLAUSE_TITLE);
+        // A duty with an editor's own rule: confirming adds the carve-out to it, and losing the carve-out gives it back.
+        String bigCode = code("Report big frauds to RBI within 14 days");
+        String editorRule = "{\"attr\": \"layer\", \"in\": [\"Base Layer\", \"Middle Layer\"]}";
+        jdbc.update("update obligation set applicability = ?::jsonb, applicability_from = 'editor' where code = ?", editorRule, bigCode);
+        asEditor(post("/api/admin/obligations/" + bigCode + "/carve-out").contentType(MediaType.APPLICATION_JSON)
+                .content("{\"decision\":\"confirm\"}")).andExpect(status().isOk());
+        assertEquals("carve_out", jdbc.queryForObject("select applicability_from from obligation where code = ?", String.class, bigCode));
         jdbc.update("update paragraph set body = ? where document_id = ? and no = '5'", FIVE.replace("\nThis paragraph shall not apply to Base Layer NBFCs.", ""), docId);
         CarveOuts.Report r = carveOuts.scan(docId);
         assertEquals(0, r.sentences());
         assertEquals(0, jdbc.queryForObject("select count(*) from obligation_carve_out where document_id = ?", Integer.class, docId));
         assertEquals("inherited", jdbc.queryForObject("select applicability_from from obligation where code = ?", String.class, clauseCode));
         assertNotNull(obligation(register("{\"entityType\":\"NBFC\",\"layer\":\"Base Layer\"}"), clauseCode), "it covers Base Layer NBFCs again");
+        assertEquals("editor", jdbc.queryForObject("select applicability_from from obligation where code = ?", String.class, bigCode),
+                "the editor's own rule comes back as the editor's, not the document's");
+        assertEquals(json.readTree(editorRule), json.readTree(jdbc.queryForObject("select applicability::text from obligation where code = ?",
+                String.class, bigCode)));
         jdbc.update("update paragraph set body = ? where document_id = ? and no = '5'", FIVE, docId);
     }
 
@@ -449,6 +460,8 @@ class Phase3StructureIntegrationTest {
         pages.files.clear();
         importer.reread(List.of(ANNEX_DOC));
         assertFalse(pages.files.contains(A1));
+        assertFalse(pages.files.contains(A3), "a file too large is not fetched again");
+        assertTrue(pages.files.contains(A4), "a failed one is tried again");
         assertEquals(1, jdbc.queryForObject("select count(*) from chapter where document_id = ? and name = 'Annex I'", Integer.class, id));
     }
 

@@ -105,7 +105,10 @@ public class Amendments {
     }
 
     private List<Document> parents(Document a) {
-        return reader.targets(a).stream().filter(t -> "Changes".equals(t.relation())).map(AmendmentReader.Target::document).toList();
+        Map<Long, Document> byId = new LinkedHashMap<>();
+        reader.targets(a).stream().filter(t -> "Changes".equals(t.relation())).map(AmendmentReader.Target::document)
+                .forEach(d -> byId.putIfAbsent(d.id, d));
+        return List.copyOf(byId.values());
     }
 
     /** A row already recorded for an operation. */
@@ -124,7 +127,8 @@ public class Amendments {
             // An amendment with no instruction we can read: said once, when it has text of its own and a parent's text is stored.
             if (none && (a.chapters.isEmpty() || withText.isEmpty())) return new Done(Report.NONE, null);
             if (none) ops.add(AmendmentOperation.unread(""));
-            Document parent = parents.size() == 1 ? parents.get(0) : withText.size() == 1 ? withText.get(0) : null;
+            // Only one parent is ever guessed: with several, an instruction for one could match words in another's text.
+            Document parent = parents.size() == 1 ? parents.get(0) : null;
             Map<Integer, Row> rows = rows(a.id, parent == null ? null : parent.id);
             LocalDate on = effectiveOn(a, text);
             int applied = 0, failed = 0, pending = 0, already = 0, written = 0;
@@ -132,7 +136,9 @@ public class Amendments {
             for (int i = 0; i < ops.size(); i++) {
                 Row r = rows.get(i);
                 String sha = sha(ops.get(i));
-                if (r != null && (APPLIED.equals(r.status()) || MANUAL.equals(r.status())) && r.opSha().equals(sha)) continue;
+                // Applied (or applied by hand) is never applied again, even when the grammar now reads the instruction
+                // differently: applying it twice could change the text twice.
+                if (r != null && (APPLIED.equals(r.status()) || MANUAL.equals(r.status()))) continue;
                 if (r != null && FAILED.equals(r.status()) && !retryFailed && r.opSha().equals(sha)) continue;
                 toTry.put(i, ops.get(i));
             }

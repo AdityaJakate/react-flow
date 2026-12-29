@@ -22,8 +22,9 @@ import java.util.regex.Pattern;
  * <p>A marker counts when it starts a line or follows ":", ";", ",", ".", a dash, "and" or "or", and it is the first of
  * its series ("(1)", "(a)", "(i)") or the next one after a clause already open ("(c)" after "(b)"). So "(b)" cited
  * inside a sentence ("as per clause (b) above") is never taken for a clause. "(i)" is the letter after "(h)" when that
- * is open, else the first roman clause. A proviso or Explanation that starts a line or follows a full stop belongs to
- * the paragraph and closes every clause; one that follows ":" or ";" belongs to the clause it qualifies.
+ * is open and no "(ii)" comes before a "(j)", else the first roman clause. A proviso or Explanation that follows a full
+ * stop (or starts a line after one) belongs to the paragraph and closes every clause; one that follows ":" (on the same
+ * line or the next) or ";" belongs to the clause it qualifies.
  */
 public final class ClauseSpans {
     private ClauseSpans() {}
@@ -51,6 +52,8 @@ public final class ClauseSpans {
     private static final class Node {
         final Kind kind; final Series series; int value; final int start; final String label; final int depth;
         int provisos, explanations;
+        /** A lettered "(h)" holding a roman "(i)": the letter after it is then "(j)", since "(i)" was taken by the list. */
+        boolean romanInside;
         Node(Kind kind, Series series, int value, int start, String label, int depth) {
             this.kind = kind; this.series = series; this.value = value; this.start = start; this.label = label; this.depth = depth;
         }
@@ -74,10 +77,12 @@ public final class ClauseSpans {
         if (body == null || body.isBlank()) return out;
         List<Node> stack = new ArrayList<>();
         int[] rootCounts = new int[2];
-        for (Token t : tokens(body)) {
+        List<Token> tokens = tokens(body);
+        for (int ti = 0; ti < tokens.size(); ti++) {
+            Token t = tokens.get(ti);
             if (t.kind() == null) { close(body, stack, 0, t.start(), out); continue; }
             switch (t.kind()) {
-                case CLAUSE -> clause(body, t, stack, out);
+                case CLAUSE -> clause(body, romanAfterH(t, stack, tokens, ti), stack, out);
                 case PROVISO, EXPLANATION -> qualifier(body, t, stack, out, rootCounts);
             }
         }
@@ -86,13 +91,40 @@ public final class ClauseSpans {
         return out;
     }
 
+    /**
+     * "(i)" after an open "(h)" is the letter, unless a "(ii)" comes before any "(j)": then it opens a roman list inside
+     * "(h)" ("(h) the following, namely: (i) ...; (ii) ..."). Returns the token with only the reading that fits.
+     */
+    private static Token romanAfterH(Token t, List<Node> stack, List<Token> tokens, int at) {
+        Reading letter = null, roman = null;
+        for (Reading r : t.readings()) {
+            if (r.inserted() || r.value() != (r.series() == Series.LETTER || r.series() == Series.UPPER ? 9 : 1)) continue;
+            if (r.series() == Series.LETTER || r.series() == Series.UPPER) letter = r;
+            else roman = r;
+        }
+        if (letter == null || roman == null) return t;
+        final Series letterSeries = letter.series(), romanSeries = roman.series();
+        boolean hOpen = stack.stream().anyMatch(n -> n.kind == Kind.CLAUSE && n.series == letterSeries && n.value == 8);
+        if (!hOpen) return t;
+        for (int i = at + 1; i < tokens.size(); i++) {
+            Token n = tokens.get(i);
+            if (n.kind() != Kind.CLAUSE) continue;
+            for (Reading r : n.readings()) {
+                if (r.inserted()) continue;
+                if (r.series() == romanSeries && r.value() == 2) return new Token(t.start(), t.kind(), t.label(), List.of(roman), t.ownsLine());
+                if (r.series() == letterSeries && r.value() == 10) return new Token(t.start(), t.kind(), t.label(), List.of(letter), t.ownsLine());
+            }
+        }
+        return new Token(t.start(), t.kind(), t.label(), List.of(letter), t.ownsLine());
+    }
+
     private static void clause(String body, Token t, List<Node> stack, List<ClauseSpan> out) {
         for (int i = stack.size() - 1; i >= 0; i--) {
             Node n = stack.get(i);
             if (n.kind != Kind.CLAUSE) continue;
             for (Reading r : t.readings()) {
                 if (r.series() != n.series) continue;
-                boolean next = !r.inserted() && r.value() == n.value + 1;
+                boolean next = !r.inserted() && (r.value() == n.value + 1 || (n.romanInside && r.value() == n.value + 2));
                 boolean insertedAfter = r.inserted() && r.value() == n.value;
                 if (!next && !insertedAfter) continue;
                 close(body, stack, i, t.start(), out);
@@ -105,6 +137,10 @@ public final class ClauseSpans {
             if (r.inserted() || r.value() != 1) continue;
             boolean seriesOpen = stack.stream().anyMatch(n -> n.kind == Kind.CLAUSE && n.series == r.series());
             if (seriesOpen) continue;
+            if (!stack.isEmpty() && (r.series() == Series.ROMAN || r.series() == Series.UPPER_ROMAN)) {
+                Node top = stack.get(stack.size() - 1);
+                if (top.kind == Kind.CLAUSE && (top.series == Series.LETTER || top.series == Series.UPPER) && top.value == 8) top.romanInside = true;
+            }
             stack.add(new Node(Kind.CLAUSE, r.series(), 1, t.start(), join(parentLabel(stack), t.label()), stack.size()));
             return;
         }
@@ -211,6 +247,11 @@ public final class ClauseSpans {
         } else if (l.length() == 2) {
             rs.add(new Reading(letterSeries, l.charAt(0) - 'a' + 1, true));
         }
+        // "(ia)", "(iia)", "(iva)": a clause inserted after a roman one.
+        if (l.length() >= 2 && l.length() <= 5 && Character.isLetter(l.charAt(l.length() - 1)) && "ivx".indexOf(l.charAt(l.length() - 1)) < 0) {
+            int before = roman(l.substring(0, l.length() - 1));
+            if (before > 0) rs.add(new Reading(romanSeries, before, true));
+        }
         return rs;
     }
 
@@ -261,7 +302,13 @@ public final class ClauseSpans {
         while (i >= 0 && (body.charAt(i) == ' ' || body.charAt(i) == '\t' || body.charAt(i) == '\u00a0')) i--;
         if (i < 0) return true;
         char c = body.charAt(i);
-        if (c == '\n' || c == '.') return true;
+        if (c == '\n') {
+            // "(b) do y:\nProvided that ...": a proviso on its own line after a colon qualifies what the colon ends.
+            int j = i;
+            while (j >= 0 && Character.isWhitespace(body.charAt(j))) j--;
+            return j >= 0 && body.charAt(j) == ':' ? Boolean.FALSE : Boolean.TRUE;
+        }
+        if (c == '.') return true;
         if (c == ':' || c == ';' || c == '-' || c == '\u2013' || c == '\u2014' || c == ',') return false;
         return null;
     }
@@ -353,9 +400,9 @@ public final class ClauseSpans {
                     List.of(
                             "A paragraph's clauses are read from RBI's own markers: \"(1)\", \"(a)\", \"(i)\", \"a)\" or \"ii.\" at the start of a line, provisos (\"Provided that\", \"Provided further that\") and Explanations (\"Explanation 1:\").",
                             "A marker counts only when it starts a line or follows a colon, semicolon, comma, full stop, dash, \"and\" or \"or\", and is the first of its series or the next one after a clause already open. A marker that follows \"clause\", \"paragraph\" or the like is a citation, not a clause.",
-                            "\"(i)\" is the letter after \"(h)\" when \"(h)\" is open, else the first roman clause; \"(v)\" and \"(x)\" the same. Inserted clauses such as \"(ba)\" and \"(1A)\" follow the clause they were put after.",
+                            "\"(i)\" is the letter after \"(h)\" when \"(h)\" is open, unless a \"(ii)\" comes before any \"(j)\": then it starts a roman list inside \"(h)\". Otherwise \"(i)\" is the first roman clause; \"(v)\" and \"(x)\" are read the same way. Inserted clauses such as \"(ba)\", \"(ia)\" and \"(1A)\" follow the clause they were put after.",
                             "A clause runs to the next clause of its own series or of a series above it, or to the end of the clause it sits in. A line of ordinary words starting with a capital after a clause that ended with a full stop is the paragraph's own text again, so it ends every clause.",
-                            "A proviso or Explanation that starts a line or follows a full stop belongs to the paragraph and ends every clause; one that follows a colon or semicolon belongs to the clause before it. The second is \"second proviso\".",
+                            "A proviso or Explanation that follows a full stop, or starts a line after one, belongs to the paragraph and ends every clause; one that follows a colon (on the same line or the next) or a semicolon belongs to the clause before it. The second is \"second proviso\".",
                             "Addresses add the clause: \"Ch IV, 2(1)(b)\", \"Para 5.1 proviso\", \"Para 7 Explanation 1\". A duty's clause is the one its citation names when that clause is in the paragraph, else the innermost clause that holds its whole quoted sentence, else none.",
                             "The clause's place is kept as offsets into the paragraph's text, like the quote's, so it can be shown and checked against the same text."),
                     List.of(

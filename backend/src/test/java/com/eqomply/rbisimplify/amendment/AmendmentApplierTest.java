@@ -187,4 +187,42 @@ class AmendmentApplierTest {
         assertEquals(Status.APPLIED, o.results().get(0).status());
         assertTrue(o.changed().get("c2/5.2").contains("(b) to its Board within two weeks"));
     }
+    // ---------- review fixes: whole words only, and no guessing between repeats ----------
+
+    static Text figures() {
+        return new Text("Return Directions (TEST DATA)", ON, List.of(
+                new Para("c1/3", "c1", "Chapter I", 0, "3", null, "The return shall be filed within 15 days, and a nil return within 5 days. Staff often file late.", 0),
+                new Para("c1/4", "c1", "Chapter I", 0, "4", null, "The Board shall review the returns. The Board shall record its review.", 1)), false);
+    }
+
+    @Test
+    void oldWordsAreMatchedAsWholeWordsOnly() {
+        Outcome o = apply(figures(), "In paragraph 3, for the figure “5”, the figure “7” shall be substituted.");
+        assertEquals(Status.APPLIED, o.results().get(0).status());
+        assertEquals("The return shall be filed within 15 days, and a nil return within 7 days. Staff often file late.", o.changed().get("c1/3"));
+        Outcome inWord = apply(figures(), "In paragraph 3, for the word “ten”, the word “seven” shall be substituted.");
+        assertEquals(Status.FAILED, inWord.results().get(0).status(), "'ten' is only inside 'often'");
+        assertTrue(inWord.changed().isEmpty());
+    }
+
+    @Test
+    void wordsThatStandTwiceNeedWhereverTheyOccur() {
+        Outcome twice = apply(figures(), "In paragraph 4, for the words “The Board”, the words “The Audit Committee” shall be substituted.");
+        assertEquals(Status.FAILED, twice.results().get(0).status());
+        assertTrue(twice.results().get(0).reason().contains("more than once"), twice.results().get(0).reason());
+        assertTrue(twice.changed().isEmpty());
+        Outcome everywhere = apply(figures(),
+                "In paragraph 4, for the words “The Board” wherever they occur, the words “The Audit Committee” shall be substituted.");
+        assertEquals(Status.APPLIED, everywhere.results().get(0).status());
+        assertEquals("The Audit Committee shall review the returns. The Audit Committee shall record its review.", everywhere.changed().get("c1/4"));
+        Outcome insert = apply(figures(), "In paragraph 4, after the words “The Board”, the words “of Directors” shall be inserted.");
+        assertEquals(Status.FAILED, insert.results().get(0).status(), "which of the two isn't said");
+    }
+
+    @Test
+    void anAnnexParagraphNotInTheTextFailsInsteadOfChangingTheMainText() {
+        Outcome o = apply("In paragraph 8 of Annex I, for the words “every year”, the words “every quarter” shall be substituted.");
+        assertEquals(Status.FAILED, o.results().get(0).status());
+        assertTrue(o.changed().isEmpty(), "para 8 of the main text is left alone");
+    }
 }

@@ -51,6 +51,10 @@ create table obligation_carve_out (
   decided_by      varchar(100),
   decided_at      timestamptz,
   note            text,
+  -- At confirm: the rule the duty had before (an editor's, or its document's), so that a carve-out that is turned down
+  -- or that RBI removes gives the duty back exactly what it had; base_from 'editor' or 'inherited'.
+  base_rule       jsonb,
+  base_from       varchar(10)  check (base_from in ('editor', 'inherited')),
   found_at        timestamptz  not null default now()
 );
 create index obligation_carve_out_document_idx on obligation_carve_out (document_id);

@@ -68,6 +68,26 @@ deletion and an insertion. Following duties by paragraph number may check (not c
 paragraph in another chapter. Duties of other documents that quote a changed paragraph are checked by the morning trust
 check, not here.
 
+## Safeguards added in review (29 December 2026)
+
+A wrong change to RBI's words is worse than a failed one, so the grammar and the applier now refuse to guess:
+
+- Old words are matched as whole words: "ten" is never found inside "often", nor "5" inside "15".
+- Old words that stand more than once in the paragraph (or the named part) are changed at every place only when the
+  amendment says "wherever they occur" (or "at both places"); otherwise the operation fails. An insert next to words
+  that stand twice fails too.
+- "Paragraph 2 of Annex I" is the annex's paragraph 2, never the main text's; a paragraph of a Part, Section,
+  Schedule, Form or Table is recorded as unread.
+- The paragraph named by one sentence is carried to the instructions after it only within the same numbered item, and
+  never to words changed "wherever they occur in these Directions".
+- An amendment with several parents is never applied to one of them by guess: it fails with "can't tell which".
+- An operation once applied (or applied by hand) is never applied again, even if the grammar later reads it otherwise.
+- A duty is retired for a deleted paragraph only when none of the paragraphs it cites is still in the text (the "2"
+  of another chapter, for instance); otherwise it is followed as a changed one. Re-placing its sentence keeps an
+  address the editor set.
+- Version addresses are numbered within the document's chapter code, so two chapters stored with the same code can't
+  break V67's backfill on the unique index of open versions.
+
 ## When to revisit
 
 When clause addresses (E1) store clause spans: `ClauseLocator` should use them. When editors mark many operations

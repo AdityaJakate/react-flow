@@ -137,8 +137,10 @@ public class CarveOuts implements AiSimplifyService.AfterReading {
         List<CarveOutRules.Found> found = index.isEmpty() ? List.of() : CarveOutRules.find(index, v);
         Map<String, CarveOutRules.Found> byDuty = new LinkedHashMap<>();
         List<Obligation> live = obligations.findByDocumentOrderBySortOrder(d).stream().filter(o -> !o.retired()).toList();
+        Map<String, List<ParagraphIndex.Para>> cited = new HashMap<>();
+        if (!found.isEmpty()) for (Obligation o : live) cited.put(o.code, cited(o, index));
         for (CarveOutRules.Found f : found) {
-            for (Obligation o : live) if (!byDuty.containsKey(o.code) && governs(f, o, index)) byDuty.put(o.code, f);
+            for (Obligation o : live) if (!byDuty.containsKey(o.code) && governs(f, o, cited.get(o.code))) byDuty.put(o.code, f);
         }
         Map<String, Row> rows = new HashMap<>();
         jdbc.query("select obligation_code, sentence_sha, state from obligation_carve_out where document_id = ?",
@@ -154,7 +156,8 @@ public class CarveOuts implements AiSimplifyService.AfterReading {
                     values (?, ?, ?, ?, ?, ?, ?::jsonb, ?::jsonb, 'proposed', now())
                     on conflict (obligation_code) do update set document_id = excluded.document_id, kind = excluded.kind,
                       address = excluded.address, sentence = excluded.sentence, sentence_sha = excluded.sentence_sha, names = excluded.names,
-                      rule = excluded.rule, state = 'proposed', decided_by = null, decided_at = null, note = null, found_at = now()""",
+                      rule = excluded.rule, state = 'proposed', decided_by = null, decided_at = null, note = null, base_rule = null,
+                      base_from = null, found_at = now()""",
                     e.getKey(), documentId, f.kind().value, cut(f.address(), 80), f.sentence(), f.sentenceSha(), write(names(f)), write(f.rule()));
             proposed++;
         }
@@ -171,12 +174,21 @@ public class CarveOuts implements AiSimplifyService.AfterReading {
 
     /** Whether the narrowing sentence governs this duty: by the paragraph it cites, and for a clause or sentence, where its quote sits. */
     static boolean governs(CarveOutRules.Found f, Obligation o, ParagraphIndex index) {
+        return governs(f, o, cited(o, index));
+    }
+
+    /** The stored paragraphs a duty cites: its quote's paragraph and its citation's parts. */
+    static List<ParagraphIndex.Para> cited(Obligation o, ParagraphIndex index) {
         List<ParagraphIndex.Para> cited = new ArrayList<>();
         for (String part : List.of(Objects.toString(o.quotePara, ""), Objects.toString(o.para, ""))) {
             if (part.isBlank()) continue;
             for (ParagraphIndex.Resolution r : index.resolveAll(part)) if (r.status() == ParagraphIndex.Status.FOUND) cited.addAll(r.paragraphs());
         }
-        if (cited.stream().noneMatch(f.targets()::contains)) return false;
+        return cited;
+    }
+
+    static boolean governs(CarveOutRules.Found f, Obligation o, List<ParagraphIndex.Para> cited) {
+        if (cited == null || cited.stream().noneMatch(f.targets()::contains)) return false;
         if (f.scope() == CarveOutRules.Scope.PARAGRAPH || f.scope() == CarveOutRules.Scope.CHAPTER) return true;
         // A clause or a sentence: only a duty whose quote is placed in that paragraph's text, inside it.
         if (!Obligation.ANCHOR_PARAGRAPH.equals(o.quoteAnchor) || o.quoteStart == null || o.quoteEnd == null || o.quoteSourceSha == null) return false;
@@ -196,8 +208,7 @@ public class CarveOuts implements AiSimplifyService.AfterReading {
         Obligation o = obligations.findByCode(code).orElse(null);
         if (o == null || o.applicabilityFrom != ApplicabilityFrom.CARVE_OUT) return;
         String before = text(o.applicability);
-        o.applicability = d.applicability == null ? null : d.applicability.deepCopy();
-        o.applicabilityFrom = ApplicabilityFrom.INHERITED;
+        restoreBase(o, d);
         changeLog.changed(o, d, ACTOR, Map.of("applicability", new FieldChange(before, text(o.applicability))));
         ObjectNode detail = json.createObjectNode().put("title", o.title).put("document", d.code).put("why", why);
         audit.save(AuditLog.of(ACTOR, "carve_out_withdrawn", "obligation", code, detail));
@@ -234,13 +245,15 @@ public class CarveOuts implements AiSimplifyService.AfterReading {
         String before = text(o.applicability);
         if (confirm) {
             JsonNode carve = read((String) rows.get(0).get("rule"));
-            JsonNode base = o.applicabilityFrom == ApplicabilityFrom.EDITOR ? o.applicability
-                    : o.document.applicability == null ? null : o.document.applicability;
+            boolean editors = o.applicabilityFrom == ApplicabilityFrom.EDITOR;
+            JsonNode base = editors ? o.applicability : o.document.applicability == null ? null : o.document.applicability;
+            // The rule the duty had is kept with the carve-out, so turning it down later gives exactly that back.
+            jdbc.update("update obligation_carve_out set base_rule = ?::jsonb, base_from = ? where obligation_code = ?",
+                    base == null || base.isNull() ? null : base.toString(), editors ? "editor" : "inherited", code);
             o.applicability = combine(base, carve);
             o.applicabilityFrom = ApplicabilityFrom.CARVE_OUT;
         } else if (CONFIRMED.equals(state) && o.applicabilityFrom == ApplicabilityFrom.CARVE_OUT) {
-            o.applicability = o.document.applicability == null ? null : o.document.applicability.deepCopy();
-            o.applicabilityFrom = ApplicabilityFrom.INHERITED;
+            restoreBase(o, o.document);
         }
         jdbc.update("update obligation_carve_out set state = ?, decided_by = ?, decided_at = now(), note = ? where obligation_code = ?",
                 confirm ? CONFIRMED : REJECTED, actor, note, code);
@@ -253,6 +266,23 @@ public class CarveOuts implements AiSimplifyService.AfterReading {
         if (note != null) detail.put("note", note);
         audit.save(AuditLog.of(actor, confirm ? "carve_out_confirm" : "carve_out_reject", "obligation", code, detail));
         obligations.flush();
+    }
+
+    /**
+     * A confirmed carve-out no longer narrows the duty: it gets back the rule it had when the carve-out was confirmed, an
+     * editor's rule as the editor's, else its document's rule as it stands now.
+     */
+    private void restoreBase(Obligation o, Document d) {
+        var rows = jdbc.queryForList("select base_rule::text base_rule, base_from from obligation_carve_out where obligation_code = ?", o.code);
+        boolean editors = !rows.isEmpty() && "editor".equals(rows.get(0).get("base_from"));
+        if (editors) {
+            String base = (String) rows.get(0).get("base_rule");
+            o.applicability = base == null ? null : read(base);
+            o.applicabilityFrom = ApplicabilityFrom.EDITOR;
+        } else {
+            o.applicability = d.applicability == null ? null : d.applicability.deepCopy();
+            o.applicabilityFrom = ApplicabilityFrom.INHERITED;
+        }
     }
 
     /** "all" of the duty's present rule and the carve-out's; the carve-out's alone when the present rule covers everyone. */

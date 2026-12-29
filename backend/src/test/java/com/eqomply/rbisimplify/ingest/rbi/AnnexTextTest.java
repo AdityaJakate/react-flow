@@ -72,11 +72,25 @@ class AnnexTextTest {
 
     @Test
     void filesOverTheCapAreNotRead() throws Exception {
-        byte[] small = new byte[100];
-        assertEquals(100, RbiPageFetcher.capped(new java.io.ByteArrayInputStream(small), -1, 100).length);
-        assertThrows(RbiPageFetcher.TooLarge.class, () -> RbiPageFetcher.capped(new java.io.ByteArrayInputStream(new byte[101]), -1, 100),
-                "no length given: read one byte past the cap and stop");
-        assertThrows(RbiPageFetcher.TooLarge.class, () -> RbiPageFetcher.capped(new java.io.ByteArrayInputStream(small), 11L * 1024 * 1024,
-                AnnexPdfs.MAX_BYTES), "a declared length over 10 MB is refused before reading");
+        assertEquals(100, body(-1, 100, 100).length, "exactly the cap is read");
+        Exception over = assertThrows(java.util.concurrent.ExecutionException.class, () -> body(-1, 100, 101), "no length given: stops one byte past the cap");
+        assertInstanceOf(RbiPageFetcher.TooLarge.class, over.getCause());
+        Exception declared = assertThrows(java.util.concurrent.ExecutionException.class, () -> body(11L * 1024 * 1024, AnnexPdfs.MAX_BYTES, 10),
+                "a declared length over 10 MB is refused before reading");
+        assertInstanceOf(RbiPageFetcher.TooLarge.class, declared.getCause());
+    }
+
+    /** {@code bytes} bytes pushed through the capped body in chunks of 30, as the HTTP client would. */
+    private static byte[] body(long declared, long cap, int bytes) throws Exception {
+        RbiPageFetcher.CappedBody b = new RbiPageFetcher.CappedBody(declared, cap);
+        boolean[] cancelled = {false};
+        b.onSubscribe(new java.util.concurrent.Flow.Subscription() {
+            @Override public void request(long n) {}
+            @Override public void cancel() { cancelled[0] = true; }
+        });
+        for (int sent = 0; sent < bytes && !cancelled[0]; sent += 30)
+            b.onNext(java.util.List.of(java.nio.ByteBuffer.wrap(new byte[Math.min(30, bytes - sent)])));
+        if (!cancelled[0]) b.onComplete();
+        return b.getBody().toCompletableFuture().get();
     }
 }

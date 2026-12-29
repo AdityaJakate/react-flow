@@ -91,7 +91,7 @@ public class DefinedTerms implements AiSimplifyService.AfterReading {
         return r == null ? Report.NONE : r;
     }
 
-    private record Stored(long id, String term, String sha, String address) {}
+    private record Stored(long id, String term, String sha, String address, String body) {}
 
     private Report refreshNow(long documentId, String cause) {
         List<DefinitionParser.Source> sources = new ArrayList<>();
@@ -108,8 +108,14 @@ public class DefinedTerms implements AiSimplifyService.AfterReading {
         List<DefinitionParser.Definition> defs = DefinitionParser.parse(sources);
 
         Map<String, Stored> stored = new LinkedHashMap<>();
-        jdbc.query("select id, term, body_sha, address from defined_term where document_id = ?",
-                rs -> { stored.put(rs.getString(2), new Stored(rs.getLong(1), rs.getString(2), rs.getString(3), rs.getString(4))); }, documentId);
+        jdbc.query("select id, term, body_sha, address, body from defined_term where document_id = ?",
+                rs -> { stored.put(rs.getString(2), new Stored(rs.getLong(1), rs.getString(2), rs.getString(3), rs.getString(4), rs.getString(5))); },
+                documentId);
+        // On a reading that no text change caused, a definition whose stored words still stand in RBI's text was only cut
+        // differently by the parser: it is updated, and no duty is sent back for it.
+        List<String> texts = sources.stream().map(DefinitionParser.Source::body).filter(Objects::nonNull).toList();
+        java.util.function.Predicate<Stored> wordsStillThere = st -> cause == null && st.body() != null
+                && texts.stream().anyMatch(t -> QuoteSpan.find(t, st.body()) != null);
 
         int added = 0;
         Map<Long, String> changed = new LinkedHashMap<>();
@@ -128,19 +134,21 @@ public class DefinedTerms implements AiSimplifyService.AfterReading {
             } else if (!was.sha().equals(d.sha())) {
                 jdbc.update("update defined_term set address = ?, para = ?, clause = ?, body = ?, body_sha = ?, changed_at = now() where id = ?",
                         address, cut(d.no(), 60), cut(d.clause(), 60), d.text(), d.sha(), was.id());
-                changed.put(was.id(), "The definition of \"" + term + "\"" + (address == null ? "" : " (" + address + ")") + " changed");
+                if (!wordsStillThere.test(was))
+                    changed.put(was.id(), "The definition of \"" + term + "\"" + (address == null ? "" : " (" + address + ")") + " changed");
             } else if (!Objects.equals(was.address(), address)) {
                 jdbc.update("update defined_term set address = ?, para = ?, clause = ? where id = ?", address, cut(d.no(), 60),
                         cut(d.clause(), 60), was.id());
             }
         }
         Map<Long, String> removed = new LinkedHashMap<>();
-        for (Stored s : stored.values()) {
-            if (!seen.contains(s.term())) removed.put(s.id(), "The definition of \"" + s.term() + "\"" + (s.address() == null ? "" : " (" + s.address() + ")")
-                    + " is no longer in RBI's text");
-        }
         Map<Long, String> sendBack = new LinkedHashMap<>(changed);
-        sendBack.putAll(removed);
+        for (Stored s : stored.values()) {
+            if (seen.contains(s.term())) continue;
+            removed.put(s.id(), "The definition of \"" + s.term() + "\"" + (s.address() == null ? "" : " (" + s.address() + ")")
+                    + " is no longer in RBI's text");
+            if (!wordsStillThere.test(s)) sendBack.put(s.id(), removed.get(s.id()));
+        }
         int reopened = sendBack.isEmpty() ? 0 : reopen(sendBack, cause);
         if (!removed.isEmpty()) named.update("delete from defined_term where id in (:ids)", new MapSqlParameterSource("ids", removed.keySet()));
 
@@ -198,6 +206,7 @@ public class DefinedTerms implements AiSimplifyService.AfterReading {
         String by = cause != null && cause.startsWith("amendment:") ? " (amendment " + cause.substring("amendment:".length()) + ")"
                 : "import".equals(cause) ? " (a new reading of RBI's page)" : "";
         int n = 0;
+        Map<Long, ParagraphIndex> indexes = new HashMap<>();
         for (var e : notesByCode.entrySet()) {
             Obligation o = obligations.findByCode(e.getKey()).orElse(null);
             if (o == null || o.retired()) continue;
@@ -207,7 +216,8 @@ public class DefinedTerms implements AiSimplifyService.AfterReading {
             o.reopenedReason = Obligation.REOPENED_DEFINITION_CHANGED;
             audits.cancelOpen(o.code);
             String note = String.join("; ", new LinkedHashSet<>(e.getValue())) + by + ", so the duty needs checking against it.";
-            recorder.record(o, ParagraphIndex.of(o.document), Verdict.REOPEN, Obligation.REOPENED_DEFINITION_CHANGED,
+            ParagraphIndex index = indexes.computeIfAbsent(o.document.id, k -> ParagraphIndex.of(o.document));
+            recorder.record(o, index, Verdict.REOPEN, Obligation.REOPENED_DEFINITION_CHANGED,
                     note.length() > 1000 ? note.substring(0, 1000) : note, actor, Map.of(), List.of(), null);
             changeLog.reviewed(o, actor, false);
             n++;

@@ -61,6 +61,22 @@ links. Carve-outs: ranges ("paragraphs 5 to 7") and other wordings ("except", "o
 groups are read as any of them, which the editor checks before confirming. Annexes: scanned PDFs give no text, tables
 come out as lines. A confirmed carve-out stays until its sentence changes, even if the document's rule changes.
 
+## Safeguards added in review (29 December 2026)
+
+- Clauses: "(i)" after an open "(h)" starts a roman list inside "(h)" when a "(ii)" comes before any "(j)" (and "(j)"
+  then follows "(h)"); "(ia)", "(iia)" are clauses inserted after roman ones; a proviso on the line after a clause that
+  ends with a colon belongs to that clause.
+- Definitions: on a reading no text change caused (the daily job, an AI reading), a definition whose stored words still
+  stand in RBI's text was only read differently by the parser, so it is updated without sending duties back. A parser
+  change can't reopen thousands of checked duties.
+- Carve-outs: confirming keeps the rule the duty had (an editor's or its document's) in `obligation_carve_out.base_rule`
+  / `base_from`; a carve-out turned down after confirming, or that RBI's text drops, gives exactly that back, so an
+  editor's own rule is never replaced by the document's.
+- Annex PDFs: the download streams into a capped buffer and stops the moment it passes 10 MB, whether or not a length
+  was declared; each request (body included) has 90 seconds; at most three redirects, each checked against RBI's hosts
+  before it is followed. PDFBox keeps at most 32 MB of decoded streams in memory (the rest in a temporary file) and
+  reads at most 300 pages. An annex that was too large or had no text is not fetched again.
+
 ## When to revisit
 
 When editors turn down many proposals of one wording, tighten that rule. When the golden set's clause accuracy is

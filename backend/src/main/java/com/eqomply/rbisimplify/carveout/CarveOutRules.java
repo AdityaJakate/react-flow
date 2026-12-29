@@ -344,7 +344,7 @@ public final class CarveOutRules {
                             "\"This paragraph\" governs the duties of its own paragraph; \"this clause\" those whose sentence is in that clause; \"this chapter\" those of its chapter; \"paragraph X\" those citing X; a \"Notwithstanding\" sentence only the duty that sentence sets.",
                             "\"Shall apply only to\" (or \"... to X only\") covers only those named; \"shall not apply to\" covers everyone the document covers but those named. Several named are any of them.",
                             "Nothing changes who a duty covers until an editor confirms the carve-out on the review screen; until then readers see \"Who it covers may be narrower: see para X\". Confirming adds the carve-out to the duty's rule (its rule is then \"carve_out\"), turning it down keeps the duty as it was; either is a row in the duty's history.",
-                            "When the sentence changes or goes, its carve-out is proposed again; one an editor confirmed stops narrowing the duty until an editor confirms it again."),
+                            "When the sentence changes or goes, its carve-out is proposed again; one an editor confirmed stops narrowing the duty until an editor confirms it again. A carve-out that stops narrowing, or that an editor turns down after confirming it, gives the duty back the rule it had before: an editor's own rule stays the editor's."),
                     List.of(
                             "A range such as \"paragraphs 5 to 7\" is not read.",
                             "Several groups named together are read as any of them, though RBI may mean both (\"Upper Layer HFCs\"); the editor checks the names before confirming.",

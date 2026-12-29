@@ -77,7 +77,8 @@ public class DutyTextFollowUp {
                 if (!deletedKeys.containsKey(k)) anyLeft = true;
             }
             if (hit == null) continue;
-            if (!anyLeft && !cited.isEmpty()) {
+            // Retired only when no paragraph it cites is still stored: a deleted "2" of one chapter is not the "2" of another.
+            if (!anyLeft && !cited.isEmpty() && !citesStoredParagraph(o, index)) {
                 ParagraphVersions.Synced del = deletedKeys.get(cited.get(0));
                 retire(o, d, del, now);
                 retired.add(new Retired(o.code, del.change().on(), del.cause()));
@@ -89,14 +90,14 @@ public class DutyTextFollowUp {
             if (sentence != null) {
                 QuoteAnchor.Anchor a = QuoteAnchor.anchor(text.texts(), o.para, o.quote, null, o.title, o.plain);
                 if (a.outcome() == QuoteAnchor.Outcome.PARAGRAPH && VersionTimeline.sameText(a.sentence(), sentence)) {
-                    o.applyAnchor(a, now);
+                    applyKeepingLocks(o, a, now);
                     if (!Obligation.SOURCE_AI.equals(o.source)) o.quoteVerified = true;
                     ObligationChecks.refresh(o, text, !index.isEmpty(), index.numbersRepeatAcrossChapters(), now);
                     reanchored++;
                     continue;
                 }
                 // The sentence is gone or reads otherwise: its placing no longer holds.
-                o.applyAnchor(new QuoteAnchor.Anchor(QuoteAnchor.Outcome.NOT_FOUND, null, null, null, null, null, null), now);
+                applyKeepingLocks(o, new QuoteAnchor.Anchor(QuoteAnchor.Outcome.NOT_FOUND, null, null, null, null, null, null), now);
                 o.quoteVerified = false;
                 ObligationChecks.refresh(o, text, !index.isEmpty(), index.numbersRepeatAcrossChapters(), now);
             }
@@ -105,6 +106,26 @@ public class DutyTextFollowUp {
         }
         obligations.flush();
         return new Report(reanchored, reopened, unchecked, retired);
+    }
+
+    /** Places the quote again, keeping an address the editor set (only RBI's text moved, not the editor's reading of it). */
+    private static void applyKeepingLocks(Obligation o, QuoteAnchor.Anchor a, Instant now) {
+        String address = o.address;
+        o.applyAnchor(a, now);
+        if (o.locked(LockedFields.ADDRESS) || o.locked(LockedFields.PARA)) o.address = address;
+    }
+
+    /** True when a paragraph the duty cites (its citation or its quote's paragraph) is still among the stored ones. */
+    static boolean citesStoredParagraph(Obligation o, ParagraphIndex index) {
+        List<String> parts = new ArrayList<>();
+        if (o.quotePara != null) parts.add(o.quotePara);
+        if (o.para != null) parts.addAll(Arrays.asList(o.para.split("[,;]| and ")));
+        for (String p : parts) {
+            if (p.isBlank()) continue;
+            ParagraphIndex.Status st = index.resolve(p.strip()).status();
+            if (st == ParagraphIndex.Status.FOUND || st == ParagraphIndex.Status.AMBIGUOUS) return true;
+        }
+        return false;
     }
 
     /** A checked duty (or one waiting for a second check) back to "to check", with a review row; false when it wasn't checked. */
@@ -176,7 +197,8 @@ public class DutyTextFollowUp {
                             "A duty whose sentence is gone or reads otherwise (a proviso added to it counts) goes back to \"to check\"; a checked one gets a review row saying RBI's text or an amendment changed it.",
                             "A checked duty with no sentence of its own that cites a changed paragraph goes back to \"to check\" too, because the check covered the old text.",
                             "An AI duty's label drops to AI draft, and an editor's line is shown unchecked until an editor checks it again; the editor's own words stay locked.",
-                            "A duty whose every cited paragraph was deleted is retired from the day the deletion takes effect, and where it went is worked out."),
+                            "A duty whose every cited paragraph was deleted (and none of them is still in the text, in another chapter for instance) is retired from the day the deletion takes effect, and where it went is worked out.",
+                            "When the duty's sentence is placed again, an address the editor set is kept."),
                     List.of(
                             "Duties are matched to changed paragraphs by paragraph number, so a duty citing a number used in another chapter is checked too (and keeps its check when its sentence is still there).",
                             "Only the changed document's own duties are followed; a duty of another document quoting this one is checked by the morning trust check."));

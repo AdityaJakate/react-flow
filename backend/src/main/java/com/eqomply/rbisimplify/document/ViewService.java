@@ -157,8 +157,9 @@ public class ViewService {
         }
         ComparisonView cmp = comparisons.findByDocument(d).map(c -> new ComparisonView(c.oldLabel, c.newLabel, c.line,
                 c.rows.stream().map(r -> new ComparisonRowView(r.para, r.kind, r.oldText, r.newText, r.note)).toList())).orElse(null);
-        List<StoredVersion> versions = paragraphVersions.of(d.id);
         boolean textAsOn = asOn != null && !asOn.equals(today);
+        // Today's view shows the stored paragraphs' own text, so only the versions' dates are read, not their words again.
+        List<StoredVersion> versions = textAsOn ? paragraphVersions.of(d.id) : paragraphVersions.headers(d.id);
         Map<Long, List<ParagraphNotice>> noticesById = notices.of(d, status);
         Map<String, String> amendmentTitles = amendmentTitles(versions);
         AsOnText text = textAsOn ? chaptersAsOn(d, versions, noticesById, asOn, amendmentTitles)

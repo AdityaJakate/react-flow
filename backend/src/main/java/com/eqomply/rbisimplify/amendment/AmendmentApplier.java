@@ -167,9 +167,10 @@ public final class AmendmentApplier {
         String where = "para " + op.target() + (pl.part() == null ? "" : ", " + pl.part());
         String next = switch (op.kind()) {
             case SUBSTITUTE_WORDS -> {
+                onlyOnceUnlessEverywhere(region, op, where);
                 String replaced = replaceAll(region, op.oldWords(), op.newWords());
                 if (replaced == null) {
-                    boolean newThere = op.newWords() != null && QuoteSpan.find(region, op.newWords()) != null;
+                    boolean newThere = op.newWords() != null && findWhole(region, op.newWords(), 0) != null;
                     // Only RBI's text read after the day shows the change was made; otherwise the old words may be mistyped.
                     if (newThere && text.readAfter())
                         throw new Already("RBI's text read after this took effect already reads '" + cut(op.newWords()) + "' in " + where
@@ -185,15 +186,19 @@ public final class AmendmentApplier {
                         throw new Already("RBI's text already ends with '" + cut(op.newWords()) + "' in " + where + ", so no new version was written.");
                     yield joinWords(region, op.newWords());
                 }
-                QuoteSpan at = QuoteSpan.find(region, op.oldWords());
+                QuoteSpan at = findWhole(region, op.oldWords(), 0);
                 if (at == null) throw new Fail("The words '" + cut(op.oldWords()) + "' are not in " + where + " as it stood on " + on + ".");
+                if (findWhole(region, op.oldWords(), at.end()) != null)
+                    throw new Fail("The words '" + cut(op.oldWords()) + "' stand more than once in " + where
+                            + ", and the amendment doesn't say after which; nothing was changed.");
                 String already = op.before() ? op.newWords() + " " + op.oldWords() : op.oldWords() + " " + op.newWords();
-                if (QuoteSpan.find(region, already) != null)
+                if (findWhole(region, already, 0) != null)
                     throw new Already("RBI's text already reads '" + cut(already) + "' in " + where + ", so no new version was written.");
                 yield op.before() ? region.substring(0, at.start()) + spaced(op.newWords(), region.substring(at.start()))
                         : region.substring(0, at.end()) + spacedAfter(region.substring(0, at.end()), op.newWords()) + region.substring(at.end());
             }
             case DELETE_WORDS -> {
+                onlyOnceUnlessEverywhere(region, op, where);
                 String removed = replaceAll(region, op.oldWords(), "");
                 if (removed == null) throw new Fail("The words '" + cut(op.oldWords()) + "' are not in " + where + " as it stood on " + on + ".");
                 yield removed.replaceAll(" {2,}", " ").replaceAll(" ([,;.])", "$1");
@@ -255,20 +260,59 @@ public final class AmendmentApplier {
         return List.of(pl.para().address());
     }
 
-    /** Every place {@code oldWords} stands in {@code region} replaced by {@code newWords}; null when it stands nowhere. */
+    /**
+     * Every place {@code oldWords} stands in {@code region} as whole words replaced by {@code newWords}; null when it
+     * stands nowhere. "ten" is not found in "often", nor "5" in "15".
+     */
     static String replaceAll(String region, String oldWords, String newWords) {
         if (oldWords == null || oldWords.isBlank()) return null;
         StringBuilder out = new StringBuilder();
-        String rest = region;
+        int from = 0;
         boolean any = false;
         for (int guard = 0; guard < 100; guard++) {
-            QuoteSpan s = QuoteSpan.find(rest, oldWords);
+            QuoteSpan s = findWhole(region, oldWords, from);
             if (s == null) break;
             any = true;
-            out.append(rest, 0, s.start()).append(newWords == null ? "" : newWords);
-            rest = rest.substring(s.end());
+            out.append(region, from, s.start()).append(newWords == null ? "" : newWords);
+            from = s.end();
         }
-        return any ? out.append(rest).toString() : null;
+        return any ? out.append(region, from, region.length()).toString() : null;
+    }
+
+    /** RBI's words for a change at every place the old words stand: "wherever they occur", "at both places". */
+    private static final Pattern EVERYWHERE = Pattern.compile(
+            "\\b(?:wherever\\s+(?:they|it|the\\s+same)\\s+(?:occurs?|appears?)|at\\s+(?:both|all)\\s+(?:the\\s+)?places|at\\s+each\\s+place|throughout)\\b",
+            Pattern.CASE_INSENSITIVE);
+
+    /**
+     * Old words that stand more than once in the region are changed at every place only when RBI says so ("wherever
+     * they occur"); otherwise the amendment doesn't say which, and the operation fails.
+     */
+    private static void onlyOnceUnlessEverywhere(String region, AmendmentOperation op, String where) {
+        QuoteSpan first = findWhole(region, op.oldWords(), 0);
+        if (first == null || findWhole(region, op.oldWords(), first.end()) == null) return;
+        if (op.sentence() != null && EVERYWHERE.matcher(AmendmentGrammar.withoutQuotes(op.sentence())).find()) return;
+        throw new Fail("The words '" + cut(op.oldWords()) + "' stand more than once in " + where
+                + ", and the amendment doesn't say which (nor \"wherever they occur\"); nothing was changed.");
+    }
+
+    /**
+     * The first place at or after {@code from} where {@code words} stand in {@code region} as whole words (ignoring
+     * spacing, quote marks and dash kinds): a match that starts or ends inside a word or a number doesn't count.
+     */
+    static QuoteSpan findWhole(String region, String words, int from) {
+        if (region == null || words == null) return null;
+        int at = Math.max(0, from);
+        while (at <= region.length()) {
+            QuoteSpan s = QuoteSpan.find(region.substring(at), words);
+            if (s == null) return null;
+            int st = at + s.start(), en = at + s.end();
+            boolean startOk = st == 0 || !Character.isLetterOrDigit(region.charAt(st - 1)) || !Character.isLetterOrDigit(region.charAt(st));
+            boolean endOk = en >= region.length() || !Character.isLetterOrDigit(region.charAt(en)) || !Character.isLetterOrDigit(region.charAt(en - 1));
+            if (startOk && endOk) return new QuoteSpan(st, en);
+            at = st + 1;
+        }
+        return null;
     }
 
     /** The new text without its own number ("7. Every NBFC …" for para 7 gives "Every NBFC …"). */
@@ -338,7 +382,7 @@ public final class AmendmentApplier {
                     List.of(
                             "The parent's text is taken as it stood on the day the amendment takes effect: its commencement sentence, else its own effective date, else its issue date.",
                             "Operations are applied in the amendment's order, each to the text the ones before it left.",
-                            "Old words are found word for word, ignoring only spacing, quote marks and dash kinds, and every place they stand in the paragraph (or the named part) is changed.",
+                            "Old words are found word for word as whole words (\"ten\" is not in \"often\", nor \"5\" in \"15\"), ignoring only spacing, quote marks and dash kinds. When they stand more than once in the paragraph (or the named part), every place is changed only if the amendment says \"wherever they occur\" or the like; otherwise it fails, since it doesn't say which.",
                             "A part is found by its marker at the start of a line or after a colon, semicolon or dash, and runs to the next clause of the same series, or to a proviso or Explanation that starts a line.",
                             "An operation whose paragraph, part or old words aren't there changes nothing and is recorded as failed, with the reason.",
                             "When the paragraph or part already reads exactly as the new text, or RBI's text read after that day already has the new words (or no longer has the paragraph to delete), it is recorded as applied and nothing is written.",
@@ -346,7 +390,7 @@ public final class AmendmentApplier {
                     List.of(
                             "A part is found by its marker only: a clause written without one, or a list RBI numbered in an unusual way, fails.",
                             "When a paragraph number is used in more than one chapter and the amendment doesn't say which, it fails.",
-                            "Old words that stand in more than one place are all changed, as RBI's \"for the words\" usually means."));
+                            "Old words that stand in more than one place with no \"wherever they occur\" fail and are left to an editor (Applied by hand), even where RBI meant every place."));
         }
     }
 }

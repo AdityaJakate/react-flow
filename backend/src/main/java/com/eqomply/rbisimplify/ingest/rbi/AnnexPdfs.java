@@ -64,7 +64,11 @@ public class AnnexPdfs {
         boolean first = true;
         for (AnnexText.Link link : links) {
             String was = done.get(link.url());
-            if (LOADED.equals(was) || IN_PAGE.equals(was) || NOT_ALLOWED.equals(was)) { skipped++; continue; }
+            // Read, in the page, not RBI's, too large or scanned: fetching the same address again would give the same.
+            if (LOADED.equals(was) || IN_PAGE.equals(was) || NOT_ALLOWED.equals(was) || TOO_LARGE.equals(was) || NO_TEXT.equals(was)) {
+                skipped++;
+                continue;
+            }
             if (inPage != null && inPage.contains(link.label().toLowerCase(Locale.ROOT))) {
                 record(documentId, link, IN_PAGE, null, null, null, null, null);
                 skipped++;

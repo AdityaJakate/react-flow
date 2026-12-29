@@ -276,4 +276,42 @@ class AmendmentGrammarTest {
         assertEquals("Insert para 8A after para 8.", only("After paragraph 8, the following paragraph 8A shall be inserted: “8A. Text.”").words());
         assertEquals("In para 6, proviso: delete the proviso.", only("In paragraph 6, the proviso shall be deleted.").words());
     }
+    // ---------- review fixes: never act on a paragraph the instruction doesn't name ----------
+
+    @Test
+    void anAnnexParagraphIsNeverTheMainTextsParagraph() {
+        AmendmentOperation op = only("In paragraph 2 of Annex I, for the words “every year”, the words “every quarter” shall be substituted.");
+        assertEquals("Annex I/2", op.target());
+        assertEquals("Appendix A/4", only("In paragraph 4 of Appendix A, the words “in duplicate” shall be deleted.").target());
+    }
+
+    @Test
+    void aParagraphOfAPartOrScheduleIsNotGuessed() {
+        assertEquals(Kind.UNREAD, only("In paragraph 3 of Part B, for the words “ten days”, the words “seven days” shall be substituted.").kind());
+        List<AmendmentOperation> list = AmendmentGrammar.parse("""
+                In paragraph 3 of Schedule II, -
+                (a) for the words “ten days”, the words “seven days” shall be substituted;
+                (b) the words “in writing” shall be deleted.""");
+        assertEquals(List.of(Kind.UNREAD, Kind.UNREAD), list.stream().map(AmendmentOperation::kind).toList());
+    }
+
+    @Test
+    void aNewNumberedItemStartsAfresh() {
+        List<AmendmentOperation> ops = AmendmentGrammar.parse("""
+                2. In paragraph 5, for the words “fifteen days”, the words “seven days” shall be substituted.
+                3. For the words “the Board”, the words “the Audit Committee” shall be substituted.""");
+        assertEquals(2, ops.size());
+        assertEquals("5", ops.get(0).target());
+        assertNull(ops.get(1).target(), "item 3 names no paragraph, and item 2's isn't carried over");
+    }
+
+    @Test
+    void wordsChangedAcrossTheDirectionsNameNoOneParagraph() {
+        List<AmendmentOperation> ops = AmendmentGrammar.parse("""
+                In paragraph 4, the words “in writing” shall be deleted.
+                For the words “Chief Compliance Officer” wherever they occur in these Directions, the words “Chief Risk Officer” shall be substituted.""");
+        assertEquals(2, ops.size());
+        assertEquals("4", ops.get(0).target());
+        assertNull(ops.get(1).target());
+    }
 }

@@ -51,6 +51,9 @@ select p.document_id, p.id,
   from paragraph p
   join chapter c on c.id = p.chapter_id
   join document d on d.id = p.document_id
-  join (select id, row_number() over (partition by chapter_id, lower(coalesce(nullif(btrim(no), ''), '#p' || sort_order))
-                                      order by sort_order, id) as nth
-          from paragraph) n on n.id = p.id;
+  -- Numbered within the document's chapter code (not the chapter row), so that two chapters stored with the same code
+  -- can never give two open versions the same address (which the unique index above would refuse).
+  join (select p2.id, row_number() over (partition by p2.document_id, c2.code,
+                                                      lower(coalesce(nullif(btrim(p2.no), ''), '#p' || p2.sort_order))
+                                         order by c2.sort_order, c2.id, p2.sort_order, p2.id) as nth
+          from paragraph p2 join chapter c2 on c2.id = p2.chapter_id) n on n.id = p.id;

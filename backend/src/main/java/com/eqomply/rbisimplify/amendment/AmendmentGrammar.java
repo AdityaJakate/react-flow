@@ -143,7 +143,18 @@ public final class AmendmentGrammar {
     private static final int CI = Pattern.CASE_INSENSITIVE;
     static final String NUM = "\\d{1,3}[A-Za-z]{0,3}(?:\\.\\d{1,3}[A-Za-z]{0,2})*(?:\\s?\\([0-9A-Za-z]{1,5}\\))*";
     /** "paragraph 5.2", "para 3(b)", "paragraph 2 of Chapter IV". */
-    private static final Pattern REF = Pattern.compile("\\bpara(?:graph)?s?\\.?\\s*(" + NUM + ")(?:\\s+of\\s+chapter\\s+([IVXLC]+[A-Z]?|\\d{1,2}))?", CI);
+    private static final Pattern REF = Pattern.compile("\\bpara(?:graph)?s?\\.?\\s*(" + NUM + ")(?:\\s+of\\s+chapter\\s+([IVXLC]+[A-Z]?|\\d{1,2}))?"
+            + "(?:\\s+of\\s+(?:the\\s+)?(annex(?:ure)?|appendix)\\s*[-\u2013\u2014]?\\s*([IVXLC]+|\\d{1,2}|[A-Z])\\b)?", CI);
+    /** "paragraph 3 of Part B", "of Schedule II": a place inside the parent the grammar can't name, so it isn't guessed. */
+    private static final Pattern UNNAMED_PLACE = Pattern.compile("^\\s*,?\\s+of\\s+(?:the\\s+)?(?:part|section|schedule|form|table|sub-section)\\b", CI);
+    /** "wherever they occur in the Directions": a change across the whole parent, which no one paragraph stands for. */
+    private static final Pattern WHOLE_PARENT = Pattern.compile(
+            "\\b(?:wherever\\s+(?:they|it)\\s+(?:occurs?|appears?)|throughout)\\b.{0,40}?\\b(?:these|this|the|said)\\s+(?:said\\s+)?(?:master\\s+)?(?:directions?|circulars?|notifications?|guidelines)\\b"
+                    + "|\\bthroughout\\s+the\\s+(?:master\\s+)?(?:directions?|circular|notification)\\b", CI);
+    /** The paragraph named by "paragraph 3 of Part B" and the like, which the grammar doesn't place: its operations are unread. */
+    private static final String UNNAMED = "\u0000unnamed";
+    /** "3. In paragraph ...": a new numbered item of the amendment, which starts afresh (no paragraph carried over). */
+    private static final Pattern NEW_ITEM = Pattern.compile("^\\s*\\d{1,3}[A-Z]?\\.(?!\\d)\\s");
     /** "paragraphs 9 and 10", "paragraphs 9, 10 and 12", "paragraphs 9 to 11". */
     private static final Pattern REF_LIST = Pattern.compile("\\bpara(?:graph)?s\\.?\\s*(" + NUM + "(?:\\s*(?:,|and|to|&)\\s*" + NUM + ")+)", CI);
     private static final String PART_NOUN = "(?:sub-clause|clause|sub-paragraph|sub-para|item|sub-item)";
@@ -197,10 +208,12 @@ public final class AmendmentGrammar {
         List<AmendmentOperation> out = new ArrayList<>();
         String context = null;
         for (int u = 0; u < units.size(); u++) {
+            if (NEW_ITEM.matcher(units.get(u)).find()) context = null;
             String unit = squash(LEADING_NUMBER.matcher(units.get(u)).replaceFirst(""));
             String sentence = restore(unit, quotes);
             Matcher ref = REF.matcher(unit);
             String own = ref.find() ? target(ref) : null;
+            if (own != null && UNNAMED_PLACE.matcher(unit.substring(ref.end())).find()) own = UNNAMED;
             boolean changes = SUBST.matcher(unit).find() || INSERT.matcher(unit).find() || DELETE.matcher(unit).find()
                     || READ_AS.matcher(unit).find();
             if (!changes) {
@@ -213,7 +226,15 @@ public final class AmendmentGrammar {
                 // The new text follows without quotes: the next units, up to the next instruction.
                 while (u + 1 < units.size() && !instruction(units.get(u + 1))) following.add(restore(squash(units.get(++u)), quotes));
             }
-            List<AmendmentOperation> ops = read(unit, sentence, quotes, own != null ? own : context, following);
+            // "wherever they occur in the Directions" changes every paragraph: no paragraph named before stands for it.
+            String target = own != null ? own : WHOLE_PARENT.matcher(unit).find() ? null : context;
+            if (UNNAMED.equals(target)) {
+                // "In paragraph 3 of Part B, ...": not a paragraph the parent's numbers name, so nothing is guessed.
+                out.add(AmendmentOperation.unread(sentence));
+                if (own != null) context = own;
+                continue;
+            }
+            List<AmendmentOperation> ops = read(unit, sentence, quotes, target, following);
             if (ops.isEmpty()) out.add(AmendmentOperation.unread(sentence));
             out.addAll(ops);
             if (own != null) context = own;
@@ -373,6 +394,11 @@ public final class AmendmentGrammar {
 
     private static String target(Matcher ref) {
         String no = ref.group(1).replace(" ", "");
+        if (ref.group(3) != null) {
+            // "paragraph 2 of Annex I": the annex's own paragraph, never the main text's paragraph 2.
+            String word = ref.group(3).toLowerCase(Locale.ROOT).startsWith("appendix") ? "Appendix" : "Annex";
+            return word + " " + ref.group(4).toUpperCase(Locale.ROOT) + "/" + no;
+        }
         return ref.group(2) == null ? no : "Ch " + ref.group(2).toUpperCase(Locale.ROOT) + " " + no;
     }
 
@@ -436,7 +462,8 @@ public final class AmendmentGrammar {
                             "The text is cut into instructions at full stops, semicolons, line breaks and list items such as (i) or (a).",
                             "Words: \"for the words 'A', the words 'B' shall be substituted\", \"the words 'A' shall be replaced by 'B'\", \"after the words 'A', the words 'B' shall be inserted\", \"the words 'A' shall be deleted\" or omitted.",
                             "Paragraphs and parts: \"paragraph X shall be substituted by the following\", \"after paragraph X, the following paragraph XA shall be inserted\", \"paragraph X shall be deleted\" or omitted, and the same for clauses, sub-clauses, sub-paragraphs, provisos and Explanations.",
-                            "An instruction that names no paragraph acts on the paragraph the sentence before it named (\"In paragraph 5, - (a) ...; (b) ...\").",
+                            "An instruction that names no paragraph acts on the paragraph the sentence before it named (\"In paragraph 5, - (a) ...; (b) ...\"), but never across a new numbered item of the amendment, and never when it changes words \"wherever they occur in the Directions\" (that fails, since no one paragraph stands for it).",
+                            "\"Paragraph 2 of Annex I\" is the annex's paragraph 2, never the main text's. A paragraph of a Part, Section, Schedule, Form or Table is not guessed: the instruction is recorded as unread.",
                             "New text is the quoted text after \"the following\" or \"namely\"; with no quotes, the lines after it up to the next instruction.",
                             "A sentence that says text is substituted, inserted, deleted, renumbered or amended in a way these rules don't read is kept as an instruction that couldn't be read, and it fails."),
                     List.of(

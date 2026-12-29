@@ -30,10 +30,10 @@ public class ParagraphVersions {
                      coalesce(d.issued_on, d.effective_on, d.created_at::date, current_date) as valid_from,
                      case when d.text_status = 'Loaded' then 'import' else 'editor' end as made_by,
                      left(c.code || '/' || coalesce(nullif(btrim(p.no), ''), '#p' || p.sort_order)
-                          || case when row_number() over (partition by p.chapter_id,
-                                       lower(coalesce(nullif(btrim(p.no), ''), '#p' || p.sort_order)) order by p.sort_order, p.id) > 1
-                                  then '#' || row_number() over (partition by p.chapter_id,
-                                       lower(coalesce(nullif(btrim(p.no), ''), '#p' || p.sort_order)) order by p.sort_order, p.id)
+                          || case when row_number() over (partition by p.document_id, c.code,
+                                       lower(coalesce(nullif(btrim(p.no), ''), '#p' || p.sort_order)) order by c.sort_order, c.id, p.sort_order, p.id) > 1
+                                  then '#' || row_number() over (partition by p.document_id, c.code,
+                                       lower(coalesce(nullif(btrim(p.no), ''), '#p' || p.sort_order)) order by c.sort_order, c.id, p.sort_order, p.id)
                                   else '' end, 120) as address
                 from paragraph p join chapter c on c.id = p.chapter_id join document d on d.id = p.document_id
                where (?::bigint is null or p.document_id = ?::bigint))
@@ -70,6 +70,16 @@ public class ParagraphVersions {
     /** Every version of the document, in reading order (chapter, place, start). */
     public List<StoredVersion> of(long documentId) {
         return jdbc.query("select " + COLUMNS + " from paragraph_version where document_id = ? order by chapter_sort, sort_order, valid_from, id",
+                ParagraphVersions::row, documentId);
+    }
+
+    /**
+     * Every version of the document without its text (body null): who made each and when, for today's view, which
+     * shows the stored paragraphs' own text and needs only the dates.
+     */
+    public List<StoredVersion> headers(long documentId) {
+        return jdbc.query("select " + COLUMNS.replace("body, ", "null as body, ")
+                        + " from paragraph_version where document_id = ? order by chapter_sort, sort_order, valid_from, id",
                 ParagraphVersions::row, documentId);
     }
 
