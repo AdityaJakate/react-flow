@@ -134,4 +134,48 @@ class GoldenScorerTest {
         assertEquals(1, r.documents().get(0).fragments());
         assertEquals(1, r.documents().get(0).matched(), "every piece is in the quote, in order");
     }
+
+    @Test
+    void theCheckerCatchRateCountsGoldMismatchesTheRulesMissed() {
+        GoldenFile f = file(true, List.of(
+                gold("g1", "5", POLICY, "Have a Board-approved fraud risk policy", null),
+                gold("g3", "8", REPORT, "Report frauds to RBI within 14 days", null)), List.of(new NotDuty("II", "6", POWER, "RBI's own power")));
+        List<StoredDuty> register = List.of(
+                // Cites the wrong paragraph: a mismatch the rules didn't flag; the checker doubted it.
+                new StoredDuty("ai-1", "7", "Have a Board-approved fraud policy", "Have one.", POLICY, POLICY, null, false, "partly"),
+                // A labelled non-duty the rules didn't flag; the checker said it supports it.
+                new StoredDuty("ai-2", "6", "Give RBI information", "RBI may ask.", POWER, POWER, null, false, "supports"),
+                // A mismatch the rules flagged themselves: not counted.
+                new StoredDuty("ai-3", "9", "Report frauds within 14 days", "Report.", REPORT, REPORT, null, true, null));
+        GoldenScorer.Result r = GoldenScorer.score(List.of(f), java.util.Map.of("md-1", "Fraud Directions"), java.util.Map.of("md-1", register));
+        GoldenScorer.CheckerScore c = r.checker();
+        assertEquals(2, c.rulesMissed());
+        assertEquals(2, c.checkedByChecker());
+        assertEquals(1, c.checkerFlagged());
+        assertEquals(50.0, c.catchRate());
+        assertEquals(Boolean.TRUE, c.kept(), "at least 30%");
+
+        GoldenScorer.Result none = GoldenScorer.score(List.of(f), java.util.Map.of("md-1", "Fraud Directions"), java.util.Map.of("md-1", List.of(
+                new StoredDuty("ai-1", "7", "Have a Board-approved fraud policy", "Have one.", POLICY, POLICY, null))));
+        assertNull(none.checker().catchRate(), "no checker answers: no rate");
+        assertNull(none.checker().kept());
+    }
+
+    @Test
+    void clauseAccuracyIsAMeasureOfItsOwnBesideParagraphCitations() {
+        GoldDuty withClause = new GoldDuty("g1", "II", "5", "(2)(a)", POLICY, "Have a Board-approved fraud risk policy", "entity", null,
+                "policy", List.of(), List.of("shall"), "normal");
+        GoldDuty other = new GoldDuty("g2", "II", "5", "(3)", REVIEW, "Review the fraud policy every three years", "entity", null,
+                "process", List.of(), List.of("shall"), "normal");
+        GoldDuty noClause = gold("g3", "8", REPORT, "Report frauds to RBI within 14 days", null);
+        GoldenFile f = file(true, List.of(withClause, other, noClause), List.of());
+        List<StoredDuty> register = List.of(
+                new StoredDuty("ai-1", "5", "Have a Board-approved fraud risk policy", "Have one.", POLICY, POLICY, null, false, null, "(2)(a)"),
+                new StoredDuty("ai-2", "5", "Review the fraud policy every three years", "Review it.", REVIEW, REVIEW, null, false, null, null),
+                new StoredDuty("ai-3", "8", "Report frauds to RBI within 14 days", "Report.", REPORT, REPORT, null, false, null, "(1)"));
+        GoldenScorer.Scores s = GoldenScorer.score(List.of(f), Map.of("md-1", "t"), Map.of("md-1", register)).overall();
+        assertEquals(100.0, s.citationAccuracy(), "every pair cites the right paragraph");
+        assertEquals(50.0, s.clauseAccuracy(), "of the two gold duties naming a clause, ai-2 names none");
+        assertTrue(s.byName().containsKey("clauseAccuracy"));
+    }
 }

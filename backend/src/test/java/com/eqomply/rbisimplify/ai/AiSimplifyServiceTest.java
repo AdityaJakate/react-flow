@@ -232,7 +232,7 @@ class AiSimplifyServiceTest {
         var classification = mock(com.eqomply.rbisimplify.obligation.ClassificationBackfill.class);
         when(documents.findIdsToSimplify(any())).thenReturn(List.of(1L));
         when(tx.execute(any(org.springframework.transaction.support.TransactionCallback.class)))
-                .thenReturn("the prompt", new AiSimplifyService.StoreReport("Done", 0, 0, java.util.Map.of()));
+                .thenReturn(new ChapterReading.Plan("the prompt", null, List.of()), new AiSimplifyService.StoreReport("Done", 0, 0, java.util.Map.of()));
         when(simplifier.simplify(anyString(), anyString())).thenReturn(new Simplifier.Answer(null, "Done", "m", 1, 1));
         var s = new AiSimplifyService(documents, null, simplifier, new AiProperties(), tx, null, classification);
 

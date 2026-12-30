@@ -74,6 +74,17 @@ public final class MeaningWords {
             "\\b(?:shall|should|must|may)\\s+not\\s+(?:be\\s+)?(?:less|lower|fewer|below|more|higher|greater|above|exceed)", Pattern.CASE_INSENSITIVE);
 
     /**
+     * The directions a plain line gives (MUST_NOT, FLOOR, CEILING, NOTWITHSTANDING, CONDITION, ONLY, MUST, MAY), read
+     * with the plain-line words: for telling whether an editor's change changes a meaning word.
+     */
+    public static Set<String> directions(String line) {
+        if (line == null || line.isBlank()) return Set.of();
+        Set<String> out = new TreeSet<>();
+        for (Direction d : Direction.values()) if (d.plain.matcher(line).find()) out.add(d.name());
+        return out;
+    }
+
+    /**
      * @param rbiSentence the quoted sentence, with its proviso; null or blank gives NO_SOURCE
      * @param aiLine      the duty's title and plain line together
      */

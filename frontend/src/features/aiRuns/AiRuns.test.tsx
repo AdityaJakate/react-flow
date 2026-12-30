@@ -67,7 +67,31 @@ it('lists AI runs newest first with date, job, model, prompt version, outcome, k
   expect(third).toHaveTextContent('The AI service did not answer.');
 });
 
+it('shows a document read chapter by chapter as one run, its chapter calls under it on request', async () => {
+  vi.spyOn(adminApi, 'aiRuns').mockResolvedValue([
+    { id: 12, job: 'ai-simplify-chapter', chunk: 'Chapter IV', parentRunId: 10, startedAt: '2026-12-27T04:02:00Z', outcome: 'Done', dutiesKept: 25, capHit: true },
+    { id: 11, job: 'ai-simplify-chapter', chunk: 'Preliminary', parentRunId: 10, startedAt: '2026-12-27T04:01:00Z', outcome: 'Done', dutiesKept: 3 },
+    { id: 10, job: 'ai-simplify', promptVersion: '9', startedAt: '2026-12-27T04:00:00Z', outcome: 'Done', dutiesKept: 28, capHit: true },
+    { id: 9, job: 'ai-simplify-chapter', chunk: 'Chapter II', parentRunId: 4, startedAt: '2026-12-20T04:00:00Z', outcome: 'Failed' },
+  ]);
+  renderPage(<AiRunsCard code="kyc" />);
+  const table = await screen.findByRole('table', { name: 'AI runs on this document, newest first' });
+  // The document run, then a chapter call whose document run isn't listed; never the listed run's calls as runs.
+  let rows = within(table).getAllByRole('row').slice(1);
+  expect(rows).toHaveLength(2);
+  expect(rows[0]).toHaveTextContent('Read by chapter: 2 calls');
+  expect(rows[0]).toHaveTextContent('Hit the 25-duty limit in a chapter');
+  expect(rows[1]).toHaveTextContent('Chapter II');
+  const toggle = within(rows[0]).getByRole('button', { name: 'Show the calls' });
+  expect(toggle).toHaveAttribute('aria-expanded', 'false');
+  fireEvent.click(toggle);
+  rows = within(table).getAllByRole('row').slice(1);
+  expect(rows.map((r) => r.querySelector('td:nth-child(2)')?.firstChild?.textContent)).toEqual(['ai-simplify', 'Preliminary', 'Chapter IV', 'Chapter call: Chapter II']);
+  expect(within(rows[0]).getByRole('button', { name: 'Hide the calls' })).toHaveAttribute('aria-expanded', 'true');
+});
+
 it("says so when the server doesn't keep AI runs", async () => {
+
   vi.spyOn(adminApi, 'aiRuns').mockRejectedValue(new ApiError(404, 'Not found'));
   renderPage(<AiRunsCard code="kyc" />);
   expect(await screen.findByText("This server doesn't keep AI runs yet.")).toBeInTheDocument();

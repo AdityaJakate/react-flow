@@ -79,6 +79,14 @@ public class Obligation {
     @Column(name = "quote_source_sha") public String quoteSourceSha;
     @Column(name = "quote_anchor") public String quoteAnchor;
     @Column(name = "anchored_at") public Instant anchoredAt;
+    /**
+     * The clause of paragraph {@link #quotePara} the quote sits in ({@link ClauseSpans}): its label as RBI prints it
+     * ("(1)(b)", "proviso", "Explanation 1") and its offsets into the same stored text as {@link #quoteStart}. Null when
+     * the quote is in the paragraph's own words or isn't placed in RBI's text.
+     */
+    @Column(name = "clause_label") public String clauseLabel;
+    @Column(name = "clause_start") public Integer clauseStart;
+    @Column(name = "clause_end") public Integer clauseEnd;
     /** The citation fits paragraphs in more than one chapter. */
     @Column(name = "citation_ambiguous") public boolean citationAmbiguous;
     /** An older AI quote in a document whose numbers repeat across chapters: hidden until the re-anchor job places it. */
@@ -91,8 +99,66 @@ public class Obligation {
     @JdbcTypeCode(SqlTypes.JSON) @Column(name = "check_problems") public List<String> checkProblems = new ArrayList<>();
     @Column(name = "checked_at") public Instant checkedAt;
 
+    /** Fields an editor changed ({@link LockedFields}): a later AI reading never overwrites them. */
+    @JdbcTypeCode(SqlTypes.JSON) @Column(name = "locked_fields") public List<String> lockedFields = new ArrayList<>();
+    /** The AI's own title and citation from its last reading, matched against its next reading when an editor changed them. */
+    @Column(name = "ai_title") public String aiTitle;
+    @Column(name = "ai_para") public String aiPara;
+    /**
+     * Why it was retired: "rejected", "split" or "merged" (an editor), "amended" (an amendment deleted its paragraph);
+     * null when an AI reading or a document's end did.
+     */
+    @Column(name = "retired_reason") public String retiredReason;
+    /** The codes that replace a split or merged duty. */
+    @JdbcTypeCode(SqlTypes.JSON) @Column(name = "replaced_by") public List<String> replacedBy = new ArrayList<>();
+    /**
+     * Why a checked duty went back to the queue: second_check_failed, audit_failed, batch_reopened, rbi_text_changed,
+     * amendment_applied or definition_changed.
+     */
+    @Column(name = "reopened_reason") public String reopenedReason;
+
+    /** "pending" while a second editor has to check the last verdict ({@link #secondCheckReason} says which kind). */
+    @Column(name = "second_check") public String secondCheck;
+    @Column(name = "second_check_reason") public String secondCheckReason;
+    /** Who made the verdict that waits, and when: the second check must be someone else. */
+    @Column(name = "second_check_from") public String secondCheckFrom;
+    @Column(name = "second_check_at") public Instant secondCheckAt;
+
+    /**
+     * Who RBI's sentence makes do it ({@link BearerRules}): entity, rbi, customer, auditor or other_body. Only the
+     * entity's duties are in the register; {@link #bearerFrom} says who set it (rules, ai, editor; null before it was read).
+     */
+    public String bearer = BearerRules.ENTITY;
+    @Column(name = "bearer_from") public String bearerFrom;
+
+    /** The three dates ({@link InForceDates}): the document's issue date, when the duty applies from, and its first due date. */
+    @Column(name = "issued_on") public LocalDate issuedOn;
+    @Column(name = "in_force_from") public LocalDate inForceFrom;
+    @Column(name = "first_due_on") public LocalDate firstDueOn;
+
+    /** The AI checker's latest answer: supports, partly or does_not_support; null when never asked. */
+    @Column(name = "ai_check") public String aiCheck;
+    @Column(name = "ai_check_at") public Instant aiCheckAt;
+
+    public static final String SECOND_CHECK_PENDING = "pending";
+    public static final String RETIRED_REJECTED = "rejected", RETIRED_SPLIT = "split", RETIRED_MERGED = "merged";
+    /** Retired because an amendment deleted its paragraph ({@code retiredAt} is when that was applied here). */
+    public static final String RETIRED_AMENDED = "amended";
+    /** Why a checked duty went back when RBI's text changed: a new reading of RBI's page, or an amendment. */
+    public static final String REOPENED_RBI_TEXT_CHANGED = "rbi_text_changed", REOPENED_AMENDMENT_APPLIED = "amendment_applied";
+    /** Why a checked duty went back when RBI changed the definition of a term it uses (E5). */
+    public static final String REOPENED_DEFINITION_CHANGED = "definition_changed";
+
+    /** True for the reasons RBI's text changing gives. */
+    public static boolean textChangedReason(String reopenedReason) {
+        return REOPENED_RBI_TEXT_CHANGED.equals(reopenedReason) || REOPENED_AMENDMENT_APPLIED.equals(reopenedReason);
+    }
+    public static final String AI_CHECK_SUPPORTS = "supports", AI_CHECK_PARTLY = "partly", AI_CHECK_DOES_NOT_SUPPORT = "does_not_support";
+
     /** Column sizes of address and quote_para (V52). */
     public static final int ADDRESS_MAX = 80, QUOTE_PARA_MAX = 60;
+    /** Column size of clause_label (V71). */
+    public static final int CLAUSE_LABEL_MAX = 60;
 
     static String cut(String s, int max) {
         return s == null || s.length() <= max ? s : s.substring(0, max);
@@ -116,13 +182,44 @@ public class Obligation {
         dueOn = r.dueOn(); effectiveFrom = r.effectiveFrom(); referenceDate = r.referenceDate(); dueText = r.text(); duePara = r.para();
     }
 
+    /** Marks it checked by {@code by}, or back to "to check"; going back also ends any wait for a second check. */
     public void markReviewed(boolean reviewed, String by, Instant at) {
         reviewState = reviewed ? ReviewState.REVIEWED : ReviewState.UNCHECKED;
         reviewedBy = reviewed ? by : null;
         reviewedAt = reviewed ? at : null;
+        if (!reviewed) clearSecondCheck();
+    }
+
+    public boolean secondCheckPending() { return SECOND_CHECK_PENDING.equals(secondCheck); }
+
+    /** Waits for another editor than {@code from} to check the verdict of kind {@code reason}. */
+    public void awaitSecondCheck(String reason, String from, Instant at) {
+        secondCheck = SECOND_CHECK_PENDING; secondCheckReason = reason; secondCheckFrom = from; secondCheckAt = at;
+    }
+
+    public void clearSecondCheck() {
+        secondCheck = null; secondCheckReason = null; secondCheckFrom = null; secondCheckAt = null;
+    }
+
+    /** True when an editor changed this field ({@link LockedFields} names). */
+    public boolean locked(String field) { return lockedFields != null && lockedFields.contains(field); }
+
+    /** The AI checker said its sentence doesn't fully support it. */
+    public boolean aiCheckerDoubts() {
+        return AI_CHECK_PARTLY.equals(aiCheck) || AI_CHECK_DOES_NOT_SUPPORT.equals(aiCheck);
     }
 
     public boolean retired() { return retiredAt != null; }
+
+    /** The regulated entity must do it, so it is in the register; another bearer's duty is kept but left out. */
+    public boolean entityDuty() { return bearer == null || BearerRules.ENTITY.equals(bearer); }
+
+    /**
+     * In the entity's register: the entity's duty, or one whose verdict waits for a second check. An editor's change of
+     * who must do it waits for another editor, so the duty stays in the register (labelled) until that check passes, as
+     * a high-risk reject does.
+     */
+    public boolean inEntityRegister() { return entityDuty() || secondCheckPending(); }
 
     /** The automatic checks as last worked out. */
     public DutyChecks checks() {
@@ -135,9 +232,12 @@ public class Obligation {
         checkDueRead = c.dueRead(); checkProblems = new ArrayList<>(c.problems()); checkedAt = at;
     }
 
-    /** Passed every automatic check and nothing holds its quote back. */
+    /**
+     * Passed every automatic check and nothing holds its quote back. The AI checker can only lower this: a "partly" or
+     * "does not support" answer makes it an AI draft again.
+     */
     public boolean autoChecked() {
-        return checks().allPassed() && !awaitingReanchor && !citationAmbiguous;
+        return checks().allPassed() && !awaitingReanchor && !citationAmbiguous && !aiCheckerDoubts();
     }
 
     /**
@@ -157,6 +257,7 @@ public class Obligation {
         if (a.address() != null) address = cut(a.address(), ADDRESS_MAX);
         if (!a.placed()) {
             quoteStart = null; quoteEnd = null; quotePara = null; quoteSourceSha = null; quoteAnchor = null;
+            clearClause();
             return;
         }
         boolean inParagraph = a.outcome() == QuoteAnchor.Outcome.PARAGRAPH;
@@ -166,9 +267,18 @@ public class Obligation {
         quotePara = cut(a.quotePara(), QUOTE_PARA_MAX);
         quoteSourceSha = a.sha();
         quoteAnchor = inParagraph ? ANCHOR_PARAGRAPH : ANCHOR_STORED_QUOTE;
+        setClause(inParagraph ? a.clause() : null);
         anchoredAt = at;
         if (inParagraph) awaitingReanchor = false;
     }
+
+    /** The clause the quote sits in, or none. */
+    public void setClause(ClauseSpans.ClauseSpan c) {
+        if (c == null || c.label() == null || c.label().length() > CLAUSE_LABEL_MAX) { clearClause(); return; }
+        clauseLabel = c.label(); clauseStart = c.start(); clauseEnd = c.end();
+    }
+
+    public void clearClause() { clauseLabel = null; clauseStart = null; clauseEnd = null; }
 
     /** An editor's rule for who this duty covers; null covers everyone its document covers. */
     public void setApplicabilityByEditor(JsonNode rule) {

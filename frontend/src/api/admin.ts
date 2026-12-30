@@ -1,5 +1,8 @@
 import { request } from './client';
-import type { ApplicabilityFrom, ClassifiedBy, DueRule, DutyChecks, DutyFunction, DutyType, GateState, RbiReturn, SourceKind, SourceTag, StatusKind } from './types';
+import type {
+  ApplicabilityFrom, Bearer, CarveOut, ClassifiedBy, DefinedTermRef, DueRule, DutyChecks, DutyFunction, DutyType, GateState, RbiReturn, ReportProgress, ReportType, SourceKind,
+  SourceTag, StatusKind, Successor, SuccessorKind,
+} from './types';
 
 export type EndKind = 'Withdrawn' | 'Superseded' | 'Repealed';
 
@@ -49,16 +52,36 @@ export const adminApi = {
   reviewItem: (code: string) => request<ReviewItem>(`/api/admin/review/items/${enc(code)}`),
   setReviewed: (code: string, reviewed: boolean) =>
     request<unknown>(`/api/admin/obligations/${enc(code)}/review`, { method: 'POST', body: JSON.stringify({ reviewed }) }),
-  classify: (code: string, dutyType: DutyType, functions: DutyFunction[]) =>
-    request<unknown>(`/api/admin/obligations/${enc(code)}/classification`, { method: 'PUT', body: JSON.stringify({ dutyType, functions }) }),
   /** `rule` null: everyone the document covers. The server checks the rule and says what is wrong with it. */
   setApplicability: (code: string, rule: unknown) =>
     request<ReviewItem>(`/api/admin/obligations/${enc(code)}/applicability`, { method: 'PUT', body: JSON.stringify({ rule }) }),
-  reportsFor: (code: string) => request<ErrorReport[]>(`/api/admin/obligations/${enc(code)}/reports`),
+  reportsFor: (code: string) => request<ReportView[]>(`/api/admin/obligations/${enc(code)}/reports`),
   reports: (f: ReportsFilter) =>
     request<ReportsPage>(`/api/admin/reports?${new URLSearchParams({ status: f.status, page: String(f.page ?? 0), size: String(f.size ?? 50) })}`),
-  setReportStatus: (id: number, status: ErrorReport['status']) =>
-    request<ErrorReport>(`/api/admin/reports/${id}`, { method: 'PUT', body: JSON.stringify({ status }) }),
+  /** `note` (phase 2, up to 500 characters) is shown to the reader on their tracking page. */
+  setReportStatus: (id: number, status: ReportState, note?: string) =>
+    request<ReportView>(`/api/admin/reports/${id}`, { method: 'PUT', body: JSON.stringify(note === undefined ? { status } : { status, note }) }),
+  /** The reader's contact in full. The server logs who revealed it. */
+  revealContact: (id: number) => request<RevealedContact>(`/api/admin/reports/${id}/contact/reveal`, { method: 'POST' }),
+  reviewReasons: () => request<ReviewReason[]>('/api/admin/review/reasons'),
+  verdict: (code: string, v: VerdictRequest) =>
+    request<VerdictResult>(`/api/admin/obligations/${enc(code)}/verdict`, { method: 'POST', body: JSON.stringify(v) }),
+  /** A missed duty, written by an editor. */
+  addDuty: (documentCode: string, d: NewDuty) =>
+    request<VerdictResult>(`/api/admin/documents/${enc(documentCode)}/duties`, { method: 'POST', body: JSON.stringify(d) }),
+  history: (code: string) => request<DutyHistory>(`/api/admin/obligations/${enc(code)}/history`),
+  secondChecks: (page = 0, size = 20) => request<SecondChecksPage>(`/api/admin/second-checks?page=${page}&size=${size}`),
+  auditQueue: (page = 0, size = 20) => request<AuditQueuePage>(`/api/admin/audit-queue?page=${page}&size=${size}`),
+  audit: (id: number, v: AuditRequest) => request<AuditResult>(`/api/admin/audit/${id}`, { method: 'POST', body: JSON.stringify(v) }),
+  reviewStats: () => request<ReviewStats>('/api/admin/review-stats'),
+  batchAcceptable: (documentCode: string) => request<BatchAcceptable>(`/api/admin/documents/${enc(documentCode)}/batch-accept`),
+  batchAccept: (documentCode: string, codes: string[]) =>
+    request<BatchAcceptResult>(`/api/admin/documents/${enc(documentCode)}/batch-accept`, { method: 'POST', body: JSON.stringify({ codes }) }),
+  /** The scanner's duty sentences for a document (C2). `state` "open": those still waiting for a decision. */
+  dutySentences: (documentCode: string, state?: 'open') =>
+    request<DutySentencesPage>(`/api/admin/documents/${enc(documentCode)}/duty-sentences${state ? `?state=${state}` : ''}`),
+  setDisposition: (documentCode: string, id: number, d: DispositionRequest) =>
+    request<DutySentence>(`/api/admin/documents/${enc(documentCode)}/duty-sentences/${id}/disposition`, { method: 'POST', body: JSON.stringify(d) }),
   /** Sets when a return is due from RBI's wording; the server reads it with the duties' parser and says what it can't. */
   setReturnDue: (id: number, due: ReturnDueRequest) =>
     request<RbiReturn>(`/api/admin/returns/${id}/due`, { method: 'PUT', body: JSON.stringify(due) }),
@@ -68,6 +91,25 @@ export const adminApi = {
   runJob: (id: string) => request<Job>(`/api/admin/jobs/${encodeURIComponent(id)}/run`, { method: 'POST' }),
   /** The pipeline, the parsing rules and the known limits, as the server's own code describes them. */
   howItWorks: () => request<HowItWorks>('/api/admin/how-it-works'),
+  /**
+   * Phase 3 (E7): an editor confirms that RBI's sentence narrows who the duty covers ("confirm"), or says it doesn't
+   * ("reject", with a note). Either way a review row records it. 404 on an older server.
+   */
+  decideCarveOut: (code: string, d: CarveOutDecision) =>
+    request<ReviewItem | undefined>(`/api/admin/obligations/${enc(code)}/carve-out`, { method: 'POST', body: JSON.stringify(d) }),
+  /** Phase 3 (E4): how each amendment's operations were applied to its parent's text. */
+  amendments: (status: AmendmentStatusFilter = 'all', amendment?: string) =>
+    request<AmendmentsPage>(`/api/admin/amendments?${new URLSearchParams({ status, ...(amendment ? { amendment } : {}) })}`),
+  /** Retry every operation of the amendment that isn't applied or applied by hand. */
+  applyAmendment: (code: string) => request<AmendmentRunResult>(`/api/admin/amendments/${enc(code)}/apply`, { method: 'POST' }),
+  /** An editor applied these operations (or every failed and pending one) by hand. `note` is required. */
+  markAmendmentManual: (code: string, note: string, ids?: number[]) =>
+    request<AmendmentRunResult>(`/api/admin/amendments/${enc(code)}/mark-manual`, { method: 'POST', body: JSON.stringify(ids ? { note, ids } : { note }) }),
+  /** Phase 3 (E6): retired duties and where they went; `state` unknown by default. */
+  successors: (state: SuccessorState = 'unknown', page = 0, size = 50) =>
+    request<SuccessorsPage>(`/api/admin/successors?state=${state}&page=${page}&size=${size}`),
+  setSuccessor: (code: string, d: SuccessorDecision) =>
+    request<SuccessorItem>(`/api/admin/successors/${enc(code)}`, { method: 'POST', body: JSON.stringify(d) }),
   /** The latest hand-check scores and the trust gate. */
   accuracy: () => request<AccuracyReport>('/api/admin/accuracy'),
   /** Starts a hand-check score run (the "golden-score" job) and returns the report as it is now. */
@@ -83,7 +125,11 @@ export const adminApi = {
 };
 
 /** The hand-check measures, as percentages (0 to 100, one decimal). null or absent: not measured (nothing to count). */
-export type AccuracyMeasure = 'recall' | 'precision' | 'citationAccuracy' | 'spanExact' | 'meaningKept' | 'dueAgreement';
+/**
+ * `citationAccuracy` is at paragraph level; `clauseAccuracy` (phase 3, E1) counts only pairs whose hand-checked duty
+ * names a clause, and is null until the register's quotes carry clauses.
+ */
+export type AccuracyMeasure = 'recall' | 'precision' | 'citationAccuracy' | 'clauseAccuracy' | 'spanExact' | 'meaningKept' | 'dueAgreement';
 export type AccuracyScores = Partial<Record<AccuracyMeasure, number | null>>;
 
 /** One hand-checked document's scores. */
@@ -110,6 +156,12 @@ export type TrustMetrics = {
   liveObligations?: number; liveFromNotLiveDocuments?: number; quotesShownNotVerified?: number;
   quotesNotInText?: string[]; undatedPercent?: number; undatedTargetPercent?: number; undatedOnTarget?: boolean;
   ambiguousCitations?: number; hiddenQuotesAwaitingReanchor?: number; documentsCapHit?: number;
+  documentsCapHitCodes?: string[]; autoCheckedLive?: number;
+  /**
+   * Phase 2 (C2): documents with a duty sentence that no duty or reason settles yet ("extraction incomplete"), up to 50
+   * of their codes, and how many such sentences there are. Their presence also says the cap hit is a gate condition.
+   */
+  documentsIncomplete?: number; documentsIncompleteCodes?: string[]; openDutySentences?: number;
 };
 
 /** GET and POST /api/admin/accuracy. */
@@ -151,6 +203,13 @@ export type AiRun = {
   error?: string;
   /** What an editor did with a shadow run, and when. */
   promotedAt?: string; promotedBy?: string; discardedAt?: string; discardedBy?: string;
+  /**
+   * Phase 2 (C1): a long document is read one chapter per call. Each call is its own row, with job
+   * "ai-simplify-chapter", the part's label (`chunk`) and the document run it belongs to (`parentRunId`).
+   */
+  chunk?: string | null; parentRunId?: number | null;
+  /** The reading (or this chapter's call) hit the limit of 25 duties, so it may have more. */
+  capHit?: boolean;
 };
 
 /** A duty as a shadow run wrote it, or as the register holds it. */
@@ -170,6 +229,45 @@ export type CandidatesDiff = {
 /** POST .../candidates/promote and .../discard: what was done. */
 export type CandidatesResult = { aiRunId?: number; added?: number; changed?: number; removed?: number; discarded?: number };
 
+// ---- Phase 3 (E4): amendments applied to the parent's text, as phase3-api.md ----
+
+export type AmendmentOpKind = 'substitute_words' | 'insert_words' | 'delete_words' | 'substitute_part' | 'insert_paragraph'
+  | 'insert_part' | 'delete_part' | 'unread';
+export type AmendmentOperation = {
+  kind: AmendmentOpKind | string; target?: string | null; part?: string | null;
+  oldWords?: string | null; newWords?: string | null; newNo?: string | null; newText?: string | null;
+  before?: boolean; sentence?: string | null;
+};
+export type AmendmentStatus = 'applied' | 'failed' | 'pending' | 'manual';
+export type AmendmentStatusFilter = AmendmentStatus | 'all';
+/** One operation of one amendment and what became of it. `words`: the server's plain sentence for it. */
+export type AmendmentItem = {
+  /** `parentCode` is absent when no parent could be told (the reason says why). */
+  id: number; amendmentCode: string; amendmentTitle?: string; parentCode?: string; parentTitle?: string;
+  index?: number; kind?: AmendmentOpKind | string; words?: string; operation?: AmendmentOperation; sentence?: string;
+  status: AmendmentStatus | string; reason?: string; effectiveOn?: string;
+  appliedAt?: string; decidedBy?: string; note?: string; versionsWritten?: number; updatedAt?: string;
+};
+export type AmendmentsPage = { items: AmendmentItem[]; counts?: Partial<Record<AmendmentStatus, number>> };
+export type AmendmentRunResult = {
+  amendmentCode: string; applied?: number; failed?: number; pending?: number; manual?: number; message?: string; items?: AmendmentItem[];
+};
+
+// ---- Phase 3 (E6): successors of retired duties ----
+
+export type SuccessorState = 'unknown' | 'all' | 'rules' | 'editor' | 'carried_into' | 'changed_in' | 'dropped_by_rbi';
+export type SuccessorCandidate = { code: string; title: string; documentCode?: string; documentTitle?: string; score?: number };
+export type SuccessorItem = {
+  code: string; title: string; documentCode: string; documentTitle?: string; para?: string; quote?: string;
+  cause?: 'document_ended' | 'paragraph_deleted' | string; endKind?: string;
+  successor?: Successor | null; decidedAt?: string; actor?: string;
+  candidates?: SuccessorCandidate[];
+};
+export type SuccessorsPage = { items: SuccessorItem[]; page: number; size: number; total: number; counts?: Record<string, number> };
+export type SuccessorDecision = { kind: SuccessorKind; successorCode?: string; note?: string };
+
+export type CarveOutDecision = { decision: 'confirm' | 'reject'; note?: string };
+
 export type ReturnDueRequest = { dueText: string; documentCode: string; para: string };
 
 const enc = encodeURIComponent;
@@ -177,6 +275,10 @@ const enc = encodeURIComponent;
 export type ReviewState = 'unchecked' | 'reviewed';
 export type ReviewQueueFilter = {
   state?: ReviewState; entityType?: string; document?: string;
+  /** Phase 2: 'document' lists one document's duties in register order with a progress count (needs `document`). */
+  mode?: 'document';
+  /** Phase 2: 'risk' (the server's default for To check) or 'register'. */
+  order?: 'risk' | 'register';
   /** Only duties with at least one report, new or done. The server filters, so `total` counts these only. */
   withReports?: boolean;
   page?: number; size?: number;
@@ -188,6 +290,8 @@ export function queueParams(f: ReviewQueueFilter): string {
   if (f.entityType) p.set('entityType', f.entityType);
   if (f.document) p.set('document', f.document);
   if (f.withReports) p.set('withReports', 'true');
+  if (f.mode && f.document) p.set('mode', f.mode);
+  if (f.order) p.set('order', f.order);
   return p.toString();
 }
 
@@ -231,28 +335,168 @@ export type ReviewItem = {
    * quote itself, when RBI's text isn't stored and the quote is a whole paragraph).
    */
   quoteAnchor?: 'paragraph' | 'stored_quote';
+  // Phase 2 (C5 to C9). Every field may be missing on an older server.
+  /** Fingerprints of the RBI text and of the AI line the screen shows; the verdict sends `aiLineSha` back. */
+  textSha?: string; aiLineSha?: string;
+  /** Fields an editor changed: a later AI reading never overwrites them. */
+  lockedFields?: LockedField[];
+  secondCheck?: SecondCheck;
+  highRisk?: boolean;
+  riskReasons?: RiskReason[];
+  riskGroup?: 'reports' | 'high_risk' | 'failed_checks' | 'rest';
+  /** The AI checker's latest answer on this duty and its sentence (C9). Never a label. */
+  aiCheck?: AiCheck;
+  retiredAt?: string; retiredReason?: 'rejected' | 'split' | 'merged'; replacedBy?: string[];
+  /**
+   * Phase 3 adds rbi_text_changed (E3: a new import changed the cited text), amendment_applied (E4: an amendment did)
+   * and definition_changed (E5: a term's definition changed).
+   */
+  reopenedReason?: 'second_check_failed' | 'audit_failed' | 'batch_reopened' | 'rbi_text_changed' | 'amendment_applied' | 'definition_changed' | string;
+  /** Who must do it (C3, a later server). Missing: the entity. */
+  bearer?: Bearer;
+  /** Phase 3 (E5): the defined terms it depends on. */
+  terms?: DefinedTermRef[];
+  /** Phase 3 (E1): the clause of the quoted paragraph its quote sits in, with offsets into that paragraph's text. */
+  clause?: { label: string; start?: number; end?: number };
+  /** Phase 3 (E7): a sentence of RBI's that may narrow who it covers, waiting for an editor or confirmed. */
+  carveOut?: CarveOut | null;
+  /** Phase 3 (E6): where it went, once retired. */
+  successor?: Successor | null;
 };
-export type ReviewQueuePage = { items: ReviewItem[]; page: number; size: number; total: number };
+/** One document's progress in document mode: `left` still to check, `done` checked (pending second checks included). */
+export type ReviewProgress = { document: string; total: number; left: number; done: number; pendingSecondCheck?: number };
+export type ReviewQueuePage = { items: ReviewItem[]; page: number; size: number; total: number; progress?: ReviewProgress };
 
-export type ErrorReport = {
-  id: number; obligationCode: string; obligationTitle?: string | null; message: string; contact?: string | null;
-  createdAt: string; status: 'new' | 'done';
+export type LockedField = 'title' | 'plain' | 'due' | 'para' | 'address' | 'dutyType' | 'functions' | 'bearer';
+export type SecondCheck = {
+  state: 'pending';
+  reason?: 'edit' | 'reject' | 'high_risk_accept' | 'high_risk_edit' | 'high_risk_add' | string;
+  /** Who made the change that waits; hidden in the blind audit. */
+  by?: string; at?: string;
+};
+export type RiskReason = { code: string; label: string };
+export type AiCheckVerdict = 'supports' | 'partly' | 'does_not_support';
+export type AiCheck = { verdict: AiCheckVerdict; reason?: string; model?: string; promptVersion?: string; at?: string };
+
+/** Why an editor edited, split, merged or rejected a line (GET /api/admin/review/reasons, or the list built in). */
+export type ReasonCode = 'condition_left_out' | 'wrong_date_or_number' | 'wrong_paragraph' | 'not_entity_duty' | 'withdrawn_rule'
+  | 'two_duties_in_one' | 'wording_unclear' | 'other';
+export type ReviewReason = { code: ReasonCode | string; label: string; needsNote?: boolean };
+
+export type Verdict = 'accept' | 'edit' | 'reject' | 'split' | 'merge' | 'take_back' | 'second_check_pass' | 'second_check_fail';
+/** The fields an edit may change. `functions` alone keeps the type. */
+export type DutyChanges = Partial<{ title: string; plain: string; dueText: string; para: string; address: string; dutyType: DutyType; functions: DutyFunction[]; bearer: Bearer }>;
+export type SplitDuty = { title: string; plain?: string; dueText?: string; para?: string; quote?: string; dutyType?: DutyType; functions?: DutyFunction[] };
+export type VerdictRequest = {
+  verdict: Verdict; reasonCode?: string; note?: string; aiLineSha?: string;
+  changes?: DutyChanges; splitInto?: SplitDuty[]; mergeWith?: string[];
+};
+export type VerdictResult = {
+  code: string; verdict: Verdict | 'add'; reviewId?: number;
+  created: string[]; retired: string[];
+  secondCheck?: 'pending' | null;
+  /** One plain sentence for a toast. */
+  message?: string;
+  item?: ReviewItem;
+};
+export type NewDuty = SplitDuty & { para: string; reasonCode?: string | null; note?: string | null };
+
+/** One row of a duty's review record, newest first. */
+export type HistoryRow = {
+  id: number; verdict: Verdict | 'add' | string; reasonCode?: string; reasonLabel?: string; note?: string;
+  actor?: string; at: string; textSha?: string; aiLineSha?: string;
+  changes?: Record<string, { before?: unknown; after?: unknown }>;
+  relatedCodes?: string[]; batchId?: string | null;
+};
+export type DutyHistory = {
+  code: string; lockedFields?: LockedField[]; secondCheck?: SecondCheck;
+  retiredReason?: 'rejected' | 'split' | 'merged' | null; replacedBy?: string[];
+  items: HistoryRow[]; aiChecks?: AiCheck[];
 };
 
-export type ReportStatus = ErrorReport['status'];
+/** Lines another editor made that wait for your second check. Your own are counted, not listed. */
+export type SecondChecksPage = { items: ReviewItem[]; page: number; size: number; total: number; yours?: number; editors?: number; note?: string | null };
+export type AuditItem = { id: number; sampleKind: 'accepted' | 'high_risk' | 'batch' | string; sampledAt?: string; duty: ReviewItem };
+export type AuditQueuePage = { items: AuditItem[]; page: number; size: number; total: number; hiddenYours?: number; editors?: number; note?: string | null };
+export type AuditRequest = { verdict: 'pass' | 'fail'; reasonCode?: string; note?: string };
+export type AuditResult = { id: number; code: string; verdict: 'pass' | 'fail'; reopened: string[]; batchReopened: boolean; message?: string };
+
+export type DutyTypeStats = {
+  dutyType: DutyType | 'unsorted' | string; accepted: number; audited: number; auditErrors: number; errorRate: number | null;
+  audited30: number; errors30: number; errorRate30: number | null; mode: 'full' | 'sample'; pendingSecondChecks: number; why?: string;
+};
+export type ReviewStats = {
+  editors: number; types: DutyTypeStats[];
+  batch: { enabled: boolean; batchesAccepted: number; audited30: number; errors30: number; errorRate30: number | null; reason?: string | null };
+  openAudits: number;
+  rules: { auditPercent: number; highRiskAuditPercent: number; batchAuditPercent: number; sampleAfterAudited: number;
+           maxErrorRatePercent: number; batchMaxErrorRatePercent: number };
+};
+
+export type BatchAcceptable = { enabled: boolean; reason?: string | null; eligible: string[]; max: number; note?: string };
+export type BatchAcceptResult = { batchId: string; accepted: string[]; sampledForAudit: number; message?: string };
+
+/**
+ * A sentence with duty words (shall, must, should…) that the scanner found in RBI's text (C2), and what an editor
+ * decided: open, added (a new duty), covered (by another duty) or no_duty (with a reason).
+ */
+export type Disposition = 'open' | 'added' | 'covered' | 'no_duty';
+export type DutySentence = {
+  id: number;
+  /** The paragraph's label, as a citation names it ("V/4"); `address` is how readers see it ("Ch V, 4"). */
+  para?: string; address?: string;
+  /** Where the offsets point: the paragraph's stored text, or a duty's stored quote when the text isn't stored. */
+  source?: 'paragraph' | 'stored_quote' | string;
+  start?: number; end?: number; sentence: string; disposition: Disposition;
+  obligationCode?: string; reasonCode?: string; reasonLabel?: string; note?: string;
+  /** Who the sentence's subject is (C3). Not the entity: never counted as missed. */
+  bearer?: Bearer; bearerLabel?: string;
+  decidedBy?: string; decidedAt?: string;
+};
+/**
+ * GET .../duty-sentences. `total`: the entity's duty sentences; `matched`: those settled (covered, added or no duty);
+ * `notEntity`: sentences set aside as another bearer's; `incomplete`: any sentence is still open. A bare list is read too.
+ */
+export type DutySentencesPage = {
+  document?: string; items: DutySentence[]; matched?: number; total?: number; notEntity?: number; incomplete?: boolean;
+  counts?: Record<string, number>;
+};
+/**
+ * POST .../disposition. "added" with `obligationCode` points at a duty already added; without it the server adds the
+ * duty itself (`title` at least), with the sentence as its exact quote and its paragraph as the citation, in one step.
+ */
+export type DispositionRequest = {
+  disposition: Exclude<Disposition, 'open'>; obligationCode?: string; reasonCode?: string; note?: string;
+  title?: string; plain?: string; dueText?: string; dutyType?: DutyType; functions?: DutyFunction[];
+};
+
+/** The Reports tab's views: open reports ("new": received or being checked), closed ones ("done"), or all. */
+export type ReportStatus = 'new' | 'done';
+/** A report's own status: received, being_checked, fixed or no_change; older servers send new or done. */
+export type ReportState = ReportProgress | ReportStatus;
 export type ReportsFilter = { status: ReportStatus | 'all'; page?: number; size?: number };
 
-/** A reader's report as the Reports tab lists it, with the duty's document. Titles are null when the duty is gone. */
+/** A reader's report as the Reports tab and the review screen list it, with the duty's document. Titles are null when the duty is gone. */
 export type ReportView = {
-  id: number; obligationCode: string; obligationTitle: string | null;
-  documentCode: string | null; documentTitle: string | null;
+  id: number; obligationCode: string; obligationTitle?: string | null;
+  documentCode?: string | null; documentTitle?: string | null;
   /** The duty is reviewed, so the review screen opens it under Reviewed. */
-  reviewed: boolean;
+  reviewed?: boolean;
   message: string;
-  /** The reader's email or phone; null when they left it empty. The server sends every field, null when empty. */
-  contact: string | null; createdAt: string; status: ReportStatus;
+  createdAt: string; status: ReportState;
+  /** Phase 2: what the reader picked, the server's labels, the note the reader sees, and when it last changed or closed. */
+  type?: ReportType; typeLabel?: string; statusLabel?: string; statusNote?: string | null;
+  statusChangedAt?: string | null; closedAt?: string | null;
+  /** Phase 2 (C11): the contact is kept apart and shown masked ("a***@gmail.com"); Reveal reads it (and is logged). */
+  hasContact?: boolean; contactMasked?: string | null; contactDeleteAfter?: string | null;
+  /** Older servers only: the reader's email or phone itself; null when they left it empty. */
+  contact?: string | null;
 };
-export type ReportsPage = { items: ReportView[]; page: number; size: number; total: number; counts: Record<ReportStatus, number> };
+/** `new` and `done` always; the four statuses from phase 2 servers. */
+export type ReportCounts = { new: number; done: number; received?: number; beingChecked?: number; fixed?: number; noChange?: number };
+export type ReportsPage = { items: ReportView[]; page: number; size: number; total: number; counts: ReportCounts };
+/** POST /api/admin/reports/{id}/contact/reveal. */
+export type RevealedContact = { contact: string; deleteAfter?: string | null };
 
 /** A plain count of one kind of row, such as { key: 'duties', label: 'duties', count: 45 }. Only non-zero counts are sent. */
 export type DependencyCount = { key: string; label: string; count: number };

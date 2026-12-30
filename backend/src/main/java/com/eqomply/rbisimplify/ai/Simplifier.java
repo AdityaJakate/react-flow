@@ -49,4 +49,12 @@ public interface Simplifier {
     default Reply<DutyPassResult> fillDuties(String system, String user) {
         throw new UnsupportedOperationException(provider() + " can't fill in due dates and duty types.");
     }
+
+    /**
+     * Asks whether one duty's exact sentence supports it ({@link AiCheckService}). Providers that can't answer in this
+     * shape keep this default.
+     */
+    default Reply<DutyCheckResult> checkDuty(String system, String user) {
+        throw new UnsupportedOperationException(provider() + " can't check duties against their sentence.");
+    }
 }

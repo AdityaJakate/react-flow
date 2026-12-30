@@ -31,6 +31,8 @@
     <dependency><groupId>org.flywaydb</groupId><artifactId>flyway-core</artifactId></dependency>
     <dependency><groupId>org.flywaydb</groupId><artifactId>flyway-database-postgresql</artifactId></dependency>
     <dependency><groupId>org.jsoup</groupId><artifactId>jsoup</artifactId><version>1.18.3</version></dependency>
+    <!-- Annex PDFs linked from RBI pages (E2): text extraction. Apache License 2.0. -->
+    <dependency><groupId>org.apache.pdfbox</groupId><artifactId>pdfbox</artifactId><version>3.0.8</version></dependency>
     <dependency><groupId>com.anthropic</groupId><artifactId>anthropic-java</artifactId><version>3.19.0</version></dependency>
     <dependency><groupId>org.postgresql</groupId><artifactId>postgresql</artifactId><scope>runtime</scope></dependency>
     <!-- Dev mode only: restarts the app when classes change. Optional, so the packaged jar leaves it out. -->

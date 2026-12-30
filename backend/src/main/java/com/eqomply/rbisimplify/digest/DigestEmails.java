@@ -71,6 +71,13 @@ public final class DigestEmails {
         return c.documentTitle() + ": " + String.join(", ", parts);
     }
 
+    static final String RETIRED_HEADING = "No longer apply, and where they went";
+
+    /** "Report frauds within 14 days (Fraud Directions): Carried into ai-md-2-7 (Report frauds within 7 days)." */
+    static String retiredLine(Digest.RetiredItem r) {
+        return r.title() + (r.documentTitle() == null ? "" : " (" + r.documentTitle() + ")") + ": " + r.line();
+    }
+
     static String dueLine(DueItem i) {
         String where = i.documentTitle() + (i.para() == null || i.para().isBlank() ? "" : ", para " + i.para());
         return DueText.date(i.on()) + ": " + i.title() + " (" + where + "). " + i.source() + ".";
@@ -82,11 +89,20 @@ public final class DigestEmails {
         if (d.changes().isEmpty()) t.append("No changes to your register.\n");
         for (DocumentChanges c : d.changes()) t.append("- ").append(changeLine(c)).append("\n  ").append(c.url()).append('\n');
         if (d.changesCut()) t.append("There are more changes than fit here: see ").append(d.siteUrl()).append("/overview\n");
+        if (!d.retired().isEmpty()) {
+            t.append('\n').append(RETIRED_HEADING).append('\n');
+            for (Digest.RetiredItem r : d.retired()) {
+                t.append("- ").append(retiredLine(r)).append('\n');
+                if (r.url() != null) t.append("  ").append(r.url()).append('\n');
+            }
+            if (d.retiredMore() > 0) t.append("And ").append(d.retiredMore()).append(" more: ").append(d.siteUrl()).append("/overview\n");
+        }
         t.append("\nDue in the next 30 days\n");
         if (d.due().isEmpty()) t.append("Nothing with an exact date falls due in the next 30 days.\n");
         for (DueItem i : d.due()) t.append("- ").append(dueLine(i)).append("\n  ").append(i.url()).append('\n');
         if (d.dueMore() > 0) t.append("And ").append(d.dueMore()).append(" more: ").append(d.siteUrl()).append("/obligations\n");
         if (d.dueLeftOut() > 0) t.append('\n').append(leftOutLine(d.dueLeftOut())).append('\n');
+        if (d.incompleteLeftOut() > 0) t.append('\n').append(incompleteLine(d.incompleteLeftOut())).append('\n');
         t.append('\n').append(CHECK_LINE).append("\n\n");
         t.append(IndependenceLine.text(d.textReadOn())).append('\n');
         t.append("Stop these emails: ").append(stopPageUrl).append('\n');
@@ -105,6 +121,12 @@ public final class DigestEmails {
             h.append("</ul>");
         }
         if (d.changesCut()) h.append("<p>There are more changes than fit here: ").append(link(d.siteUrl() + "/overview", "see the overview")).append("</p>");
+        if (!d.retired().isEmpty()) {
+            h.append("<h2 style=\"font-size:16px\">").append(esc(RETIRED_HEADING)).append("</h2><ul>");
+            for (Digest.RetiredItem r : d.retired()) h.append("<li>").append(link(r.url(), retiredLine(r))).append("</li>");
+            h.append("</ul>");
+            if (d.retiredMore() > 0) h.append("<p>").append(link(d.siteUrl() + "/overview", "And " + d.retiredMore() + " more")).append("</p>");
+        }
         h.append("<h2 style=\"font-size:16px\">Due in the next 30 days</h2>");
         if (d.due().isEmpty()) h.append(p("Nothing with an exact date falls due in the next 30 days."));
         else {
@@ -114,6 +136,7 @@ public final class DigestEmails {
         }
         if (d.dueMore() > 0) h.append("<p>").append(link(d.siteUrl() + "/obligations", "And " + d.dueMore() + " more")).append("</p>");
         if (d.dueLeftOut() > 0) h.append(p(leftOutLine(d.dueLeftOut())));
+        if (d.incompleteLeftOut() > 0) h.append(p(incompleteLine(d.incompleteLeftOut())));
         h.append(p(CHECK_LINE));
         h.append(small(IndependenceLine.text(d.textReadOn())));
         h.append("<p style=\"font-size:12px\">").append(link(stopPageUrl, "Stop these emails")).append(". ")
@@ -124,6 +147,12 @@ public final class DigestEmails {
     /** What every weekly email says about the labels. */
     static final String CHECK_LINE = "AI drafts no check has passed are left out. A duty marked \"" + SourceTagText.AUTO_CHECKED
             + "\" has not been read by a person: check the cited paragraph before you rely on it.";
+
+    /** "2 documents are left out until an editor has checked that no duty in them was missed." */
+    static String incompleteLine(int n) {
+        return count(n, "document is", "documents are") + " left out until an editor has checked that no duty in "
+                + (n == 1 ? "it" : "them") + " was missed.";
+    }
 
     /** "2 AI drafts due in the next 30 days are left out: no automatic check has passed them yet." */
     static String leftOutLine(int n) {

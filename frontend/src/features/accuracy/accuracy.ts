@@ -1,11 +1,13 @@
 import type { AccuracyMeasure, AccuracyReport, AccuracyScores } from '../../api/admin';
+import { countOf } from '../../api/format';
 import type { GateCheck } from '../../api/types';
 
-/** The six hand-check measures, in the order the page lists them, with the phase 1 targets (percent). */
+/** The seven hand-check measures, in the order the page lists them, with the phase 1 targets (percent). */
 export const MEASURES: { key: AccuracyMeasure; label: string; what: string; target?: number }[] = [
   { key: 'recall', label: 'Recall', what: 'Hand-checked duties the register has', target: 90 },
   { key: 'precision', label: 'Precision', what: 'Register duties that are real duties', target: 95 },
   { key: 'citationAccuracy', label: 'Citation accuracy', what: 'Matched duties that cite the right paragraph', target: 98 },
+  { key: 'clauseAccuracy', label: 'Clause accuracy', what: 'Matched duties whose hand-checked duty names a clause that cite that clause' },
   { key: 'spanExact', label: 'Exact span', what: 'Matched duties that quote the exact sentence' },
   { key: 'meaningKept', label: 'Meaning kept', what: 'Matched duties whose plain line keeps the meaning words' },
   { key: 'dueAgreement', label: 'Due agreement', what: 'Matched duties whose due wording agrees' },
@@ -35,6 +37,8 @@ export function labelledByAi(r?: AccuracyReport): boolean {
   return !!r?.latest?.labelledBy?.some((who) => /\bAI\b/.test(who));
 }
 
+const codesOf = (codes?: string[]): Partial<GateCheck> => (codes?.length ? { codes } : {});
+
 const zero = (key: string, label: string, value: number, extra: Partial<GateCheck> = {}): GateCheck =>
   ({ key, label, value, target: '0', met: value === 0, ...extra });
 
@@ -42,7 +46,7 @@ const zero = (key: string, label: string, value: number, extra: Partial<GateChec
  * The trust gate's checks: the server's own list when it sends one, else worked out from its trust numbers. Only
  * numbers the server sent are listed.
  */
-export function gateChecks(r?: AccuracyReport): GateCheck[] {
+export function gateChecks(r?: Pick<AccuracyReport, 'gate' | 'metrics'>): GateCheck[] {
   if (r?.gate?.checks?.length) return r.gate.checks;
   const m = r?.metrics;
   if (!m) return [];
@@ -57,8 +61,21 @@ export function gateChecks(r?: AccuracyReport): GateCheck[] {
   }
   if (m.ambiguousCitations != null) out.push(zero('ambiguousCitations', 'Citations that fit more than one paragraph', m.ambiguousCitations));
   if (m.hiddenQuotesAwaitingReanchor != null) out.push(zero('hiddenQuotesAwaitingReanchor', 'Quotes hidden until they are re-anchored', m.hiddenQuotesAwaitingReanchor));
+  // A phase 2 server reads long documents chapter by chapter and gates on both checks below; it says so by sending the
+  // incomplete-documents figures. An older one only reports the cap hit.
+  const phase2 = m.documentsIncomplete != null;
   if (m.documentsCapHit != null) {
-    out.push(zero('documentsCapHit', 'Documents with exactly 25 AI duties: extraction may be incomplete', m.documentsCapHit, { reportedOnly: true }));
+    out.push(phase2
+      ? zero('documentsCapHit', "Documents whose AI reading hit the 25-duty limit in a chapter", m.documentsCapHit, codesOf(m.documentsCapHitCodes))
+      : zero('documentsCapHit', 'Documents with exactly 25 AI duties: extraction may be incomplete', m.documentsCapHit, { reportedOnly: true }));
+  }
+  if (m.documentsIncomplete != null) {
+    const sentences = m.openDutySentences;
+    out.push({
+      ...zero('documentsIncomplete', 'Documents marked extraction incomplete (duty sentences with no duty or reason)', m.documentsIncomplete,
+        codesOf(m.documentsIncompleteCodes)),
+      ...(sentences ? { value: `${m.documentsIncomplete.toLocaleString('en-IN')} (${countOf(sentences, 'sentence', 'sentences')})` } : {}),
+    });
   }
   return out;
 }

@@ -46,7 +46,8 @@ it('lists each hand-checked document with its scores', async () => {
   expect(within(table).getByText("Part of RBI's text could not be read for the hand-check.")).toBeInTheDocument();
   const row = within(table).getAllByRole('row')[1];
   expect(row).toHaveTextContent('4037');
-  expect(row).toHaveTextContent('87.5%94.6%100%50%90%75%');
+  // Clause accuracy (phase 3) sits beside citation accuracy and is not measured until quotes carry clauses.
+  expect(row).toHaveTextContent('87.5%94.6%100%Not measured50%90%75%');
 });
 
 it('lists the trust gate checks, the new ones included', async () => {
@@ -60,6 +61,16 @@ it('lists the trust gate checks, the new ones included', async () => {
     'Documents with exactly 25 AI duties: extraction may be incompleteNow: 3Target: 0Reported only',
   ]);
   expect(screen.getByText(REPORT.gate!.line)).toBeInTheDocument();
+});
+
+it('links the incomplete documents to their completeness page', async () => {
+  vi.spyOn(adminApi, 'accuracy').mockResolvedValue({ ...REPORT, metrics: { documentsCapHit: 0, documentsIncomplete: 1, documentsIncompleteCodes: ['md-12'], openDutySentences: 3 } });
+  renderPage(<AdminAccuracyPage />, { path: '/admin/accuracy' });
+  const list = await screen.findByRole('list', { name: 'Trust gate checks' });
+  const row = within(list).getByText(/Documents marked extraction incomplete/).closest('li')!;
+  expect(row).toHaveTextContent('Now: 1 (3 sentences)');
+  expect(row).toHaveTextContent('Not met');
+  expect(within(row).getByRole('link', { name: 'md-12' })).toHaveAttribute('href', '/admin/documents/md-12/completeness');
 });
 
 it('says so before the first score run, and leaves out the AI line when the files name a person', async () => {

@@ -1,4 +1,6 @@
-import type { DutyChecks } from '../../api/types';
+import type { DefinedTermRef, DutyChecks } from '../../api/types';
+import { DefinedTerm } from '../definitions/DefinedTerm';
+import { termRanges } from '../definitions/definitions';
 import { Badge, Icon, type IconName, type Tone } from '../../components/ui';
 import { checkChips, otherProblems, segments, type ChipState, type Range, type Segment } from './checks';
 
@@ -29,16 +31,17 @@ export function CheckRow({ checks }: { checks?: DutyChecks }) {
   );
 }
 
-/** RBI's text with the quoted sentence and the meaning words marked. */
-export function MarkedText({ text, quote }: { text: string; quote?: Range }) {
+/** RBI's text with the quoted sentence and the meaning words marked, and its defined terms as buttons (each once). */
+export function MarkedText({ text, quote, terms }: { text: string; quote?: Range; terms?: DefinedTermRef[] }) {
   // Runs in the quoted span go in one mark, so it reads as one sentence.
   const groups: { quoted: boolean; parts: Segment[] }[] = [];
-  for (const s of segments(text, quote)) {
+  for (const s of segments(text, quote, termRanges(text, terms))) {
     const last = groups[groups.length - 1];
     if (last && last.quoted === s.quoted) last.parts.push(s);
     else groups.push({ quoted: s.quoted, parts: [s] });
   }
-  const words = (parts: Segment[]) => parts.map((s, i) => (s.meaning ? <mark key={i} className="meaning-word">{s.text}</mark> : s.text));
+  const words = (parts: Segment[]) => parts.map((s, i) => (s.term ? <DefinedTerm key={i} term={s.term} label={s.text} />
+    : s.meaning ? <mark key={i} className="meaning-word">{s.text}</mark> : s.text));
   return (
     <p className="para-text">
       {groups.map((g, i) => (g.quoted ? <mark key={i} className="quote-span">{words(g.parts)}</mark> : <span key={i}>{words(g.parts)}</span>))}

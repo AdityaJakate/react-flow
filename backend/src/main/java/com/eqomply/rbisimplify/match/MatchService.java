@@ -1,6 +1,8 @@
 package com.eqomply.rbisimplify.match;
 
 import com.eqomply.rbisimplify.applicability.ApplicabilityEngine;
+import com.eqomply.rbisimplify.entitytype.EntityClassAliasRepository;
+import com.eqomply.rbisimplify.entitytype.EntityClassAliases;
 import com.eqomply.rbisimplify.entitytype.EntityType;
 import com.eqomply.rbisimplify.entitytype.EntityTypeRepository;
 import com.fasterxml.jackson.databind.JsonNode;
@@ -11,16 +13,21 @@ import org.springframework.stereotype.Service;
 import java.util.*;
 import java.util.stream.Collectors;
 
-/** Builds a {@link ProfileMatch} for a reader's answers: the chosen type's questions and every chapter rule, read once. */
+/**
+ * Builds a {@link ProfileMatch} for a reader's answers: the chosen type's questions, every chapter rule and the older
+ * class names ({@link EntityClassAliases}), read once.
+ */
 @Service
 public class MatchService {
     private final ApplicabilityEngine engine;
     private final EntityTypeRepository entityTypes;
     private final JdbcTemplate jdbc;
     private final ObjectMapper mapper;
+    private final EntityClassAliasRepository aliases;
 
-    public MatchService(ApplicabilityEngine engine, EntityTypeRepository entityTypes, JdbcTemplate jdbc, ObjectMapper mapper) {
-        this.engine = engine; this.entityTypes = entityTypes; this.jdbc = jdbc; this.mapper = mapper;
+    public MatchService(ApplicabilityEngine engine, EntityTypeRepository entityTypes, JdbcTemplate jdbc, ObjectMapper mapper,
+                        EntityClassAliasRepository aliases) {
+        this.engine = engine; this.entityTypes = entityTypes; this.jdbc = jdbc; this.mapper = mapper; this.aliases = aliases;
     }
 
     /** Empty when the reader has not chosen an entity type. */
@@ -31,7 +38,8 @@ public class MatchService {
         Map<String, String> names = types.stream().collect(Collectors.toMap(t -> t.code, t -> t.name));
         JsonNode schema = types.stream().filter(t -> t.code.equals(typeCode.toString())).findFirst()
                 .map(t -> t.attributeSchema).orElse(null);
-        return Optional.of(new ProfileMatch(engine, profile, ProfileQuestions.of(names, schema), chapterRules()));
+        EntityClassAliases old = aliases.load();
+        return Optional.of(new ProfileMatch(engine, profile, ProfileQuestions.of(names, schema, old), chapterRules(), old));
     }
 
     private Map<Long, List<JsonNode>> chapterRules() {

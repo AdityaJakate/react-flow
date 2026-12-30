@@ -1,5 +1,5 @@
 import { expect, it } from 'vitest';
-import { emptyQueueText, nextAfter, parseRule, queueCountText, rbiTextHeading, reportBadge, reviewSourceTag, reviewedLine, reviewedSentence, ruleText } from './review';
+import { documentCountText, emptyQueueText, nextAfter, nextToCheck, parseRule, queueCountText, rbiTextHeading, reportBadge, reviewSourceTag, reviewedLine, reviewedSentence, ruleText } from './review';
 
 it('tags a queue item as the register would', () => {
   expect(reviewSourceTag({ reviewState: 'unchecked', source: 'ai' })).toEqual({ kind: 'AI_UNCHECKED' });
@@ -59,4 +59,20 @@ it('says what an empty queue means', () => {
   expect(emptyQueueText('unchecked', false).title).toBe('Nothing left to check with these filters.');
   expect(emptyQueueText('reviewed', false).title).toBe('No reviewed duties with these filters.');
   expect(emptyQueueText('reviewed', true)).toEqual({ title: 'No duties with reports with these filters.', body: 'Turn off Only duties with reports to see the rest.' });
+});
+
+it("in a document's list, goes on to the next line still to check, wrapping round, and counts the document's duties", () => {
+  const rows = [
+    { code: 'a', reviewState: 'unchecked' as const },
+    { code: 'b', reviewState: 'reviewed' as const },
+    { code: 'c', reviewState: 'reviewed' as const, secondCheck: { state: 'pending' as const, reason: 'edit' } },
+    { code: 'd', reviewState: 'unchecked' as const },
+  ];
+  expect(nextToCheck(rows, 'a')?.code).toBe('d');
+  expect(nextToCheck(rows, 'd')?.code).toBe('a');
+  expect(nextToCheck(rows, 'b')?.code).toBe('d');
+  expect(nextToCheck([rows[0], rows[1]], 'a')).toBeUndefined();
+  expect(nextToCheck(rows, 'far')).toBeUndefined();
+  expect(documentCountText(31)).toBe('31 duties in this document');
+  expect(documentCountText(1, true)).toBe('1 duty in this document with reports');
 });

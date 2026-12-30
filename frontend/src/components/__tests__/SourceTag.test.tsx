@@ -74,3 +74,14 @@ it("says under a duty that RBI's text prevails", () => {
   render(<DutyFootLine />);
   expect(screen.getByText("RBI's text prevails. Reading aid, not legal advice.")).toBeInTheDocument();
 });
+
+it('marks a line that waits for a second editor in amber, edited or checked once', () => {
+  expect(sourceTagText({ kind: 'SECOND_CHECK_PENDING' })).toBe('Edited, second check pending');
+  expect(sourceTagText({ kind: 'SECOND_CHECK_PENDING', secondCheckReason: 'high_risk_edit' })).toBe('Edited, second check pending');
+  expect(sourceTagText({ kind: 'SECOND_CHECK_PENDING', secondCheckReason: 'high_risk_accept' })).toBe('Checked once, second check pending');
+  render(<SourceTag tag={{ kind: 'SECOND_CHECK_PENDING' }} />);
+  const tag = screen.getByText('Edited, second check pending');
+  expect(tag).toHaveClass('badge-amber');
+  expect(tag).toHaveClass('badge-dashed');
+  expect(tag).not.toHaveClass('badge-ai');
+});

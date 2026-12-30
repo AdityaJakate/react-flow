@@ -21,14 +21,35 @@ import java.util.regex.Pattern;
 public final class ParagraphIndex {
     /** One stored paragraph. */
     public record Para(String no, String chapterCode, String chapterName, String body) {
-        /** The chapter as an address writes it: "IV" for "Chapter IV: Scope", else the chapter's own code. */
+        /**
+         * The chapter as an address writes it: "IV" for "Chapter IV: Scope", "Annex II" for "Annex II: Format of the
+         * return", else the chapter's own code.
+         */
         public String chapterLabel() {
             if (chapterName != null) {
                 Matcher m = CHAPTER_NAME.matcher(chapterName.strip());
                 if (m.find()) return m.group(1).toUpperCase(Locale.ROOT);
+                String annex = annexLabel(chapterName);
+                if (annex != null) return annex;
             }
             return chapterCode;
         }
+
+        /** An annex's paragraph ("Annex II", "Appendix A"): always cited with its annex, as RBI's texts cite it. */
+        public boolean inAnnex() { return chapterName != null && annexLabel(chapterName) != null; }
+    }
+
+    private static final Pattern ANNEX_NAME = Pattern.compile("^(annex(?:ure)?|appendix)\\s*[-\u2013\u2014]?\\s*([ivxlc]+|\\d{1,2}|[a-z])\\b",
+            Pattern.CASE_INSENSITIVE);
+
+    /** "Annex II" for a chapter named "Annex II: Format" or "Annexure - 2"; null for any other name. */
+    public static String annexLabel(String chapterName) {
+        if (chapterName == null) return null;
+        Matcher m = ANNEX_NAME.matcher(chapterName.strip());
+        if (!m.find()) return null;
+        String word = m.group(1).toLowerCase(Locale.ROOT);
+        String w = word.startsWith("appendix") ? "Appendix" : word.equals("annexure") ? "Annexure" : "Annex";
+        return w + " " + m.group(2).toUpperCase(Locale.ROOT);
     }
 
     /** How a citation part resolved. */
@@ -49,8 +70,15 @@ public final class ParagraphIndex {
      * One citation part resolved. {@code paragraphs}: what it names (for AMBIGUOUS, every candidate). {@code label}:
      * the paragraph as the prompt labels it, "IV/2" or "2" or "Intro"; {@code address}: as readers see it, with the
      * sub-clause the citation gave, "Ch IV, 2(1)(b)" or "Para 5.1(ii)". Both null unless FOUND or INTRO.
+     * {@code clause}: the clause the citation names inside the paragraph, as cited and not yet checked against the
+     * paragraph's text ("(1)(b)", "proviso", "(b) second proviso", "explanation 1"); null when it names none.
+     * {@link ClauseSpans#find} checks it.
      */
-    public record Resolution(Status status, String cited, List<Para> paragraphs, String label, String address) {
+    public record Resolution(Status status, String cited, List<Para> paragraphs, String label, String address, String clause) {
+        public Resolution(Status status, String cited, List<Para> paragraphs, String label, String address) {
+            this(status, cited, paragraphs, label, address, null);
+        }
+
         public boolean found() { return status == Status.FOUND || status == Status.INTRO; }
     }
 
@@ -58,6 +86,11 @@ public final class ParagraphIndex {
             Pattern.CASE_INSENSITIVE);
     /** "ch iv", "chapter iiia", "ch 3": a chapter on its own. Keys are lower case. */
     private static final Pattern CHAPTER_ONLY = Pattern.compile("^ch(?:apter)?\\.?\\s*([ivxlc]+[a-z]?|\\d{1,2}[a-z]?|c\\d+)$");
+    /** "annex ii", "annexure 2", "appendix a": an annex on its own. Keys are lower case. */
+    private static final Pattern ANNEX_ONLY = Pattern.compile("^((?:annex(?:ure)?|appendix)\\s*[-\u2013\u2014]?\\s*(?:[ivxlc]+|\\d{1,2}|[a-z]))$");
+    /** "annex ii/3", "annex ii, 3", "annex ii para 3", "annex ii 3". */
+    private static final Pattern ANNEX_PREFIX = Pattern.compile(
+            "^((?:annex(?:ure)?|appendix)\\s*[-\u2013\u2014]?\\s*(?:[ivxlc]+|\\d{1,2}|[a-z]))\\s*[/,:\\-\u2013\\s]\\s*(?:para(?:graph)?\\.?\\s*)?(\\d.*)$");
     /** "ch iv 2", "ch iv/2", "ch iv-2", "chapter iv: 2". */
     private static final Pattern CHAPTER_PREFIX = Pattern.compile("^ch(?:apter)?\\.?\\s*([ivxlc]+[a-z]?|\\d{1,2}[a-z]?|c\\d+)\\s*[/:,\\-–\\s]\\s*(\\d.*)$");
     /** "iv/2", "iv-2", "iv 2": a Roman chapter number, then the paragraph. */
@@ -66,6 +99,8 @@ public final class ParagraphIndex {
     private static final Pattern LABEL_PREFIX = Pattern.compile("^([a-z0-9]+)\\s*/\\s*(\\d.*)$");
     /** "5.1(ii)" → "5.1" and "(ii)"; anything after (a range's "-5.3") is ignored. */
     private static final Pattern NUMBER = Pattern.compile("^(\\d{1,3}[a-z]{0,2}(?:\\.\\d{1,3}[a-z]?)*)\\s*((?:\\([^()]{1,8}\\)\\s*)*)");
+    /** After the number and its clauses: "proviso", "second proviso", "explanation 1", "explanation (ii)". */
+    private static final Pattern QUALIFIER = Pattern.compile("^\\s*((?:(?:first|second|third|fourth|fifth)\\s+)?proviso|explanation(?:\\s*\\(?(?:\\d{1,2}|[ivx]{1,4})\\)?)?)(?![a-z0-9])");
 
     private final Map<String, List<Para>> byNo = new HashMap<>();
     private final Map<String, List<Para>> byChapter = new HashMap<>();
@@ -112,6 +147,7 @@ public final class ParagraphIndex {
     public String label(Para p) {
         if (p.no() == null || p.no().isBlank()) return null;
         if ("Intro".equals(p.no()) && p.chapterCode() == null) return "Intro";
+        if (p.inAnnex() && !key(p.no()).equals(key(p.chapterLabel()))) return p.chapterLabel() + "/" + p.no();
         return repeated.contains(key(p.no())) && p.chapterLabel() != null ? p.chapterLabel() + "/" + p.no() : p.no();
     }
 
@@ -119,6 +155,7 @@ public final class ParagraphIndex {
     public String address(Para p, String subClause) {
         String sub = subClause == null ? "" : subClause;
         if ("Intro".equals(p.no()) && p.chapterCode() == null) return "Intro";
+        if (p.inAnnex()) return key(p.no()).equals(key(p.chapterLabel())) ? p.chapterLabel() + sub : p.chapterLabel() + ", " + p.no() + sub;
         return repeated.contains(key(p.no())) && p.chapterLabel() != null
                 ? "Ch " + p.chapterLabel() + ", " + p.no() + sub : "Para " + p.no() + sub;
     }
@@ -149,7 +186,8 @@ public final class ParagraphIndex {
         for (String p : citation.split("[,;]| and ")) if (!key(p).isEmpty()) parts.add(p);
         for (int i = 0; i < parts.size(); i++) {
             String part = parts.get(i);
-            if (i + 1 < parts.size() && CHAPTER_ONLY.matcher(key(part)).matches() && NUMBER.matcher(key(parts.get(i + 1))).find()) {
+            boolean chapterAlone = CHAPTER_ONLY.matcher(key(part)).matches() || ANNEX_ONLY.matcher(key(part)).matches();
+            if (i + 1 < parts.size() && chapterAlone && NUMBER.matcher(key(parts.get(i + 1))).find()) {
                 Resolution joined = resolve(part.strip() + " " + parts.get(i + 1).strip());
                 if (joined.status() == Status.FOUND) { out.add(joined); i++; continue; }
             }
@@ -165,6 +203,11 @@ public final class ParagraphIndex {
             return preamble == null ? new Resolution(Status.NOT_FOUND, part, List.of(), null, null)
                     : new Resolution(Status.INTRO, part, List.of(new Para("Intro", null, null, preamble)), "Intro", "Intro");
         }
+        Matcher annexOnly = ANNEX_ONLY.matcher(k);
+        if (annexOnly.matches() && !byNo.containsKey(k)) {
+            List<Para> ps = byChapter.getOrDefault(annexKey(annexOnly.group(1)), List.of());
+            return new Resolution(ps.isEmpty() ? Status.NOT_FOUND : Status.CHAPTER, part, ps, null, null);
+        }
         Matcher only = CHAPTER_ONLY.matcher(k);
         if (only.matches()) {
             List<Para> ps = byChapter.getOrDefault(only.group(1), List.of());
@@ -174,13 +217,22 @@ public final class ParagraphIndex {
         Matcher cp = CHAPTER_PREFIX.matcher(k);
         Matcher rp = ROMAN_PREFIX.matcher(k);
         Matcher lp = LABEL_PREFIX.matcher(k);
-        if (cp.matches()) { chapter = cp.group(1); rest = cp.group(2).strip(); }
+        Matcher ap = ANNEX_PREFIX.matcher(k);
+        if (ap.matches()) { chapter = annexKey(ap.group(1)); rest = ap.group(2).strip(); }
+        else if (cp.matches()) { chapter = cp.group(1); rest = cp.group(2).strip(); }
         else if (rp.matches()) { chapter = rp.group(1); rest = rp.group(2).strip(); }
         else if (lp.matches() && byChapter.containsKey(lp.group(1))) { chapter = lp.group(1); rest = lp.group(2).strip(); }
         Matcher n = NUMBER.matcher(rest);
         boolean numbered = n.find();
         String no = numbered ? n.group(1) : rest;
         String sub = numbered ? n.group(2).replace(" ", "") : "";
+        String clause = null;
+        if (numbered) {
+            Matcher q = QUALIFIER.matcher(rest.substring(n.end()));
+            String qualifier = q.find() ? q.group(1).replaceAll("\\s+", " ") : null;
+            String joined = sub + (qualifier == null ? "" : (sub.isEmpty() ? "" : " ") + qualifier);
+            clause = joined.isEmpty() ? null : joined;
+        }
         List<Para> candidates = candidates(rest, no, sub);
         if (chapter != null) {
             String c = chapter;
@@ -190,8 +242,11 @@ public final class ParagraphIndex {
         if (chapters(candidates) > 1) return new Resolution(Status.AMBIGUOUS, part, candidates, null, null);
         Para first = candidates.get(0);
         // A sub-clause stored as its own paragraph ("41(1)") is already in the number.
-        String shownSub = key(first.no()).replace(" ", "").equals(no + sub) ? "" : sub;
-        return new Resolution(Status.FOUND, part, candidates, label(first), address(first, shownSub));
+        boolean subStored = key(first.no()).replace(" ", "").equals(no + sub);
+        String shownSub = subStored ? "" : sub;
+        String inParagraph = subStored ? (clause == null ? null : clause.substring(sub.length()).strip()) : clause;
+        return new Resolution(Status.FOUND, part, candidates, label(first), address(first, shownSub),
+                inParagraph == null || inParagraph.isEmpty() ? null : inParagraph);
     }
 
     /** The stored paragraphs under "41(1)", else "41", else for a dotted "5.1" the "5" an older reading stored it under. */
@@ -209,8 +264,16 @@ public final class ParagraphIndex {
         return cs.size();
     }
 
+    /** "annex ii" for "annex - ii", "annexure 2" as "annexure 2": how an annex is looked up. */
+    private static String annexKey(String cited) {
+        String label = annexLabel(cited);
+        return (label == null ? cited : label.toLowerCase(Locale.ROOT)).replace("annexure", "annex");
+    }
+
     private static List<String> chapterKeys(Para p) {
         List<String> keys = new ArrayList<>();
+        String annex = annexLabel(p.chapterName());
+        if (annex != null) keys.add(annex.toLowerCase(Locale.ROOT).replace("annexure", "annex"));
         if (p.chapterCode() != null) keys.add(p.chapterCode().strip().toLowerCase(Locale.ROOT));
         if (p.chapterName() != null) {
             String n = p.chapterName().strip().toLowerCase(Locale.ROOT);

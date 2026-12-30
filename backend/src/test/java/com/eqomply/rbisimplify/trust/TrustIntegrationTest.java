@@ -215,6 +215,11 @@ class TrustIntegrationTest {
         assertEquals(1, jdbc.queryForObject("select count(*) from obligation_change c join obligation o on o.id = c.obligation_id "
                 + "where o.code = 'o8' and c.kind = 'reviewed' and c.actor = 'editor1'", Integer.class));
         assertEquals(1, jdbc.queryForObject("select count(*) from audit_log where entity = 'obligation' and entity_id = 'o8'", Integer.class));
+        // o8 is on a theme RBI has penalised: high risk, so one editor's accept waits for a second editor (phase 2, C7).
+        mvc.perform(get("/api/view")).andExpect(jsonPath("$.obligations[?(@.code == 'o8')].sourceTag.kind").value("SECOND_CHECK_PENDING"));
+        mvc.perform(post("/api/admin/obligations/o8/verdict").with(user("editor2")).with(csrf())
+                        .contentType(MediaType.APPLICATION_JSON).content("{\"verdict\": \"second_check_pass\"}"))
+                .andExpect(status().isOk());
         mvc.perform(get("/api/view")).andExpect(jsonPath("$.obligations[?(@.code == 'o8')].sourceTag.reviewedBy").value("editor1"));
         mvc.perform(get("/api/admin/obligations").param("state", "unchecked").param("size", "5").with(user("editor1")))
                 .andExpect(status().isOk()).andExpect(jsonPath("$.items.length()").value(5));

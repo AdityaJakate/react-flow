@@ -2,7 +2,7 @@ import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { useQuery, useQueryClient } from '@tanstack/react-query';
 import { adminApi, type CandidateChange, type CandidateDuty, type CandidatesDiff } from '../../api/admin';
 import { isSignedOut } from '../../api/errors';
-import { fmtDateTime } from '../../api/format';
+import { fmtDateTime, whereCitedTitle } from '../../api/format';
 import { Button, Card, ErrorState, Loading, confirmToast, notify } from '../../components/ui';
 import { reviewKeys } from '../review/useReviewMutation';
 import { aiRunKeys, changeCount, diffCountsText, fieldLabel, isWaiting, notOnThisServer, promoteBody, promoteTitle } from './aiRuns';
@@ -60,7 +60,7 @@ function Group({ title, count, children }: { title: string; count: number; child
   );
 }
 
-const where = (d: CandidateDuty) => d.address ?? (d.para ? `Para ${d.para}` : undefined);
+const where = (d: CandidateDuty) => whereCitedTitle(d.address, d.para);
 
 function DutyRow({ duty }: { duty: CandidateDuty }) {
   return (

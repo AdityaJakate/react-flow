@@ -54,7 +54,15 @@ public class DigestSubscriptions {
      */
     @Transactional
     public void subscribe(String rawEmail, JsonNode profile) {
+        subscribe(rawEmail, profile, null);
+    }
+
+    /** {@code termsVersion}: the short terms the reader was shown, kept on the subscription; null when not sent. */
+    @Transactional
+    public void subscribe(String rawEmail, JsonNode profile, String termsVersion) {
         if (!settings.available()) throw new DigestUnavailableException();
+        String terms = termsVersion == null || termsVersion.isBlank() ? null : termsVersion.strip();
+        if (terms != null && terms.length() > 20) throw new IllegalArgumentException("termsVersion is at most 20 characters.");
         String email = EmailAddress.normalise(rawEmail);
         EntityType type = checkProfile(profile);
         ObjectNode answers = answersOnly(profile, type.attributeSchema);
@@ -62,7 +70,7 @@ public class DigestSubscriptions {
         List<DigestSubscription> known = subscriptions.findByAddress(email);
         if (!shouldSend(known, answers, now)) return;
         DigestSubscription s = new DigestSubscription();
-        s.email = email; s.profile = answers; s.status = DigestStatus.PENDING; s.createdAt = now;
+        s.email = email; s.profile = answers; s.status = DigestStatus.PENDING; s.createdAt = now; s.termsVersion = terms;
         s.confirmToken = DigestTokens.generate();
         s.unsubscribeToken = DigestTokens.generate();
         subscriptions.save(s);

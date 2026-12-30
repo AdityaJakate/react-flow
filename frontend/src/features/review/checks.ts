@@ -1,5 +1,6 @@
 import type { ReviewItem } from '../../api/admin';
-import type { DutyChecks } from '../../api/types';
+import type { DefinedTermRef, DutyChecks } from '../../api/types';
+import type { TermRange } from '../definitions/definitions';
 
 export type CheckKey = 'sentenceFound' | 'factsMatch' | 'meaningKept' | 'dueRead';
 export type ChipState = 'pass' | 'fail' | 'unknown';
@@ -151,13 +152,21 @@ export function storedQuoteRange(item: Pick<ReviewItem, 'storedQuote' | 'quoteSt
   return s! >= 0 && s! < e! && e! <= q.length ? [s!, e!] : undefined;
 }
 
-export type Segment = { text: string; quoted: boolean; meaning: boolean };
+export type Segment = { text: string; quoted: boolean; meaning: boolean; term?: DefinedTermRef };
 
-/** Cuts a text into runs that are or aren't in the quoted span and are or aren't a meaning word. */
-export function segments(text: string, quote?: Range): Segment[] {
+/**
+ * Cuts a text into runs that are or aren't in the quoted span and are or aren't a meaning word. With `terms`, each
+ * defined term is a run of its own: a meaning word inside a term isn't marked, and a term the quoted span cuts across
+ * is left plain.
+ */
+export function segments(text: string, quote?: Range, terms: TermRange[] = []): Segment[] {
+  const crosses = (a: number, b: number) => !!quote && ((a < quote[0] && b > quote[0]) || (a < quote[1] && b > quote[1]));
+  const kept = terms.filter((t) => !crosses(t.start, t.end));
+  const inTerm = (a: number, b: number) => kept.find((t) => a >= t.start && b <= t.end);
+  const words = meaningWordRanges(text).filter(([a, b]) => !kept.some((t) => a < t.end && b > t.start));
   const cuts = new Set<number>([0, text.length]);
-  const words = meaningWordRanges(text);
   for (const [a, b] of words) { cuts.add(a); cuts.add(b); }
+  for (const t of kept) { cuts.add(t.start); cuts.add(t.end); }
   if (quote) { cuts.add(quote[0]); cuts.add(quote[1]); }
   const points = [...cuts].sort((a, b) => a - b);
   const out: Segment[] = [];
@@ -166,9 +175,10 @@ export function segments(text: string, quote?: Range): Segment[] {
     if (a === b) continue;
     const quoted = !!quote && a >= quote[0] && b <= quote[1];
     const meaning = words.some(([x, y]) => a >= x && b <= y);
+    const term = inTerm(a, b)?.term;
     const last = out[out.length - 1];
-    if (last && last.quoted === quoted && last.meaning === meaning) last.text += text.slice(a, b);
-    else out.push({ text: text.slice(a, b), quoted, meaning });
+    if (last && !term && !last.term && last.quoted === quoted && last.meaning === meaning) last.text += text.slice(a, b);
+    else out.push({ text: text.slice(a, b), quoted, meaning, ...(term ? { term } : {}) });
   }
   return out;
 }

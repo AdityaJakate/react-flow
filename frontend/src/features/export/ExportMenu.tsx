@@ -6,6 +6,7 @@ import { useDisclosure } from '../../hooks/useDisclosure';
 import { useDismiss } from '../../hooks/useDismiss';
 import { useProfile } from '../profile/profile';
 import { useScope } from '../scope/scope';
+import { ShortTerms, TermsLink, useShortTerms } from '../terms/ShortTerms';
 import { EXPORT_GATING_LINE, EXPORTS, exportFilename, exportPath, exportRowCount, type ExportKind } from './export';
 import { useFileDownload } from './useFileDownload';
 
@@ -27,6 +28,7 @@ export function ExportMenu({ obligations, gate, filtered }: Props) {
   const wrap = useRef<HTMLDivElement>(null);
   const file = useFileDownload();
   const busy = file.busy as ExportKind | undefined;
+  const terms = useShortTerms();
   const error = file.error;
 
   const settings = { profile, scope };
@@ -36,6 +38,7 @@ export function ExportMenu({ obligations, gate, filtered }: Props) {
   useDismiss(wrap, menu.open, dismiss);
 
   const download = async (kind: ExportKind) => {
+    terms.seen();
     const saved = await file.start({ key: kind, path: exportPath(kind, settings), filename: (n) => n ?? exportFilename(kind), done: EXPORTS[kind].done });
     if (saved) close();
   };
@@ -45,6 +48,7 @@ export function ExportMenu({ obligations, gate, filtered }: Props) {
       <Button icon="download" {...menu.triggerProps}>Export</Button>
       {menu.open && (
         <div id={menu.panelId} className="popover export-menu" role="group" aria-label="Export">
+          {terms.show && <ShortTerms />}
           {gate ? <GateLine gate={gate} onlyUnmet />
             : <p className="small muted">The file ends with a line that says whether this register has finished its checks.</p>}
           {KINDS.map((kind) => {
@@ -68,6 +72,7 @@ export function ExportMenu({ obligations, gate, filtered }: Props) {
           <p className="small muted">Uses this page's setting: {mine ? 'Applies to me' : 'All'}.</p>
           {filtered && <p className="small muted">The file holds every duty for this setting, not only the ones these filters show.</p>}
           <p className="small muted">{EXPORT_GATING_LINE}</p>
+          {!terms.show && <TermsLink />}
           {rows === 0 && <p className="small muted" role="status">Nothing to export with these settings.</p>}
           {error && <p className="field-error" role="alert">{error}</p>}
         </div>

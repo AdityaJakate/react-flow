@@ -23,12 +23,16 @@ export function Card({ title, actions, children, className, padded = true, id, l
 }
 
 /** A figure with its label. With `to` the whole card is a link to the list behind the figure. */
-export function StatCard({ label, value, hint, tone = 'neutral', to }:
-  { label: string; value: ReactNode; hint?: string; tone?: 'neutral' | 'blue' | 'amber' | 'green'; to?: To }) {
+export function StatCard({ label, value, hint, more, tone = 'neutral', to }:
+  { label: string; value: ReactNode; hint?: string;
+    /** A second line under the hint. */
+    more?: ReactNode;
+    tone?: 'neutral' | 'blue' | 'amber' | 'green'; to?: To }) {
   const inner = (<>
     <span className="stat-label">{label}</span>
     <span className="stat-value">{value}</span>
     {hint && <span className="stat-hint">{hint}</span>}
+    {more && <span className="stat-hint">{more}</span>}
   </>);
   return to ? <Link className={`stat stat-${tone} stat-link`} to={to}>{inner}</Link> : <div className={`stat stat-${tone}`}>{inner}</div>;
 }

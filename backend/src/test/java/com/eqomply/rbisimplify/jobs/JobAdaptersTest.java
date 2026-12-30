@@ -192,7 +192,7 @@ class JobAdaptersTest {
                 java.util.List.of("AI"), true, 13);
         JobResult r = GoldenScoreJob.toResult(new com.eqomply.rbisimplify.golden.GoldenScoreService.Run(4, java.time.Instant.parse("2026-12-28T00:00:00Z"), result));
         assertEquals(Outcome.SUCCEEDED, r.outcome());
-        assertEquals("0 documents scored: recall 18.2%, precision 90%, citation accuracy 99.5%, exact sentence not measured, meaning kept 83.1%, "
+        assertEquals("0 documents scored: recall 18.2%, precision 90%, citation accuracy 99.5%, clause accuracy not measured, exact sentence not measured, meaning kept 83.1%, "
                 + "due agreement 6.3%. 1 hand-checked document isn't in the register.", r.summary());
         assertEquals(4L, r.details().get("goldenRunId"));
         assertFalse(new GoldenScoreJob(null).scheduled());

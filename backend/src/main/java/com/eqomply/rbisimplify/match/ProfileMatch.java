@@ -4,24 +4,35 @@ import com.eqomply.rbisimplify.applicability.ApplicabilityEngine;
 import com.eqomply.rbisimplify.document.Document;
 import com.eqomply.rbisimplify.document.Dtos.MatchReason;
 import com.eqomply.rbisimplify.document.Dtos.ProfileAnswer;
+import com.eqomply.rbisimplify.entitytype.EntityClassAliases;
 import com.fasterxml.jackson.databind.JsonNode;
 
 import java.util.*;
 
-/** One reader's answers, ready to match documents and to explain the result in the setup questions' words. */
+/**
+ * One reader's answers, ready to match documents and to explain the result in the setup questions' words. A rule that
+ * still names an older class (NBFC-D, NBFC-ND-SI) is read as today's type, NBFC type and layers ({@link EntityClassAliases}).
+ */
 public final class ProfileMatch {
     private final ApplicabilityEngine engine;
     private final Map<String, Object> profile;
     private final ProfileQuestions questions;
     private final Map<Long, List<JsonNode>> chapterRules;
+    private final EntityClassAliases aliases;
 
     ProfileMatch(ApplicabilityEngine engine, Map<String, Object> profile, ProfileQuestions questions,
                  Map<Long, List<JsonNode>> chapterRules) {
+        this(engine, profile, questions, chapterRules, EntityClassAliases.NONE);
+    }
+
+    ProfileMatch(ApplicabilityEngine engine, Map<String, Object> profile, ProfileQuestions questions,
+                 Map<Long, List<JsonNode>> chapterRules, EntityClassAliases aliases) {
         this.engine = engine; this.profile = profile; this.questions = questions; this.chapterRules = chapterRules;
+        this.aliases = aliases == null ? EntityClassAliases.NONE : aliases;
     }
 
     public boolean matches(JsonNode rule) {
-        return engine.matches(rule, profile);
+        return engine.matches(aliases.normalize(rule), profile);
     }
 
     /**
@@ -29,12 +40,14 @@ public final class ProfileMatch {
      * {@link DocumentMatcher}, so neither its chapters' nor its obligations' rules are needed.
      */
     public boolean applies(JsonNode documentRule) {
-        return engine.matches(documentRule, profile);
+        return engine.matches(aliases.normalize(documentRule), profile);
     }
 
     /** @param obligationRules the rules of the document's current obligations */
     public DocumentMatch match(Document d, Collection<JsonNode> obligationRules) {
-        return DocumentMatcher.match(engine, profile, d.applicability, chapterRules(d), obligationRules);
+        return DocumentMatcher.match(engine, profile, aliases.normalize(d.applicability),
+                chapterRules(d).stream().map(aliases::normalize).toList(),
+                obligationRules.stream().map(aliases::normalize).toList());
     }
 
     public List<JsonNode> chapterRules(Document d) {

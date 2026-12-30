@@ -115,4 +115,38 @@ class RbiPageParserTest {
         assertEquals("The NBFC shall convey the sanction in writing.", ps.get(1).body(), "the number is not part of the text");
         assertTrue(ps.get(4).body().endsWith("5 crore is the limit for such loans, as part of 12A."), "\"5 crore\" is no paragraph number");
     }
+
+    @Test
+    void annexesAfterTheSignOffAreReadAsTheirOwnChapters() throws IOException {
+        RbiPageParser.Page p = RbiPageParser.parse(fixture("circular-with-annexes.html"), "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=1");
+        assertEquals(LocalDate.of(2026, 11, 3), p.issuedOn());
+        assertEquals(List.of("Opening text", "Annex I", "Annex II: Checklist for the Board"),
+                p.chapters().stream().map(RbiPageParser.Chapter::name).toList());
+        List<RbiPageParser.Para> body = p.chapters().get(0).paragraphs();
+        assertEquals(List.of("1", "2", "3", "4"), body.stream().map(RbiPageParser.Para::no).toList());
+        assertTrue(body.stream().noneMatch(x -> x.body().contains("Yours faithfully") || x.body().contains("Kumar") || x.body().contains("Encl")),
+                "the sign-off, the signature and the enclosure line are not text");
+
+        List<RbiPageParser.Para> annex1 = p.chapters().get(1).paragraphs();
+        assertEquals(List.of("Annex I", "1", "2"), annex1.stream().map(RbiPageParser.Para::no).toList(),
+                "unnumbered annex text is cited by the annex's name");
+        assertTrue(annex1.get(0).body().startsWith("Format for reporting large exposures"));
+        assertTrue(annex1.get(0).body().contains("Sr. No. | Name of counterparty | Exposure (₹ crore)"), "the table is kept as rows");
+        assertEquals("The NBFC shall report each counterparty whose exposure is 10 per cent or more of its Tier I capital.", annex1.get(1).body());
+
+        List<RbiPageParser.Para> annex2 = p.chapters().get(2).paragraphs();
+        assertEquals(1, annex2.size());
+        assertEquals("Annex II", annex2.get(0).no());
+        assertTrue(annex2.get(0).body().contains("(a) Whether the exposure limits were breached during the year."));
+        assertTrue(annex2.get(0).body().contains("Note: The checklist is indicative."));
+    }
+
+    @Test
+    void aSignOffWithNoAnnexStillEndsTheText() throws IOException {
+        RbiPageParser.Page p = RbiPageParser.parse(fixture("notification-13740.html"), "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13740");
+        assertEquals(1, p.chapters().size(), "nothing after the sign-off starts an annex");
+        assertTrue(RbiPageParser.ANNEX.matcher("Annexure - 2: Format").matches());
+        assertTrue(RbiPageParser.ANNEX.matcher("APPENDIX A").matches());
+        assertFalse(RbiPageParser.ANNEX.matcher("Annual report of the bank").matches());
+    }
 }

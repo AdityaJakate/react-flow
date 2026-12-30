@@ -26,13 +26,23 @@ public class ReviewAdminController {
         this.queue = queue; this.applicability = applicability; this.coverage = coverage; this.reports = reports;
     }
 
-    /** withReports: only duties readers sent a report about, in either state; total counts those. */
+    /**
+     * withReports: only duties readers sent a report about, in either state; total counts those. order: risk (default)
+     * or register. mode=document: one document's duties in its own order, with progress (needs document).
+     */
     @GetMapping("/review/queue")
     public ReviewQueuePage queue(@RequestParam(defaultValue = "unchecked") String state,
                                  @RequestParam(required = false) String entityType, @RequestParam(required = false) String document,
                                  @RequestParam(defaultValue = "false") boolean withReports,
+                                 @RequestParam(defaultValue = "risk") String order, @RequestParam(required = false) String mode,
                                  @RequestParam(defaultValue = "0") int page, @RequestParam(defaultValue = "20") int size) {
-        return queue.page(state, new ReviewQueue.Filter(blankToNull(entityType), blankToNull(document), withReports), page, size);
+        ReviewQueue.Order o;
+        if ("document".equals(mode)) o = ReviewQueue.Order.DOCUMENT;
+        else if (mode != null && !mode.isBlank()) throw new IllegalArgumentException("mode is document, or left out.");
+        else if ("risk".equals(order)) o = ReviewQueue.Order.RISK;
+        else if ("register".equals(order)) o = ReviewQueue.Order.REGISTER;
+        else throw new IllegalArgumentException("order is risk or register.");
+        return queue.page(state, new ReviewQueue.Filter(blankToNull(entityType), blankToNull(document), withReports), o, page, size);
     }
 
     /** One duty as the review screen shows it, in any review state. */
@@ -63,11 +73,11 @@ public class ReviewAdminController {
         return ResponseEntity.noContent().build();
     }
 
-    /** status: new, done or all. */
+    /** status: new (open), done (closed), all, or one status; type: one report type, or left out for all. */
     @GetMapping("/reports")
-    public ReportPage reports(@RequestParam(defaultValue = "new") String status, @RequestParam(defaultValue = "0") int page,
-                              @RequestParam(defaultValue = "50") int size) {
-        return reports.list(status, page, size);
+    public ReportPage reports(@RequestParam(defaultValue = "new") String status, @RequestParam(required = false) String type,
+                              @RequestParam(defaultValue = "0") int page, @RequestParam(defaultValue = "50") int size) {
+        return reports.list(status, blankToNull(type), page, size);
     }
 
     @GetMapping("/obligations/{code}/reports")
@@ -75,11 +85,18 @@ public class ReviewAdminController {
         return reports.forObligation(code);
     }
 
-    public record ReportStatusRequest(String status) {}
+    /** {@code note}: shown to the reader on the tracking page; left out keeps the note as it is. */
+    public record ReportStatusRequest(String status, String note) {}
 
     @PutMapping("/reports/{id}")
     public ReportView setReportStatus(@PathVariable long id, @RequestBody ReportStatusRequest body, Authentication a) {
-        return reports.setStatus(id, body.status(), a.getName());
+        return reports.setStatus(id, body.status(), body.note(), a.getName());
+    }
+
+    /** The reader's contact, to reply; every reveal is written to the admin log. */
+    @PostMapping("/reports/{id}/contact/reveal")
+    public ErrorReports.Revealed revealContact(@PathVariable long id, Authentication a) {
+        return reports.revealContact(id, a.getName());
     }
 
     private static String blankToNull(String s) {

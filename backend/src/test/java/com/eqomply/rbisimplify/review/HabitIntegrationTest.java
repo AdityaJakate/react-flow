@@ -198,7 +198,11 @@ class HabitIntegrationTest {
         mvc.perform(post("/api/digest/subscribe").contentType(MediaType.APPLICATION_JSON)
                 .content("{\"email\":\"asha@example.com\",\"profile\":" + NBFC + "}")).andExpect(status().isForbidden()); // no CSRF
 
-        mvc.perform(subscribe("Asha@Example.com", NBFC)).andExpect(status().isAccepted());
+        mvc.perform(post("/api/digest/subscribe").with(csrf()).contentType(MediaType.APPLICATION_JSON)
+                .content("{\"email\":\"Asha@Example.com\",\"profile\":" + NBFC + ",\"termsVersion\":\"2026-12-28\"}"))
+                .andExpect(status().isAccepted());
+        assertEquals("2026-12-28", jdbc.queryForObject("select terms_version from digest_subscription", String.class),
+                "the terms version the reader saw is kept");
         List<MimeMessage> confirm = sent();
         assertEquals(1, confirm.size());
         assertEquals("Confirm your weekly RBI Simplify email", confirm.get(0).getSubject());
@@ -402,20 +406,23 @@ class HabitIntegrationTest {
         mvc.perform(post("/api/reports").contentType(MediaType.APPLICATION_JSON)
                 .content("{\"obligationCode\":\"" + code + "\",\"message\":\"The date in this duty is wrong.\"}"))
                 .andExpect(status().isForbidden()); // no CSRF
-        mvc.perform(report(code, "  The date in this duty is wrong.  ", "asha@example.com")).andExpect(status().isAccepted());
+        mvc.perform(report(code, "  The date in this duty is wrong.  ", "asha@example.com")).andExpect(status().isAccepted())
+                .andExpect(jsonPath("$.token").value(matchesPattern("[A-Za-z0-9_-]{43}")));
 
         MvcResult list = mvc.perform(get("/api/admin/reports").with(user("editor"))).andExpect(status().isOk())
                 .andExpect(jsonPath("$.items[0].obligationCode").value(code))
                 .andExpect(jsonPath("$.items[0].message").value("The date in this duty is wrong."))
-                .andExpect(jsonPath("$.items[0].contact").value("asha@example.com"))
-                .andExpect(jsonPath("$.items[0].status").value("new")).andReturn();
+                .andExpect(jsonPath("$.items[0].contactMasked").value("a***@example.com"))
+                .andExpect(jsonPath("$.items[0].contact").doesNotExist())
+                .andExpect(jsonPath("$.items[0].type").value("other"))
+                .andExpect(jsonPath("$.items[0].status").value("received")).andReturn();
         long id = json.readTree(list.getResponse().getContentAsString()).at("/items/0/id").asLong();
         mvc.perform(get("/api/admin/review/items/" + code).with(user("editor")))
                 .andExpect(jsonPath("$.reportsNew").value(1)).andExpect(jsonPath("$.reportsTotal").value(1));
         mvc.perform(put("/api/admin/reports/" + id).contentType(MediaType.APPLICATION_JSON).content("{\"status\":\"done\"}")
-                .with(user("editor")).with(csrf())).andExpect(status().isOk()).andExpect(jsonPath("$.status").value("done"));
+                .with(user("editor")).with(csrf())).andExpect(status().isOk()).andExpect(jsonPath("$.status").value("no_change"));
         mvc.perform(get("/api/admin/obligations/" + code + "/reports").with(user("editor")))
-                .andExpect(jsonPath("$[0].status").value("done"));
+                .andExpect(jsonPath("$[0].status").value("no_change"));
         mvc.perform(get("/api/admin/reports")).andExpect(status().isUnauthorized());
     }
 

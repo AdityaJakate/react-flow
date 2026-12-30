@@ -1,6 +1,18 @@
 package com.eqomply.rbisimplify.howitworks;
 
+import com.eqomply.rbisimplify.ai.AiCheckService;
 import com.eqomply.rbisimplify.ai.AiRunLog;
+import com.eqomply.rbisimplify.ai.ChapterReading;
+import com.eqomply.rbisimplify.entitytype.EntityClassAliases;
+import com.eqomply.rbisimplify.obligation.BearerRules;
+import com.eqomply.rbisimplify.obligation.DutySentenceScanner;
+import com.eqomply.rbisimplify.obligation.InForceDates;
+import com.eqomply.rbisimplify.obligation.DutyRisk;
+import com.eqomply.rbisimplify.obligation.RejectionMemory;
+import com.eqomply.rbisimplify.review.AuditSampler;
+import com.eqomply.rbisimplify.review.BatchRules;
+import com.eqomply.rbisimplify.review.ContactMask;
+import com.eqomply.rbisimplify.review.SecondCheckPolicy;
 import com.eqomply.rbisimplify.ai.ShadowCandidates;
 import com.eqomply.rbisimplify.applicability.JsonRuleEngine;
 import com.eqomply.rbisimplify.golden.GoldenScorer;
@@ -46,7 +58,14 @@ class HowItWorksPartsTest {
             FaqIndexParser.class, FaqPageParser.class, FaqLinker.class, ObligationMatcher.class, AiRunLog.class, ShadowCandidates.class, ParagraphIndex.class, QuoteVerifier.class,
             SentencePicker.class, FactCheck.class, MeaningWords.class,
             DueRuleParser.class, DutyClassifier.class, RepealAnnexParser.class, ReturnMentions.class, JsonRuleEngine.class,
-            DocumentMatcher.class, ProfileParser.class, ExportGate.class, GoldenScorer.class);
+            DocumentMatcher.class, ProfileParser.class, ExportGate.class, GoldenScorer.class, RejectionMemory.class, DutyRisk.class,
+            SecondCheckPolicy.class, AuditSampler.class, BatchRules.class, ContactMask.class, AiCheckService.class,
+            ChapterReading.class, BearerRules.class, InForceDates.class, DutySentenceScanner.class, EntityClassAliases.class,
+            com.eqomply.rbisimplify.amendment.AmendmentGrammar.class, com.eqomply.rbisimplify.amendment.AmendmentApplier.class,
+            com.eqomply.rbisimplify.review.DutyTextFollowUp.class, com.eqomply.rbisimplify.successor.SuccessorRules.class,
+            com.eqomply.rbisimplify.document.VersionTimeline.class, com.eqomply.rbisimplify.obligation.ClauseSpans.class,
+            com.eqomply.rbisimplify.ingest.rbi.AnnexText.class, com.eqomply.rbisimplify.definition.DefinitionParser.class,
+            com.eqomply.rbisimplify.carveout.CarveOutRules.class);
 
     static List<Class<?>> described() { return DESCRIBED; }
 

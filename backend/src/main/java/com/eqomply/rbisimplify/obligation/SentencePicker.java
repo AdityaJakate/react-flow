@@ -152,7 +152,7 @@ public final class SentencePicker {
     }
 
     /** Content words, lower case, with plural and tense endings taken off. */
-    static Set<String> words(String text) {
+    public static Set<String> words(String text) {
         Set<String> out = new HashSet<>();
         for (String w : text.toLowerCase(Locale.ROOT).split("[^\\p{L}\\p{N}]+")) {
             if (w.length() < 2 || STOP.contains(w)) continue;

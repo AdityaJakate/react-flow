@@ -43,12 +43,13 @@ public class DigestController {
         return new DigestAvailability(settings.available(), gate.get());
     }
 
-    public record SubscribeRequest(String email, JsonNode profile) {}
+    /** {@code termsVersion}: the version of the short terms of use the reader was shown, if any ({@link com.eqomply.rbisimplify.common.TermsOfUse}). */
+    public record SubscribeRequest(String email, JsonNode profile, String termsVersion) {}
 
     /** Always 202 for a well-formed request: it never says whether the address is known. */
     @PostMapping("/subscribe")
     public ResponseEntity<Void> subscribe(@RequestBody SubscribeRequest body) {
-        subscriptions.subscribe(body.email(), body.profile());
+        subscriptions.subscribe(body.email(), body.profile(), body.termsVersion());
         return ResponseEntity.accepted().build();
     }
 

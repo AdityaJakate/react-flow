@@ -14,6 +14,14 @@ public interface ObligationRepository extends JpaRepository<Obligation, Long> {
     List<Obligation> findByDocumentOrderBySortOrder(Document document);
     List<Obligation> findByDocumentAndSourceOrderBySortOrder(Document document, String source);
     Optional<Obligation> findByCode(String code);
+
+    /**
+     * The duty, locked for the rest of the transaction: verdicts, second checks, audits and batch accepts on one duty
+     * happen one after the other, so two editors can't both pass (or pass and fail) the same second check.
+     */
+    @org.springframework.data.jpa.repository.Lock(jakarta.persistence.LockModeType.PESSIMISTIC_WRITE)
+    @Query("select o from Obligation o where o.code = :code")
+    Optional<Obligation> lockByCode(@org.springframework.data.repository.query.Param("code") String code);
     List<Obligation> findByCodeIn(java.util.Collection<String> codes);
 
     /** What a reader's report shows of its duty, in one query: [code, title, document code, short title, title, review state]. */

@@ -22,13 +22,17 @@ public class OpenAiStyleSimplifier implements Simplifier {
     static final String SHAPE = """
             Reply with one JSON object and nothing else, in exactly this shape:
             {"summary": ["..."], "whatChanged": "...",
-             "obligations": [{"title": "...", "plain": "...", "paragraphs": ["12"], "due": "...", "dutyType": "return", "functions": ["cco"]}],
+             "obligations": [{"title": "...", "plain": "...", "paragraphs": ["12"], "due": "...", "dutyType": "return", "functions": ["cco"],
+                              "quote": "...", "bearer": "entity"}],
              "penalties": [{"text": "...", "paragraphs": ["12"]}]}
             summary: 3 to 6 short sentences in plain English. whatChanged: what an amendment, notification or circular changes, or "".
             obligations: at most 25, most important first; title of at most 12 words; due as the text states it, or "";
             dutyType is exactly one of policy, return, disclosure, board_approval, prohibition, records, process (anything else);
             functions lists who carries the duty out, any of board, acb, rmc, alco, itsc_ciso, cco, principal_officer,
             nodal_officer, internal_audit, credit, ops, or [] when the text names none.
+            quote: the one sentence of the first cited paragraph that sets the duty, word for word, or "".
+            bearer: who the sentence makes do it, exactly one of entity, rbi, customer, auditor, other_body; entity unless
+            the sentence plainly names someone else.
             Use [] when there are none.""";
 
     /** The shape of a due and duty type pass answer ({@link DutyPassResult}). */
@@ -40,6 +44,12 @@ public class OpenAiStyleSimplifier implements Simplifier {
             dutyType is exactly one of policy, return, disclosure, board_approval, prohibition, records, process (anything else);
             functions lists who carries the duty out, any of board, acb, rmc, alco, itsc_ciso, cco, principal_officer,
             nodal_officer, internal_audit, credit, ops, or [] when the text names none.""";
+
+    /** The shape of an AI checker answer ({@link DutyCheckResult}). */
+    static final String CHECK_SHAPE = """
+            Reply with one JSON object and nothing else, in exactly this shape:
+            {"verdict": "supports", "reason": "..."}
+            verdict is exactly one of supports, partly, does_not_support; reason is one short plain sentence.""";
 
     private static final ObjectMapper JSON = new ObjectMapper().configure(DeserializationFeature.FAIL_ON_UNKNOWN_PROPERTIES, false);
 
@@ -73,6 +83,9 @@ public class OpenAiStyleSimplifier implements Simplifier {
 
     @Override
     public Reply<DutyPassResult> fillDuties(String system, String user) { return ask(system, user, DUTY_PASS_SHAPE, DutyPassResult.class); }
+
+    @Override
+    public Reply<DutyCheckResult> checkDuty(String system, String user) { return ask(system, user, CHECK_SHAPE, DutyCheckResult.class); }
 
     /** One chat request whose answer is read as {@code type}, with {@code shape} spelling that type out for the model. */
     private <T> Reply<T> ask(String system, String user, String shape, Class<T> type) {

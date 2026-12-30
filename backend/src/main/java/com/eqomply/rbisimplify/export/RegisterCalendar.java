@@ -20,8 +20,8 @@ import java.util.Comparator;
 import java.util.List;
 
 /**
- * The register's dates as calendar events, today and later: fixed due dates, duties that only say when rules take
- * effect, and documents in force from a future date. Each UID is built from the code, the kind and the date, so a
+ * The register's dates as calendar events, today and later: fixed due dates, the first due date of a duty that is in
+ * force from a later day, duties that only say when rules take effect, and documents in force from a future date. Each UID is built from the code, the kind and the date, so a
  * calendar that imports the file again updates events instead of doubling them. AI drafts never reach it, and a
  * high-risk duty only once an editor has checked it ({@link ExportGate#inCalendar}). Pure.
  */
@@ -48,12 +48,14 @@ public final class RegisterCalendar {
         int ai = s.eventsLeftOutAi(), risky = s.eventsLeftOutHighRisk();
         for (ObligationView o : s.allObligations()) {
             DueRule r = DtoMapper.dueRuleOf(o);
-            if (r.kind() != DueKind.FIXED || r.dueOn() == null || r.dueOn().isBefore(s.today())) continue;
+            LocalDate on = calendarDate(r, o.firstDueOn(), s.today());
+            if (on == null) continue;
             if (!ExportGate.inCalendar(o.sourceTag().kind(), o.dutyType(), o.penalisedTheme())) {
                 if (ExportGate.aiDraft(o.sourceTag().kind())) ai++; else risky++;
                 continue;
             }
-            out.add(new CalendarEvent(uid(o.code(), "due", r.dueOn()), r.dueOn(), "Due: " + o.title(),
+            boolean first = r.kind() != DueKind.FIXED;
+            out.add(new CalendarEvent(uid(o.code(), first ? "first-due" : "due", on), on, (first ? "First due: " : "Due: ") + o.title(),
                     description(o.plain(), o.para(), o.documentTitle(), SourceTagText.of(DtoMapper.tag(o.sourceTag()), zone), s),
                     url(s.document(o.documentCode()), o.documentCode(), links)));
         }
@@ -72,6 +74,41 @@ public final class RegisterCalendar {
         }
         out.sort(Comparator.comparing(CalendarEvent::on).thenComparing(CalendarEvent::uid));
         return new Built(out, ai, risky);
+    }
+
+    /**
+     * Duties that stopped applying whose calendar day is still ahead and that the calendar would have held: each as a
+     * cancelled event with the same UID as before, its description starting with where the duty went.
+     */
+    public static List<CalendarEvent> cancelled(List<ObligationView> retired, LocalDate today, PublicLinks links, ZoneId zone,
+                                                LocalDate textReadOn) {
+        List<CalendarEvent> out = new ArrayList<>();
+        for (ObligationView o : retired) {
+            if (o.successor() == null) continue;
+            DueRule r = DtoMapper.dueRuleOf(o);
+            LocalDate on = calendarDate(r, o.firstDueOn(), today);
+            if (on == null || !ExportGate.inCalendar(o.sourceTag().kind(), o.dutyType(), o.penalisedTheme())) continue;
+            boolean first = r.kind() != DueKind.FIXED;
+            List<String> lines = new ArrayList<>();
+            lines.add(com.eqomply.rbisimplify.successor.SuccessorLines.sentence(o.successor()));
+            lines.add("This duty no longer applies.");
+            if (o.documentTitle() != null) lines.add("Document: " + o.documentTitle() + ".");
+            lines.add(IndependenceLine.text(textReadOn));
+            out.add(new CalendarEvent(uid(o.code(), first ? "first-due" : "due", on), on, "Cancelled: " + (first ? "First due: " : "Due: ") + o.title(),
+                    String.join("\n", lines), links.document(o.documentCode()), null, CalendarEvent.CANCELLED));
+        }
+        out.sort(Comparator.comparing(CalendarEvent::on).thenComparing(CalendarEvent::uid));
+        return out;
+    }
+
+    /**
+     * The day a duty goes in the calendar: a fixed due date, else its first due date ({@link
+     * com.eqomply.rbisimplify.obligation.InForceDates}) for a duty that starts later; null when that day has passed or
+     * there is none. A recurring duty already in force is in the returns calendar, not here.
+     */
+    static LocalDate calendarDate(DueRule r, LocalDate firstDueOn, LocalDate today) {
+        LocalDate on = r.kind() == DueKind.FIXED ? r.dueOn() : firstDueOn;
+        return on == null || on.isBefore(today) ? null : on;
     }
 
     /** "ai-md-1-12-due-20270331@rbi-simplify": only letters, digits, dot, underscore and hyphen before the domain. */

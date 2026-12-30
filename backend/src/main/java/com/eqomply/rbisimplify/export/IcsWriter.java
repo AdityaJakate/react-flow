@@ -19,10 +19,17 @@ public final class IcsWriter {
      * {@code rrule}: an RFC 5545 RRULE value ("FREQ=MONTHLY;BYMONTHDAY=7") for an event that repeats, with {@code on}
      * its first date; null for a single day.
      */
-    public record CalendarEvent(String uid, LocalDate on, String summary, String description, String url, String rrule) {
+    public record CalendarEvent(String uid, LocalDate on, String summary, String description, String url, String rrule, String status) {
         public CalendarEvent(String uid, LocalDate on, String summary, String description, String url) {
-            this(uid, on, summary, description, url, null);
+            this(uid, on, summary, description, url, null, null);
         }
+
+        public CalendarEvent(String uid, LocalDate on, String summary, String description, String url, String rrule) {
+            this(uid, on, summary, description, url, rrule, null);
+        }
+
+        /** The same event marked cancelled (RFC 5545 STATUS:CANCELLED), so a calendar that has it drops it. */
+        public static final String CANCELLED = "CANCELLED";
     }
 
     static final String PRODID = "-//RBI Simplify//Register export//EN";
@@ -51,6 +58,7 @@ public final class IcsWriter {
             line(out, "DTSTART;VALUE=DATE:" + DAY.format(e.on()));
             line(out, "DTEND;VALUE=DATE:" + DAY.format(e.on().plusDays(1)));
             if (e.rrule() != null && !e.rrule().isEmpty()) line(out, "RRULE:" + e.rrule());
+            if (e.status() != null && !e.status().isEmpty()) line(out, "STATUS:" + e.status());
             line(out, "SUMMARY:" + escape(e.summary()));
             if (e.description() != null && !e.description().isEmpty()) line(out, "DESCRIPTION:" + escape(e.description()));
             if (e.url() != null && !e.url().isEmpty()) line(out, "URL:" + e.url());

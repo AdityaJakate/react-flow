@@ -13,7 +13,7 @@ import java.time.Duration;
 
 /**
  * Calls Claude through the Anthropic Java SDK with structured output, so the answer always fits the record asked for
- * ({@link AiResult} or {@link DutyPassResult}).
+ * ({@link AiResult}, {@link DutyPassResult} or {@link DutyCheckResult}).
  * If a safety check declines a request, the API's default fallback model answers instead.
  * {@link AiConfig} creates it when Claude is the provider in use.
  */
@@ -67,6 +67,9 @@ public class ClaudeSimplifier implements Simplifier {
 
     @Override
     public Reply<DutyPassResult> fillDuties(String system, String user) { return ask(system, user, DutyPassResult.class); }
+
+    @Override
+    public Reply<DutyCheckResult> checkDuty(String system, String user) { return ask(system, user, DutyCheckResult.class); }
 
     /** One structured call, read the same way whatever the answer's shape. */
     private <T> Reply<T> ask(String system, String user, Class<T> shape) {
