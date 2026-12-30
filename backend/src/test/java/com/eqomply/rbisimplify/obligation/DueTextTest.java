@@ -125,10 +125,14 @@ class DueTextTest {
         assertEquals("Half-yearly", DutyLabels.frequency("half_yearly"));
         assertEquals("", DutyLabels.dutyType("nonsense"));
         var zone = java.time.ZoneId.of("Asia/Kolkata");
-        assertEquals("AI, not checked", SourceTagText.of(new SourceTag(SourceTag.Kind.AI_UNCHECKED, null, null), zone));
-        assertEquals("Reviewed by asha on 20 Dec 2026", SourceTagText.of(new SourceTag(SourceTag.Kind.REVIEWED, "asha@example.com",
-                java.time.Instant.parse("2026-12-19T20:00:00Z")), zone));
-        assertEquals("Reviewed by an editor", SourceTagText.of(new SourceTag(SourceTag.Kind.REVIEWED, null, null), zone));
+        assertEquals("AI draft · not checked", SourceTagText.of(new SourceTag(SourceTag.Kind.AI_UNCHECKED, null, null), zone));
+        assertEquals("Passed automatic checks · not read by a person",
+                SourceTagText.of(new SourceTag(SourceTag.Kind.AUTO_CHECKED, null, null), zone));
+        assertEquals("Checked by an editor · 20 Dec 2026 · para 5.2(b)", SourceTagText.of(new SourceTag(SourceTag.Kind.REVIEWED, "asha@example.com",
+                java.time.Instant.parse("2026-12-19T20:00:00Z"), "Para 5.2(b)"), zone), "the editor's login is never shown");
+        assertEquals("Checked by an editor · 20 Dec 2026 · Ch IV, 2(1)(b)", SourceTagText.of(new SourceTag(SourceTag.Kind.REVIEWED, null,
+                java.time.Instant.parse("2026-12-19T20:00:00Z"), "Ch IV, 2(1)(b)"), zone));
+        assertEquals("Checked by an editor", SourceTagText.of(new SourceTag(SourceTag.Kind.REVIEWED, null, null), zone), "missing parts are left out");
         assertEquals("RBI text", SourceTagText.of(new SourceTag(SourceTag.Kind.RBI_TEXT, null, null), zone));
         assertEquals("Our mapping", SourceTagText.of(new SourceTag(SourceTag.Kind.OUR_MAPPING, null, null), zone));
     }

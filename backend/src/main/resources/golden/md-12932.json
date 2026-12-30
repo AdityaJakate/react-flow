@@ -1,0 +1,1453 @@
+{
+  "document": "md-12932",
+  "title": "Reserve Bank of India (Non-Operative Financial Holding Company) Directions, 2025",
+  "sourceUrl": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12932",
+  "fetchedAt": "2026-12-28",
+  "labelledBy": "Compliance expert agent (AI), not a person",
+  "complete": true,
+  "gaps": [],
+  "duties": [
+    {
+      "id": "g1",
+      "chapter": "II",
+      "para": "5",
+      "clause": null,
+      "sentence": "The NOFHC shall be registered with RBI as a non-banking financial company (NBFC).",
+      "mustDo": "Register with RBI as an NBFC",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall be registered"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g2",
+      "chapter": "II",
+      "para": "6",
+      "clause": null,
+      "sentence": "A company seeking registration as an NOFHC shall first have received an in-principle approval for setting up a bank from the Reserve Bank.",
+      "mustDo": "Obtain bank in-principle approval before seeking NOFHC registration",
+      "bearer": "entity",
+      "due": "before seeking registration (first)",
+      "dutyType": "process",
+      "conditions": [
+        "A company seeking registration as an NOFHC"
+      ],
+      "meaningWords": [
+        "shall first have received"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g3",
+      "chapter": "II",
+      "para": "6",
+      "clause": null,
+      "sentence": "The application for registration of NOFHC shall be made with the requisite information and documents through PRAVAAH portal to Department of Regulation, Reserve Bank of India.",
+      "mustDo": "Apply for registration through PRAVAAH with required documents",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall be made",
+        "through PRAVAAH portal"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g4",
+      "chapter": "II",
+      "para": "8",
+      "clause": null,
+      "sentence": "Not less than 51 per cent of the total paid-up equity capital of the NOFHC shall be owned by the Promoter / Promoter Group.",
+      "mustDo": "Keep promoter group ownership at least 51% of equity",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "Not less than 51 per cent",
+        "shall be owned"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g5",
+      "chapter": "II",
+      "para": "9",
+      "clause": null,
+      "sentence": "The NOFHC shall hold the bank as well as all the other financial services entities of the Group regulated by RBI or other financial sector regulators.",
+      "mustDo": "Hold the bank and all regulated group financial entities",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall hold",
+        "all the other"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g6",
+      "chapter": "II",
+      "para": "10",
+      "clause": null,
+      "sentence": "Only those regulated financial sector entities in which the individual Promoter /s / group have significant influence or control will be held under the NOFHC.",
+      "mustDo": "Hold only entities where promoters have significant influence",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [
+        "Explanation: The significant influence or control would mean as defined under Accounting Standards Ind AS 110 and Ind AS 28."
+      ],
+      "meaningWords": [
+        "Only",
+        "will be held"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g7",
+      "chapter": "II",
+      "para": "11",
+      "clause": null,
+      "sentence": "The financial services entities whose shares are held by the NOFHC cannot be shareholders of the NOFHC.",
+      "mustDo": "Bar held financial entities from owning NOFHC shares",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "cannot be shareholders"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g8",
+      "chapter": "II",
+      "para": "12",
+      "clause": "(1)",
+      "sentence": "The capital structure of the NOFHC set up by Promoter / Promoter Group shall be as under: (1) The shareholding of the Promoter / Promoter Group in the NOFHC shall be only through individuals, non-financial services entities and Core Investment Companies in the Group.",
+      "mustDo": "Allow promoter holding only via individuals, non-financial entities, CICs",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall be only through"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g9",
+      "chapter": "II",
+      "para": "12",
+      "clause": "(1)",
+      "sentence": "Consequently, no financial services entity in the promoter group, other than those specified above, shall be eligible to be a shareholder in the NOFHC.",
+      "mustDo": "Bar other promoter-group financial entities as shareholders",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "no",
+        "shall be eligible",
+        "other than"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g10",
+      "chapter": "II",
+      "para": "12",
+      "clause": "(2)",
+      "sentence": "(2) Not less than 51 per cent of the total voting equity shares of the NOFHC shall be held by promoter/s / companies forming part of the Promoter Group.",
+      "mustDo": "Keep promoter voting equity at least 51%",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "Not less than 51 per cent",
+        "shall be held"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g11",
+      "chapter": "II",
+      "para": "12",
+      "clause": "(2)",
+      "sentence": "In case the shareholding is by companies of the promoter group, such companies shall preferably have a diversified shareholding.",
+      "mustDo": "Prefer diversified shareholding in promoter group companies",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [
+        "In case the shareholding is by companies of the promoter group"
+      ],
+      "meaningWords": [
+        "shall preferably"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g12",
+      "chapter": "II",
+      "para": "12",
+      "clause": "(3)",
+      "sentence": "(3) In case 51 per cent or more of promoter group shareholding in the NOFHC is held by individuals belonging to the Promoter Group, shareholding by each of such individual, along with his relatives [as defined in Section 2 (77) of the Companies Act, 2013 and Rules made there under] and along with entities in which he and / or his relatives hold 50 per cent or more of the voting equity shares, shall not exceed 15 per cent of the total paid-up equity capital of the NOFHC per such individual.",
+      "mustDo": "Cap each promoter individual with relatives at 15%",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [
+        "In case 51 per cent or more of promoter group shareholding in the NOFHC is held by individuals belonging to the Promoter Group"
+      ],
+      "meaningWords": [
+        "shall not exceed 15 per cent",
+        "51 per cent or more",
+        "50 per cent or more"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g13",
+      "chapter": "II",
+      "para": "12",
+      "clause": "(3)",
+      "sentence": "Not more than 49 per cent of the total voting equity shares of the NOFHC could be held by the non-promoters.",
+      "mustDo": "Cap non-promoter voting equity at 49%",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "Not more than 49 per cent",
+        "could be held"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g14",
+      "chapter": "II",
+      "para": "12",
+      "clause": "(3)",
+      "sentence": "However, shareholding by a single individual, who is not a promoter, along with his relatives [as defined in Section 2 (77) of the Companies Act, 2013 and Rules made there under] and along with entities in which he and / or his relatives hold 50 per cent or more of the voting equity shares, shall not be more than 10 per cent of the total shareholding of the NOFHC.",
+      "mustDo": "Cap single non-promoter individual with relatives at 10%",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not be more than 10 per cent",
+        "50 per cent or more"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g15",
+      "chapter": "II",
+      "para": "12",
+      "clause": "(4)",
+      "sentence": "(4) No shareholder, other than the promoters / promoter group, shall have significant influence and control in the NOFHC.",
+      "mustDo": "Bar non-promoters from significant influence or control",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [
+        "Explanation: Significant Influence and Control would mean as defined under Accounting Standards Ind AS 110 and Ind AS 28"
+      ],
+      "meaningWords": [
+        "No shareholder",
+        "other than",
+        "shall have"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g16",
+      "chapter": "II",
+      "para": "12",
+      "clause": "(5)",
+      "sentence": "(5) An LLP or trust cannot hold voting equity shares directly in the NOFHC but can hold indirectly through a company in the Promoter Group which holds voting equity shares of the NOFHC.",
+      "mustDo": "Bar direct LLP or trust voting shareholding",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "cannot hold",
+        "directly",
+        "but can hold indirectly"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g17",
+      "chapter": "II",
+      "para": "13",
+      "clause": null,
+      "sentence": "Any change in shareholding within the NOFHC, as a result of which a shareholder transfers / acquires five per cent or more of its total equity capital, from the date of grant of in-principle approval, shall be reported to RBI.",
+      "mustDo": "Report to RBI any 5%+ shareholding transfer or acquisition",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "return",
+      "conditions": [
+        "as a result of which a shareholder transfers / acquires five per cent or more of its total equity capital",
+        "from the date of grant of in-principle approval"
+      ],
+      "meaningWords": [
+        "Any",
+        "five per cent or more",
+        "shall be reported"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g18",
+      "chapter": "II",
+      "para": "14",
+      "clause": null,
+      "sentence": "The Promoters / Promoter Group entities / individuals associated with Promoter Group shall hold equity investment in the bank and other regulated financial entities in the group only through the NOFHC.",
+      "mustDo": "Hold promoter equity in bank only through the NOFHC",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall hold",
+        "only through"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g19",
+      "chapter": "II",
+      "para": "15",
+      "clause": null,
+      "sentence": "Non-voting capital shall not be reckoned for the purpose of calculation of promoter shareholding in the NOFHC/ bank.",
+      "mustDo": "Exclude non-voting capital when computing promoter shareholding",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall not be reckoned"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g20",
+      "chapter": "III",
+      "para": "17",
+      "clause": null,
+      "sentence": "The NOFHC should comply with the corporate governance guidelines as issued by RBI from time to time.",
+      "mustDo": "Comply with RBI corporate governance guidelines",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "should comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g21",
+      "chapter": "III",
+      "para": "17",
+      "clause": "(1)",
+      "sentence": "(1) No NOFHC shall have as a Director in its Board of Directors, any person who is a Director in any other NOFHC or a bank other than a banking company under it.",
+      "mustDo": "Bar directors who sit on other NOFHC or bank boards",
+      "bearer": "board",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "No NOFHC shall have",
+        "other than"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g22",
+      "chapter": "III",
+      "para": "17",
+      "clause": "(2)",
+      "sentence": "(2) No NOFHC shall be managed by any person- (i) who is a Director in any other company not being a subsidiary of the NOFHC or a company registered under Section 8 of the Companies Act, 2013 or (ii) who is engaged in any other business or vocation.",
+      "mustDo": "Bar managers with other directorships or businesses",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "No NOFHC shall be managed",
+        "not being",
+        "or"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g23",
+      "chapter": "III",
+      "para": "17",
+      "clause": "(3)",
+      "sentence": "(3) NOFHC shall comply with such soundness standards in terms of corporate governance including ‘fit and proper’ criteria, as applicable to banks, as contained in Reserve Bank of India (Commercial Banks – Governance) Directions, 2025, to the extent appropriate.",
+      "mustDo": "Meet bank-level governance and fit-and-proper standards",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall comply",
+        "to the extent appropriate"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g24",
+      "chapter": "III",
+      "para": "17",
+      "clause": "(4)",
+      "sentence": "(4) At least 50 per cent of the Directors of NOFHC shall be totally independent of the Promoter or Promoter Group entities and their major customers and major suppliers.",
+      "mustDo": "Keep at least 50% directors independent of promoters",
+      "bearer": "board",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [
+        "Explanation: Major customers and major suppliers of the promoter group would mean dealings with whom constitute 10 per cent or more of the annual purchases or sales or both taken together.",
+        "Provided that a director of the NOFHC being also a director on the Board of the bank held by it cannot be considered as independent director of the bank."
+      ],
+      "meaningWords": [
+        "At least 50 per cent",
+        "shall be totally independent",
+        "10 per cent or more"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g25",
+      "chapter": "III",
+      "para": "17",
+      "clause": "(5)",
+      "sentence": "(5) The Independent Directors referred to above shall have special knowledge or practical experience in respect of one or more of the following matters, namely, (i) Accountancy, (ii) Agriculture, rural economy and co-operation, (iii) Banking, (iv) Insurance, (v) Economics, (vi) Finance, (vii) Micro, Small and Medium Enterprises (MSME), (viii) Law; or, (ix) any other matter, the special knowledge of, and practical experience in, which would, in the opinion of the Reserve Bank, be useful to NOFHC.",
+      "mustDo": "Appoint independent directors with listed expertise",
+      "bearer": "board",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall have",
+        "one or more"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g26",
+      "chapter": "III",
+      "para": "17",
+      "clause": "(6)",
+      "sentence": "(6) NOFHC shall be managed professionally with adequate corporate governance standards.",
+      "mustDo": "Manage the NOFHC professionally",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall be managed professionally"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g27",
+      "chapter": "III",
+      "para": "17",
+      "clause": "(7)",
+      "sentence": "(7) Ownership and management shall be separate and distinct in the NOFHC, the bank and entities regulated by RBI.",
+      "mustDo": "Keep ownership and management separate",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall be separate and distinct"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g28",
+      "chapter": "III",
+      "para": "17",
+      "clause": "(8)",
+      "sentence": "(8) The source of funds for Promoters’ and Promoter Groups’ equity in the NOFHC shall be transparent and verifiable.",
+      "mustDo": "Keep promoter equity funding sources transparent and verifiable",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "records",
+      "conditions": [],
+      "meaningWords": [
+        "shall be transparent and verifiable"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g29",
+      "chapter": "III",
+      "para": "17",
+      "clause": "(9)",
+      "sentence": "(9) NOFHC shall ensure that there is a policy in place for ascertaining the ‘fit and proper’ criteria for appointment of Directors of the NOFHC.",
+      "mustDo": "Have fit-and-proper policy for director appointments",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "policy",
+      "conditions": [],
+      "meaningWords": [
+        "shall ensure",
+        "policy in place"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g30",
+      "chapter": "III",
+      "para": "17",
+      "clause": "(10)",
+      "sentence": "(10) NOFHC shall undertake a process of due diligence to determine the suitability of the person for appointment and/or continuing to hold appointment as a Director on its Board based on qualification, expertise, track record, integrity and other ‘fit and proper’ criteria.",
+      "mustDo": "Do fit-and-proper due diligence on directors",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall undertake",
+        "appointment and/or continuing"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g31",
+      "chapter": "III",
+      "para": "17",
+      "clause": "(11)",
+      "sentence": "(11) NOFHC shall obtain from every Director, a Deed of Covenant and a declaration and undertaking in its favour, as may be specified by RBI.",
+      "mustDo": "Obtain Deed of Covenant and declaration from every director",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "records",
+      "conditions": [],
+      "meaningWords": [
+        "shall obtain",
+        "every Director"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g32",
+      "chapter": "III",
+      "para": "17",
+      "clause": "(12)",
+      "sentence": "(12) NOFHC shall obtain an annual declaration from its Directors that the information provided has not undergone change and where there is any change, obtain requisite details from them forthwith.",
+      "mustDo": "Obtain annual no-change declaration from directors",
+      "bearer": "entity",
+      "due": "annual; where there is any change, forthwith",
+      "dutyType": "records",
+      "conditions": [],
+      "meaningWords": [
+        "shall obtain",
+        "annual",
+        "forthwith"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g33",
+      "chapter": "III",
+      "para": "17",
+      "clause": "(13)",
+      "sentence": "(13) NOFHC shall have a Nomination Committee to perform due diligence in respect of its Directors.",
+      "mustDo": "Constitute Nomination Committee for director due diligence",
+      "bearer": "board",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall have"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g34",
+      "chapter": "III",
+      "para": "17",
+      "clause": "(14)",
+      "sentence": "(14) Nomination Committee shall scrutinize Deed of Covenant and declaration and undertaking submitted by each of its Directors and on a continuing basis perform due diligence in respect of each of its Directors and the NOFHC shall report to the Reserve Bank if any of its directors fails to fulfill the ‘fit and proper’ criteria as specified by Reserve Bank from time to time.",
+      "mustDo": "Scrutinise director covenants; do continuing due diligence",
+      "bearer": "committee",
+      "due": "on a continuing basis",
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall scrutinize",
+        "on a continuing basis"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g35",
+      "chapter": "III",
+      "para": "17",
+      "clause": "(14)",
+      "sentence": "(14) Nomination Committee shall scrutinize Deed of Covenant and declaration and undertaking submitted by each of its Directors and on a continuing basis perform due diligence in respect of each of its Directors and the NOFHC shall report to the Reserve Bank if any of its directors fails to fulfill the ‘fit and proper’ criteria as specified by Reserve Bank from time to time.",
+      "mustDo": "Report to RBI a director failing fit-and-proper",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "return",
+      "conditions": [
+        "if any of its directors fails to fulfill the ‘fit and proper’ criteria"
+      ],
+      "meaningWords": [
+        "shall report",
+        "if any",
+        "fails"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g36",
+      "chapter": "III",
+      "para": "17",
+      "clause": "(15)",
+      "sentence": "(15) NOFHC shall have a Remuneration Committee of the Board to decide on the compensation payable to the key management executives of NOFHC.",
+      "mustDo": "Constitute Remuneration Committee for key executives' pay",
+      "bearer": "board",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall have"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g37",
+      "chapter": "IV",
+      "para": "19",
+      "clause": null,
+      "sentence": "Prudential norms for classification, valuation and operation of investment portfolio as specified under Reserve Bank of India (Commercial Banks – Classification, Valuation and Operation of Investment Portfolio) Directions, 2025",
+      "mustDo": "Apply bank investment portfolio norms on stand-alone basis",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [
+        "NOFHC on a stand-alone basis (para 18)"
+      ],
+      "meaningWords": [
+        "Prudential norms",
+        "as specified under"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g38",
+      "chapter": "IV",
+      "para": "20",
+      "clause": null,
+      "sentence": "Prudential norms on Income Recognition, Asset Classification and Provisioning pertaining to Advances as specified under Reserve Bank of India (Commercial Banks – Income Recognition, Asset Classification and Provisioning) Directions, 2025",
+      "mustDo": "Apply bank IRACP norms to advances on stand-alone basis",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [
+        "NOFHC on a stand-alone basis (para 18)"
+      ],
+      "meaningWords": [
+        "Prudential norms",
+        "as specified under"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g39",
+      "chapter": "IV",
+      "para": "22",
+      "clause": null,
+      "sentence": "The NOFHC shall create a reserve fund and shall, out of the balance of profit each year as disclosed in the profit and loss account and before any dividend is declared, transfer to the reserve fund a sum equivalent to not less than 25 per cent of such profit.",
+      "mustDo": "Transfer at least 25% of yearly profit to reserve fund",
+      "bearer": "entity",
+      "due": "each year, before any dividend is declared",
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall create",
+        "shall",
+        "not less than 25 per cent",
+        "before any dividend"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g40",
+      "chapter": "IV",
+      "para": "23",
+      "clause": null,
+      "sentence": "Any dividend proposed to be paid by the NOFHC to its shareholders shall be payable only out of the profits and further subject to meeting the following conditions:",
+      "mustDo": "Pay dividend only from profits and when conditions met",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [
+        "Compliance with all prudential norms prescribed for the NOFHC both on stand-alone as well as consolidated level.",
+        "There are no serious observations by any of the regulators / supervisors of the NOFHC as well as of entities held under it.",
+        "The financial statements of the NOFHC both on stand-alone and consolidated level shall be free of any qualifications by the statutory auditors, which have an adverse bearing on the profit during that year."
+      ],
+      "meaningWords": [
+        "shall be payable only out of the profits",
+        "subject to"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g41",
+      "chapter": "IV",
+      "para": "23",
+      "clause": "(3)",
+      "sentence": "In case of any qualification to that effect, the net profit should be suitably adjusted while computing the dividend payout ratio.",
+      "mustDo": "Adjust net profit for audit qualifications in payout ratio",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [
+        "In case of any qualification to that effect"
+      ],
+      "meaningWords": [
+        "should be suitably adjusted"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g42",
+      "chapter": "IV",
+      "para": "24",
+      "clause": null,
+      "sentence": "The NOFHC shall closely monitor its liquidity position and interest rate risk.",
+      "mustDo": "Closely monitor liquidity and interest rate risk",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall closely monitor"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g43",
+      "chapter": "IV",
+      "para": "24",
+      "clause": null,
+      "sentence": "For this purpose, the NOFHC shall prepare a structural liquidity statement (SLS) and interest rate sensitivity statement (IRS) as specified under Reserve Bank of India (Commercial Banks – Asset Liability Management) Directions, 2025",
+      "mustDo": "Prepare stand-alone SLS and IRS statements",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "records",
+      "conditions": [],
+      "meaningWords": [
+        "shall prepare"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g44",
+      "chapter": "IV",
+      "para": "25",
+      "clause": null,
+      "sentence": "The NOFHC may have a leverage up to 1.25 times of its paid-up equity capital and free reserves.",
+      "mustDo": "Keep leverage within 1.25 times equity and free reserves",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "may have",
+        "up to 1.25 times"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g45",
+      "chapter": "IV",
+      "para": "25",
+      "clause": null,
+      "sentence": "The actual leverage assumed within this limit should be based on the ability of the NOFHC to service its borrowings from its dividend income.",
+      "mustDo": "Size leverage to dividend-income debt servicing ability",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "should be based"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g46",
+      "chapter": "IV",
+      "para": "26",
+      "clause": null,
+      "sentence": "NOFHC shall maintain capital adequacy and other requirements on a consolidated basis based on the prudential guidelines specified under Reserve Bank of India (Commercial Banks – Prudential Norms on Capital Adequacy) Directions, 2025",
+      "mustDo": "Maintain consolidated capital adequacy per bank norms",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall maintain",
+        "on a consolidated basis"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g47",
+      "chapter": "IV",
+      "para": "27",
+      "clause": null,
+      "sentence": "The NOFHC shall prepare consolidated financial statements in terms of the instructions contained in Reserve Bank of India (Commercial Banks – Financial Statements: Presentation and Disclosures) Directions, 2025",
+      "mustDo": "Prepare consolidated financial statements",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "records",
+      "conditions": [],
+      "meaningWords": [
+        "shall prepare"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g48",
+      "chapter": "IV",
+      "para": "27",
+      "clause": null,
+      "sentence": "The NOFHC shall also compute consolidated capital adequacy ratio as indicated under Reserve Bank of India (Commercial Banks – Prudential Norms on Capital Adequacy) Directions, 2025.",
+      "mustDo": "Compute consolidated capital adequacy ratio",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall also compute"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g49",
+      "chapter": "IV",
+      "para": "28",
+      "clause": null,
+      "sentence": "The consolidated NOFHC shall adhere to the instructions on disclosure in Reserve Bank of India (Commercial Banks – Financial Statements: Presentation and Disclosures) Directions, 2025.",
+      "mustDo": "Make consolidated disclosures per bank disclosure directions",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "disclosure",
+      "conditions": [],
+      "meaningWords": [
+        "shall adhere"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g50",
+      "chapter": "IV",
+      "para": "29",
+      "clause": null,
+      "sentence": "The consolidated NOFHC shall prepare a structural liquidity statement (SLS), interest rate sensitivity statement (IRS) as specified under Reserve Bank of India (Commercial Banks – Asset Liability Management) Directions, 2025",
+      "mustDo": "Prepare consolidated SLS and IRS statements",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "records",
+      "conditions": [],
+      "meaningWords": [
+        "shall prepare"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g51",
+      "chapter": "IV",
+      "para": "30",
+      "clause": null,
+      "sentence": "NOFHC shall not have any credit and investment (including investment in equity / debt capital instrument) exposure to any entity belonging to the Promoter Group except those held under it.",
+      "mustDo": "No exposure to promoter group entities outside NOFHC",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [
+        "Explanation: ‘Debt capital instruments’ mean the debt instruments which have been treated as capital of the issuing entity, for the purpose of capital adequacy, by RBI"
+      ],
+      "meaningWords": [
+        "shall not have any",
+        "except"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g52",
+      "chapter": "IV",
+      "para": "31",
+      "clause": null,
+      "sentence": "NOFHC shall not have any equity, debt capital and credit exposure to any entity outside the Group including other NOFHCs or other banks, financial and non-financial entities.",
+      "mustDo": "No equity, debt-capital or credit exposure outside the Group",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not have any",
+        "including"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g53",
+      "chapter": "IV",
+      "para": "32",
+      "clause": null,
+      "sentence": "NOFHC’s exposure for the purpose of its liquidity management [please refer to paragraph 22] to non-Group entities will be within the extant exposure limits as per [Reserve Bank of India (Commercial Banks – Concentration Risk Management) Directions, 2025].",
+      "mustDo": "Keep liquidity-management exposures within exposure limits",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "will be within"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g54",
+      "chapter": "IV",
+      "para": "33",
+      "clause": null,
+      "sentence": "The consolidated NOFHC shall adhere to all the exposure norms (as per [Reserve Bank of India (Commercial Banks –Concentration Risk Management) Directions, 2025]), on the consolidated basis such as large exposure framework, capital market exposure limit etc, as applicable to groups.",
+      "mustDo": "Meet group exposure norms on consolidated basis",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall adhere",
+        "all"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g55",
+      "chapter": "IV",
+      "para": "34",
+      "clause": null,
+      "sentence": "The consolidated NOFHC’s investments in the capital instruments issued by banking, financial and insurance entities outside its Group together with the unconsolidated financial and insurance entities within the Group should not exceed 10 per cent of its consolidated capital funds.",
+      "mustDo": "Cap capital-instrument investments at 10% of consolidated capital",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [
+        "Explanation: Unconsolidated means entities which are outside of the scope of regulatory consolidation."
+      ],
+      "meaningWords": [
+        "should not exceed 10 per cent",
+        "together with"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g56",
+      "chapter": "IV",
+      "para": "35",
+      "clause": null,
+      "sentence": "The bank cannot take any credit and investments (including investments in the equity/debt capital instruments) exposure on the Promoters / Promoter Group entities or individuals associated with the Promoter Group or the NOFHC.",
+      "mustDo": "Bank: no exposure to promoters, promoter group or NOFHC",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [
+        "applies to the bank held by the NOFHC"
+      ],
+      "meaningWords": [
+        "cannot take any"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g57",
+      "chapter": "IV",
+      "para": "36",
+      "clause": null,
+      "sentence": "The bank shall not invest in the equity / debt capital instruments of any financial entities under the NOFHC.",
+      "mustDo": "Bank: no investment in capital of sister financial entities",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [
+        "applies to the bank held by the NOFHC"
+      ],
+      "meaningWords": [
+        "shall not invest",
+        "any"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g58",
+      "chapter": "IV",
+      "para": "37",
+      "clause": null,
+      "sentence": "The bank’s credit and investment (other than equity / debt capital instruments) exposure to financial entities under the NOFHC will be subject to Intra-Group Transactions & Exposures (ITEs) norms as per [Reserve Bank of India (Commercial Banks –Concentration Risk Management) Directions, 2025].",
+      "mustDo": "Bank: apply ITE norms to exposures on sister entities",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [
+        "applies to the bank held by the NOFHC"
+      ],
+      "meaningWords": [
+        "will be subject to",
+        "other than"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g59",
+      "chapter": "IV",
+      "para": "38",
+      "clause": null,
+      "sentence": "The bank cannot invest in the equity of other NOFHCs.",
+      "mustDo": "Bank: no investment in equity of other NOFHCs",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [
+        "applies to the bank held by the NOFHC"
+      ],
+      "meaningWords": [
+        "cannot invest"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g60",
+      "chapter": "IV",
+      "para": "39",
+      "clause": null,
+      "sentence": "The bank’s investments in equity / debt capital instruments of other banks / financial institutions including other NOFHCs shall be guided by the extant cross holding norms as per [Reserve Bank of India (Commercial Banks – Prudential Norms on Capital Adequacy) Directions, 2025].",
+      "mustDo": "Bank: follow cross-holding norms for capital investments",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [
+        "applies to the bank held by the NOFHC"
+      ],
+      "meaningWords": [
+        "shall be guided"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g61",
+      "chapter": "IV",
+      "para": "40",
+      "clause": null,
+      "sentence": "The bank’s permissible exposures will be as per extant exposure norms as specified under [Reserve Bank of India (Commercial Banks –Concentration Risk Management) Directions, 2025].",
+      "mustDo": "Bank: keep exposures within extant exposure norms",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [
+        "applies to the bank held by the NOFHC"
+      ],
+      "meaningWords": [
+        "will be as per"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g62",
+      "chapter": "IV",
+      "para": "41",
+      "clause": null,
+      "sentence": "Investment in equity by the bank in the entities engaged in financial and non-financial activities, outside the Promoter Group would be subject to a limit of 10 per cent of the investee entity’s paid-up share capital or 10 per cent of the bank’s paid-up share capital and reserves, whichever is less, and the aggregate of all such investments should not exceed 20 per cent of the bank’s paid-up share capital and reserves.",
+      "mustDo": "Bank: cap outside equity at 10% each, 20% total",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [
+        "applies to the bank held by the NOFHC"
+      ],
+      "meaningWords": [
+        "limit of 10 per cent",
+        "whichever is less",
+        "should not exceed 20 per cent"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g63",
+      "chapter": "IV",
+      "para": "42",
+      "clause": "(1)",
+      "sentence": "(1) The financial entities held by NOFHC shall not have any credit and investments (including investments in the equity/debt capital instruments) exposure to the Promoters / Promoter Group entities or individuals associated with the Promoter Group or the NOFHC.",
+      "mustDo": "Held entities: no exposure to promoters or NOFHC",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [
+        "applies to the financial entities (other than bank) held by the NOFHC",
+        "in order to avoid round tripping of funds and to avoid circular movement of funds in the banking group"
+      ],
+      "meaningWords": [
+        "shall not have any"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g64",
+      "chapter": "IV",
+      "para": "42",
+      "clause": "(2)",
+      "sentence": "(2) The financial entities held by NOFHC shall not make investment in the equity / debt capital instruments amongst themselves.",
+      "mustDo": "Held entities: no cross-investment in each other's capital",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [
+        "applies to the financial entities (other than bank) held by the NOFHC",
+        "in order to avoid round tripping of funds and to avoid circular movement of funds in the banking group"
+      ],
+      "meaningWords": [
+        "shall not make"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g65",
+      "chapter": "IV",
+      "para": "42",
+      "clause": "(3)",
+      "sentence": "(3) The entities held by the NOFHC cannot invest in equity instruments of other NOFHCs.",
+      "mustDo": "Held entities: no investment in other NOFHCs' equity",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [
+        "applies to the financial entities (other than bank) held by the NOFHC",
+        "in order to avoid round tripping of funds and to avoid circular movement of funds in the banking group"
+      ],
+      "meaningWords": [
+        "cannot invest"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g66",
+      "chapter": "V",
+      "para": "43",
+      "clause": null,
+      "sentence": "Apart from setting up the bank, the NOFHC shall not be permitted to set up any new financial services entity for at least three years from the date of commencement of business of the NOFHC.",
+      "mustDo": "Set up no new financial entity for three years",
+      "bearer": "entity",
+      "due": "for at least three years from the date of commencement of business of the NOFHC",
+      "dutyType": "prohibition",
+      "conditions": [
+        "Apart from setting up the bank",
+        "However, this would not preclude the bank from having a subsidiary or joint venture or associate, where it is legally required or specifically permitted by RBI."
+      ],
+      "meaningWords": [
+        "shall not be permitted",
+        "at least three years"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g67",
+      "chapter": "V",
+      "para": "44",
+      "clause": null,
+      "sentence": "The general principle for reorganization of the activities in the group is that all activities permitted to a bank under Section 6 (1) (a) to (o) of Banking Regulation Act, 1949 shall be carried out from the bank",
+      "mustDo": "Run all Section 6(1) banking activities from the bank",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "all",
+        "shall be carried out from the bank"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g68",
+      "chapter": "V",
+      "para": "45",
+      "clause": null,
+      "sentence": "However, specialized activities such as Mutual fund business, insurance business, pension fund management, investment advisory and management services, portfolio management services and broking services shall be carried out only through Subsidiary/Joint venture/Associate structure;",
+      "mustDo": "Run specialised businesses only via subsidiary, JV or associate",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall be carried out only through"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g69",
+      "chapter": "V",
+      "para": "46",
+      "clause": null,
+      "sentence": "However, the NOFHC shall intimate the Reserve Bank within 15 days from the date of resolution of the Board for undertaking such businesses.",
+      "mustDo": "Intimate RBI within 15 days of Board resolution",
+      "bearer": "entity",
+      "due": "within 15 days from the date of resolution of the Board",
+      "dutyType": "return",
+      "conditions": [
+        "for entities held by it to undertake activities mentioned under paragraph 45"
+      ],
+      "meaningWords": [
+        "shall intimate",
+        "within 15 days"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g70",
+      "chapter": "V",
+      "para": "47",
+      "clause": null,
+      "sentence": "Notwithstanding the conditions above, an NOFHC shall require the prior approval of the Reserve Bank for the entities held by it to undertake any other form of business subject to other instructions as applicable.",
+      "mustDo": "Get prior RBI approval for held entities' other businesses",
+      "bearer": "entity",
+      "due": "prior",
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall require the prior approval",
+        "any other form of business"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g71",
+      "chapter": "V",
+      "para": "47",
+      "clause": null,
+      "sentence": "Further, the activities not permitted to the bank would also not be permitted to the group i.e. entities under the NOFHC would not be permitted to engage in activities that the bank is not permitted to engage in.",
+      "mustDo": "Bar group entities from activities barred to the bank",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "not permitted",
+        "would not be permitted"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g72",
+      "chapter": "V",
+      "para": "48",
+      "clause": null,
+      "sentence": "The NOFHC, being a non-operative financial holding company, cannot hold physical assets belonging to the Group and charge for them on an arm’s length basis.",
+      "mustDo": "Do not hold group physical assets and charge for them",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "cannot hold"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g73",
+      "chapter": "V",
+      "para": "49",
+      "clause": null,
+      "sentence": "NOFHC cannot provide any advisory services to any entity both within the Group and outside the Group.",
+      "mustDo": "Provide no advisory services inside or outside the Group",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "cannot provide any",
+        "both within",
+        "and outside"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g74",
+      "chapter": "V",
+      "para": "50",
+      "clause": null,
+      "sentence": "The financial services entities of the Promoter Group which are not regulated by RBI or any other financial sector regulator cannot be brought under the NOFHC structure.",
+      "mustDo": "Keep unregulated promoter financial entities out of NOFHC",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "not regulated",
+        "cannot be brought under"
+      ],
+      "risk": "high"
+    }
+  ],
+  "notDuties": [
+    {
+      "chapter": "I",
+      "para": "1",
+      "sentence": "These Directions shall be called the Reserve Bank of India (Non-Operative Financial Holding Company) Directions, 2025.",
+      "reason": "short title"
+    },
+    {
+      "chapter": "I",
+      "para": "2",
+      "sentence": "These Directions shall come into effect with immediate effect.",
+      "reason": "commencement"
+    },
+    {
+      "chapter": "I",
+      "para": "3",
+      "sentence": "These Directions shall apply to every Non-Operative Financial Holding Company (NOFHC) as defined in these Directions.",
+      "reason": "applicability"
+    },
+    {
+      "chapter": "I",
+      "para": "4",
+      "sentence": "In these Directions, unless the context otherwise requires, the terms used herein shall bear the meanings assigned to them below:",
+      "reason": "definitions"
+    },
+    {
+      "chapter": "II",
+      "para": "6",
+      "sentence": "The Certificate of registration for the NOFHC will be issued by Department of Regulation, Reserve Bank of India.",
+      "reason": "RBI's own action"
+    },
+    {
+      "chapter": "II",
+      "para": "7",
+      "sentence": "The NOFHC will always remain in the Base Layer of the regulatory structure, as defined in Reserve Bank of India (Non-Banking Financial Companies – Registration, Exemptions and Framework for Scale Based Regulation) Directions, 2025.",
+      "reason": "regulatory classification"
+    },
+    {
+      "chapter": "II",
+      "para": "9",
+      "sentence": "The objective is that the Holding Company should ring fence the regulated financial services entities of the Group, including the bank, from other activities of the Group i.e. commercial, and financial activities not regulated by financial sector regulators and also that the bank should be ring fenced from other regulated financial activities of the Group.",
+      "reason": "statement of objective (flagged in notes)"
+    },
+    {
+      "chapter": "II",
+      "para": "11",
+      "sentence": "The financial entities held by the NOFHC will be governed by the applicable statutes and regulations prescribed by the respective financial sector regulators.",
+      "reason": "applicability of other regulators' rules"
+    },
+    {
+      "chapter": "II",
+      "para": "12",
+      "sentence": "(6) A non-operating holding company that holds investments in unregulated financial sector entities and non-financial sector entities will be eligible to hold voting equity shares in the NOFHC. It will be required to be registered as a CIC or NBFC with RBI if it meets the stipulated criteria.",
+      "reason": "eligibility of a shareholder; registration duty falls on the shareholding company under other directions (flagged in notes)"
+    },
+    {
+      "chapter": "II",
+      "para": "15",
+      "sentence": "However, non-voting equity shares are subject to relevant laws/ SEBI guidelines. The non-voting capital in the NOFHC will be counted towards meeting prudential norms if it meets the eligibility criteria for inclusion in the regulatory capital as laid down in the Reserve Bank of India (Commercial Banks – Prudential Norms on Capital Adequacy) Directions, 2025.",
+      "reason": "applicability / computation rule"
+    },
+    {
+      "chapter": "II",
+      "para": "16",
+      "sentence": "An existing non-operating listed holding company will be eligible to promote a NOFHC/ hold shares in NOFHC, subject to the above directions.",
+      "reason": "eligibility"
+    },
+    {
+      "chapter": "IV",
+      "para": "18",
+      "sentence": "The prudential norms will be applied to NOFHC both on stand-alone as well as on a consolidated basis. Some of the major prudential norms that are applicable are as under:",
+      "reason": "applicability of prudential norms"
+    },
+    {
+      "chapter": "IV",
+      "para": "21",
+      "sentence": "The NOFHC for the purpose of its liquidity management can make investments in bank deposits money market instruments, government securities and actively traded bonds and debentures besides lending to or investing in entities that are held under it. Provided that Debt mutual funds are not covered under money market instruments.",
+      "reason": "permissive (can make investments); defines the permitted liquidity investments (flagged in notes)"
+    },
+    {
+      "chapter": "IV",
+      "para": "22",
+      "sentence": "Further, the reserves created under the Companies Act can be considered as part of the 25 per cent of the NOFHC's annual profits transferred to the Reserve Fund.",
+      "reason": "permissive (can be considered)"
+    },
+    {
+      "chapter": "V",
+      "para": "46",
+      "sentence": "An NOFHC shall not require prior approval of the Reserve Bank for the entities held by it to undertake activities mentioned under paragraph 45 above, unless advised otherwise.",
+      "reason": "no approval needed (exemption)"
+    },
+    {
+      "chapter": "V",
+      "para": "48",
+      "sentence": "A holding company of the Promoter Group, which holds the NOFHC can undertake related businesses such as technology services or banking correspondent services or distribution services on its own, or through a subsidiary. If the non-operative holding company is a CIC or other NBFC, the relevant directions shall be applicable.",
+      "reason": "permission for another entity; applicability"
+    },
+    {
+      "chapter": "VI",
+      "para": "51",
+      "sentence": "RBI will have to be satisfied that the corporate structure does not impede the financial services entities held by the NOFHC from being ring fenced, that it would be able to supervise the bank, the NOFHC, and its Subsidiaries / Joint Ventures / Associates on a consolidated basis, and that, it will be able to obtain all required information relevant for this purpose, smoothly and promptly.",
+      "reason": "RBI's own satisfaction test (flagged in notes)"
+    },
+    {
+      "chapter": "VI",
+      "para": "51",
+      "sentence": "However, the supervision of the entities held by the NOFHC will be by the respective sectoral regulators on solo basis.",
+      "reason": "supervisory allocation"
+    },
+    {
+      "chapter": "VII",
+      "para": "52",
+      "sentence": "With the issue of these Directions, the existing Directions, instructions and guidelines applicable to NOFHC stand repealed, as communicated vide circular DOR.RRC.REC.302/33-01-010/2025-26 dated November 28, 2025.",
+      "reason": "repeal"
+    },
+    {
+      "chapter": "VII",
+      "para": "53",
+      "sentence": "Notwithstanding such repeal, any action taken or purported to have been taken, or initiated under the repealed Directions, instructions, or guidelines shall continue to be governed by the provisions thereof.",
+      "reason": "saving clause"
+    },
+    {
+      "chapter": "VII",
+      "para": "54",
+      "sentence": "The provisions of these Directions shall be in addition to, and not in derogation of the provisions of any other laws, rules, regulations, or directions, for the time being in force.",
+      "reason": "application of other laws"
+    },
+    {
+      "chapter": "VII",
+      "para": "55",
+      "sentence": "For the purpose of giving effect to the provisions of these Directions or in order to remove any difficulties in the application or interpretation of the provisions of these Directions, the RBI may, if it considers necessary, issue necessary clarifications in respect of any matter covered herein and the interpretation of any provision of these Directions given by the RBI shall be final and binding.",
+      "reason": "RBI's own power"
+    },
+    {
+      "chapter": "VII",
+      "para": "56",
+      "sentence": "The Reserve Bank may, if it considers necessary for avoiding any hardship or for any other just and sufficient reason, grant extension of time to comply with or exempt any NOFHC, from all or any of the provisions of these guidelines either generally or for any specified period, subject to such conditions as the Reserve Bank of India may impose.",
+      "reason": "RBI's own power (exemptions)"
+    }
+  ],
+  "notes": "Text obtained through WebFetch, which returned quotes only in segments under 125 characters; sentences rebuilt by joining segments in order (spacing may differ). Page shows 'Updated as on December 05, 2025'; RBI/DoR/2025-26/372, November 28, 2025. Paras 44-47 carry footnotes saying they were amended w.e.f. December 05, 2025; the amended text as shown on the page is used. Page title link says 'Non-Operative Financial Holding Companies' (plural); body short title is singular; the body title is used. Para 44 ends on the page without a full stop after 'shall be carried out from the bank'; WebFetch confirmed nothing follows, so the sentence is recorded as printed. Paras 19 and 20 are noun-phrase list items under para 18 ('Some of the major prudential norms that are applicable are as under'); labelled as duties to apply those norms. Para 32 cross-refers to 'paragraph 22' for liquidity management, but liquidity-management investments are in para 21; recorded verbatim, likely an RBI cross-reference slip. Several duties bind persons other than the NOFHC itself: shareholding limits on promoters / non-promoters (paras 8, 12, 14), the bank held by the NOFHC (paras 35-41) and other financial entities held by it (para 42). They are kept as duties because the NOFHC structure must comply and the bank is itself regulated; bearer is 'entity' and 'conditions' says whom it applies to. A reviewer may prefer to move paras 35-42 to a separate bank-level set. Para 25 uses 'may have a leverage up to 1.25 times' (a ceiling) and para 12(3) 'could be held' for the 49% cap; both treated as limits (prohibition). Judgement calls left as notDuties: para 9 second sentence (objective of ring-fencing), para 12(6) (registration duty of the shareholding company), para 21 (permitted liquidity investments, permissive 'can'), para 51 (RBI's satisfaction test, though in practice the NOFHC must structure itself so that RBI is satisfied)."
+}

@@ -69,4 +69,20 @@ class QuoteVerifierTest {
         assertEquals(NOT_FOUND, QuoteVerifier.verifyIgnoringCase("within 7 days", List.of(text)));
         assertEquals(NO_SOURCE, QuoteVerifier.verifyIgnoringCase("within 14 days", null));
     }
+
+    @Test
+    void theSpanCheckNeedsTheExactTextAtTheExactPlaceOfTheSameParagraph() {
+        String body = "Banks shall report frauds within 14 days. Provided that small frauds go in the quarterly return.";
+        String quote = "Banks shall report frauds within 14 days.";
+        String sha = QuoteSpan.sha(body);
+        assertEquals(QuoteVerifier.Result.VERIFIED, QuoteVerifier.verifySpan(quote, 0, quote.length(), sha, List.of("Other.", body)));
+        assertEquals(QuoteVerifier.Result.NOT_FOUND, QuoteVerifier.verifySpan(quote, 1, quote.length() + 1, sha, List.of(body)), "wrong place");
+        assertEquals(QuoteVerifier.Result.NOT_FOUND, QuoteVerifier.verifySpan(quote, 0, quote.length(), sha, List.of(body + " Changed.")),
+                "RBI's text changed since the offsets were taken");
+        assertEquals(QuoteVerifier.Result.NOT_FOUND, QuoteVerifier.verifySpan(quote, null, null, null, List.of(body)), "never placed");
+        assertEquals(QuoteVerifier.Result.NO_SOURCE, QuoteVerifier.verifySpan(quote, 0, 5, sha, List.of()));
+        assertEquals(QuoteVerifier.Result.NO_QUOTE, QuoteVerifier.verifySpan(" ", 0, 5, sha, List.of(body)));
+        assertEquals(QuoteVerifier.Result.VERIFIED, QuoteVerifier.verify("Banks shall report frauds", List.of(body)),
+                "the older check still reads words anywhere in the cited text");
+    }
 }

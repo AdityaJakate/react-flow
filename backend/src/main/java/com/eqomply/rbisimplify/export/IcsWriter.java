@@ -19,10 +19,17 @@ public final class IcsWriter {
      * {@code rrule}: an RFC 5545 RRULE value ("FREQ=MONTHLY;BYMONTHDAY=7") for an event that repeats, with {@code on}
      * its first date; null for a single day.
      */
-    public record CalendarEvent(String uid, LocalDate on, String summary, String description, String url, String rrule) {
+    public record CalendarEvent(String uid, LocalDate on, String summary, String description, String url, String rrule, String status) {
         public CalendarEvent(String uid, LocalDate on, String summary, String description, String url) {
-            this(uid, on, summary, description, url, null);
+            this(uid, on, summary, description, url, null, null);
         }
+
+        public CalendarEvent(String uid, LocalDate on, String summary, String description, String url, String rrule) {
+            this(uid, on, summary, description, url, rrule, null);
+        }
+
+        /** The same event marked cancelled (RFC 5545 STATUS:CANCELLED), so a calendar that has it drops it. */
+        public static final String CANCELLED = "CANCELLED";
     }
 
     static final String PRODID = "-//RBI Simplify//Register export//EN";
@@ -31,6 +38,11 @@ public final class IcsWriter {
     private static final DateTimeFormatter STAMP = DateTimeFormatter.ofPattern("yyyyMMdd'T'HHmmss'Z'").withZone(ZoneOffset.UTC);
 
     public static String write(String calendarName, Instant stamp, List<CalendarEvent> events) {
+        return write(calendarName, null, stamp, events);
+    }
+
+    /** With a calendar description (X-WR-CALDESC), such as which lines were left out and why. */
+    public static String write(String calendarName, String description, Instant stamp, List<CalendarEvent> events) {
         StringBuilder out = new StringBuilder();
         line(out, "BEGIN:VCALENDAR");
         line(out, "VERSION:2.0");
@@ -38,6 +50,7 @@ public final class IcsWriter {
         line(out, "CALSCALE:GREGORIAN");
         line(out, "METHOD:PUBLISH");
         line(out, "X-WR-CALNAME:" + escape(calendarName));
+        if (description != null && !description.isEmpty()) line(out, "X-WR-CALDESC:" + escape(description));
         for (CalendarEvent e : events) {
             line(out, "BEGIN:VEVENT");
             line(out, "UID:" + e.uid());
@@ -45,6 +58,7 @@ public final class IcsWriter {
             line(out, "DTSTART;VALUE=DATE:" + DAY.format(e.on()));
             line(out, "DTEND;VALUE=DATE:" + DAY.format(e.on().plusDays(1)));
             if (e.rrule() != null && !e.rrule().isEmpty()) line(out, "RRULE:" + e.rrule());
+            if (e.status() != null && !e.status().isEmpty()) line(out, "STATUS:" + e.status());
             line(out, "SUMMARY:" + escape(e.summary()));
             if (e.description() != null && !e.description().isEmpty()) line(out, "DESCRIPTION:" + escape(e.description()));
             if (e.url() != null && !e.url().isEmpty()) line(out, "URL:" + e.url());

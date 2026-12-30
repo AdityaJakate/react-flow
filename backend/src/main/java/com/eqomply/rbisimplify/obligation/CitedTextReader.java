@@ -28,13 +28,27 @@ public class CitedTextReader {
         return new Session(withText, changes);
     }
 
+    /** The most documents' texts one session keeps in memory. */
+    static final int MAX_CACHED_TEXTS = 200;
+
     public final class Session {
         private final Set<Long> withText;
         private final Map<Long, List<Long>> changes;
-        private final Map<Long, ParagraphIndex> indexes = new HashMap<>();
+        /**
+         * The texts read so far, the most recently used kept: the morning check and the re-anchor job walk every
+         * document with live AI duties, and holding all of RBI's stored text at once would not fit in memory.
+         */
+        private final Map<Long, ParagraphIndex> indexes = new LinkedHashMap<>(64, 0.75f, true) {
+            @Override protected boolean removeEldestEntry(Map.Entry<Long, ParagraphIndex> eldest) { return size() > MAX_CACHED_TEXTS; }
+        };
 
         private Session(Set<Long> withText, Map<Long, List<Long>> changes) {
             this.withText = withText; this.changes = changes;
+        }
+
+        /** The document's own stored text; {@link ParagraphIndex#EMPTY} when none is stored. */
+        public ParagraphIndex own(long documentId) {
+            return withText.contains(documentId) ? indexes.computeIfAbsent(documentId, CitedTextReader.this::index) : ParagraphIndex.EMPTY;
         }
 
         /** The text a document's citations can be read in; {@link CitedText#NONE} when neither it nor what it changes has any. */

@@ -1,6 +1,6 @@
 import type {
-  CrosswalkResult, DigestAvailability, DigestConfirmResult, DocumentDetail, EntityGroup, ErrorReportRequest, FaqSearchResult, ImpactNote,
-  Meta, PenaltiesResult, Profile, ReturnsResult, ReviewCoverage, SearchHit, SiteChange, View,
+  CrosswalkResult, DefinedTermRef, DigestAvailability, DigestConfirmResult, DocumentDetail, EntityGroup, ErrorReportRequest, FaqSearchResult, ImpactNote,
+  Meta, ParagraphHistory, PenaltiesResult, Profile, PublicAccuracy, ReportReceipt, ReportTracking, ReturnsResult, ReviewCoverage, SearchHit, SiteChange, View,
 } from './types';
 
 export class ApiError extends Error {
@@ -116,17 +116,30 @@ export const api = {
   impact: (code: string, p?: Profile) => request<ImpactNote>(`/api/documents/${encodeURIComponent(code)}/impact?${profileParam(p)}`),
   search: (q: string) => request<SearchHit[]>(`/api/search?q=${encodeURIComponent(q)}`),
   digest: () => request<DigestAvailability>('/api/digest'),
-  /** 202 with no body for any well-formed request: it never says whether the address is known. */
-  subscribe: (email: string, profile: Profile) =>
-    request<void>('/api/digest/subscribe', { method: 'POST', body: JSON.stringify({ email, profile }) }),
+  /**
+   * 202 with no body for any well-formed request: it never says whether the address is known. `termsVersion`: the
+   * short terms the visitor was shown (newer servers keep it on the subscription; older ones ignore it).
+   */
+  subscribe: (email: string, profile: Profile, termsVersion?: string) =>
+    request<void>('/api/digest/subscribe', { method: 'POST', body: JSON.stringify({ email, profile, ...(termsVersion ? { termsVersion } : {}) }) }),
   confirmDigest: (token: string) => request<DigestConfirmResult>(`/api/digest/confirm?token=${encodeURIComponent(token)}`, { method: 'POST' }),
   stopDigest: (token: string) => request<Record<string, never>>(`/api/digest/unsubscribe?token=${encodeURIComponent(token)}`, { method: 'POST' }),
   reviewCoverage: () => request<ReviewCoverage[]>('/api/review-coverage'),
-  report: (r: ErrorReportRequest) => request<void>('/api/reports', { method: 'POST', body: JSON.stringify(r) }),
+  /** Newer servers answer with a tracking token; older ones with nothing. */
+  report: (r: ErrorReportRequest) => request<ReportReceipt | undefined>('/api/reports', { method: 'POST', body: JSON.stringify(r) }),
+  /** Where a report is, by its tracking token. 404: no such report (or its record is gone). */
+  reportStatus: (token: string) => request<ReportTracking>(`/api/reports/${encodeURIComponent(token)}`),
   crosswalk: (q: string, limit = 50) => request<CrosswalkResult>(`/api/crosswalk?q=${encodeURIComponent(q)}&limit=${limit}`),
   returns: (p?: Profile) => request<ReturnsResult>(`/api/returns?${profileParam(p)}`),
   penalties: (f: PenaltyFilter = {}) => request<PenaltiesResult>(withQuery('/api/penalties', query(f))),
   /** Searches RBI's FAQs. A blank `q` returns no questions. */
   faqs: (q: string, limit = 20) => request<FaqSearchResult>(`/api/faqs?${query({ q, limit: String(limit) })}`),
+  /** Phase 3 (E3): every version of one paragraph, by its version address ("c2/5.2"). */
+  paragraphHistory: (code: string, address: string) =>
+    request<ParagraphHistory>(`/api/documents/${encodeURIComponent(code)}/paragraphs/history?${query({ address })}`),
+  /** Phase 3 (E8): the public accuracy figures. 404 on an older server. */
+  accuracy: () => request<PublicAccuracy>('/api/accuracy'),
+  /** Phase 3 (E5): the document's defined terms, a plain list in text order; 404 on an older server. */
+  terms: (code: string) => request<DefinedTermRef[]>(`/api/documents/${encodeURIComponent(code)}/terms`),
   download,
 };

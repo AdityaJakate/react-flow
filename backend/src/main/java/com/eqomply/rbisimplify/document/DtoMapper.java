@@ -49,15 +49,37 @@ public final class DtoMapper {
         return d.shortTitle != null ? d.shortTitle : d.title;
     }
 
-    /** An unverified quote is never shown as RBI's text, so it is left out. */
+    /**
+     * An unverified quote is never shown as RBI's text, so it is left out; so is one whose citation fits several
+     * chapters or that waits for the re-anchor job.
+     */
     public static ObligationView obligation(Obligation o, boolean documentLive) {
-        boolean showQuote = o.quoteVerified && o.quote != null;
+        return obligation(o, documentLive, null);
+    }
+
+    /** As {@link #obligation(Obligation, boolean)}, with where the duty went when it stopped applying (null: not known or still applies). */
+    public static ObligationView obligation(Obligation o, boolean documentLive, SuccessorView successor) {
+        boolean showQuote = showsQuote(o);
         SourceTag tag = SourceTag.of(o);
         return new ObligationView(o.code, o.document.code, shortTitle(o.document), o.para, o.title, o.plain,
                 showQuote ? o.quote : null, o.steps, o.dueOn, o.source,
-                documentLive && !o.retired(), new SourceTagView(tag.kind().name(), tag.reviewedBy(), tag.reviewedAt()),
+                documentLive && !o.retired(), SourceTagView.of(tag),
                 showQuote ? QUOTE_TAG_RBI_TEXT : null, due(o.dueRule()), o.retiredAt,
-                dbValue(o.dutyType), o.functions, dbValue(o.classifiedBy), o.penalisedTheme, dbValue(o.applicabilityFrom));
+                dbValue(o.dutyType), o.functions, dbValue(o.classifiedBy), o.penalisedTheme, dbValue(o.applicabilityFrom),
+                o.address, checks(o), o.bearer == null ? "entity" : o.bearer, o.issuedOn != null ? o.issuedOn : o.document.issuedOn,
+                o.inForceFrom, o.firstDueOn, o.reopenedReason, successor);
+    }
+
+    /** Whether readers see the quote: checked against RBI's text, and not held back for a fresh placing. */
+    public static boolean showsQuote(Obligation o) {
+        return o.quoteVerified && o.quote != null && !o.awaitingReanchor && !o.citationAmbiguous;
+    }
+
+    /** The automatic checks of an AI duty; null for any other. */
+    public static ChecksView checks(Obligation o) {
+        if (!Obligation.SOURCE_AI.equals(o.source)) return null;
+        var c = o.checks();
+        return new ChecksView(c.sentenceFound(), c.factsMatch(), c.meaningKept(), c.dueRead(), c.problems());
     }
 
     public static String dbValue(DbValued v) {
@@ -79,7 +101,7 @@ public final class DtoMapper {
 
     /** A source tag back from its API form. */
     public static SourceTag tag(SourceTagView v) {
-        return new SourceTag(SourceTag.Kind.valueOf(v.kind()), v.reviewedBy(), v.reviewedAt());
+        return new SourceTag(SourceTag.Kind.valueOf(v.kind()), v.reviewedBy(), v.reviewedAt(), v.address(), v.secondCheckReason());
     }
 
     /**

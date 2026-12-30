@@ -1,0 +1,4002 @@
+{
+  "document": "md-12957",
+  "title": "Reserve Bank of India (Non-Banking Financial Companies – Credit Facilities) Directions, 2025",
+  "sourceUrl": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12957",
+  "fetchedAt": "2026-12-28",
+  "labelledBy": "Compliance expert agent (AI), not a person",
+  "complete": false,
+  "gaps": [
+    "WebFetch's reader would not return more than 125 characters per quote, so sentences longer than that are verbatim FRAGMENTS (the duty-setting part); ' ... ' / ' … ' marks words the tool left out. Full sentences need checking against the RBI PDF.",
+    "Chapter I (paras 1-4: title, commencement, applicability, definitions (i)-(xxvi)) was returned only as a summary, not verbatim; no notDuties entries were written for it.",
+    "Annex-I (DLA reporting format), Annex-II and Annex-III (quarterly pledged-shares report format) are separate PDFs linked from the page and were not read.",
+    "Footnote 5 (attached to para 72) is cut off in the page text after 'Inserted with effect from'.",
+    "Para 24(3) illustrations and para 77 data-parameter table were not captured verbatim.",
+    "Para 31 is shown as deleted with effect from April 1, 2026 (footnote 3); its former text was not captured."
+  ],
+  "duties": [
+    {
+      "id": "g1",
+      "chapter": "II",
+      "para": "5",
+      "clause": null,
+      "sentence": "An NBFC shall put in place Board approved credit policy covering, inter alia, the areas specified below, to the extent such activities are undertaken by it.",
+      "mustDo": "Put in place Board-approved credit policy covering listed areas",
+      "bearer": "board",
+      "due": null,
+      "dutyType": "policy",
+      "conditions": [
+        "to the extent such activities are undertaken by it"
+      ],
+      "meaningWords": [
+        "shall",
+        "below"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g2",
+      "chapter": "III",
+      "para": "6",
+      "clause": "(1)",
+      "sentence": "shall be carried out under a contractual agreement between the NBFC and the LSP",
+      "mustDo": "Engage LSPs only under a contractual agreement",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g3",
+      "chapter": "III",
+      "para": "6",
+      "clause": "(2)",
+      "sentence": "An NBFC shall conduct enhanced due diligence before they enter into an agreement with a LSP for digital lending",
+      "mustDo": "Do enhanced due diligence before LSP agreement",
+      "bearer": "entity",
+      "due": "before they enter into an agreement with a LSP",
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "before"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g4",
+      "chapter": "III",
+      "para": "6",
+      "clause": "(3)",
+      "sentence": "An NBFC shall carry out periodic review of the conduct of the LSP vis-à-vis the terms of the contractual agreement",
+      "mustDo": "Periodically review LSP conduct against contract",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g5",
+      "chapter": "III",
+      "para": "6",
+      "clause": "(3)",
+      "sentence": "shall take appropriate action in the event of any deviation therefrom",
+      "mustDo": "Act on any LSP deviation from contract",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [
+        "in the event of any deviation therefrom"
+      ],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g6",
+      "chapter": "III",
+      "para": "6",
+      "clause": "(4)",
+      "sentence": "An NBFC shall lay down, as part of its policy, suitable monitoring mechanisms for the loan portfolios",
+      "mustDo": "Include loan-portfolio monitoring mechanisms in policy",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "policy",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g7",
+      "chapter": "III",
+      "para": "6",
+      "clause": "(5)",
+      "sentence": "An NBFC shall impart necessary guidance to LSP acting as a recovery agent",
+      "mustDo": "Guide LSPs acting as recovery agents",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g8",
+      "chapter": "III",
+      "para": "6",
+      "clause": "(5)",
+      "sentence": "ensure that LSP complies with the applicable instructions",
+      "mustDo": "Ensure recovery-agent LSP follows applicable instructions",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "ensure"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g9",
+      "chapter": "III",
+      "para": "6",
+      "clause": "(6)",
+      "sentence": "An NBFC shall continue to conform to the extant guidelines on outsourcing",
+      "mustDo": "Follow outsourcing guidelines for LSP arrangements",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g10",
+      "chapter": "III",
+      "para": "6",
+      "clause": "(6)",
+      "sentence": "shall ensure that the LSPs engaged by them and the DLAs ... comply with these Directions",
+      "mustDo": "Ensure LSPs and DLAs comply with these Directions",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "ensure",
+        "comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g11",
+      "chapter": "III",
+      "para": "6",
+      "clause": "(7)",
+      "sentence": "the NBFC shall remain fully responsible and liable for all acts and omissions of the LSP",
+      "mustDo": "Remain fully liable for LSP acts and omissions",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g12",
+      "chapter": "III",
+      "para": "7",
+      "clause": null,
+      "sentence": "In cases where a LSP has agreements with multiple lenders for digital lending, each NBFC shall ensure the following:",
+      "mustDo": "Ensure multi-lender LSP meets digital-view conditions",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [
+        "In cases where a LSP has agreements with multiple lenders for digital lending"
+      ],
+      "meaningWords": [
+        "shall",
+        "ensure"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g13",
+      "chapter": "III",
+      "para": "7",
+      "clause": "(1)",
+      "sentence": "LSP shall provide a digital view of all the loan offers matching the borrower's request on the DLA",
+      "mustDo": "Ensure LSP shows all matching loan offers digitally",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "disclosure",
+      "conditions": [
+        "In cases where a LSP has agreements with multiple lenders for digital lending"
+      ],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g14",
+      "chapter": "III",
+      "para": "7",
+      "clause": "(1)",
+      "sentence": "The name of the unmatched lenders shall also be disclosed in the digital view.",
+      "mustDo": "Ensure unmatched lenders are named in digital view",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "disclosure",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g15",
+      "chapter": "III",
+      "para": "7",
+      "clause": "(2)",
+      "sentence": "it shall follow a consistent approach for similarly placed borrowers and products.",
+      "mustDo": "Ensure LSP treats similar borrowers and products consistently",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g16",
+      "chapter": "III",
+      "para": "7",
+      "clause": "(2)",
+      "sentence": "The mechanism adopted by the LSP and any subsequent changes to this mechanism shall be properly documented.",
+      "mustDo": "Ensure LSP matching mechanism and changes are documented",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "records",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g17",
+      "chapter": "III",
+      "para": "7",
+      "clause": "(3)",
+      "sentence": "The digital view of loan offers from matching lenders shall include the name (s) of the lender (s) extending the loan offer",
+      "mustDo": "Ensure digital view names each offering lender",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "disclosure",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g18",
+      "chapter": "III",
+      "para": "7",
+      "clause": "(3)",
+      "sentence": "A link to the KFS shall also be provided in respect of each of the lender.",
+      "mustDo": "Ensure KFS link for each lender in digital view",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "disclosure",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g19",
+      "chapter": "III",
+      "para": "7",
+      "clause": "(4)",
+      "sentence": "The content displayed by the LSP shall be unbiased, objective and shall not directly/ indirectly promote or push a product",
+      "mustDo": "Ensure LSP content is unbiased and pushes no product",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g20",
+      "chapter": "III",
+      "para": "8",
+      "clause": "(1)",
+      "sentence": "An NBFC shall obtain the necessary information relating to economic profile of the borrower",
+      "mustDo": "Obtain borrower's economic profile before lending",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g21",
+      "chapter": "III",
+      "para": "8",
+      "clause": "(1)",
+      "sentence": "The same shall be kept on record for audit purposes.",
+      "mustDo": "Keep borrower economic-profile information on record",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "records",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g22",
+      "chapter": "III",
+      "para": "8",
+      "clause": "(2)",
+      "sentence": "An NBFC shall ensure that there is no automatic increase in credit limit unless an explicit request is received",
+      "mustDo": "No automatic credit-limit increase without explicit request",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [
+        "unless an explicit request is received"
+      ],
+      "meaningWords": [
+        "shall",
+        "ensure",
+        "unless",
+        "no"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g23",
+      "chapter": "III",
+      "para": "9",
+      "clause": "(1)",
+      "sentence": "An NBFC shall provide a Key Fact Statement (KFS), as per instructions contained in",
+      "mustDo": "Provide Key Fact Statement to digital borrowers",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "disclosure",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g24",
+      "chapter": "III",
+      "para": "9",
+      "clause": "(2)",
+      "sentence": "As regards penal charges, an NBFC shall be guided by",
+      "mustDo": "Follow penal-charges instructions",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g25",
+      "chapter": "III",
+      "para": "9",
+      "clause": "(3)",
+      "sentence": "An NBFC shall ensure that digitally signed documents ... shall automatically flow to the borrower on the registered and verified email / SMS",
+      "mustDo": "Send digitally signed loan documents to borrower automatically",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "disclosure",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "ensure"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g26",
+      "chapter": "III",
+      "para": "9",
+      "clause": "(3)",
+      "sentence": "Digitally signed documents shall be in compliance with the provisions of the Information Technology Act",
+      "mustDo": "Ensure digitally signed documents comply with IT Act",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g27",
+      "chapter": "III",
+      "para": "9",
+      "clause": "(4)",
+      "sentence": "An NBFC shall maintain a website of its own in public domain, which shall be kept up to date",
+      "mustDo": "Maintain an up-to-date public website",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "disclosure",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "up to",
+        "maintain"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g28",
+      "chapter": "III",
+      "para": "9",
+      "clause": "(5)",
+      "sentence": "An NBFC shall ensure that DLAs / LSPs have links to the above website of the NBFC.",
+      "mustDo": "Ensure DLAs/LSPs link to NBFC website",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "disclosure",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "ensure",
+        "above"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g29",
+      "chapter": "III",
+      "para": "9",
+      "clause": "(6)",
+      "sentence": "the particulars of such recovery agent authorised to approach the borrower for recovery shall be communicated",
+      "mustDo": "Communicate recovery agent particulars to borrower",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "disclosure",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g30",
+      "chapter": "III",
+      "para": "10",
+      "clause": "(1)",
+      "sentence": "Disbursement of loan by an NBFC shall always be made into the bank account of the borrower",
+      "mustDo": "Disburse digital loans only to borrower's bank account",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "always"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g31",
+      "chapter": "III",
+      "para": "10",
+      "clause": "(1)",
+      "sentence": "An NBFC shall ensure that in no case, disbursal is made to a third-party account",
+      "mustDo": "Never disburse to a third-party account",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "ensure",
+        "in no case"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g32",
+      "chapter": "III",
+      "para": "10",
+      "clause": "(1)",
+      "sentence": "it must be ensured that LSPs do not have any control over the flow of funds",
+      "mustDo": "Ensure LSPs have no control over fund flows",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "must",
+        "not"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g33",
+      "chapter": "III",
+      "para": "10",
+      "clause": "(1)",
+      "sentence": "no third party other than the lenders in a co-lending transaction shall have direct or indirect control",
+      "mustDo": "Keep third parties out of co-lending fund control",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "no"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g34",
+      "chapter": "III",
+      "para": "10",
+      "clause": "(2)",
+      "sentence": "An NBFC shall ensure that all loan servicing, repayment, etc. is executed by the borrower directly",
+      "mustDo": "Ensure borrower services and repays loan directly",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "ensure"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g35",
+      "chapter": "III",
+      "para": "10",
+      "clause": "(3)",
+      "sentence": "The flow of funds between the bank accounts of the borrower and the NBFC shall not be controlled",
+      "mustDo": "No pass-through control of borrower-NBFC fund flows",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not",
+        "not be"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g36",
+      "chapter": "III",
+      "para": "10",
+      "clause": "(4)",
+      "sentence": "An NBFC shall ensure that any fees, charges, reimbursements, etc. payable to LSP are paid directly",
+      "mustDo": "Pay LSP fees directly, not via borrower",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "ensure"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g37",
+      "chapter": "III",
+      "para": "10",
+      "clause": "(5)",
+      "sentence": "any recovery by cash shall be duly reflected in full in the borrower's account on the same day",
+      "mustDo": "Credit cash recoveries to borrower account same day",
+      "bearer": "entity",
+      "due": "on the same day",
+      "dutyType": "records",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g38",
+      "chapter": "III",
+      "para": "10",
+      "clause": "(5)",
+      "sentence": "the NBFC shall ensure that any fees, charges, etc., payable to LSPs for such recovery are paid directly by the NBFC",
+      "mustDo": "Pay LSP recovery fees directly",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "ensure"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g39",
+      "chapter": "III",
+      "para": "11",
+      "clause": "(1)",
+      "sentence": "The borrower shall be given an explicit option to exit a digital loan",
+      "mustDo": "Give borrower explicit cooling-off exit option",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g40",
+      "chapter": "III",
+      "para": "11",
+      "clause": "(1)",
+      "sentence": "The cooling off period shall be determined by the NBFC in terms of their credit policy",
+      "mustDo": "Set cooling-off period in credit policy",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "policy",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g41",
+      "chapter": "III",
+      "para": "11",
+      "clause": "(1)",
+      "sentence": "pre-payment shall continue to be allowed as per",
+      "mustDo": "Continue allowing pre-payment after cooling-off",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g42",
+      "chapter": "III",
+      "para": "11",
+      "clause": "(2)",
+      "sentence": "This, if applicable, shall be disclosed to the customer upfront in KFS.",
+      "mustDo": "Disclose cooling-off terms upfront in KFS",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "disclosure",
+      "conditions": [
+        "if applicable"
+      ],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g43",
+      "chapter": "III",
+      "para": "12",
+      "clause": "(1)",
+      "sentence": "An NBFC, and their LSP which has an interface with the borrower, shall designate nodal grievance redressal officers",
+      "mustDo": "Designate nodal grievance redressal officers",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g44",
+      "chapter": "III",
+      "para": "12",
+      "clause": "(2)",
+      "sentence": "Contact details of the nodal grievance redressal officers shall be prominently displayed on the websites of the NBFC",
+      "mustDo": "Display grievance officer contacts prominently on websites",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "disclosure",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g45",
+      "chapter": "III",
+      "para": "12",
+      "clause": "(3)",
+      "sentence": "The facility of lodging complaint shall also be made available on the DLA and on the website as stated above.",
+      "mustDo": "Provide complaint facility on DLA and website",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "above"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g46",
+      "chapter": "III",
+      "para": "12",
+      "clause": "(3)",
+      "sentence": "responsibility of grievance redressal shall continue to remain with the NBFC.",
+      "mustDo": "Retain responsibility for grievance redressal",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g47",
+      "chapter": "III",
+      "para": "12",
+      "clause": "(4)",
+      "sentence": "This information shall be suitably conveyed to the borrower.",
+      "mustDo": "Convey grievance/escalation information to borrower",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "disclosure",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g48",
+      "chapter": "III",
+      "para": "13",
+      "clause": "(1)",
+      "sentence": "An NBFC shall ensure that any collection of data by their DLA and DLA of their LSP is need-based",
+      "mustDo": "Ensure DLA data collection is need-based",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "ensure"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g49",
+      "chapter": "III",
+      "para": "13",
+      "clause": "(1)",
+      "sentence": "In any case, an NBFC shall also ensure that DLA of NBFC / LSP desist from accessing mobile phone resources",
+      "mustDo": "Ensure DLAs do not access phone resources",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "ensure",
+        "desist"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g50",
+      "chapter": "III",
+      "para": "13",
+      "clause": "(2)",
+      "sentence": "The borrower shall be provided with an option to give or deny consent for use of specific data",
+      "mustDo": "Let borrower give or deny consent per data use",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g51",
+      "chapter": "III",
+      "para": "13",
+      "clause": "(2)",
+      "sentence": "and if required, make the NBFC / LSP delete / forget the data",
+      "mustDo": "Let borrower get data deleted/forgotten",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [
+        "if required"
+      ],
+      "meaningWords": [
+        "required"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g52",
+      "chapter": "III",
+      "para": "13",
+      "clause": "(4)",
+      "sentence": "Explicit consent of the borrower shall be taken before sharing personal information with any third party",
+      "mustDo": "Take explicit consent before sharing personal data",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [
+        "except for cases where such sharing is required as per statutory or regulatory requirement"
+      ],
+      "meaningWords": [
+        "shall",
+        "before"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g53",
+      "chapter": "III",
+      "para": "14",
+      "clause": "(1)",
+      "sentence": "An NBFC shall ensure that LSP engaged by them do not store personal information of borrower",
+      "mustDo": "Ensure LSPs do not store borrower personal data",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "ensure",
+        "not"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g54",
+      "chapter": "III",
+      "para": "14",
+      "clause": "(2)",
+      "sentence": "An NBFC shall ensure that clear policy guidelines regarding the storage of customer data including",
+      "mustDo": "Have clear customer-data storage policy guidelines",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "policy",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "ensure"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g55",
+      "chapter": "III",
+      "para": "14",
+      "clause": "(3)",
+      "sentence": "An NBFC shall ensure that no biometric data is stored / collected by the NBFC and LSP",
+      "mustDo": "Do not store/collect biometric data",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "ensure",
+        "no"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g56",
+      "chapter": "III",
+      "para": "14",
+      "clause": "(4)",
+      "sentence": "An NBFC shall ensure that all data is stored only in servers located within India",
+      "mustDo": "Store all data only on servers in India",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "ensure",
+        "only",
+        "within"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g57",
+      "chapter": "III",
+      "para": "14",
+      "clause": "(4)",
+      "sentence": "the same shall be deleted from servers outside India and brought back to India within 24 hours of processing",
+      "mustDo": "Return data processed abroad to India within 24 hours",
+      "bearer": "entity",
+      "due": "within 24 hours of processing",
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "within"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g58",
+      "chapter": "III",
+      "para": "15",
+      "clause": "(1)",
+      "sentence": "An NBFC and their LSPs shall have a comprehensive privacy policy compliant with applicable laws,",
+      "mustDo": "Have comprehensive privacy policy",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "policy",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g59",
+      "chapter": "III",
+      "para": "15",
+      "clause": "(1)",
+      "sentence": "which shall be made available publicly on the website of the NBFC and LSP",
+      "mustDo": "Publish privacy policy on websites",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "disclosure",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g60",
+      "chapter": "III",
+      "para": "15",
+      "clause": "(2)",
+      "sentence": "Details of third parties (where applicable) allowed to collect personal information through the DLA shall also be disclosed",
+      "mustDo": "Disclose third parties collecting data via DLA",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "disclosure",
+      "conditions": [
+        "where applicable"
+      ],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g61",
+      "chapter": "III",
+      "para": "16",
+      "clause": null,
+      "sentence": "An NBFC shall ensure that they and the LSPs engaged by them comply with various technology standards/ requirements",
+      "mustDo": "Comply with technology and cybersecurity standards",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "ensure",
+        "comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g62",
+      "chapter": "III",
+      "para": "17",
+      "clause": "(1)",
+      "sentence": "NBFC shall ensure that any lending done through their DLAs and / or DLAs of LSPs is reported by them to CICs",
+      "mustDo": "Report all digital loans to credit bureaus (CICs)",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "return",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "ensure"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g63",
+      "chapter": "III",
+      "para": "17",
+      "clause": "(2)",
+      "sentence": "need to be reported to CICs by the NBFC.",
+      "mustDo": "Report structured digital lending products to CICs",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "return",
+      "conditions": [],
+      "meaningWords": [
+        "need to"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g64",
+      "chapter": "III",
+      "para": "17",
+      "clause": "(2)",
+      "sentence": "An NBFC shall ensure that LSPs, if any, associated with such deferred payment credit products shall abide by",
+      "mustDo": "Ensure LSPs on deferred-payment products follow rules",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "ensure"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g65",
+      "chapter": "III",
+      "para": "18",
+      "clause": "(1)",
+      "sentence": "An NBFC shall report all DLAs deployed / joined by them, whether their own or those of the LSPs, ... on the Centralised Information Management System (CIMS) portal of the Reserve Bank in the requisite format",
+      "mustDo": "Report all DLAs to RBI on CIMS portal",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "return",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g66",
+      "chapter": "III",
+      "para": "18",
+      "clause": "(2)",
+      "sentence": "An NBFC shall update the aforesaid list as and when additional DLA (s) are deployed",
+      "mustDo": "Update CIMS DLA list when new DLA deployed",
+      "bearer": "entity",
+      "due": "as and when additional DLA (s) are deployed",
+      "dutyType": "return",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g67",
+      "chapter": "III",
+      "para": "18",
+      "clause": "(3)",
+      "sentence": "The Chief Compliance Officer of the NBFC or any other official designated by the Board ... shall certify that the data on DLAs submitted by them on the CIMS portal is correct and the DLAs are compliant",
+      "mustDo": "CCO certifies DLA data on CIMS is correct",
+      "bearer": "officer",
+      "due": null,
+      "dutyType": "return",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g68",
+      "chapter": "III",
+      "para": "18",
+      "clause": "(4)",
+      "sentence": "the Chief Compliance Officer/ other official designated by the Board of the NBFC shall certify the following aspects:",
+      "mustDo": "CCO certifies DLA website link, grievance officer, data, disclosure",
+      "bearer": "officer",
+      "due": null,
+      "dutyType": "return",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g69",
+      "chapter": "III",
+      "para": "18",
+      "clause": "(5)",
+      "sentence": "An NBFC shall ensure the correctness and timeliness of information regarding DLAs",
+      "mustDo": "Ensure DLA information is correct and timely",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "return",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "ensure"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g70",
+      "chapter": "III",
+      "para": "18",
+      "clause": "(5)",
+      "sentence": "All issues and grievances of customers concerning DLAs shall be addressed and dealt with by the NBFC directly.",
+      "mustDo": "Handle DLA-related customer grievances directly",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g71",
+      "chapter": "III",
+      "para": "18",
+      "clause": "(6)",
+      "sentence": "An NBFC shall also ensure that such inclusion is not misrepresented in any marketing, promotional, or other materials",
+      "mustDo": "Do not misrepresent CIMS listing in marketing",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "ensure",
+        "not"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g72",
+      "chapter": "III",
+      "para": "19",
+      "clause": null,
+      "sentence": "An NBFC may enter into DLG arrangements only with an LSP / other lender engaged as an LSP.",
+      "mustDo": "Enter DLG arrangements only with LSPs",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "only",
+        "may"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g73",
+      "chapter": "III",
+      "para": "19",
+      "clause": null,
+      "sentence": "the LSP providing DLG shall be incorporated as a company under the Companies Act, 2013.",
+      "mustDo": "Accept DLG only from LSP incorporated as company",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g74",
+      "chapter": "III",
+      "para": "20",
+      "clause": "(1)",
+      "sentence": "An NBFC, including an NBFC acting as DLG provider, shall lay down, as part of its policy, ... before entering into any DLG arrangement.",
+      "mustDo": "Lay down DLG policy before any DLG arrangement",
+      "bearer": "entity",
+      "due": "before entering into any DLG arrangement",
+      "dutyType": "policy",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "before"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g75",
+      "chapter": "III",
+      "para": "20",
+      "clause": "(2)",
+      "sentence": "An NBFC shall ensure that any DLG arrangement does not act as a substitute for credit appraisal requirements",
+      "mustDo": "Do not use DLG as substitute for credit appraisal",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "ensure",
+        "not"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g76",
+      "chapter": "III",
+      "para": "20",
+      "clause": "(2)",
+      "sentence": "robust credit underwriting standards need to be put in place irrespective of the DLG cover.",
+      "mustDo": "Keep robust underwriting regardless of DLG cover",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "need to",
+        "irrespective"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g77",
+      "chapter": "III",
+      "para": "20",
+      "clause": "(3)",
+      "sentence": "Every time an NBFC enters into or renews a DLG arrangement, it shall obtain adequate information",
+      "mustDo": "Obtain DLG-provider information at each entry/renewal",
+      "bearer": "entity",
+      "due": "Every time an NBFC enters into or renews a DLG arrangement",
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "every"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g78",
+      "chapter": "III",
+      "para": "20",
+      "clause": "(3)",
+      "sentence": "Such information shall, at a minimum, include a declaration from the DLG provider, certified by the statutory auditor",
+      "mustDo": "Obtain auditor-certified DLG provider declaration",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "records",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "minimum"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g79",
+      "chapter": "III",
+      "para": "20",
+      "clause": "(3)",
+      "sentence": "The declaration shall also contain past default rates on similar portfolios.",
+      "mustDo": "Ensure declaration includes past default rates",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "records",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g80",
+      "chapter": "III",
+      "para": "21",
+      "clause": "(1)",
+      "sentence": "An NBFC shall not enter into DLG arrangements on the loans which are covered by the credit guarantee schemes",
+      "mustDo": "No DLG on loans under credit guarantee schemes",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g81",
+      "chapter": "III",
+      "para": "21",
+      "clause": "(2)",
+      "sentence": "NBFC – P2P shall not enter into DLG arrangements for the loans facilitated over its platform",
+      "mustDo": "NBFC-P2P: no DLG on platform loans",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g82",
+      "chapter": "III",
+      "para": "22",
+      "clause": null,
+      "sentence": "DLG arrangements shall be backed by an explicit and legally enforceable contract between the NBFC and the DLG provider.",
+      "mustDo": "Back DLG with enforceable written contract",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "records",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g83",
+      "chapter": "III",
+      "para": "22",
+      "clause": null,
+      "sentence": "Such contract, among other things, shall contain the following details:",
+      "mustDo": "Include cover, form, invocation timeline, disclosure in DLG contract",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "records",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g84",
+      "chapter": "III",
+      "para": "23",
+      "clause": null,
+      "sentence": "An NBFC shall accept DLG only in one or more of the following forms:",
+      "mustDo": "Accept DLG only as cash, FD or bank guarantee",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "only"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g85",
+      "chapter": "III",
+      "para": "24",
+      "clause": "(1)",
+      "sentence": "An NBFC shall ensure that the total amount of DLG cover ... shall not exceed five per cent of the total amount disbursed",
+      "mustDo": "Cap DLG cover at 5% of amount disbursed",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not",
+        "ensure",
+        "not exceed"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g86",
+      "chapter": "III",
+      "para": "24",
+      "clause": "(2)",
+      "sentence": "The portfolio over which DLG can be offered shall consist of identifiable and measurable loan assets",
+      "mustDo": "Keep DLG portfolio identifiable and measurable",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g87",
+      "chapter": "III",
+      "para": "24",
+      "clause": "(2)",
+      "sentence": "This portfolio shall remain fixed for the purpose of DLG cover and is not meant to be dynamic.",
+      "mustDo": "Keep DLG portfolio fixed, not dynamic",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "not"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g88",
+      "chapter": "III",
+      "para": "25",
+      "clause": "(1)",
+      "sentence": "Asset classification of individual loan assets and consequent provisioning requirement shall be in terms of the",
+      "mustDo": "Classify and provision DLG-covered loans per norms",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g89",
+      "chapter": "III",
+      "para": "25",
+      "clause": "(2)",
+      "sentence": "The amount of DLG invoked shall not be set off against the underlying individual loans",
+      "mustDo": "Do not set off invoked DLG against loans",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not",
+        "not be"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g90",
+      "chapter": "III",
+      "para": "25",
+      "clause": "(4)",
+      "sentence": "DLG amount once invoked by an NBFC shall not be reinstated, including through loan recovery.",
+      "mustDo": "Do not reinstate invoked DLG",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not",
+        "not be"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g91",
+      "chapter": "III",
+      "para": "26",
+      "clause": "(1)",
+      "sentence": "Capital computation, i.e., computation of exposure ... shall continue to be governed by the",
+      "mustDo": "Compute capital for DLG loans per capital directions",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g92",
+      "chapter": "III",
+      "para": "26",
+      "clause": "(2)",
+      "sentence": "In case, DLG provider is an NBFC, it shall deduct full amount of the DLG which is outstanding from its capital.",
+      "mustDo": "DLG-provider NBFC deducts outstanding DLG from capital",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [
+        "In case, DLG provider is an NBFC"
+      ],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g93",
+      "chapter": "III",
+      "para": "27",
+      "clause": "(1)",
+      "sentence": "An NBFC shall invoke DLG within a maximum overdue period of 120 days, unless the loan dues are made good",
+      "mustDo": "Invoke DLG within 120 days overdue",
+      "bearer": "entity",
+      "due": "within a maximum overdue period of 120 days",
+      "dutyType": "process",
+      "conditions": [
+        "unless the loan dues are made good"
+      ],
+      "meaningWords": [
+        "shall",
+        "maximum",
+        "within",
+        "unless"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g94",
+      "chapter": "III",
+      "para": "27",
+      "clause": "(2)",
+      "sentence": "The period for which the DLG agreement remains in force shall not be less than the longest tenor of the loan",
+      "mustDo": "Keep DLG in force for longest loan tenor",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not",
+        "not be",
+        "less than"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g95",
+      "chapter": "III",
+      "para": "28",
+      "clause": "(1)",
+      "sentence": "An NBFC shall put in place a mechanism to ensure that LSPs with whom they have a DLG arrangement shall publish",
+      "mustDo": "Ensure DLG-providing LSPs publish DLG details",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "disclosure",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "ensure"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g96",
+      "chapter": "III",
+      "para": "28",
+      "clause": "(2)",
+      "sentence": "Disclosure under sub-paragraph (1) above shall be made on a monthly basis",
+      "mustDo": "Make DLG disclosure monthly",
+      "bearer": "entity",
+      "due": "on a monthly basis",
+      "dutyType": "disclosure",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "above"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g97",
+      "chapter": "III",
+      "para": "28",
+      "clause": "(2)",
+      "sentence": "to be provided no later than seven (7) working days following the conclusion of that month.",
+      "mustDo": "Provide monthly DLG disclosure within 7 working days",
+      "bearer": "entity",
+      "due": "no later than seven (7) working days following the conclusion of that month",
+      "dutyType": "disclosure",
+      "conditions": [],
+      "meaningWords": [
+        "no later than"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g98",
+      "chapter": "IV",
+      "para": "32",
+      "clause": null,
+      "sentence": "shall include, inter alia, appropriate single borrower limits and aggregate limits for the portfolio of loans",
+      "mustDo": "Set single-borrower and portfolio limits for gold/silver loans",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "policy",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g99",
+      "chapter": "IV",
+      "para": "32",
+      "clause": null,
+      "sentence": "The policy shall also include appropriate documentation to be obtained and maintained",
+      "mustDo": "Specify documentation for priority-sector gold/silver loans",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "policy",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g100",
+      "chapter": "IV",
+      "para": "33",
+      "clause": null,
+      "sentence": "However, detailed credit assessment, including assessment of borrower's repayment capacity shall be undertaken ... in case the total loan amount against eligible collateral is above ₹2.5 lakh to a borrower.",
+      "mustDo": "Do detailed credit assessment for loans above ₹2.5 lakh",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [
+        "in case the total loan amount against eligible collateral is above ₹2.5 lakh to a borrower"
+      ],
+      "meaningWords": [
+        "shall",
+        "above"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g101",
+      "chapter": "IV",
+      "para": "33",
+      "clause": null,
+      "sentence": "the threshold loan amount for detailed credit assessment shall be the total amount payable at maturity.",
+      "mustDo": "Use maturity amount as threshold for bullet loans",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [
+        "bullet repayment loans"
+      ],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g102",
+      "chapter": "IV",
+      "para": "34",
+      "clause": null,
+      "sentence": "Such renewal or top-up shall be permitted only within the permissible LTV, and provided the loan is classified as standard.",
+      "mustDo": "Renew/top-up only within LTV and if standard",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [
+        "provided the loan is classified as standard"
+      ],
+      "meaningWords": [
+        "shall",
+        "only",
+        "within"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g103",
+      "chapter": "IV",
+      "para": "34",
+      "clause": null,
+      "sentence": "renewal of bullet repayment loan shall be allowed only after payment of accrued interest, if any.",
+      "mustDo": "Renew bullet loan only after accrued interest paid",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "only"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g104",
+      "chapter": "IV",
+      "para": "34",
+      "clause": null,
+      "sentence": "The NBFC shall ensure that such renewals and top-ups are clearly identifiable in its Core Banking System",
+      "mustDo": "Flag renewals and top-ups in core banking system",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "records",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "ensure"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g105",
+      "chapter": "IV",
+      "para": "35",
+      "clause": "(1)",
+      "sentence": "The NBFC shall not grant any advance or loan: For purchase of gold in any form including primary gold, ornaments, jewellery, or coins",
+      "mustDo": "No loans to buy gold in any form",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g106",
+      "chapter": "IV",
+      "para": "35",
+      "clause": "(1)",
+      "sentence": "or for purchase of financial assets backed by gold, e.g., units of Exchange-traded funds (ETFs) or units of Mutual Funds",
+      "mustDo": "No loans to buy gold-backed ETFs or MF units",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [],
+      "risk": "high"
+    },
+    {
+      "id": "g107",
+      "chapter": "IV",
+      "para": "35",
+      "clause": "(2)",
+      "sentence": "against primary gold or silver or financial assets backed by primary gold or silver.",
+      "mustDo": "No loans against primary gold/silver or backed assets",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [],
+      "risk": "high"
+    },
+    {
+      "id": "g108",
+      "chapter": "IV",
+      "para": "36",
+      "clause": null,
+      "sentence": "The NBFC shall not extend a loan where ownership of the collateral is doubtful.",
+      "mustDo": "No loan where collateral ownership doubtful",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g109",
+      "chapter": "IV",
+      "para": "36",
+      "clause": null,
+      "sentence": "A suitable document or declaration shall be obtained from the borrower in all cases ... to the effect that the borrower is the rightful owner of the eligible collateral.",
+      "mustDo": "Obtain borrower ownership declaration for collateral",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "records",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g110",
+      "chapter": "IV",
+      "para": "36",
+      "clause": null,
+      "sentence": "Multiple or frequent sanction of loans against eligible collateral to the same borrower ... must be examined closely as part of the transaction monitoring under the anti-money laundering (AML) framework.",
+      "mustDo": "Examine frequent gold loans under AML monitoring",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "must"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g111",
+      "chapter": "IV",
+      "para": "37",
+      "clause": "(1)",
+      "sentence": "Avail loans by re-pledging gold or silver pledged to it by its borrowers.",
+      "mustDo": "Do not re-pledge borrowers' gold/silver",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [],
+      "risk": "high"
+    },
+    {
+      "id": "g112",
+      "chapter": "IV",
+      "para": "37",
+      "clause": "(2)",
+      "sentence": "Extend loans to other lenders, entities or individuals by accepting gold or silver collateral pledged to such",
+      "mustDo": "Do not lend against collateral pledged to others",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [],
+      "risk": "high"
+    },
+    {
+      "id": "g113",
+      "chapter": "IV",
+      "para": "38",
+      "clause": null,
+      "sentence": "Tenor of consumption loans in the nature of bullet repayment loans shall be capped at 12 months",
+      "mustDo": "Cap bullet consumption loan tenor at 12 months",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g114",
+      "chapter": "IV",
+      "para": "39",
+      "clause": "(1)",
+      "sentence": "The aggregate weight of ornaments pledged for all loans to a borrower shall not exceed 1 kilogram for gold ornaments ... 10 kilograms for silver ornaments.",
+      "mustDo": "Cap pledged ornaments at 1 kg gold/10 kg silver",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not",
+        "not exceed"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g115",
+      "chapter": "IV",
+      "para": "39",
+      "clause": "(2)",
+      "sentence": "The aggregate weight of coin(s) pledged for all loans to a borrower shall not exceed 50 grams in case of gold coins ... 500 grams in case of silver coins.",
+      "mustDo": "Cap pledged coins at 50 g gold/500 g silver",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not",
+        "not exceed"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g116",
+      "chapter": "IV",
+      "para": "40",
+      "clause": null,
+      "sentence": "Gold or silver accepted as collateral shall be valued based on the reference price corresponding to its actual purity",
+      "mustDo": "Value collateral at reference price for actual purity",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g117",
+      "chapter": "IV",
+      "para": "40",
+      "clause": null,
+      "sentence": "For this purpose, the lower of (a) the average closing price for gold or silver ... shall be used.",
+      "mustDo": "Use the lower of the two reference prices",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "lower"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g118",
+      "chapter": "IV",
+      "para": "41",
+      "clause": null,
+      "sentence": "If price information for the specific purity is not directly available, the lender shall use the published price ... proportionately adjust the weight of the collateral based on its actual purity to arrive at valuation.",
+      "mustDo": "Adjust weight for purity when price unavailable",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [
+        "If price information for the specific purity is not directly available"
+      ],
+      "meaningWords": [
+        "shall",
+        "not"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g119",
+      "chapter": "IV",
+      "para": "42",
+      "clause": null,
+      "sentence": "For the purpose of valuation, only the intrinsic value ... shall be reckoned and no other cost elements, such as precious stones or gems, shall be added thereto.",
+      "mustDo": "Value only intrinsic metal; exclude stones and gems",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "only",
+        "no"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g120",
+      "chapter": "IV",
+      "para": "43",
+      "clause": null,
+      "sentence": "The maximum LTV ratio in respect of consumption loans against the eligible collateral shall not exceed",
+      "mustDo": "Keep LTV within 85%/80%/75% by loan size",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not",
+        "not exceed",
+        "maximum"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g121",
+      "chapter": "IV",
+      "para": "43",
+      "clause": null,
+      "sentence": "In case of bullet repayment loans, however, the LTV calculation, and the amount, shall take into account",
+      "mustDo": "Include maturity amount in bullet-loan LTV",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [
+        "In case of bullet repayment loans"
+      ],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g122",
+      "chapter": "IV",
+      "para": "44",
+      "clause": null,
+      "sentence": "The prescribed LTV ratio shall be maintained on an ongoing basis throughout the tenor of the loan.",
+      "mustDo": "Maintain LTV throughout loan tenor",
+      "bearer": "entity",
+      "due": "on an ongoing basis throughout the tenor of the loan",
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g123",
+      "chapter": "IV",
+      "para": "45",
+      "clause": null,
+      "sentence": "For conduct related aspects and collateral management, the NBFC shall be guided by the instructions contained in",
+      "mustDo": "Follow conduct and collateral-management instructions",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g124",
+      "chapter": "IV",
+      "para": "46",
+      "clause": null,
+      "sentence": "The NBFC shall generally disburse loans into borrower's bank accounts.",
+      "mustDo": "Generally disburse into borrower's bank account",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g125",
+      "chapter": "IV",
+      "para": "46",
+      "clause": null,
+      "sentence": "NBFC shall comply with the Reserve Bank of India (Non- Banking Financial Companies – Know Your Customer) Directions, 2025.",
+      "mustDo": "Comply with KYC Directions for gold/silver loans",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g126",
+      "chapter": "IV",
+      "para": "46",
+      "clause": null,
+      "sentence": "Provisions of Sections 269 SS and 269 T of the Income Tax Act, 1961, and associated rules shall be complied with",
+      "mustDo": "Comply with Income Tax sections 269SS/269T",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g127",
+      "chapter": "IV",
+      "para": "47",
+      "clause": "(1)",
+      "sentence": "In case of transfers, the NBFC shall ensure that: Loan disbursals are made to the borrower's account and not to a third-party account",
+      "mustDo": "Disburse to borrower account, not third party",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "ensure",
+        "not"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g128",
+      "chapter": "IV",
+      "para": "47",
+      "clause": "(2)",
+      "sentence": "Loan servicing, repayment, etc. is executed by the borrower directly in the NBFC's account without any pass-through",
+      "mustDo": "Ensure repayment directly into NBFC account",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [],
+      "risk": "normal"
+    },
+    {
+      "id": "g129",
+      "chapter": "IV",
+      "para": "48",
+      "clause": null,
+      "sentence": "Consequently, such practices shall be subject to stricter internal audit and supervisory examination.",
+      "mustDo": "Subject multiple simultaneous loans to stricter internal audit",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g130",
+      "chapter": "IV",
+      "para": "49",
+      "clause": null,
+      "sentence": "For instructions on disclosure requirements, the bank shall be guided by the instructions contained in",
+      "mustDo": "Follow disclosure instructions for gold/silver loans",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "disclosure",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g131",
+      "chapter": "IV",
+      "para": "50",
+      "clause": null,
+      "sentence": "All NBFCs shall disclose in their balance sheet the percentage of loans extended against these collaterals ... separately for gold and silver, to their total assets.",
+      "mustDo": "Disclose gold and silver loan share in balance sheet",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "disclosure",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g132",
+      "chapter": "V",
+      "para": "51",
+      "clause": null,
+      "sentence": "Further, to ensure collateral-free nature of the microfinance loan, the loan shall not be linked with a lien on the deposit",
+      "mustDo": "Do not link microfinance loan to deposit lien",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not",
+        "ensure",
+        "not be"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g133",
+      "chapter": "V",
+      "para": "52",
+      "clause": null,
+      "sentence": "The NBFC shall put in place a board-approved policy for assessment of household income.",
+      "mustDo": "Board-approved household income assessment policy",
+      "bearer": "board",
+      "due": null,
+      "dutyType": "policy",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g134",
+      "chapter": "V",
+      "para": "54",
+      "clause": null,
+      "sentence": "The NBFC shall mandatorily submit information regarding household income to the Credit Information Companies (CICs).",
+      "mustDo": "Submit household income data to CICs",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "return",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "mandatorily"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g135",
+      "chapter": "V",
+      "para": "54",
+      "clause": null,
+      "sentence": "Reasons for any divergence between the already reported household income ... shall be specifically ascertained from the borrower/s before updating the assessed household income with CICs.",
+      "mustDo": "Ascertain income divergence reasons before CIC update",
+      "bearer": "entity",
+      "due": "before updating the assessed household income with CICs",
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "before"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g136",
+      "chapter": "V",
+      "para": "55",
+      "clause": null,
+      "sentence": "The NBFC shall have a board-approved policy regarding the limit on the outflows ... This shall be subject to a limit of maximum 50 per cent of the monthly household income.",
+      "mustDo": "Board policy capping repayments at 50% of income",
+      "bearer": "board",
+      "due": null,
+      "dutyType": "policy",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "maximum"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g137",
+      "chapter": "V",
+      "para": "55",
+      "clause": "Explanation",
+      "sentence": "Any future expected income from the asset/ activity financed by a microfinance loan ... shall not be included in the household income for the purpose of calculating the indebtedness of the household.",
+      "mustDo": "Exclude expected future income from household income",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not",
+        "not be"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g138",
+      "chapter": "V",
+      "para": "56",
+      "clause": null,
+      "sentence": "The computation of loan repayment obligations shall take into account all outstanding loans",
+      "mustDo": "Count all outstanding loans in repayment obligations",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g139",
+      "chapter": "V",
+      "para": "56",
+      "clause": null,
+      "sentence": "The outflows capped at 50 per cent of the monthly household income shall include repayments ... towards all existing loans as well as the loan under consideration.",
+      "mustDo": "Include existing and proposed loans in 50% cap",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g140",
+      "chapter": "V",
+      "para": "57",
+      "clause": null,
+      "sentence": "However, in such cases, no new loans shall be provided to these households ... till the prescribed limit of 50 per cent is complied with.",
+      "mustDo": "No new loans to households above 50% cap",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [
+        "till the prescribed limit of 50 per cent is complied with"
+      ],
+      "meaningWords": [
+        "shall",
+        "no new"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g141",
+      "chapter": "V",
+      "para": "58",
+      "clause": null,
+      "sentence": "The NBFC shall provide timely and accurate data to the CICs",
+      "mustDo": "Provide timely, accurate data to CICs",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "return",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g142",
+      "chapter": "V",
+      "para": "58",
+      "clause": null,
+      "sentence": "use the data available with them to ensure compliance with the level of indebtedness.",
+      "mustDo": "Use CIC data to check indebtedness limit",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "ensure"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g143",
+      "chapter": "V",
+      "para": "58",
+      "clause": null,
+      "sentence": "Besides, the NBFC shall also ascertain the same from other sources ... such as declaration from the borrowers, their bank account statements and local enquiries.",
+      "mustDo": "Cross-check indebtedness from other sources",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g144",
+      "chapter": "V",
+      "para": "59",
+      "clause": null,
+      "sentence": "The NBFC shall have a board-approved policy to provide the flexibility of repayment periodicity ... on microfinance loans as per borrowers' requirement.",
+      "mustDo": "Board policy on flexible repayment periodicity",
+      "bearer": "board",
+      "due": null,
+      "dutyType": "policy",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g145",
+      "chapter": "V",
+      "para": "60",
+      "clause": null,
+      "sentence": "An NBFC shall put in place a Board-approved policy regarding pricing of microfinance loans ... which shall, inter alia, cover the following:",
+      "mustDo": "Board policy on microfinance pricing with model, components, spread, ceiling",
+      "bearer": "board",
+      "due": null,
+      "dutyType": "policy",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g146",
+      "chapter": "V",
+      "para": "61",
+      "clause": null,
+      "sentence": "Interest rates and other charges / fees on microfinance loans should not be usurious.",
+      "mustDo": "Keep microfinance interest and fees non-usurious",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "should not",
+        "not be"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g147",
+      "chapter": "V",
+      "para": "62",
+      "clause": null,
+      "sentence": "The NBFC providing microfinance loans shall also refer to:",
+      "mustDo": "Follow KFS, conduct and outsourcing instructions for microfinance",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "refer"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g148",
+      "chapter": "VI",
+      "para": "64",
+      "clause": null,
+      "sentence": "However, any resolution of a fresh credit event and / or change in material terms and conditions ... shall be as per the guidelines",
+      "mustDo": "Resolve fresh credit events per these guidelines",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [
+        "for projects where financial closure was achieved before October 1, 2025 (exempted projects)"
+      ],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g149",
+      "chapter": "VI",
+      "para": "66",
+      "clause": null,
+      "sentence": "The credit policy of an NBFC shall incorporate suitable clauses for sanction of project finance exposures",
+      "mustDo": "Include project-finance sanction clauses in credit policy",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "policy",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g150",
+      "chapter": "VI",
+      "para": "67",
+      "clause": "(1)",
+      "sentence": "For all projects financed by a lender, it shall be ensured that: Financial closure has been achieved and original DCCO is clearly spelt out and documented prior to disbursement of funds.",
+      "mustDo": "Ensure financial closure and documented DCCO before disbursal",
+      "bearer": "entity",
+      "due": "prior to disbursement of funds",
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "prior to"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g151",
+      "chapter": "VI",
+      "para": "67",
+      "clause": "(2)",
+      "sentence": "The project specific disbursement schedule vis-à-vis stage of completion of the project is included in the loan agreement.",
+      "mustDo": "Put stage-linked disbursement schedule in loan agreement",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "records",
+      "conditions": [],
+      "meaningWords": [],
+      "risk": "normal"
+    },
+    {
+      "id": "g152",
+      "chapter": "VI",
+      "para": "67",
+      "clause": "(3)",
+      "sentence": "The post DCCO repayment schedule has been realistically designed to factor in the initial cash flows.",
+      "mustDo": "Design realistic post-DCCO repayment schedule",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [],
+      "risk": "normal"
+    },
+    {
+      "id": "g153",
+      "chapter": "VI",
+      "para": "67",
+      "clause": "Proviso",
+      "sentence": "Provided that, the original or revised repayment tenor, including the moratorium period ... shall not exceed 85 per cent of the economic life of a project.",
+      "mustDo": "Cap repayment tenor at 85% of project life",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not",
+        "not exceed"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g154",
+      "chapter": "VI",
+      "para": "68",
+      "clause": null,
+      "sentence": "For a given project, original / extended / actual DCCO, as the case may be, shall be same across all lenders to the project.",
+      "mustDo": "Keep same DCCO across all project lenders",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "may"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g155",
+      "chapter": "III",
+      "para": "13",
+      "clause": "(3)",
+      "sentence": "The purpose of obtaining borrowers' consent needs to be disclosed at each stage of interface with the borrowers.",
+      "mustDo": "Disclose purpose of consent at each borrower interface",
+      "bearer": "entity",
+      "due": "at each stage of interface with the borrowers",
+      "dutyType": "disclosure",
+      "conditions": [],
+      "meaningWords": [
+        "needs to"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g156",
+      "chapter": "VI",
+      "para": "69",
+      "clause": null,
+      "sentence": "no individual lender shall have an exposure which is less than 10 per cent of the aggregate exposure.",
+      "mustDo": "Hold at least 10% of aggregate project exposure",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [
+        "where aggregate exposure of lenders in an under-construction project is up to ₹1,500 crores"
+      ],
+      "meaningWords": [
+        "shall",
+        "less than",
+        "no"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g157",
+      "chapter": "VI",
+      "para": "69",
+      "clause": null,
+      "sentence": "the exposure floor for an individual lender shall be 5 per cent or ₹150 crores, whichever is higher.",
+      "mustDo": "Hold at least 5% or ₹150 crore, whichever higher",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [
+        "where aggregate exposure exceeds ₹1,500 crores"
+      ],
+      "meaningWords": [
+        "shall",
+        "whichever is higher"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g158",
+      "chapter": "VI",
+      "para": "69",
+      "clause": "Proviso",
+      "sentence": "provided the share of individual lenders is in adherence to the above limits.",
+      "mustDo": "Keep syndication shares within exposure floors before DCCO",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [
+        "syndication before actual DCCO"
+      ],
+      "meaningWords": [
+        "above"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g159",
+      "chapter": "VI",
+      "para": "70",
+      "clause": null,
+      "sentence": "An NBFC shall ensure that all applicable approvals / clearances … are obtained before financial closure.",
+      "mustDo": "Ensure all approvals obtained before financial closure",
+      "bearer": "entity",
+      "due": "before financial closure",
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "ensure",
+        "before"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g160",
+      "chapter": "VI",
+      "para": "70",
+      "clause": "Footnote 4",
+      "sentence": "provided each unit is appraised ex-ante for standalone viability.",
+      "mustDo": "Appraise each separately financed unit for standalone viability",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [
+        "where independent units are financed as separate projects"
+      ],
+      "meaningWords": [],
+      "risk": "normal"
+    },
+    {
+      "id": "g161",
+      "chapter": "VI",
+      "para": "71",
+      "clause": null,
+      "sentence": "Hence, the same shall not be treated as an applicable mandatory pre-requisite at the time of financial closure.",
+      "mustDo": "Do not treat milestone approvals as closure pre-requisites",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall not",
+        "not be"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g162",
+      "chapter": "VI",
+      "para": "72",
+      "clause": null,
+      "sentence": "An NBFC shall ensure availability of sufficient land / right of way for all projects before disbursement of funds",
+      "mustDo": "Ensure land/right of way (50% PPP, 75% others) before disbursal",
+      "bearer": "entity",
+      "due": "before disbursement of funds",
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "ensure",
+        "before"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g163",
+      "chapter": "VI",
+      "para": "73",
+      "clause": null,
+      "sentence": "disbursement of funds shall begin only after declaration of the Appointed Date or its equivalent, for the project.",
+      "mustDo": "Disburse PPP project funds only after Appointed Date",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [
+        "infrastructure projects under PPP model"
+      ],
+      "meaningWords": [
+        "shall",
+        "only"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g164",
+      "chapter": "VI",
+      "para": "74",
+      "clause": null,
+      "sentence": "A Techno-Economic Viability (TEV) study shall be required for this purpose … for all projects where the aggregate exposure of all lenders is ₹100 crores or more.",
+      "mustDo": "Get TEV study for DCCO change if exposure ≥ ₹100 crore",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [
+        "subject to reassessment of project viability and obtention of sanction from appropriate authorities",
+        "where the aggregate exposure of all lenders is ₹100 crores or more"
+      ],
+      "meaningWords": [
+        "shall",
+        "required"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g165",
+      "chapter": "VI",
+      "para": "75",
+      "clause": null,
+      "sentence": "An NBFC shall ensure that disbursal is proportionate to the stages of completion of the project",
+      "mustDo": "Disburse in proportion to project completion stages",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "ensure"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g166",
+      "chapter": "VI",
+      "para": "75",
+      "clause": null,
+      "sentence": "The lender's Independent Engineer (LIE) / Architect shall certify the stages of completion of the project.",
+      "mustDo": "Get Independent Engineer certification of completion stages",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "records",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g167",
+      "chapter": "VI",
+      "para": "77",
+      "clause": null,
+      "sentence": "Project specific data, in electronic and easily accessible format, shall be captured and maintained by lenders … on an ongoing basis.",
+      "mustDo": "Maintain electronic project finance database",
+      "bearer": "entity",
+      "due": "on an ongoing basis",
+      "dutyType": "records",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g168",
+      "chapter": "VI",
+      "para": "78",
+      "clause": null,
+      "sentence": "An NBFC shall update any change in parameters of a project finance exposure at the earliest, but not later than 15 days",
+      "mustDo": "Update project database within 15 days of change",
+      "bearer": "entity",
+      "due": "at the earliest, but not later than 15 days",
+      "dutyType": "records",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "not later than"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g169",
+      "chapter": "VI",
+      "para": "78",
+      "clause": null,
+      "sentence": "The necessary system in this regard shall be put in place within three months of the effective date.",
+      "mustDo": "Set up project database system within three months",
+      "bearer": "entity",
+      "due": "within three months of the effective date",
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "within"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g170",
+      "chapter": "VI",
+      "para": "79",
+      "clause": null,
+      "sentence": "An NBFC shall make appropriate disclosures in their financial statements, under 'Notes to Accounts',",
+      "mustDo": "Disclose project finance details in Notes to Accounts",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "disclosure",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g171",
+      "chapter": "VII",
+      "para": "82",
+      "clause": null,
+      "sentence": "The credit policy of the NBFC shall incorporate suitable provisions for issue of PCE, covering issues such as quantum",
+      "mustDo": "Include PCE provisions in credit policy",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "policy",
+      "conditions": [
+        "NBFC in the Middle Layer and above providing PCE"
+      ],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g172",
+      "chapter": "VII",
+      "para": "83",
+      "clause": null,
+      "sentence": "PCE shall be a subordinated facility provided in the form of an irrevocable contingent line of credit",
+      "mustDo": "Provide PCE only as irrevocable subordinated contingent credit line",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "irrevocable"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g173",
+      "chapter": "VII",
+      "para": "84",
+      "clause": null,
+      "sentence": "A clear agreement documenting all aspects of this arrangement shall be signed between the promoter … the PCE providing NBFC, the bondholders (through the Trustee) and all other lenders to the project.",
+      "mustDo": "Sign PCE agreement with promoter, bondholders, other lenders",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "records",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g174",
+      "chapter": "VII",
+      "para": "84",
+      "clause": null,
+      "sentence": "The agreement to this effect shall be in the nature of a legally binding contract.",
+      "mustDo": "Make PCE agreement legally binding",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "records",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g175",
+      "chapter": "VII",
+      "para": "84",
+      "clause": null,
+      "sentence": "The documentation for the facility shall clearly define the circumstances under which the facility would be drawn upon.",
+      "mustDo": "Define drawdown circumstances in PCE documentation",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "records",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g176",
+      "chapter": "VII",
+      "para": "85",
+      "clause": null,
+      "sentence": "The PCE exposure limit by a single NBFC shall be 50 per cent of the bond issue size.",
+      "mustDo": "Cap single-NBFC PCE at 50% of bond issue",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g177",
+      "chapter": "VII",
+      "para": "86",
+      "clause": null,
+      "sentence": "The PCE facility shall be provided at the time of the bond issue and shall be irrevocable.",
+      "mustDo": "Provide PCE at bond issue, irrevocably",
+      "bearer": "entity",
+      "due": "at the time of the bond issue",
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "irrevocable"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g178",
+      "chapter": "VII",
+      "para": "86",
+      "clause": null,
+      "sentence": "PCE cannot be provided by way of guarantee.",
+      "mustDo": "Do not provide PCE as a guarantee",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "cannot"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g179",
+      "chapter": "VII",
+      "para": "87",
+      "clause": null,
+      "sentence": "NBFC shall not invest in corporate bonds which are credit enhanced by any Regulated Entity of the Reserve Bank.",
+      "mustDo": "Do not invest in RE-credit-enhanced corporate bonds",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g180",
+      "chapter": "VII",
+      "para": "88",
+      "clause": null,
+      "sentence": "The NBFC may offer PCE only in respect of bonds whose pre-enhanced rating are not lower than \"BBB\" minus",
+      "mustDo": "Offer PCE only for bonds rated BBB- or above",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "not lower than",
+        "only",
+        "may"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g181",
+      "chapter": "VII",
+      "para": "89",
+      "clause": null,
+      "sentence": "To be eligible for PCE, corporate bonds shall be rated by a minimum of two ECAI at all times.",
+      "mustDo": "Ensure PCE bonds rated by at least two ECAIs",
+      "bearer": "entity",
+      "due": "at all times",
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "minimum",
+        "at all times"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g182",
+      "chapter": "VII",
+      "para": "90",
+      "clause": null,
+      "sentence": "The rating reports, both initial and subsequent, shall disclose both standalone credit rating (i.e., rating without taking into account the effect of PCE)",
+      "mustDo": "Ensure rating reports show standalone and enhanced ratings",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "disclosure",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g183",
+      "chapter": "VII",
+      "para": "92",
+      "clause": null,
+      "sentence": "The PCE shall be available only for servicing the bond and not for any other purpose",
+      "mustDo": "Use PCE only for servicing the bond",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "only",
+        "not"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g184",
+      "chapter": "VII",
+      "para": "93",
+      "clause": null,
+      "sentence": "the unpaid accrued interest shall be excluded from the calculation of the remaining amount available for drawing.",
+      "mustDo": "Exclude unpaid interest from undrawn PCE amount",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g185",
+      "chapter": "VII",
+      "para": "94",
+      "clause": null,
+      "sentence": "a drawn tranche of the contingent PCE facility shall be required to be repaid within 30 days from the date of its drawal",
+      "mustDo": "Require drawn PCE repaid within 30 days",
+      "bearer": "entity",
+      "due": "within 30 days from the date of its drawal",
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "required",
+        "within"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g186",
+      "chapter": "VII",
+      "para": "94",
+      "clause": null,
+      "sentence": "The facility shall be treated as NPA if it remains outstanding for 90 days or more from the due date",
+      "mustDo": "Classify PCE as NPA after 90 days overdue",
+      "bearer": "entity",
+      "due": "90 days or more from the due date",
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g187",
+      "chapter": "VII",
+      "para": "94",
+      "clause": null,
+      "sentence": "In that event, the NBFC's other facilities to the borrower shall also be classified as NPA as per extant guidelines.",
+      "mustDo": "Classify borrower's other facilities NPA too",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [
+        "In that event"
+      ],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g188",
+      "chapter": "VII",
+      "para": "95",
+      "clause": "(1)",
+      "sentence": "PCE exposure by the NBFC to a single counterparty or group of counterparties shall be within the overall regulatory exposure limits",
+      "mustDo": "Keep PCE within counterparty exposure limits",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "within"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g189",
+      "chapter": "VII",
+      "para": "95",
+      "clause": "(2)",
+      "sentence": "The aggregate PCE exposure of the NBFC shall not exceed 20 per cent of its Tier 1 capital.",
+      "mustDo": "Cap aggregate PCE at 20% of Tier 1",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not",
+        "not exceed"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g190",
+      "chapter": "VII",
+      "para": "96",
+      "clause": null,
+      "sentence": "The tenor of the bond issued by NBFCs for which PCE is provided shall not be less than three years.",
+      "mustDo": "PCE only for NBFC bonds of 3+ years tenor",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not",
+        "not be",
+        "less than"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g191",
+      "chapter": "VII",
+      "para": "97",
+      "clause": null,
+      "sentence": "The proceeds from the bonds backed by PCE from the NBFC shall only be utilized for refinancing the existing debt of the NBFCs",
+      "mustDo": "Restrict PCE-backed NBFC bond proceeds to refinancing",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "only"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g192",
+      "chapter": "VII",
+      "para": "97",
+      "clause": null,
+      "sentence": "The NBFC shall introduce appropriate mechanisms to monitor and ensure that the end-use condition is met.",
+      "mustDo": "Monitor end-use of PCE-backed bond proceeds",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "ensure"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g193",
+      "chapter": "VII",
+      "para": "98",
+      "clause": null,
+      "sentence": "shall be restricted to one percent of capital funds of the RE within the extant single / group borrower exposure limits.",
+      "mustDo": "Cap exposure to one NBFC's PCE bonds at 1%",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "within"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g194",
+      "chapter": "VII",
+      "para": "99",
+      "clause": null,
+      "sentence": "The effect of the PCE on the bond rating shall be disclosed in the bond offer document",
+      "mustDo": "Disclose PCE effect on rating in offer document",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "disclosure",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g195",
+      "chapter": "VII",
+      "para": "100",
+      "clause": null,
+      "sentence": "The NBFC shall ensure that the project assets... are ring fenced through an escrow account mechanism administered under a bond trustee arrangement.",
+      "mustDo": "Ring-fence project assets via trustee escrow",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "ensure"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g196",
+      "chapter": "VII",
+      "para": "100",
+      "clause": null,
+      "sentence": "shall be decided and agreed upon before the issue of bonds and shall be properly documented.",
+      "mustDo": "Agree and document structure before bond issue",
+      "bearer": "entity",
+      "due": "before the issue of bonds",
+      "dutyType": "records",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "before"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g197",
+      "chapter": "VII",
+      "para": "101",
+      "clause": null,
+      "sentence": "Nevertheless, while providing PCE, the NBFC shall exercise necessary due diligence and credit appraisal",
+      "mustDo": "Do due diligence and credit appraisal for PCE",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g198",
+      "chapter": "VII",
+      "para": "102",
+      "clause": null,
+      "sentence": "The NBFC shall honour the full PCE commitment irrespective of the asset classification",
+      "mustDo": "Honour full PCE commitment regardless of classification",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "irrespective"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g199",
+      "chapter": "VII",
+      "para": "103",
+      "clause": null,
+      "sentence": "All extant regulatory prescriptions for credit and investment exposures by the NBFC … shall continue to apply.",
+      "mustDo": "Apply credit and investment exposure rules to PCE",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g200",
+      "chapter": "VIII",
+      "para": "104",
+      "clause": null,
+      "sentence": "There shall be a ceiling of ₹1 crore per borrower for financing subscription to Initial Public Offer (IPO).",
+      "mustDo": "Cap IPO financing at ₹1 crore per borrower",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g201",
+      "chapter": "VIII",
+      "para": "105",
+      "clause": null,
+      "sentence": "The NBFC shall not lend against its own shares.",
+      "mustDo": "Do not lend against own shares",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g202",
+      "chapter": "VIII",
+      "para": "106",
+      "clause": "(1)",
+      "sentence": "maintain a LTV ratio of 50 per cent for loans granted against the collateral of shares.",
+      "mustDo": "Maintain 50% LTV on loans against shares",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [
+        "NBFC with asset size of ₹100 crore and above"
+      ],
+      "meaningWords": [
+        "maintain"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g203",
+      "chapter": "VIII",
+      "para": "106",
+      "clause": "(1)",
+      "sentence": "LTV ratio of 50 per cent is required to be maintained at all times.",
+      "mustDo": "Maintain 50% share LTV at all times",
+      "bearer": "entity",
+      "due": "at all times",
+      "dutyType": "process",
+      "conditions": [
+        "NBFC with asset size of ₹100 crore and above"
+      ],
+      "meaningWords": [
+        "is required to",
+        "at all times"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g204",
+      "chapter": "VIII",
+      "para": "106",
+      "clause": "(1)",
+      "sentence": "Any shortfall in the maintenance of the 50 percent LTV occurring on account of movement in the share prices … shall be made good within seven working days.",
+      "mustDo": "Cure share LTV shortfall within seven working days",
+      "bearer": "entity",
+      "due": "within seven working days",
+      "dutyType": "process",
+      "conditions": [
+        "NBFC with asset size of ₹100 crore and above"
+      ],
+      "meaningWords": [
+        "shall",
+        "within"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g205",
+      "chapter": "VIII",
+      "para": "106",
+      "clause": "(2)(i)",
+      "sentence": "in case where lending is being done for investment in capital markets, accept only Group 1 securities … as collateral for loans of value more than ₹5 lakh",
+      "mustDo": "Accept only Group 1 securities above ₹5 lakh",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [
+        "NBFC with asset size of ₹100 crore and above",
+        "lending for investment in capital markets",
+        "loans of value more than ₹5 lakh"
+      ],
+      "meaningWords": [
+        "only",
+        "more than"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g206",
+      "chapter": "VIII",
+      "para": "106",
+      "clause": "(2)(ii)",
+      "sentence": "report on-line to stock exchanges on a quarterly basis, information on the shares pledged in their favour",
+      "mustDo": "Report pledged shares to stock exchanges quarterly",
+      "bearer": "entity",
+      "due": "on a quarterly basis",
+      "dutyType": "return",
+      "conditions": [
+        "NBFC with asset size of ₹100 crore and above"
+      ],
+      "meaningWords": [],
+      "risk": "high"
+    },
+    {
+      "id": "g207",
+      "chapter": "VIII",
+      "para": "107",
+      "clause": "(1)",
+      "sentence": "A cut-off date within which the repayment of demand or call loan shall be demanded or called up.",
+      "mustDo": "Fix cut-off date for calling demand/call loans",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "policy",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "within"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g208",
+      "chapter": "VIII",
+      "para": "107",
+      "clause": "(2)",
+      "sentence": "The sanctioning authority shall, record specific reasons in writing at the time of sanctioning demand or call loan,",
+      "mustDo": "Record reasons if call date beyond one year",
+      "bearer": "officer",
+      "due": "at the time of sanctioning demand or call loan",
+      "dutyType": "records",
+      "conditions": [
+        "if the cut-off date for demanding or calling up such loan is stipulated beyond a period of one year"
+      ],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g209",
+      "chapter": "VIII",
+      "para": "107",
+      "clause": "(3)",
+      "sentence": "The rate of interest which shall be payable on such loans.",
+      "mustDo": "Specify interest rate on demand/call loans",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "policy",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g210",
+      "chapter": "VIII",
+      "para": "107",
+      "clause": "(4)",
+      "sentence": "Interest on such loans, as stipulated shall be payable either at monthly or quarterly basis.",
+      "mustDo": "Make demand-loan interest payable monthly or quarterly",
+      "bearer": "entity",
+      "due": "either at monthly or quarterly basis",
+      "dutyType": "policy",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g211",
+      "chapter": "VIII",
+      "para": "107",
+      "clause": "(5)",
+      "sentence": "The sanctioning authority shall, record specific reasons in writing … if no interest is stipulated or a moratorium is granted for any period.",
+      "mustDo": "Record reasons for no interest or moratorium",
+      "bearer": "officer",
+      "due": null,
+      "dutyType": "records",
+      "conditions": [
+        "if no interest is stipulated or a moratorium is granted for any period"
+      ],
+      "meaningWords": [
+        "shall",
+        "no"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g212",
+      "chapter": "VIII",
+      "para": "107",
+      "clause": "(6)",
+      "sentence": "A cut-off date, for review of performance of the loan, not exceeding six months commencing from the date of sanction.",
+      "mustDo": "Review demand loan within six months of sanction",
+      "bearer": "entity",
+      "due": "not exceeding six months commencing from the date of sanction",
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "not",
+        "exceeding"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g213",
+      "chapter": "VIII",
+      "para": "107",
+      "clause": "(7)",
+      "sentence": "Such demand or call loans shall not be renewed unless the periodical review has shown satisfactory compliance",
+      "mustDo": "Renew demand loans only after satisfactory review",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [
+        "unless the periodical review has shown satisfactory compliance"
+      ],
+      "meaningWords": [
+        "shall not",
+        "not be",
+        "unless"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g214",
+      "chapter": "VIII",
+      "para": "108",
+      "clause": null,
+      "sentence": "While granting finance to housing / development projects, the NBFC shall also stipulate",
+      "mustDo": "Stipulate builder disclosure conditions in housing project loans",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g215",
+      "chapter": "VIII",
+      "para": "108",
+      "clause": null,
+      "sentence": "the NBFC shall ensure compliance with the above stipulations and funds shall not be released unless",
+      "mustDo": "Release project funds only after builder complies",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not",
+        "ensure",
+        "not be",
+        "unless",
+        "above"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g216",
+      "chapter": "IX",
+      "para": "109",
+      "clause": null,
+      "sentence": "the NBFC shall ensure that the borrowers have obtained prior permission from Government / local Government",
+      "mustDo": "Ensure borrower has government approvals for real-estate project",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "ensure"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g217",
+      "chapter": "IX",
+      "para": "109",
+      "clause": null,
+      "sentence": "the disbursements shall be made only after the borrower has obtained requisite clearances",
+      "mustDo": "Disburse only after borrower gets clearances",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "only"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g218",
+      "chapter": "IX",
+      "para": "111",
+      "clause": null,
+      "sentence": "Such project should ordinarily not include non-residential commercial real estate.",
+      "mustDo": "CRE-RH projects should exclude commercial real estate",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "should",
+        "not"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g219",
+      "chapter": "IX",
+      "para": "111",
+      "clause": null,
+      "sentence": "the entire loan should be classified as CRE and not CRE-RH.",
+      "mustDo": "Classify whole loan CRE if commercial area exceeds 10%",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [
+        "where the commercial area in the residential housing project exceeds 10 per cent of the total"
+      ],
+      "meaningWords": [
+        "should",
+        "not"
+      ],
+      "risk": "normal"
+    }
+  ],
+  "notDuties": [
+    {
+      "chapter": "III",
+      "para": "7",
+      "sentence": "Dark patterns shall have the same meaning as defined under Section 2(e) of the 'Guidelines for Prevention",
+      "reason": "definition"
+    },
+    {
+      "chapter": "III",
+      "para": "7",
+      "sentence": "ranking of loan offers based on a publicly pre-disclosed metric for such ranking shall not be construed",
+      "reason": "clarification"
+    },
+    {
+      "chapter": "III",
+      "para": "18",
+      "sentence": "the Reserve Bank shall not verify / validate the data submitted on CIMS.",
+      "reason": "RBI's own role"
+    },
+    {
+      "chapter": "III",
+      "para": "18",
+      "sentence": "the data, as submitted by the NBFC on CIMS, shall be published on the website of the Reserve Bank in an automated manner",
+      "reason": "RBI's own action"
+    },
+    {
+      "chapter": "III",
+      "para": "20",
+      "sentence": "It is clarified that the due-diligence requirements specified herein are in addition to the general requirements",
+      "reason": "clarification"
+    },
+    {
+      "chapter": "III",
+      "para": "24",
+      "sentence": "The NBFC can have such multiple DLG sets.",
+      "reason": "permission / illustration"
+    },
+    {
+      "chapter": "III",
+      "para": "25",
+      "sentence": "can be shared with the DLG provider in terms of the contractual arrangement.",
+      "reason": "permission"
+    },
+    {
+      "chapter": "III",
+      "para": "29",
+      "sentence": "Guarantees covered under the following schemes / entities shall not be covered within the definition of DLG:",
+      "reason": "exclusion from definition"
+    },
+    {
+      "chapter": "III",
+      "para": "30",
+      "sentence": "Such transactions shall not be covered under these Directions.",
+      "reason": "scope exclusion"
+    },
+    {
+      "chapter": "IV",
+      "para": "33",
+      "sentence": "An NBFC may decide on a suitable approach for lending against eligible collateral",
+      "reason": "permission"
+    },
+    {
+      "chapter": "IV",
+      "para": "34",
+      "sentence": "The NBFC may renew an existing loan or sanction a top-up loan upon a formal request from the borrower",
+      "reason": "permission (conditions captured as duties)"
+    },
+    {
+      "chapter": "IV",
+      "para": "37",
+      "sentence": "For removal of doubt, it is clarified that the above provision does not preclude a lender from financing another lender",
+      "reason": "clarification"
+    },
+    {
+      "chapter": "IV",
+      "para": "43",
+      "sentence": "'Loan to Value (LTV) ratio' on a day in this context means the ratio of the outstanding loan amount",
+      "reason": "definition"
+    },
+    {
+      "chapter": "IV",
+      "para": "47",
+      "sentence": "Disbursals covered exclusively under statutory or regulatory mandate (of RBI or of any other regulator),",
+      "reason": "exception"
+    },
+    {
+      "chapter": "IV",
+      "para": "48",
+      "sentence": "Running multiple loans simultaneously to a single borrower or a group of related borrowers",
+      "reason": "statement of risk, no duty"
+    },
+    {
+      "chapter": "V",
+      "para": "51",
+      "sentence": "Microfinance loan is a collateral-free loan given to a household having annual household income up to ₹3,00,000.",
+      "reason": "definition"
+    },
+    {
+      "chapter": "V",
+      "para": "52",
+      "sentence": "Indicative methodology for assessment of household income is outlined below:",
+      "reason": "indicative methodology ('may')"
+    },
+    {
+      "chapter": "V",
+      "para": "53",
+      "sentence": "Self-regulatory organisations (SROs) and other associations / agencies may also develop a common framework",
+      "reason": "permission to other bodies"
+    },
+    {
+      "chapter": "V",
+      "para": "53",
+      "sentence": "The NBFC may adopt / modify this framework suitably as per their requirements with approval of their boards.",
+      "reason": "permission"
+    },
+    {
+      "chapter": "V",
+      "para": "61",
+      "sentence": "These shall be subjected to supervisory scrutiny by the Reserve Bank.",
+      "reason": "RBI's own power"
+    },
+    {
+      "chapter": "VI",
+      "para": "63",
+      "sentence": "The Directions is this Chapter provide a harmonised framework for financing of projects",
+      "reason": "scope statement"
+    },
+    {
+      "chapter": "VI",
+      "para": "64",
+      "sentence": "The directions contained in this Chapter shall not apply to projects where financial closure has been achieved",
+      "reason": "applicability exemption"
+    },
+    {
+      "chapter": "VI",
+      "para": "65",
+      "sentence": "Projects shall be broadly divided into three phases namely:",
+      "reason": "definition"
+    },
+    {
+      "chapter": "VI",
+      "para": "69",
+      "sentence": "the above minimum exposure requirements shall not apply post-actual DCCO",
+      "reason": "exemption"
+    },
+    {
+      "chapter": "VI",
+      "para": "69",
+      "sentence": "lenders may freely acquire from or sell exposures to other lenders, in compliance with guidelines",
+      "reason": "permission"
+    },
+    {
+      "chapter": "VI",
+      "para": "70",
+      "sentence": "may at its discretion finance such independent units as separate projects with their own financial closure",
+      "reason": "permission (footnote 4)"
+    },
+    {
+      "chapter": "VI",
+      "para": "70",
+      "sentence": "An indicative list of such pre-requisite approvals / clearances includes environmental clearance, legal clearance",
+      "reason": "illustrative list"
+    },
+    {
+      "chapter": "VI",
+      "para": "71",
+      "sentence": "shall be deemed to be applicable only when such milestones are achieved",
+      "reason": "interpretation"
+    },
+    {
+      "chapter": "VI",
+      "para": "71",
+      "sentence": "consent to operate a boiler can only be applied for after the construction of a boiler",
+      "reason": "example"
+    },
+    {
+      "chapter": "VI",
+      "para": "72",
+      "sentence": "For transmission line projects – as decided by a NBFC",
+      "reason": "left to entity's discretion"
+    },
+    {
+      "chapter": "VI",
+      "para": "74",
+      "sentence": "may be modified to reflect any change in the 'Appointed Date'",
+      "reason": "permission"
+    },
+    {
+      "chapter": "VI",
+      "para": "76",
+      "sentence": "A project finance account may be classified as NPA during any time before actual DCCO as per record of recovery",
+      "reason": "permission / cross-reference"
+    },
+    {
+      "chapter": "VII",
+      "para": "80",
+      "sentence": "An NBFC in the Middle Layer and above may provide Partial Credit Enhancement (PCE) to bonds issued by corporates",
+      "reason": "permission and scope"
+    },
+    {
+      "chapter": "VII",
+      "para": "81",
+      "sentence": "The objective behind allowing NBFCs to extend PCE is to enhance the credit rating of the bonds issued",
+      "reason": "objective statement"
+    },
+    {
+      "chapter": "VII",
+      "para": "87",
+      "sentence": "They may, however, provide other need based credit facilities to the corporate/ SPV.",
+      "reason": "permission"
+    },
+    {
+      "chapter": "VII",
+      "para": "91",
+      "sentence": "would not amount to restructuring",
+      "reason": "exemption / interpretation"
+    },
+    {
+      "chapter": "VII",
+      "para": "94",
+      "sentence": "Hence, such an event is indicative of financial distress of the project.",
+      "reason": "interpretation"
+    },
+    {
+      "chapter": "VIII",
+      "para": "104",
+      "sentence": "The NBFC can fix more conservative limits.",
+      "reason": "permission"
+    },
+    {
+      "chapter": "IX",
+      "para": "109",
+      "sentence": "while the proposals may be sanctioned in normal course",
+      "reason": "permission"
+    },
+    {
+      "chapter": "IX",
+      "para": "110",
+      "sentence": "loans for third dwelling unit onwards to an individual will be treated as CRE exposure.",
+      "reason": "classification/definition"
+    },
+    {
+      "chapter": "X",
+      "para": "112",
+      "sentence": "The Directions, instructions and guidelines already repealed shall continue to remain repealed.",
+      "reason": "repeal"
+    },
+    {
+      "chapter": "X",
+      "para": "113",
+      "sentence": "any action taken or purported to have been taken, or initiated under the repealed Directions",
+      "reason": "saving clause"
+    },
+    {
+      "chapter": "X",
+      "para": "113",
+      "sentence": "any such penalty, forfeiture or punishment may be imposed as if those directions",
+      "reason": "RBI's own power (saving)"
+    },
+    {
+      "chapter": "X",
+      "para": "114",
+      "sentence": "The provisions of these Directions shall be in addition to, and not in derogation of the provisions of any other laws",
+      "reason": "interpretation"
+    },
+    {
+      "chapter": "X",
+      "para": "115",
+      "sentence": "the RBI may, if it considers necessary, issue necessary clarifications",
+      "reason": "RBI's own power"
+    },
+    {
+      "chapter": "X",
+      "para": "115",
+      "sentence": "the interpretation of any provision of these Directions given by the RBI shall be final and binding.",
+      "reason": "RBI's own power"
+    },
+    {
+      "chapter": "I",
+      "para": "1",
+      "sentence": "Reserve Bank of India (Non-Banking Financial Companies – Credit Facilities) Directions, 2025",
+      "reason": "short title (not captured verbatim)"
+    }
+  ],
+  "notes": "Text as updated on the page to July 15, 2026 (page header). Labelled from fetched RBI page only. Items included as duties though borderline: para 7 and 108 (LSP/builder obligations the NBFC must ensure or stipulate); para 19 and 88 ('may ... only' read as restrictions); para 26(2) (applies only where the DLG provider is an NBFC); para 48 (stricter internal audit of multiple loans); para 49 prints 'the bank' rather than 'the NBFC' as the RBI text has it; para 111 ('should ordinarily'). Para 22, 60 and 9(4) lists are kept as one duty each because the sub-items describe content of one contract/policy/website. Para 3(2) says CICs are covered only by paras 105-107 and NBFC-P2P only by para 21(2). meaningWords is empty for 9 duties whose captured fragment holds no directional word (the 'shall' sits in the lead-in or in text the fetch tool cut)."
+}

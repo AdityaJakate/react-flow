@@ -1,5 +1,5 @@
-import { fmtDate, isoDay } from '../../api/format';
-import type { DocumentSummary, Link as DocLink, ParagraphNotice } from '../../api/types';
+import { countOf, fmtDate, isoDay } from '../../api/format';
+import type { AsOn, DocumentSummary, Link as DocLink, ParagraphChange, ParagraphNotice, ParagraphVersion } from '../../api/types';
 import { linkGroupOf } from './reader';
 
 /** The address key: `/documents/rbc?asOn=2026-03-31`. */
@@ -77,4 +77,42 @@ export function quickDates(today = new Date(), nextChange?: string): QuickDate[]
 export function dayAsDate(iso: string): Date {
   const [y, m, d] = iso.split('-').map(Number);
   return new Date(y, m - 1, d);
+}
+
+// ---- Phase 3 (E3): RBI's text as it stood on the date ----
+
+/** Who made a change: the amendment (by its title, else its code), or a later reading of RBI's page. */
+export function changedByText(c: { by?: string; amendmentCode?: string; amendmentTitle?: string }): string {
+  if (c.amendmentCode || c.by === 'amendment') return c.amendmentTitle ?? c.amendmentCode ?? 'an amendment';
+  return "a later reading of RBI's page";
+}
+
+/** "Changed on 1 Jun 2026 by", for a paragraph whose text changed after the date shown; the amendment follows as a link. */
+export function changedOnText(c: Pick<ParagraphChange, 'on'>): string {
+  return c.on ? `Changed on ${fmtDate(c.on)} by` : 'Changed later by';
+}
+
+/** "Deleted on 1 Jun 2026", for a paragraph in force on the date and deleted later. */
+export const deletedOnText = (on: string) => `Deleted on ${fmtDate(on)}`;
+
+/** What the as-on view leaves out or marks, in one line: "Since then 4 paragraphs changed, 1 was deleted and 2 were added (not shown)." */
+export function sinceLine(a: Pick<AsOn, 'changedSince' | 'deletedSince' | 'insertedSince'>): string | undefined {
+  const parts: string[] = [];
+  if (a.changedSince) parts.push(`${countOf(a.changedSince, 'paragraph', 'paragraphs')} changed`);
+  if (a.deletedSince) parts.push(`${a.deletedSince.toLocaleString('en-IN')} ${a.deletedSince === 1 ? 'was' : 'were'} deleted`);
+  if (a.insertedSince) parts.push(`${a.insertedSince.toLocaleString('en-IN')} ${a.insertedSince === 1 ? 'was' : 'were'} added (not shown, as they weren't there yet)`);
+  if (!parts.length) return undefined;
+  const list = parts.length === 1 ? parts[0] : `${parts.slice(0, -1).join(', ')} and ${parts[parts.length - 1]}`;
+  return `Since then ${list}.`;
+}
+
+/** "We hold RBI's text from 1 Jan 2023.", when the date shown is before the first text held. */
+export function textFromLine(a: Pick<AsOn, 'date' | 'textFrom'>): string | undefined {
+  return a.textFrom && a.date < a.textFrom ? `We hold RBI's text from ${fmtDate(a.textFrom)}.` : undefined;
+}
+
+/** "Text as amended by <amendment> from 1 Jun 2026", for the current view of a paragraph an amendment wrote. */
+export function amendedFromText(v?: ParagraphVersion): string | undefined {
+  if (!v || v.madeBy !== 'amendment') return undefined;
+  return v.validFrom ? `from ${fmtDate(v.validFrom)}` : '';
 }

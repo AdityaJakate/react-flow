@@ -40,6 +40,8 @@ public class Document {
     public String preamble;
     @Column(name = "source_url") public String sourceUrl;
     @JdbcTypeCode(SqlTypes.JSON) public List<String> summary = new ArrayList<>();
+    /** For an AI summary: the paragraph labels each sentence cites, parallel to {@link #summary}; empty for older ones. */
+    @JdbcTypeCode(SqlTypes.JSON) @Column(name = "summary_citations") public List<List<String>> summaryCitations = new ArrayList<>();
     @Column(name = "action_label") public String actionLabel;
     @JdbcTypeCode(SqlTypes.JSON) public JsonNode applicability;
     public String reason;

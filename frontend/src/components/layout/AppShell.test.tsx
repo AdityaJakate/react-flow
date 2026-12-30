@@ -28,6 +28,12 @@ it('ends every page with the independence line and the latest RBI read date', as
   expect(foot).toHaveTextContent("Independent site, not affiliated with RBI. RBI text read on 22 Dec 2026. Always check RBI's own page");
 });
 
+it('says in the footer that RBI Simplify is independent of the Reserve Bank of India', async () => {
+  open('2026-12-22');
+  await screen.findByText(/RBI text read on 22 Dec 2026/);
+  expect(screen.getByRole('contentinfo')).toHaveTextContent('RBI Simplify is independent of the Reserve Bank of India.');
+});
+
 it('leaves the date out when nothing has been read', async () => {
   open();
   await vi.waitFor(() => expect(api.meta).toHaveBeenCalled());
@@ -79,4 +85,10 @@ it('holds the one polite live region for the whole site', () => {
 it('lights Overview on the Following page, which has no rail item of its own', async () => {
   open(undefined, '/following');
   expect(screen.getByRole('link', { name: 'Overview' })).toHaveClass('is-active');
+});
+
+it('links the public accuracy page from the footer', async () => {
+  open('2026-12-22');
+  await screen.findByText(/RBI text read on 22 Dec 2026/);
+  expect(screen.getByRole('link', { name: 'How accurate is RBI Simplify?' })).toHaveAttribute('href', '/accuracy');
 });

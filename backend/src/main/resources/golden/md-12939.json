@@ -1,0 +1,4376 @@
+{
+  "document": "md-12939",
+  "title": "Reserve Bank of India (Housing Finance Companies) Directions, 2025",
+  "sourceUrl": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12939",
+  "fetchedAt": "2026-12-28",
+  "labelledBy": "Compliance expert agent (AI), not a person",
+  "complete": false,
+  "gaps": [
+    "WebFetch stops reading this page at 120,000 characters. Text after paragraph 156(2)(i) (rest of the DSA/DMA Model Code in Chapter X, and Chapters XI Miscellaneous Instructions, XII Reporting Requirements and XIII Repeal and Other Provisions, which the page's contents list) could not be read at all. Para 58 Note (2) refers to a paragraph 215 on valuation, so the unread part is large.",
+    "WebFetch's reader would not return more than 125 characters per quote, so sentences longer than that are verbatim FRAGMENTS (the duty-setting part); ' ... ' marks words the tool left out.",
+    "Most duties in this document are cross-references ('HFCs shall comply with the provisions of paragraph X of [another Direction]'); the referenced Directions' names were cut from many fragments and their contents are not labelled here.",
+    "Para 5(1)-(27) list of incorporated Directions, para 10 definitions (1)-(20), para 14 illustrative policy list (1)-(18) and para 15 review list were returned as summaries only.",
+    "Para 22 risk-weight table, para 70 table, para 74(6) exemption text and the para 93 table were captured only in part.",
+    "Footnote texts (F1-F8) are not on the page as fetched; paras 61-64 show only '*****'.",
+    "Annexes I-V are separate PDFs and were not read."
+  ],
+  "duties": [
+    {
+      "id": "g1",
+      "chapter": "I",
+      "para": "5",
+      "clause": null,
+      "sentence": "The provisions which have been made applicable to HFCs as specified in the following directions, where not contradictory to the contents of these Directions, shall be applicable to HFCs, based on the layer in which the HFC is categorised:",
+      "mustDo": "Comply with the 27 listed directions, by layer",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [
+        "where not contradictory to the contents of these Directions",
+        "based on the layer in which the HFC is categorised"
+      ],
+      "meaningWords": [
+        "shall",
+        "not"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g2",
+      "chapter": "I",
+      "para": "5",
+      "clause": "Note (i)",
+      "sentence": "The reporting / instructions prescribed by the Reserve Bank in the directions above for supervisors, shall be done to the Supervisor of HFCs",
+      "mustDo": "Send supervisor-directed reporting to NHB",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "return",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "above"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g3",
+      "chapter": "I",
+      "para": "8",
+      "clause": null,
+      "sentence": "Any Directions / guidelines issued by any other Department of the Bank, as applicable to an HFC shall be adhered to, by it.",
+      "mustDo": "Follow other RBI departments' applicable directions",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g4",
+      "chapter": "I",
+      "para": "8",
+      "clause": "Note",
+      "sentence": "The reporting/ instructions prescribed by the Bank in these directions for supervisors shall be done to the Supervisor of HFCs",
+      "mustDo": "Report supervisor items to Supervisor of HFCs (NHB)",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "return",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g5",
+      "chapter": "I",
+      "para": "10",
+      "clause": "(16)(i)",
+      "sentence": "The financial statements shall be subjected to limited review / audit on a quarterly basis by the statutory auditors.",
+      "mustDo": "Get quarterly limited review before counting quarterly profits",
+      "bearer": "entity",
+      "due": "on a quarterly basis",
+      "dutyType": "process",
+      "conditions": [
+        "Inclusion of quarterly profits shall be subject to the following conditions:"
+      ],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g6",
+      "chapter": "I",
+      "para": "10",
+      "clause": "(16)(ii)",
+      "sentence": "Such profits shall be reduced by average dividend paid in the last three years",
+      "mustDo": "Reduce quarterly profits by average three-year dividend",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [
+        "Inclusion of quarterly profits in Owned Fund"
+      ],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g7",
+      "chapter": "I",
+      "para": "10",
+      "clause": "(16)",
+      "sentence": "Losses in the current year shall be fully deducted from Owned Fund.",
+      "mustDo": "Deduct current-year losses fully from Owned Fund",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g8",
+      "chapter": "I",
+      "para": "10",
+      "clause": "(18) Note",
+      "sentence": "The capital treatment for the subordinated debt shall also be as per",
+      "mustDo": "Treat subordinated debt per capital adequacy directions",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g9",
+      "chapter": "II",
+      "para": "14",
+      "clause": null,
+      "sentence": "The HFC shall put in place approved policies and establish periodic review mechanisms to ensure sound processes and systems.",
+      "mustDo": "Put approved policies and periodic review mechanisms in place",
+      "bearer": "board",
+      "due": null,
+      "dutyType": "policy",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "ensure"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g10",
+      "chapter": "II",
+      "para": "15",
+      "clause": null,
+      "sentence": "construction loans, physical verification / project progress monitoring with proof (snap shots) and technical reports ... ought to be put up to the competent authorities / committee / board at regular intervals.",
+      "mustDo": "Put construction-loan progress reports to Board regularly",
+      "bearer": "board",
+      "due": "at regular intervals",
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "up to",
+        "ought to"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g11",
+      "chapter": "II",
+      "para": "16",
+      "clause": null,
+      "sentence": "to submit a statutory auditor's certificate to Reserve Bank within a period of one month ... evidencing compliance with the prescribed levels as at the end of the period indicated above.",
+      "mustDo": "Submit auditor NOF certificate within one month",
+      "bearer": "entity",
+      "due": "within a period of one month",
+      "dutyType": "return",
+      "conditions": [],
+      "meaningWords": [
+        "within",
+        "above"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g12",
+      "chapter": "II",
+      "para": "16",
+      "clause": null,
+      "sentence": "shall not be eligible to hold the Certificate of Registration (CoR) as HFCs",
+      "mustDo": "HFC below ₹20 crore NOF cannot hold HFC CoR",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [
+        "HFC failing to achieve the prescribed minimum net owned funds"
+      ],
+      "meaningWords": [
+        "shall not",
+        "not be"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g13",
+      "chapter": "II",
+      "para": "17",
+      "clause": null,
+      "sentence": "it will be required to approach the Reserve Bank for conversion of their Certificate of Registration from HFC to NBFC-ICC.",
+      "mustDo": "Apply to convert CoR to NBFC-ICC if criteria unmet",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "return",
+      "conditions": [
+        "HFC not meeting the principal business criteria"
+      ],
+      "meaningWords": [
+        "required"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g14",
+      "chapter": "II",
+      "para": "17",
+      "clause": null,
+      "sentence": "Application for such conversion should be submitted ... together with an auditor's certificate on principal business criteria",
+      "mustDo": "Attach auditor's PBC certificate to conversion application",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "return",
+      "conditions": [],
+      "meaningWords": [
+        "should"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g15",
+      "chapter": "II",
+      "para": "17",
+      "clause": null,
+      "sentence": "necessary Board resolution approving the conversion",
+      "mustDo": "Attach Board resolution approving the conversion",
+      "bearer": "board",
+      "due": null,
+      "dutyType": "board_approval",
+      "conditions": [],
+      "meaningWords": [],
+      "risk": "normal"
+    },
+    {
+      "id": "g16",
+      "chapter": "II",
+      "para": "18",
+      "clause": null,
+      "sentence": "HFC shall refer to the instructions as prescribed in paragraphs 45 and 46 of",
+      "mustDo": "Follow SBR paras 45-46 on AIF investment and NOF",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "refer"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g17",
+      "chapter": "II",
+      "para": "19",
+      "clause": null,
+      "sentence": "HFC shall refer to the instructions as prescribed in paragraphs 47 and 48 of",
+      "mustDo": "Follow SBR paras 47-48 on FATF non-compliant investors",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "refer"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g18",
+      "chapter": "III",
+      "para": "20",
+      "clause": null,
+      "sentence": "shall not be less than 15 per cent of its aggregate risk weighted assets",
+      "mustDo": "Keep CRAR at least 15% of risk-weighted assets",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not",
+        "not be",
+        "less than"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g19",
+      "chapter": "III",
+      "para": "20",
+      "clause": null,
+      "sentence": "The Tier 1 capital, at any point of time, shall not be less than 10 per cent.",
+      "mustDo": "Keep Tier 1 at least 10% at all times",
+      "bearer": "entity",
+      "due": "at any point of time",
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not",
+        "not be",
+        "less than"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g20",
+      "chapter": "III",
+      "para": "20",
+      "clause": null,
+      "sentence": "The total of Tier 2 capital, at any point of time, shall not exceed 100 per cent of Tier 1 capital.",
+      "mustDo": "Cap Tier 2 at 100% of Tier 1",
+      "bearer": "entity",
+      "due": "at any point of time",
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not",
+        "not exceed"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g21",
+      "chapter": "III",
+      "para": "21",
+      "clause": null,
+      "sentence": "HFCs shall comply with the directions as prescribed in paragraph 54 of",
+      "mustDo": "Follow ICAAP para 54 of capital adequacy directions",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g22",
+      "chapter": "III",
+      "para": "22",
+      "clause": null,
+      "sentence": "The risk weighted assets shall be calculated as the weighted aggregate of funded items as detailed hereunder:",
+      "mustDo": "Compute risk-weighted assets per the prescribed table",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g23",
+      "chapter": "III",
+      "para": "22",
+      "clause": "Table 3(d),(e)",
+      "sentence": "An additional risk weight of 25% to the risk weight prescribed above",
+      "mustDo": "Add 25% risk weight on restructured housing loans",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "above"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g24",
+      "chapter": "III",
+      "para": "22",
+      "clause": "Table 3(ca)",
+      "sentence": "Where '+' or '-' notation is attached to the rating, the corresponding main rating category risk weight should be used.",
+      "mustDo": "Use main rating category weight for +/- ratings",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "should"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g25",
+      "chapter": "III",
+      "para": "22",
+      "clause": "Note (1)",
+      "sentence": "Netting shall be done only in respect of assets where provisions for depreciation or for bad and doubtful debts",
+      "mustDo": "Net only assets with provisions made",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "only"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g26",
+      "chapter": "III",
+      "para": "22",
+      "clause": "Note (2)",
+      "sentence": "Stock on hire shall be shown net of finance charges i.e. interest and other charges recoverable.",
+      "mustDo": "Show stock on hire net of finance charges",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g27",
+      "chapter": "III",
+      "para": "22",
+      "clause": "Note (4)",
+      "sentence": "LTV ratio as a percentage shall be calculated as per paragraph 58 of these directions.",
+      "mustDo": "Compute LTV per paragraph 58",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g28",
+      "chapter": "III",
+      "para": "22",
+      "clause": "Note (5)",
+      "sentence": "HFCs shall comply with paragraph 18(2)(iv)",
+      "mustDo": "Follow para 18(2)(iv) on credit guarantee schemes",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g29",
+      "chapter": "III",
+      "para": "22",
+      "clause": "Note (6)",
+      "sentence": "HFCs shall comply with paragraph 9 and 10 of",
+      "mustDo": "Follow concentration-risk paras 9 and 10",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g30",
+      "chapter": "III",
+      "para": "23",
+      "clause": null,
+      "sentence": "HFCs shall comply with paragraph 18(3) of",
+      "mustDo": "Follow para 18(3) for off-balance sheet items",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g31",
+      "chapter": "III",
+      "para": "24",
+      "clause": null,
+      "sentence": "HFCs shall comply with paragraph 18(4) to 18(6) of",
+      "mustDo": "Follow paras 18(4)-(6) for non-market off-balance items",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g32",
+      "chapter": "III",
+      "para": "24",
+      "clause": "Proviso",
+      "sentence": "credit conversion factor (CCF) for undisbursed amount of housing loans / other loans shall be 50 per cent.",
+      "mustDo": "Apply 50% CCF to undisbursed loan amounts",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g33",
+      "chapter": "III",
+      "para": "24",
+      "clause": "Note",
+      "sentence": "shall be capped at the risk weighted asset computed on a notional basis for equivalent amount of disbursed loan.",
+      "mustDo": "Cap undisbursed RWA at notional disbursed-loan RWA",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g34",
+      "chapter": "III",
+      "para": "25",
+      "clause": null,
+      "sentence": "HFCs shall comply with paragraph 18(7) to 18(10) of",
+      "mustDo": "Follow paras 18(7)-(10) for market-related items",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g35",
+      "chapter": "III",
+      "para": "26",
+      "clause": null,
+      "sentence": "HFCs shall comply with paragraph 18(11) of",
+      "mustDo": "Follow para 18(11) for credit default swaps",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g36",
+      "chapter": "IV",
+      "para": "27",
+      "clause": null,
+      "sentence": "HFC shall refer to the instructions as prescribed in paragraphs 10 to 12 of",
+      "mustDo": "Follow accounting standards instructions (paras 10-12)",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "refer"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g37",
+      "chapter": "IV",
+      "para": "28",
+      "clause": null,
+      "sentence": "The asset classification norms as given below shall apply to every HFC.",
+      "mustDo": "Apply prescribed asset classification norms",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "below",
+        "every"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g38",
+      "chapter": "IV",
+      "para": "29",
+      "clause": null,
+      "sentence": "Every HFC shall, after taking into account the degree of well-defined credit weaknesses ... classify its lease/ hire purchase assets, loans and advances and any other forms of credit into the following classes",
+      "mustDo": "Classify credit into standard, sub-standard, doubtful, loss",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "every"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g39",
+      "chapter": "IV",
+      "para": "30",
+      "clause": null,
+      "sentence": "The class of assets referred to above shall not be upgraded merely as a result of rescheduling",
+      "mustDo": "Do not upgrade assets merely by rescheduling",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [
+        "unless it satisfies the conditions required for the upgradation"
+      ],
+      "meaningWords": [
+        "shall not",
+        "not be",
+        "above"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g40",
+      "chapter": "IV",
+      "para": "32",
+      "clause": "Proviso",
+      "sentence": "such loans shall not be classified as substandard; the classification of such loans would thereafter be governed by the revised terms",
+      "mustDo": "Don't classify calamity-rescheduled loans substandard",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [
+        "loans rescheduled due to natural calamities"
+      ],
+      "meaningWords": [
+        "shall not",
+        "not be"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g41",
+      "chapter": "IV",
+      "para": "34",
+      "clause": null,
+      "sentence": "following assets shall also be treated as loss assets for HFCs:",
+      "mustDo": "Treat listed assets as loss assets",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g42",
+      "chapter": "IV",
+      "para": "35",
+      "clause": "Proviso",
+      "sentence": "shall be NPA if the installment of principal or interest thereon remains unpaid ... for two crop seasons beyond the due date if the income of the borrower is dependent on short duration crops",
+      "mustDo": "Classify short-crop loans NPA after two crop seasons",
+      "bearer": "entity",
+      "due": "two crop seasons beyond the due date",
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "beyond"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g43",
+      "chapter": "IV",
+      "para": "35",
+      "clause": "Proviso",
+      "sentence": "for one crop season beyond the due date if the income of the borrower is dependent on long duration crop",
+      "mustDo": "Classify long-crop loans NPA after one crop season",
+      "bearer": "entity",
+      "due": "one crop season beyond the due date",
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "beyond"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g44",
+      "chapter": "IV",
+      "para": "36",
+      "clause": null,
+      "sentence": "HFCs shall comply with paragraph 11(2), 24 and 25 of",
+      "mustDo": "Follow IRACP paras 11(2), 24, 25",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g45",
+      "chapter": "IV",
+      "para": "37",
+      "clause": null,
+      "sentence": "Every HFC shall recognise incipient stress in loan accounts, immediately on default",
+      "mustDo": "Classify SMA-0/1/2 immediately on default",
+      "bearer": "entity",
+      "due": "immediately on default",
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "immediately",
+        "every"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g46",
+      "chapter": "IV",
+      "para": "38",
+      "clause": null,
+      "sentence": "are applicable to all loans, including retail loans, irrespective of size of exposure",
+      "mustDo": "Apply SMA classification to all loans",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "irrespective",
+        "all"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g47",
+      "chapter": "IV",
+      "para": "39",
+      "clause": null,
+      "sentence": "HFCs shall comply with the provisions of paragraph 15 to 19 of",
+      "mustDo": "Follow IRACP paras 15-19 on prudence and consumer education",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g48",
+      "chapter": "IV",
+      "para": "40",
+      "clause": null,
+      "sentence": "HFCs shall comply with the directions contained in paragraph 86 to 100",
+      "mustDo": "Follow compromise settlement/write-off paras 86-100",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g49",
+      "chapter": "IV",
+      "para": "41",
+      "clause": null,
+      "sentence": "HFCs shall comply with the directions contained in paragraphs 102 to 138 of",
+      "mustDo": "Follow government debt relief scheme paras 102-138",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g50",
+      "chapter": "IV",
+      "para": "42",
+      "clause": null,
+      "sentence": "HFC shall comply with the directions prescribed in paragraph 37 to 40 of",
+      "mustDo": "Follow income recognition paras 37-40",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g51",
+      "chapter": "IV",
+      "para": "43",
+      "clause": null,
+      "sentence": "HFCs shall comply with the directions prescribed in Paragraph 22 to 24 of",
+      "mustDo": "Follow investment income paras 22-24",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g52",
+      "chapter": "IV",
+      "para": "44",
+      "clause": null,
+      "sentence": "HFCs shall comply with the directions prescribed in paragraph 7 to 10 of",
+      "mustDo": "Follow investment policy paras 7-10",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "policy",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g53",
+      "chapter": "IV",
+      "para": "45",
+      "clause": null,
+      "sentence": "HFCs shall refer to the instructions as prescribed in Paragraph 14 to 21 of",
+      "mustDo": "Follow investment accounting paras 14-21",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "refer"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g54",
+      "chapter": "IV",
+      "para": "45",
+      "clause": "Proviso",
+      "sentence": "unquoted preference shares in the nature of current investments shall be valued at cost or face value ... or the net asset value, whichever is lower.",
+      "mustDo": "Value unquoted preference shares at lowest of cost/face/NAV",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "whichever is lower"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g55",
+      "chapter": "IV",
+      "para": "45",
+      "clause": "Proviso",
+      "sentence": "it should be valued at Rupee one per company.",
+      "mustDo": "Value at ₹1 if NAV negative or no balance sheet",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [
+        "In case the net asset value is negative or the balance sheet of the investee company is not available for two years"
+      ],
+      "meaningWords": [
+        "should"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g56",
+      "chapter": "IV",
+      "para": "46",
+      "clause": null,
+      "sentence": "The provisioning requirements as given below shall apply to every HFC.",
+      "mustDo": "Apply prescribed provisioning requirements",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "below",
+        "every"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g57",
+      "chapter": "IV",
+      "para": "47",
+      "clause": null,
+      "sentence": "Every HFC shall consider the provisions contained in paragraph 29 of",
+      "mustDo": "Consider IRACP para 29 when provisioning",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "every"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g58",
+      "chapter": "IV",
+      "para": "48",
+      "clause": "Loss assets",
+      "sentence": "The entire asset shall be written off.",
+      "mustDo": "Write off loss assets fully",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g59",
+      "chapter": "IV",
+      "para": "48",
+      "clause": "Loss assets",
+      "sentence": "If the assets are permitted to remain in the books for any reason, 100% of the outstanding shall be provided for.",
+      "mustDo": "Provide 100% for loss assets kept on books",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [
+        "If the assets are permitted to remain in the books for any reason"
+      ],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g60",
+      "chapter": "IV",
+      "para": "48",
+      "clause": "Doubtful assets (a)",
+      "sentence": "100% provision to the extent to which the advance is not covered by the realisable value",
+      "mustDo": "Provide 100% of unsecured doubtful portion",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "not"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g61",
+      "chapter": "IV",
+      "para": "48",
+      "clause": "Doubtful assets (b)",
+      "sentence": "provision to the extent of 25% to 100% of the secured portion",
+      "mustDo": "Provide 25%/40%/100% on secured doubtful portion by age",
+      "bearer": "entity",
+      "due": "Up to one year 25; One to three years 40; More than three years 100",
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [],
+      "risk": "high"
+    },
+    {
+      "id": "g62",
+      "chapter": "IV",
+      "para": "48",
+      "clause": "Sub-standard assets",
+      "sentence": "A general provision of 15 per cent of total outstanding shall be made.",
+      "mustDo": "Provide 15% on sub-standard assets",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g63",
+      "chapter": "IV",
+      "para": "48",
+      "clause": "Standard assets (a)",
+      "sentence": "2% provision on the total outstanding amount of such loans.",
+      "mustDo": "Provide 2% on teaser-rate housing loans",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [
+        "not applicable to HFCs in Upper Layer"
+      ],
+      "meaningWords": [],
+      "risk": "normal"
+    },
+    {
+      "id": "g64",
+      "chapter": "IV",
+      "para": "48",
+      "clause": "Standard assets (a)",
+      "sentence": "The provisioning of these loans to be reset after one year at the applicable rates.",
+      "mustDo": "Reset teaser-loan provisioning after one year",
+      "bearer": "entity",
+      "due": "after one year",
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [],
+      "risk": "high"
+    },
+    {
+      "id": "g65",
+      "chapter": "IV",
+      "para": "48",
+      "clause": "Standard assets (b)(i)",
+      "sentence": "Standard Assets in respect of Commercial Real Estates - Residential Housing (CRE-RH) 0.75% on the total outstanding amount of such loans",
+      "mustDo": "Provide 0.75% on standard CRE-RH loans",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [
+        "not applicable to HFCs in Upper Layer"
+      ],
+      "meaningWords": [],
+      "risk": "normal"
+    },
+    {
+      "id": "g66",
+      "chapter": "IV",
+      "para": "48",
+      "clause": "Standard assets (b)(ii)",
+      "sentence": "Standard Assets in respect of all other Commercial Real Estates (CRE) 1.00% on the total outstanding amount of such loans",
+      "mustDo": "Provide 1% on other standard CRE loans",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [
+        "not applicable to HFCs in Upper Layer"
+      ],
+      "meaningWords": [
+        "all"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g67",
+      "chapter": "IV",
+      "para": "48",
+      "clause": "Standard assets (b)(iii)",
+      "sentence": "Standard Assets in respect of Individual Housing Loans 0.25% on the total outstanding amount of such loans",
+      "mustDo": "Provide 0.25% on standard individual housing loans",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [
+        "not applicable to HFCs in Upper Layer"
+      ],
+      "meaningWords": [],
+      "risk": "normal"
+    },
+    {
+      "id": "g68",
+      "chapter": "IV",
+      "para": "48",
+      "clause": "Standard assets (c)",
+      "sentence": "A general provision of 0.4% of the total outstanding amount of loans",
+      "mustDo": "Provide 0.4% on other standard loans",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [
+        "not applicable to HFCs in Upper Layer"
+      ],
+      "meaningWords": [],
+      "risk": "normal"
+    },
+    {
+      "id": "g69",
+      "chapter": "IV",
+      "para": "48",
+      "clause": "Proviso",
+      "sentence": "the amount outstanding in excess of the guaranteed portion should be provided for",
+      "mustDo": "Provide for NPA amount above CRGFTLIH-guaranteed portion",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "should",
+        "in excess of"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g70",
+      "chapter": "IV",
+      "para": "48",
+      "clause": "Note (b)",
+      "sentence": "HFC shall refer to paragraph 110 and 111 of",
+      "mustDo": "Follow Credit Facilities paras 110-111 for CRE-RH",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "refer"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g71",
+      "chapter": "IV",
+      "para": "48",
+      "clause": "Note (d)",
+      "sentence": "should not be reckoned for arriving at net NPAs.",
+      "mustDo": "Exclude standard-asset provisions from net NPA",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "should not",
+        "not be"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g72",
+      "chapter": "IV",
+      "para": "49",
+      "clause": null,
+      "sentence": "the HFCs shall comply with the directions prescribed in paragraph 33(1) to 33(4) of",
+      "mustDo": "Follow lease/hire purchase provisioning paras 33(1)-(4)",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g73",
+      "chapter": "IV",
+      "para": "49",
+      "clause": "Note ii",
+      "sentence": "shall neither be written back nor adjusted",
+      "mustDo": "Don't write back pre-calamity provisions",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "neither",
+        "nor"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g74",
+      "chapter": "IV",
+      "para": "49",
+      "clause": "Note iii",
+      "sentence": "All financial leases written on or after April 1, 2002 shall attract the provisioning requirements",
+      "mustDo": "Provision financial leases from April 2002 as hire purchase",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g75",
+      "chapter": "IV",
+      "para": "50",
+      "clause": null,
+      "sentence": "The Board of Directors of HFC granting / intending to grant demand / call loans shall frame a policy",
+      "mustDo": "Board frames demand/call loan policy",
+      "bearer": "board",
+      "due": null,
+      "dutyType": "policy",
+      "conditions": [
+        "HFC granting / intending to grant demand / call loans"
+      ],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g76",
+      "chapter": "IV",
+      "para": "50",
+      "clause": null,
+      "sentence": "as per paragraph 107 of",
+      "mustDo": "Include Credit Facilities para 107 terms in policy",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "policy",
+      "conditions": [],
+      "meaningWords": [],
+      "risk": "normal"
+    },
+    {
+      "id": "g77",
+      "chapter": "IV",
+      "para": "51",
+      "clause": null,
+      "sentence": "HFCs shall comply with disclosure requirements prescribed in",
+      "mustDo": "Follow financial-statement disclosure requirements",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "disclosure",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g78",
+      "chapter": "IV",
+      "para": "52",
+      "clause": null,
+      "sentence": "HFC are advised to prominently display on their website any penalty levied on the company by the RBI / NHB.",
+      "mustDo": "Display RBI/NHB penalties prominently on website",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "disclosure",
+      "conditions": [],
+      "meaningWords": [
+        "advised"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g79",
+      "chapter": "IV",
+      "para": "52",
+      "clause": null,
+      "sentence": "HFC shall make disclosures on reserve fund as prescribed in paragraph 1 of",
+      "mustDo": "Disclose reserve fund per Annex II para 1",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "disclosure",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g80",
+      "chapter": "IV",
+      "para": "53",
+      "clause": null,
+      "sentence": "HFCs shall comply with paragraph 13 to 15 of",
+      "mustDo": "Follow NPA/provision balance-sheet disclosure paras 13-15",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "disclosure",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g81",
+      "chapter": "IV",
+      "para": "54",
+      "clause": null,
+      "sentence": "HFCs shall comply with paragraph 9 of",
+      "mustDo": "Follow accounting-year rule (para 9)",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g82",
+      "chapter": "IV",
+      "para": "54",
+      "clause": "Note",
+      "sentence": "HFC shall take prior approval of NHB before approaching RoC for this purpose.",
+      "mustDo": "Get NHB approval before approaching RoC on accounting year",
+      "bearer": "entity",
+      "due": "before approaching RoC",
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "before"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g83",
+      "chapter": "V",
+      "para": "55",
+      "clause": null,
+      "sentence": "HFCs shall comply with the provisions of paragraph 104 of",
+      "mustDo": "Follow IPO funding ceiling (Credit Facilities para 104)",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "comply"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g84",
+      "chapter": "V",
+      "para": "56",
+      "clause": null,
+      "sentence": "HFCs shall comply with the provisions of paragraph105 of",
+      "mustDo": "Do not lend against own shares (para 105)",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "comply"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g85",
+      "chapter": "V",
+      "para": "57",
+      "clause": null,
+      "sentence": "HFCs shall comply with the instructions prescribed in",
+      "mustDo": "Follow dividend declaration directions",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g86",
+      "chapter": "V",
+      "para": "58",
+      "clause": null,
+      "sentence": "No housing finance company shall grant housing loans to individuals:",
+      "mustDo": "No housing loans above LTV caps 90%/80%/75%",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "no"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g87",
+      "chapter": "V",
+      "para": "58",
+      "clause": "Note (1)",
+      "sentence": "The HFC shall not include stamp duty, registration and other documentation charges",
+      "mustDo": "Exclude stamp duty and charges from LTV cost",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g88",
+      "chapter": "V",
+      "para": "58",
+      "clause": "Note (2)",
+      "sentence": "The HFC shall be guided by paragraph 215 of these Directions on valuation of properties",
+      "mustDo": "Value properties per paragraph 215",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g89",
+      "chapter": "V",
+      "para": "59",
+      "clause": null,
+      "sentence": "HFCs shall comply with the provisions of paragraphs 13, 15, 17, 18, 20, 21 of",
+      "mustDo": "Follow concentration-risk paras 13,15,17,18,20,21",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "comply"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g90",
+      "chapter": "V",
+      "para": "59",
+      "clause": "Proviso",
+      "sentence": "shall not exceed fifteen per cent of the equity capital of the investee company",
+      "mustDo": "Cap investment in another HFC at 15% of its equity",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not",
+        "not exceed"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g91",
+      "chapter": "V",
+      "para": "59",
+      "clause": "Note (3)",
+      "sentence": "shall continue to be deducted from the Net Owned Fund",
+      "mustDo": "Deduct investments above 10% of owned fund from NOF",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g92",
+      "chapter": "V",
+      "para": "59",
+      "clause": "Note (5)",
+      "sentence": "shall furnish to the NHB, statutory auditor's certificate",
+      "mustDo": "Give NHB auditor certificate on capital augmentation",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "return",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g93",
+      "chapter": "V",
+      "para": "59",
+      "clause": "Note (6)",
+      "sentence": "shall not be eligible",
+      "mustDo": "Exclude quarterly profits from Tier 1 for exposure ceiling",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall not",
+        "not be"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g94",
+      "chapter": "V",
+      "para": "60",
+      "clause": null,
+      "sentence": "cannot be more than 15 percent of Tier 1 Capital",
+      "mustDo": "Cap single group real-estate entity exposure at 15% Tier 1",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "cannot",
+        "more than"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g95",
+      "chapter": "V",
+      "para": "60",
+      "clause": null,
+      "sentence": "25 percent of Tier 1 Capital",
+      "mustDo": "Cap all group real-estate exposure at 25% Tier 1",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [],
+      "risk": "high"
+    },
+    {
+      "id": "g96",
+      "chapter": "V",
+      "para": "60",
+      "clause": null,
+      "sentence": "The HFC would in all such cases follow arm's length principles in letter and spirit.",
+      "mustDo": "Follow arm's length for group real-estate exposure",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "all"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g97",
+      "chapter": "V",
+      "para": "60",
+      "clause": null,
+      "sentence": "Every HFC shall disclose in their notes to accounts to the balance sheet, details of these exposures",
+      "mustDo": "Disclose group real-estate exposures in notes",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "disclosure",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "every"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g98",
+      "chapter": "V",
+      "para": "64A",
+      "clause": null,
+      "sentence": "HFCs shall comply with paragraphs 13A to 13Q of",
+      "mustDo": "Follow related-party lending paras 13A-13Q",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g99",
+      "chapter": "V",
+      "para": "65",
+      "clause": null,
+      "sentence": "shall not invest in land or buildings, except for its own use, an amount exceeding twenty percent of its capital fund",
+      "mustDo": "Cap land/building investment at 20% of capital fund",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [
+        "except for its own use"
+      ],
+      "meaningWords": [
+        "shall not",
+        "exceeding"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g100",
+      "chapter": "V",
+      "para": "65",
+      "clause": "Proviso",
+      "sentence": "such investment over and above ten per cent of its owned fund, shall be made only in residential units.",
+      "mustDo": "Invest above 10% owned fund only in residential units",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "only",
+        "above"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g101",
+      "chapter": "V",
+      "para": "65",
+      "clause": "Proviso",
+      "sentence": "shall be disposed of by the housing finance company within a period of three years",
+      "mustDo": "Dispose real estate acquired for debts within three years",
+      "bearer": "entity",
+      "due": "within a period of three years",
+      "dutyType": "process",
+      "conditions": [
+        "within such a period as may be extended by the NHB"
+      ],
+      "meaningWords": [
+        "shall",
+        "within"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g102",
+      "chapter": "V",
+      "para": "66",
+      "clause": null,
+      "sentence": "should not exceed 40 per cent of its net worth as on March 31 of the previous year.",
+      "mustDo": "Cap capital market exposure at 40% of net worth",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "should not",
+        "not exceed"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g103",
+      "chapter": "V",
+      "para": "67",
+      "clause": null,
+      "sentence": "should not exceed 20 per cent of its net worth.",
+      "mustDo": "Cap direct investment and VCF exposure at 20%",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "should not",
+        "not exceed"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g104",
+      "chapter": "V",
+      "para": "68",
+      "clause": null,
+      "sentence": "No general or specific provisions should be included in computation of net worth.",
+      "mustDo": "Exclude provisions from net worth",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "should",
+        "no"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g105",
+      "chapter": "V",
+      "para": "68",
+      "clause": null,
+      "sentence": "before reckoning such infusion, the HFC shall furnish to the NHB, a certificate from its statutory auditors",
+      "mustDo": "Give NHB auditor certificate before counting equity infusion",
+      "bearer": "entity",
+      "due": "before reckoning such infusion",
+      "dutyType": "return",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "before"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g106",
+      "chapter": "V",
+      "para": "69",
+      "clause": null,
+      "sentence": "Deposit taking HFC shall fix Board-approved internal limits separately within the limit of direct investment",
+      "mustDo": "Deposit-taking HFC: Board limits for unquoted shares",
+      "bearer": "board",
+      "due": null,
+      "dutyType": "board_approval",
+      "conditions": [
+        "Deposit taking HFC"
+      ],
+      "meaningWords": [
+        "shall",
+        "within"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g107",
+      "chapter": "V",
+      "para": "69",
+      "clause": null,
+      "sentence": "shall form part of overall limits and sub-limits for exposure to capital market",
+      "mustDo": "Count unquoted shares in capital market limits",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g108",
+      "chapter": "V",
+      "para": "69",
+      "clause": "Explanation",
+      "sentence": "investments in such shares of all companies shall be aggregated.",
+      "mustDo": "Aggregate unquoted share investments across companies",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g109",
+      "chapter": "V",
+      "para": "70",
+      "clause": "(j)",
+      "sentence": "will be reckoned for compliance with the capital market exposure ceilings (both direct and indirect).",
+      "mustDo": "Count VCF exposures in capital market ceilings",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [],
+      "risk": "normal"
+    },
+    {
+      "id": "g110",
+      "chapter": "V",
+      "para": "70",
+      "clause": null,
+      "sentence": "After listing, the exposures in excess of the original investment (i.e. prior to listing) shall form part of the Capital Market Exposure.",
+      "mustDo": "Count post-listing excess in capital market exposure",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "prior to",
+        "in excess of"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g111",
+      "chapter": "V",
+      "para": "71",
+      "clause": null,
+      "sentence": "shall be reckoned with reference to sanctioned limits or outstanding, whichever is higher.",
+      "mustDo": "Measure exposure at higher of sanction or outstanding",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "whichever is higher"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g112",
+      "chapter": "V",
+      "para": "71",
+      "clause": null,
+      "sentence": "shall be calculated at their cost price.",
+      "mustDo": "Measure direct investments at cost",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g113",
+      "chapter": "V",
+      "para": "72",
+      "clause": null,
+      "sentence": "HFCs shall comply with the provisions of paragraph 24 of",
+      "mustDo": "Follow sensitive-sector exposure para 24",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "comply"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g114",
+      "chapter": "V",
+      "para": "73",
+      "clause": null,
+      "sentence": "HFCs shall comply with the provisions of paragraph 7 to 14 of",
+      "mustDo": "Follow AIF investment rules (UFS paras 7-14)",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g115",
+      "chapter": "V",
+      "para": "73",
+      "clause": null,
+      "sentence": "paragraph 25 to 27 of",
+      "mustDo": "Follow investment-portfolio paras 25-27 for AIFs",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [],
+      "risk": "normal"
+    },
+    {
+      "id": "g116",
+      "chapter": "V",
+      "para": "74",
+      "clause": "(1)",
+      "sentence": "Transactions should not be put through the brokers",
+      "mustDo": "Don't route deals through brokers' accounts",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "should not",
+        "not be"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g117",
+      "chapter": "V",
+      "para": "74",
+      "clause": "(1)",
+      "sentence": "separate account of brokerage paid, broker-wise, should be maintained.",
+      "mustDo": "Keep broker-wise brokerage account",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "records",
+      "conditions": [],
+      "meaningWords": [
+        "should"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g118",
+      "chapter": "V",
+      "para": "74",
+      "clause": "(2)",
+      "sentence": "the role of the broker should be restricted to that of bringing the two parties to the deal together.",
+      "mustDo": "Restrict broker to bringing parties together",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "should"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g119",
+      "chapter": "V",
+      "para": "74",
+      "clause": "(3)",
+      "sentence": "his contract note should clearly indicate the name of the counterparty.",
+      "mustDo": "Ensure broker contract note names counterparty",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "records",
+      "conditions": [],
+      "meaningWords": [
+        "should"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g120",
+      "chapter": "V",
+      "para": "74",
+      "clause": "(4)",
+      "sentence": "should be directly between the parties and the broker should have no role to play in the process.",
+      "mustDo": "Settle deals directly, without broker",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "should",
+        "no"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g121",
+      "chapter": "V",
+      "para": "74",
+      "clause": "(5)",
+      "sentence": "HFC should prepare a panel of approved/ authorized brokers which should be reviewed annually or more often if so warranted.",
+      "mustDo": "Keep approved broker panel, review annually",
+      "bearer": "entity",
+      "due": "annually or more often if so warranted",
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "should"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g122",
+      "chapter": "V",
+      "para": "74",
+      "clause": "(5)",
+      "sentence": "Clear-cut criteria should be laid down for empanelment of brokers",
+      "mustDo": "Lay down broker empanelment criteria",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "policy",
+      "conditions": [],
+      "meaningWords": [
+        "should"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g123",
+      "chapter": "V",
+      "para": "74",
+      "clause": "(5)",
+      "sentence": "A record of broker-wise details of deals put through and brokerage paid, should be maintained.",
+      "mustDo": "Record broker-wise deals and brokerage",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "records",
+      "conditions": [],
+      "meaningWords": [
+        "should"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g124",
+      "chapter": "V",
+      "para": "74",
+      "clause": "(6)",
+      "sentence": "Housing finance companies should fix aggregate contract limits for each of the approved brokers.",
+      "mustDo": "Fix aggregate contract limit per broker",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "policy",
+      "conditions": [],
+      "meaningWords": [
+        "should"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g125",
+      "chapter": "V",
+      "para": "74",
+      "clause": "(6)",
+      "sentence": "should ensure that the transactions entered into through individual brokers during a year normally do not exceed this limit.",
+      "mustDo": "Keep yearly broker deals within 5% limit",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [
+        "The 5 per cent norm does not apply to HFCs with annual transactions not exceeding ₹20 crore or dealings through Primary Dealers / NDS-OM (as summarised by the fetch tool)"
+      ],
+      "meaningWords": [
+        "should",
+        "ensure",
+        "not exceed"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g126",
+      "chapter": "V",
+      "para": "74",
+      "clause": "(6)",
+      "sentence": "the specific reasons therefore should be recorded, in writing,",
+      "mustDo": "Record reasons in writing if broker limit exceeded",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "records",
+      "conditions": [
+        "where the limit is exceeded"
+      ],
+      "meaningWords": [
+        "should"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g127",
+      "chapter": "V",
+      "para": "74",
+      "clause": "(6)",
+      "sentence": "the Board should be informed of this, post facto.",
+      "mustDo": "Inform Board post facto of broker limit breach",
+      "bearer": "board",
+      "due": "post facto",
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "should"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g128",
+      "chapter": "V",
+      "para": "74",
+      "clause": "(7)",
+      "sentence": "should be covered in the half-yearly review to the Board of Directors.",
+      "mustDo": "Cover excess broker business in half-yearly Board review",
+      "bearer": "board",
+      "due": "half-yearly",
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "should"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g129",
+      "chapter": "V",
+      "para": "74",
+      "clause": "(8)",
+      "sentence": "shall undertake securities transactions through stock brokers only on National Stock Exchange/ Bombay Stock Exchange",
+      "mustDo": "Trade via stock brokers only on NSE/BSE",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "only"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g130",
+      "chapter": "VI",
+      "para": "75",
+      "clause": null,
+      "sentence": "HFCs shall comply with the provisions of paragraphs 12, 13, 14 and 18 of",
+      "mustDo": "Follow deposit credit rating paras 12-14, 18",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [
+        "provided it is complying with all the prudential norms."
+      ],
+      "meaningWords": [
+        "shall",
+        "comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g131",
+      "chapter": "VI",
+      "para": "76",
+      "clause": "(1)",
+      "sentence": "invest and continue to invest in India in unencumbered approved securities",
+      "mustDo": "Invest in unencumbered approved securities in India",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [],
+      "risk": "normal"
+    },
+    {
+      "id": "g132",
+      "chapter": "VI",
+      "para": "76",
+      "clause": "(1)",
+      "sentence": "valued at a price not exceeding the current market price of such securities",
+      "mustDo": "Value approved securities at or below market price",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "not",
+        "exceeding"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g133",
+      "chapter": "VI",
+      "para": "76",
+      "clause": "(1)",
+      "sentence": "shall not be less than eight per cent and ten per cent as on July 01, 2025",
+      "mustDo": "Keep approved securities at least 8%/10% of deposits",
+      "bearer": "entity",
+      "due": "as on July 01, 2025",
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not",
+        "not be",
+        "less than"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g134",
+      "chapter": "VI",
+      "para": "76",
+      "clause": "(2)",
+      "sentence": "maintain in India an account with a scheduled bank",
+      "mustDo": "Keep lien-free term deposits with scheduled bank",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "maintain"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g135",
+      "chapter": "VI",
+      "para": "76",
+      "clause": "(2)",
+      "sentence": "shall not be less than fourteen percent, and fifteen percent as on July 01, 2025",
+      "mustDo": "Keep combined liquid assets at least 14%/15%",
+      "bearer": "entity",
+      "due": "as on July 01, 2025",
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not",
+        "not be",
+        "less than"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g136",
+      "chapter": "VI",
+      "para": "76",
+      "clause": "(3)",
+      "sentence": "All other provisions of Section 29B of NHB Act shall mutatis mutandis be applicable",
+      "mustDo": "Comply with Section 29B of NHB Act",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g137",
+      "chapter": "VI",
+      "para": "77",
+      "clause": null,
+      "sentence": "HFC shall adopt the following procedure for valuation of approved securities on a daily basis",
+      "mustDo": "Value approved securities daily by prescribed procedure",
+      "bearer": "entity",
+      "due": "on a daily basis",
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g138",
+      "chapter": "VI",
+      "para": "77",
+      "clause": "(2)(i)(a)",
+      "sentence": "The HFC should value the unquoted Central Government securities on the basis of the prices/ Yield to Maturity (YTM) rates",
+      "mustDo": "Value unquoted G-secs on prescribed prices/YTM",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "should"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g139",
+      "chapter": "VI",
+      "para": "77",
+      "clause": "(2)(i)(b)",
+      "sentence": "Treasury Bills should be valued at carrying cost.",
+      "mustDo": "Value Treasury Bills at carrying cost",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "should"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g140",
+      "chapter": "VI",
+      "para": "77",
+      "clause": "(2)(ii)",
+      "sentence": "HFC should value the unquoted State Government securities on the basis of the prices/ Yield to Maturity (YTM) rates",
+      "mustDo": "Value unquoted State securities on prescribed prices/YTM",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "should"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g141",
+      "chapter": "VI",
+      "para": "77",
+      "clause": "(2)(iii)",
+      "sentence": "by marking it up by 25 basis points above the yields of the Central Government Securities of equivalent maturity",
+      "mustDo": "Mark up 25 bps over G-sec yields",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "above"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g142",
+      "chapter": "VI",
+      "para": "78",
+      "clause": null,
+      "sentence": "HFCs shall comply with the provisions of paragraph 17 of",
+      "mustDo": "Follow deposit quantum para 17",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "comply"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g143",
+      "chapter": "VI",
+      "para": "79",
+      "clause": null,
+      "sentence": "A housing finance company shall not have deposits inclusive of public deposits ... in excess of twelve times of its NOF.",
+      "mustDo": "Cap deposits at 12 times NOF",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not",
+        "in excess of"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g144",
+      "chapter": "VI",
+      "para": "79",
+      "clause": "Note",
+      "sentence": "shall be as at March 31st of the previous financial year based on the audited financial statements",
+      "mustDo": "Use previous March 31 audited NOF",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g145",
+      "chapter": "VI",
+      "para": "80",
+      "clause": "(1)",
+      "sentence": "not accept fresh deposit or open new deposit account",
+      "mustDo": "With excess deposits: no fresh deposits",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [
+        "HFC holding deposits in excess of the limit"
+      ],
+      "meaningWords": [
+        "not"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g146",
+      "chapter": "VI",
+      "para": "80",
+      "clause": "(2)",
+      "sentence": "not renew the existing deposit",
+      "mustDo": "With excess deposits: no renewals",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [
+        "HFC holding deposits in excess of the limit"
+      ],
+      "meaningWords": [
+        "not"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g147",
+      "chapter": "VI",
+      "para": "80",
+      "clause": "(3)",
+      "sentence": "reduce such excess deposit by repayment on maturity.",
+      "mustDo": "Reduce excess deposits by repaying on maturity",
+      "bearer": "entity",
+      "due": "on maturity",
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [],
+      "risk": "high"
+    },
+    {
+      "id": "g148",
+      "chapter": "VI",
+      "para": "81",
+      "clause": null,
+      "sentence": "HFCs shall comply with the provisions of paragraph 15 and 16 of",
+      "mustDo": "Follow deposit period paras 15-16",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "comply"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g149",
+      "chapter": "VI",
+      "para": "81",
+      "clause": "Proviso",
+      "sentence": "existing deposits with maturities above sixty months shall be repaid as per their existing repayment profile.",
+      "mustDo": "Repay existing 60-month-plus deposits per profile",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "above"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g150",
+      "chapter": "VI",
+      "para": "81",
+      "clause": "Explanation",
+      "sentence": "the period of such deposit shall be computed from the date of receipt of first instalment.",
+      "mustDo": "Count deposit period from first instalment",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g151",
+      "chapter": "VI",
+      "para": "82",
+      "clause": null,
+      "sentence": "HFCs shall comply with the provisions of paragraphs 19, 20 and 21 of",
+      "mustDo": "Follow deposit interest, brokerage, NRI paras 19-21",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g152",
+      "chapter": "VI",
+      "para": "83",
+      "clause": null,
+      "sentence": "paragraphs 24, 25 and 26 of",
+      "mustDo": "Follow overdue-deposit interest paras 24-26",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [],
+      "risk": "normal"
+    },
+    {
+      "id": "g153",
+      "chapter": "VI",
+      "para": "84",
+      "clause": null,
+      "sentence": "paragraph 23 of",
+      "mustDo": "Follow deposit renewal para 23",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [],
+      "risk": "normal"
+    },
+    {
+      "id": "g154",
+      "chapter": "VI",
+      "para": "85",
+      "clause": null,
+      "sentence": "paragraph 27 of",
+      "mustDo": "Follow joint deposits para 27",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [],
+      "risk": "normal"
+    },
+    {
+      "id": "g155",
+      "chapter": "VI",
+      "para": "86",
+      "clause": null,
+      "sentence": "the companies are required to acknowledge in writing to the depositor/s the filling of the relevant duly completed form",
+      "mustDo": "Acknowledge nomination forms in writing",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "records",
+      "conditions": [],
+      "meaningWords": [
+        "are required to"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g156",
+      "chapter": "VI",
+      "para": "87",
+      "clause": null,
+      "sentence": "shall strictly comply with the above provision of the Banking Companies (Nomination) Rules, 1985",
+      "mustDo": "Follow Banking Companies (Nomination) Rules, 1985",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "above",
+        "comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g157",
+      "chapter": "VI",
+      "para": "87",
+      "clause": null,
+      "sentence": "devise a proper system of acknowledging the receipt of duly completed form of nomination, cancellation and/or variation",
+      "mustDo": "Set up system to acknowledge nomination changes",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [],
+      "risk": "normal"
+    },
+    {
+      "id": "g158",
+      "chapter": "VI",
+      "para": "87",
+      "clause": null,
+      "sentence": "Such acknowledgement shall be given to all the customers irrespective of whether the same is demanded by the customers.",
+      "mustDo": "Give nomination acknowledgement to all customers",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "irrespective"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g159",
+      "chapter": "VI",
+      "para": "88",
+      "clause": null,
+      "sentence": "The HFC shall introduce the practice of recording on the face of the RD passbooks/ FDRs",
+      "mustDo": "Mark 'Nomination Registered' on passbooks/FDRs",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "records",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g160",
+      "chapter": "VI",
+      "para": "88",
+      "clause": null,
+      "sentence": "they shall also indicate the name of the Nominee in the RD passbook/ FDRs, in case the customer is agreeable to the same.",
+      "mustDo": "Show nominee name on passbook if customer agrees",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "records",
+      "conditions": [
+        "in case the customer is agreeable to the same"
+      ],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g161",
+      "chapter": "VI",
+      "para": "89",
+      "clause": null,
+      "sentence": "HFCs shall comply with the provisions of paragraph 28 of",
+      "mustDo": "Follow deposit application form para 28",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "disclosure",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g162",
+      "chapter": "VI",
+      "para": "89",
+      "clause": null,
+      "sentence": "The application form shall also contain the details as specified in paragraph 29(1) and 29(4) to 29(7)",
+      "mustDo": "Include paras 29(1), 29(4)-(7) details in form",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "disclosure",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g163",
+      "chapter": "VI",
+      "para": "89",
+      "clause": "(1)",
+      "sentence": "a statement to the effect that in case of any deficiency of the housing finance company in servicing its deposits,",
+      "mustDo": "State in form where to complain on deposit servicing",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "disclosure",
+      "conditions": [],
+      "meaningWords": [],
+      "risk": "normal"
+    },
+    {
+      "id": "g164",
+      "chapter": "VI",
+      "para": "89",
+      "clause": "(2)",
+      "sentence": "a statement to the effect that in case of non-repayment of the deposit or part thereof",
+      "mustDo": "State in form remedy for non-repayment",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "disclosure",
+      "conditions": [],
+      "meaningWords": [],
+      "risk": "normal"
+    },
+    {
+      "id": "g165",
+      "chapter": "VI",
+      "para": "89",
+      "clause": "(3)",
+      "sentence": "the form should solicit the details of the bank account of the depositor or depositor/s in case of deposits accepted in joint names.",
+      "mustDo": "Collect depositor bank account details in form",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "records",
+      "conditions": [],
+      "meaningWords": [
+        "should"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g166",
+      "chapter": "VI",
+      "para": "90",
+      "clause": null,
+      "sentence": "paragraph 31 to 34 of",
+      "mustDo": "Follow deposit advertisement paras 31-34",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "disclosure",
+      "conditions": [],
+      "meaningWords": [],
+      "risk": "normal"
+    },
+    {
+      "id": "g167",
+      "chapter": "VI",
+      "para": "91",
+      "clause": null,
+      "sentence": "paragraph 35 of",
+      "mustDo": "Follow deposit repayment para 35",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [],
+      "risk": "normal"
+    },
+    {
+      "id": "g168",
+      "chapter": "VI",
+      "para": "91",
+      "clause": "Note",
+      "sentence": "HFC shall repay the public deposit prematurely, with interest at the contracted rate up to the date of repayment.",
+      "mustDo": "Repay prematurely with contracted interest where required",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "up to"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g169",
+      "chapter": "VI",
+      "para": "92",
+      "clause": null,
+      "sentence": "paragraph 36 to 39 of",
+      "mustDo": "Follow paras 36-39 of deposit directions",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [],
+      "risk": "normal"
+    },
+    {
+      "id": "g170",
+      "chapter": "VI",
+      "para": "93",
+      "clause": null,
+      "sentence": "it shall pay interest at the following rate:",
+      "mustDo": "Pay premature-repayment interest per table",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g171",
+      "chapter": "VI",
+      "para": "93",
+      "clause": "Row 2",
+      "sentence": "The maximum interest payable shall be four per cent per annum for individual depositor",
+      "mustDo": "Cap 3-6 month premature interest at 4%",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [
+        "repayment after three months and before six months"
+      ],
+      "meaningWords": [
+        "shall",
+        "maximum"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g172",
+      "chapter": "VI",
+      "para": "93",
+      "clause": "Row 3",
+      "sentence": "The interest payable shall be one per cent lower than the interest rate applicable to a public deposit",
+      "mustDo": "Pay 1% below applicable rate after six months",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [
+        "repayment after six months"
+      ],
+      "meaningWords": [
+        "shall",
+        "lower"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g173",
+      "chapter": "VI",
+      "para": "94",
+      "clause": null,
+      "sentence": "paragraph 22 of",
+      "mustDo": "Follow deposit para 22",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [],
+      "risk": "normal"
+    },
+    {
+      "id": "g174",
+      "chapter": "VI",
+      "para": "94",
+      "clause": "Note",
+      "sentence": "the maturity amount shall be remitted to the designated bank account maintained in the name of the depositor/s.",
+      "mustDo": "Remit maturity amount to depositor's bank account",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g175",
+      "chapter": "VI",
+      "para": "95",
+      "clause": null,
+      "sentence": "paragraph 41 and 42 of",
+      "mustDo": "Follow deposit receipts paras 41-42",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "records",
+      "conditions": [],
+      "meaningWords": [],
+      "risk": "normal"
+    },
+    {
+      "id": "g176",
+      "chapter": "VI",
+      "para": "96",
+      "clause": null,
+      "sentence": "paragraph 43 to 45 of",
+      "mustDo": "Follow deposit register paras 43-45",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "records",
+      "conditions": [],
+      "meaningWords": [],
+      "risk": "normal"
+    },
+    {
+      "id": "g177",
+      "chapter": "VI",
+      "para": "97",
+      "clause": null,
+      "sentence": "HFCs shall comply with the provisions of paragraph 5 and 6 of the",
+      "mustDo": "Follow Branch Authorisation paras 5-6",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g178",
+      "chapter": "VI",
+      "para": "97",
+      "clause": "Explanation (a)",
+      "sentence": "shall not accept fresh deposits or renew existing deposits in these branches ... till the time the above criteria are fulfilled.",
+      "mustDo": "No fresh/renewed deposits at non-compliant branches",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [
+        "till the time the above criteria are fulfilled"
+      ],
+      "meaningWords": [
+        "shall not",
+        "above"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g179",
+      "chapter": "VI",
+      "para": "97",
+      "clause": "Explanation (b)",
+      "sentence": "they shall not conduct deposit-taking activity in any manner through these branches / agents",
+      "mustDo": "No deposit-taking through such branches/agents",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g180",
+      "chapter": "VI",
+      "para": "98",
+      "clause": null,
+      "sentence": "paragraphs 11 and 12 of",
+      "mustDo": "Follow branch closure paras 11-12",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [],
+      "risk": "normal"
+    },
+    {
+      "id": "g181",
+      "chapter": "VI",
+      "para": "99",
+      "clause": null,
+      "sentence": "paragraph 53 to 56 of",
+      "mustDo": "Follow safe custody of approved securities paras 53-56",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [],
+      "risk": "normal"
+    },
+    {
+      "id": "g182",
+      "chapter": "VI",
+      "para": "100",
+      "clause": null,
+      "sentence": "paragraph 57 of",
+      "mustDo": "Follow employees' security deposit para 57",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [],
+      "risk": "normal"
+    },
+    {
+      "id": "g183",
+      "chapter": "VI",
+      "para": "101",
+      "clause": null,
+      "sentence": "paragraph 61 of",
+      "mustDo": "Follow floating charge/deposit cover para 61",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [],
+      "risk": "normal"
+    },
+    {
+      "id": "g184",
+      "chapter": "VI",
+      "para": "102",
+      "clause": null,
+      "sentence": "paragraph 62 of",
+      "mustDo": "No loans/investments while deposits unpaid (para 62)",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [],
+      "risk": "high"
+    },
+    {
+      "id": "g185",
+      "chapter": "VI",
+      "para": "103",
+      "clause": null,
+      "sentence": "HFC shall comply with the provisions of paragraph 58 and 59 of",
+      "mustDo": "Follow Board report paras 58-59",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "disclosure",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g186",
+      "chapter": "VII",
+      "para": "104",
+      "clause": null,
+      "sentence": "HFCs shall comply with the provisions of paragraph 6 except 6(4) of",
+      "mustDo": "Follow acquisition/control para 6 (except 6(4))",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "board_approval",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g187",
+      "chapter": "VII",
+      "para": "105",
+      "clause": null,
+      "sentence": "HFCs shall comply with the provisions of paragraph 10 of",
+      "mustDo": "Follow Governance Directions para 10",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g188",
+      "chapter": "VII",
+      "para": "106",
+      "clause": null,
+      "sentence": "HFCs shall comply with the provisions of paragraph 7 of",
+      "mustDo": "Follow prior-approval application rules for control change",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "board_approval",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g189",
+      "chapter": "VII",
+      "para": "107",
+      "clause": null,
+      "sentence": "HFCs shall comply with the provisions of paragraph 8 to 10 of",
+      "mustDo": "Give prior public notice per paras 8-10",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "disclosure",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g190",
+      "chapter": "VII",
+      "para": "108",
+      "clause": null,
+      "sentence": "HFCs shall comply with the second proviso of paragraph 6 of",
+      "mustDo": "Follow public-deposit permission proviso on control change",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g191",
+      "chapter": "VII",
+      "para": "109",
+      "clause": null,
+      "sentence": "HFCs shall comply with the provisions of paragraphs 11 to 13 of",
+      "mustDo": "Follow FATF non-compliant investment paras 11-13",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g192",
+      "chapter": "VIII",
+      "para": "110",
+      "clause": null,
+      "sentence": "HFCs shall comply with the provisions of paragraph 8 of",
+      "mustDo": "Follow board experience rules (para 8)",
+      "bearer": "board",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g193",
+      "chapter": "VIII",
+      "para": "111",
+      "clause": null,
+      "sentence": "HFCs shall comply with the provisions of paragraph 17 of",
+      "mustDo": "Follow Audit Committee rules (para 17)",
+      "bearer": "committee",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g194",
+      "chapter": "VIII",
+      "para": "111",
+      "clause": "Note",
+      "sentence": "The Information System Audit as prescribed shall be carried out separately through a Certified Information System Auditor",
+      "mustDo": "Get IS audit by a CISA separately",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g195",
+      "chapter": "VIII",
+      "para": "112",
+      "clause": null,
+      "sentence": "HFCs shall comply with the provisions of paragraph 18 of",
+      "mustDo": "Follow NRC rules (para 18)",
+      "bearer": "committee",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g196",
+      "chapter": "VIII",
+      "para": "112",
+      "clause": "Note",
+      "sentence": "The Nomination and Remuneration Committee shall ensure that there is no conflict of interest in appointment of directors",
+      "mustDo": "NRC ensures no conflict in director appointments",
+      "bearer": "committee",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "ensure",
+        "no"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g197",
+      "chapter": "VIII",
+      "para": "113",
+      "clause": null,
+      "sentence": "HFCs shall comply with the provisions of paragraph 9 of",
+      "mustDo": "Follow Risk Management Committee rules (para 9)",
+      "bearer": "committee",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g198",
+      "chapter": "VIII",
+      "para": "114",
+      "clause": null,
+      "sentence": "HFCs shall comply with the provisions of paragraph 19 to 24 of",
+      "mustDo": "Follow CRO appointment rules (paras 19-24)",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g199",
+      "chapter": "VIII",
+      "para": "115",
+      "clause": null,
+      "sentence": "HFCs shall comply with the provisions of paragraph 12 to 14 of",
+      "mustDo": "Follow fit and proper criteria (paras 12-14)",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g200",
+      "chapter": "VIII",
+      "para": "116",
+      "clause": null,
+      "sentence": "HFCs shall comply with the provisions of paragraph 26 of",
+      "mustDo": "Follow KMP rules (para 26)",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g201",
+      "chapter": "VIII",
+      "para": "117",
+      "clause": null,
+      "sentence": "HFC shall comply with the provisions of paragraph 27 and 28 of",
+      "mustDo": "Follow Governance paras 27-28",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g202",
+      "chapter": "VIII",
+      "para": "118",
+      "clause": null,
+      "sentence": "HFC shall comply with the provisions of paragraph 29 to 37 of",
+      "mustDo": "Follow Governance paras 29-37",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g203",
+      "chapter": "VIII",
+      "para": "119",
+      "clause": null,
+      "sentence": "HFCs shall comply with the provisions of paragraph 15 of",
+      "mustDo": "Follow Governance para 15",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g204",
+      "chapter": "VIII",
+      "para": "120",
+      "clause": null,
+      "sentence": "HFCs shall comply with disclosure requirements prescribed in",
+      "mustDo": "Follow financial statement disclosure requirements",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "disclosure",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g205",
+      "chapter": "VIII",
+      "para": "121",
+      "clause": null,
+      "sentence": "HFCs shall comply with the provisions of paragraph 8 of",
+      "mustDo": "Follow auditor appointment/rotation para 8",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g206",
+      "chapter": "VIII",
+      "para": "121",
+      "clause": "Note (1)",
+      "sentence": "The prescribed reporting shall be done to the Supervisor of HFCs i.e., NHB.",
+      "mustDo": "Send prescribed auditor reporting to NHB",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "return",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g207",
+      "chapter": "VIII",
+      "para": "121",
+      "clause": "Note (2)",
+      "sentence": "All non-deposit taking HFCs with asset size below \"₹1,000 crore\" shall rotate the partner/s",
+      "mustDo": "Rotate audit partner every three years (small HFCs)",
+      "bearer": "entity",
+      "due": "every three years",
+      "dutyType": "process",
+      "conditions": [
+        "non-deposit taking HFCs with asset size below ₹1,000 crore"
+      ],
+      "meaningWords": [
+        "shall",
+        "below"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g208",
+      "chapter": "VIII",
+      "para": "121",
+      "clause": "Note (2)",
+      "sentence": "The HFC shall incorporate appropriate terms in the letter of appointment of the firm of auditors and ensure its compliance.",
+      "mustDo": "Put rotation terms in auditor appointment letter",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "records",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "ensure"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g209",
+      "chapter": "VIII",
+      "para": "122",
+      "clause": null,
+      "sentence": "HFC shall comply with the provisions of paragraph 40 of",
+      "mustDo": "Follow Governance para 40",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g210",
+      "chapter": "X",
+      "para": "129",
+      "clause": "Note",
+      "sentence": "the HFC must meticulously follow regulatory instructions on outsourcing of financial services and IT services.",
+      "mustDo": "Follow outsourcing instructions for financial and IT services",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "must"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g211",
+      "chapter": "X",
+      "para": "130",
+      "clause": null,
+      "sentence": "HFCs shall comply with the provisions of paragraphs 10 to 12 of",
+      "mustDo": "Follow loan application rules paras 10-12",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g212",
+      "chapter": "X",
+      "para": "131",
+      "clause": null,
+      "sentence": "The HFC shall transparently disclose to the borrower all the following information:",
+      "mustDo": "Disclose fees, refunds, prepayment, penal, conversion, reset terms",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "disclosure",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g213",
+      "chapter": "X",
+      "para": "132",
+      "clause": null,
+      "sentence": "the HFC must disclose 'all in cost' inclusive of all charges involved in processing/ sanctioning of loan application",
+      "mustDo": "Disclose all-in cost of loan processing",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "disclosure",
+      "conditions": [],
+      "meaningWords": [
+        "must",
+        "all"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g214",
+      "chapter": "X",
+      "para": "132",
+      "clause": null,
+      "sentence": "It should also be ensured that such charges/ fees are non-discriminatory.",
+      "mustDo": "Keep loan charges non-discriminatory",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "should"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g215",
+      "chapter": "X",
+      "para": "133",
+      "clause": null,
+      "sentence": "In case it needs any additional information, the customer should be told immediately that he would be contacted again.",
+      "mustDo": "Tell customer immediately if more information needed",
+      "bearer": "entity",
+      "due": "immediately",
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "should",
+        "immediately"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g216",
+      "chapter": "X",
+      "para": "134",
+      "clause": null,
+      "sentence": "HFCs shall comply with the provisions of paragraphs 13 and 14 of",
+      "mustDo": "Follow loan appraisal paras 13-14",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g217",
+      "chapter": "X",
+      "para": "135",
+      "clause": null,
+      "sentence": "If the HFC cannot provide the loan to the customer, it shall communicate in writing the reason(s) for rejection.",
+      "mustDo": "Give written reasons for loan rejection",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "disclosure",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "cannot"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g218",
+      "chapter": "X",
+      "para": "136",
+      "clause": null,
+      "sentence": "Disbursement should be made in accordance with the disbursement schedule given in the Loan Agreement/ Sanction Letter.",
+      "mustDo": "Disburse per loan agreement schedule",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "should"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g219",
+      "chapter": "X",
+      "para": "137",
+      "clause": null,
+      "sentence": "HFCs shall give notice to the borrower of any change in the terms and conditions as prescribed under paragraph 15 of",
+      "mustDo": "Notify borrower of changes in terms",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "disclosure",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g220",
+      "chapter": "X",
+      "para": "138",
+      "clause": null,
+      "sentence": "HFCs shall also comply with the provisions of paragraphs 16 and 17 of",
+      "mustDo": "Follow paras 16-17 on disbursal and changes",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g221",
+      "chapter": "X",
+      "para": "139",
+      "clause": null,
+      "sentence": "The Board of Directors of HFCs should lay down the appropriate grievance redressal mechanism within the organization",
+      "mustDo": "Board lays down grievance redressal mechanism",
+      "bearer": "board",
+      "due": null,
+      "dutyType": "policy",
+      "conditions": [],
+      "meaningWords": [
+        "should",
+        "within"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g222",
+      "chapter": "X",
+      "para": "139",
+      "clause": null,
+      "sentence": "are heard and disposed of at least at the next higher level.",
+      "mustDo": "Hear grievances at least one level higher",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "at least",
+        "higher"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g223",
+      "chapter": "X",
+      "para": "140",
+      "clause": null,
+      "sentence": "The Board of Directors of each HFC should provide for periodical review of the compliance of the Fair Practices Code",
+      "mustDo": "Board provides periodic review of Fair Practices Code",
+      "bearer": "board",
+      "due": "periodical",
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "should"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g224",
+      "chapter": "X",
+      "para": "141",
+      "clause": null,
+      "sentence": "The HFC shall have a system and a procedure for receiving, registering and disposing of complaints ... in each of its offices",
+      "mustDo": "Have complaint handling system in each office",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g225",
+      "chapter": "X",
+      "para": "142",
+      "clause": null,
+      "sentence": "the HFC shall endeavour to send him/ her an acknowledgement/ response within a week.",
+      "mustDo": "Acknowledge complaints within a week",
+      "bearer": "entity",
+      "due": "within a week",
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "within"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g226",
+      "chapter": "X",
+      "para": "142",
+      "clause": null,
+      "sentence": "The acknowledgement should contain the name & designation of the official who will deal with the grievance.",
+      "mustDo": "Name handling official in acknowledgement",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "disclosure",
+      "conditions": [],
+      "meaningWords": [
+        "should"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g227",
+      "chapter": "X",
+      "para": "142",
+      "clause": null,
+      "sentence": "the customer shall be provided with a complaint reference number ... within a reasonable period of time",
+      "mustDo": "Give complaint reference number",
+      "bearer": "entity",
+      "due": "within a reasonable period of time",
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "within"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g228",
+      "chapter": "X",
+      "para": "143",
+      "clause": null,
+      "sentence": "the HFC shall send the customer its final response or explain why it needs more time to respond ... within six weeks of receipt of a complaint",
+      "mustDo": "Final complaint response within six weeks",
+      "bearer": "entity",
+      "due": "within six weeks of receipt of a complaint",
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "within"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g229",
+      "chapter": "X",
+      "para": "143",
+      "clause": null,
+      "sentence": "he/ she should be informed how to take his/ her complaint further",
+      "mustDo": "Tell customer how to escalate complaint",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "disclosure",
+      "conditions": [],
+      "meaningWords": [
+        "should"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g230",
+      "chapter": "X",
+      "para": "144",
+      "clause": null,
+      "sentence": "The HFC shall publicise its grievance redressal procedure ... ensure specifically that it is made available on its website.",
+      "mustDo": "Publish grievance procedure on website",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "disclosure",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "ensure"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g231",
+      "chapter": "X",
+      "para": "144",
+      "clause": null,
+      "sentence": "The HFC shall clearly display in all its offices/ branches and on the website ... within a period of one month",
+      "mustDo": "Display escalation details in offices and website",
+      "bearer": "entity",
+      "due": "within a period of one month",
+      "dutyType": "disclosure",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "within"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g232",
+      "chapter": "X",
+      "para": "145",
+      "clause": null,
+      "sentence": "HFCs shall comply with the provisions of paragraph 21 of",
+      "mustDo": "Follow para 21 (fair practices)",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g233",
+      "chapter": "X",
+      "para": "146",
+      "clause": null,
+      "sentence": "HFCs shall comply with the provisions of paragraphs 22 to 24 of",
+      "mustDo": "Follow paras 22-24 (fair practices)",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g234",
+      "chapter": "X",
+      "para": "147",
+      "clause": null,
+      "sentence": "Instalments collected from borrowers should clearly indicate the bifurcation between interest and principal.",
+      "mustDo": "Show interest/principal split for instalments",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "disclosure",
+      "conditions": [],
+      "meaningWords": [
+        "should"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g235",
+      "chapter": "X",
+      "para": "148",
+      "clause": null,
+      "sentence": "HFCs shall comply with the provisions of paragraph 25 of",
+      "mustDo": "Follow para 25 (fair practices)",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g236",
+      "chapter": "X",
+      "para": "149",
+      "clause": null,
+      "sentence": "HFCs shall lay out appropriate internal principles and procedures in determining interest rates",
+      "mustDo": "Lay down interest-rate setting principles",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "policy",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g237",
+      "chapter": "X",
+      "para": "149",
+      "clause": null,
+      "sentence": "HFCs shall also put in place an internal mechanism to monitor the process",
+      "mustDo": "Monitor interest-rate setting process",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g238",
+      "chapter": "X",
+      "para": "150",
+      "clause": null,
+      "sentence": "The HFC shall ensure that all advertising and promotional material is clear, and factual.",
+      "mustDo": "Keep ads clear and factual",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "ensure"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g239",
+      "chapter": "X",
+      "para": "151",
+      "clause": null,
+      "sentence": "the HFC shall also indicate whether other fees and charges will apply",
+      "mustDo": "State in ads whether other charges apply",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "disclosure",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g240",
+      "chapter": "X",
+      "para": "152",
+      "clause": null,
+      "sentence": "The HFC shall provide information on interest rates, common fees and charges",
+      "mustDo": "Provide information on rates and common charges",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "disclosure",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g241",
+      "chapter": "X",
+      "para": "153",
+      "clause": null,
+      "sentence": "the HFC shall require that such third parties handle customer's personal information ... with the same degree of confidentiality and security as the HFC would.",
+      "mustDo": "Require third parties to protect customer data",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g242",
+      "chapter": "X",
+      "para": "154",
+      "clause": null,
+      "sentence": "shall be conveyed to customers only if they have given their consent to receive such information/ service",
+      "mustDo": "Market other products only with customer consent",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "only"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g243",
+      "chapter": "X",
+      "para": "155",
+      "clause": null,
+      "sentence": "The HFC shall prescribe a code of conduct for its Direct Selling Agencies (DSAs) / Direct Marketing Agents (DMAs)",
+      "mustDo": "Prescribe DSA/DMA code of conduct",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "policy",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g244",
+      "chapter": "X",
+      "para": "155",
+      "clause": null,
+      "sentence": "require them to identify themselves when they approach the customer for selling products personally or through phone.",
+      "mustDo": "Require DSAs/DMAs to identify themselves",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [],
+      "risk": "normal"
+    },
+    {
+      "id": "g245",
+      "chapter": "X",
+      "para": "156",
+      "clause": null,
+      "sentence": "The HFC shall adopt the following Model Code of Conducts for DSAs/ DMAs:",
+      "mustDo": "Adopt Model Code of Conduct for DSAs/DMAs",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "policy",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    }
+  ],
+  "notDuties": [
+    {
+      "chapter": "I",
+      "para": "1",
+      "sentence": "These directions shall be called the Reserve Bank of India (Housing Finance Companies) Directions, 2025.",
+      "reason": "short title"
+    },
+    {
+      "chapter": "I",
+      "para": "2",
+      "sentence": "These directions shall come into effect on the day they are placed on the website of the Reserve Bank.",
+      "reason": "commencement"
+    },
+    {
+      "chapter": "I",
+      "para": "3",
+      "sentence": "These Directions, except directions contained in Chapter IX, shall be applicable to Housing Finance Companies",
+      "reason": "applicability"
+    },
+    {
+      "chapter": "I",
+      "para": "4",
+      "sentence": "The Directions contained in Chapter IX shall be applicable to auditors of HFCs.",
+      "reason": "applicability to auditors"
+    },
+    {
+      "chapter": "I",
+      "para": "5",
+      "sentence": "may be read as 29A, 29B and 29C of NHB Act,1987 respectively",
+      "reason": "interpretation"
+    },
+    {
+      "chapter": "I",
+      "para": "6",
+      "sentence": "HFCs may make use of the 'Guidance Note on Operational Risk Management and Operational Resilience'.",
+      "reason": "permission"
+    },
+    {
+      "chapter": "I",
+      "para": "7",
+      "sentence": "The Reserve Bank may, if it considers it necessary for avoiding any hardship",
+      "reason": "RBI's own power"
+    },
+    {
+      "chapter": "I",
+      "para": "9",
+      "sentence": "An HFC shall be included in Middle Layer or the Upper Layer (and not in the Base layer)",
+      "reason": "categorisation (RBI's classification, not an action)"
+    },
+    {
+      "chapter": "I",
+      "para": "10",
+      "sentence": "If, an investee company is a loss-making company, the earning value will be taken at zero.",
+      "reason": "definition"
+    },
+    {
+      "chapter": "I",
+      "para": "10",
+      "sentence": "The company will be treated as an NBFC if its financial assets are more than 50 per cent",
+      "reason": "definition (principal business criteria)"
+    },
+    {
+      "chapter": "I",
+      "para": "10",
+      "sentence": "shall not be required to deduct a Right-of-Use (ROU) asset",
+      "reason": "exemption"
+    },
+    {
+      "chapter": "I",
+      "para": "11",
+      "sentence": "shall have the same meaning as assigned to them therein",
+      "reason": "interpretation"
+    },
+    {
+      "chapter": "I",
+      "para": "12",
+      "sentence": "such question shall be decided by the RBI in consultation with the Central Government",
+      "reason": "RBI's own power"
+    },
+    {
+      "chapter": "I",
+      "para": "13",
+      "sentence": "such question shall be decided by the RBI, having regard to the principal business of the company",
+      "reason": "RBI's own power"
+    },
+    {
+      "chapter": "II",
+      "para": "16",
+      "sentence": "the Reserve Bank hereby specifies ₹20 crore as the minimum net owned funds required",
+      "reason": "RBI specification (the duty is to hold it; see para 16 duties)"
+    },
+    {
+      "chapter": "II",
+      "para": "16",
+      "sentence": "registration for such HFCs shall be liable to be cancelled",
+      "reason": "RBI's own power"
+    },
+    {
+      "chapter": "II",
+      "para": "16",
+      "sentence": "may continue to carry on the business of housing finance, if such company achieves net owned fund of ₹15 crore by March 31, 2022",
+      "reason": "transitional permission (past date)"
+    },
+    {
+      "chapter": "IV",
+      "para": "32",
+      "sentence": "will not render the account to be classified as re-negotiated or rescheduled account",
+      "reason": "clarification"
+    },
+    {
+      "chapter": "IV",
+      "para": "34",
+      "sentence": "does not debar the Reserve Bank, NHB or the auditors",
+      "reason": "RBI/NHB/auditor power"
+    },
+    {
+      "chapter": "IV",
+      "para": "37",
+      "sentence": "'Default' means non-payment of debt (as defined under the IBC)",
+      "reason": "definition"
+    },
+    {
+      "chapter": "IV",
+      "para": "38",
+      "sentence": "shall be exempt from this instruction",
+      "reason": "exemption"
+    },
+    {
+      "chapter": "IV",
+      "para": "48",
+      "sentence": "Standard assets (not applicable to HFCs in Upper Layer.)",
+      "reason": "exemption for Upper Layer"
+    },
+    {
+      "chapter": "IV",
+      "para": "48",
+      "sentence": "no provision need be made towards the portion of housing loan guaranteed by CRGFTLIH",
+      "reason": "exemption"
+    },
+    {
+      "chapter": "IV",
+      "para": "48",
+      "sentence": "Loans for third dwelling unit onwards to an individual will also be treated as CRE exposure.",
+      "reason": "classification"
+    },
+    {
+      "chapter": "V",
+      "para": "58",
+      "sentence": "HFC may add stamp duty, registration and other documentation charges",
+      "reason": "permission (EWS/LIG up to ₹10 lakh)"
+    },
+    {
+      "chapter": "V",
+      "para": "59",
+      "sentence": "the proviso of above-mentioned paragraph 13 is not applicable for HFCs.",
+      "reason": "exemption"
+    },
+    {
+      "chapter": "V",
+      "para": "59",
+      "sentence": "The infusion of capital, after such published balance sheet date may be taken into account",
+      "reason": "permission"
+    },
+    {
+      "chapter": "V",
+      "para": "60",
+      "sentence": "HFC may undertake exposure either to the group company engaged in real estate business",
+      "reason": "permission"
+    },
+    {
+      "chapter": "V",
+      "para": "65",
+      "sentence": "within such a period as may be extended by the NHB",
+      "reason": "NHB's power"
+    },
+    {
+      "chapter": "V",
+      "para": "68",
+      "sentence": "Infusion of capital through equity shares after the published balance sheet date, may also be taken into account",
+      "reason": "permission"
+    },
+    {
+      "chapter": "V",
+      "para": "69",
+      "sentence": "specifically permitted, in writing, by the Reserve Bank",
+      "reason": "RBI exemption"
+    },
+    {
+      "chapter": "V",
+      "para": "70",
+      "sentence": "Investment of an HFC in its own subsidiaries, joint ventures",
+      "reason": "exclusion list"
+    },
+    {
+      "chapter": "VI",
+      "para": "78",
+      "sentence": "the existing excess deposits will be allowed to run off till maturity.",
+      "reason": "transitional permission"
+    },
+    {
+      "chapter": "VI",
+      "para": "79",
+      "sentence": "Infusion of capital after such balance sheet date may, however, be reckoned for determining the limits",
+      "reason": "permission"
+    },
+    {
+      "chapter": "VI",
+      "para": "86",
+      "sentence": "Nomination in favor of one person can be made by the depositor/s",
+      "reason": "depositor's right"
+    },
+    {
+      "chapter": "VI",
+      "para": "101",
+      "sentence": "Section 45-IB of the RBI Act may be read as Section 29B of NHB Act for HFCs.",
+      "reason": "interpretation"
+    },
+    {
+      "chapter": "VI",
+      "para": "102",
+      "sentence": "Section 45QA (1) of the RBI Act may be read as Section 36A(1) of NHB Act for HFCs.",
+      "reason": "interpretation"
+    },
+    {
+      "chapter": "VIII",
+      "para": "121",
+      "sentence": "shall be eligible for conducting the audit of the HFC after an interval of three years",
+      "reason": "permission"
+    },
+    {
+      "chapter": "IX",
+      "para": "123",
+      "sentence": "the auditor shall also make a separate report to the Board of Directors of the Company",
+      "reason": "auditor's duty (Chapter IX applies to auditors)"
+    },
+    {
+      "chapter": "IX",
+      "para": "124",
+      "sentence": "The auditor's report on the accounts of a housing finance company shall include a statement on the following matters",
+      "reason": "auditor's duty"
+    },
+    {
+      "chapter": "IX",
+      "para": "125",
+      "sentence": "the auditor shall include a statement on the following matters",
+      "reason": "auditor's duty"
+    },
+    {
+      "chapter": "IX",
+      "para": "126",
+      "sentence": "the auditor's report shall also state the reasons for such unfavourable or qualified statement",
+      "reason": "auditor's duty"
+    },
+    {
+      "chapter": "IX",
+      "para": "127",
+      "sentence": "It shall be the obligation of the auditor to make a report containing the details",
+      "reason": "auditor's duty"
+    },
+    {
+      "chapter": "IX",
+      "para": "128",
+      "sentence": "The duty of the auditor under paragraph 127 shall be to report only the contraventions",
+      "reason": "limits auditor's duty"
+    },
+    {
+      "chapter": "X",
+      "para": "129",
+      "sentence": "This Code shall apply to all the products and services",
+      "reason": "scope"
+    },
+    {
+      "chapter": "X",
+      "para": "137",
+      "sentence": "he/ she may within 60 days and without notice close his/ her account",
+      "reason": "borrower's right"
+    },
+    {
+      "chapter": "X",
+      "para": "140",
+      "sentence": "A consolidated report of such reviews may be submitted to the Board at regular intervals",
+      "reason": "permissive"
+    },
+    {
+      "chapter": "X",
+      "para": "154",
+      "sentence": "may, from time to time, communicate to customers various features of its products",
+      "reason": "permission"
+    },
+    {
+      "chapter": "X",
+      "para": "156",
+      "sentence": "Model Code of Conduct for DSAs / DMAs is a code of conduct for adoption by HFCs",
+      "reason": "definition"
+    }
+  ],
+  "notes": "Page shows 'Updated as on October 01, 2026'. Paras 116-122 are placed in Chapter VIII (Corporate Governance, sections F-K follow section E at para 115); the chapter heading was not visible in that fetch window. Para 115 was split across the two fetch windows; its text was joined as 'HFCs shall comply with the provisions of paragraph 12 to 14 of'. Chapter IX (paras 123-128) binds auditors (para 4), so it is listed under notDuties. Borderline items kept as duties: para 9 is listed as notDuty (categorisation); para 16 'shall not be eligible to hold the CoR' kept as a prohibition though it reads as a consequence; para 52 'are advised to' display penalties (advisory, marked high risk as penalty-linked); para 74(3) is the broker's contract-note duty the HFC must ensure; para 48 standard-asset provisions do not apply to Upper Layer HFCs. Many 'should' sentences come from older NHB-era text and are counted as duties per the guide. meaningWords is empty for 31 duties whose captured fragment holds no directional word (the 'shall' sits in the lead-in or in text the fetch tool cut)."
+}

@@ -95,6 +95,17 @@ public final class DueRuleParser {
         return rule.withSource(trim(text, 300), firstPara(para), trim(reference, 60));
     }
 
+    /**
+     * True when the due wording alone gives a rule (anything but undated), without help from the title or plain line:
+     * the "due rule read" check. Blank wording is nothing to read, so true.
+     */
+    public static boolean readsDueText(String dueText) {
+        String text = clean(dueText);
+        if (text == null || text.isBlank()) return true;
+        DueRule rule = first(DUE_TEXT_RULES, new Context(text, null));
+        return rule != null && !rule.undatedKind();
+    }
+
     /** A fixed deadline someone set: the rule for an obligation with a due date and no wording. */
     public static DueRule fixed(LocalDate on, String dueText, String para) {
         return DueRule.fixed(on).withSource(trim(clean(dueText), 300), firstPara(para), null);

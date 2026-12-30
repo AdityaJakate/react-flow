@@ -42,6 +42,15 @@ public class AiProperties {
     /** Documents whose text is longer than this many characters are skipped and marked "Too long". */
     private int maxInputChars = 1_200_000;
     private long maxOutputTokens = 16000;
+    /**
+     * Most AI tokens (in and out, every AI run on record) in one calendar month, India time. 0 means no limit. When the
+     * month's runs reach it, the simplify job stops before sending the next document.
+     */
+    private long monthlyTokenBudget = 0;
+    /** How many duties one run of the AI checker asks about at most; the next run carries on. */
+    private int checkMaxDuties = 200;
+    /** A document with more than one chapter, or longer than this many characters, is read one chapter per call ({@link ChapterReading}). */
+    private int chunkChars = ChapterReading.DEFAULT_CHUNK_CHARS;
     /** Empty means the first provider with a key, Claude first. Otherwise claude or a name from the list below. */
     private String provider = "";
     /** Every provider other than Claude, in the order they are tried. */
@@ -67,6 +76,12 @@ public class AiProperties {
     public void setMaxInputChars(int v) { maxInputChars = v; }
     public long getMaxOutputTokens() { return maxOutputTokens; }
     public void setMaxOutputTokens(long v) { maxOutputTokens = v; }
+    public int getChunkChars() { return chunkChars; }
+    public void setChunkChars(int v) { chunkChars = Math.max(1000, v); }
+    public int getCheckMaxDuties() { return checkMaxDuties; }
+    public void setCheckMaxDuties(int v) { checkMaxDuties = Math.max(1, v); }
+    public long getMonthlyTokenBudget() { return monthlyTokenBudget; }
+    public void setMonthlyTokenBudget(long v) { monthlyTokenBudget = Math.max(0, v); }
     public String getProvider() { return provider; }
     public void setProvider(String v) { provider = v == null ? "" : v; }
     public List<Provider> getProviders() { return providers; }

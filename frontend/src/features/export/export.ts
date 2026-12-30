@@ -13,21 +13,27 @@ export const EXPORTS: Record<ExportKind, { label: string; sub: string; path: str
     done: 'Calendar file downloaded', name: 'rbi-simplify-dates', ext: 'ics' },
 };
 
-export type ExportSettings = { profile?: Profile; scope: Scope; includeUncheckedAi: boolean };
+export type ExportSettings = { profile?: Profile; scope: Scope };
 
-/** The download address for the page's settings. "All" sends no answers, as the register does. */
-export function exportPath(kind: ExportKind, { profile, scope, includeUncheckedAi }: ExportSettings): string {
+/** What the menu says about what the files leave out. The server leaves them out whatever is asked. */
+export const EXPORT_GATING_LINE = 'AI drafts are left out. Dated returns, prohibitions and board approvals reach the calendar only once an editor has checked them.';
+
+/**
+ * The download address for the page's settings. "All" sends no answers, as the register does. AI drafts never go in:
+ * includeUncheckedAi=false still goes along, for servers from before that was the rule.
+ */
+export function exportPath(kind: ExportKind, { profile, scope }: ExportSettings): string {
   const mine = scope === 'mine' && !!profile?.entityType;
-  const parts = [mine ? profileParam(profile) : '', `scope=${mine ? 'mine' : 'all'}`, `includeUncheckedAi=${includeUncheckedAi}`];
+  const parts = [mine ? profileParam(profile) : '', `scope=${mine ? 'mine' : 'all'}`, 'includeUncheckedAi=false'];
   return `${EXPORTS[kind].path}?${parts.filter(Boolean).join('&')}`;
 }
 
 /** The name to save under when the server gives none: "rbi-simplify-register-2026-12-26.csv". */
 export const exportFilename = (kind: ExportKind, today = new Date()) => `${EXPORTS[kind].name}-${isoDay(today)}.${EXPORTS[kind].ext}`;
 
-/** How many register rows the file would hold: unchecked AI duties count only when they go in. */
-export function exportRowCount(obligations: Pick<Obligation, 'sourceTag'>[], includeUncheckedAi: boolean): number {
-  return includeUncheckedAi ? obligations.length : obligations.filter((o) => !isAiUnchecked(o)).length;
+/** How many register rows the file would hold: AI drafts never go in. */
+export function exportRowCount(obligations: Pick<Obligation, 'sourceTag'>[]): number {
+  return obligations.filter((o) => !isAiUnchecked(o)).length;
 }
 
 export function exportErrorText(error: unknown): string {

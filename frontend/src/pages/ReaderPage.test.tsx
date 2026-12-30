@@ -70,9 +70,12 @@ it('says why the duties of an ended document are not in the register, and tags e
   expect(within(card).getByText('Ongoing')).toBeInTheDocument();
   const ai = screen.getByRole('heading', { name: /Report frauds/ }).closest('section')!;
   expect(ai).toHaveClass('is-ai-unchecked');
-  expect(within(ai).getByText('AI, not checked')).toBeInTheDocument();
+  expect(within(ai).getByText('AI draft · not checked')).toBeInTheDocument();
   expect(within(ai).getByText('Within 14 days of classification')).toBeInTheDocument();
-  expect(within(ai).queryByText(/RBI's text/)).not.toBeInTheDocument();
+  expect(within(ai).queryByText(/RBI's text, para/)).not.toBeInTheDocument();
+  // Every duty card ends with the reading-aid line.
+  expect(within(card).getByText("RBI's text prevails. Reading aid, not legal advice.")).toBeInTheDocument();
+  expect(within(ai).getByText("RBI's text prevails. Reading aid, not legal advice.")).toBeInTheDocument();
   expect(screen.queryByText('AI', { selector: '.badge-blue' })).not.toBeInTheDocument();
 });
 
@@ -233,7 +236,44 @@ it('says who each duty covers and lets a reader report an error on it', async ()
   expect(within(editor).getByText('Who it covers: set by an editor')).toBeInTheDocument();
   const inherited = screen.getByRole('heading', { name: 'Inherited duty' }).closest('section')!;
   expect(within(inherited).getByText('Who it covers: inherited from the document')).toBeInTheDocument();
-  fireEvent.click(within(inherited).getByRole('button', { name: /Report an error/ }));
+  fireEvent.click(within(inherited).getByRole('button', { name: 'Looks wrong' }));
   expect(within(inherited).getByText('About: Inherited duty')).toBeInTheDocument();
-  expect(within(inherited).getByLabelText("What's wrong")).toHaveFocus();
+  expect(within(inherited).getByRole('radio', { name: 'The date or deadline' })).toHaveFocus();
+});
+
+it('shows a duty that passed the automatic checks with its clause address', async () => {
+  open(detail({
+    obligations: [obligation({ code: 'o3', title: 'Report frauds', para: '2', address: 'Ch IV, 2(1)(b)', source: 'ai', sourceTag: { kind: 'AUTO_CHECKED' },
+      quote: 'Every NBFC shall report frauds.', quoteTag: 'RBI_TEXT' })],
+  }), '/documents/md-1?tab=obligations');
+  const card = (await screen.findByRole('heading', { name: /Report frauds/ })).closest('section')!;
+  expect(within(card).getByText('Passed automatic checks · not read by a person')).toHaveClass('badge-green');
+  expect(within(card).getByText('Ch IV, 2(1)(b)')).toBeInTheDocument();
+  expect(within(card).queryByText('Para 2')).not.toBeInTheDocument();
+  // RBI's sentence names the chapter too, as paragraph numbers can repeat across chapters.
+  expect(within(card).getByRole('heading', { name: "RBI's text, Ch IV, 2(1)(b) RBI text" })).toBeInTheDocument();
+  // Not an AI draft: it isn't hidden or marked as one.
+  expect(card).not.toHaveClass('is-ai-unchecked');
+});
+
+it("shows the duty card's Who, By when, condition and three dates, with Looks wrong at its foot", async () => {
+  open(detail({ obligations: [obligation({
+    code: 'd', title: 'Report a fraud', bearer: 'entity', functions: ['board'], issuedOn: '2024-07-15', inForceFrom: '2024-07-15', firstDueOn: '2030-01-14',
+    quote: 'shall report within 14 days, provided that the Board is told of large ones.', quoteTag: 'RBI_TEXT',
+  })] }), '/documents/md-1?tab=obligations');
+  const card = (await screen.findByRole('heading', { name: 'Report a fraud' })).closest('section')!;
+  expect(within(card).getByText('The entity: Board')).toBeInTheDocument();
+  expect(within(card).getByText('By when')).toBeInTheDocument();
+  expect(within(card).getByText('provided that the Board is told of large ones')).toBeInTheDocument();
+  expect(within(within(card).getByRole('list', { name: 'Dates' })).getAllByRole('listitem').map((li) => li.textContent))
+    .toEqual(['Issued 15 Jul 2024', 'In force from 15 Jul 2024', 'First due 14 Jan 2030']);
+  const foot = card.querySelector('.duty-card-foot')!;
+  expect(foot).toHaveTextContent("RBI's text prevails. Reading aid, not legal advice.");
+  expect(within(foot as HTMLElement).getByRole('button', { name: 'Looks wrong' })).toBeInTheDocument();
+});
+
+it("falls back to the document's issue date for an older server's duty", async () => {
+  open(detail({ obligations: [obligation({ code: 'old', title: 'Old duty' })] }), '/documents/md-1?tab=obligations');
+  const card = (await screen.findByRole('heading', { name: 'Old duty' })).closest('section')!;
+  expect(within(card).getByRole('list', { name: 'Dates' })).toHaveTextContent(/^Issued /);
 });

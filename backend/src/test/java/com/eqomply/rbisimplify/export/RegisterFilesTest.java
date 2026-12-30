@@ -58,10 +58,11 @@ class RegisterFilesTest {
     @Test
     void csvRowsAreSortedByDueDateAndCarryTheTrailingLines() {
         List<List<String>> rows = RegisterCsv.rows(snapshot(UNMET), IST);
-        assertEquals(RegisterCsv.HEADER, rows.get(0));
-        assertEquals(List.of("o4", "o2", "o3", "o1"), rows.subList(1, 5).stream().map(r -> r.get(0)).toList(),
+        assertEquals(List.of("No lines left out."), rows.get(0), "the first line says what was left out");
+        assertEquals(RegisterCsv.HEADER, rows.get(1));
+        assertEquals(List.of("o4", "o2", "o3", "o1"), rows.subList(2, 6).stream().map(r -> r.get(0)).toList(),
                 "dated first, soonest first (the passed date too), undated last");
-        List<String> quarterly = rows.get(2);
+        List<String> quarterly = rows.get(3);
         assertEquals("File the return", quarterly.get(1));
         assertEquals("Return", quarterly.get(3));
         assertEquals("Chief Compliance Officer, Board", quarterly.get(4));
@@ -75,18 +76,18 @@ class RegisterFilesTest {
         assertEquals("In force", quarterly.get(12));
         assertEquals("RBI text", quarterly.get(13));
         assertEquals("https://www.rbi.org.in/Scripts/x.aspx?Id=1", quarterly.get(14));
-        List<String> undated = rows.get(4);
+        List<String> undated = rows.get(5);
         assertEquals("Undated: check para 12", undated.get(5));
         assertEquals("", undated.get(6));
         assertEquals("2025-11-28", undated.get(8), "the document's start when the duty has none");
-        assertEquals("Reviewed by asha on 20 Dec 2026", undated.get(13));
-        assertEquals("Date passed: 31 Mar 2026", rows.get(1).get(5));
+        assertEquals("Checked by an editor · 20 Dec 2026", undated.get(13));
+        assertEquals("Date passed: 31 Mar 2026", rows.get(2).get(5));
         int n = rows.size();
         assertEquals(List.of(), rows.get(n - 4));
         assertEquals(List.of("Independent site, not affiliated with RBI. RBI text read on 22 Dec 2026. Always check RBI's own page before acting."),
                 rows.get(n - 3));
         assertEquals(List.of(UNMET.line()), rows.get(n - 2));
-        assertEquals(List.of("Exported on 26 Dec 2026 for NBFC. Unchecked AI duties are left out."), rows.get(n - 1));
+        assertEquals(List.of("Exported on 26 Dec 2026 for NBFC. AI drafts are left out."), rows.get(n - 1));
 
         String csv = CsvWriter.write(rows);
         assertTrue(csv.contains("\r\no1,'=Report frauds,"), "formula guard on the title");

@@ -94,6 +94,7 @@ public class DocumentEditService {
         d.issuedOn = f.issuedOn(); d.effectiveText = blank(f.effectiveText()); d.status = blank(f.status());
         d.addressee = blank(f.addressee()); d.line = blank(f.line()); d.sourceUrl = safeUrl(f.sourceUrl());
         d.summary = f.summary() == null ? List.of() : f.summary().stream().filter(s -> !s.isBlank()).toList();
+        d.summaryCitations = new java.util.ArrayList<>(); // an editor's summary cites nothing the AI said
         d.todos = f.todos() == null ? List.of() : f.todos().stream().filter(s -> !s.isBlank()).toList();
         d.applicability = f.applicability() == null || f.applicability().isNull() ? null : f.applicability();
         d.reason = blank(f.reason()); d.notReason = blank(f.notReason());

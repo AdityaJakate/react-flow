@@ -3,18 +3,22 @@ import { daysFromToday, fmtDate } from '../../api/format';
 import type { AsOn, DocumentSummary, Link as DocLink } from '../../api/types';
 import { StatusBadge } from '../../components/StatusBadge';
 import { Card, TextButton } from '../../components/ui';
-import { AS_ON_NOTE, FUTURE_LINE, amendmentFromText, asOnTitle, issuedAfterLine } from './asOn';
+import { AS_ON_NOTE, FUTURE_LINE, amendmentFromText, asOnTitle, issuedAfterLine, sinceLine, textFromLine } from './asOn';
 
 /** The date a dated reader shows, how it was worked out, and the way back to today. Prints with the page. */
 export function AsOnBanner({ asOn, doc, onToday, today = new Date() }:
   { asOn: AsOn; doc: Pick<DocumentSummary, 'issuedOn'>; onToday: () => void; today?: Date }) {
   const before = issuedAfterLine(doc, asOn.date);
+  const since = sinceLine(asOn);
+  const textFrom = textFromLine(asOn);
   return (
     <div className="banner as-on-banner" role="region" aria-label="Date shown">
       <p><strong>{asOnTitle(asOn.date)}</strong></p>
       <p>{asOn.note || AS_ON_NOTE}</p>
       {daysFromToday(asOn.date, today) > 0 && <p>{FUTURE_LINE}</p>}
       {before && <p>{before}</p>}
+      {textFrom && <p>{textFrom}</p>}
+      {asOn.textAsOn && <p>RBI's text below is as it stood on {fmtDate(asOn.date)}.{since ? ` ${since}` : ''}</p>}
       <TextButton onClick={onToday}>Back to today</TextButton>
     </div>
   );

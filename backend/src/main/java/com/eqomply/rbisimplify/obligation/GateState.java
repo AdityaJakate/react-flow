@@ -6,14 +6,16 @@ import java.util.List;
 /**
  * Whether the register is trusted enough for the weekly email, and the one line exports print about it. The gate is
  * met when no duty of a document that no longer applies is in the register, every quote shown is RBI's text (none
- * shown unverified, none stored that the cited text lacks) and under 5% of duties are undated. Pure.
+ * shown unverified, none stored that the cited text lacks), under 5% of duties are undated, no AI duty's citation fits
+ * several chapters, no AI quote waits for the re-anchor job, no document's AI reading hit the 25-duty limit in a call,
+ * and no document has a duty sentence that no duty or reason settles (extraction incomplete). Pure.
  *
  * @param reasons why the gate is not met, one plain sentence each; empty when it is met
  * @param line    "This register is still being checked: …" or the met line
  */
 public record GateState(boolean met, List<String> reasons, String line) {
-    public static final String MET_LINE = "Every check on this register is met: no withdrawn items, every quote shown is RBI's text "
-            + "and under 5% of duties are undated.";
+    public static final String MET_LINE = "Every check on this register is met: no withdrawn items, every quote shown is RBI's text, "
+            + "every duty sentence has a duty or a reason, and under 5% of duties are undated.";
     static final String UNMET_PREFIX = "This register is still being checked: ";
 
     public static GateState of(TrustGate.Metrics m) {
@@ -38,6 +40,29 @@ public record GateState(boolean met, List<String> reasons, String line) {
         }
         if (!m.quotesNotInText().isEmpty()) {
             String s = count(m.quotesNotInText().size(), "stored quote", "stored quotes") + " cannot be found in RBI's text";
+            brief.add(s);
+            reasons.add(s + ".");
+        }
+        if (m.ambiguousCitations() > 0) {
+            String s = count(m.ambiguousCitations(), "AI duty cites", "AI duties cite") + " a paragraph number used in more than one chapter";
+            brief.add(s);
+            reasons.add(s + ".");
+        }
+        if (m.hiddenQuotesAwaitingReanchor() > 0) {
+            String s = count(m.hiddenQuotesAwaitingReanchor(), "AI quote is", "AI quotes are") + " hidden until the re-anchor job places "
+                    + (m.hiddenQuotesAwaitingReanchor() == 1 ? "it" : "them");
+            brief.add(s);
+            reasons.add(s + ".");
+        }
+        if (m.documentsCapHit() > 0) {
+            String s = count(m.documentsCapHit(), "document's", "documents'") + " AI reading hit the limit of 25 duties in a chapter, so "
+                    + (m.documentsCapHit() == 1 ? "it" : "they") + " may have more";
+            brief.add(s);
+            reasons.add(s + ".");
+        }
+        if (m.documentsIncomplete() > 0) {
+            String s = count(m.documentsIncomplete(), "document has", "documents have") + " duty sentences with no duty or reason yet ("
+                    + count(m.openDutySentences(), "sentence", "sentences") + ")";
             brief.add(s);
             reasons.add(s + ".");
         }

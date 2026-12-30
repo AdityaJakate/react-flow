@@ -1,11 +1,11 @@
 import { useEffect, useState, type FormEvent, type MouseEvent } from 'react';
-import { NavLink, Outlet, useLocation, useNavigate } from 'react-router-dom';
+import { Link, NavLink, Outlet, useLocation, useNavigate } from 'react-router-dom';
 import { useQuery } from '@tanstack/react-query';
 import { api } from '../../api/client';
 import { useProfile } from '../../features/profile/profile';
 import { ScopeSwitch, SCOPED_PATHS } from '../../features/scope/ScopeSwitch';
 import { useScope } from '../../features/scope/scope';
-import { IndependenceLine } from '../IndependenceLine';
+import { IndependenceLine, SITE_INDEPENDENCE } from '../IndependenceLine';
 import { Icon, LiveRegionProvider, Toaster, type IconName } from '../ui';
 
 /** `also`: pages without a rail item of their own that light this one up. */
@@ -95,7 +95,11 @@ export function AppShell() {
             <div className="top-tools">{tools}</div>
           </header>
           <main className="content" id="main" tabIndex={-1}><Outlet /></main>
-          <footer className="foot"><IndependenceLine readOn={meta.data?.rbiTextReadOn} /></footer>
+          <footer className="foot">
+            <IndependenceLine readOn={meta.data?.rbiTextReadOn} />
+            <p className="independence">{SITE_INDEPENDENCE}</p>
+            <p className="foot-links"><Link to="/accuracy">How accurate is RBI Simplify?</Link></p>
+          </footer>
         </div>
       </div>
       <Toaster />

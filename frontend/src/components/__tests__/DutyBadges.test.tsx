@@ -49,11 +49,11 @@ it('marks a penalised theme as our mapping, never as RBI text', () => {
 
 it('says who sorted the duty, as a quiet line', () => {
   expect(classifiedByText('rules')).toBe('Sorted by our keyword rules, not checked');
-  expect(classifiedByText('ai')).toBe('Sorted by AI, not checked');
+  expect(classifiedByText('ai')).toBe('Sorted by AI · not checked');
   expect(classifiedByText('editor')).toBe('Set by an editor');
   expect(classifiedByText(undefined)).toBeUndefined();
   render(<ClassifiedBy by="ai" />);
-  expect(screen.getByText('Sorted by AI, not checked')).toHaveClass('small', 'muted');
+  expect(screen.getByText('Sorted by AI · not checked')).toHaveClass('small', 'muted');
 });
 
 it('lists functions with their full names in filters', () => {

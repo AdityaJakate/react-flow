@@ -1,0 +1,3583 @@
+{
+  "document": "ufs",
+  "title": "Reserve Bank of India (Non-Banking Financial Companies – Undertaking of Financial Services) Directions, 2025",
+  "sourceUrl": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12961",
+  "fetchedAt": "2026-12-28",
+  "labelledBy": "Compliance expert agent (AI), not a person",
+  "complete": false,
+  "gaps": [
+    "WebFetch's reader would not return more than 125 characters per quote, so sentences longer than that are verbatim FRAGMENTS (the duty-setting part); ' ... ' / '…' marks words the tool left out. Full sentences need checking against the RBI PDF.",
+    "Paragraphs 3 to 5 (applicability lists, definitions incl. 'business of financial services' (i)-(xiii)) and paragraph 12 (AIF exemptions) were returned only as summaries; only their opening sentences are in notDuties.",
+    "Annex I (list referred to in paragraph 12) was not read.",
+    "Paragraph 61-64 repeal/saving text captured only as short phrases."
+  ],
+  "duties": [
+    {
+      "id": "g1",
+      "chapter": "II",
+      "para": "6",
+      "clause": null,
+      "sentence": "The Board of an NBFC intending to undertake distribution of mutual fund products shall approve a comprehensive policy",
+      "mustDo": "Board approves mutual fund distribution policy",
+      "bearer": "board",
+      "due": null,
+      "dutyType": "board_approval",
+      "conditions": [
+        "NBFC intending to undertake distribution of mutual fund products"
+      ],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g2",
+      "chapter": "II",
+      "para": "6",
+      "clause": null,
+      "sentence": "services should be offered to customers in accordance with this policy as prescribed in paragraph 45.",
+      "mustDo": "HFC offers insurance distribution per Board policy",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [
+        "HFC undertaking insurance distribution"
+      ],
+      "meaningWords": [
+        "should"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g3",
+      "chapter": "II",
+      "para": "7",
+      "clause": null,
+      "sentence": "An NBFC's investment policy shall have suitable provisions governing its investments in an AIF Scheme ... compliant with extant law and regulations.",
+      "mustDo": "Cover AIF investments in investment policy",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "policy",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g4",
+      "chapter": "II",
+      "para": "8",
+      "clause": null,
+      "sentence": "An NBFC shall not individually contribute more than 10 percent of the corpus of an AIF Scheme.",
+      "mustDo": "Cap own AIF contribution at 10% of corpus",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not",
+        "more than"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g5",
+      "chapter": "II",
+      "para": "9",
+      "clause": null,
+      "sentence": "The aggregate contribution by all regulated entities (REs) in any AIF Scheme shall not be more than 20 percent",
+      "mustDo": "Respect 20% aggregate RE cap in an AIF",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not",
+        "not be",
+        "more than"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g6",
+      "chapter": "II",
+      "para": "10",
+      "clause": null,
+      "sentence": "Where an NBFC contributes more than five percent of the corpus of an AIF Scheme ... the NBFC shall be required to make 100 percent provision",
+      "mustDo": "Provide 100% where >5% AIF contribution has debtor exposure",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [
+        "Where an NBFC contributes more than five percent of the corpus of an AIF Scheme",
+        "subject to a cap equivalent to NBFC's direct loan and / or investment exposure to the said debtor company."
+      ],
+      "meaningWords": [
+        "shall",
+        "required",
+        "more than"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g7",
+      "chapter": "II",
+      "para": "11",
+      "clause": null,
+      "sentence": "Where an NBFC's contribution is in the form of subordinated units, it shall deduct the entire investment ... proportionately from both Tier-1 and Tier-2 capital (wherever applicable).",
+      "mustDo": "Deduct subordinated AIF units from Tier-1 and Tier-2",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [
+        "Where an NBFC's contribution is in the form of subordinated units"
+      ],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g8",
+      "chapter": "III",
+      "para": "16",
+      "clause": null,
+      "sentence": "An NBFC shall obtain prior approval of the RBI for opening of subsidiary / joint venture or undertaking investment abroad.",
+      "mustDo": "Get prior RBI approval for overseas subsidiary/JV/investment",
+      "bearer": "entity",
+      "due": "prior",
+      "dutyType": "board_approval",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g9",
+      "chapter": "III",
+      "para": "17",
+      "clause": "(1)",
+      "sentence": "Investment in non-financial service sectors shall not be permitted;",
+      "mustDo": "No overseas investment in non-financial services",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not",
+        "not be"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g10",
+      "chapter": "III",
+      "para": "17",
+      "clause": "(2)",
+      "sentence": "Direct investment in activities prohibited under FEMA or in sectoral funds shall not be permitted;",
+      "mustDo": "No overseas investment in FEMA-prohibited activities or sectoral funds",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not",
+        "not be",
+        "prohibited"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g11",
+      "chapter": "III",
+      "para": "17",
+      "clause": "(3)",
+      "sentence": "Investments shall be permitted only in entities whose core activity is regulated by a financial sector regulator",
+      "mustDo": "Invest abroad only in regulated financial entities",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "only"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g12",
+      "chapter": "III",
+      "para": "17",
+      "clause": "(4)",
+      "sentence": "The aggregate overseas investment shall not exceed 100 percent of the NBFC's Net Owned Fund (NOF).",
+      "mustDo": "Cap aggregate overseas investment at 100% of NOF",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not",
+        "not exceed"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g13",
+      "chapter": "III",
+      "para": "17",
+      "clause": "(4)",
+      "sentence": "The overseas investment in a single entity ... shall not be more than 15 percent of the NBFC's owned funds;",
+      "mustDo": "Cap single-entity overseas investment at 15% owned funds",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not",
+        "not be",
+        "more than"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g14",
+      "chapter": "III",
+      "para": "17",
+      "clause": "(5)",
+      "sentence": "Overseas investment shall not involve multi-layered, cross jurisdictional structures ... at most only a single intermediate holding entity shall be permitted;",
+      "mustDo": "No multi-layered overseas structures; one intermediate only",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not",
+        "only"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g15",
+      "chapter": "III",
+      "para": "17",
+      "clause": "(6)",
+      "sentence": "The CRAR / leverage of the NBFC, post investment in subsidiary abroad shall be not less than the regulatory prescriptions;",
+      "mustDo": "Keep CRAR/leverage compliant after overseas investment",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "not less than"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g16",
+      "chapter": "III",
+      "para": "17",
+      "clause": "(7)",
+      "sentence": "An NBFC shall continue to maintain the required level of NOF after accounting for investment in the proposed subsidiary",
+      "mustDo": "Maintain required NOF after overseas investment",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "required",
+        "maintain"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g17",
+      "chapter": "III",
+      "para": "17",
+      "clause": "(8)",
+      "sentence": "The level of Net Non-Performing Assets of the NBFC shall not be more than five percent of the net advances;",
+      "mustDo": "Net NPA must not exceed 5% for overseas investment",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not",
+        "not be",
+        "more than"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g18",
+      "chapter": "III",
+      "para": "17",
+      "clause": "(9)",
+      "sentence": "An NBFC shall have been in profit for the last three financial years ... shall have demonstrated satisfactory performance",
+      "mustDo": "Be profitable last three years for overseas investment",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g19",
+      "chapter": "III",
+      "para": "17",
+      "clause": "(10)",
+      "sentence": "An NBFC shall comply with the regulations issued under FEMA,1999 from time to time;",
+      "mustDo": "Comply with FEMA regulations",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g20",
+      "chapter": "III",
+      "para": "17",
+      "clause": "(11)",
+      "sentence": "An NBFC's overall regulatory compliance ... shall be satisfactory;",
+      "mustDo": "Maintain satisfactory overall regulatory compliance",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g21",
+      "chapter": "III",
+      "para": "17",
+      "clause": "(12)",
+      "sentence": "An NBFC shall comply with the KYC guidelines;",
+      "mustDo": "Comply with KYC guidelines",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g22",
+      "chapter": "III",
+      "para": "17",
+      "clause": "(13)",
+      "sentence": "SPVs set up abroad or acquisition abroad shall be treated as investment or subsidiary / joint venture abroad",
+      "mustDo": "Treat overseas SPVs/acquisitions as overseas investment",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g23",
+      "chapter": "III",
+      "para": "17",
+      "clause": "(14)",
+      "sentence": "An NBFC shall submit annual certificate from the statutory ... to the Regional Office of Department of Supervision of the RBI where it is registered",
+      "mustDo": "Submit annual auditor certificate to RBI Regional Office",
+      "bearer": "entity",
+      "due": "annual",
+      "dutyType": "return",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g24",
+      "chapter": "III",
+      "para": "18",
+      "clause": null,
+      "sentence": "An NBFC proposing to establish a subsidiary abroad shall comply with all the conditions as stipulated in paragraph 16 above.",
+      "mustDo": "Meet all conditions before setting up overseas subsidiary",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "above",
+        "comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g25",
+      "chapter": "III",
+      "para": "18",
+      "clause": "(1)",
+      "sentence": "The parent NBFC shall not extend implicit or explicit guarantee to or on behalf of such subsidiaries;",
+      "mustDo": "No guarantees for overseas subsidiaries",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g26",
+      "chapter": "III",
+      "para": "18",
+      "clause": "(2)",
+      "sentence": "No request for issuance of a letter of comfort in favour of the subsidiary abroad ... shall be permitted;",
+      "mustDo": "No letter of comfort for overseas subsidiary",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "no"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g27",
+      "chapter": "III",
+      "para": "18",
+      "clause": "(3)",
+      "sentence": "The liability of the NBFC in the proposed overseas entity shall be limited to its either equity or fund-based commitment",
+      "mustDo": "Limit liability to equity or fund-based commitment",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g28",
+      "chapter": "III",
+      "para": "18",
+      "clause": "(4)",
+      "sentence": "The overseas subsidiary shall not be a shell company.",
+      "mustDo": "Overseas subsidiary must not be a shell company",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not",
+        "not be"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g29",
+      "chapter": "III",
+      "para": "18",
+      "clause": "(5)",
+      "sentence": "The overseas subsidiary shall not be used as a vehicle for raising resources for creating assets in India",
+      "mustDo": "Don't use overseas subsidiary to fund Indian assets",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not",
+        "not be"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g30",
+      "chapter": "III",
+      "para": "18",
+      "clause": "(6)",
+      "sentence": "The parent NBFC shall obtain periodical reports / audit reports about the business undertaken by the subsidiary abroad",
+      "mustDo": "Obtain periodic reports/audit reports from overseas subsidiary",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "records",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g31",
+      "chapter": "III",
+      "para": "18",
+      "clause": "(6)",
+      "sentence": "shall make them available to the RBI and inspecting officials of the RBI;",
+      "mustDo": "Make subsidiary reports available to RBI inspectors",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "records",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g32",
+      "chapter": "III",
+      "para": "18",
+      "clause": "(8)",
+      "sentence": "The subsidiary shall make disclosure in its Balance Sheet to the effect that liability of the parent entity",
+      "mustDo": "Ensure subsidiary discloses parent's limited liability",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "disclosure",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g33",
+      "chapter": "III",
+      "para": "18",
+      "clause": "(9)",
+      "sentence": "All the operations of the subsidiary abroad shall be subject to regulatory prescriptions of the host country.",
+      "mustDo": "Ensure overseas subsidiary follows host-country rules",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g34",
+      "chapter": "III",
+      "para": "19",
+      "clause": null,
+      "sentence": "All overseas investments by an NBFC, other than in subsidiaries, shall be governed by the same guidelines",
+      "mustDo": "Apply subsidiary guidelines to other overseas investments",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g35",
+      "chapter": "III",
+      "para": "20",
+      "clause": null,
+      "sentence": "All CICs investing in Joint Venture/Subsidiary overseas in the financial sector shall require prior approval from the Bank.",
+      "mustDo": "CIC: prior RBI approval for overseas financial-sector JV",
+      "bearer": "entity",
+      "due": "prior",
+      "dutyType": "board_approval",
+      "conditions": [
+        "CIC investing overseas in the financial sector"
+      ],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g36",
+      "chapter": "III",
+      "para": "20",
+      "clause": null,
+      "sentence": "CICs desirous of making overseas investment in financial sector shall hold a Certificate of Registration",
+      "mustDo": "CIC: hold CoR before overseas financial-sector investment",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [
+        "CICs desirous of making overseas investment in financial sector"
+      ],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g37",
+      "chapter": "III",
+      "para": "20",
+      "clause": null,
+      "sentence": "shall comply with all the regulations applicable to CIC",
+      "mustDo": "CIC: comply with all CIC regulations",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g38",
+      "chapter": "III",
+      "para": "20",
+      "clause": null,
+      "sentence": "shall be required to be registered with the Bank and shall be regulated like a registered CIC",
+      "mustDo": "Unregistered CIC: register before overseas financial investment",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [
+        "unregistered CIC making overseas investment in financial sector"
+      ],
+      "meaningWords": [
+        "shall",
+        "required"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g39",
+      "chapter": "III",
+      "para": "21",
+      "clause": null,
+      "sentence": "it shall report to the Regional Office of DoS where it is registered within 30 days of such investment",
+      "mustDo": "CIC: report non-financial overseas investment within 30 days",
+      "bearer": "entity",
+      "due": "within 30 days of such investment",
+      "dutyType": "return",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "within"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g40",
+      "chapter": "III",
+      "para": "21",
+      "clause": null,
+      "sentence": "in the stipulated format and at the prescribed periodicity",
+      "mustDo": "CIC: report in stipulated format and periodicity",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "return",
+      "conditions": [],
+      "meaningWords": [],
+      "risk": "high"
+    },
+    {
+      "id": "g41",
+      "chapter": "III",
+      "para": "22",
+      "clause": "(1)(i)",
+      "sentence": "The Adjusted Net Worth (ANW) of the CIC shall not be less than 30% of its aggregate risk weighted assets",
+      "mustDo": "CIC: ANW at least 30% of risk-weighted assets",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not",
+        "not be",
+        "less than"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g42",
+      "chapter": "III",
+      "para": "22",
+      "clause": "(1)(i)",
+      "sentence": "The CIC shall continue to meet the requirement of minimum ANW, post overseas investment.",
+      "mustDo": "CIC: maintain minimum ANW after overseas investment",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "minimum"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g43",
+      "chapter": "III",
+      "para": "22",
+      "clause": "(1)(ii)",
+      "sentence": "The level of Net Non-Performing Assets of the CIC shall not be more than 1% of the net advances",
+      "mustDo": "CIC: net NPA not above 1%",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [
+        "as on the date of the last audited balance sheet."
+      ],
+      "meaningWords": [
+        "shall not",
+        "not be",
+        "more than"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g44",
+      "chapter": "III",
+      "para": "22",
+      "clause": "(1)(iii)",
+      "sentence": "The CIC shall generally be earning profit continuously for the last three years",
+      "mustDo": "CIC: profitable for last three years",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g45",
+      "chapter": "III",
+      "para": "22",
+      "clause": "(1)(iii)",
+      "sentence": "its performance shall be satisfactory during the period of its existence.",
+      "mustDo": "CIC: satisfactory performance record",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g46",
+      "chapter": "III",
+      "para": "22",
+      "clause": "(2)(i)",
+      "sentence": "Direct investment in activities prohibited under FEMA shall not be permitted.",
+      "mustDo": "CIC: no investment in FEMA-prohibited activities",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not",
+        "not be",
+        "prohibited"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g47",
+      "chapter": "III",
+      "para": "22",
+      "clause": "(2)(ii)",
+      "sentence": "The total overseas investment shall not exceed 400% of the owned funds of the CIC.",
+      "mustDo": "CIC: cap overseas investment at 400% owned funds",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not",
+        "not exceed"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g48",
+      "chapter": "III",
+      "para": "22",
+      "clause": "(2)(iii)",
+      "sentence": "The total overseas investment in financial sector shall not exceed 200% of its owned funds.",
+      "mustDo": "CIC: cap overseas financial-sector investment at 200%",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not",
+        "not exceed"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g49",
+      "chapter": "III",
+      "para": "22",
+      "clause": "(2)(iv)",
+      "sentence": "Investment in financial sector shall be only in regulated entities abroad.",
+      "mustDo": "CIC: financial-sector investment only in regulated entities",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "only"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g50",
+      "chapter": "III",
+      "para": "22",
+      "clause": "(2)(v)",
+      "sentence": "Entities set up abroad or acquired abroad shall be treated as wholly owned subsidiaries (WOS) /joint ventures (JV) abroad.",
+      "mustDo": "CIC: treat overseas entities as WOS/JV",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g51",
+      "chapter": "III",
+      "para": "22",
+      "clause": "(2)(vi)",
+      "sentence": "Overseas investments by a CIC in financial /non-financial sector shall be restricted to its financial commitment.",
+      "mustDo": "CIC: limit overseas investment to financial commitment",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g52",
+      "chapter": "III",
+      "para": "22",
+      "clause": "(2)(vi)(b)",
+      "sentence": "CICs must ensure that investments made overseas shall not result in creation of complex structures.",
+      "mustDo": "CIC: avoid complex overseas structures",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not",
+        "must",
+        "ensure"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g53",
+      "chapter": "III",
+      "para": "22",
+      "clause": "(2)(vi)(b)",
+      "sentence": "there shall not be more than two tiers in the structure.",
+      "mustDo": "CIC: no more than two tiers in structure",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [
+        "where a Non-Operating Holding Company is needed"
+      ],
+      "meaningWords": [
+        "shall not",
+        "not be",
+        "more than"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g54",
+      "chapter": "III",
+      "para": "22",
+      "clause": "(2)(vi)(b)",
+      "sentence": "CICs having more than one non-operating holding company in existence ... shall report the same to the Bank for a review.",
+      "mustDo": "CIC: report multiple NOHCs to RBI",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "return",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "more than"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g55",
+      "chapter": "III",
+      "para": "22",
+      "clause": "(2)(vi)(c)",
+      "sentence": "CICs shall comply with the regulations issued under FEMA, 1999 from time to time;",
+      "mustDo": "CIC: comply with FEMA regulations",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g56",
+      "chapter": "III",
+      "para": "22",
+      "clause": "(2)(vi)(d)",
+      "sentence": "An annual certificate from statutory auditors shall be submitted by the CIC to the Regional Office of DoS",
+      "mustDo": "CIC: submit annual auditor certificate",
+      "bearer": "entity",
+      "due": "annual",
+      "dutyType": "return",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g57",
+      "chapter": "III",
+      "para": "22",
+      "clause": "(2)(vi)(d)",
+      "sentence": "The certificate as on end March every year shall be submitted by April 30 each year;",
+      "mustDo": "CIC: submit end-March certificate by April 30",
+      "bearer": "entity",
+      "due": "by April 30 each year",
+      "dutyType": "return",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "every"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g58",
+      "chapter": "III",
+      "para": "22",
+      "clause": "(3)(i)",
+      "sentence": "In the case of opening of a WOS/JV abroad by a CIC, all the conditions as stipulated above shall be applicable.",
+      "mustDo": "CIC: apply all conditions to overseas WOS/JV",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "above"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g59",
+      "chapter": "III",
+      "para": "22",
+      "clause": "(3)(a)",
+      "sentence": "The WOS/JV being established abroad shall not be a shell company",
+      "mustDo": "CIC: overseas WOS/JV not a shell company",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not",
+        "not be"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g60",
+      "chapter": "III",
+      "para": "22",
+      "clause": "(3)(b)",
+      "sentence": "The WOS/JV being established abroad by the CIC shall not be used as a vehicle for raising resources",
+      "mustDo": "CIC: WOS/JV not a fund-raising vehicle for India",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not",
+        "not be"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g61",
+      "chapter": "III",
+      "para": "22",
+      "clause": "(3)(c)",
+      "sentence": "the parent CIC shall obtain periodical reports/audit reports at least quarterly",
+      "mustDo": "CIC: get WOS/JV reports at least quarterly",
+      "bearer": "entity",
+      "due": "at least quarterly",
+      "dutyType": "records",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "at least"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g62",
+      "chapter": "III",
+      "para": "22",
+      "clause": "(3)(c)",
+      "sentence": "and shall make them available to the inspecting officials of the Bank",
+      "mustDo": "CIC: make WOS/JV reports available to RBI",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "records",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g63",
+      "chapter": "III",
+      "para": "22",
+      "clause": "(3)(e)",
+      "sentence": "The WOS/JV shall make disclosure in its Balance Sheet the amount of liability of the parent entity towards it",
+      "mustDo": "CIC: ensure WOS/JV discloses parent liability",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "disclosure",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g64",
+      "chapter": "III",
+      "para": "22",
+      "clause": "(3)(e)",
+      "sentence": "if guarantees are given, the nature of such guarantees and the amount involved",
+      "mustDo": "CIC: ensure guarantee nature and amount disclosed",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "disclosure",
+      "conditions": [
+        "if guarantees are given"
+      ],
+      "meaningWords": [],
+      "risk": "normal"
+    },
+    {
+      "id": "g65",
+      "chapter": "III",
+      "para": "22",
+      "clause": "(3)(f)",
+      "sentence": "All the operations of the WOS/JV abroad shall be subject to regulatory prescriptions of the host country.",
+      "mustDo": "CIC: WOS/JV follows host-country rules",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g66",
+      "chapter": "III",
+      "para": "23",
+      "clause": null,
+      "sentence": "An NBFC receiving Foreign Direct Investment (FDI) under the automatic route shall be permitted to undertake only those activities",
+      "mustDo": "FDI NBFC: undertake only automatic-route activities",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [
+        "NBFC receiving FDI under the automatic route"
+      ],
+      "meaningWords": [
+        "shall",
+        "only"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g67",
+      "chapter": "III",
+      "para": "24",
+      "clause": null,
+      "sentence": "Diversification into any other activity shall require the prior approval of the Foreign Investment Promotion Board",
+      "mustDo": "Get prior approval before diversifying other activity",
+      "bearer": "entity",
+      "due": "prior",
+      "dutyType": "board_approval",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g68",
+      "chapter": "III",
+      "para": "25",
+      "clause": null,
+      "sentence": "shall comply with all applicable regulations including minimum capitalization norms.",
+      "mustDo": "Meet capitalisation norms when diversifying into NBFC activity",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "minimum",
+        "comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g69",
+      "chapter": "III",
+      "para": "26",
+      "clause": null,
+      "sentence": "An NBFC shall make an application for entry into the insurance business ... duly certified by its statutory auditors",
+      "mustDo": "Apply to RBI, auditor-certified, before insurance business",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "return",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g70",
+      "chapter": "III",
+      "para": "27",
+      "clause": null,
+      "sentence": "An NBFC shall not be allowed to conduct such business departmentally.",
+      "mustDo": "Do not run insurance business departmentally",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not",
+        "not be"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g71",
+      "chapter": "III",
+      "para": "27",
+      "clause": null,
+      "sentence": "shall not normally be allowed to join the insurance company on a risk participation basis",
+      "mustDo": "Group entities normally not to join on risk participation",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g72",
+      "chapter": "III",
+      "para": "28",
+      "clause": "(1)",
+      "sentence": "An NBFC shall not hold more than 50 percent of the paid-up capital of the JV insurance company.",
+      "mustDo": "Cap holding in insurance JV at 50%",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not",
+        "more than"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g73",
+      "chapter": "III",
+      "para": "28",
+      "clause": "(2)",
+      "sentence": "the contribution by all companies in the same group shall be counted for the limit of 50 percent",
+      "mustDo": "Count group contributions in 50% limit",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g74",
+      "chapter": "III",
+      "para": "28",
+      "clause": "(3)",
+      "sentence": "shall be subject to compliance by the NBFC with all regulatory conditions as prescribed in these Directions",
+      "mustDo": "Comply with all conditions for group-limit relaxation",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [
+        "if relaxation of the 50 percent group limit is granted"
+      ],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g75",
+      "chapter": "III",
+      "para": "28",
+      "clause": "(3)",
+      "sentence": "Application for such relaxation along with supporting documents shall be submitted by the NBFC",
+      "mustDo": "Submit relaxation application with supporting documents",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "return",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g76",
+      "chapter": "III",
+      "para": "28",
+      "clause": "(4)",
+      "sentence": "An NBFC shall meet the following eligibility criteria for the joint venture:",
+      "mustDo": "Meet insurance JV eligibility criteria",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g77",
+      "chapter": "III",
+      "para": "28",
+      "clause": "(4)(i)",
+      "sentence": "The owned fund of the NBFC shall not be less than ₹500 crore,",
+      "mustDo": "Owned fund at least ₹500 crore for JV",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not",
+        "not be",
+        "less than"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g78",
+      "chapter": "III",
+      "para": "28",
+      "clause": "(4)(ii)",
+      "sentence": "The CRAR of the NBFC shall be not less than 15 percent,",
+      "mustDo": "CRAR at least 15% for JV",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "not less than"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g79",
+      "chapter": "III",
+      "para": "28",
+      "clause": "(4)(iii)",
+      "sentence": "The level of net non-performing assets shall be not more than five percent of the total outstanding",
+      "mustDo": "Net NPA at most 5% for JV",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "more than",
+        "not"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g80",
+      "chapter": "III",
+      "para": "28",
+      "clause": "(4)(iv)",
+      "sentence": "An NBFC shall have made net profit in the preceding three consecutive financial years,",
+      "mustDo": "Net profit in preceding three years for JV",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g81",
+      "chapter": "III",
+      "para": "28",
+      "clause": "(4)(v)",
+      "sentence": "The track record of the performance of the subsidiaries, if any, of the concerned NBFC shall be satisfactory,",
+      "mustDo": "Satisfactory subsidiaries' track record for JV",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g82",
+      "chapter": "III",
+      "para": "28",
+      "clause": "(4)(vi)",
+      "sentence": "Compliance with regulatory requirements and servicing of public deposits, if held.",
+      "mustDo": "Regulatory compliance and deposit servicing for JV",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [],
+      "risk": "normal"
+    },
+    {
+      "id": "g83",
+      "chapter": "III",
+      "para": "28",
+      "clause": "(4)(vi)",
+      "sentence": "The provisions of the RBI Act, 1934 shall be applicable for such investments while computing NOF of the NBFC.",
+      "mustDo": "Apply RBI Act when computing NOF",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g84",
+      "chapter": "III",
+      "para": "29",
+      "clause": null,
+      "sentence": "Only NBFCs satisfying the criteria given in paragraph 28 above, shall be eligible to participate in such cases.",
+      "mustDo": "Participate in multi-NBFC JV only if eligible",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "only",
+        "above"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g85",
+      "chapter": "III",
+      "para": "30",
+      "clause": null,
+      "sentence": "can make investments up to 10 percent of the owned fund of the NBFC or ₹50 crore, whichever is lower",
+      "mustDo": "Cap insurance investment at 10% owned fund or ₹50 crore",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "whichever is lower",
+        "up to"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g86",
+      "chapter": "III",
+      "para": "30",
+      "clause": "(1)",
+      "sentence": "The CRAR of the NBFC shall not be less than 15 percent;",
+      "mustDo": "CRAR at least 15% for insurance investment",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not",
+        "not be",
+        "less than"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g87",
+      "chapter": "III",
+      "para": "30",
+      "clause": "(2)",
+      "sentence": "The level of net NPA shall be not more than five percent of total outstanding leased / hire purchase assets and advances;",
+      "mustDo": "Net NPA at most 5% for insurance investment",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "more than",
+        "not"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g88",
+      "chapter": "III",
+      "para": "30",
+      "clause": "(3)",
+      "sentence": "NBFC shall have been in net profit in the preceding three consecutive financial years.",
+      "mustDo": "Net profit three years for insurance investment",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g89",
+      "chapter": "III",
+      "para": "31",
+      "clause": null,
+      "sentence": "Such participation shall be treated as an investment and shall be without any contingent liability for the NBFC.",
+      "mustDo": "Treat insurance participation as investment, no contingent liability",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g90",
+      "chapter": "III",
+      "para": "31",
+      "clause": "Note (1)",
+      "sentence": "shall be subject to compliance with any rules and regulations laid down by the IRDAI / Central Government.",
+      "mustDo": "Follow IRDAI/Government rules on insurance equity",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g91",
+      "chapter": "III",
+      "para": "31",
+      "clause": "Note (1)",
+      "sentence": "for divestment of equity in excess of 26 percent of the paid-up capital within a prescribed period of time.",
+      "mustDo": "Divest insurance equity above 26% within prescribed time",
+      "bearer": "entity",
+      "due": "within a prescribed period of time",
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "within",
+        "in excess of"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g92",
+      "chapter": "III",
+      "para": "31",
+      "clause": "Note (2)",
+      "sentence": "The eligibility criteria shall be reckoned with reference to the latest available audited balance sheet",
+      "mustDo": "Test eligibility on latest audited balance sheet",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g93",
+      "chapter": "III",
+      "para": "32",
+      "clause": null,
+      "sentence": "An NBFC shall obtain requisite permission from IRDAI and comply with the IRDAI regulations",
+      "mustDo": "Get IRDAI permission for insurance agency",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [
+        "NBFC taking up insurance agency business on fee basis"
+      ],
+      "meaningWords": [
+        "shall",
+        "comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g94",
+      "chapter": "III",
+      "para": "32",
+      "clause": "(2)",
+      "sentence": "An NBFC shall not adopt any restrictive practice of compelling its customers to opt for a particular insurance company",
+      "mustDo": "Don't force customers to a particular insurer",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g95",
+      "chapter": "III",
+      "para": "32",
+      "clause": "(2)",
+      "sentence": "The customers shall be allowed to exercise their own choice.",
+      "mustDo": "Let customers choose insurer freely",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g96",
+      "chapter": "III",
+      "para": "32",
+      "clause": "(3)",
+      "sentence": "All publicity materials of the NBFC shall prominently disclose that availing insurance products ... is purely on a voluntary basis.",
+      "mustDo": "State in publicity that insurance is voluntary",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "disclosure",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g97",
+      "chapter": "III",
+      "para": "32",
+      "clause": "(3)",
+      "sentence": "There shall be no 'linkage' either direct or indirect between the provision of financial services",
+      "mustDo": "Don't link financial services to insurance purchase",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "no"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g98",
+      "chapter": "III",
+      "para": "32",
+      "clause": "(4)",
+      "sentence": "The premium shall be paid by the insured directly to the insurance company without routing through the NBFC.",
+      "mustDo": "Premium paid directly to insurer, not via NBFC",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g99",
+      "chapter": "III",
+      "para": "33",
+      "clause": null,
+      "sentence": "The risks, if any, involved in insurance agency business shall not get transferred to the business of the NBFC.",
+      "mustDo": "Keep insurance agency risks off NBFC",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g100",
+      "chapter": "III",
+      "para": "34",
+      "clause": null,
+      "sentence": "The aspirant CICs shall make an application along with necessary particulars duly certified by their statutory auditors",
+      "mustDo": "CIC: apply with auditor-certified particulars for insurance JV",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "return",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g101",
+      "chapter": "III",
+      "para": "34",
+      "clause": null,
+      "sentence": "The maximum equity contribution such a CIC can hold in the joint venture company shall be as per IRDA approval.",
+      "mustDo": "CIC: hold insurance JV equity only per IRDA approval",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "maximum"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g102",
+      "chapter": "III",
+      "para": "35",
+      "clause": null,
+      "sentence": "The eligibility criteria for joint venture participant shall be as under",
+      "mustDo": "CIC: meet insurance JV eligibility criteria",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g103",
+      "chapter": "III",
+      "para": "35",
+      "clause": "(1)",
+      "sentence": "The owned funds of the CIC shall not be less than ₹500 crore;",
+      "mustDo": "CIC: owned funds at least ₹500 crore",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not",
+        "not be",
+        "less than"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g104",
+      "chapter": "III",
+      "para": "35",
+      "clause": "(2)",
+      "sentence": "The level of net non-performing assets shall be not more than 1% of the total advances;",
+      "mustDo": "CIC: net NPA at most 1%",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "more than",
+        "not"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g105",
+      "chapter": "III",
+      "para": "35",
+      "clause": "(3)",
+      "sentence": "The CIC shall have registered net profit continuously for three consecutive years;",
+      "mustDo": "CIC: net profit three consecutive years",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g106",
+      "chapter": "III",
+      "para": "35",
+      "clause": "(4)",
+      "sentence": "The track record of the performance of the subsidiaries, if any, of the concerned CIC shall be satisfactory;",
+      "mustDo": "CIC: satisfactory subsidiaries' record",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g107",
+      "chapter": "III",
+      "para": "35",
+      "clause": "(5)",
+      "sentence": "The CIC shall comply with all applicable regulations including these Directions.",
+      "mustDo": "CIC: comply with all applicable regulations",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g108",
+      "chapter": "III",
+      "para": "35",
+      "clause": "(5)",
+      "sentence": "CICs are required to maintain adjusted net worth which shall be not less than 30% of aggregate risk weighted assets",
+      "mustDo": "CIC: maintain ANW at least 30% of RWA",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "are required to",
+        "not less than",
+        "maintain"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g109",
+      "chapter": "III",
+      "para": "36",
+      "clause": null,
+      "sentence": "No CIC shall be allowed to conduct such business departmentally.",
+      "mustDo": "CIC: no departmental insurance business",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "no"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g110",
+      "chapter": "III",
+      "para": "36",
+      "clause": null,
+      "sentence": "shall normally not be allowed to join an insurance company on risk participation basis",
+      "mustDo": "CIC group entities normally not on risk participation",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "not be"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g111",
+      "chapter": "III",
+      "para": "36",
+      "clause": null,
+      "sentence": "shall not provide direct or indirect financial support to the insurance venture.",
+      "mustDo": "CIC: no financial support to insurance venture",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g112",
+      "chapter": "III",
+      "para": "38",
+      "clause": null,
+      "sentence": "only those CICs which satisfy the criteria given Paragraph 35 above, shall be eligible.",
+      "mustDo": "CIC: join multi-CIC JV only if eligible",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "only",
+        "above"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g113",
+      "chapter": "III",
+      "para": "39",
+      "clause": null,
+      "sentence": "CICs shall not enter into insurance business as agents.",
+      "mustDo": "CIC: do not act as insurance agent",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g114",
+      "chapter": "III",
+      "para": "39",
+      "clause": null,
+      "sentence": "shall be required to obtain prior approval of the Bank.",
+      "mustDo": "CIC: prior RBI approval for insurance entry",
+      "bearer": "entity",
+      "due": "prior",
+      "dutyType": "board_approval",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "required"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g115",
+      "chapter": "III",
+      "para": "39",
+      "clause": null,
+      "sentence": "It shall be ensured that risks involved in insurance business do not get transferred to the CIC.",
+      "mustDo": "CIC: keep insurance risks off CIC",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "not"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g116",
+      "chapter": "III",
+      "para": "39",
+      "clause": "Note (1)",
+      "sentence": "shall be subject to compliance with any rules and regulations laid down by the IRDA/Central Government.",
+      "mustDo": "CIC: follow IRDA/Government rules on equity",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g117",
+      "chapter": "III",
+      "para": "39",
+      "clause": "Note (1)",
+      "sentence": "This shall include compliance with Section 6AA of the Insurance Act",
+      "mustDo": "CIC: comply with Insurance Act Section 6AA",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g118",
+      "chapter": "III",
+      "para": "40",
+      "clause": "(1)",
+      "sentence": "The HFC should obtain requisite permission from Insurance Regulatory and Development Authority (IRDA) ... and comply with the IRDA regulations for acting as 'composite corporate agent' with insurance companies;",
+      "mustDo": "HFC: get IRDA permission as composite corporate agent",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [
+        "HFC taking up insurance agency business on fee basis"
+      ],
+      "meaningWords": [
+        "should",
+        "comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g119",
+      "chapter": "III",
+      "para": "40",
+      "clause": "(2)",
+      "sentence": "The HFC should not adopt any restrictive practice of forcing its customers to go in only for a particular insurance company",
+      "mustDo": "HFC: don't force customers to one insurer",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "should not",
+        "only"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g120",
+      "chapter": "III",
+      "para": "40",
+      "clause": "(2)",
+      "sentence": "The customers should be allowed to exercise their own choice;",
+      "mustDo": "HFC: allow customer choice of insurer",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "should"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g121",
+      "chapter": "III",
+      "para": "40",
+      "clause": "(3)",
+      "sentence": "it should be stated in all publicity material distributed by it in a prominent way.",
+      "mustDo": "HFC: state voluntariness prominently in publicity",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "disclosure",
+      "conditions": [],
+      "meaningWords": [
+        "should",
+        "all"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g122",
+      "chapter": "III",
+      "para": "40",
+      "clause": "(3)",
+      "sentence": "There should be no 'linkage' either direct or indirect between the provision of financial services",
+      "mustDo": "HFC: no linkage of services to insurance",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "should",
+        "no"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g123",
+      "chapter": "III",
+      "para": "40",
+      "clause": "(4)",
+      "sentence": "The premium should be paid by the insured directly to the insurance company without routing through the HFC; and",
+      "mustDo": "HFC: premium paid directly to insurer",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "should"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g124",
+      "chapter": "III",
+      "para": "40",
+      "clause": "(5)",
+      "sentence": "The risks, if any, involved in insurance agency should not get transferred to the business of the HFC.",
+      "mustDo": "HFC: keep agency risks off HFC",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "should not"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g125",
+      "chapter": "III",
+      "para": "41",
+      "clause": null,
+      "sentence": "subject to safeguards and risk mitigation strategy in place.",
+      "mustDo": "HFC: have safeguards before insurance JV",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [],
+      "risk": "normal"
+    },
+    {
+      "id": "g126",
+      "chapter": "III",
+      "para": "41",
+      "clause": null,
+      "sentence": "The maximum equity contribution such an HFC can hold in the JV Company will normally be 50 per cent",
+      "mustDo": "HFC: normally cap insurance JV equity at 50%",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "maximum"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g127",
+      "chapter": "III",
+      "para": "41",
+      "clause": "(1)(i)",
+      "sentence": "The NOF of the HFC should not be less than ₹500 crore;",
+      "mustDo": "HFC: NOF at least ₹500 crore for JV",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "should not",
+        "not be",
+        "less than"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g128",
+      "chapter": "III",
+      "para": "41",
+      "clause": "(1)(ii)",
+      "sentence": "The CRAR of the HFC should be not less than 12%;",
+      "mustDo": "HFC: CRAR at least 12% for JV",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "should",
+        "not less than"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g129",
+      "chapter": "III",
+      "para": "41",
+      "clause": "(1)(iii)",
+      "sentence": "The level of net non-performing assets should be not more than 3% of the total outstanding assets",
+      "mustDo": "HFC: net NPA at most 3% for JV",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "should",
+        "more than",
+        "not"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g130",
+      "chapter": "III",
+      "para": "41",
+      "clause": "(1)(iv)",
+      "sentence": "The HFC should have net profit for the last three continuous years;",
+      "mustDo": "HFC: net profit three years for JV",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "should"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g131",
+      "chapter": "III",
+      "para": "41",
+      "clause": "(1)(v)",
+      "sentence": "The track record of the performance of the subsidiaries, if any, of the concerned HFC should be satisfactory;",
+      "mustDo": "HFC: satisfactory subsidiaries' record for JV",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "should"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g132",
+      "chapter": "III",
+      "para": "41",
+      "clause": "(1)(vi)",
+      "sentence": "Regulatory compliances and servicing public deposits, if held.",
+      "mustDo": "HFC: regulatory compliance and deposit servicing for JV",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [],
+      "risk": "normal"
+    },
+    {
+      "id": "g133",
+      "chapter": "III",
+      "para": "41",
+      "clause": "(2)",
+      "sentence": "only those HFCs which satisfy the criteria given in Paragraph 41(1) above, would be eligible.",
+      "mustDo": "HFC: join multi-HFC JV only if eligible",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "only",
+        "above"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g134",
+      "chapter": "III",
+      "para": "41",
+      "clause": "(3)",
+      "sentence": "the contribution by all companies in the same group shall be counted for the limit of 50 per cent prescribed for the HFC",
+      "mustDo": "HFC: count group contributions in 50% limit",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g135",
+      "chapter": "III",
+      "para": "41",
+      "clause": "(4)",
+      "sentence": "The relaxation, if permitted, will be subject to compliance by the HFC with all regulatory conditions specified under the guidelines",
+      "mustDo": "HFC: comply with conditions of any relaxation",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [
+        "if relaxation is permitted"
+      ],
+      "meaningWords": [
+        "all"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g136",
+      "chapter": "III",
+      "para": "42",
+      "clause": "(1)",
+      "sentence": "can make investments up to 10 per cent of the Owned Fund of the HFC or ₹50 crore, whichever is lower",
+      "mustDo": "HFC: cap insurance investment at 10% or ₹50 crore",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "whichever is lower",
+        "up to"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g137",
+      "chapter": "III",
+      "para": "42",
+      "clause": "(1)",
+      "sentence": "Such participation shall be treated as an investment and should be without any contingent liability for the HFC.",
+      "mustDo": "HFC: treat as investment, no contingent liability",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "should"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g138",
+      "chapter": "III",
+      "para": "42",
+      "clause": "(1)(i)",
+      "sentence": "The NOF of the HFC should not be less than ₹100 crore;",
+      "mustDo": "HFC: NOF at least ₹100 crore for investment",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "should not",
+        "not be",
+        "less than"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g139",
+      "chapter": "III",
+      "para": "42",
+      "clause": "(1)(ii)",
+      "sentence": "The CRAR of the HFC should be not less than 12%;",
+      "mustDo": "HFC: CRAR at least 12% for investment",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "should",
+        "not less than"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g140",
+      "chapter": "III",
+      "para": "42",
+      "clause": "(1)(iii)",
+      "sentence": "The level of net non-performing assets should be not more than 3% of the total outstanding assets taken together;",
+      "mustDo": "HFC: net NPA at most 3% for investment",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "should",
+        "more than",
+        "not"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g141",
+      "chapter": "III",
+      "para": "42",
+      "clause": "(1)(iv)",
+      "sentence": "The HFC should have net profit for the last three continuous years;",
+      "mustDo": "HFC: net profit three years for investment",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "should"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g142",
+      "chapter": "III",
+      "para": "42",
+      "clause": "(1)(v)",
+      "sentence": "The track record of the performance of the subsidiaries, if any, of the concerned HFC should be satisfactory;",
+      "mustDo": "HFC: satisfactory subsidiaries' record for investment",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "should"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g143",
+      "chapter": "III",
+      "para": "42",
+      "clause": "(1)(vi)",
+      "sentence": "Regulatory compliance and servicing public deposits, if held.",
+      "mustDo": "HFC: compliance and deposit servicing for investment",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [],
+      "risk": "normal"
+    },
+    {
+      "id": "g144",
+      "chapter": "III",
+      "para": "43",
+      "clause": null,
+      "sentence": "No HFC would be allowed to conduct such business departmentally.",
+      "mustDo": "HFC: no departmental insurance business",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "no"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g145",
+      "chapter": "III",
+      "para": "43",
+      "clause": null,
+      "sentence": "will not normally be allowed to join the insurance company on risk participation basis.",
+      "mustDo": "HFC group entities normally not on risk participation",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "not"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g146",
+      "chapter": "III",
+      "para": "44",
+      "clause": null,
+      "sentence": "HFCs entering into insurance business … will be required to obtain prior approval of the Bank.",
+      "mustDo": "HFC: prior approval before insurance business",
+      "bearer": "entity",
+      "due": "prior",
+      "dutyType": "board_approval",
+      "conditions": [],
+      "meaningWords": [
+        "required"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g147",
+      "chapter": "III",
+      "para": "44",
+      "clause": null,
+      "sentence": "Application along with supporting documents is to be submitted by the HFC to the Bank.",
+      "mustDo": "HFC: submit application with supporting documents",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "return",
+      "conditions": [],
+      "meaningWords": [],
+      "risk": "high"
+    },
+    {
+      "id": "g148",
+      "chapter": "III",
+      "para": "44",
+      "clause": null,
+      "sentence": "It should be ensured that risks involved in insurance business do not get transferred to the HFC",
+      "mustDo": "HFC: keep insurance risks off HFC",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "should",
+        "not"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g149",
+      "chapter": "III",
+      "para": "44",
+      "clause": null,
+      "sentence": "There should be an 'arms-length' relationship between the HFCs and the insurance outfit.",
+      "mustDo": "HFC: keep arm's-length relationship with insurer",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "should"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g150",
+      "chapter": "III",
+      "para": "45",
+      "clause": null,
+      "sentence": "A comprehensive Board approved policy regarding undertaking insurance distribution… should be formulated",
+      "mustDo": "HFC: Board-approved insurance distribution policy",
+      "bearer": "board",
+      "due": null,
+      "dutyType": "policy",
+      "conditions": [],
+      "meaningWords": [
+        "should"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g151",
+      "chapter": "III",
+      "para": "45",
+      "clause": null,
+      "sentence": "services should be offered to customers in accordance with this policy",
+      "mustDo": "HFC: offer insurance services per policy",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "should"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g152",
+      "chapter": "III",
+      "para": "45",
+      "clause": null,
+      "sentence": "The policy will also encompass issues of customer appropriateness and suitability as well as grievance redressal.",
+      "mustDo": "HFC: policy covers suitability and grievances",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "policy",
+      "conditions": [],
+      "meaningWords": [],
+      "risk": "normal"
+    },
+    {
+      "id": "g153",
+      "chapter": "III",
+      "para": "45",
+      "clause": null,
+      "sentence": "HFCs or their group entities may undertake either insurance broking or corporate agency business.",
+      "mustDo": "HFC group: either broking or corporate agency, not both",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "may"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g154",
+      "chapter": "III",
+      "para": "46",
+      "clause": null,
+      "sentence": "The IRDA (Licensing of Corporate Agents) Regulations, 2002… should be complied with by HFCs undertaking these activities.",
+      "mustDo": "HFC: comply with IRDA licensing regulations",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "should"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g155",
+      "chapter": "III",
+      "para": "46",
+      "clause": null,
+      "sentence": "should be maintained with a scheduled commercial bank.",
+      "mustDo": "HFC broker: keep IRDA deposit with scheduled commercial bank",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "should"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g156",
+      "chapter": "III",
+      "para": "47",
+      "clause": "(1)",
+      "sentence": "All employees dealing with insurance agency/ broking business should possess the requisite qualification prescribed by IRDA.",
+      "mustDo": "HFC: staff selling insurance hold IRDA qualification",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "should",
+        "all"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g157",
+      "chapter": "III",
+      "para": "47",
+      "clause": "(2)",
+      "sentence": "There should be a system of assessment of the suitability of products for customers.",
+      "mustDo": "HFC: have product suitability assessment system",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "should"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g158",
+      "chapter": "III",
+      "para": "47",
+      "clause": "(2)",
+      "sentence": "will require the HFC to necessarily undertake a customer need assessment prior to sale.",
+      "mustDo": "HFC: assess customer needs before sale",
+      "bearer": "entity",
+      "due": "prior to sale",
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "prior to"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g159",
+      "chapter": "III",
+      "para": "47",
+      "clause": "(2)",
+      "sentence": "It should be ensured that there is a standardized system of assessing the needs of the customer",
+      "mustDo": "HFC: standardised customer-needs assessment",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "should"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g160",
+      "chapter": "III",
+      "para": "47",
+      "clause": "(3)",
+      "sentence": "HFCs should treat their customers fairly, honestly and transparently, with regard to suitability",
+      "mustDo": "HFC: treat customers fairly on suitability",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "should"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g161",
+      "chapter": "III",
+      "para": "48",
+      "clause": null,
+      "sentence": "There should be no violation of the guidelines issued by IRDA in payment of commissions/ brokerage/ incentives.",
+      "mustDo": "HFC: follow IRDA rules on commissions",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "should",
+        "no"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g162",
+      "chapter": "III",
+      "para": "48",
+      "clause": null,
+      "sentence": "it must be ensured that no incentive (cash or non-cash) should be paid to the staff engaged in insurance",
+      "mustDo": "HFC: no insurer incentives to insurance staff",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "should",
+        "must",
+        "no"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g163",
+      "chapter": "III",
+      "para": "49",
+      "clause": "(1)",
+      "sentence": "The HFCs should not follow any restrictive practices of forcing a customer to either opt for products",
+      "mustDo": "HFC: don't force insurance products on customers",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "should not"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g164",
+      "chapter": "III",
+      "para": "49",
+      "clause": "(1)",
+      "sentence": "It should be prominently stated in all publicity material distributed by the HFC that the purchase",
+      "mustDo": "HFC: state voluntary purchase in publicity",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "disclosure",
+      "conditions": [],
+      "meaningWords": [
+        "should",
+        "all"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g165",
+      "chapter": "III",
+      "para": "49",
+      "clause": "(2)",
+      "sentence": "the details of fees/ brokerage received in respect of insurance broking/ agency business undertaken by them should be disclosed",
+      "mustDo": "HFC: disclose insurance fees/brokerage received",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "disclosure",
+      "conditions": [],
+      "meaningWords": [
+        "should"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g166",
+      "chapter": "III",
+      "para": "49",
+      "clause": "Note (i)",
+      "sentence": "Holding of equity by a promoter HFC in an insurance company … will be subject to compliance with any rules",
+      "mustDo": "HFC: follow rules on insurance equity holding",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [],
+      "risk": "normal"
+    },
+    {
+      "id": "g167",
+      "chapter": "III",
+      "para": "50",
+      "clause": null,
+      "sentence": "An NBFC desirous of undertaking distributing mutual funds, shall be required to adhere to the following stipulations:",
+      "mustDo": "Follow MF distribution stipulations",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [
+        "NBFC desirous of undertaking distributing mutual funds"
+      ],
+      "meaningWords": [
+        "shall",
+        "required"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g168",
+      "chapter": "III",
+      "para": "50",
+      "clause": "(1)(i)",
+      "sentence": "An NBFC shall comply with the SEBI guidelines / regulations, including its code of conduct, for distribution",
+      "mustDo": "Comply with SEBI rules for MF distribution",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g169",
+      "chapter": "III",
+      "para": "50",
+      "clause": "(1)(ii)",
+      "sentence": "An NBFC shall not adopt any restrictive practice of compelling its customers to opt for a particular mutual fund",
+      "mustDo": "Don't force customers to a particular mutual fund",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g170",
+      "chapter": "III",
+      "para": "50",
+      "clause": "(1)(ii)",
+      "sentence": "Its customers shall be allowed to exercise their own choice;",
+      "mustDo": "Allow customer choice of mutual fund",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g171",
+      "chapter": "III",
+      "para": "50",
+      "clause": "(1)(iii)",
+      "sentence": "All publicity materials shall prominently state that the participation by its customers in mutual fund products",
+      "mustDo": "State in publicity MF participation is voluntary",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "disclosure",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g172",
+      "chapter": "III",
+      "para": "50",
+      "clause": "(1)(iii)",
+      "sentence": "There shall be no 'linkage' either direct or indirect between the provisions of financial services",
+      "mustDo": "Don't link financial services to MF purchase",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "no"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g173",
+      "chapter": "III",
+      "para": "50",
+      "clause": "(1)(iv)",
+      "sentence": "An NBFC shall only act as an agent of its customers, forwarding their applications for purchase / sale of MF units",
+      "mustDo": "Act only as customers' agent for MF applications",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "only"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g174",
+      "chapter": "III",
+      "para": "50",
+      "clause": "(1)(iv)",
+      "sentence": "The purchase of units shall be at the customers' risk and without the NBFC guaranteeing any assured return;",
+      "mustDo": "Don't guarantee returns on MF units",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g175",
+      "chapter": "III",
+      "para": "50",
+      "clause": "(1)(v)",
+      "sentence": "An NBFC shall neither acquire units of mutual funds from the secondary market for sale to its customers",
+      "mustDo": "Don't buy MF units in secondary market for customers",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "neither"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g176",
+      "chapter": "III",
+      "para": "50",
+      "clause": "(1)(v)",
+      "sentence": "nor shall it buy back units of mutual funds from its customers",
+      "mustDo": "Don't buy back MF units from customers",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "nor"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g177",
+      "chapter": "III",
+      "para": "50",
+      "clause": "(1)(vi)",
+      "sentence": "it shall ensure that its own investments and the investments belonging to its customers are kept distinct",
+      "mustDo": "Keep own and customer investments distinct",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "records",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "ensure"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g178",
+      "chapter": "III",
+      "para": "50",
+      "clause": "(2)(i)",
+      "sentence": "An NBFC shall put in place a comprehensive Board approved policy regarding undertaking mutual funds distribution",
+      "mustDo": "Board-approved MF distribution policy",
+      "bearer": "board",
+      "due": null,
+      "dutyType": "policy",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g179",
+      "chapter": "III",
+      "para": "50",
+      "clause": "(2)(i)",
+      "sentence": "The services relating to the same shall be offered to its customers in accordance with this policy.",
+      "mustDo": "Offer MF services per the policy",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g180",
+      "chapter": "III",
+      "para": "50",
+      "clause": "(2)(i)",
+      "sentence": "The code of conduct prescribed by SEBI, as amended from time to time and as applicable, shall be complied with",
+      "mustDo": "Comply with SEBI code of conduct",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g181",
+      "chapter": "III",
+      "para": "50",
+      "clause": "(2)(ii)",
+      "sentence": "An NBFC shall be adhering to KYC guidelines and provisions of Prevention of Money Laundering Act, 2002.",
+      "mustDo": "Follow KYC and PMLA for MF distribution",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g182",
+      "chapter": "III",
+      "para": "51",
+      "clause": null,
+      "sentence": "An NBFC shall comply with other terms and conditions as the RBI may specify in this regard from time to time.",
+      "mustDo": "Comply with further RBI MF-distribution conditions",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "may",
+        "comply"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g183",
+      "chapter": "III",
+      "para": "52",
+      "clause": null,
+      "sentence": "Deposit accepting NBFC shall not undertake such activity.",
+      "mustDo": "Deposit-taking NBFC: no MTSS sub-agency",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [
+        "deposit accepting NBFC"
+      ],
+      "meaningWords": [
+        "shall not"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g184",
+      "chapter": "III",
+      "para": "53",
+      "clause": null,
+      "sentence": "An NBFC in the Base Layer shall not undertake Point of Presence (PoP) services for National Pension System (NPS)",
+      "mustDo": "Base Layer NBFC: no NPS PoP services",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [
+        "NBFC in the Base Layer"
+      ],
+      "meaningWords": [
+        "shall not"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g185",
+      "chapter": "III",
+      "para": "54",
+      "clause": null,
+      "sentence": "An NBFC (other than Base Layer NBFC) complying with the prescribed CRAR ... have made net profit in the preceding financial year ... after registration with PFRDA",
+      "mustDo": "Offer NPS PoP only if CRAR, profit, PFRDA-registered",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [
+        "NBFC other than Base Layer"
+      ],
+      "meaningWords": [],
+      "risk": "high"
+    },
+    {
+      "id": "g186",
+      "chapter": "III",
+      "para": "55",
+      "clause": null,
+      "sentence": "An eligible NBFC extending such services shall deposit the NPS subscription collected by them from the public ... on the day of collection itself ... into the designated Trustee Bank account",
+      "mustDo": "Deposit NPS subscriptions in Trustee Bank same day",
+      "bearer": "entity",
+      "due": "on the day of collection itself",
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g187",
+      "chapter": "III",
+      "para": "56",
+      "clause": null,
+      "sentence": "An NBFC conducting PoP services shall strictly adhere to the guidelines framed by PFRDA.",
+      "mustDo": "Follow PFRDA guidelines for PoP services",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g188",
+      "chapter": "III",
+      "para": "59",
+      "clause": null,
+      "sentence": "An NBFC shall be eligible to sponsor ... IDF-MFs with prior approval of the RBI subject to the following conditions",
+      "mustDo": "Sponsor IDF-MF only with prior RBI approval",
+      "bearer": "entity",
+      "due": "prior",
+      "dutyType": "board_approval",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g189",
+      "chapter": "III",
+      "para": "59",
+      "clause": "(1)",
+      "sentence": "An NBFC shall have a minimum NOF of ₹300 crore and CRAR of 15 percent;",
+      "mustDo": "IDF sponsor: NOF ₹300 crore and CRAR 15%",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "minimum"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g190",
+      "chapter": "III",
+      "para": "59",
+      "clause": "(2)",
+      "sentence": "Its net NPAs shall be less than three percent of the net advances;",
+      "mustDo": "IDF sponsor: net NPA below 3%",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "less than"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g191",
+      "chapter": "III",
+      "para": "59",
+      "clause": "(3)",
+      "sentence": "It shall have been in existence for at least five years;",
+      "mustDo": "IDF sponsor: in existence at least five years",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "at least"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g192",
+      "chapter": "III",
+      "para": "59",
+      "clause": "(4)",
+      "sentence": "It shall be earning profits for the last three years and its performance shall be satisfactory;",
+      "mustDo": "IDF sponsor: profitable three years, satisfactory performance",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g193",
+      "chapter": "III",
+      "para": "59",
+      "clause": "(5)",
+      "sentence": "The CRAR of the NBFC post investment in the IDF-MF shall not be less than the regulatory minimum prescribed for it;",
+      "mustDo": "IDF sponsor: keep CRAR at minimum after investment",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not",
+        "minimum",
+        "not be",
+        "less than"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g194",
+      "chapter": "III",
+      "para": "59",
+      "clause": "(6)",
+      "sentence": "An NBFC shall continue to maintain the required level of NOF after accounting for investment in the proposed IDF-MF",
+      "mustDo": "IDF sponsor: maintain NOF after investment",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "required",
+        "maintain"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g195",
+      "chapter": "III",
+      "para": "59",
+      "clause": "(7)",
+      "sentence": "There shall be no supervisory concerns with respect to the NBFC.",
+      "mustDo": "IDF sponsor: no supervisory concerns",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "no"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g196",
+      "chapter": "III",
+      "para": "60",
+      "clause": null,
+      "sentence": "An NBFC that fulfils the eligibility criteria as above shall approach the Department of Regulation of the RBI ... for prior approval to sponsor IDF-MFs.",
+      "mustDo": "Apply to RBI Department of Regulation for IDF approval",
+      "bearer": "entity",
+      "due": "prior",
+      "dutyType": "return",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "above"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g197",
+      "chapter": "III",
+      "para": "60A",
+      "clause": null,
+      "sentence": "those NBFCs which are group entities of a Scheduled Commercial Bank should adhere to the applicable provisions",
+      "mustDo": "Bank-group NBFC: follow parent bank's applicable provisions",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [
+        "NBFCs which are group entities of a Scheduled Commercial Bank",
+        "in case a particular business/activity is being undertaking by both the NBFC as well as its parent bank"
+      ],
+      "meaningWords": [
+        "should"
+      ],
+      "risk": "normal"
+    }
+  ],
+  "notDuties": [
+    {
+      "chapter": "I",
+      "para": "1",
+      "sentence": "These Directions shall be called the Reserve Bank of India (Non-Banking Financial Companies",
+      "reason": "short title"
+    },
+    {
+      "chapter": "I",
+      "para": "2",
+      "sentence": "These Directions shall come into force with immediate effect.",
+      "reason": "commencement"
+    },
+    {
+      "chapter": "I",
+      "para": "3",
+      "sentence": "These Directions shall be applicable to the following Non-Banking Financial Companies",
+      "reason": "applicability"
+    },
+    {
+      "chapter": "I",
+      "para": "3",
+      "sentence": "These Directions are not applicable for the following:",
+      "reason": "applicability"
+    },
+    {
+      "chapter": "III",
+      "para": "16",
+      "sentence": "The application from the NBFC seeking No Objection shall be considered subject to compliance with general and specific conditions prescribed in paragraphs 17 and 18.",
+      "reason": "RBI's own process"
+    },
+    {
+      "chapter": "III",
+      "para": "17",
+      "sentence": "The RBI reserves the right to withdraw the permission granted for overseas investment in case any adverse feature comes to its notice.",
+      "reason": "RBI's own power"
+    },
+    {
+      "chapter": "III",
+      "para": "17",
+      "sentence": "All approvals for investment abroad shall be subject to this condition.",
+      "reason": "RBI approval condition"
+    },
+    {
+      "chapter": "III",
+      "para": "18",
+      "sentence": "The issuance of a No Objection Certificate (NoC) by the RBI is independent of the overseas regulators' approval process.",
+      "reason": "RBI's own process"
+    },
+    {
+      "chapter": "III",
+      "para": "20",
+      "sentence": "These directions are in addition to those prescribed by Foreign Exchange Department for overseas investment.",
+      "reason": "scope statement"
+    },
+    {
+      "chapter": "III",
+      "para": "20",
+      "sentence": "Financial sector for this purpose would mean a sector/service regulated by a Financial Sector Regulator",
+      "reason": "definition (footnote 6)"
+    },
+    {
+      "chapter": "III",
+      "para": "21",
+      "sentence": "Unregistered CICs making overseas investment in non-financial sector shall not require registration from the Bank",
+      "reason": "exemption"
+    },
+    {
+      "chapter": "III",
+      "para": "21",
+      "sentence": "a CIC need not obtain prior approval from RBI, for overseas investment in non-financial sector.",
+      "reason": "exemption"
+    },
+    {
+      "chapter": "III",
+      "para": "22",
+      "sentence": "For this purpose, the risk weights applicable shall be as provided for in the directions.",
+      "reason": "cross-reference"
+    },
+    {
+      "chapter": "III",
+      "para": "22",
+      "sentence": "The CIC can issue guarantees / letter of comfort to the overseas subsidiary engaged in non-financial activity;",
+      "reason": "permission"
+    },
+    {
+      "chapter": "III",
+      "para": "22",
+      "sentence": "If any serious adverse features come to the notice of the Bank, the permission granted shall be withdrawn.",
+      "reason": "RBI's own power"
+    },
+    {
+      "chapter": "III",
+      "para": "22",
+      "sentence": "companies undertaking activities such as financial consultancy and advisory services shall not be considered as shell companies",
+      "reason": "definition/exception"
+    },
+    {
+      "chapter": "III",
+      "para": "22",
+      "sentence": "the approvals given for setting up the WOS/JV abroad shall be reviewed;",
+      "reason": "RBI's own power"
+    },
+    {
+      "chapter": "III",
+      "para": "28",
+      "sentence": "An NBFC registered with the RBI shall be permitted to set up a joint venture (JV) company for undertaking insurance business",
+      "reason": "permission"
+    },
+    {
+      "chapter": "III",
+      "para": "28",
+      "sentence": "The RBI may, on a selective basis, permit a higher equity contribution by a promoter NBFC initially",
+      "reason": "RBI's own power"
+    },
+    {
+      "chapter": "III",
+      "para": "28",
+      "sentence": "the RBI may, on a case-to-case basis, consider need-based relaxation of the 50 percent group limit",
+      "reason": "RBI's own power"
+    },
+    {
+      "chapter": "III",
+      "para": "29",
+      "sentence": "participation by more than one NBFC in the equity of the insurance JV may be permitted.",
+      "reason": "RBI's own power"
+    },
+    {
+      "chapter": "III",
+      "para": "32",
+      "sentence": "An NBFC may take up insurance agency business on fee basis and without risk participation, without obtaining the approval of the RBI",
+      "reason": "permission"
+    },
+    {
+      "chapter": "III",
+      "para": "34",
+      "sentence": "may be permitted to set up a joint venture company for undertaking insurance business with risk participation",
+      "reason": "permission"
+    },
+    {
+      "chapter": "III",
+      "para": "34",
+      "sentence": "No ceiling is prescribed for CICs in their investment in an insurance joint venture.",
+      "reason": "exemption"
+    },
+    {
+      "chapter": "III",
+      "para": "37",
+      "sentence": "CICs shall be permitted to invest up to 100% of the equity of the insurance company",
+      "reason": "permission"
+    },
+    {
+      "chapter": "III",
+      "para": "38",
+      "sentence": "more than one CIC may be allowed to participate in the equity of the insurance joint venture.",
+      "reason": "RBI's own power"
+    },
+    {
+      "chapter": "III",
+      "para": "39",
+      "sentence": "The Bank will give permission on case to case basis keeping in view all relevant factors.",
+      "reason": "RBI's own power"
+    },
+    {
+      "chapter": "III",
+      "para": "39",
+      "sentence": "CICs exempted from registration with the Bank in terms of the applicable directions, shall not require prior approval",
+      "reason": "exemption"
+    },
+    {
+      "chapter": "III",
+      "para": "40",
+      "sentence": "may take up insurance agency business on fee basis and without any risk participation, without the approval of the Bank",
+      "reason": "permission"
+    },
+    {
+      "chapter": "III",
+      "para": "41",
+      "sentence": "HFCs which satisfy the eligibility criteria given below will be permitted to set up an Insurance JV Company",
+      "reason": "permission"
+    },
+    {
+      "chapter": "III",
+      "para": "41",
+      "sentence": "On a selective basis, the Bank may permit a higher equity contribution",
+      "reason": "RBI's own power"
+    },
+    {
+      "chapter": "III",
+      "para": "44",
+      "sentence": "The Bank will give permission to HFC on case to case basis",
+      "reason": "RBI's own power"
+    },
+    {
+      "chapter": "III",
+      "para": "47",
+      "sentence": "Pure risk term products … will be deemed universally suitable products",
+      "reason": "deeming provision"
+    },
+    {
+      "chapter": "III",
+      "para": "48",
+      "sentence": "This may be factored in while formulating a suitable performance assessment and incentive structure for staff.",
+      "reason": "advisory 'may'"
+    },
+    {
+      "chapter": "III",
+      "para": "49",
+      "sentence": "Eligibility criteria would be reckoned with reference to the latest available audited balance sheet for the previous year;",
+      "reason": "interpretation (Note ii)"
+    },
+    {
+      "chapter": "III",
+      "para": "49",
+      "sentence": "Provisions of the National Housing Bank Act, 1987 would be applicable for such investments while computing the Net Owned Fund of the HFC.",
+      "reason": "applicability (Note iii)"
+    },
+    {
+      "chapter": "III",
+      "para": "52",
+      "sentence": "A non-deposit accepting NBFC may act as sub-agent under MTSS without prior approval of the RBI.",
+      "reason": "permission"
+    },
+    {
+      "chapter": "III",
+      "para": "54",
+      "sentence": "shall be permitted to undertake PoP services under PFRDA for NPS",
+      "reason": "permission"
+    },
+    {
+      "chapter": "III",
+      "para": "57",
+      "sentence": "Any violation of the above instructions shall invite supervisory action",
+      "reason": "RBI's own power (sanction)"
+    },
+    {
+      "chapter": "III",
+      "para": "58",
+      "sentence": "An Infrastructure Debt Fund (IDF) shall be established either as:",
+      "reason": "structural definition"
+    },
+    {
+      "chapter": "IV",
+      "para": "61",
+      "sentence": "shall continue to remain repealed.",
+      "reason": "repeal"
+    },
+    {
+      "chapter": "IV",
+      "para": "62",
+      "sentence": "shall continue to be governed",
+      "reason": "saving clause"
+    },
+    {
+      "chapter": "IV",
+      "para": "63",
+      "sentence": "in addition to, and not in derogation of",
+      "reason": "other laws"
+    },
+    {
+      "chapter": "IV",
+      "para": "64",
+      "sentence": "shall be final and binding.",
+      "reason": "RBI's own power (interpretation)"
+    }
+  ],
+  "notes": "Page shows 'Updated as on December 07, 2026'; WebFetch served a stored copy retrieved 2026-12-23. Paras 13 and 14 are deleted w.e.f. January 1, 2026 (footnotes 4, 5). Section A.2 (paras 20-22) and C.2 (paras 34-39) bind CICs, and C.3 (paras 40-49) binds HFCs; mustDo is prefixed 'CIC:' / 'HFC:' for those. Eligibility criteria (e.g. 17(8), 28(4), 41(1), 59(1)-(7)) are recorded as duties because the entity must meet them to undertake the activity; a reviewer may prefer to treat them as conditions. Para 9 (20% aggregate cap across all REs) is a collective limit, kept as a duty because each NBFC's contribution must respect it. Para 45 'may undertake either insurance broking or corporate agency' recorded as a prohibition on doing both. Para 57 (violation invites supervisory action, cancellation) is a penalty clause, listed as notDuty; it makes the PoP duties (53-56) penalty-linked. Para 60A applies to NBFCs that are group entities of a Scheduled Commercial Bank (amended w.e.f. December 5, 2025, footnote 7). meaningWords is empty for 10 duties whose captured fragment holds no directional word (the 'shall' sits in the lead-in or in text the fetch tool cut)."
+}

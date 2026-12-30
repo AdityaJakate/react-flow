@@ -29,6 +29,6 @@ it('says who reviewed each duty in the Reviewed list', () => {
   const done = [reviewItem({ code: 'a', title: 'First', reviewState: 'reviewed', reviewedBy: 'asha', reviewedAt: '2026-12-12T10:00:00Z', reportsNew: 1, reportsTotal: 1 })];
   render(<ReviewQueueList items={done} state="reviewed" onOpen={() => {}} />);
   expect(screen.getByRole('list', { name: 'Reviewed duties' })).toBeInTheDocument();
-  expect(screen.getByRole('button', { name: /First/ })).toHaveTextContent('Reviewed by asha, 12 Dec 2026');
+  expect(screen.getByRole('button', { name: /First/ })).toHaveTextContent('Checked by asha · 12 Dec 2026');
   expect(screen.getByRole('button', { name: /First/ })).toHaveTextContent('1 new report');
 });

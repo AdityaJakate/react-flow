@@ -73,6 +73,21 @@ public class ChangeFeed {
         }, this::row);
     }
 
+    /** For the changes export: up to {@code limit} changes after {@code after}, as {@link #since} reads them. */
+    public List<SiteChangeView> after(Instant after, int limit, Map<String, Object> profile) {
+        Timestamp at = Timestamp.from(after);
+        Optional<ProfileMatch> match = matches.forProfile(profile);
+        if (match.isEmpty()) return jdbc.query(SELECT.formatted(""), this::row, at, limit);
+        Long[] applying = applyingDocumentIds(match.get()).toArray(Long[]::new);
+        return jdbc.query(con -> {
+            var ps = con.prepareStatement(SELECT.formatted("and o.document_id = any(?)"));
+            ps.setTimestamp(1, at);
+            ps.setArray(2, con.createArrayOf("bigint", applying));
+            ps.setInt(3, limit);
+            return ps;
+        }, this::row);
+    }
+
     private static Instant instant(String since) {
         if (since == null || since.isBlank()) throw new IllegalArgumentException("since is required, as an instant such as 2026-12-01T00:00:00Z.");
         try {

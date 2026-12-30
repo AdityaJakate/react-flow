@@ -61,15 +61,18 @@ class FixedSteps {
     }
 
     private Step trustCheck() {
-        JobRun last = trust.lastRun().map(r -> ran(r.ranAt(), "Due rules read for %d duties. %d quotes checked, %d removed, %d waiting for RBI's text."
+        JobRun last = trust.lastRun().map(r -> ran(r.ranAt(), ("Due rules read for %d duties. %d quotes checked, %d removed, %d waiting for RBI's text. "
+                + "%d AI duties checked, %d pass every automatic check.")
                 .formatted(r.dueRulesRead().values().stream().mapToInt(Integer::intValue).sum(), r.quotesVerified(), r.quotesRemoved(),
-                        r.quotesWaitingForText()))).orElse(null);
+                        r.quotesWaitingForText(), r.checks() == null ? 0 : r.checks().checked(), r.checks() == null ? 0 : r.checks().autoChecked())))
+                .orElse(null);
         return onTimer(TRUST_CHECK, "Check quotes and read due dates",
                 "Reads a due rule for every duty that has none, and checks every unchecked quote against RBI's stored text of the "
-                        + "paragraphs it cites. A quote the text doesn't contain is removed; one whose text isn't stored yet waits.",
+                        + "paragraphs it cites. A quote the text doesn't contain is removed; one whose text isn't stored yet waits. "
+                        + "Then runs the automatic checks on every AI duty again: exact sentence, figures, meaning words and due wording.",
                 TrustBackfill.CRON, backfillsOn(), last,
-                List.of("Duties without a due rule", "Unchecked quotes", "RBI's stored text of the cited paragraphs"),
-                List.of("Due rules", "Quotes marked as RBI's words, or removed"));
+                List.of("Duties without a due rule", "Unchecked quotes", "RBI's stored text of the cited paragraphs", "Live AI duties"),
+                List.of("Due rules", "Quotes marked as RBI's words, or removed", "Each AI duty's automatic checks and label"));
     }
 
     private Step sorting() {

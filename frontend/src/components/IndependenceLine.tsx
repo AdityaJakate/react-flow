@@ -2,6 +2,9 @@ import { fmtDate } from '../api/format';
 
 export const RBI_HOME = 'https://www.rbi.org.in';
 
+/** The site footer's second line. */
+export const SITE_INDEPENDENCE = 'RBI Simplify is independent of the Reserve Bank of India.';
+
 /** "RBI text read on 22 Dec 2026.", or nothing when no date is known. */
 export const readOnText = (readOn?: string) => (readOn ? `RBI text read on ${fmtDate(readOn)}.` : '');
 

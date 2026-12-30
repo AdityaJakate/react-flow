@@ -137,7 +137,7 @@ class ClassificationIntegrationTest {
         mvc.perform(put("/api/admin/obligations/o8/classification").with(csrf())
                 .contentType(MediaType.APPLICATION_JSON).content("{\"dutyType\": \"policy\"}")).andExpect(status().is4xxClientError());
 
-        AiResult reading = new AiResult(List.of("A summary."), "", List.of(
+        AiResult reading = new AiResult(AiResult.uncited("A summary."), "", List.of(
                 new AiResult.Duty("Report suspicious transactions to FIU-IND", "Plain.", List.of("53"), "", "return", List.of("principal_officer")),
                 new AiResult.Duty("Ask existing customers for PAN or Form 60", "Plain.", List.of("43"), "", "urgent", List.of())), List.of());
         tx.executeWithoutResult(s -> ai.store(documents.findByCode("kyc").orElseThrow(), new Simplifier.Answer(reading, "Done", "m", 1, 1)));

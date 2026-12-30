@@ -1,0 +1,654 @@
+{
+  "document": "md-13644",
+  "title": "Reserve Bank of India (Commercial Banks – Concurrent Audit) Directions, 2026",
+  "sourceUrl": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13644",
+  "fetchedAt": "2026-12-28",
+  "labelledBy": "Compliance expert agent (AI), not a person",
+  "complete": true,
+  "gaps": [],
+  "duties": [
+    {
+      "id": "g1",
+      "chapter": "II",
+      "para": "6",
+      "clause": null,
+      "sentence": "The detailed scope of the concurrent audit shall be determined and approved by the Audit Committee of the Board (ACB) / Local Management (LM) in case of foreign banks.",
+      "mustDo": "ACB/LM to determine and approve concurrent audit scope",
+      "bearer": "committee",
+      "due": null,
+      "dutyType": "board_approval",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g2",
+      "chapter": "II",
+      "para": "7",
+      "clause": "(i)",
+      "sentence": "ACB / LM of the bank shall decide (i) the maximum tenure of external concurrent auditors, and (ii) remuneration to be paid to external concurrent auditors.",
+      "mustDo": "ACB/LM to decide maximum tenure of external concurrent auditors",
+      "bearer": "committee",
+      "due": null,
+      "dutyType": "board_approval",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "maximum"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g3",
+      "chapter": "II",
+      "para": "7",
+      "clause": "(ii)",
+      "sentence": "ACB / LM of the bank shall decide (i) the maximum tenure of external concurrent auditors, and (ii) remuneration to be paid to external concurrent auditors.",
+      "mustDo": "ACB/LM to decide remuneration of external concurrent auditors",
+      "bearer": "committee",
+      "due": null,
+      "dutyType": "board_approval",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g4",
+      "chapter": "II",
+      "para": "8",
+      "clause": null,
+      "sentence": "ACB / LM of the bank shall review the effectiveness of the Concurrent Audit System as well as the performance of the concurrent auditors on an annual basis and take necessary measures to suitably strengthen the system.",
+      "mustDo": "ACB/LM to review concurrent audit system and auditors annually",
+      "bearer": "committee",
+      "due": "on an annual basis",
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "annual"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g5",
+      "chapter": "III",
+      "para": "9",
+      "clause": null,
+      "sentence": "The Head of Internal Audit (HIA) at its discretion, with the prior approval of the ACB or the LM, shall determine the scope of work to be entrusted to concurrent auditors, including the coverage of business activities and branches.",
+      "mustDo": "HIA to set concurrent audit scope with prior ACB/LM approval",
+      "bearer": "officer",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [
+        "with the prior approval of the ACB or the LM"
+      ],
+      "meaningWords": [
+        "shall",
+        "prior approval"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g6",
+      "chapter": "III",
+      "para": "10",
+      "clause": null,
+      "sentence": "The bank shall, however, ensure that risk sensitive areas identified by it as per its specific business models are covered under concurrent audit.",
+      "mustDo": "Cover bank-identified risk-sensitive areas in concurrent audit",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "ensure"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g7",
+      "chapter": "III",
+      "para": "10",
+      "clause": null,
+      "sentence": "The broad areas of coverage under concurrent audit shall be based on the identified risk of the unit and must include random transaction testing of sufficiently large sample of such transactions wherever required.",
+      "mustDo": "Base audit coverage on each unit's identified risk",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g8",
+      "chapter": "III",
+      "para": "10",
+      "clause": null,
+      "sentence": "The broad areas of coverage under concurrent audit shall be based on the identified risk of the unit and must include random transaction testing of sufficiently large sample of such transactions wherever required.",
+      "mustDo": "Include random testing of a sufficiently large transaction sample",
+      "bearer": "entity",
+      "due": "wherever required",
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "must",
+        "sufficiently large",
+        "wherever required"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g9",
+      "chapter": "III",
+      "para": "11",
+      "clause": null,
+      "sentence": "The bank shall ensure that the concurrent audit, at minimum, covers the following areas, as applicable:",
+      "mustDo": "Cover at least the 14 listed areas in concurrent audit",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [
+        "as applicable"
+      ],
+      "meaningWords": [
+        "shall",
+        "at minimum"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g10",
+      "chapter": "III",
+      "para": "12",
+      "clause": null,
+      "sentence": "The bank shall ensure that all Centralized Processing Centres including centres undertaking business origination and monitoring functions, are covered under concurrent audit.",
+      "mustDo": "Bring all Centralized Processing Centres under concurrent audit",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "all"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g11",
+      "chapter": "III",
+      "para": "13",
+      "clause": null,
+      "sentence": "The bank shall formulate a Board or ACB approved policy specifying whether concurrent audit shall be conducted through its own staff or through external auditors, including retired staff of its own bank, as considered appropriate.",
+      "mustDo": "Have Board/ACB-approved policy on own staff vs external auditors",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "board_approval",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g12",
+      "chapter": "III",
+      "para": "14",
+      "clause": null,
+      "sentence": "The HIA in the bank shall participate in selection of concurrent auditors where such function is outsourced",
+      "mustDo": "HIA to take part in selecting outsourced concurrent auditors",
+      "bearer": "officer",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [
+        "where such function is outsourced"
+      ],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g13",
+      "chapter": "III",
+      "para": "14",
+      "clause": null,
+      "sentence": "The HIA in the bank shall participate in selection of concurrent auditors where such function is outsourced and shall be responsible for the quality review (including skills of the staff employed) of the work of the concurrent auditors reporting to them.",
+      "mustDo": "HIA to quality-review concurrent auditors' work and staff skills",
+      "bearer": "officer",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g14",
+      "chapter": "III",
+      "para": "14",
+      "clause": null,
+      "sentence": "It shall, however, be ensured that if any partner of a Chartered Accountant firm is a Director on the Board of a bank no partner of the same firm shall be appointed as concurrent auditor in the same bank.",
+      "mustDo": "Do not appoint firm whose partner is a bank director",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [
+        "if any partner of a Chartered Accountant firm is a Director on the Board of a bank"
+      ],
+      "meaningWords": [
+        "shall not",
+        "no partner"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g15",
+      "chapter": "III",
+      "para": "15",
+      "clause": null,
+      "sentence": "Where the bank has engaged its own officials as concurrent auditors, it shall ensure that such officials are experienced, well trained, and sufficiently senior.",
+      "mustDo": "Use experienced, trained, senior officials as in-house concurrent auditors",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [
+        "Where the bank has engaged its own officials as concurrent auditors"
+      ],
+      "meaningWords": [
+        "shall",
+        "sufficiently"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g16",
+      "chapter": "III",
+      "para": "15",
+      "clause": null,
+      "sentence": "The staff engaged in concurrent audit must be independent of the branch / business unit, where concurrent audit is conducted.",
+      "mustDo": "Keep concurrent audit staff independent of the audited unit",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "must"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g17",
+      "chapter": "III",
+      "para": "16",
+      "clause": null,
+      "sentence": "Where the bank appoints an external audit firm as a concurrent auditor and identifies any serious acts of omission or commission in the discharge of its responsibilities, the bank shall provide the audit firm a reasonable opportunity of being heard before taking any adverse action; cancel the appointment of the audit firm, where such omission or commission is established, and report the matter to ACB / LM of the bank, RBI and Institute of Chartered Accountants of India (ICAI).",
+      "mustDo": "Hear the audit firm before adverse action",
+      "bearer": "entity",
+      "due": "before taking any adverse action",
+      "dutyType": "process",
+      "conditions": [
+        "identifies any serious acts of omission or commission in the discharge of its responsibilities"
+      ],
+      "meaningWords": [
+        "shall",
+        "before"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g18",
+      "chapter": "III",
+      "para": "16",
+      "clause": null,
+      "sentence": "Where the bank appoints an external audit firm as a concurrent auditor and identifies any serious acts of omission or commission in the discharge of its responsibilities, the bank shall provide the audit firm a reasonable opportunity of being heard before taking any adverse action; cancel the appointment of the audit firm, where such omission or commission is established, and report the matter to ACB / LM of the bank, RBI and Institute of Chartered Accountants of India (ICAI).",
+      "mustDo": "Cancel audit firm's appointment when lapse is established",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [
+        "where such omission or commission is established"
+      ],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g19",
+      "chapter": "III",
+      "para": "16",
+      "clause": null,
+      "sentence": "Where the bank appoints an external audit firm as a concurrent auditor and identifies any serious acts of omission or commission in the discharge of its responsibilities, the bank shall provide the audit firm a reasonable opportunity of being heard before taking any adverse action; cancel the appointment of the audit firm, where such omission or commission is established, and report the matter to ACB / LM of the bank, RBI and Institute of Chartered Accountants of India (ICAI).",
+      "mustDo": "Report audit firm's lapse to ACB/LM, RBI and ICAI",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "return",
+      "conditions": [
+        "where such omission or commission is established"
+      ],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g20",
+      "chapter": "III",
+      "para": "17",
+      "clause": null,
+      "sentence": "The bank shall put in place a policy for fixing accountability in cases of serious acts of omission or commission noticed in the working of bank's own staff or retired staff, working as concurrent auditors.",
+      "mustDo": "Have policy fixing accountability of in-house/retired-staff concurrent auditors",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "policy",
+      "conditions": [
+        "in cases of serious acts of omission or commission"
+      ],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g21",
+      "chapter": "III",
+      "para": "18",
+      "clause": "(1)",
+      "sentence": "the continuous tenure of an external concurrent auditor with the bank does not exceed five years;",
+      "mustDo": "Limit external concurrent auditor's continuous tenure to five years",
+      "bearer": "entity",
+      "due": "does not exceed five years",
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall ensure",
+        "does not exceed"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g22",
+      "chapter": "III",
+      "para": "18",
+      "clause": "(2)",
+      "sentence": "no concurrent auditor shall be allowed to continue with a branch / business unit for a period of more than three years;",
+      "mustDo": "Rotate concurrent auditor from a unit within three years",
+      "bearer": "entity",
+      "due": "for a period of more than three years",
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "no",
+        "more than"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g23",
+      "chapter": "III",
+      "para": "18",
+      "clause": "(3)",
+      "sentence": "the age limit for retired staff engaged as concurrent auditors does not exceed 70 years.",
+      "mustDo": "Do not engage retired staff auditors above age 70",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall ensure",
+        "does not exceed"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g24",
+      "chapter": "III",
+      "para": "19",
+      "clause": null,
+      "sentence": "The remuneration shall be commensurate with the scope and coverage of audit, skill sets required, number of staff required, and the time to be devoted for the audit.",
+      "mustDo": "Set auditor remuneration commensurate with scope, skills, staff, time",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "commensurate"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g25",
+      "chapter": "III",
+      "para": "20",
+      "clause": null,
+      "sentence": "The bank’s Internal Audit Department should develop a reporting system for concurrent auditors with the approval of ACB / LM.",
+      "mustDo": "Internal Audit to build concurrent audit reporting system, ACB-approved",
+      "bearer": "officer",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [
+        "with the approval of ACB / LM"
+      ],
+      "meaningWords": [
+        "should"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g26",
+      "chapter": "III",
+      "para": "21",
+      "clause": null,
+      "sentence": "The findings of the concurrent auditors shall be received in a structured format prescribed by the bank.",
+      "mustDo": "Prescribe a structured format for concurrent audit findings",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "records",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g27",
+      "chapter": "III",
+      "para": "22",
+      "clause": null,
+      "sentence": "Minor irregularities pointed out by the concurrent auditors shall be rectified on the spot.",
+      "mustDo": "Rectify minor audit irregularities on the spot",
+      "bearer": "entity",
+      "due": "on the spot",
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g28",
+      "chapter": "III",
+      "para": "22",
+      "clause": null,
+      "sentence": "The major deficiencies / aberrations noticed during audit should be immediately brought to the notice of Head Office / Controlling Office of the concerned branch / business unit of the bank.",
+      "mustDo": "Escalate major audit deficiencies to Head/Controlling Office immediately",
+      "bearer": "entity",
+      "due": "immediately",
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "should",
+        "immediately"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g29",
+      "chapter": "III",
+      "para": "23",
+      "clause": null,
+      "sentence": "A quarterly review containing important features brought out during concurrent audits should be placed before the ACB / LM.",
+      "mustDo": "Place quarterly concurrent audit review before ACB/LM",
+      "bearer": "entity",
+      "due": "quarterly",
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "should",
+        "quarterly"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g30",
+      "chapter": "III",
+      "para": "23",
+      "clause": null,
+      "sentence": "The zone-wise findings of concurrent audit shall be reported to ACB / LM on a quarterly basis.",
+      "mustDo": "Report zone-wise concurrent audit findings to ACB/LM quarterly",
+      "bearer": "entity",
+      "due": "on a quarterly basis",
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "shall",
+        "quarterly"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g31",
+      "chapter": "III",
+      "para": "24",
+      "clause": null,
+      "sentence": "Whenever fraudulent transactions are detected, they should immediately be reported to Internal Audit Department (Head Office) as also to the Chief Vigilance Officer as well as Branch Managers concerned (unless the branch manager is involved).",
+      "mustDo": "Report detected frauds immediately to Internal Audit, CVO, Branch Manager",
+      "bearer": "entity",
+      "due": "immediately",
+      "dutyType": "return",
+      "conditions": [
+        "unless the branch manager is involved"
+      ],
+      "meaningWords": [
+        "should",
+        "immediately",
+        "unless"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g32",
+      "chapter": "III",
+      "para": "25",
+      "clause": null,
+      "sentence": "Follow-up action on the concurrent audit reports and rectification of the deficiencies should be accorded high priority by the Head Office / Controlling Office of the concerned branch / business unit of the bank.",
+      "mustDo": "Give high priority to follow-up and rectification of audit findings",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [],
+      "meaningWords": [
+        "should",
+        "high priority"
+      ],
+      "risk": "normal"
+    }
+  ],
+  "notDuties": [
+    {
+      "chapter": "I",
+      "para": "1",
+      "sentence": "These Directions shall be called the Reserve Bank of India (Commercial Banks – Concurrent Audit) Directions, 2026.",
+      "reason": "short title"
+    },
+    {
+      "chapter": "I",
+      "para": "2",
+      "sentence": "These Directions shall come into effect immediately upon issuance.",
+      "reason": "commencement"
+    },
+    {
+      "chapter": "I",
+      "para": "3",
+      "sentence": "These Directions shall be applicable to Commercial Banks (hereinafter collectively referred to as ‘banks’ and individually as a ‘bank’).",
+      "reason": "applicability"
+    },
+    {
+      "chapter": "I",
+      "para": "4",
+      "sentence": "In these Directions, unless the context states otherwise, the terms herein shall bear the meaning assigned to them below.",
+      "reason": "definitions"
+    },
+    {
+      "chapter": "I",
+      "para": "4",
+      "sentence": "(1) ‘Audit Firm’ shall mean a Proprietorship Firm or Partnership Firm or Limited Liability Partnership (LLP).",
+      "reason": "definition (4(1))"
+    },
+    {
+      "chapter": "I",
+      "para": "5",
+      "sentence": "All other expressions unless defined herein shall have the same meaning as have been assigned to them under the Reserve Bank of India Act, 1934, Banking Regulation Act, 1949, or the Companies Act, 2013, or any statutory modification or re-enactment thereto or other regulations issued by RBI or the Glossary of Terms published by RBI or as used in commercial parlance, as the case may be.",
+      "reason": "definitions"
+    },
+    {
+      "chapter": "IV",
+      "para": "26",
+      "sentence": "The directions, instructions, and guidelines already repealed vide any of the directions, instructions, and guidelines listed in the above circular shall continue to remain repealed.",
+      "reason": "repealed text"
+    },
+    {
+      "chapter": "IV",
+      "para": "27",
+      "sentence": "Notwithstanding such repeal, any action taken or purported to have been taken, or initiated under the repealed directions, instructions, or guidelines shall continue to be governed by the provisions thereof.",
+      "reason": "saving clause"
+    },
+    {
+      "chapter": "IV",
+      "para": "27",
+      "sentence": "All approvals or acknowledgments granted under these repealed lists shall be deemed as governed by these Directions.",
+      "reason": "saving clause"
+    },
+    {
+      "chapter": "IV",
+      "para": "27",
+      "sentence": "Further, the repeal of these directions, instructions, or guidelines shall not in any way prejudicially affect:",
+      "reason": "saving clause"
+    },
+    {
+      "chapter": "IV",
+      "para": "27",
+      "sentence": "(3) any investigation, legal proceeding, or remedy in respect of any such right, privilege, obligation, liability, penalty, forfeiture, or punishment as aforesaid; and any such investigation, legal proceedings or remedy may be instituted, continued, or enforced and any such penalty, forfeiture or punishment may be imposed as if those directions, instructions, or guidelines had not been repealed.",
+      "reason": "saving clause (27(3))"
+    },
+    {
+      "chapter": "IV",
+      "para": "28",
+      "sentence": "The provisions of these Directions shall be in addition to, and not in derogation of the provisions of any other laws, rules, regulations or directions, for the time being in force.",
+      "reason": "application of other laws"
+    },
+    {
+      "chapter": "IV",
+      "para": "29",
+      "sentence": "For giving effect to the provisions of these Directions or to remove any difficulties in the application or interpretation of the provisions of these Directions, RBI may, if it considers necessary, issue necessary clarifications in respect of any matter covered herein and the interpretation of any provision of these Directions given by RBI shall be final and binding.",
+      "reason": "RBI's own power (clarification and final interpretation)"
+    },
+    {
+      "chapter": null,
+      "para": "Introduction",
+      "sentence": "In exercise of the powers conferred by Section 35A of the Banking Regulation Act, 1949, and all other provisions / laws enabling the Reserve Bank of India (‘RBI’) in this regard, RBI being satisfied that it is necessary and expedient in the public interest so to do, hereby, issues the Directions hereinafter specified.",
+      "reason": "RBI's own power (unnumbered Introduction)"
+    }
+  ],
+  "notes": "Page shows 'Updated as on October 01, 2026'; RBI/DoS/2026-27/409, DoS.CO.ARG.3/08.91.021/2026-27 dated July 31, 2026. WebFetch answered from a stored copy retrieved 2026-12-25 17:18 UTC. The tool returns verbatim quotes of at most about 125 characters, so each sentence was obtained as consecutive verbatim pieces and joined; quotes came through the tool's model and were not character-checked against the PDF (not opened). The two unnumbered Introduction paragraphs contain no duty. Para 7 is one sentence with two decisions, (i) tenure and (ii) remuneration, split into two duties. Para 13 prints footnote marker 1 after 'ACB'; the marker is left out of the sentence. Para 16 is one sentence with three actions (hear the firm, cancel the appointment, report to ACB/LM, RBI and ICAI); split into three duties. Para 10 second sentence split into two duties (risk-based coverage; random transaction testing). Para 11's list (1)-(14) is the minimum coverage of one audit, kept as one duty. Paras 20-25 use advisory 'should'; counted as duties per the guide. Para 18(3) (age limit 70 years) is marked normal risk; 18(1) and 18(2) (tenure limits) marked high as time limits."
+}

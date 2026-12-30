@@ -191,7 +191,7 @@ class DutyPassIntegrationTest {
             duties.add(new AiResult.Duty(title, "Plain.", List.of("41(1)"), "", "", List.of()));
         }
         duties.add(new AiResult.Duty(NO_TEXT, "Plain.", List.of("53"), "", "", List.of()));
-        AiResult reading = new AiResult(List.of("A summary."), "", duties, List.of());
+        AiResult reading = new AiResult(AiResult.uncited("A summary."), "", duties, List.of());
         tx.executeWithoutResult(s -> ai.store(documents.findByCode("kyc").orElseThrow(), new Simplifier.Answer(reading, "Done", "m", 1, 1)));
         for (String title : List.of(DATED, NOT_IN_TEXT, SORTED, NO_TEXT)) {
             assertEquals("undated", row(title).get("due_kind"), "precondition: the rules couldn't date " + title);

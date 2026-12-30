@@ -50,7 +50,7 @@ it('sorts fixed dates first and undated duties last', async () => {
 it('hides unchecked AI duties on request, says how many, and brings them back', async () => {
   open();
   await screen.findByText('AI duty');
-  expect(screen.getByText(/AI, not checked: read from RBI's text by AI/)).toBeInTheDocument();
+  expect(screen.getByText(/AI draft · not checked: read from RBI's text by AI/)).toBeInTheDocument();
   fireEvent.click(screen.getByRole('switch', { name: 'Hide unchecked AI' }));
   expect(screen.queryByText('AI duty')).not.toBeInTheDocument();
   expect(screen.getByText(/1 hidden because AI wrote it/)).toBeInTheDocument();
@@ -73,6 +73,7 @@ it('opens a duty from the button in its title, with RBI\'s text and the paragrap
   expect(within(panel).getByText("RBI's text, para 12, 14")).toBeInTheDocument();
   expect(within(panel).getByText('Rule as written: By March 31, 2099')).toBeInTheDocument();
   expect(within(panel).getByRole('link', { name: 'Open the paragraph' })).toHaveAttribute('href', '/documents/md-1?tab=full#para-12');
+  expect(within(panel).getByText("RBI's text prevails. Reading aid, not legal advice.")).toBeInTheDocument();
 });
 
 it('lists the takes-effect dates on request', async () => {
@@ -127,12 +128,28 @@ it('says when nothing matches, with a way back', async () => {
   expect(titles()).toHaveLength(4);
 });
 
+it('shows whose duty a line is when an editor moved it to another bearer and that change waits for a second check', async () => {
+  const moved = obligation({ code: 'm', title: 'Customer gives the details', bearer: 'customer', functions: [], sourceTag: { kind: 'SECOND_CHECK_PENDING', secondCheckReason: 'edit' } });
+  const view = await api.view({});
+  vi.mocked(api.view).mockResolvedValue({ ...view, obligations: [...view.obligations, moved] });
+  open();
+  const row = (await screen.findByText('Customer gives the details')).closest('tr')!;
+  expect(within(row).getByText('The customer')).toBeInTheDocument();
+  expect(within(row).queryByText('No function named')).not.toBeInTheDocument();
+  // An entity's duty shows its functions as before.
+  expect(within(screen.getByText('Dated duty').closest('tr')!).queryByText('The entity')).not.toBeInTheDocument();
+  fireEvent.click(screen.getByRole('button', { name: 'Customer gives the details' }));
+  const panel = screen.getByRole('dialog', { name: 'Customer gives the details' });
+  expect(within(panel).getByText('Who').nextSibling).toHaveTextContent('The customer');
+  expect(within(panel).getByText('Still in the register: the change of who must do it waits for a second editor.')).toBeInTheDocument();
+});
+
 it('shows the duty type, who sorted it, who and the penalties link in the panel', async () => {
   open();
   fireEvent.click(await screen.findByRole('button', { name: 'AI duty' }));
   const panel = screen.getByRole('dialog', { name: 'AI duty' });
   expect(within(panel).getByText('Return')).toBeInTheDocument();
-  expect(within(panel).getByText('Sorted by AI, not checked')).toBeInTheDocument();
+  expect(within(panel).getByText('Sorted by AI · not checked')).toBeInTheDocument();
   expect(within(panel).getByText('Audit Committee of the Board')).toBeInTheDocument();
   expect(within(panel).queryByText('Penalties')).not.toBeInTheDocument();
   fireEvent.click(within(panel).getByRole('button', { name: 'Close' }));
@@ -166,7 +183,7 @@ it("shows the register's gate line from GET /api/digest in the Export menu, even
   expect(await within(screen.getByRole('group', { name: 'Export' })).findByText(line)).toHaveClass('banner');
 });
 
-it('says who a duty covers in the panel, and opens Report an error there', async () => {
+it('says who a duty covers in the panel, and opens Looks wrong there', async () => {
   vi.mocked(api.view).mockResolvedValue({ loaded: true, documents: [], penalties: [], events: [],
     obligations: [obligation({ code: 'w', title: 'Covered duty', applicabilityFrom: 'inherited' })] });
   open();
@@ -174,10 +191,10 @@ it('says who a duty covers in the panel, and opens Report an error there', async
   const panel = screen.getByRole('dialog', { name: 'Covered duty' });
   expect(within(panel).getByText('Inherited from the document')).toBeInTheDocument();
   expect(within(panel).getByRole('link', { name: /See why/ })).toHaveAttribute('href', '/documents/md-1');
-  const report = within(panel).getByRole('button', { name: 'Report an error' });
+  const report = within(panel).getByRole('button', { name: 'Looks wrong' });
   fireEvent.click(report);
   expect(report).toHaveAttribute('aria-expanded', 'true');
-  expect(within(panel).getByLabelText("What's wrong")).toHaveFocus();
+  expect(within(panel).getByRole('radio', { name: 'The date or deadline' })).toHaveFocus();
   expect(within(panel).getByText('About: Covered duty')).toBeInTheDocument();
 });
 
@@ -197,4 +214,28 @@ it('shows no follow row without a duty type, Who or search', async () => {
   open();
   await screen.findByRole('button', { name: 'Undated duty' });
   expect(screen.queryByText('Follow:')).not.toBeInTheDocument();
+});
+
+it('shows clause addresses and a carve-out that may narrow who a duty covers (phase 3)', async () => {
+  // As /api/view sends them: the address in reader form, the carve-out with its kind and line, and no terms.
+  const narrowed = obligation({ code: 'e', title: 'Narrowed duty', address: 'Ch IV, 2(1)(b)', para: 'IV/2', applicabilityFrom: 'inherited',
+    carveOut: { address: 'Para 5.1 proviso', entityTypes: ['Upper Layer NBFCs'], kind: 'only', confirmed: false,
+      line: 'Who it covers may be narrower: see para 5.1 proviso' } });
+  const excluded = obligation({ code: 'f', title: 'Excluded duty', address: 'Para 5', para: '5', applicabilityFrom: 'carve_out',
+    carveOut: { address: 'Para 5', entityTypes: ['Base Layer NBFCs'], kind: 'excludes', confirmed: true, line: "Doesn't cover Base Layer NBFCs, as para 5 says" } });
+  const view = await api.view();
+  vi.mocked(api.view).mockResolvedValue({ ...view, obligations: [...view.obligations, narrowed, excluded] });
+  open();
+  const row = (await screen.findByRole('button', { name: 'Narrowed duty' })).closest('tr')!;
+  expect(row).toHaveTextContent('Who it covers may be narrower: see para 5.1 proviso');
+  expect(row).toHaveTextContent('KYC Directions · Ch IV, 2(1)(b)');
+  fireEvent.click(within(row).getByRole('button', { name: 'Narrowed duty' }));
+  const panel = screen.getByRole('dialog', { name: 'Narrowed duty' });
+  expect(panel).toHaveTextContent('KYC Directions, Ch IV, 2(1)(b)');
+  expect(within(panel).getByRole('note')).toHaveTextContent('Who it covers may be narrower: see para 5.1 proviso');
+  fireEvent.click(screen.getByRole('button', { name: 'Excluded duty' }));
+  const other = screen.getByRole('dialog', { name: 'Excluded duty' });
+  expect(other).toHaveTextContent("Doesn't cover Base Layer NBFCs, as para 5 says");
+  expect(other).not.toHaveTextContent(/covers only/i);
+  expect(other).toHaveTextContent('KYC Directions, para 5');
 });

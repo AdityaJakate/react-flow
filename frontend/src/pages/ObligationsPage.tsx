@@ -1,19 +1,22 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { dueRuleOf, dueSortKey, dueText, firstPara, fmtDate } from '../api/format';
+import { dueRuleOf, dueSortKey, dueText, firstPara, fmtDate, whereCited } from '../api/format';
 import type { DutyFunction, DutyType, Obligation, TakesEffectEvent } from '../api/types';
+import { carveOutLine, CarveOutNotice } from '../components/CarveOutNotice';
 import { DueLabel } from '../components/DueLabel';
 import {
   ClassifiedBy, DUTY_FUNCTIONS, DUTY_TYPES, DutyTypeBadge, FunctionChips, PenalisedThemeBadge, dutyTypeLabel, functionOptionLabel,
 } from '../components/DutyBadges';
 import { quoteHeading } from '../components/RbiQuote';
-import { SourceTag, sourceTagText, UncheckedAiNote } from '../components/SourceTag';
+import { DutyFootLine, SourceTag, sourceTagText, UncheckedAiNote } from '../components/SourceTag';
 import { WhoItCoversFact } from '../components/WhoItCovers';
-import { Button, Card, DataTable, EmptyState, ErrorState, LinkButton, Loading, PageHeader, Segmented, SidePanel, TextButton, Toggle, type Column } from '../components/ui';
+import { Badge, Button, Card, DataTable, EmptyState, ErrorState, LinkButton, Loading, PageHeader, Segmented, SidePanel, TextButton, Toggle, type Column } from '../components/ui';
 import { useDigestAvailability } from '../features/digest/useDigest';
 import { ExportMenu } from '../features/export/ExportMenu';
 import { RegisterFollowRow } from '../features/following/RegisterFollowRow';
 import { RegisterSubnav } from '../features/register/RegisterSubnav';
+import { PENDING_BEARER, bearerText, dateChips, isOthersDuty, othersDutyPending } from '../features/dutyCard/dutyCard';
+import { LOOKS_WRONG } from '../features/reports/ReportError';
 import { ReportForm } from '../features/reports/ReportForm';
 import { DUE_FILTERS, countLine, useRegisterFilters, type DueFilter } from '../features/register/filters';
 import { useScope, useScopedView } from '../features/scope/scope';
@@ -43,14 +46,18 @@ export function ObligationsPage() {
           <TextButton className="cell-title" onClick={() => setPick(o)}>{o.title}</TextButton>
           <div className="cell-sub">{o.plain}</div>
           {o.penalisedTheme && <div className="row-meta cell-badges"><PenalisedThemeBadge /></div>}
+          {carveOutLine(o.carveOut) && <div className="small carve-out-notice">{carveOutLine(o.carveOut)}</div>}
         </div>),
       sortValue: (o) => o.title.toLowerCase() },
-    { key: 'from', header: 'From', width: '220px', narrow: 'full', render: (o) => <span className="cell-sub">{o.documentTitle}{o.para ? ` · para ${o.para}` : ''}</span>,
+    { key: 'from', header: 'From', width: '220px', narrow: 'full', render: (o) => <span className="cell-sub">{o.documentTitle}{whereCited(o.address, o.para) ? ` · ${whereCited(o.address, o.para)}` : ''}</span>,
       sortValue: (o) => o.documentTitle },
     { key: 'due', header: 'Due', width: '180px', render: (o) => <DueLabel rule={dueRuleOf(o)} />, sortValue: (o) => dueSortKey(dueRuleOf(o)) },
     { key: 'type', header: 'Duty type', width: '130px', render: (o) => <DutyTypeBadge type={o.dutyType} />,
       sortValue: (o) => (o.dutyType ? dutyTypeLabel(o.dutyType) : undefined) },
-    { key: 'who', header: 'Who', width: '160px', render: (o) => <FunctionChips functions={o.functions} emptyText /> },
+    // A duty that isn't the entity's is in the register only while that change waits for a second check: say whose it is.
+    { key: 'who', header: 'Who', width: '160px', render: (o) => (isOthersDuty(o.bearer)
+      ? <div className="row-meta cell-badges"><Badge tone="amber">{bearerText(o.bearer)}</Badge><FunctionChips functions={o.functions} /></div>
+      : <FunctionChips functions={o.functions} emptyText />) },
   ], []);
 
   if (view.isLoading) return <Loading />;
@@ -65,7 +72,7 @@ export function ObligationsPage() {
     <>
       <PageHeader title="Obligations"
                   subtitle={mine ? 'What the documents that apply to you ask you to do.' : 'What the loaded documents ask regulated entities to do.'}
-                  actions={<ExportMenu obligations={all} hideUncheckedAi={ai.hide} gate={gate} filtered={register.active} />} />
+                  actions={<ExportMenu obligations={all} gate={gate} filtered={register.active} />} />
       <RegisterSubnav />
       <p className="note register-note">
         Shows duties from documents in force{mine ? ' for you' : ''}. Not shown: withdrawn, superseded and draft texts, and dates that only say when rules take effect.
@@ -116,6 +123,7 @@ function ObligationPanel({ o, onClose }: { o?: Obligation; onClose: () => void }
   const para = firstPara(o?.para);
   const asWritten = rule?.text && rule.text !== dueText(rule) ? rule.text : undefined;
   const doc = o && `/documents/${encodeURIComponent(o.documentCode)}`;
+  const chips = o ? dateChips(o) : [];
   const report = useDisclosure();
   const { setOpen } = report;
   // Each duty starts with the form shut.
@@ -125,23 +133,28 @@ function ObligationPanel({ o, onClose }: { o?: Obligation; onClose: () => void }
                actions={o && <>
                  {para && o.quote && <LinkButton to={link(`${doc}?tab=full#para-${encodeURIComponent(para)}`)} variant="primary" icon="docs">Open the paragraph</LinkButton>}
                  <LinkButton to={link(`${doc}?tab=obligations#ob-${encodeURIComponent(o.code)}`)} variant={para && o.quote ? 'secondary' : 'primary'} icon="eye">Open document</LinkButton>
-                 <Button icon="flag" {...report.triggerProps}>Report an error</Button>
+                 <Button variant="danger" icon="flag" {...report.triggerProps}>{LOOKS_WRONG}</Button>
                </>}>
       {o && rule && (
         <dl className="facts">
           <dt>Source</dt><dd><SourceTag tag={o.sourceTag} /></dd>
           <dt>Due</dt><dd><DueLabel rule={rule} />{asWritten && <div className="small muted">Rule as written: {asWritten}</div>}</dd>
           {o.dutyType && <><dt>Duty type</dt><dd className="fact-line"><DutyTypeBadge type={o.dutyType} /><ClassifiedBy by={o.classifiedBy} /></dd></>}
-          <dt>Who</dt><dd>{o.functions?.length ? <FunctionChips functions={o.functions} /> : <span className="muted">No function named</span>}</dd>
+          <dt>Who</dt><dd className="fact-line">{bearerText(o.bearer)}{o.functions?.length ? <FunctionChips functions={o.functions} /> : <span className="muted">No function named</span>}
+            {othersDutyPending(o) && <div className="small muted">{PENDING_BEARER}</div>}</dd>
+          {chips.length > 0 && <><dt>Dates</dt><dd><ul className="date-chips" aria-label="Dates">{chips.map((c) => <li key={c.key}>{c.text}</li>)}</ul></dd></>}
           {o.penalisedTheme && <><dt>Penalties</dt><dd className="fact-line">
             <PenalisedThemeBadge /><Link to={link(`${doc}?tab=penalties`)}>See penalties on this document</Link></dd></>}
-          <dt>From</dt><dd>{o.documentTitle}{o.para ? `, paragraph ${o.para}` : ''}</dd>
-          {o.applicabilityFrom && <><dt>Who it covers</dt><dd><WhoItCoversFact from={o.applicabilityFrom} documentLink={link(doc!)} /></dd></>}
+          <dt>From</dt><dd>{o.documentTitle}{whereCited(o.address, o.para) ? `, ${whereCited(o.address, o.para)}` : ''}</dd>
+          {(o.applicabilityFrom || o.carveOut) && <><dt>Who it covers</dt><dd>
+            {o.applicabilityFrom && <WhoItCoversFact from={o.applicabilityFrom} documentLink={link(doc!)} />}
+            <CarveOutNotice carveOut={o.carveOut} /></dd></>}
           {o.plain && <><dt>In plain words</dt><dd>{o.plain}</dd></>}
-          {o.quote && <><dt>{quoteHeading(o.para)}</dt><dd><blockquote>{o.quote}</blockquote></dd></>}
+          {o.quote && <><dt>{quoteHeading(o.para, o.address)}</dt><dd><blockquote>{o.quote}</blockquote></dd></>}
           {o.steps.length > 0 && <><dt>Steps</dt><dd><ol>{o.steps.map((s) => <li key={s}>{s}</li>)}</ol></dd></>}
         </dl>
       )}
+      {o && <DutyFootLine />}
       {o && report.open && <ReportForm id={report.panelId} obligation={o} onCancel={() => report.close()} />}
     </SidePanel>
   );

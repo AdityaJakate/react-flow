@@ -72,17 +72,32 @@ public class JobRunner {
      * is refused with a {@link ConflictException}; otherwise a busy job's run is recorded as skipped.
      */
     public JobView start(String id, Trigger trigger, String user) {
+        return start(id, trigger, user, Map.of());
+    }
+
+    /**
+     * {@link #start} with options for this one run, such as shadow=true for the simplify job. Options the job doesn't
+     * take are refused (IllegalArgumentException) before anything starts. The audit log records them.
+     */
+    public JobView start(String id, Trigger trigger, String user, Map<String, String> options) {
         Slot slot = slot(id);
-        Claim claim = claim(slot, trigger, user);
-        if (claim.started()) dispatch(slot, claim.run());
+        Map<String, String> checked = slot.job.checkOptions(options == null ? Map.of() : options);
+        Claim claim = claim(slot, trigger, user, checked);
+        if (claim.started()) dispatch(slot, claim.run(), checked);
         return view(slot);
     }
 
     /** Runs on the calling thread and returns how it ended, with the same guard and history as {@link #start}. */
     public JobResult runAndWait(String id, Trigger trigger, String user) {
+        return runAndWait(id, trigger, user, Map.of());
+    }
+
+    /** {@link #runAndWait} with options, as {@link #start(String, Trigger, String, Map)}. */
+    public JobResult runAndWait(String id, Trigger trigger, String user, Map<String, String> options) {
         Slot slot = slot(id);
-        Claim claim = claim(slot, trigger, user);
-        return claim.started() ? execute(slot, claim.run()) : claim.skipped();
+        Map<String, String> checked = slot.job.checkOptions(options == null ? Map.of() : options);
+        Claim claim = claim(slot, trigger, user, checked);
+        return claim.started() ? execute(slot, claim.run(), checked) : claim.skipped();
     }
 
     private Slot slot(String id) {
@@ -104,7 +119,7 @@ public class JobRunner {
     }
 
     /** Takes the job's guard for a new run, or refuses or skips it. The single place these rules live. */
-    private Claim claim(Slot slot, Trigger trigger, String user) {
+    private Claim claim(Slot slot, Trigger trigger, String user, Map<String, String> options) {
         boolean byHand = trigger == Trigger.MANUAL;
         Optional<String> unavailable = slot.job.unavailableReason();
         if (unavailable.isPresent()) {
@@ -120,14 +135,19 @@ public class JobRunner {
             slot.record(run.finished(clock.instant(), skipped));
             return Claim.skipped(skipped);
         }
-        if (byHand) auditOrRelease(slot, user);
+        if (byHand) auditOrRelease(slot, user, options);
         return Claim.started(run);
     }
 
-    private void auditOrRelease(Slot slot, String user) {
+    private void auditOrRelease(Slot slot, String user, Map<String, String> options) {
         try {
             AuditLog row = new AuditLog();
             row.actor = user; row.action = "RUN_JOB"; row.entity = "job"; row.entityId = slot.job.id();
+            if (!options.isEmpty()) {
+                var detail = com.fasterxml.jackson.databind.node.JsonNodeFactory.instance.objectNode();
+                options.forEach(detail::put);
+                row.detail = detail;
+            }
             audit.save(row);
         } catch (RuntimeException e) {
             slot.release();
@@ -135,9 +155,9 @@ public class JobRunner {
         }
     }
 
-    private void dispatch(Slot slot, JobRun run) {
+    private void dispatch(Slot slot, JobRun run, Map<String, String> options) {
         try {
-            launcher.launch(slot.job.id(), () -> execute(slot, run));
+            launcher.launch(slot.job.id(), () -> execute(slot, run, options));
         } catch (RuntimeException e) {
             log.warn("Job {} couldn't be started", slot.job.id(), e);
             slot.finish(run.finished(clock.instant(), JobResult.failed("The run couldn't be started: " + message(e))));
@@ -145,10 +165,10 @@ public class JobRunner {
     }
 
     /** Runs the job and records how it ended. An Error is recorded with its cause, then passed on. */
-    private JobResult execute(Slot slot, JobRun run) {
+    private JobResult execute(Slot slot, JobRun run, Map<String, String> options) {
         JobResult result = JobResult.failed("The run stopped without a result.");
         try {
-            result = Objects.requireNonNullElse(slot.job.run(), result);
+            result = Objects.requireNonNullElse(options.isEmpty() ? slot.job.run() : slot.job.run(options), result);
         } catch (Throwable t) {
             log.warn("Job {} failed", slot.job.id(), t);
             result = JobResult.failed(message(t));

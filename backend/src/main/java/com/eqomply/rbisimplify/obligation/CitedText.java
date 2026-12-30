@@ -20,6 +20,17 @@ public record CitedText(List<ParagraphIndex> texts) {
         return List.of();
     }
 
+    /**
+     * The text of every paragraph the citation names in any of the texts, not only the first that holds one: for the
+     * exact-sentence check, whose fingerprint picks the right one (an amendment and the Direction it amends can both
+     * have a paragraph 5).
+     */
+    public List<String> everySourceFor(String citation) {
+        List<String> out = new java.util.ArrayList<>();
+        for (ParagraphIndex index : texts) out.addAll(index.sourcesFor(citation));
+        return out;
+    }
+
     /** The text of the paragraphs {@link #paragraphsFor} finds. */
     public List<String> sourcesFor(String citation) {
         return paragraphsFor(citation).stream().map(ParagraphIndex.Para::body).toList();

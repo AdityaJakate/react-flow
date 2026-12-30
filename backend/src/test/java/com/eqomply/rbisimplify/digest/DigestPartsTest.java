@@ -87,14 +87,16 @@ class DigestPartsTest {
     @Test
     void theWeeklyEmailSaysWhatChangedAndWhatIsDueAndLinksToTheStopPage() {
         Digest d = digest(List.of(new DocumentChanges("kycA", "KYC <Amendment> & more", "https://rbi.example.com/documents/kycA", 2, 1, 0)),
-                List.of(new DueItem(LocalDate.of(2027, 1, 15), "File the return", "KYC Directions", "12", "AI, not checked",
+                List.of(new DueItem(LocalDate.of(2027, 1, 15), "File the return", "KYC Directions", "12", "Passed automatic checks · not read by a person",
                         "https://rbi.example.com/documents/kyc")), 3);
         OutgoingMail m = DigestEmails.digest("asha@example.com", d, STOP_PAGE, UNSUB);
         assertEquals("RBI Simplify weekly for NBFC: 1 document changed your register, 4 duties due in 30 days", m.subject());
         assertEquals("<" + UNSUB + ">", m.headers().get("List-Unsubscribe"));
         assertEquals("List-Unsubscribe=One-Click", m.headers().get("List-Unsubscribe-Post"));
         assertTrue(m.text().contains("- KYC <Amendment> & more: 2 duties added, 1 changed\n  https://rbi.example.com/documents/kycA"));
-        assertTrue(m.text().contains("- 15 Jan 2027: File the return (KYC Directions, para 12). AI, not checked."));
+        assertTrue(m.text().contains("- 15 Jan 2027: File the return (KYC Directions, para 12). Passed automatic checks · not read by a person."));
+        assertTrue(m.text().contains(DigestEmails.CHECK_LINE));
+        assertFalse(m.text().contains("left out: no automatic check"), "nothing was left out");
         assertTrue(m.text().contains("And 3 more: https://rbi.example.com/obligations"));
         assertTrue(m.text().contains("Independent site, not affiliated with RBI. RBI text read on 22 Dec 2026."));
         assertTrue(m.text().contains("Stop these emails: " + STOP_PAGE), "the link opens the stop page, not the API");

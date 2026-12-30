@@ -1,0 +1,185 @@
+{
+  "document": "nt-13309",
+  "title": "Reserve Bank of India (Non-Banking Financial Companies – Miscellaneous) Amendment Directions, 2026",
+  "sourceUrl": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13309&Mode=0",
+  "fetchedAt": "2026-12-28",
+  "labelledBy": "Compliance expert agent (AI), not a person",
+  "complete": true,
+  "gaps": [],
+  "duties": [
+    {
+      "id": "g1",
+      "chapter": null,
+      "para": "13A",
+      "clause": "(1)",
+      "sentence": "NUCFDC shall have a Board approved policy for resource planning which, inter alia, covers the planning horizon and the periodicity of the private placement.",
+      "mustDo": "Have Board-approved resource planning policy for private placement",
+      "bearer": "board",
+      "due": null,
+      "dutyType": "policy",
+      "conditions": [
+        "NUCFDC making offer or invitation to subscribe to its equity shares on a private placement basis to more than 200 persons in aggregate in a financial year"
+      ],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g2",
+      "chapter": null,
+      "para": "13A",
+      "clause": "(2)",
+      "sentence": "Offer/invitation for the private placement of equity shares under these guidelines shall only be made to UCBs and National Co-operative Development Corporation (NCDC).",
+      "mustDo": "Offer private placement shares only to UCBs and NCDC",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [
+        "NUCFDC making offer or invitation to subscribe to its equity shares on a private placement basis to more than 200 persons in aggregate in a financial year"
+      ],
+      "meaningWords": [
+        "shall",
+        "only"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g3",
+      "chapter": null,
+      "para": "13A",
+      "clause": "(3)",
+      "sentence": "The offer document shall clearly state that UCBs must ensure compliance with all the applicable statutory requirements, as well as the extant instructions/directions issued by Reserve Bank when making an application for subscribing to the equity shares under the offer.",
+      "mustDo": "State UCB compliance duty clearly in offer document",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "disclosure",
+      "conditions": [
+        "NUCFDC making offer or invitation to subscribe to its equity shares on a private placement basis to more than 200 persons in aggregate in a financial year"
+      ],
+      "meaningWords": [
+        "shall",
+        "must",
+        "ensure"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g4",
+      "chapter": null,
+      "para": "13A",
+      "clause": "(4)",
+      "sentence": "NUCFDC shall not extend any loan or advance or any other kind of financial accommodation against the security of its own shares.",
+      "mustDo": "No loans or financial accommodation against own shares",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [],
+      "meaningWords": [
+        "shall not"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g5",
+      "chapter": null,
+      "para": "13A",
+      "clause": "(5)",
+      "sentence": "Proceeds of the share capital raised under these guidelines shall be used for the purposes consistent with the mandate of NUCFDC as approved by Reserve Bank.",
+      "mustDo": "Use placement proceeds only within RBI-approved mandate",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "prohibition",
+      "conditions": [
+        "NUCFDC making offer or invitation to subscribe to its equity shares on a private placement basis to more than 200 persons in aggregate in a financial year"
+      ],
+      "meaningWords": [
+        "shall"
+      ],
+      "risk": "high"
+    },
+    {
+      "id": "g6",
+      "chapter": null,
+      "para": "13A",
+      "clause": "(6)",
+      "sentence": "Subject to the provisions of these Directions, NUCFDC shall ensure compliance with all the applicable statutory and regulatory requirements with regard to the private placement of securities.",
+      "mustDo": "Comply with all private placement laws and rules",
+      "bearer": "entity",
+      "due": null,
+      "dutyType": "process",
+      "conditions": [
+        "NUCFDC making offer or invitation to subscribe to its equity shares on a private placement basis to more than 200 persons in aggregate in a financial year"
+      ],
+      "meaningWords": [
+        "shall",
+        "ensure"
+      ],
+      "risk": "normal"
+    },
+    {
+      "id": "g7",
+      "chapter": null,
+      "para": "13A",
+      "clause": "(7)",
+      "sentence": "NUCFDC shall submit a quarterly statement containing, inter alia, the amount of equity raised, the number and category of subscribers and the subscription amounts (during the quarter as well as cumulatively) to the Department of Regulation, Reserve Bank of India, Central Office within 15 days from the close of a quarter.",
+      "mustDo": "Submit quarterly equity-raising statement to RBI within 15 days",
+      "bearer": "entity",
+      "due": "within 15 days from the close of a quarter",
+      "dutyType": "return",
+      "conditions": [
+        "NUCFDC making offer or invitation to subscribe to its equity shares on a private placement basis to more than 200 persons in aggregate in a financial year"
+      ],
+      "meaningWords": [
+        "shall",
+        "within"
+      ],
+      "risk": "high"
+    }
+  ],
+  "notDuties": [
+    {
+      "chapter": null,
+      "para": "1",
+      "sentence": "These Directions shall be called the Reserve Bank of India (Non-Banking Financial Companies – Miscellaneous) Amendment Directions, 2026.",
+      "reason": "short title"
+    },
+    {
+      "chapter": null,
+      "para": "2",
+      "sentence": "These Directions shall come into force with immediate effect.",
+      "reason": "commencement"
+    },
+    {
+      "chapter": null,
+      "para": "3",
+      "sentence": "These Directions shall modify the Reserve Bank of India (Non-Banking Financial Companies – Miscellaneous) Directions, 2025, in the manner as specified hereinafter.",
+      "reason": "amendment statement"
+    },
+    {
+      "chapter": null,
+      "para": "4",
+      "sentence": "After paragraph 13 of the Reserve Bank of India (Non-Banking Financial Companies – Miscellaneous) Directions, 2025, the following shall be inserted, namely:",
+      "reason": "amendment instruction"
+    },
+    {
+      "chapter": null,
+      "para": "13A",
+      "sentence": "National Urban Co-operative Finance and Development Corporation Limited (NUCFDC) may make offer or invitation to subscribe to its equity shares on a private placement basis to more than 200 persons in aggregate in a financial year, subject to the conditions specified herein below:",
+      "reason": "permission (its conditions are the duties 13A(1)-(7))"
+    },
+    {
+      "chapter": null,
+      "para": "13B",
+      "sentence": "The Directions contained in paragraph 13A shall remain in force from the date of issue till March 31, 2029, unless modified or withdrawn earlier or extended further by the Reserve Bank.",
+      "reason": "duration / RBI's own power"
+    },
+    {
+      "chapter": null,
+      "para": "Preamble 3",
+      "sentence": "To achieve its objectives, it is necessary that NUCFDC grants membership to all the 1400-plus UCBs as early as possible.",
+      "reason": "background in preamble, not an operative direction"
+    }
+  ],
+  "notes": "Notification dated February 26, 2026 (RBI/DoR/2025-26/224; DoR.GOV.REC.No.414/18.10.008/2025-26). Short text; every sentence was returned verbatim in consecutive quotes and joined. It inserts a new section 'C.2 Directions on Private Placement of Equity Shares by NUCFDC (Umbrella Organisation for Primary Co-operative Banks)' with paragraphs 13A and 13B after paragraph 13 of the NBFC (Miscellaneous) Directions, 2025; para numbers here are those of the inserted text, chapter is null because the notification has no chapters. All duties bind one entity, NUCFDC, not NBFCs generally. 13A(4) is recorded without the private-placement condition because it reads as a general prohibition. 13A(3) sets a UCB duty ('UCBs must ensure compliance') inside a disclosure NUCFDC must make; only NUCFDC's disclosure duty is labelled. Effective immediately; 13A applies until March 31, 2029 unless changed (13B). Preamble para 3 ('it is necessary that NUCFDC grants membership ...') is listed as notDuty; a reviewer may treat it as an expectation."
+}

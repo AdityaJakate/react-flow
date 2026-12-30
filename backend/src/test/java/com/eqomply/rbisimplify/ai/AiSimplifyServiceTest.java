@@ -71,7 +71,7 @@ class AiSimplifyServiceTest {
         ObligationRepository repo = mock(ObligationRepository.class);
         AiSimplifyService s = service(repo);
         AiResult r = new AiResult(
-                List.of("This direction sets how banks calculate capital for credit valuation adjustment risk.", " "),
+                AiResult.uncited("This direction sets how banks calculate capital for credit valuation adjustment risk.", " "),
                 "",
                 List.of(new AiResult.Duty("Calculate CVA capital using an approved approach", "Plain words.", List.of("3", "99"), "from April 1, 2027", "process", List.of("credit")),
                         new AiResult.Duty("Made-up duty", "No paragraph says this.", List.of("99"), "", "process", List.of()),
@@ -100,14 +100,109 @@ class AiSimplifyServiceTest {
         assertEquals(DueKind.ONGOING, first.dueKind, "a start date is not a deadline");
         assertEquals(java.time.LocalDate.of(2027, 4, 1), first.effectiveFrom);
         assertEquals("from April 1, 2027", first.dueText);
-        assertEquals(d.chapters.stream().flatMap(c -> c.paragraphs.stream()).filter(p -> p.no.equals("3")).findFirst().orElseThrow().body.strip(),
-                first.quote, "the quote is RBI's own wording");
+        String para3 = d.chapters.stream().flatMap(c -> c.paragraphs.stream()).filter(p -> p.no.equals("3")).findFirst().orElseThrow().body;
+        assertEquals(para3.substring(first.quoteStart, first.quoteEnd), first.quote, "the quote is RBI's exact sentence, where it says");
+        assertTrue(first.quote.length() < para3.strip().length() || para3.strip().equals(first.quote), "one sentence, not the whole paragraph");
+        assertEquals("3", first.quotePara);
+        assertEquals("Para 3", first.address);
+        assertEquals(Obligation.ANCHOR_PARAGRAPH, first.quoteAnchor);
+        assertEquals(com.eqomply.rbisimplify.obligation.QuoteSpan.sha(para3), first.quoteSourceSha);
         assertTrue(first.quoteVerified);
+        assertEquals(Boolean.TRUE, first.checkSentenceFound);
         assertEquals("5", second.para);
         assertEquals(DutyType.RECORDS, second.dutyType, "an unknown duty type falls back to our keyword rules");
         assertEquals(List.of(), second.functions, "the rules' functions replace the AI's, not just its type");
         assertEquals(ClassifiedBy.RULES, second.classifiedBy);
         assertEquals(DueKind.UNDATED, second.dueKind);
+    }
+
+    /** A Direction that numbers its paragraphs again in each chapter. */
+    private static Document repeating() {
+        Document d = new Document();
+        d.code = "md-rep";
+        d.docType = "Master Direction";
+        d.title = "Repeating numbers";
+        d.issuedOn = LocalDate.of(2026, 11, 1);
+        String[][] chapters = {{"Chapter I: Preliminary", "1", "These Directions shall come into force at once.", "2", "They apply to all NBFCs."},
+                {"Chapter IV: Fair Practices", "2", "An NBFC shall give the borrower a loan application form in a language the borrower understands. "
+                        + "The form shall list the documents to be submitted.", "3", "The NBFC shall acknowledge every application within 7 days."}};
+        int ci = 0;
+        for (String[] c : chapters) {
+            com.eqomply.rbisimplify.document.Chapter ch = new com.eqomply.rbisimplify.document.Chapter();
+            ch.document = d; ch.code = "c" + (++ci); ch.name = c[0]; ch.sortOrder = ci;
+            for (int i = 1; i < c.length; i += 2) {
+                com.eqomply.rbisimplify.document.Paragraph p = new com.eqomply.rbisimplify.document.Paragraph();
+                p.chapter = ch; p.document = d; p.no = c[i]; p.body = c[i + 1]; p.sortOrder = i;
+                ch.paragraphs.add(p);
+            }
+            d.chapters.add(ch);
+        }
+        return d;
+    }
+
+    @Test
+    void aRepeatedNumberIsLabelledWithItsChapterAndABareCitationOfItIsDropped() {
+        Document d = repeating();
+        String prompt = AiSimplifyService.prompt(d);
+        assertTrue(prompt.contains("[Para 1]"), "a number used once keeps its plain label");
+        assertTrue(prompt.contains("[Para I/2]"));
+        assertTrue(prompt.contains("[Para IV/2]"));
+        assertTrue(AiSimplifyService.SYSTEM.contains("IV/2"), "the system prompt says to cite the labels exactly");
+
+        ObligationRepository repo = mock(ObligationRepository.class);
+        AiResult r = new AiResult(List.of(new AiResult.SummaryLine("NBFCs must give an application form.", List.of("IV/2"))), "",
+                List.of(new AiResult.Duty("List the documents on the application form", "The form must list the documents.",
+                                List.of("IV/2"), "", "process", List.of(), "The form shall list the documents to be submitted."),
+                        new AiResult.Duty("Give a loan application form", "Plain.", List.of("2"), "", "process", List.of()),
+                        new AiResult.Duty("Acknowledge applications within 7 days", "The NBFC must acknowledge each application within 7 days.",
+                                List.of("Ch IV, 3"), "within 7 days", "process", List.of())),
+                List.of());
+        AiSimplifyService.StoreReport report = service(repo).storeWithReport(d, Simplifier.Answer.done(r, "m", 1, 1));
+        assertEquals(3, report.dutiesReturned());
+        assertEquals(2, report.dutiesKept());
+        assertEquals(java.util.Map.of("cites a paragraph number used in more than one chapter", 1), report.dropped());
+        assertEquals(List.of(List.of("IV/2")), d.summaryCitations);
+
+        ArgumentCaptor<Obligation> saved = ArgumentCaptor.forClass(Obligation.class);
+        verify(repo, times(2)).save(saved.capture());
+        Obligation form = saved.getAllValues().get(0), ack = saved.getAllValues().get(1);
+        assertEquals("IV/2", form.para);
+        assertEquals("Ch IV, 2", form.address);
+        assertEquals("The form shall list the documents to be submitted.", form.quote, "the AI's own quote, found word for word");
+        assertEquals("IV/2", form.quotePara);
+        assertTrue(form.quoteVerified);
+        assertEquals("3", ack.para, "\"Ch IV, 3\" is paragraph 3, which is used once");
+        assertEquals("The NBFC shall acknowledge every application within 7 days.", ack.quote);
+        assertEquals(new com.eqomply.rbisimplify.obligation.DutyChecks(true, true, true, true, List.of()), ack.checks());
+        assertTrue(ack.autoChecked());
+    }
+
+    @Test
+    void aDutyNoLongerPlacedLosesTheOffsetsOfItsOlderQuote() {
+        Document d = repeating();
+        com.eqomply.rbisimplify.document.Paragraph summary = new com.eqomply.rbisimplify.document.Paragraph();
+        summary.chapter = d.chapters.get(1); summary.document = d; summary.no = "5"; summary.sortOrder = 9;
+        summary.body = "In short: acknowledge applications quickly.";
+        d.chapters.get(1).paragraphs.add(summary);
+        Obligation old = new Obligation();
+        old.code = "ai-md-rep-1"; old.document = d; old.source = Obligation.SOURCE_AI; old.title = "Acknowledge applications";
+        old.para = "5"; old.quote = "The NBFC shall acknowledge every application within 7 days.";
+        old.quoteStart = 0; old.quoteEnd = old.quote.length(); old.quotePara = "3"; old.quoteAnchor = Obligation.ANCHOR_PARAGRAPH;
+        old.quoteSourceSha = com.eqomply.rbisimplify.obligation.QuoteSpan.sha(old.quote); old.address = "Para 3"; old.citationAmbiguous = true;
+        ObligationRepository repo = mock(ObligationRepository.class);
+        when(repo.findByDocumentOrderBySortOrder(d)).thenReturn(new java.util.ArrayList<>(List.of(old)));
+
+        AiResult r = new AiResult(List.of(), "", List.of(new AiResult.Duty("Acknowledge applications", "Plain.", List.of("5"), "", "process",
+                List.of())), List.of());
+        service(repo).storeWithReport(d, Simplifier.Answer.done(r, "m", 1, 1));
+
+        assertEquals("In short: acknowledge applications quickly.", old.quote, "an editor's summary paragraph, never shown as RBI's words");
+        assertNull(old.quoteAnchor, "the older reading's placing is gone");
+        assertNull(old.quoteStart);
+        assertNull(old.quoteSourceSha);
+        assertFalse(old.citationAmbiguous);
+        assertNull(old.address, "paragraph 5 isn't RBI's text, so it has no address of its own");
+        assertFalse(old.autoChecked());
     }
 
     @Test
@@ -136,14 +231,16 @@ class AiSimplifyServiceTest {
         var tx = mock(org.springframework.transaction.support.TransactionTemplate.class);
         var classification = mock(com.eqomply.rbisimplify.obligation.ClassificationBackfill.class);
         when(documents.findIdsToSimplify(any())).thenReturn(List.of(1L));
-        when(tx.execute(any(org.springframework.transaction.support.TransactionCallback.class))).thenReturn("the prompt", "Done");
+        when(tx.execute(any(org.springframework.transaction.support.TransactionCallback.class)))
+                .thenReturn(new ChapterReading.Plan("the prompt", null, List.of()), new AiSimplifyService.StoreReport("Done", 0, 0, java.util.Map.of()));
         when(simplifier.simplify(anyString(), anyString())).thenReturn(new Simplifier.Answer(null, "Done", "m", 1, 1));
         var s = new AiSimplifyService(documents, null, simplifier, new AiProperties(), tx, null, classification);
 
         s.run(1);
         verify(classification).refreshPenalisedThemes();
 
-        when(tx.execute(any(org.springframework.transaction.support.TransactionCallback.class))).thenReturn(null, "Skipped");
+        when(tx.execute(any(org.springframework.transaction.support.TransactionCallback.class)))
+                .thenReturn(null, new AiSimplifyService.StoreReport("Skipped", 0, 0, java.util.Map.of()));
         s.run(1);
         verifyNoMoreInteractions(classification);
     }

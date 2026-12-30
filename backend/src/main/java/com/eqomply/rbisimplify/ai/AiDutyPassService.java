@@ -54,12 +54,14 @@ public class AiDutyPassService {
     private final Simplifier simplifier;
     private final AiProperties props;
     private final Clock clock;
+    private final ObligationCheckBackfill checks;
     private final AtomicBoolean running = new AtomicBoolean();
 
     public AiDutyPassService(JdbcTemplate jdbc, TransactionTemplate tx, ObligationRepository obligations, ObligationChangeLog changeLog,
-                             CitedTextReader citedText, DocumentStatusService statuses, Simplifier simplifier, AiProperties props, Clock clock) {
+                             CitedTextReader citedText, DocumentStatusService statuses, Simplifier simplifier, AiProperties props, Clock clock,
+                             ObligationCheckBackfill checks) {
         this.jdbc = jdbc; this.tx = tx; this.obligations = obligations; this.changeLog = changeLog; this.citedText = citedText;
-        this.statuses = statuses; this.simplifier = simplifier; this.props = props; this.clock = clock;
+        this.statuses = statuses; this.simplifier = simplifier; this.props = props; this.clock = clock; this.checks = checks;
     }
 
     /** One document's candidates, as read before asking. */
@@ -95,6 +97,7 @@ public class AiDutyPassService {
         Map<String, Object> result = new LinkedHashMap<>();
         result.put("startedAt", clock.instant().toString());
         Tally tally = new Tally();
+        Set<Long> stored = new HashSet<>();
         try {
             CitedTextReader.Session texts = citedText.open();
             int sent = 0, failedInARow = 0;
@@ -119,17 +122,29 @@ public class AiDutyPassService {
                 failedInARow = 0;
                 countOutcome(reply, tally);
                 tx.executeWithoutResult(s -> store(asked, reply, text, tally));
+                stored.add(doc.documentId());
             }
         } catch (Exception e) {
             log.warn("AI duty pass stopped: {}", e.toString());
             result.put("error", Objects.toString(e.getMessage(), e.getClass().getSimpleName()));
         } finally {
+            recheck(stored);
             result.putAll(tally.asMap());
             result.put("finishedAt", clock.instant().toString());
             running.set(false);
         }
         log.info("AI duty pass: {}", result);
         return result;
+    }
+
+    /** New due wording changes the "due rule read" check, so the touched documents' checks are worked out again now. */
+    private void recheck(Set<Long> documents) {
+        if (checks == null || documents.isEmpty()) return;
+        try {
+            checks.recompute(documents);
+        } catch (RuntimeException e) {
+            log.warn("Checks not worked out again after the AI duty pass: {}", e.toString());
+        }
     }
 
     private static void countOutcome(Reply<DutyPassResult> reply, Tally tally) {

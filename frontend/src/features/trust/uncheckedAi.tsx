@@ -36,7 +36,7 @@ export function HiddenAiCount({ hidden, onShow }: { hidden: number; onShow: () =
 
 export function AllHiddenState({ onShow }: { onShow: () => void }) {
   return (
-    <EmptyState icon="sparkle" title="Every obligation here is AI, not checked" action={<TextButton onClick={onShow}>Show them</TextButton>}>
+    <EmptyState icon="sparkle" title="Every obligation here is an AI draft, not checked" action={<TextButton onClick={onShow}>Show them</TextButton>}>
       Turn off Hide unchecked AI to see them.
     </EmptyState>
   );

@@ -15,6 +15,8 @@ class ClaudeSimplifierTest {
         assertTrue(body.contains("claude-opus-5-5"), body);
         assertTrue(body.contains("obligations"), body);
         assertTrue(body.contains("medium"), body);
+        assertTrue(body.contains("quote"), "each duty may carry its exact sentence: " + body);
+        assertTrue(body.contains("Each sentence cites the paragraphs it comes from"), "summary sentences carry citations: " + body);
         p.setApiKey("  sk-test  ");
         assertTrue(c.available());
     }

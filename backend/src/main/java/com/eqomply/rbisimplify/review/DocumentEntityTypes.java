@@ -18,4 +18,10 @@ final class DocumentEntityTypes {
 
     /** The obligations that count in the register: not retired and not a bare "rules take effect" line. */
     static final String IN_REGISTER = "o.retired_at is null and o.due_kind is distinct from 'takes_effect'";
+
+    /**
+     * {@link #IN_REGISTER}, and the regulated entity's own duty (another bearer's duty is kept but out of the register),
+     * or one waiting for a second check ({@link com.eqomply.rbisimplify.obligation.Obligation#inEntityRegister}).
+     */
+    static final String IN_ENTITY_REGISTER = IN_REGISTER + " and (o.bearer = 'entity' or o.second_check is not null)";
 }
