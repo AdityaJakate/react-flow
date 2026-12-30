@@ -1,4 +1,4 @@
-import { fmtInstant } from '../api/format';
+import { fmtInstant, whereCited } from '../api/format';
 import type { SourceKind, SourceTag as Tag } from '../api/types';
 import { Badge, Icon, type IconName, type Tone } from './ui';
 
@@ -19,14 +19,8 @@ export const SECOND_CHECK_TEXT = 'Edited, second check pending';
 /** A plain accept (or an added duty) of a high-risk line that waits for a second editor: nothing was edited. */
 export const CHECKED_ONCE_TEXT = 'Checked once, second check pending';
 
-/** "para 5.2(b)" from "Para 5.2(b)" or "5.2(b)"; a chapter address ("Ch IV, 2(1)(b)") as it is. */
-export function addressText(address?: string): string | undefined {
-  const a = address?.trim();
-  if (!a) return undefined;
-  if (/^para\s/i.test(a)) return `para ${a.replace(/^para\s+/i, '')}`;
-  if (/^(ch|chapter|annex)\b/i.test(a)) return a;
-  return `para ${a}`;
-}
+/** "para 5.2(b)" from "Para 5.2(b)" or "5.2(b)"; a chapter address ("Ch IV, 2(1)(b)" or "IV/2(1)(b)") in reader form. */
+export const addressText = (address?: string): string | undefined => whereCited(address);
 
 export function sourceTagText(tag: Tag): string {
   switch (tag.kind) {

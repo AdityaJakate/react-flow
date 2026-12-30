@@ -2,10 +2,11 @@ import { useEffect } from 'react';
 import { useParams, useSearchParams } from 'react-router-dom';
 import { keepPreviousData, useQuery } from '@tanstack/react-query';
 import { ApiError, api } from '../api/client';
-import { fmtDate, lakh } from '../api/format';
+import { fmtDate, lakh, whereCitedTitle } from '../api/format';
 import type { DocumentDetail, Obligation, PenaltyNote } from '../api/types';
 import { AppliesBadge, READER_TABS, RbiButton, TypeBadge } from '../components/DocBits';
 import { MatchCallout } from '../components/AppliesBadge';
+import { CarveOutNotice } from '../components/CarveOutNotice';
 import { CompareTable } from '../components/CompareTable';
 import { ClassifiedBy, DutyTypeBadge, FunctionChips, PenalisedThemeBadge } from '../components/DutyBadges';
 import { readOnText } from '../components/IndependenceLine';
@@ -30,6 +31,7 @@ import { LinkedDocuments } from '../features/reader/LinkedDocuments';
 import { PARA_PREFIX } from '../features/reader/reader';
 import { ReportErrorToggle } from '../features/reports/ReportError';
 import { useScope } from '../features/scope/scope';
+import { SuccessorLine } from '../features/successors/SuccessorLine';
 import { AllHiddenState, HiddenAiCount, HideUncheckedAiToggle, PrintedWithoutAiNote, uncheckedAiClass, useUncheckedAiFilter } from '../features/trust/uncheckedAi';
 import { shortenTitle, usePageTitle } from '../hooks/usePageTitle';
 import { useHashTarget } from '../hooks/useScrollToHash';
@@ -158,7 +160,9 @@ function Summary({ d }: { d: DocumentDetail }) {
 
 function Obligations({ d }: { d: DocumentDetail }) {
   const ai = useUncheckedAiFilter(d.obligations);
-  if (d.obligations.length === 0) return <EmptyState icon="check" title="No obligations listed for this document" />;
+  const retired = d.retiredObligations ?? [];
+  if (d.obligations.length === 0 && retired.length === 0) return <EmptyState icon="check" title="No obligations listed for this document" />;
+  if (d.obligations.length === 0) return <RetiredDuties duties={retired} />;
   const show = () => ai.setHide(false);
   return (
     <div className="stack">
@@ -171,7 +175,30 @@ function Obligations({ d }: { d: DocumentDetail }) {
       {ai.shown.length === 0 ? <AllHiddenState onShow={show} /> : ai.shown.map((o) => <ObligationCard key={o.code} o={o} issuedOn={d.document.issuedOn} />)}
       <HiddenAiCount hidden={ai.hidden} onShow={show} />
       <PrintedWithoutAiNote unchecked={ai.unchecked} />
+      {retired.length > 0 && <RetiredDuties duties={retired} />}
     </div>
+  );
+}
+
+/** Duties retired because an amendment deleted their paragraph (phase 3), newest first, with where each went. */
+function RetiredDuties({ duties }: { duties: Obligation[] }) {
+  return (
+    <Card title="No longer apply, and where they went">
+      <ul className="rows compact" aria-label="Duties that no longer apply">
+        {duties.map((o) => (
+          <li key={o.code} className="row" id={`ob-${o.code}`}>
+            <div className="row-main">
+              <div className="row-title">{o.title}</div>
+              <div className="row-meta">
+                {whereCitedTitle(o.address, o.para) && <span>{whereCitedTitle(o.address, o.para)}</span>}
+                {o.retiredAt && <span>No longer applies from {fmtDate(o.retiredAt.slice(0, 10))}</span>}
+              </div>
+              <SuccessorLine successor={o.successor} />
+            </div>
+          </li>
+        ))}
+      </ul>
+    </Card>
   );
 }
 
@@ -179,18 +206,20 @@ function Obligations({ d }: { d: DocumentDetail }) {
 function ObligationCard({ o, issuedOn }: { o: Obligation; issuedOn?: string }) {
   return (
     <Card id={`ob-${o.code}`} className={uncheckedAiClass(o)} title={o.title}>
+      {o.successor && <div className="callout successor-callout"><SuccessorLine successor={o.successor} /></div>}
       <div className="row-meta ob-meta">
         <SourceTag tag={o.sourceTag} />
         <DutyTypeBadge type={o.dutyType} />
         <FunctionChips functions={o.functions} />
-        {o.address ? <span>{o.address}</span> : o.para && <span>Para {o.para}</span>}
+        {whereCitedTitle(o.address, o.para) && <span>{whereCitedTitle(o.address, o.para)}</span>}
         <PenalisedThemeBadge show={!!o.penalisedTheme} />
       </div>
       {o.dutyType && <p className="ob-sorted"><ClassifiedBy by={o.classifiedBy} /></p>}
       <DutyFacts o={o} documentIssuedOn={issuedOn} />
       <WhoItCoversLine from={o.applicabilityFrom} />
+      <CarveOutNotice carveOut={o.carveOut} />
       {o.plain && <p>{o.plain}</p>}
-      <RbiQuote quote={o.quote} para={o.para} address={o.address} verified={o.quoteTag === 'RBI_TEXT'} />
+      <RbiQuote quote={o.quote} para={o.para} address={o.address} verified={o.quoteTag === 'RBI_TEXT'} terms={o.terms} />
       {o.steps.length > 0 && <ol>{o.steps.map((s) => <li key={s}>{s}</li>)}</ol>}
       <div className="duty-card-foot">
         <DutyFootLine />

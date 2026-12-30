@@ -1,7 +1,8 @@
 import { expect, it } from 'vitest';
 import type { Link } from '../../api/types';
 import {
-  amendmentFromText, asOnTitle, dayAsDate, issuedAfterLine, nextChangeOn, noticeOnDateText, notYetLine, parseAsOn, quickDates, workingOutText,
+  amendedFromText, amendmentFromText, asOnTitle, changedByText, changedOnText, dayAsDate, deletedOnText, issuedAfterLine, nextChangeOn, noticeOnDateText, notYetLine,
+  parseAsOn, quickDates, sinceLine, textFromLine, workingOutText,
 } from './asOn';
 
 const link = (l: Partial<Link>): Link => ({ relation: 'Changed by', direction: 'in', code: 'a1', type: 'Amendment', title: 'Amendment', issuedOn: '2026-01-01',
@@ -59,4 +60,21 @@ it('offers today, 31 March last year, 31 March this year once past, and the next
 it('reads a day as a local date', () => {
   const d = dayAsDate('2026-03-31');
   expect([d.getFullYear(), d.getMonth(), d.getDate()]).toEqual([2026, 2, 31]);
+});
+
+it('words what happened to RBI\'s text after the date shown (phase 3)', () => {
+  expect(changedByText({ by: 'amendment', amendmentCode: 'nt-1', amendmentTitle: 'Second amendment' })).toBe('Second amendment');
+  expect(changedByText({ by: 'amendment', amendmentCode: 'nt-1' })).toBe('nt-1');
+  expect(changedByText({ by: 'import' })).toBe("a later reading of RBI's page");
+  expect(changedOnText({ on: '2026-06-01' })).toBe('Changed on 1 Jun 2026 by');
+  expect(changedOnText({})).toBe('Changed later by');
+  expect(deletedOnText('2026-06-01')).toBe('Deleted on 1 Jun 2026');
+  expect(sinceLine({ changedSince: 1 })).toBe('Since then 1 paragraph changed.');
+  expect(sinceLine({ changedSince: 2, deletedSince: 1 })).toBe('Since then 2 paragraphs changed and 1 was deleted.');
+  expect(sinceLine({})).toBeUndefined();
+  expect(textFromLine({ date: '2020-01-01', textFrom: '2023-01-01' })).toBe("We hold RBI's text from 1 Jan 2023.");
+  expect(textFromLine({ date: '2024-01-01', textFrom: '2023-01-01' })).toBeUndefined();
+  expect(textFromLine({ date: '2024-01-01', textFrom: null })).toBeUndefined();
+  expect(amendedFromText({ madeBy: 'amendment', validFrom: '2026-06-01' })).toBe('from 1 Jun 2026');
+  expect(amendedFromText({ madeBy: 'import' })).toBeUndefined();
 });

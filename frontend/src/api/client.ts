@@ -1,6 +1,6 @@
 import type {
-  CrosswalkResult, DigestAvailability, DigestConfirmResult, DocumentDetail, EntityGroup, ErrorReportRequest, FaqSearchResult, ImpactNote,
-  Meta, PenaltiesResult, Profile, ReportReceipt, ReportTracking, ReturnsResult, ReviewCoverage, SearchHit, SiteChange, View,
+  CrosswalkResult, DefinedTermRef, DigestAvailability, DigestConfirmResult, DocumentDetail, EntityGroup, ErrorReportRequest, FaqSearchResult, ImpactNote,
+  Meta, ParagraphHistory, PenaltiesResult, Profile, PublicAccuracy, ReportReceipt, ReportTracking, ReturnsResult, ReviewCoverage, SearchHit, SiteChange, View,
 } from './types';
 
 export class ApiError extends Error {
@@ -134,5 +134,12 @@ export const api = {
   penalties: (f: PenaltyFilter = {}) => request<PenaltiesResult>(withQuery('/api/penalties', query(f))),
   /** Searches RBI's FAQs. A blank `q` returns no questions. */
   faqs: (q: string, limit = 20) => request<FaqSearchResult>(`/api/faqs?${query({ q, limit: String(limit) })}`),
+  /** Phase 3 (E3): every version of one paragraph, by its version address ("c2/5.2"). */
+  paragraphHistory: (code: string, address: string) =>
+    request<ParagraphHistory>(`/api/documents/${encodeURIComponent(code)}/paragraphs/history?${query({ address })}`),
+  /** Phase 3 (E8): the public accuracy figures. 404 on an older server. */
+  accuracy: () => request<PublicAccuracy>('/api/accuracy'),
+  /** Phase 3 (E5): the document's defined terms, a plain list in text order; 404 on an older server. */
+  terms: (code: string) => request<DefinedTermRef[]>(`/api/documents/${encodeURIComponent(code)}/terms`),
   download,
 };

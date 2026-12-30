@@ -37,11 +37,61 @@ public class RegisterExport {
     private final DocumentStatusService statuses;
     private final PublicLinks links;
     private final Clock clock;
+    private final com.eqomply.rbisimplify.document.ChangeFeed feed;
+    private final com.eqomply.rbisimplify.successor.SuccessorLines successors;
 
     public RegisterExport(ViewService views, ObligationRepository obligations, RecentGateState gate, TextReadDates readDates,
-                          DocumentStatusService statuses, PublicLinks links, Clock clock) {
+                          DocumentStatusService statuses, PublicLinks links, Clock clock, com.eqomply.rbisimplify.document.ChangeFeed feed,
+                          com.eqomply.rbisimplify.successor.SuccessorLines successors) {
         this.views = views; this.obligations = obligations; this.gate = gate; this.readDates = readDates;
-        this.statuses = statuses; this.links = links; this.clock = clock;
+        this.statuses = statuses; this.links = links; this.clock = clock; this.feed = feed; this.successors = successors;
+    }
+
+    /** The most changes one changes export holds. */
+    static final int CHANGES_LIMIT = 2000;
+
+    /**
+     * The register's changes after {@code since} (a day, read in India time, or an instant), for the same answers and
+     * scope as the register CSV, with "Replaced by" for retired duties.
+     *
+     * @throws IllegalArgumentException for a missing or unreadable {@code since} (a 400)
+     */
+    @Transactional(readOnly = true)
+    public ExportFile changesCsv(Map<String, Object> profile, String scope, String since) {
+        ExportScope sc = ExportScope.resolve(scope, profile);
+        java.time.Instant after = sinceInstant(since);
+        Map<String, Object> answers = sc == ExportScope.MINE ? profile : Map.of();
+        if (sc == ExportScope.MINE) {
+            View v = views.view(profile);
+            if (v.entityTypeName() == null) throw EntityTypeRepository.unknownCode(v.entityType());
+        }
+        var changes = feed.after(after, CHANGES_LIMIT, answers);
+        Set<String> codes = changes.stream().map(com.eqomply.rbisimplify.document.Dtos.SiteChangeView::obligationCode).collect(Collectors.toSet());
+        Map<String, SourceTag> tags = new HashMap<>();
+        if (!codes.isEmpty()) obligations.findByCodeIn(codes).forEach(o -> tags.put(o.code, SourceTag.of(o)));
+        Set<String> retired = changes.stream().filter(c -> "retired".equals(c.kind()))
+                .map(com.eqomply.rbisimplify.document.Dtos.SiteChangeView::obligationCode).collect(Collectors.toSet());
+        LocalDate today = statuses.today();
+        LocalDate from = LocalDate.ofInstant(after, clock.getZone());
+        String exportLine = "Exported on " + com.eqomply.rbisimplify.obligation.DueText.date(today) + " "
+                + (sc == ExportScope.MINE ? "for your answers" : "for all entity types") + ". AI drafts are left out.";
+        return new ExportFile("rbi-simplify-changes-" + today + ".csv", CsvWriter.write(ChangesCsv.rows(changes, tags,
+                successors.forCodes(retired), from, readDates.latest(), exportLine, clock.getZone())));
+    }
+
+    /** A day ("2026-12-01", from the start of that day in India) or an instant. */
+    java.time.Instant sinceInstant(String since) {
+        if (since == null || since.isBlank()) throw new IllegalArgumentException("since is required: a day such as 2026-12-01.");
+        String s = since.strip();
+        try {
+            return LocalDate.parse(s).atStartOfDay(clock.getZone()).toInstant();
+        } catch (java.time.format.DateTimeParseException e) {
+            try {
+                return java.time.Instant.parse(s);
+            } catch (java.time.format.DateTimeParseException e2) {
+                throw new IllegalArgumentException("since must be a day such as 2026-12-01, or an instant.");
+            }
+        }
     }
 
     /** A file to download: its name and its text. */
@@ -59,8 +109,15 @@ public class RegisterExport {
     public ExportFile ics(Map<String, Object> profile, String scope, boolean includeUncheckedAi) {
         RegisterSnapshot s = snapshot(profile, ExportScope.resolve(scope, profile), false);
         RegisterCalendar.Built cal = RegisterCalendar.build(s, links, clock.getZone());
+        // Duties that stopped applying: their events go out cancelled, so a calendar that imported them drops them.
+        List<ObligationView> gone = views.view(ExportScope.resolve(scope, profile) == ExportScope.MINE ? profile : Map.of(), true)
+                .obligations().stream().filter(o -> !o.live() && o.successor() != null).toList();
+        List<IcsWriter.CalendarEvent> events = new ArrayList<>(cal.events());
+        Set<String> uids = events.stream().map(IcsWriter.CalendarEvent::uid).collect(Collectors.toSet());
+        for (IcsWriter.CalendarEvent c : RegisterCalendar.cancelled(gone, s.today(), links, clock.getZone(), s.textReadOn()))
+            if (uids.add(c.uid())) events.add(c);
         return new ExportFile("rbi-simplify-dates-" + s.today() + ".ics",
-                IcsWriter.write(CALENDAR_NAME, cal.leftOutLine(), clock.instant(), cal.events()));
+                IcsWriter.write(CALENDAR_NAME, cal.leftOutLine(), clock.instant(), events));
     }
 
     RegisterSnapshot snapshot(Map<String, Object> profile, ExportScope scope, boolean includeUncheckedAi) {

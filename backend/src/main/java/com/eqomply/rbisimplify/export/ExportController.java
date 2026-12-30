@@ -48,6 +48,16 @@ public class ExportController {
         return file(export.ics(profiles.parse(profile), scope, includeUncheckedAi), ICS);
     }
 
+    /**
+     * The register's changes after {@code since} (a day such as 2026-12-01, or an instant) as CSV, newest first, with
+     * "Replaced by" for duties that no longer apply. AI drafts are left out.
+     */
+    @GetMapping("/changes.csv")
+    public ResponseEntity<byte[]> changes(@RequestParam(required = false) String profile, @RequestParam(required = false) String scope,
+                                          @RequestParam(required = false) String since) {
+        return file(export.changesCsv(profiles.parse(profile), scope, since), CSV);
+    }
+
     private static ResponseEntity<byte[]> file(ExportFile f, MediaType type) {
         return ResponseEntity.ok()
                 .contentType(type)

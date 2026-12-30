@@ -1,3 +1,5 @@
+import type { AccuracyMeasure, TrustMetrics } from './admin';
+
 export type Deadline = { on: string; what: string };
 
 /** The document's status, worked out from its dates by the server. */
@@ -152,12 +154,24 @@ export type Obligation = {
   bearer?: Bearer;
   /** The document's issue date, the day the duty is in force from, and its first due date (all YYYY-MM-DD, phase 2). */
   issuedOn?: string; inForceFrom?: string; firstDueOn?: string;
+  /**
+   * Phase 3 (E5): the defined terms its quote and plain line use. Sent on a document's own obligations
+   * (`GET /api/documents/{code}`), never on the register (`/api/view`).
+   */
+  terms?: DefinedTermRef[];
+  /** Phase 3 (E7): a sentence of RBI's that may narrow who it covers. */
+  carveOut?: CarveOut | null;
+  /** Phase 3 (E6): where a retired duty went. */
+  successor?: Successor | null;
+  /** Phase 3: why it went back to check, as on review items (rbi_text_changed, amendment_applied…). */
+  reopenedReason?: string;
 };
 
 /** Who must do a duty: the regulated entity, RBI, the customer, the auditor, or another body. */
 export type Bearer = 'entity' | 'rbi' | 'customer' | 'auditor' | 'other_body';
 
-export type ApplicabilityFrom = 'inherited' | 'editor';
+/** `carve_out` (phase 3, E7): narrowed by RBI's own sentence, once an editor confirmed it. */
+export type ApplicabilityFrom = 'inherited' | 'editor' | 'carve_out';
 
 /** A date when rules take effect, kept apart from the register. Document events have no obligationCode. */
 export type TakesEffectEvent = { documentCode: string; documentTitle: string; obligationCode?: string; title: string; on?: string };
@@ -229,6 +243,31 @@ export type Paragraph = {
   inForceFrom?: string;
   /** Whether it had started on the date the page is worked out for. Older servers leave it out. */
   inForceOnDate?: boolean;
+  // Phase 3 (E3). Older servers leave these out.
+  /** The version's key inside the document ("c2/5.2"): only for asking for the paragraph's history, never shown. */
+  address?: string;
+  /** The version shown: who wrote it and from when. */
+  version?: ParagraphVersion;
+  /** As-on view only: the first change after the date. */
+  changedSince?: ParagraphChange;
+  /** As-on view only: the day it stopped being in force. The current view never holds deleted paragraphs. */
+  deletedOn?: string;
+};
+/** `madeBy`: read from RBI's page, written here before versions existed, or written by applying an amendment. */
+export type ParagraphVersion = {
+  validFrom?: string; validTo?: string | null; madeBy?: 'import' | 'editor' | 'amendment' | string;
+  amendmentCode?: string; amendmentTitle?: string;
+  /** How many versions the paragraph has in all; 1 means it never changed. */
+  versions?: number;
+};
+export type ParagraphChange = {
+  on?: string; kind: 'changed' | 'deleted' | string; by?: 'amendment' | 'import' | string;
+  amendmentCode?: string; amendmentTitle?: string;
+};
+/** GET /api/documents/{code}/paragraphs/history?address=…: every version, oldest first. */
+export type ParagraphHistory = {
+  document: string; address: string; no?: string;
+  versions: (ParagraphVersion & { text: string; sha?: string; sourceUrl?: string; fetchedAt?: string })[];
 };
 export type Chapter = { code: string; name: string; ruleLabel?: string; paragraphs: Paragraph[] };
 export type Link = {
@@ -249,6 +288,13 @@ export type AsOn = {
   amendmentsInForce: Link[];
   /** The same, not yet in force on the date (or undated drafts). */
   amendmentsNotYet: Link[];
+  // Phase 3 (E3). Older servers leave these out.
+  /** The paragraphs are the versions valid on `date` (false on today's view). */
+  textAsOn?: boolean;
+  /** Paragraphs changed, deleted or added after `date` (added ones aren't in the chapters). */
+  changedSince?: number; deletedSince?: number; insertedSince?: number;
+  /** The earliest day any version of the text is held; null when no text is stored. */
+  textFrom?: string | null;
 };
 export type CompareRow = { para: string; kind: string; oldText?: string; newText?: string; note?: string };
 export type Comparison = { oldLabel: string; newLabel: string; line?: string; rows: CompareRow[] };
@@ -266,6 +312,8 @@ export type DocumentDetail = {
   asOn?: AsOn;
   /** RBI's FAQs linked to its paragraphs and to the document as a whole. Older servers leave it out. */
   faqs?: DocumentFaqs;
+  /** Phase 3 (E3/E6): duties retired because an amendment deleted their paragraph, newest first, each with `successor`. */
+  retiredObligations?: Obligation[];
 };
 
 export type SearchHit = { documentCode: string; documentTitle: string; para?: string; heading?: string; snippet: string; rank: number };
@@ -515,3 +563,67 @@ export type FaqSearchItem = FaqItem & {
   links: FaqDocumentLink[];
 };
 export type FaqSearchResult = { q: string; total: number; limit: number; items: FaqSearchItem[]; pages: (FaqPage & { items: number })[] };
+
+// ---- Phase 3: time and structure. Every field is optional, so an older server's answers still read. ----
+
+/**
+ * A defined term a duty or a paragraph uses (E5): the term as RBI defines it, the address of its definition in reader
+ * form ("Para 3(1)(xii)", "Ch I, 3(1)(xii)", "Para 3 footnote") and the definition's first 300 characters, in RBI's words.
+ */
+export type DefinedTermRef = { term: string; address?: string; text: string };
+
+/**
+ * A sentence of RBI's that narrows who a duty covers (E7): "This paragraph shall not apply to …". `address`: the clause
+ * that says so, in reader form ("Para 5.1 proviso"); `entityTypes`: who it names, as readers see them; `kind`: `only`
+ * (covers only those) or `excludes` (covers everyone the document covers but those); `line`: the server's sentence,
+ * ready to show ("Who it covers may be narrower: see para 5", "Doesn't cover Base Layer NBFCs, as para 5 says"). Until
+ * an editor confirms it, the register still shows everyone the document covers, with a notice that it may be narrower.
+ * One an editor turned down is not sent at all.
+ */
+export type CarveOutKind = 'only' | 'excludes';
+export type CarveOut = { address?: string; entityTypes?: string[]; kind?: CarveOutKind | string; confirmed?: boolean; line?: string };
+
+/** Where a retired duty went (E6). `unknown` until the rules or an editor decide. */
+export type SuccessorKind = 'carried_into' | 'changed_in' | 'dropped_by_rbi' | 'unknown';
+/** As phase3-api.md's `successor`. `line` is the server's own words ("Carried into FRM-021"). */
+export type Successor = {
+  kind: SuccessorKind | string;
+  /** The live duty it went into (carried_into, changed_in only). */
+  code?: string; title?: string; documentCode?: string; documentTitle?: string;
+  /** The day it stopped applying; absent when unknown. */
+  on?: string;
+  decidedBy?: 'rules' | 'editor' | string;
+  note?: string;
+  line?: string;
+};
+
+/** GET /api/accuracy (E8, public, cached 10 min, no per-person data). Score and gate parts as on the admin report. */
+export type PublicAccuracy = {
+  /** The day of the newest hand-check score (India time), else the day the figures were worked out. */
+  measuredOn?: string;
+  /**
+   * The latest hand-check scores, percent 0 to 100 (null: not measured), as the admin report's `latest`.
+   * `completeOnly`: the same over documents whose text was read in full. Null before the first run.
+   */
+  latest?: { ranAt?: string; documentsScored?: number; overall?: PublicScores; completeOnly?: PublicScores } | null;
+  /** Errors the blind audit found in editor-accepted lines over 30 days, percent; null when none were audited. */
+  auditErrorRate30d?: number | null;
+  /** How many lines the blind audit looked at in those 30 days. */
+  audited30d?: number;
+  /** Live lines by label: { REVIEWED: 1200, AUTO_CHECKED: 300, AI_UNCHECKED: 18000, SECOND_CHECK_PENDING: 40, … }. */
+  linesByLabel?: Partial<Record<SourceKind, number>>;
+  /** Whether the weekly email can go. No `checks` list: the page works the checks out from `metrics`. */
+  gate?: Omit<GateState, 'checks'>;
+  /** The numbers behind the weekly email's checks. */
+  metrics?: TrustMetrics;
+  /** Reader reports this calendar month. `topType`: the most common kind ("date_or_deadline"), with its label. */
+  reportsThisMonth?: {
+    received?: number; beingChecked?: number; fixed?: number; noChange?: number;
+    topType?: ReportType | string | null; topTypeLabel?: string | null;
+  };
+  /** The hand-checked set was labelled by an AI agent, not a person. */
+  labelledByAi?: boolean;
+  /** When the server worked these figures out (it keeps them 10 minutes). */
+  computedAt?: string;
+};
+export type PublicScores = Partial<Record<AccuracyMeasure, number | null>>;

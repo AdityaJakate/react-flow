@@ -54,6 +54,11 @@ public final class DtoMapper {
      * chapters or that waits for the re-anchor job.
      */
     public static ObligationView obligation(Obligation o, boolean documentLive) {
+        return obligation(o, documentLive, null);
+    }
+
+    /** As {@link #obligation(Obligation, boolean)}, with where the duty went when it stopped applying (null: not known or still applies). */
+    public static ObligationView obligation(Obligation o, boolean documentLive, SuccessorView successor) {
         boolean showQuote = showsQuote(o);
         SourceTag tag = SourceTag.of(o);
         return new ObligationView(o.code, o.document.code, shortTitle(o.document), o.para, o.title, o.plain,
@@ -62,7 +67,7 @@ public final class DtoMapper {
                 showQuote ? QUOTE_TAG_RBI_TEXT : null, due(o.dueRule()), o.retiredAt,
                 dbValue(o.dutyType), o.functions, dbValue(o.classifiedBy), o.penalisedTheme, dbValue(o.applicabilityFrom),
                 o.address, checks(o), o.bearer == null ? "entity" : o.bearer, o.issuedOn != null ? o.issuedOn : o.document.issuedOn,
-                o.inForceFrom, o.firstDueOn);
+                o.inForceFrom, o.firstDueOn, o.reopenedReason, successor);
     }
 
     /** Whether readers see the quote: checked against RBI's text, and not held back for a fresh placing. */

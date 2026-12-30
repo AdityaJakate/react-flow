@@ -1,4 +1,4 @@
-import { expect, it } from 'vitest';
+import { describe, expect, it } from 'vitest';
 import { CANT_CHECK_TEXT, checkChips, meaningWordRanges, otherProblems, paragraphMatches, parseAddress, quoteRange, segments, storedQuoteRange } from './checks';
 
 it('makes one chip per check, passed or failed, and none for an older server that sends no checks', () => {
@@ -137,4 +137,24 @@ it('marks the sentence inside the stored quote only when the offsets count in th
   expect(storedQuoteRange({ storedQuote, quoteStart: 7, quoteEnd: 38, quoteAnchor: 'stored_quote' })).toEqual([7, 38]);
   expect(storedQuoteRange({ storedQuote, quoteStart: 7, quoteEnd: 38 })).toBeUndefined();
   expect(storedQuoteRange({ storedQuote, quoteStart: 7, quoteEnd: 90, quoteAnchor: 'stored_quote' })).toBeUndefined();
+});
+
+describe('segments with defined terms (phase 3)', () => {
+  const BOARD = { term: 'Board', text: 'Board means the Board of Directors.' };
+  const SUBJECT = { term: 'subject to', text: 'Not a real term: tests a meaning word inside a term.' };
+  it('makes each term a run of its own, inside or outside the quote', () => {
+    const text = 'The Board shall report it.';
+    const segs = segments(text, [4, 25], [{ start: 4, end: 9, term: BOARD }]);
+    expect(segs.map((s) => [s.text, s.quoted, s.meaning, s.term?.term])).toEqual([
+      ['The ', false, false, undefined], ['Board', true, false, 'Board'], [' ', true, false, undefined],
+      ['shall', true, true, undefined], [' report it', true, false, undefined], ['.', false, false, undefined],
+    ]);
+  });
+  it('drops a meaning word inside a term, and a term the quote cuts across', () => {
+    const text = 'It is subject to approval by the Board.';
+    const segs = segments(text, undefined, [{ start: 6, end: 16, term: SUBJECT }]);
+    expect(segs.find((s) => s.text === 'subject to')).toEqual({ text: 'subject to', quoted: false, meaning: false, term: SUBJECT });
+    const cut = segments('The Board shall.', [6, 16], [{ start: 4, end: 9, term: BOARD }]);
+    expect(cut.some((s) => s.term)).toBe(false);
+  });
 });

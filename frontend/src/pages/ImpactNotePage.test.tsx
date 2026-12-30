@@ -43,7 +43,7 @@ const full = impactNote({
               changedAt: '2026-12-22T00:00:00Z', effectiveFrom: '2027-04-01', appliesToYou: false }],
     changed: [{ obligation: obligation({ code: 'o2', documentCode: 'n-1', title: 'Report gold loan portfolio', source: 'ai', sourceTag: { kind: 'REVIEWED', reviewedBy: 'Priya' } }),
                 changedAt: '2026-12-22T00:00:00Z', fields: { due: { old: 'a', new: 'b' } } }],
-    retired: [{ obligation: obligation({ code: 'o3', title: 'Old bullet repayment cap' }), changedAt: '2026-12-22T00:00:00Z' }],
+    retired: [{ obligation: obligation({ code: 'o3', title: 'Old bullet repayment cap', successor: { kind: 'dropped_by_rbi', on: '2026-12-22' } }), changedAt: '2026-12-22T00:00:00Z' }],
   },
   boardApproval: { found: true, tag: { kind: 'OUR_MAPPING' }, basis: [{ code: 'o1', title: 'Get Board approval for the LTV policy', para: '5', sourceTag: { kind: 'AI_UNCHECKED' }, matched: 'Board' }] },
   reportingToRbi: { found: true, tag: { kind: 'OUR_MAPPING' }, basis: [{ code: 'o9', title: 'Report LTV breaches to RBI', sourceTag: { kind: 'REVIEWED' }, matched: 'report to RBI' }] },
@@ -97,6 +97,7 @@ it('lists the duties added, changed and retired, AI ones marked but kept for pri
   expect(within(added).getByText('Not matched by your answers: check')).toBeInTheDocument();
   expect(within(s).getByRole('region', { name: '1 changed' })).toHaveTextContent('Changed: due rule');
   expect(within(s).getByRole('region', { name: '1 retired' })).toHaveTextContent('Old bullet repayment cap');
+  expect(within(s).getByRole('region', { name: '1 retired' })).toHaveTextContent('Dropped by RBI on 22 Dec 2026');
   expect(document.querySelector('.is-ai-unchecked')).toBeNull();
 });
 

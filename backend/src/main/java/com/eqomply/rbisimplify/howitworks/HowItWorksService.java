@@ -37,8 +37,9 @@ import java.util.stream.Collectors;
 @Service
 public class HowItWorksService {
     /** Pipeline order. A scheduled job not named here goes just before the editor's review. */
-    static final List<String> ORDER = List.of(RssIngestJob.ID, RbiImportJob.ID, AiSimplifyJob.ID, FixedSteps.TRUST_CHECK, ReanchorQuotesJob.ID,
-            BackfillDutyDatesJob.ID, ScanDutySentencesJob.ID,
+    static final List<String> ORDER = List.of(RssIngestJob.ID, RbiImportJob.ID, com.eqomply.rbisimplify.jobs.RereadRbiTextJob.ID,
+            com.eqomply.rbisimplify.jobs.ApplyAmendmentsJob.ID, AiSimplifyJob.ID, FixedSteps.TRUST_CHECK, ReanchorQuotesJob.ID,
+            BackfillDutyDatesJob.ID, ScanDutySentencesJob.ID, com.eqomply.rbisimplify.jobs.ReadDefinedTermsJob.ID,
             FixedSteps.SORTING, FixedSteps.CROSSWALK, FixedSteps.RETURN_LINKS, FixedSteps.FAQ_LINKS, AiDutyPassJob.ID,
             AiCheckJob.ID, GoldenScoreJob.ID, FixedSteps.EDITOR_REVIEW, FixedSteps.PUBLISHING, FixedSteps.WEEKLY_EMAIL, FixedSteps.READERS,
             DeleteReportContactsJob.ID);

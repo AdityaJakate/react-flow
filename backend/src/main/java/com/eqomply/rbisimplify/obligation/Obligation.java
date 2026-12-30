@@ -79,6 +79,14 @@ public class Obligation {
     @Column(name = "quote_source_sha") public String quoteSourceSha;
     @Column(name = "quote_anchor") public String quoteAnchor;
     @Column(name = "anchored_at") public Instant anchoredAt;
+    /**
+     * The clause of paragraph {@link #quotePara} the quote sits in ({@link ClauseSpans}): its label as RBI prints it
+     * ("(1)(b)", "proviso", "Explanation 1") and its offsets into the same stored text as {@link #quoteStart}. Null when
+     * the quote is in the paragraph's own words or isn't placed in RBI's text.
+     */
+    @Column(name = "clause_label") public String clauseLabel;
+    @Column(name = "clause_start") public Integer clauseStart;
+    @Column(name = "clause_end") public Integer clauseEnd;
     /** The citation fits paragraphs in more than one chapter. */
     @Column(name = "citation_ambiguous") public boolean citationAmbiguous;
     /** An older AI quote in a document whose numbers repeat across chapters: hidden until the re-anchor job places it. */
@@ -96,11 +104,17 @@ public class Obligation {
     /** The AI's own title and citation from its last reading, matched against its next reading when an editor changed them. */
     @Column(name = "ai_title") public String aiTitle;
     @Column(name = "ai_para") public String aiPara;
-    /** Why an editor retired it: "rejected", "split" or "merged"; null when an AI reading or a document's end did. */
+    /**
+     * Why it was retired: "rejected", "split" or "merged" (an editor), "amended" (an amendment deleted its paragraph);
+     * null when an AI reading or a document's end did.
+     */
     @Column(name = "retired_reason") public String retiredReason;
     /** The codes that replace a split or merged duty. */
     @JdbcTypeCode(SqlTypes.JSON) @Column(name = "replaced_by") public List<String> replacedBy = new ArrayList<>();
-    /** Why a checked duty went back to the queue: second_check_failed, audit_failed or batch_reopened. */
+    /**
+     * Why a checked duty went back to the queue: second_check_failed, audit_failed, batch_reopened, rbi_text_changed,
+     * amendment_applied or definition_changed.
+     */
     @Column(name = "reopened_reason") public String reopenedReason;
 
     /** "pending" while a second editor has to check the last verdict ({@link #secondCheckReason} says which kind). */
@@ -128,10 +142,23 @@ public class Obligation {
 
     public static final String SECOND_CHECK_PENDING = "pending";
     public static final String RETIRED_REJECTED = "rejected", RETIRED_SPLIT = "split", RETIRED_MERGED = "merged";
+    /** Retired because an amendment deleted its paragraph ({@code retiredAt} is when that was applied here). */
+    public static final String RETIRED_AMENDED = "amended";
+    /** Why a checked duty went back when RBI's text changed: a new reading of RBI's page, or an amendment. */
+    public static final String REOPENED_RBI_TEXT_CHANGED = "rbi_text_changed", REOPENED_AMENDMENT_APPLIED = "amendment_applied";
+    /** Why a checked duty went back when RBI changed the definition of a term it uses (E5). */
+    public static final String REOPENED_DEFINITION_CHANGED = "definition_changed";
+
+    /** True for the reasons RBI's text changing gives. */
+    public static boolean textChangedReason(String reopenedReason) {
+        return REOPENED_RBI_TEXT_CHANGED.equals(reopenedReason) || REOPENED_AMENDMENT_APPLIED.equals(reopenedReason);
+    }
     public static final String AI_CHECK_SUPPORTS = "supports", AI_CHECK_PARTLY = "partly", AI_CHECK_DOES_NOT_SUPPORT = "does_not_support";
 
     /** Column sizes of address and quote_para (V52). */
     public static final int ADDRESS_MAX = 80, QUOTE_PARA_MAX = 60;
+    /** Column size of clause_label (V71). */
+    public static final int CLAUSE_LABEL_MAX = 60;
 
     static String cut(String s, int max) {
         return s == null || s.length() <= max ? s : s.substring(0, max);
@@ -230,6 +257,7 @@ public class Obligation {
         if (a.address() != null) address = cut(a.address(), ADDRESS_MAX);
         if (!a.placed()) {
             quoteStart = null; quoteEnd = null; quotePara = null; quoteSourceSha = null; quoteAnchor = null;
+            clearClause();
             return;
         }
         boolean inParagraph = a.outcome() == QuoteAnchor.Outcome.PARAGRAPH;
@@ -239,9 +267,18 @@ public class Obligation {
         quotePara = cut(a.quotePara(), QUOTE_PARA_MAX);
         quoteSourceSha = a.sha();
         quoteAnchor = inParagraph ? ANCHOR_PARAGRAPH : ANCHOR_STORED_QUOTE;
+        setClause(inParagraph ? a.clause() : null);
         anchoredAt = at;
         if (inParagraph) awaitingReanchor = false;
     }
+
+    /** The clause the quote sits in, or none. */
+    public void setClause(ClauseSpans.ClauseSpan c) {
+        if (c == null || c.label() == null || c.label().length() > CLAUSE_LABEL_MAX) { clearClause(); return; }
+        clauseLabel = c.label(); clauseStart = c.start(); clauseEnd = c.end();
+    }
+
+    public void clearClause() { clauseLabel = null; clauseStart = null; clauseEnd = null; }
 
     /** An editor's rule for who this duty covers; null covers everyone its document covers. */
     public void setApplicabilityByEditor(JsonNode rule) {

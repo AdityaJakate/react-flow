@@ -46,7 +46,8 @@ it('lists each hand-checked document with its scores', async () => {
   expect(within(table).getByText("Part of RBI's text could not be read for the hand-check.")).toBeInTheDocument();
   const row = within(table).getAllByRole('row')[1];
   expect(row).toHaveTextContent('4037');
-  expect(row).toHaveTextContent('87.5%94.6%100%50%90%75%');
+  // Clause accuracy (phase 3) sits beside citation accuracy and is not measured until quotes carry clauses.
+  expect(row).toHaveTextContent('87.5%94.6%100%Not measured50%90%75%');
 });
 
 it('lists the trust gate checks, the new ones included', async () => {

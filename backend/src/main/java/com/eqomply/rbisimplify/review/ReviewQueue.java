@@ -42,6 +42,15 @@ public class ReviewQueue {
         this.jdbc = jdbc; this.obligations = obligations; this.entityTypes = entityTypes; this.statuses = statuses; this.reports = reports;
     }
 
+    /** Defined terms and carve-outs on review items (E5, E7); none when not set. */
+    private volatile com.eqomply.rbisimplify.definition.TermViews termViews;
+    private volatile com.eqomply.rbisimplify.carveout.CarveOutViews carveOutViews;
+
+    @org.springframework.beans.factory.annotation.Autowired(required = false)
+    public void setStructureViews(com.eqomply.rbisimplify.definition.TermViews terms, com.eqomply.rbisimplify.carveout.CarveOutViews carveOuts) {
+        this.termViews = terms; this.carveOutViews = carveOuts;
+    }
+
     /**
      * RBI's stored words of one cited paragraph ("Intro" for the preamble). {@code address}: its label as citations and
      * {@code quotePara} write it ("IV/2", "5.1", "Intro"), so the quoted span can be found in the right paragraph.
@@ -63,6 +72,9 @@ public class ReviewQueue {
      * {@code aiCheck}: the AI checker's latest answer. {@code retiredReason} / {@code replacedBy}: an editor's reject,
      * split or merge. {@code reopenedReason}: why a checked line came back. {@code bearer}: who must do it (a duty that
      * is not the entity's is out of the register). {@code issuedOn} / {@code inForceFrom} / {@code firstDueOn}: its three dates.
+     * {@code clause}: the clause of the quoted paragraph the quote sits in, offsets as quoteStart (E1); {@code terms}: the
+     * defined terms it uses (E5); {@code carveOut}: a sentence of RBI's that may narrow who it covers, for the editor to
+     * confirm (E7).
      */
     public record ReviewItem(@JsonUnwrapped ReviewRow row, String plain, List<String> steps, String storedQuote, DueRuleView due,
                              String dueText, JsonNode applicability, String applicabilityFrom, JsonNode documentApplicability,
@@ -73,7 +85,7 @@ public class ReviewQueue {
                              SecondCheckView secondCheck, boolean highRisk, List<DutyRisk.Reason> riskReasons, String riskGroup,
                              AiCheckView aiCheck, java.time.Instant retiredAt, String retiredReason, List<String> replacedBy,
                              String reopenedReason, String bearer, java.time.LocalDate issuedOn, java.time.LocalDate inForceFrom,
-                             java.time.LocalDate firstDueOn) {
+                             java.time.LocalDate firstDueOn, Dtos.ClauseView clause, List<Dtos.TermRef> terms, Dtos.CarveOutView carveOut) {
         /** The same item with who checked it left out, for the blind audit. */
         public ReviewItem blind() {
             ReviewRow r = new ReviewRow(row.code(), row.documentCode(), row.documentTitle(), row.para(), row.title(), row.source(),
@@ -85,7 +97,8 @@ public class ReviewQueue {
             return new ReviewItem(r, plain, steps, storedQuote, due, dueText, applicability, applicabilityFrom, documentApplicability,
                     documentSourceUrl, documentStatusKind, paragraphs, textStored, reportsNew, reportsTotal, quoteSentence, quoteStart,
                     quoteEnd, quotePara, quoteAnchor, address, checks, tag, textSha, aiLineSha, lockedFields, sc, highRisk, riskReasons,
-                    riskGroup, aiCheck, retiredAt, retiredReason, replacedBy, reopenedReason, bearer, issuedOn, inForceFrom, firstDueOn);
+                    riskGroup, aiCheck, retiredAt, retiredReason, replacedBy, reopenedReason, bearer, issuedOn, inForceFrom, firstDueOn,
+                    clause, terms, carveOut);
         }
     }
 
@@ -220,6 +233,9 @@ public class ReviewQueue {
         var today = statuses.today();
         var status = statuses.all();
         Map<String, AiCheckView> lastChecks = lastChecks(byId.values().stream().filter(o -> o.aiCheck != null).map(o -> o.code).toList());
+        List<String> codes = byId.values().stream().map(o -> o.code).toList();
+        Map<String, List<Dtos.TermRef>> terms = termViews == null ? Map.of() : termViews.ofDuties(codes);
+        Map<String, Dtos.CarveOutView> carveOuts = carveOutViews == null ? Map.of() : carveOutViews.views(codes);
         List<ReviewItem> out = new ArrayList<>();
         for (Long id : ids) {
             Obligation o = byId.get(id);
@@ -238,7 +254,9 @@ public class ReviewQueue {
                     o.secondCheckPending() ? new SecondCheckView(o.secondCheck, o.secondCheckReason, o.secondCheckFrom, o.secondCheckAt) : null,
                     DutyRisk.highRisk(o), DutyRisk.reasons(o, c.open() > 0), DutyRisk.group(o, c.open() > 0).value, check,
                     o.retiredAt, o.retiredReason, List.copyOf(o.replacedBy), o.reopenedReason,
-                    o.bearer == null ? "entity" : o.bearer, o.issuedOn != null ? o.issuedOn : d.issuedOn, o.inForceFrom, o.firstDueOn));
+                    o.bearer == null ? "entity" : o.bearer, o.issuedOn != null ? o.issuedOn : d.issuedOn, o.inForceFrom, o.firstDueOn,
+                    o.clauseLabel == null ? null : new Dtos.ClauseView(o.clauseLabel, o.clauseStart, o.clauseEnd),
+                    terms.getOrDefault(o.code, List.of()), carveOuts.get(o.code)));
         }
         return out;
     }

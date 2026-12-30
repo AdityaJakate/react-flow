@@ -38,11 +38,23 @@ public final class ObligationMatcher {
                                                  List<N> incoming, Function<N, Key> incomingKey) {
         List<Key> ek = existing.stream().map(existingKey).toList();
         List<Key> nk = incoming.stream().map(incomingKey).toList();
+        return match(existing, incoming, (i, j) -> score(ek.get(i), nk.get(j)));
+    }
+
+    /** A score of the {@code i}th existing against the {@code j}th incoming: 0 for no match, higher for a closer one. */
+    @FunctionalInterface
+    public interface Scorer { double score(int i, int j); }
+
+    /**
+     * The same pairing with another way of scoring: best scores first, each side used once. Used to find where a
+     * retired duty went among another document's duties ({@code SuccessorRules}), where paragraph numbers differ.
+     */
+    public static <E, N> List<Match<E, N>> match(List<E> existing, List<N> incoming, Scorer scorer) {
         List<int[]> pairs = new ArrayList<>();
         List<Double> scores = new ArrayList<>();
-        for (int i = 0; i < ek.size(); i++) {
-            for (int j = 0; j < nk.size(); j++) {
-                double s = score(ek.get(i), nk.get(j));
+        for (int i = 0; i < existing.size(); i++) {
+            for (int j = 0; j < incoming.size(); j++) {
+                double s = scorer.score(i, j);
                 if (s > 0) { pairs.add(new int[]{i, j}); scores.add(s); }
             }
         }
@@ -78,7 +90,7 @@ public final class ObligationMatcher {
         return j >= MIN_WORD_OVERLAP ? j : 0;
     }
 
-    static String normalise(String title) {
+    public static String normalise(String title) {
         return title == null ? "" : title.toLowerCase(Locale.ROOT).replaceAll("[^\\p{L}\\p{N}]+", " ").strip();
     }
 
@@ -86,7 +98,7 @@ public final class ObligationMatcher {
         return normalised.isEmpty() ? Set.of() : new HashSet<>(Arrays.asList(normalised.split(" ")));
     }
 
-    static double jaccard(Set<String> a, Set<String> b) {
+    public static double jaccard(Set<String> a, Set<String> b) {
         if (a.isEmpty() && b.isEmpty()) return 0;
         Set<String> union = new HashSet<>(a);
         union.addAll(b);

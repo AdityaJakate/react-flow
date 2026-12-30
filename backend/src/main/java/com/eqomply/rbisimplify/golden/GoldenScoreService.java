@@ -92,7 +92,7 @@ public class GoldenScoreService {
         if (codes.isEmpty()) return out;
         new NamedParameterJdbcTemplate(jdbc).query("""
                 select d.code doc, o.code, o.para, o.title, o.plain, o.quote, o.quote_start, o.quote_end, o.quote_anchor,
-                       o.quote_source_sha, o.due_text, o.ai_check,
+                       o.quote_source_sha, o.due_text, o.ai_check, o.clause_label,
                        (o.check_sentence_found is false or o.check_facts_match is false or o.check_meaning_kept is false
                         or o.check_due_read is false) rules_flagged
                   from obligation o join document d on d.id = o.document_id
@@ -106,7 +106,7 @@ public class GoldenScoreService {
             o.quoteSourceSha = rs.getString("quote_source_sha");
             out.computeIfAbsent(rs.getString("doc"), k -> new ArrayList<>()).add(new GoldenScorer.StoredDuty(rs.getString("code"),
                     rs.getString("para"), rs.getString("title"), rs.getString("plain"), o.quote, o.quoteSentence(), rs.getString("due_text"),
-                    rs.getBoolean("rules_flagged"), rs.getString("ai_check")));
+                    rs.getBoolean("rules_flagged"), rs.getString("ai_check"), rs.getString("clause_label")));
         });
         return out;
     }

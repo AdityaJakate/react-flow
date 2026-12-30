@@ -1,5 +1,5 @@
 import { useEffect, useState, type FormEvent, type MouseEvent } from 'react';
-import { NavLink, Outlet, useLocation, useNavigate } from 'react-router-dom';
+import { Link, NavLink, Outlet, useLocation, useNavigate } from 'react-router-dom';
 import { useQuery } from '@tanstack/react-query';
 import { api } from '../../api/client';
 import { useProfile } from '../../features/profile/profile';
@@ -98,6 +98,7 @@ export function AppShell() {
           <footer className="foot">
             <IndependenceLine readOn={meta.data?.rbiTextReadOn} />
             <p className="independence">{SITE_INDEPENDENCE}</p>
+            <p className="foot-links"><Link to="/accuracy">How accurate is RBI Simplify?</Link></p>
           </footer>
         </div>
       </div>

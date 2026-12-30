@@ -2,7 +2,7 @@ import { useRef, useState, type FormEvent, type ReactNode } from 'react';
 import { useQuery } from '@tanstack/react-query';
 import { ApiError } from '../../api/client';
 import { adminApi, type ReportView, type ReviewItem } from '../../api/admin';
-import { fmtInstant } from '../../api/format';
+import { fmtInstant, readableAddress } from '../../api/format';
 import { DueLabel } from '../../components/DueLabel';
 import { SourceTag } from '../../components/SourceTag';
 import { whoItCoversLine } from '../../components/WhoItCovers';
@@ -12,6 +12,8 @@ import { ReportStatusBadge, ReportStatusControl } from '../reports/ReportControl
 import { contactShown, hasProgress, typeText } from '../reports/reportsAdmin';
 import { useReportChange } from '../reports/useReports';
 import { aiCheckChip } from './verdicts';
+import { CarveOutReview } from './CarveOutReview';
+import { DependsOn } from '../definitions/DefinedTerm';
 import { quoteRange, storedQuoteRange } from './checks';
 import { CheckRow, MarkedText } from './ReviewChecks';
 import { markLegend, parseRule, rbiTextHeading, reviewSourceTag, ruleText } from './review';
@@ -38,12 +40,12 @@ export function TextBeside({ item, aiLine }: { item: ReviewItem; aiLine?: ReactN
     <div className="review-beside">
       <section className="review-pane">
         <div className="quote-head"><h3 className="sub">{rbiTextHeading(item.para)}</h3><SourceTag tag={{ kind: 'RBI_TEXT' }} /></div>
-        {item.address && <p className="small">Clause: <strong>{item.address}</strong></p>}
+        {item.address && <p className="small">Clause: <strong>{readableAddress(item.address)}</strong></p>}
         {item.paragraphs.length > 0 && <p className="small muted">{markLegend(first >= 0)}</p>}
         {item.paragraphs.length > 0 ? item.paragraphs.map((p, i) => (
           <div key={`${p.chapter ?? ''}-${p.no}`} className="review-para">
             <p className="small muted">{p.chapter ? `${p.chapter} · ` : ''}{p.no === 'Intro' ? 'Preamble' : `Para ${p.no}`}</p>
-            <MarkedText text={p.text} quote={i === first ? ranges[i] : undefined} />
+            <MarkedText text={p.text} quote={i === first ? ranges[i] : undefined} terms={item.terms} />
           </div>
         )) : (
           <p className="muted">
@@ -53,6 +55,7 @@ export function TextBeside({ item, aiLine }: { item: ReviewItem; aiLine?: ReactN
               : `Read ${item.para ? `para ${item.para}` : 'it'} on RBI's page.`}
           </p>
         )}
+        <DependsOn terms={item.terms} />
         {item.bearer && <p className="row-meta small bearer-line"><Badge>Who must do it: {bearerText(item.bearer)}</Badge></p>}
       </section>
       <section className="review-pane">
@@ -92,8 +95,9 @@ export function CoversSection({ item }: { item: ReviewItem }) {
   const serverOther = save.isError && !(save.error instanceof ApiError && save.error.status === 400);
   return (
     <Section title="Who it covers">
+      <p>{whoItCoversLine(item.applicabilityFrom)}</p>
+      <CarveOutReview item={item} />
       <form className="stack" onSubmit={submit} noValidate>
-        <p>{whoItCoversLine(item.applicabilityFrom)}</p>
         <TextAreaField ref={box} label="Rule" className="rule-field" rows={6} spellCheck={false} value={text} help={RULE_HELP} error={invalid}
                        onChange={(e) => { setText(e.target.value); setInvalid(undefined); }} />
         {serverOther && <p className="field-error" role="alert">{errorOf(save.error)}</p>}

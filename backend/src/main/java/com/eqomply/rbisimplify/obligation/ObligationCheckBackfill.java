@@ -92,7 +92,8 @@ public class ObligationCheckBackfill {
         jdbc.query("""
                 select document_id, id, code, para, title, plain, quote, due_text, quote_start, quote_end, quote_para, quote_source_sha, quote_anchor,
                        citation_ambiguous, awaiting_reanchor, quote_verified, address, check_sentence_found, check_facts_match,
-                       check_meaning_kept, check_due_read, check_problems::text as problems
+                       check_meaning_kept, check_due_read, check_problems::text as problems, clause_label, clause_start, clause_end,
+                       locked_fields::text as locked
                   from obligation where source = 'ai' and retired_at is null order by document_id, id""", rs -> {
             Obligation o = new Obligation();
             o.id = rs.getLong("id"); o.code = rs.getString("code"); o.source = Obligation.SOURCE_AI;
@@ -103,6 +104,9 @@ public class ObligationCheckBackfill {
             o.quoteAnchor = rs.getString("quote_anchor"); o.citationAmbiguous = rs.getBoolean("citation_ambiguous");
             o.awaitingReanchor = rs.getBoolean("awaiting_reanchor"); o.quoteVerified = rs.getBoolean("quote_verified");
             o.address = rs.getString("address");
+            o.clauseLabel = rs.getString("clause_label");
+            o.clauseStart = (Integer) rs.getObject("clause_start"); o.clauseEnd = (Integer) rs.getObject("clause_end");
+            o.lockedFields = new ArrayList<>(strings(rs.getString("locked")));
             o.checkSentenceFound = (Boolean) rs.getObject("check_sentence_found");
             o.checkFactsMatch = (Boolean) rs.getObject("check_facts_match");
             o.checkMeaningKept = (Boolean) rs.getObject("check_meaning_kept");

@@ -86,3 +86,9 @@ it('lights Overview on the Following page, which has no rail item of its own', a
   open(undefined, '/following');
   expect(screen.getByRole('link', { name: 'Overview' })).toHaveClass('is-active');
 });
+
+it('links the public accuracy page from the footer', async () => {
+  open('2026-12-22');
+  await screen.findByText(/RBI text read on 22 Dec 2026/);
+  expect(screen.getByRole('link', { name: 'How accurate is RBI Simplify?' })).toHaveAttribute('href', '/accuracy');
+});

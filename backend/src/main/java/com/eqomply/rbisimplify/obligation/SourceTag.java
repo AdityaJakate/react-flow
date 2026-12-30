@@ -32,6 +32,8 @@ public record SourceTag(Kind kind, String reviewedBy, Instant reviewedAt, String
         if (o.secondCheckPending()) return new SourceTag(Kind.SECOND_CHECK_PENDING, null, null, addressOf(o), o.secondCheckReason);
         if (o.reviewState == ReviewState.REVIEWED) return new SourceTag(Kind.REVIEWED, o.reviewedBy, o.reviewedAt, addressOf(o));
         if (Obligation.SOURCE_AI.equals(o.source)) return new SourceTag(o.autoChecked() ? Kind.AUTO_CHECKED : Kind.AI_UNCHECKED, null, null);
+        // An editor's line whose RBI text changed since it was checked is no longer RBI's words: unchecked until checked again.
+        if (Obligation.textChangedReason(o.reopenedReason)) return new SourceTag(Kind.AI_UNCHECKED, null, null);
         return new SourceTag(Kind.RBI_TEXT, null, null);
     }
 

@@ -2,11 +2,12 @@ import type { AccuracyMeasure, AccuracyReport, AccuracyScores } from '../../api/
 import { countOf } from '../../api/format';
 import type { GateCheck } from '../../api/types';
 
-/** The six hand-check measures, in the order the page lists them, with the phase 1 targets (percent). */
+/** The seven hand-check measures, in the order the page lists them, with the phase 1 targets (percent). */
 export const MEASURES: { key: AccuracyMeasure; label: string; what: string; target?: number }[] = [
   { key: 'recall', label: 'Recall', what: 'Hand-checked duties the register has', target: 90 },
   { key: 'precision', label: 'Precision', what: 'Register duties that are real duties', target: 95 },
   { key: 'citationAccuracy', label: 'Citation accuracy', what: 'Matched duties that cite the right paragraph', target: 98 },
+  { key: 'clauseAccuracy', label: 'Clause accuracy', what: 'Matched duties whose hand-checked duty names a clause that cite that clause' },
   { key: 'spanExact', label: 'Exact span', what: 'Matched duties that quote the exact sentence' },
   { key: 'meaningKept', label: 'Meaning kept', what: 'Matched duties whose plain line keeps the meaning words' },
   { key: 'dueAgreement', label: 'Due agreement', what: 'Matched duties whose due wording agrees' },
@@ -45,7 +46,7 @@ const zero = (key: string, label: string, value: number, extra: Partial<GateChec
  * The trust gate's checks: the server's own list when it sends one, else worked out from its trust numbers. Only
  * numbers the server sent are listed.
  */
-export function gateChecks(r?: AccuracyReport): GateCheck[] {
+export function gateChecks(r?: Pick<AccuracyReport, 'gate' | 'metrics'>): GateCheck[] {
   if (r?.gate?.checks?.length) return r.gate.checks;
   const m = r?.metrics;
   if (!m) return [];

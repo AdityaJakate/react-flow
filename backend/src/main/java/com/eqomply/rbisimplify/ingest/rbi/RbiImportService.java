@@ -74,6 +74,55 @@ public class RbiImportService {
         if (repository != null) this.aliases = repository::load;
     }
 
+    /** Keeps RBI's text in versions; none in tests that build the service by hand (then stored text is kept as before). */
+    private volatile com.eqomply.rbisimplify.versions.TextReread reread;
+    private volatile com.eqomply.rbisimplify.document.ParagraphVersions paragraphVersions;
+    private volatile com.eqomply.rbisimplify.versions.CurrentText currentText;
+
+    @Autowired(required = false)
+    public void setTextVersions(com.eqomply.rbisimplify.versions.TextReread reread, com.eqomply.rbisimplify.document.ParagraphVersions versions,
+                                com.eqomply.rbisimplify.versions.CurrentText current) {
+        this.reread = reread; this.paragraphVersions = versions; this.currentText = current;
+    }
+
+    /** After a document's text is stored and committed: its first versions, and today's text for its duties to follow. */
+    private void afterStore(Long id) {
+        if (id == null || paragraphVersions == null) return;
+        try {
+            tx.executeWithoutResult(s -> paragraphVersions.ensure(id));
+            if (currentText != null) currentText.sync(id);
+        } catch (RuntimeException e) {
+            log.warn("Keeping versions of document {}'s text failed: {}", id, e.toString());
+        }
+    }
+
+    /** Reads the annexes a page links as PDFs (E2); none in tests that build the service by hand. */
+    private volatile AnnexPdfs annexes;
+
+    @Autowired(required = false)
+    public void setAnnexes(AnnexPdfs annexes) { this.annexes = annexes; }
+
+    /**
+     * After a document's text is stored: its annex PDFs not read yet, then versions for their paragraphs. Never fails the
+     * import; adds what it did to {@code counts} (annexesLoaded, annexesFailed).
+     */
+    private void readAnnexes(Long id, RbiPageParser.Page page, Map<String, Object> counts) throws InterruptedException {
+        if (id == null || annexes == null) return;
+        AnnexPdfs.Report r;
+        try {
+            r = annexes.read(id, page);
+        } catch (RuntimeException e) {
+            log.warn("Annexes of document {} could not be read: {}", id, e.toString());
+            counts.merge("annexesFailed", 1, (a, b) -> (Integer) a + (Integer) b);
+            return;
+        }
+        if (r.links() == 0) return;
+        counts.merge("annexesLoaded", r.loaded(), (a, b) -> (Integer) a + (Integer) b);
+        counts.merge("annexesFailed", r.failed(), (a, b) -> (Integer) a + (Integer) b);
+        if (r.loaded() > 0) afterStore(id);
+        fetcher.pause();
+    }
+
     /** For tests: read with these older class names. */
     public void useAliases(com.eqomply.rbisimplify.entitytype.EntityClassAliases a) {
         this.aliases = () -> a;
@@ -132,13 +181,16 @@ public class RbiImportService {
     Map<String, Object> importText(int limit) throws InterruptedException {
         List<Long> ids = documents.findIdsWithoutText(PageRequest.of(0, limit));
         int loaded = 0, kept = 0, empty = 0, failed = 0, failedInARow = 0;
+        Map<String, Object> annexCounts = new LinkedHashMap<>();
         for (Long id : ids) {
             String url = tx.execute(s -> documents.findById(id).map(RbiImportService.this::pageUrl).orElse(null));
             if (url == null) continue;
             try {
                 RbiPageParser.Page page = RbiPageParser.parse(fetch(url), url);
                 String outcome = tx.execute(s -> store(documents.findById(id).orElseThrow(), page));
-                if ("Loaded".equals(outcome)) loaded++; else if ("No text on page".equals(outcome)) empty++; else kept++;
+                afterStore(id);
+                if ("Loaded".equals(outcome)) { loaded++; readAnnexes(id, page, annexCounts); }
+                else if ("No text on page".equals(outcome)) empty++; else kept++;
                 failedInARow = 0;
             } catch (Exception e) {
                 failed++; failedInARow++;
@@ -149,13 +201,16 @@ public class RbiImportService {
                 }));
                 if (failedInARow >= 5) {
                     Map<String, Object> r = counts(ids.size(), loaded, kept, empty, failed);
+                    r.putAll(annexCounts);
                     r.put("stopped", "RBI's site could not be reached 5 times in a row: " + why);
                     return r;
                 }
             }
             fetcher.pause();
         }
-        return counts(ids.size(), loaded, kept, empty, failed);
+        Map<String, Object> r = counts(ids.size(), loaded, kept, empty, failed);
+        r.putAll(annexCounts);
+        return r;
     }
 
     private static Map<String, Object> counts(int asked, int loaded, int kept, int empty, int failed) {
@@ -182,7 +237,9 @@ public class RbiImportService {
                 else {
                     misses = 0; lastFound = id;
                     final long thisId = id;
-                    tx.executeWithoutResult(s -> store(newNotification(rbi, thisId, url, page), page));
+                    Long saved = tx.execute(s -> { Document n = newNotification(rbi, thisId, url, page); store(n, page); return n.id; });
+                    afterStore(saved);
+                    readAnnexes(saved, page, new LinkedHashMap<>());
                     added++;
                 }
             } catch (Exception e) {
@@ -248,7 +305,16 @@ public class RbiImportService {
         d.textFetchedAt = Instant.now();
         d.textError = null;
 
-        if (!d.chapters.isEmpty()) { d.textStatus = "Kept editor text"; return d.textStatus; }
+        if (!d.chapters.isEmpty()) {
+            // RBI's own text read again: what changed becomes a new version; RBI's earlier words stay.
+            if (reread != null && d.id != null && reread.rbiText(d.id)) {
+                reread.apply(d, page, pageUrl(d));
+                d.textStatus = "Loaded";
+                return d.textStatus;
+            }
+            d.textStatus = "Kept editor text";
+            return d.textStatus;
+        }
         if (page.paragraphCount() == 0) {
             if (d.preamble == null && page.preamble() != null) d.preamble = page.preamble();
             d.textStatus = "No text on page";
@@ -280,6 +346,50 @@ public class RbiImportService {
         }
         d.textStatus = "Loaded";
         return d.textStatus;
+    }
+
+    /**
+     * Reads RBI's page again for these documents (job reread-rbi-text): a paragraph whose words differ gets a new
+     * version, RBI's earlier text stays. Only documents whose text came from RBI; at most 50.
+     *
+     * @throws IllegalArgumentException for more than 50 codes or an unknown one (a 400)
+     */
+    public Map<String, Object> reread(List<String> codes) throws InterruptedException {
+        if (codes.size() > 50) throw new IllegalArgumentException("Read at most 50 documents again at once.");
+        if (reread == null) throw new IllegalStateException("Text versions are not set up on this server.");
+        int read = 0, changed = 0, added = 0, missing = 0, behind = 0, notRbi = 0, failed = 0;
+        List<String> errors = new ArrayList<>();
+        Map<String, Object> annexCounts = new LinkedHashMap<>();
+        for (String code : codes) {
+            Document found = tx.execute(s -> documents.findByCode(code).orElse(null));
+            if (found == null) throw new IllegalArgumentException("No document " + code + ".");
+            long id = found.id;
+            if (!reread.rbiText(id)) { notRbi++; continue; }
+            String url = tx.execute(s -> pageUrl(documents.findById(id).orElseThrow()));
+            try {
+                RbiPageParser.Page page = RbiPageParser.parse(fetch(url), url);
+                if (page.paragraphCount() == 0) { failed++; errors.add(code + ": no text on RBI's page"); continue; }
+                com.eqomply.rbisimplify.versions.TextReread.Result r = tx.execute(s -> {
+                    Document d = documents.findById(id).orElseThrow();
+                    com.eqomply.rbisimplify.versions.TextReread.Result x = reread.apply(d, page, url);
+                    d.textFetchedAt = Instant.now(); d.textError = null; d.textStatus = "Loaded";
+                    return x;
+                });
+                afterStore(id);
+                read++; changed += r.changed(); added += r.added(); missing += r.missingOnPage(); behind += r.pageBehind();
+                readAnnexes(id, page, annexCounts);
+            } catch (Exception e) {
+                failed++;
+                errors.add(code + ": " + trim(e.getMessage() == null ? e.getClass().getSimpleName() : e.getMessage(), 200));
+            }
+            fetcher.pause();
+        }
+        Map<String, Object> out = new LinkedHashMap<>();
+        out.put("documents", codes.size()); out.put("read", read); out.put("paragraphsChanged", changed); out.put("paragraphsAdded", added);
+        out.put("missingOnPage", missing); out.put("pageBehind", behind); out.put("notRbiText", notRbi); out.put("failed", failed);
+        out.putAll(annexCounts);
+        if (!errors.isEmpty()) out.put("errors", errors);
+        return out;
     }
 
     void setCoverFromText(Document d, RbiPageParser.Page page) {

@@ -215,3 +215,27 @@ it('shows no follow row without a duty type, Who or search', async () => {
   await screen.findByRole('button', { name: 'Undated duty' });
   expect(screen.queryByText('Follow:')).not.toBeInTheDocument();
 });
+
+it('shows clause addresses and a carve-out that may narrow who a duty covers (phase 3)', async () => {
+  // As /api/view sends them: the address in reader form, the carve-out with its kind and line, and no terms.
+  const narrowed = obligation({ code: 'e', title: 'Narrowed duty', address: 'Ch IV, 2(1)(b)', para: 'IV/2', applicabilityFrom: 'inherited',
+    carveOut: { address: 'Para 5.1 proviso', entityTypes: ['Upper Layer NBFCs'], kind: 'only', confirmed: false,
+      line: 'Who it covers may be narrower: see para 5.1 proviso' } });
+  const excluded = obligation({ code: 'f', title: 'Excluded duty', address: 'Para 5', para: '5', applicabilityFrom: 'carve_out',
+    carveOut: { address: 'Para 5', entityTypes: ['Base Layer NBFCs'], kind: 'excludes', confirmed: true, line: "Doesn't cover Base Layer NBFCs, as para 5 says" } });
+  const view = await api.view();
+  vi.mocked(api.view).mockResolvedValue({ ...view, obligations: [...view.obligations, narrowed, excluded] });
+  open();
+  const row = (await screen.findByRole('button', { name: 'Narrowed duty' })).closest('tr')!;
+  expect(row).toHaveTextContent('Who it covers may be narrower: see para 5.1 proviso');
+  expect(row).toHaveTextContent('KYC Directions · Ch IV, 2(1)(b)');
+  fireEvent.click(within(row).getByRole('button', { name: 'Narrowed duty' }));
+  const panel = screen.getByRole('dialog', { name: 'Narrowed duty' });
+  expect(panel).toHaveTextContent('KYC Directions, Ch IV, 2(1)(b)');
+  expect(within(panel).getByRole('note')).toHaveTextContent('Who it covers may be narrower: see para 5.1 proviso');
+  fireEvent.click(screen.getByRole('button', { name: 'Excluded duty' }));
+  const other = screen.getByRole('dialog', { name: 'Excluded duty' });
+  expect(other).toHaveTextContent("Doesn't cover Base Layer NBFCs, as para 5 says");
+  expect(other).not.toHaveTextContent(/covers only/i);
+  expect(other).toHaveTextContent('KYC Directions, para 5');
+});

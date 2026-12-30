@@ -70,6 +70,14 @@ public class QuoteReanchor {
                 Placing before = Placing.of(o);
                 if (stillPlaced(o, text)) {
                     unchanged++;
+                    // Placed before clauses were read: its address gains the clause the quote sits in.
+                    if (Obligation.ANCHOR_PARAGRAPH.equals(o.quoteAnchor) && !o.locked(LockedFields.ADDRESS) && !o.locked(LockedFields.PARA)) {
+                        QuoteAnchor.InPlace p = QuoteAnchor.inPlace(text.texts(), o.quotePara, o.quoteSourceSha, new QuoteSpan(o.quoteStart, o.quoteEnd));
+                        if (p != null && p.address() != null) {
+                            o.address = Obligation.cut(p.address(), Obligation.ADDRESS_MAX);
+                            o.setClause(p.clause());
+                        }
+                    }
                 } else {
                     QuoteAnchor.Anchor a = QuoteAnchor.anchor(text.texts(), o.para, o.quote, null, o.title, o.plain);
                     o.applyAnchor(a, now);
@@ -86,6 +94,7 @@ public class QuoteReanchor {
                 if (o.awaitingReanchor) awaiting++;
                 if (before.equals(Placing.of(o))) continue; // nothing to write
                 args.add(new Object[]{o.quote, o.address, o.quoteStart, o.quoteEnd, o.quotePara, o.quoteSourceSha, o.quoteAnchor,
+                        o.clauseLabel, o.clauseStart, o.clauseEnd,
                         o.anchoredAt == null ? null : Timestamp.from(o.anchoredAt), o.citationAmbiguous, o.awaitingReanchor, o.quoteVerified,
                         o.checkSentenceFound, o.checkFactsMatch, o.checkMeaningKept, o.checkDueRead, checks.toJson(o.checkProblems),
                         Timestamp.from(now), o.id});
@@ -100,9 +109,11 @@ public class QuoteReanchor {
 
     /** What the job writes, to tell whether a row changed. */
     private record Placing(String quote, String address, Integer start, Integer end, String para, String sha, String anchor,
+                           String clause, Integer clauseStart, Integer clauseEnd,
                            boolean ambiguous, boolean awaiting, boolean verified, ObligationCheckBackfill.Stored checks) {
         static Placing of(Obligation o) {
             return new Placing(o.quote, o.address, o.quoteStart, o.quoteEnd, o.quotePara, o.quoteSourceSha, o.quoteAnchor,
+                    o.clauseLabel, o.clauseStart, o.clauseEnd,
                     o.citationAmbiguous, o.awaitingReanchor, o.quoteVerified, ObligationCheckBackfill.Stored.of(o));
         }
     }
@@ -111,16 +122,16 @@ public class QuoteReanchor {
         if (args.isEmpty()) return;
         tx.executeWithoutResult(s -> jdbc.batchUpdate("""
                     update obligation set quote = ?, address = ?, quote_start = ?, quote_end = ?, quote_para = ?, quote_source_sha = ?,
-                           quote_anchor = ?, anchored_at = ?, citation_ambiguous = ?, awaiting_reanchor = ?, quote_verified = ?,
+                           quote_anchor = ?, clause_label = ?, clause_start = ?, clause_end = ?, anchored_at = ?, citation_ambiguous = ?, awaiting_reanchor = ?, quote_verified = ?,
                            check_sentence_found = ?, check_facts_match = ?, check_meaning_kept = ?, check_due_read = ?,
                            check_problems = ?::jsonb, checked_at = ? where id = ?""", args,
                     new int[]{Types.VARCHAR, Types.VARCHAR, Types.INTEGER, Types.INTEGER, Types.VARCHAR, Types.VARCHAR, Types.VARCHAR,
-                            Types.TIMESTAMP, Types.BOOLEAN, Types.BOOLEAN, Types.BOOLEAN, Types.BOOLEAN, Types.BOOLEAN,
+                            Types.VARCHAR, Types.INTEGER, Types.INTEGER, Types.TIMESTAMP, Types.BOOLEAN, Types.BOOLEAN, Types.BOOLEAN, Types.BOOLEAN, Types.BOOLEAN,
                             Types.BOOLEAN, Types.BOOLEAN, Types.VARCHAR, Types.TIMESTAMP, Types.BIGINT}));
     }
 
     /** Already placed, and still exactly where it says: in RBI's paragraph text, or inside itself while no text is stored. */
-    static boolean stillPlaced(Obligation o, CitedText text) {
+    public static boolean stillPlaced(Obligation o, CitedText text) {
         if (o.quote == null || o.quoteStart == null || o.quoteEnd == null || o.quoteSourceSha == null) return false;
         if (Obligation.ANCHOR_PARAGRAPH.equals(o.quoteAnchor)) {
             return QuoteVerifier.verifySpan(o.quote, o.quoteStart, o.quoteEnd, o.quoteSourceSha, text.everySourceFor(o.quotePara))

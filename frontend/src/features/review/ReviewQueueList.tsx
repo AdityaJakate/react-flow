@@ -1,3 +1,4 @@
+import { whereCited } from '../../api/format';
 import { useRef, useState, type KeyboardEvent } from 'react';
 import type { ReviewItem, ReviewState } from '../../api/admin';
 import { SourceTag } from '../../components/SourceTag';
@@ -37,7 +38,7 @@ export function ReviewQueueList({ items, state, document = false, current, onOpe
                     tabIndex={i === stop ? 0 : -1} aria-current={x.code === current ? 'true' : undefined}
                     onClick={() => onOpen(x.code)} onKeyDown={(e) => onKeyDown(e, i)} onFocus={() => setFocused(x.code)}>
               <span className="queue-title">{x.title}</span>
-              <span className="small muted">{x.documentTitle}{x.address ? ` · ${x.address}` : x.para ? ` · para ${x.para}` : ''}</span>
+              <span className="small muted">{x.documentTitle}{whereCited(x.address, x.para) ? ` · ${whereCited(x.address, x.para)}` : ''}</span>
               <span className="row-meta">
                 <SourceTag tag={reviewSourceTag(x)} />
                 {badge && <Badge tone={badge.tone}>{badge.text}</Badge>}

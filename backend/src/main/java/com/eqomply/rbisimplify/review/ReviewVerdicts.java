@@ -85,6 +85,9 @@ public class ReviewVerdicts {
         if (req == null || req.verdict() == null) throw new IllegalArgumentException("Say which verdict: accept, edit, reject, split, merge, take_back, second_check_pass or second_check_fail.");
         Verdict v = Verdict.of(req.verdict());
         if (v == Verdict.ADD) throw new IllegalArgumentException("Add a missed duty with POST /api/admin/documents/{code}/duties.");
+        if (v == Verdict.REOPEN) throw new IllegalArgumentException("reopen is written when RBI's text changes; take the duty back instead.");
+        if (v == Verdict.CARVE_OUT_CONFIRM || v == Verdict.CARVE_OUT_REJECT)
+            throw new IllegalArgumentException("Confirm or turn down a carve-out with POST /api/admin/obligations/{code}/carve-out.");
         String reason = reason(req.reasonCode(), req.note(), v.needsReason);
         String note = note(req.note());
         Obligation o = obligations.lockByCode(code).orElseThrow(() -> new NotFoundException("Obligation " + code));
@@ -101,7 +104,7 @@ public class ReviewVerdicts {
             case TAKE_BACK -> takeBack(o, index, reason, note, actor);
             case SECOND_CHECK_PASS -> secondCheck(o, index, true, reason, note, actor);
             case SECOND_CHECK_FAIL -> secondCheck(o, index, false, reason, note, actor);
-            case ADD -> throw new IllegalStateException();
+            case ADD, REOPEN, CARVE_OUT_CONFIRM, CARVE_OUT_REJECT -> throw new IllegalStateException();
         };
         log(actor, v, o, reason);
         obligations.flush();
@@ -131,6 +134,8 @@ public class ReviewVerdicts {
     private static void allowed(Obligation o, Verdict v, String actor) {
         if (o.retired()) {
             if (v == Verdict.TAKE_BACK && Obligation.RETIRED_REJECTED.equals(o.retiredReason)) return;
+            if (Obligation.RETIRED_AMENDED.equals(o.retiredReason))
+                throw new ConflictException("An amendment deleted this duty's paragraph, so it takes no verdict. Say where it went on the Successors page.");
             if (v == Verdict.TAKE_BACK && o.retiredReason != null)
                 throw new ConflictException("A " + (Obligation.RETIRED_SPLIT.equals(o.retiredReason) ? "split" : "merge")
                         + " can't be taken back in one step: reject or edit the duties that replaced it, and add the duty again if needed.");
@@ -421,7 +426,7 @@ public class ReviewVerdicts {
             o.quoteVerified = true;
         } else {
             o.quote = null; o.quoteVerified = false;
-            o.quoteStart = null; o.quoteEnd = null; o.quotePara = null; o.quoteSourceSha = null; o.quoteAnchor = null;
+            o.quoteStart = null; o.quoteEnd = null; o.quotePara = null; o.quoteSourceSha = null; o.quoteAnchor = null; o.clearClause();
         }
         o.awaitingReanchor = false;
     }

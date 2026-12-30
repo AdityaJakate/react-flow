@@ -69,6 +69,12 @@ public class PublicController {
         return views.detail(code, profiles.parse(profile), AsOnDate.parse(asOn));
     }
 
+    /** Every version of one paragraph, oldest first; {@code address} is the version address, such as c2/5.1. */
+    @GetMapping("/documents/{code}/paragraphs/history")
+    public ParagraphHistory paragraphHistory(@PathVariable String code, @RequestParam(required = false) String address) {
+        return views.paragraphHistory(code, address);
+    }
+
     /** What this document changed in the register: obligations added, changed or retired, newest first. */
     @GetMapping("/documents/{code}/changes")
     public List<ChangeView> changes(@PathVariable String code) {

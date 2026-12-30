@@ -71,6 +71,13 @@ public final class DigestEmails {
         return c.documentTitle() + ": " + String.join(", ", parts);
     }
 
+    static final String RETIRED_HEADING = "No longer apply, and where they went";
+
+    /** "Report frauds within 14 days (Fraud Directions): Carried into ai-md-2-7 (Report frauds within 7 days)." */
+    static String retiredLine(Digest.RetiredItem r) {
+        return r.title() + (r.documentTitle() == null ? "" : " (" + r.documentTitle() + ")") + ": " + r.line();
+    }
+
     static String dueLine(DueItem i) {
         String where = i.documentTitle() + (i.para() == null || i.para().isBlank() ? "" : ", para " + i.para());
         return DueText.date(i.on()) + ": " + i.title() + " (" + where + "). " + i.source() + ".";
@@ -82,6 +89,14 @@ public final class DigestEmails {
         if (d.changes().isEmpty()) t.append("No changes to your register.\n");
         for (DocumentChanges c : d.changes()) t.append("- ").append(changeLine(c)).append("\n  ").append(c.url()).append('\n');
         if (d.changesCut()) t.append("There are more changes than fit here: see ").append(d.siteUrl()).append("/overview\n");
+        if (!d.retired().isEmpty()) {
+            t.append('\n').append(RETIRED_HEADING).append('\n');
+            for (Digest.RetiredItem r : d.retired()) {
+                t.append("- ").append(retiredLine(r)).append('\n');
+                if (r.url() != null) t.append("  ").append(r.url()).append('\n');
+            }
+            if (d.retiredMore() > 0) t.append("And ").append(d.retiredMore()).append(" more: ").append(d.siteUrl()).append("/overview\n");
+        }
         t.append("\nDue in the next 30 days\n");
         if (d.due().isEmpty()) t.append("Nothing with an exact date falls due in the next 30 days.\n");
         for (DueItem i : d.due()) t.append("- ").append(dueLine(i)).append("\n  ").append(i.url()).append('\n');
@@ -106,6 +121,12 @@ public final class DigestEmails {
             h.append("</ul>");
         }
         if (d.changesCut()) h.append("<p>There are more changes than fit here: ").append(link(d.siteUrl() + "/overview", "see the overview")).append("</p>");
+        if (!d.retired().isEmpty()) {
+            h.append("<h2 style=\"font-size:16px\">").append(esc(RETIRED_HEADING)).append("</h2><ul>");
+            for (Digest.RetiredItem r : d.retired()) h.append("<li>").append(link(r.url(), retiredLine(r))).append("</li>");
+            h.append("</ul>");
+            if (d.retiredMore() > 0) h.append("<p>").append(link(d.siteUrl() + "/overview", "And " + d.retiredMore() + " more")).append("</p>");
+        }
         h.append("<h2 style=\"font-size:16px\">Due in the next 30 days</h2>");
         if (d.due().isEmpty()) h.append(p("Nothing with an exact date falls due in the next 30 days."));
         else {
